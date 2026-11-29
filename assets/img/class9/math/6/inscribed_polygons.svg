@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 425 162" width="425" height="162" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<polygon points="72.5,14.0 24.9,96.5 120.2,96.5" fill="#fff8e1" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="72.5" cy="69.0" r="55.0" fill="none" stroke="#1e88e5" stroke-width="1.8"/>
+<text x="72.5" y="145.8" font-size="11" fill="#263238" text-anchor="middle">0.413 of the circle</text>
+<polygon points="212.5,14.0 157.5,69.0 212.5,124.0 267.5,69.0" fill="#fff8e1" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="212.5" cy="69.0" r="55.0" fill="none" stroke="#1e88e5" stroke-width="1.8"/>
+<text x="212.5" y="145.8" font-size="11" fill="#263238" text-anchor="middle">0.637 of the circle</text>
+<polygon points="352.5,14.0 304.9,41.5 304.9,96.5 352.5,124.0 400.2,96.5 400.2,41.5" fill="#fff8e1" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="352.5" cy="69.0" r="55.0" fill="none" stroke="#1e88e5" stroke-width="1.8"/>
+<text x="352.5" y="145.8" font-size="11" fill="#263238" text-anchor="middle">0.827 of the circle</text>
+</svg>

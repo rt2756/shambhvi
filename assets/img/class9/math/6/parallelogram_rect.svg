@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 437 136" width="437" height="136" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<polygon points="14.0,102.0 146.0,102.0 190.0,14.0 58.0,14.0" fill="#bbdefb" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<line x1="58.0" y1="14.0" x2="58.0" y2="102.0" stroke="#e53935" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="4 3"/>
+<polyline points="69.0,102.0 69.0,91.0 58.0,91.0" fill="none" stroke="#e53935" stroke-width="1.6"/>
+<text x="80.0" y="120.2" font-size="12" fill="#263238" text-anchor="middle">base b</text>
+<text x="64.0" y="62.5" font-size="13" fill="#e53935" text-anchor="start">h</text>
+<polygon points="278.0,102.0 366.0,102.0 410.0,14.0 278.0,14.0" fill="#bbdefb" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="366.0,102.0 410.0,102.0 410.0,14.0" fill="#ffe0b2" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<line x1="234.0" y1="102.0" x2="278.0" y2="102.0" stroke="#fb8c00" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="4 3"/>
+<line x1="278.0" y1="102.0" x2="278.0" y2="14.0" stroke="#fb8c00" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="4 3"/>
+<line x1="278.0" y1="14.0" x2="234.0" y2="102.0" stroke="#fb8c00" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="4 3"/>
+<text x="344.0" y="120.2" font-size="12" fill="#263238" text-anchor="middle">b</text>
+<line x1="278.0" y1="102.0" x2="410.0" y2="102.0" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<text x="256.0" y="61.9" font-size="11" fill="#fb8c00" text-anchor="middle">cut off</text>
+<text x="392.0" y="50.9" font-size="11" fill="#fb8c00" text-anchor="start">moved</text>
+</svg>

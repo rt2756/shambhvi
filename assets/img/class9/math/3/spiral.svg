@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 164 209" width="164" height="209" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<line x1="103.8" y1="77.8" x2="137.8" y2="77.8" stroke="#263238" stroke-width="2" stroke-linecap="round"/>
+<polygon points="103.8,77.8 137.8,77.8 137.8,43.8" fill="#80deea" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="120.8" y="68.3" font-size="10" fill="#263238" text-anchor="middle" font-weight="bold">√2</text>
+<polygon points="103.8,77.8 137.8,43.8 113.8,19.7" fill="#ce93d8" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="108.8" y="56.3" font-size="10" fill="#263238" text-anchor="middle" font-weight="bold">√3</text>
+<polygon points="103.8,77.8 113.8,19.7 80.3,14.0" fill="#a5d6a7" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="92.0" y="53.4" font-size="10" fill="#263238" text-anchor="middle" font-weight="bold">√4</text>
+<polygon points="103.8,77.8 80.3,14.0 48.4,25.8" fill="#ffcc80" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="76.1" y="59.3" font-size="10" fill="#263238" text-anchor="middle" font-weight="bold">√5</text>
+<polygon points="103.8,77.8 48.4,25.8 25.1,50.6" fill="#ef9a9a" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="64.5" y="71.7" font-size="10" fill="#263238" text-anchor="middle" font-weight="bold">√6</text>
+<polygon points="103.8,77.8 25.1,50.6 14.0,82.7" fill="#90caf9" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="58.9" y="87.7" font-size="10" fill="#263238" text-anchor="middle" font-weight="bold">√7</text>
+<polygon points="103.8,77.8 14.0,82.7 15.9,116.7" fill="#fff59d" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="59.8" y="104.7" font-size="10" fill="#263238" text-anchor="middle" font-weight="bold">√8</text>
+<polygon points="103.8,77.8 15.9,116.7 29.6,147.8" fill="#b0bec5" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="66.7" y="120.3" font-size="10" fill="#263238" text-anchor="middle" font-weight="bold">√9</text>
+<polygon points="103.8,77.8 29.6,147.8 52.9,172.5" fill="#f48fb1" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="78.4" y="132.6" font-size="10" fill="#263238" text-anchor="middle" font-weight="bold">√10</text>
+<polygon points="103.8,77.8 52.9,172.5 82.9,188.6" fill="#c5e1a5" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="93.3" y="140.7" font-size="10" fill="#263238" text-anchor="middle" font-weight="bold">√11</text>
+<polygon points="103.8,77.8 82.9,188.6 116.3,194.9" fill="#ffab91" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="110.0" y="143.9" font-size="10" fill="#263238" text-anchor="middle" font-weight="bold">√12</text>
+<polygon points="103.8,77.8 116.3,194.9 150.1,191.3" fill="#b39ddb" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="127.0" y="142.1" font-size="10" fill="#263238" text-anchor="middle" font-weight="bold">√13</text>
+</svg>

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 365 169" width="365" height="169" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<line x1="133.5" y1="79.2" x2="14.0" y2="79.2" stroke="#e53935" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="6 4"/>
+<line x1="125.5" y1="49.3" x2="22.0" y2="109.1" stroke="#e53935" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="6 4"/>
+<line x1="103.6" y1="27.4" x2="43.9" y2="131.0" stroke="#e53935" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="6 4"/>
+<line x1="73.8" y1="19.4" x2="73.8" y2="139.0" stroke="#e53935" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="6 4"/>
+<line x1="43.9" y1="27.4" x2="103.6" y2="131.0" stroke="#e53935" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="6 4"/>
+<line x1="22.0" y1="49.3" x2="125.5" y2="109.1" stroke="#e53935" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="6 4"/>
+<line x1="73.8" y1="44.0" x2="43.3" y2="61.6" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="43.3" y1="61.6" x2="43.3" y2="96.8" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="43.3" y1="96.8" x2="73.8" y2="114.4" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="73.8" y1="114.4" x2="104.2" y2="96.8" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="104.2" y1="96.8" x2="104.2" y2="61.6" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="104.2" y1="61.6" x2="73.8" y2="44.0" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<circle cx="73.8" cy="79.2" r="3.6" fill="#e53935"/>
+<text x="73.8" y="141.0" font-size="13" fill="#263238" text-anchor="middle" font-weight="bold">(a)</text>
+<text x="73.8" y="29.9" font-size="11" fill="#b71c1c" text-anchor="middle" font-weight="bold">6 lines, 6 angles</text>
+<line x1="244.6" y1="92.4" x2="119.9" y2="92.4" stroke="#e53935" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="6 4"/>
+<line x1="182.2" y1="30.0" x2="182.2" y2="154.8" stroke="#e53935" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="6 4"/>
+<line x1="138.2" y1="114.4" x2="226.2" y2="114.4" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="226.2" y1="114.4" x2="226.2" y2="70.4" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="226.2" y1="70.4" x2="138.2" y2="70.4" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="138.2" y1="70.4" x2="138.2" y2="114.4" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<circle cx="182.2" cy="92.4" r="3.6" fill="#e53935"/>
+<text x="182.2" y="141.0" font-size="13" fill="#263238" text-anchor="middle" font-weight="bold">(b)</text>
+<text x="182.2" y="56.2" font-size="11" fill="#b71c1c" text-anchor="middle" font-weight="bold">2 lines, 2 angles</text>
+<line x1="345.3" y1="65.3" x2="243.8" y2="123.9" stroke="#e53935" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="6 4"/>
+<line x1="294.5" y1="36.0" x2="294.5" y2="153.2" stroke="#e53935" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="6 4"/>
+<line x1="243.8" y1="65.3" x2="345.3" y2="123.9" stroke="#e53935" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="6 4"/>
+<line x1="294.5" y1="55.0" x2="260.2" y2="114.4" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="260.2" y1="114.4" x2="328.8" y2="114.4" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="328.8" y1="114.4" x2="294.5" y2="55.0" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<circle cx="294.5" cy="94.6" r="3.6" fill="#e53935"/>
+<text x="294.5" y="141.0" font-size="13" fill="#263238" text-anchor="middle" font-weight="bold">(c)</text>
+<text x="294.5" y="40.9" font-size="11" fill="#b71c1c" text-anchor="middle" font-weight="bold">3 lines, 3 angles</text>
+</svg>

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 552 134" width="552" height="134" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<polygon points="23.1,93.5 89.1,93.5 89.1,27.5 23.1,27.5" fill="#bbdefb" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="56.1" cy="60.5" r="3.6" fill="#e53935"/>
+<text x="17.6" y="30.2" font-size="12" fill="#263238" text-anchor="middle" font-weight="bold">A</text>
+<text x="94.6" y="30.2" font-size="12" fill="#263238" text-anchor="middle" font-weight="bold">B</text>
+<text x="94.6" y="107.2" font-size="12" fill="#263238" text-anchor="middle" font-weight="bold">C</text>
+<text x="17.6" y="107.2" font-size="12" fill="#263238" text-anchor="middle" font-weight="bold">D</text>
+<text x="56.1" y="117.7" font-size="12" fill="#263238" text-anchor="middle" font-weight="bold">start</text>
+<polygon points="133.1,93.5 199.1,93.5 199.1,27.5 133.1,27.5" fill="#bbdefb" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="166.1" cy="60.5" r="3.6" fill="#e53935"/>
+<text x="204.6" y="30.2" font-size="12" fill="#263238" text-anchor="middle" font-weight="bold">A</text>
+<text x="204.6" y="107.2" font-size="12" fill="#263238" text-anchor="middle" font-weight="bold">B</text>
+<text x="127.6" y="107.2" font-size="12" fill="#263238" text-anchor="middle" font-weight="bold">C</text>
+<text x="127.6" y="30.2" font-size="12" fill="#263238" text-anchor="middle" font-weight="bold">D</text>
+<text x="166.1" y="117.7" font-size="12" fill="#263238" text-anchor="middle" font-weight="bold">after 90°</text>
+<polygon points="243.1,93.5 309.1,93.5 309.1,27.5 243.1,27.5" fill="#bbdefb" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="276.1" cy="60.5" r="3.6" fill="#e53935"/>
+<text x="314.6" y="107.2" font-size="12" fill="#263238" text-anchor="middle" font-weight="bold">A</text>
+<text x="237.6" y="107.2" font-size="12" fill="#263238" text-anchor="middle" font-weight="bold">B</text>
+<text x="237.6" y="30.2" font-size="12" fill="#263238" text-anchor="middle" font-weight="bold">C</text>
+<text x="314.6" y="30.2" font-size="12" fill="#263238" text-anchor="middle" font-weight="bold">D</text>
+<text x="276.1" y="117.7" font-size="12" fill="#263238" text-anchor="middle" font-weight="bold">after 180°</text>
+<polygon points="353.1,93.5 419.1,93.5 419.1,27.5 353.1,27.5" fill="#bbdefb" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="386.1" cy="60.5" r="3.6" fill="#e53935"/>
+<text x="347.6" y="107.2" font-size="12" fill="#263238" text-anchor="middle" font-weight="bold">A</text>
+<text x="347.6" y="30.2" font-size="12" fill="#263238" text-anchor="middle" font-weight="bold">B</text>
+<text x="424.6" y="30.2" font-size="12" fill="#263238" text-anchor="middle" font-weight="bold">C</text>
+<text x="424.6" y="107.2" font-size="12" fill="#263238" text-anchor="middle" font-weight="bold">D</text>
+<text x="386.1" y="117.7" font-size="12" fill="#263238" text-anchor="middle" font-weight="bold">after 270°</text>
+<polygon points="463.1,93.5 529.1,93.5 529.1,27.5 463.1,27.5" fill="#bbdefb" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="496.1" cy="60.5" r="3.6" fill="#e53935"/>
+<text x="457.6" y="30.2" font-size="12" fill="#263238" text-anchor="middle" font-weight="bold">A</text>
+<text x="534.6" y="30.2" font-size="12" fill="#263238" text-anchor="middle" font-weight="bold">B</text>
+<text x="534.6" y="107.2" font-size="12" fill="#263238" text-anchor="middle" font-weight="bold">C</text>
+<text x="457.6" y="107.2" font-size="12" fill="#263238" text-anchor="middle" font-weight="bold">D</text>
+<text x="496.1" y="117.7" font-size="12" fill="#263238" text-anchor="middle" font-weight="bold">after 360°</text>
+</svg>

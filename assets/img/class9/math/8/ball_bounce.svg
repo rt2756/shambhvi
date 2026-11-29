@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 499 252" width="499" height="252" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<line x1="47.9" y1="216.0" x2="409.9" y2="216.0" stroke="#263238" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="47.9" y1="216.0" x2="47.9" y2="38.0" stroke="#263238" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="47.9" y1="220.0" x2="47.9" y2="212.0" stroke="#263238" stroke-width="1.2" stroke-linecap="round"/>
+<text x="47.9" y="235.8" font-size="11" fill="#263238" text-anchor="middle">0</text>
+<line x1="91.9" y1="220.0" x2="91.9" y2="212.0" stroke="#263238" stroke-width="1.2" stroke-linecap="round"/>
+<text x="91.9" y="235.8" font-size="11" fill="#263238" text-anchor="middle">1</text>
+<line x1="135.9" y1="220.0" x2="135.9" y2="212.0" stroke="#263238" stroke-width="1.2" stroke-linecap="round"/>
+<text x="135.9" y="235.8" font-size="11" fill="#263238" text-anchor="middle">2</text>
+<line x1="179.9" y1="220.0" x2="179.9" y2="212.0" stroke="#263238" stroke-width="1.2" stroke-linecap="round"/>
+<text x="179.9" y="235.8" font-size="11" fill="#263238" text-anchor="middle">3</text>
+<line x1="223.9" y1="220.0" x2="223.9" y2="212.0" stroke="#263238" stroke-width="1.2" stroke-linecap="round"/>
+<text x="223.9" y="235.8" font-size="11" fill="#263238" text-anchor="middle">4</text>
+<line x1="267.9" y1="220.0" x2="267.9" y2="212.0" stroke="#263238" stroke-width="1.2" stroke-linecap="round"/>
+<text x="267.9" y="235.8" font-size="11" fill="#263238" text-anchor="middle">5</text>
+<line x1="311.9" y1="220.0" x2="311.9" y2="212.0" stroke="#263238" stroke-width="1.2" stroke-linecap="round"/>
+<text x="311.9" y="235.8" font-size="11" fill="#263238" text-anchor="middle">6</text>
+<line x1="355.9" y1="220.0" x2="355.9" y2="212.0" stroke="#263238" stroke-width="1.2" stroke-linecap="round"/>
+<text x="355.9" y="235.8" font-size="11" fill="#263238" text-anchor="middle">7</text>
+<line x1="399.9" y1="220.0" x2="399.9" y2="212.0" stroke="#263238" stroke-width="1.2" stroke-linecap="round"/>
+<text x="399.9" y="235.8" font-size="11" fill="#263238" text-anchor="middle">8</text>
+<line x1="43.9" y1="188.0" x2="51.9" y2="188.0" stroke="#263238" stroke-width="1.2" stroke-linecap="round"/>
+<text x="39.9" y="191.8" font-size="11" fill="#263238" text-anchor="end">4</text>
+<line x1="43.9" y1="160.0" x2="51.9" y2="160.0" stroke="#263238" stroke-width="1.2" stroke-linecap="round"/>
+<text x="39.9" y="163.8" font-size="11" fill="#263238" text-anchor="end">8</text>
+<line x1="43.9" y1="132.0" x2="51.9" y2="132.0" stroke="#263238" stroke-width="1.2" stroke-linecap="round"/>
+<text x="39.9" y="135.8" font-size="11" fill="#263238" text-anchor="end">12</text>
+<line x1="43.9" y1="104.0" x2="51.9" y2="104.0" stroke="#263238" stroke-width="1.2" stroke-linecap="round"/>
+<text x="39.9" y="107.8" font-size="11" fill="#263238" text-anchor="end">16</text>
+<line x1="43.9" y1="76.0" x2="51.9" y2="76.0" stroke="#263238" stroke-width="1.2" stroke-linecap="round"/>
+<text x="39.9" y="79.8" font-size="11" fill="#263238" text-anchor="end">20</text>
+<line x1="43.9" y1="48.0" x2="51.9" y2="48.0" stroke="#263238" stroke-width="1.2" stroke-linecap="round"/>
+<text x="39.9" y="51.9" font-size="11" fill="#263238" text-anchor="end">24</text>
+<text x="413.9" y="219.8" font-size="11" fill="#8a969c" text-anchor="start">bounce</text>
+<text x="47.9" y="29.9" font-size="11" fill="#8a969c" text-anchor="middle">height (ft)</text>
+<polygon points="37.9,216.0 57.9,216.0 57.9,48.0 37.9,48.0" fill="#90caf9" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="47.9" y="41.5" font-size="10" fill="#263238" text-anchor="middle">24</text>
+<polygon points="81.9,216.0 101.9,216.0 101.9,90.0 81.9,90.0" fill="#90caf9" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="91.9" y="83.5" font-size="10" fill="#263238" text-anchor="middle">18</text>
+<polygon points="125.9,216.0 145.9,216.0 145.9,121.5 125.9,121.5" fill="#90caf9" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="135.9" y="115.0" font-size="10" fill="#263238" text-anchor="middle">13.5</text>
+<polygon points="169.9,216.0 189.9,216.0 189.9,145.1 169.9,145.1" fill="#90caf9" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="179.9" y="138.6" font-size="10" fill="#263238" text-anchor="middle">10.12</text>
+<polygon points="213.9,216.0 233.9,216.0 233.9,162.8 213.9,162.8" fill="#90caf9" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="223.9" y="156.3" font-size="10" fill="#263238" text-anchor="middle">7.59</text>
+<polygon points="257.9,216.0 277.9,216.0 277.9,176.1 257.9,176.1" fill="#90caf9" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="267.9" y="169.6" font-size="10" fill="#263238" text-anchor="middle">5.7</text>
+<polygon points="301.9,216.0 321.9,216.0 321.9,186.1 301.9,186.1" fill="#90caf9" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="311.9" y="179.6" font-size="10" fill="#263238" text-anchor="middle">4.27</text>
+<polygon points="345.9,216.0 365.9,216.0 365.9,193.6 345.9,193.6" fill="#ffab91" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="355.9" y="187.1" font-size="10" fill="#263238" text-anchor="middle">3.2</text>
+<line x1="41.9" y1="188.0" x2="382.3" y2="188.0" stroke="#e53935" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="5 3"/>
+<text x="386.7" y="191.8" font-size="11" fill="#e53935" text-anchor="start">4 ft = 1/6 of 24</text>
+</svg>

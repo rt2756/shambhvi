@@ -97,13 +97,13 @@ batch's *Done* entry saying why it is fine (e.g. "no figures: a chapter on numbe
 - [x] Ch 1 Patterns in mathematics · Ch 3 Number play · Ch 5 Prime time (2026-11-28)
 - [x] Ch 2 Lines and angles · Ch 8 Playing with constructions (2026-11-28)
 - [x] Ch 4 Data handling and presentation · Ch 6 Perimeter and area · Ch 7 Fractions (2026-11-29)
-- [ ] Ch 9 Symmetry · Ch 10 The other side of zero
+- [x] Ch 9 Symmetry · Ch 10 The other side of zero (2026-11-29) — **class 6 maths done**
 
 **Class 9 maths** (new 8-chapter book; long chapters, two per session)
-- [ ] Ch 1 Coordinates · Ch 2 Linear polynomials
-- [ ] Ch 3 The world of numbers · Ch 4 Algebraic identities
-- [ ] Ch 5 Circles · Ch 6 Perimeter and area (figure-heavy)
-- [ ] Ch 7 Probability · Ch 8 Sequences and progressions
+- [x] Ch 1 Coordinates · Ch 2 Linear polynomials (2026-11-29)
+- [x] Ch 3 The world of numbers · Ch 4 Algebraic identities (2026-11-29)
+- [x] Ch 5 Circles · Ch 6 Perimeter and area (figure-heavy) (2026-11-29)
+- [x] Ch 7 Probability · Ch 8 Sequences and progressions (2026-11-29) — **class 9 maths done**
 
 **Class 10 maths** (rationalised book — see *Learnings* for dropped topics)
 - [ ] Ch 1 Real numbers · Ch 2 Polynomials · Ch 3 Pair of linear equations
@@ -454,6 +454,63 @@ with nothing but the question in front of her:
   pieces on a 6 × 4 grid (same fractions as the key: 1/12, 1/4, 1/8, 1/6, 1/8, 1/6, 1/24, 1/24), matching circles, eighths
   number line (3/8, 5/8, 7/8).
 
+- 2026-11-29 — Class 6 maths Ch 9 and Ch 10 rewritten to the notes standard (95 + 134 Check-yourself answers, 20 + 28
+  exercises; 50 + 15 figures from `tools/figures/class6_math_{9,10}.py`). **Class 6 maths is done.** Checker passes. Soft
+  warnings left: Ch 9 "avg words per answer" (37) and "% answers with steps" (19) — most answers are a count of lines or angles
+  with a one-line reason, each backed by a computed figure; Ch 10 "avg words per answer" (23) and "% with steps" (15) — 100+
+  one-move integer sums ("start at −1, go up 2, so the answer is +1"). Ch 9 is almost all pictures, so every figure is our own
+  version, and the script *computes* each shape's lines/angles of symmetry (reflection/rotation of the item set about the vertex
+  centroid) and builds every "complete the figure" answer by reflection. Neither chapter has a separate end set: Ch 9 uses the
+  p238-239 Figure it Out + tiles, Ch 10 the p265-266 Figure it Out. Answer-key slips (trust these notes): Ch 9 circle with 12
+  sectors — key says "12" possible numbers of angles; the possible counts are 1, 2, 3, 4, 6, 12 (the divisors of 12); Ch 9 Q5(a)
+  square hole — key's way needs two cuts; notes give the single cut after three folds (half, half, diagonal); Ch 10 key's
+  grid A row 4 prints "−7" in the text layer, the grid is −20, −17, −14, −11 (sum −8 confirmed); Ch 10 years use 2026 as the
+  present year (150 years ago 1876; 2200 years ago 175 BCE, no year 0). Ch 10 building floor names above +3/below −3 are ours.
+
+
+
+- 2026-11-29 — Class 9 maths Ch 1 and Ch 2 rewritten to the notes standard (26 + 69 Check-yourself answers, 27 + 26
+  exercises; 20 + 17 figures from `tools/figures/class9_math_{1,2}.py`). Checker passes; Ch 1 has no soft warnings, Ch 2 keeps
+  "avg words per answer" (32): many answers are one-line evaluations (5x − 3 at x = −1) and degree/coefficient reads. The
+  class 9 book (*Ganita Manjari*) prints **no answer key**: every answer was worked out and checked by script. Choices made
+  here: Reiaan's bathroom corner is P(−6, 0) (read off the plan; it makes the dining room P→A exactly the stated 18 ft); shower
+  SHWR = S(−6, 6), H(−3, 6), W(−2, 10), R(−6, 10) (a trapezium); basin/toilet layout, study-table spot and triangle IZN are our
+  own; the city-grid question uses streets numbered 1–10 west→east and south→north, so (4, 3) and (3, 4) are one crossing
+  each. Ch 2 Exercise Set 2.6 (v) lists y = 2x + 3 with y = −2x − 3 and y = −2x — noted that it is not parallel to them (slope
+  +2); Ch 1 Q7 points R, B, C are *nearly* collinear (5 + √85 ≈ 14.22 vs √202 ≈ 14.21) — notes use step ratios (4:3 vs 7:6).
+
+- 2026-11-29 — Class 9 maths Ch 3 and Ch 4 rewritten to the notes standard (56 + 76 Check-yourself answers, 26 + 43
+  exercises; 11 + 9 figures from `tools/figures/class9_math_{3,4}.py`). Checker passes; both keep only "avg words per answer"
+  (33, 28): many answers are one-line sums, squares and factorisations. No answer key in the book: every fraction,
+  repeating-decimal conversion, expansion, factorisation and simplification was checked by script (Fractions; identities tested
+  at random rational values, since sympy isn't installed). Printed slips (trust these notes): Ch 3 end Q13 says k₂ − k₁ > n + 1 is
+  *necessary*; k₂ − k₁ ≥ n + 1 already suffices; Ch 4 Exercise Set 4.3 Q4 is **not** an identity (LHS = 3(a²+b²+c²) − 2(ab+bc+ca);
+  counterexample a = 1, b = c = 0) — the true one has four squares (Fig 4.6); Ch 4 end Q3(x) has the xy and xz coefficients swapped,
+  so as printed it isn't a perfect square ((2x + 3y + 6z)² needs 12xy and 24xz); Ch 4 Exercise Set 4.5 Q1(i) has no common factor
+  (answer left factorised). The square-root spiral is drawn with 12 triangles (√2 … √13).
+
+- 2026-11-29 — Class 9 maths Ch 5 and Ch 6 rewritten to the notes standard (33 + 64 Check-yourself answers, 26 + 29
+  exercises; 17 + 50 figures from `tools/figures/class9_math_{5,6}.py`). Checker passes with no soft warnings for either.
+  No answer key in the book: every answer worked out here. Ch 5: the arcs exercise uses our own lettering (A, K, B, C, L, D),
+  and the 100° figure is redrawn to match its angle. Ch 6: every perimeter and area in the figure questions is measured from
+  the drawn shape (arcs sampled into polygons, shoelace area) and asserted — Q5 shapes (348.57 m, 35.43, 62.86, 56.57, 176,
+  88, 37.71, 37.71, 62.86 cm), petals 88 and 528 cm, flower 4π and 2π − 4, lens 2πr²/3 − √3r²/2, shaded fractions ½ and ⅕,
+  circles in a row π/4. End Q19 (nine rectangles) does not come out to a whole number: 4L = 5W and 9LW = 72 give
+  perimeter 18√10/5 ≈ 11.4 cm. End Q26 assumes, as the picture shows, that TQ is vertical and QR level. Track stagger worked
+  out as 2π × 1.22 ≈ 7.67 m per lap per lane (double on a 200 m track). Our own drawings: rhombuses at 90/60/35° (areas 9,
+  7.79, 5.16), Baudhāyana's construction on an 8 × 2 rectangle.
+
+- 2026-11-29 — Class 9 maths Ch 7 and Ch 8 rewritten to the notes standard (33 + 65 Check-yourself answers, 41 + 15
+  exercises; 12 + 11 figures from `tools/figures/class9_math_{7,8}.py`). **Class 9 maths is done** (all 8 chapters).
+  Checker passes. Ch 7 keeps two soft warnings — only 7 `##` sections (the chapter itself has 4) and short answers (most are
+  one fraction) — fine. No answer key in the book: every probability was checked with Fractions in the tree script (pens
+  same colour 29/81, red-then-blue and two blue 5/18 each, three coins exactly two heads 3/8, dice prime total > 5 8/36,
+  different colours without replacement 26/36, exactly 2 of 3 guesses 9/64). The hands-on experiments (20 tosses,
+  100 paper-cup tosses) are answered with a sample result and what to expect. Ch 8 printed slip: the 5n − 2 example
+  announces 473 but solves 5n − 2 = 471; 471 is not a term but 473 is (the 95th) — notes show both. The Sierpiński
+  recursive rule is written t₀ = 1, tₙ = 3tₙ₋₁ (the printed t₁ = 1 clashes with stages starting at 0). End Q6: 100 =
+  18 + … + 22 = 9 + … + 16 (two ways); Q11 r = −3/4 or −4/3 (terms 4/3, −1, 3/4); Q13 terms 2, 6, 18.
+
 ## Learnings
 
 - Always check the chapter list against the PDF in `ncert_books/class_<N>/` — books changed a lot.
@@ -596,3 +653,26 @@ with nothing but the question in front of her:
   signed fan triangles), `cells_perimeter()` (polyomino perimeter), `plan()` (house plans that must tile the plot), `track_point()`
   (position after running d m), `dim()` now puts vertical labels clear of the line; `class6_math_7.py` `roti()` (n equal sectors),
   `strip()`, `number_line()`/`bar()` with exact Fractions, `unit_circle()` (asserts the unit fractions add to 1).
+- Class 6 PDF: Ch 9 text PDF 317–341 (book page = PDF − 100), solutions 342–356; Ch 10 text 357–397 (book page = PDF − 115),
+  solutions 400–412.
+- `class6_math_9.py` has a reusable **symmetry engine**: shapes as lists of segments/filled polygons, `lines()` and `angles()` find
+  every line/angle of symmetry, `mirror_complete()` closes a part-figure under given reflections (for "complete the figure" and
+  punched-hole questions). Round keys to 4 decimals — 6 decimals gave false mismatches on rotated points. `class6_math_10.py` has
+  `token_rows()` (zero pairs and taken-away tokens crossed out, returns the value), number-line `jump()` and unmarked-line arrows.
+- The book-pointer check also catches "the Book Store" (any "the book"): name such places another way.
+
+- Class 9 PDF (`ncert_books/class_9/maths.pdf`, *Ganita Manjari* Part I, 220 pages): book page = PDF page − 20. Ch 1 PDF 20–35,
+  Ch 2 36–60, Ch 3 61–87, Ch 4 88–111, Ch 5 112–137, Ch 6 138–174, Ch 7 175–193, Ch 8 194–220. **No answer key** in the book.
+- `class9_math_1.py` / `_2.py` have a `Plane` class (grid, axes, labelled points, `line(a, b)` for y = ax + b clipped to the
+  window with exact Fractions) — reuse for any coordinate-geometry or graph chapter (class 9 Ch 4/8, class 10 Ch 3/7).
+- Repeating-decimal bars are lost by `pdftotext`: render the exercise at 200 dpi and read the bars before converting.
+- No sympy on this machine: check algebra answers by evaluating both sides at ~25 random Fractions (see the class 9 Ch 4 session).
+- `class9_math_6.py` has `arcp(c, r, a1, a2)` (arc points, clockwise when a2 < a1), `area()` (shoelace), `length()` and
+  `region()`: draw any curved region (lens, lune, petal, ring, segment) as a sampled polygon and assert its area/perimeter
+  against the answer — reuse for class 10 Ch 11 (areas related to circles) and any mensuration chapter.
+- When a figure function fails an assert part-way, the SVGs written before it stay on disk; re-run after fixing and they are
+  all overwritten (the checker then re-draws them exactly).
+- `class9_math_7.py` has `tree(f, branches)`: give it a function path -> [(label, probability)] and it lays out a
+  left-to-right tree diagram, labels branches and leaves with Fractions, and asserts the leaves add to 1 — reuse for
+  class 10 probability. `class9_math_8.py` has `axes()` (simple labelled axes) and recursive Sierpiński triangle/carpet
+  drawers that assert 3ⁿ / 8ⁿ pieces and (3/4)ⁿ / (8/9)ⁿ area.

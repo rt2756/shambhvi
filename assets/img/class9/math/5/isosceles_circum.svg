@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 198 247" width="198" height="247" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<circle cx="99.2" cy="120.2" r="85.2" fill="none" stroke="#1e88e5" stroke-width="1.4"/>
+<polygon points="33.2,174.1 165.2,174.1 99.2,35.0" fill="#fff3e0" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="99.2" cy="120.2" r="3.6" fill="#e53935"/>
+<text x="107.2" y="120.4" font-size="12" fill="#e53935" text-anchor="start" font-weight="bold">O</text>
+<circle cx="33.2" cy="174.1" r="3.6" fill="#263238"/>
+<text x="22.4" y="192.6" font-size="13" fill="#263238" text-anchor="middle" font-weight="bold">A</text>
+<circle cx="165.2" cy="174.1" r="3.6" fill="#263238"/>
+<text x="176.1" y="192.6" font-size="13" fill="#263238" text-anchor="middle" font-weight="bold">B</text>
+<circle cx="99.2" cy="35.0" r="3.6" fill="#263238"/>
+<text x="99.2" y="30.6" font-size="13" fill="#263238" text-anchor="middle" font-weight="bold">C</text>
+<text x="99.2" y="231.6" font-size="12" fill="#263238" text-anchor="middle" font-weight="bold">OA = OB = OC ≈ 3.87 cm</text>
+</svg>

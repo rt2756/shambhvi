@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 208 208" width="208" height="208" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<circle cx="104.0" cy="104.0" r="90.0" fill="none" stroke="#263238" stroke-width="1.6"/>
+<polygon points="194.0,104.0 149.0,26.1 59.0,26.1 14.0,104.0 59.0,181.9 149.0,181.9" fill="#fff8e1" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<line x1="104.0" y1="104.0" x2="194.0" y2="104.0" stroke="#1e88e5" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="104.0" y1="104.0" x2="149.0" y2="26.1" stroke="#1e88e5" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="104.0" y1="104.0" x2="171.5" y2="65.0" stroke="#e53935" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="4 3"/>
+<text x="104.0" y="118.2" font-size="12" fill="#263238" text-anchor="middle">r</text>
+<text x="169.5" y="90.8" font-size="11" fill="#e53935" text-anchor="middle">r√3/2</text>
+</svg>

@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 230 161" width="230" height="161" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<polygon points="59.8,125.0 81.8,125.0 81.8,103.0 59.8,103.0" fill="#e53935" stroke="#ffffff" stroke-width="2" stroke-linejoin="round"/>
+<text x="183.8" y="118.2" font-size="12" fill="#e53935" text-anchor="start" font-weight="bold">+1</text>
+<polygon points="59.8,103.0 81.8,103.0 81.8,81.0 59.8,81.0" fill="#fb8c00" stroke="#ffffff" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="81.8,103.0 103.8,103.0 103.8,81.0 81.8,81.0" fill="#fb8c00" stroke="#ffffff" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="81.8,125.0 103.8,125.0 103.8,103.0 81.8,103.0" fill="#fb8c00" stroke="#ffffff" stroke-width="2" stroke-linejoin="round"/>
+<text x="183.8" y="96.2" font-size="12" fill="#fb8c00" text-anchor="start" font-weight="bold">+3</text>
+<polygon points="59.8,81.0 81.8,81.0 81.8,59.0 59.8,59.0" fill="#43a047" stroke="#ffffff" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="81.8,81.0 103.8,81.0 103.8,59.0 81.8,59.0" fill="#43a047" stroke="#ffffff" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="103.8,81.0 125.8,81.0 125.8,59.0 103.8,59.0" fill="#43a047" stroke="#ffffff" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="103.8,125.0 125.8,125.0 125.8,103.0 103.8,103.0" fill="#43a047" stroke="#ffffff" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="103.8,103.0 125.8,103.0 125.8,81.0 103.8,81.0" fill="#43a047" stroke="#ffffff" stroke-width="2" stroke-linejoin="round"/>
+<text x="183.8" y="74.2" font-size="12" fill="#43a047" text-anchor="start" font-weight="bold">+5</text>
+<polygon points="59.8,59.0 81.8,59.0 81.8,37.0 59.8,37.0" fill="#1e88e5" stroke="#ffffff" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="81.8,59.0 103.8,59.0 103.8,37.0 81.8,37.0" fill="#1e88e5" stroke="#ffffff" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="103.8,59.0 125.8,59.0 125.8,37.0 103.8,37.0" fill="#1e88e5" stroke="#ffffff" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="125.8,59.0 147.8,59.0 147.8,37.0 125.8,37.0" fill="#1e88e5" stroke="#ffffff" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="125.8,125.0 147.8,125.0 147.8,103.0 125.8,103.0" fill="#1e88e5" stroke="#ffffff" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="125.8,103.0 147.8,103.0 147.8,81.0 125.8,81.0" fill="#1e88e5" stroke="#ffffff" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="125.8,81.0 147.8,81.0 147.8,59.0 125.8,59.0" fill="#1e88e5" stroke="#ffffff" stroke-width="2" stroke-linejoin="round"/>
+<text x="183.8" y="52.2" font-size="12" fill="#1e88e5" text-anchor="start" font-weight="bold">+7</text>
+<polygon points="59.8,37.0 81.8,37.0 81.8,15.0 59.8,15.0" fill="#8e24aa" stroke="#ffffff" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="81.8,37.0 103.8,37.0 103.8,15.0 81.8,15.0" fill="#8e24aa" stroke="#ffffff" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="103.8,37.0 125.8,37.0 125.8,15.0 103.8,15.0" fill="#8e24aa" stroke="#ffffff" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="125.8,37.0 147.8,37.0 147.8,15.0 125.8,15.0" fill="#8e24aa" stroke="#ffffff" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="147.8,37.0 169.8,37.0 169.8,15.0 147.8,15.0" fill="#8e24aa" stroke="#ffffff" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="147.8,125.0 169.8,125.0 169.8,103.0 147.8,103.0" fill="#8e24aa" stroke="#ffffff" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="147.8,103.0 169.8,103.0 169.8,81.0 147.8,81.0" fill="#8e24aa" stroke="#ffffff" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="147.8,81.0 169.8,81.0 169.8,59.0 147.8,59.0" fill="#8e24aa" stroke="#ffffff" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="147.8,59.0 169.8,59.0 169.8,37.0 147.8,37.0" fill="#8e24aa" stroke="#ffffff" stroke-width="2" stroke-linejoin="round"/>
+<text x="183.8" y="30.2" font-size="12" fill="#8e24aa" text-anchor="start" font-weight="bold">+9</text>
+<text x="114.8" y="145.2" font-size="12" fill="#263238" text-anchor="middle">1 + 3 + 5 + 7 + 9 = 25 = 5 × 5</text>
+</svg>
