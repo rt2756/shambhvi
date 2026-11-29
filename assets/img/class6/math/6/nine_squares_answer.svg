@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 401 214" width="401" height="214" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<polygon points="23.0,56.0 41.0,56.0 41.0,38.0 23.0,38.0" fill="#ce93d8" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="41.0,56.0 59.0,56.0 59.0,38.0 41.0,38.0" fill="#ce93d8" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="59.0,56.0 77.0,56.0 77.0,38.0 59.0,38.0" fill="#ce93d8" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="77.0,56.0 95.0,56.0 95.0,38.0 77.0,38.0" fill="#ce93d8" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="95.0,56.0 113.0,56.0 113.0,38.0 95.0,38.0" fill="#ce93d8" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="113.0,56.0 131.0,56.0 131.0,38.0 113.0,38.0" fill="#ce93d8" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="131.0,56.0 149.0,56.0 149.0,38.0 131.0,38.0" fill="#ce93d8" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="149.0,56.0 167.0,56.0 167.0,38.0 149.0,38.0" fill="#ce93d8" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="167.0,56.0 185.0,56.0 185.0,38.0 167.0,38.0" fill="#ce93d8" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="104.0" y="30.2" font-size="12" fill="#263238" text-anchor="middle" font-weight="bold">9 in a line: perimeter 20</text>
+<polygon points="23.0,128.0 41.0,128.0 41.0,110.0 23.0,110.0" fill="#a5d6a7" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="41.0,128.0 59.0,128.0 59.0,110.0 41.0,110.0" fill="#a5d6a7" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="23.0,110.0 41.0,110.0 41.0,92.0 23.0,92.0" fill="#a5d6a7" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="41.0,110.0 59.0,110.0 59.0,92.0 41.0,92.0" fill="#a5d6a7" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="59.0,128.0 77.0,128.0 77.0,110.0 59.0,110.0" fill="#a5d6a7" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="77.0,128.0 95.0,128.0 95.0,110.0 77.0,110.0" fill="#a5d6a7" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="95.0,128.0 113.0,128.0 113.0,110.0 95.0,110.0" fill="#a5d6a7" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="113.0,128.0 131.0,128.0 131.0,110.0 113.0,110.0" fill="#a5d6a7" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="131.0,128.0 149.0,128.0 149.0,110.0 131.0,110.0" fill="#a5d6a7" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="158.0" y="107.0" font-size="12" fill="#263238" text-anchor="start" font-weight="bold">perimeter 18</text>
+<polygon points="293.0,200.0 311.0,200.0 311.0,182.0 293.0,182.0" fill="#a5d6a7" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="311.0,200.0 329.0,200.0 329.0,182.0 311.0,182.0" fill="#a5d6a7" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="293.0,182.0 311.0,182.0 311.0,164.0 293.0,164.0" fill="#a5d6a7" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="311.0,182.0 329.0,182.0 329.0,164.0 311.0,164.0" fill="#a5d6a7" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="293.0,164.0 311.0,164.0 311.0,146.0 293.0,146.0" fill="#a5d6a7" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="293.0,146.0 311.0,146.0 311.0,128.0 293.0,128.0" fill="#a5d6a7" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="293.0,128.0 311.0,128.0 311.0,110.0 293.0,110.0" fill="#a5d6a7" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="293.0,110.0 311.0,110.0 311.0,92.0 293.0,92.0" fill="#a5d6a7" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="293.0,92.0 311.0,92.0 311.0,74.0 293.0,74.0" fill="#a5d6a7" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="336.2" y="150.2" font-size="12" fill="#263238" text-anchor="start" font-weight="bold">also 18</text>
+</svg>

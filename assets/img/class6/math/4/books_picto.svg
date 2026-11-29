@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 370 270" width="370" height="270" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="64.0" y="62.5" font-size="13" fill="#263238" text-anchor="middle" font-weight="bold">Day</text>
+<text x="130.0" y="62.5" font-size="13" fill="#263238" text-anchor="start" font-weight="bold">Books borrowed</text>
+<text x="130.0" y="30.6" font-size="13" fill="#263238" text-anchor="start" font-weight="bold">Key:</text>
+<polygon points="167.0,33.0 177.0,35.0 177.0,17.0 167.0,15.0" fill="#fff3e0" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="177.0,35.0 187.0,33.0 187.0,15.0 177.0,17.0" fill="#ffe0b2" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="194.0" y="30.6" font-size="13" fill="#263238" text-anchor="start">= 1 book</text>
+<line x1="14.0" y1="76.0" x2="356.0" y2="76.0" stroke="#263238" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="14.0" y1="256.0" x2="356.0" y2="256.0" stroke="#263238" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="114.0" y1="256.0" x2="114.0" y2="44.0" stroke="#cfd8dc" stroke-width="1" stroke-linecap="round"/>
+<text x="106.0" y="95.5" font-size="13" fill="#263238" text-anchor="end">Monday</text>
+<polygon points="127.0,99.0 137.0,101.0 137.0,83.0 127.0,81.0" fill="#fff3e0" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="137.0,101.0 147.0,99.0 147.0,81.0 137.0,83.0" fill="#ffe0b2" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="154.0,99.0 164.0,101.0 164.0,83.0 154.0,81.0" fill="#fff3e0" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="164.0,101.0 174.0,99.0 174.0,81.0 164.0,83.0" fill="#ffe0b2" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="181.0,99.0 191.0,101.0 191.0,83.0 181.0,81.0" fill="#fff3e0" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="191.0,101.0 201.0,99.0 201.0,81.0 191.0,83.0" fill="#ffe0b2" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="208.0,99.0 218.0,101.0 218.0,83.0 208.0,81.0" fill="#fff3e0" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="218.0,101.0 228.0,99.0 228.0,81.0 218.0,83.0" fill="#ffe0b2" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="235.0,99.0 245.0,101.0 245.0,83.0 235.0,81.0" fill="#fff3e0" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="245.0,101.0 255.0,99.0 255.0,81.0 245.0,83.0" fill="#ffe0b2" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<line x1="14.0" y1="106.0" x2="356.0" y2="106.0" stroke="#cfd8dc" stroke-width="1" stroke-linecap="round"/>
+<text x="106.0" y="125.5" font-size="13" fill="#263238" text-anchor="end">Tuesday</text>
+<polygon points="127.0,129.0 137.0,131.0 137.0,113.0 127.0,111.0" fill="#fff3e0" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="137.0,131.0 147.0,129.0 147.0,111.0 137.0,113.0" fill="#ffe0b2" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="154.0,129.0 164.0,131.0 164.0,113.0 154.0,111.0" fill="#fff3e0" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="164.0,131.0 174.0,129.0 174.0,111.0 164.0,113.0" fill="#ffe0b2" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="181.0,129.0 191.0,131.0 191.0,113.0 181.0,111.0" fill="#fff3e0" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="191.0,131.0 201.0,129.0 201.0,111.0 191.0,113.0" fill="#ffe0b2" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="208.0,129.0 218.0,131.0 218.0,113.0 208.0,111.0" fill="#fff3e0" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="218.0,131.0 228.0,129.0 228.0,111.0 218.0,113.0" fill="#ffe0b2" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<line x1="14.0" y1="136.0" x2="356.0" y2="136.0" stroke="#cfd8dc" stroke-width="1" stroke-linecap="round"/>
+<text x="106.0" y="155.6" font-size="13" fill="#263238" text-anchor="end">Wednesday</text>
+<polygon points="127.0,159.0 137.0,161.0 137.0,143.0 127.0,141.0" fill="#fff3e0" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="137.0,161.0 147.0,159.0 147.0,141.0 137.0,143.0" fill="#ffe0b2" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="154.0,159.0 164.0,161.0 164.0,143.0 154.0,141.0" fill="#fff3e0" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="164.0,161.0 174.0,159.0 174.0,141.0 164.0,143.0" fill="#ffe0b2" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<line x1="14.0" y1="166.0" x2="356.0" y2="166.0" stroke="#cfd8dc" stroke-width="1" stroke-linecap="round"/>
+<text x="106.0" y="185.6" font-size="13" fill="#263238" text-anchor="end">Thursday</text>
+<line x1="14.0" y1="196.0" x2="356.0" y2="196.0" stroke="#cfd8dc" stroke-width="1" stroke-linecap="round"/>
+<text x="106.0" y="215.6" font-size="13" fill="#263238" text-anchor="end">Friday</text>
+<polygon points="127.0,219.0 137.0,221.0 137.0,203.0 127.0,201.0" fill="#fff3e0" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="137.0,221.0 147.0,219.0 147.0,201.0 137.0,203.0" fill="#ffe0b2" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="154.0,219.0 164.0,221.0 164.0,203.0 154.0,201.0" fill="#fff3e0" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="164.0,221.0 174.0,219.0 174.0,201.0 164.0,203.0" fill="#ffe0b2" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="181.0,219.0 191.0,221.0 191.0,203.0 181.0,201.0" fill="#fff3e0" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="191.0,221.0 201.0,219.0 201.0,201.0 191.0,203.0" fill="#ffe0b2" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="208.0,219.0 218.0,221.0 218.0,203.0 208.0,201.0" fill="#fff3e0" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="218.0,221.0 228.0,219.0 228.0,201.0 218.0,203.0" fill="#ffe0b2" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="235.0,219.0 245.0,221.0 245.0,203.0 235.0,201.0" fill="#fff3e0" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="245.0,221.0 255.0,219.0 255.0,201.0 245.0,203.0" fill="#ffe0b2" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<line x1="14.0" y1="226.0" x2="356.0" y2="226.0" stroke="#cfd8dc" stroke-width="1" stroke-linecap="round"/>
+<text x="106.0" y="245.6" font-size="13" fill="#263238" text-anchor="end">Saturday</text>
+<polygon points="127.0,249.0 137.0,251.0 137.0,233.0 127.0,231.0" fill="#fff3e0" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="137.0,251.0 147.0,249.0 147.0,231.0 137.0,233.0" fill="#ffe0b2" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="154.0,249.0 164.0,251.0 164.0,233.0 154.0,231.0" fill="#fff3e0" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="164.0,251.0 174.0,249.0 174.0,231.0 164.0,233.0" fill="#ffe0b2" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="181.0,249.0 191.0,251.0 191.0,233.0 181.0,231.0" fill="#fff3e0" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="191.0,251.0 201.0,249.0 201.0,231.0 191.0,233.0" fill="#ffe0b2" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="208.0,249.0 218.0,251.0 218.0,233.0 208.0,231.0" fill="#fff3e0" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="218.0,251.0 228.0,249.0 228.0,231.0 218.0,233.0" fill="#ffe0b2" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="235.0,249.0 245.0,251.0 245.0,233.0 235.0,231.0" fill="#fff3e0" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="245.0,251.0 255.0,249.0 255.0,231.0 245.0,233.0" fill="#ffe0b2" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="262.0,249.0 272.0,251.0 272.0,233.0 262.0,231.0" fill="#fff3e0" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="272.0,251.0 282.0,249.0 282.0,231.0 272.0,233.0" fill="#ffe0b2" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="289.0,249.0 299.0,251.0 299.0,233.0 289.0,231.0" fill="#fff3e0" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="299.0,251.0 309.0,249.0 309.0,231.0 299.0,233.0" fill="#ffe0b2" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="316.0,249.0 326.0,251.0 326.0,233.0 316.0,231.0" fill="#fff3e0" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="326.0,251.0 336.0,249.0 336.0,231.0 326.0,233.0" fill="#ffe0b2" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+</svg>

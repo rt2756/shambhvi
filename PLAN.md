@@ -96,7 +96,7 @@ batch's *Done* entry saying why it is fine (e.g. "no figures: a chapter on numbe
 **Class 6 maths** (*Ganita Prakash*)
 - [x] Ch 1 Patterns in mathematics · Ch 3 Number play · Ch 5 Prime time (2026-11-28)
 - [x] Ch 2 Lines and angles · Ch 8 Playing with constructions (2026-11-28)
-- [ ] Ch 4 Data handling and presentation · Ch 6 Perimeter and area · Ch 7 Fractions
+- [x] Ch 4 Data handling and presentation · Ch 6 Perimeter and area · Ch 7 Fractions (2026-11-29)
 - [ ] Ch 9 Symmetry · Ch 10 The other side of zero
 
 **Class 9 maths** (new 8-chapter book; long chapters, two per session)
@@ -433,6 +433,27 @@ with nothing but the question in front of her:
   squares by the "swap the steps" test; the key's picture had only A); artwork, shadings and eyes are our own versions; the
   paper-craft activity (Ch 2 Q8, picture steps only) is described in words.
 
+- 2026-11-29 — Class 6 maths Ch 4, 6 and 7 rewritten to the notes standard (55 + 85 + 111 Check-yourself answers, 35 + 8 + 11
+  exercises; 31 + 39 + 31 figures from `tools/figures/class6_math_{4,6,7}.py`). Checker passes; **no soft warnings** for Ch 4
+  and Ch 6 (Ch 4 got more Try this, `##` sections, callouts and step lists in its pictograph/graph readings; Ch 6 numbered
+  examples). Ch 7 keeps one warning, "avg words per answer" (30): about 40 of its answers are one-line conversions
+  (9/2 = 4 1/2, 3 1/4 = 13/4, the a-h same-unit pairs); the additions, comparisons and subtractions were turned into
+  numbered steps. End sets: Ch 4 has none, so its long Figure it Out p93-100 (Q1-Q11, 35 parts) is the Exercises; Ch 6 uses
+  its p149 Figure it Out (Q1-Q8); Ch 7 has none, so its last subtraction Figure it Out (Q1-Q3, 9 parts) plus the two
+  unit-fraction puzzles are the Exercises. Every value was checked by script (tallies from the name list, transport 13/6/4/8/8/2/9,
+  wickets total 90, saplings 310, traffic 4450; track positions, deep-dive starts, grid areas 24/30/48/16/12, house plans fill
+  their plots, area mazes; all Ch 7 sums/comparisons with exact fractions, the six four-unit-fraction solutions). Answer-key
+  slips (trust these notes): Ch 6 Q1(c) breadth is 3 **m** (key "3 cm"); Ch 6 9-squares key gives perimeters in cm and "12 sq
+  units"; Ch 6 split-and-rejoin b-d and the 22 cm arrangement have no key answer (notes: 28, 28, 26; side by side shifted 1 cm),
+  nor do the tangram questions (A = B = 4C, D = F = G = 2C, square 16C, rectangle 2 x 4 has perimeter 12 vs square ≈ 11.3 in
+  small-triangle-leg units); Ch 7 key's 7/2 vs 3/5 etc. match; Ch 7 add (k) repeats (e) in the book (said so); Ch 7 group
+  comparison (a) 3/4 vs 7/10 has no key answer (Group 1, 15/20 > 14/20). Ch 4 tiger graph mistakes: 2006, 2010, 2014, 2018 bars
+  (2014/2018 look swapped). Our own: Ch 4 sample tree counts, die rolls, news item for letter counts (x 2, c 13, i 18, r 25,
+  e 47); Ch 6 dot-grid letters (6s+2d / 6s+4d / 8d / 8s+2d, areas 5/10/8/4 instead of the key's 8s+2d… and 4/9/10/11), the two
+  blobs (≈27 and ≈19 squares), the 11-square "tricky" figure (24 → 26/24/22), border on an A4 sheet (91.4 cm); Ch 7 chikki
+  pieces on a 6 × 4 grid (same fractions as the key: 1/12, 1/4, 1/8, 1/6, 1/8, 1/6, 1/24, 1/24), matching circles, eighths
+  number line (3/8, 5/8, 7/8).
+
 ## Learnings
 
 - Always check the chapter list against the PDF in `ncert_books/class_<N>/` — books changed a lot.
@@ -566,3 +587,12 @@ with nothing but the question in front of her:
   the long way round, drawing a near-full circle).
 - A question picture that gives away the answer (angle labels on "measure these") needs two figures: one without labels for
   the question and one with them inside the answer.
+- Class 6 PDF: Ch 4 text PDF 123–155 (book page = PDF − 49), solutions 156–166; Ch 6 text 200–221 (book page = PDF − 71),
+  solutions 222–228; Ch 7 text 229–264 (book page = PDF − 78), solutions 265–280. Ch 7's `pdftotext` scrambles every stacked
+  fraction: read the exact fractions from the solutions pages instead.
+- Reusable drawers: `class6_math_4.py` `pictograph()` (table-style rows of symbols with a key; half symbols by clipping; asserts
+  symbols × key = value), `bars()` (vertical or horizontal single-series bar graph), `tally_table()` (drawn tally bundles);
+  `class6_math_6.py` `grid_estimate`/`blob_estimate` (count squares by the more-than-half rule, works for any simple polygon via
+  signed fan triangles), `cells_perimeter()` (polyomino perimeter), `plan()` (house plans that must tile the plot), `track_point()`
+  (position after running d m), `dim()` now puts vertical labels clear of the line; `class6_math_7.py` `roti()` (n equal sectors),
+  `strip()`, `number_line()`/`bar()` with exact Fractions, `unit_circle()` (asserts the unit fractions add to 1).

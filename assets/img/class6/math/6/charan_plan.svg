@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 304 215" width="304" height="215" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<polygon points="14.0,107.0 107.0,107.0 107.0,14.0 14.0,14.0" fill="#fce4ec" stroke="#1565c0" stroke-width="2" stroke-linejoin="round"/>
+<text x="60.5" y="56.4" font-size="11" fill="#263238" text-anchor="middle" font-weight="bold">Master</text>
+<text x="60.5" y="72.3" font-size="11" fill="#263238" text-anchor="middle">15 × 15 = 225</text>
+<polygon points="107.0,76.0 138.0,76.0 138.0,14.0 107.0,14.0" fill="#fce4ec" stroke="#1565c0" stroke-width="2" stroke-linejoin="round"/>
+<text x="122.5" y="36.1" font-size="9" fill="#263238" text-anchor="middle" font-weight="bold">Toilet</text>
+<text x="122.5" y="50.1" font-size="9" fill="#263238" text-anchor="middle">5 × 10</text>
+<text x="122.5" y="63.1" font-size="9" fill="#263238" text-anchor="middle">= 50</text>
+<polygon points="107.0,107.0 138.0,107.0 138.0,76.0 107.0,76.0" fill="#f5f5f5" stroke="#1565c0" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="138.0,32.6 231.0,32.6 231.0,14.0 138.0,14.0" fill="#fce4ec" stroke="#1565c0" stroke-width="2" stroke-linejoin="round"/>
+<text x="184.5" y="30.8" font-size="10" fill="#263238" text-anchor="middle">Utility ? × ? </text>
+<polygon points="138.0,107.0 231.0,107.0 231.0,32.6 138.0,32.6" fill="#fce4ec" stroke="#1565c0" stroke-width="2" stroke-linejoin="round"/>
+<text x="184.5" y="65.6" font-size="11" fill="#263238" text-anchor="middle" font-weight="bold">Kitchen</text>
+<text x="184.5" y="81.6" font-size="11" fill="#263238" text-anchor="middle">15 × 12 = 180</text>
+<polygon points="14.0,181.4 107.0,181.4 107.0,107.0 14.0,107.0" fill="#fce4ec" stroke="#1565c0" stroke-width="2" stroke-linejoin="round"/>
+<text x="60.5" y="140.0" font-size="11" fill="#263238" text-anchor="middle" font-weight="bold">Small bedroom</text>
+<text x="60.5" y="156.0" font-size="11" fill="#263238" text-anchor="middle">? × ? </text>
+<polygon points="107.0,181.4 231.0,181.4 231.0,107.0 107.0,107.0" fill="#fce4ec" stroke="#1565c0" stroke-width="2" stroke-linejoin="round"/>
+<text x="169.0" y="140.0" font-size="11" fill="#263238" text-anchor="middle" font-weight="bold">Hall</text>
+<text x="169.0" y="156.0" font-size="11" fill="#263238" text-anchor="middle">? × ? </text>
+<polygon points="14.0,200.0 138.0,200.0 138.0,181.4 14.0,181.4" fill="#fce4ec" stroke="#1565c0" stroke-width="2" stroke-linejoin="round"/>
+<text x="76.0" y="198.2" font-size="10" fill="#263238" text-anchor="middle">Garden ? × ? </text>
+<polygon points="138.0,200.0 231.0,200.0 231.0,181.4 138.0,181.4" fill="#fce4ec" stroke="#1565c0" stroke-width="2" stroke-linejoin="round"/>
+<text x="184.5" y="198.2" font-size="10" fill="#263238" text-anchor="middle">Parking ? × ? </text>
+<line x1="247.0" y1="200.0" x2="247.0" y2="14.0" stroke="#1565c0" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="247.0" y1="200.0" x2="250.0" y2="193.7" stroke="#1565c0" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="247.0" y1="200.0" x2="244.0" y2="193.7" stroke="#1565c0" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="247.0" y1="14.0" x2="244.0" y2="20.3" stroke="#1565c0" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="247.0" y1="14.0" x2="250.0" y2="20.3" stroke="#1565c0" stroke-width="1.2" stroke-linecap="round"/>
+<text x="273.0" y="116.2" font-size="12" fill="#1565c0" text-anchor="middle">30 ft</text>
+</svg>

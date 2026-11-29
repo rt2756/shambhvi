@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 635 89" width="635" height="89" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<line x1="17.4" y1="49.0" x2="617.4" y2="49.0" stroke="#263238" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="17.4" y1="56.0" x2="17.4" y2="42.0" stroke="#263238" stroke-width="1.6" stroke-linecap="round"/>
+<text x="17.4" y="73.2" font-size="12" fill="#263238" text-anchor="middle">0</text>
+<line x1="77.4" y1="53.0" x2="77.4" y2="45.0" stroke="#263238" stroke-width="1" stroke-linecap="round"/>
+<line x1="137.4" y1="53.0" x2="137.4" y2="45.0" stroke="#263238" stroke-width="1" stroke-linecap="round"/>
+<line x1="197.4" y1="53.0" x2="197.4" y2="45.0" stroke="#263238" stroke-width="1" stroke-linecap="round"/>
+<line x1="257.4" y1="53.0" x2="257.4" y2="45.0" stroke="#263238" stroke-width="1" stroke-linecap="round"/>
+<line x1="317.4" y1="56.0" x2="317.4" y2="42.0" stroke="#263238" stroke-width="1.6" stroke-linecap="round"/>
+<text x="317.4" y="73.2" font-size="12" fill="#263238" text-anchor="middle">1</text>
+<line x1="377.4" y1="53.0" x2="377.4" y2="45.0" stroke="#263238" stroke-width="1" stroke-linecap="round"/>
+<line x1="437.4" y1="53.0" x2="437.4" y2="45.0" stroke="#263238" stroke-width="1" stroke-linecap="round"/>
+<line x1="497.4" y1="53.0" x2="497.4" y2="45.0" stroke="#263238" stroke-width="1" stroke-linecap="round"/>
+<line x1="557.4" y1="53.0" x2="557.4" y2="45.0" stroke="#263238" stroke-width="1" stroke-linecap="round"/>
+<line x1="617.4" y1="56.0" x2="617.4" y2="42.0" stroke="#263238" stroke-width="1.6" stroke-linecap="round"/>
+<text x="617.4" y="73.2" font-size="12" fill="#263238" text-anchor="middle">2</text>
+<text x="77.4" y="72.8" font-size="11" fill="#263238" text-anchor="middle">1/5</text>
+<text x="197.4" y="72.8" font-size="11" fill="#263238" text-anchor="middle">3/5</text>
+<polygon points="17.4,37.0 137.4,37.0 137.4,31.0 17.4,31.0" fill="#29b6f6" stroke="#29b6f6" stroke-width="2" stroke-linejoin="round"/>
+<text x="145.4" y="42.2" font-size="12" fill="#01579b" text-anchor="start" font-weight="bold">?</text>
+<polygon points="17.4,25.0 257.4,25.0 257.4,19.0 17.4,19.0" fill="#29b6f6" stroke="#29b6f6" stroke-width="2" stroke-linejoin="round"/>
+<text x="265.4" y="30.2" font-size="12" fill="#01579b" text-anchor="start" font-weight="bold">?</text>
+</svg>

@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 425 264" width="425" height="264" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<line x1="62.3" y1="210.0" x2="62.3" y2="42.0" stroke="#cfd8dc" stroke-width="1" stroke-linecap="round"/>
+<text x="62.3" y="227.8" font-size="11" fill="#263238" text-anchor="middle">0</text>
+<line x1="90.3" y1="210.0" x2="90.3" y2="42.0" stroke="#cfd8dc" stroke-width="1" stroke-linecap="round"/>
+<text x="90.3" y="227.8" font-size="11" fill="#263238" text-anchor="middle"></text>
+<line x1="118.3" y1="210.0" x2="118.3" y2="42.0" stroke="#cfd8dc" stroke-width="1" stroke-linecap="round"/>
+<text x="118.3" y="227.8" font-size="11" fill="#263238" text-anchor="middle">200</text>
+<line x1="146.3" y1="210.0" x2="146.3" y2="42.0" stroke="#cfd8dc" stroke-width="1" stroke-linecap="round"/>
+<text x="146.3" y="227.8" font-size="11" fill="#263238" text-anchor="middle"></text>
+<line x1="174.3" y1="210.0" x2="174.3" y2="42.0" stroke="#cfd8dc" stroke-width="1" stroke-linecap="round"/>
+<text x="174.3" y="227.8" font-size="11" fill="#263238" text-anchor="middle">400</text>
+<line x1="202.3" y1="210.0" x2="202.3" y2="42.0" stroke="#cfd8dc" stroke-width="1" stroke-linecap="round"/>
+<text x="202.3" y="227.8" font-size="11" fill="#263238" text-anchor="middle"></text>
+<line x1="230.3" y1="210.0" x2="230.3" y2="42.0" stroke="#cfd8dc" stroke-width="1" stroke-linecap="round"/>
+<text x="230.3" y="227.8" font-size="11" fill="#263238" text-anchor="middle">600</text>
+<line x1="258.3" y1="210.0" x2="258.3" y2="42.0" stroke="#cfd8dc" stroke-width="1" stroke-linecap="round"/>
+<text x="258.3" y="227.8" font-size="11" fill="#263238" text-anchor="middle"></text>
+<line x1="286.3" y1="210.0" x2="286.3" y2="42.0" stroke="#cfd8dc" stroke-width="1" stroke-linecap="round"/>
+<text x="286.3" y="227.8" font-size="11" fill="#263238" text-anchor="middle">800</text>
+<line x1="314.3" y1="210.0" x2="314.3" y2="42.0" stroke="#cfd8dc" stroke-width="1" stroke-linecap="round"/>
+<text x="314.3" y="227.8" font-size="11" fill="#263238" text-anchor="middle"></text>
+<line x1="342.3" y1="210.0" x2="342.3" y2="42.0" stroke="#cfd8dc" stroke-width="1" stroke-linecap="round"/>
+<text x="342.3" y="227.8" font-size="11" fill="#263238" text-anchor="middle">1000</text>
+<line x1="370.3" y1="210.0" x2="370.3" y2="42.0" stroke="#cfd8dc" stroke-width="1" stroke-linecap="round"/>
+<text x="370.3" y="227.8" font-size="11" fill="#263238" text-anchor="middle"></text>
+<line x1="398.3" y1="210.0" x2="398.3" y2="42.0" stroke="#cfd8dc" stroke-width="1" stroke-linecap="round"/>
+<text x="398.3" y="227.8" font-size="11" fill="#263238" text-anchor="middle">1200</text>
+<line x1="62.3" y1="210.0" x2="62.3" y2="42.0" stroke="#263238" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="62.3" y1="210.0" x2="398.3" y2="210.0" stroke="#263238" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="62.3,65.0 104.3,65.0 104.3,47.0 62.3,47.0" fill="#00897b" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="54.3" y="60.2" font-size="12" fill="#263238" text-anchor="end">6–7 </text>
+<polygon points="62.3,93.0 398.3,93.0 398.3,75.0 62.3,75.0" fill="#00897b" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="54.3" y="88.2" font-size="12" fill="#263238" text-anchor="end">7–8 </text>
+<polygon points="62.3,121.0 342.3,121.0 342.3,103.0 62.3,103.0" fill="#00897b" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="54.3" y="116.2" font-size="12" fill="#263238" text-anchor="end">8–9 </text>
+<polygon points="62.3,149.0 286.3,149.0 286.3,131.0 62.3,131.0" fill="#00897b" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="54.3" y="144.2" font-size="12" fill="#263238" text-anchor="end">9–10 </text>
+<polygon points="62.3,177.0 258.3,177.0 258.3,159.0 62.3,159.0" fill="#00897b" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="54.3" y="172.2" font-size="12" fill="#263238" text-anchor="end">10–11 </text>
+<polygon points="62.3,205.0 230.3,205.0 230.3,187.0 62.3,187.0" fill="#00897b" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="54.3" y="200.2" font-size="12" fill="#263238" text-anchor="end">11–12 </text>
+<text x="230.3" y="248.2" font-size="12" fill="#263238" text-anchor="middle" font-weight="bold">Number of vehicles (1 unit = 100 vehicles)</text>
+<text x="62.3" y="30.2" font-size="12" fill="#263238" text-anchor="start" font-weight="bold">Time interval (a.m.; 11–12 ends at noon)</text>
+</svg>

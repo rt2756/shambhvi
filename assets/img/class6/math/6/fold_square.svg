@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 304 164" width="304" height="164" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<polygon points="14.0,124.0 118.0,124.0 118.0,20.0 14.0,20.0" fill="#90caf9" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<line x1="66.0" y1="130.0" x2="66.0" y2="14.0" stroke="#e53935" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="66.0" y="148.2" font-size="12" fill="#263238" text-anchor="middle">side s</text>
+<polygon points="170.0,124.0 222.0,124.0 222.0,20.0 170.0,20.0" fill="#90caf9" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="237.6,124.0 289.6,124.0 289.6,20.0 237.6,20.0" fill="#90caf9" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="196.0" y="148.2" font-size="12" fill="#263238" text-anchor="middle">s/2 × s</text>
+<text x="263.6" y="148.2" font-size="12" fill="#263238" text-anchor="middle">s/2 × s</text>
+</svg>

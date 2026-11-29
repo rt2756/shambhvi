@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 265 120" width="265" height="120" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<polygon points="27.2,84.0 123.2,84.0 123.2,20.0 27.2,20.0" fill="#d7a35b" stroke="#8d5a2b" stroke-width="2" stroke-linejoin="round"/>
+<line x1="43.2" y1="84.0" x2="43.2" y2="20.0" stroke="#8d5a2b" stroke-width="0.7" stroke-linecap="round"/>
+<line x1="59.2" y1="84.0" x2="59.2" y2="20.0" stroke="#8d5a2b" stroke-width="0.7" stroke-linecap="round"/>
+<line x1="75.2" y1="84.0" x2="75.2" y2="20.0" stroke="#8d5a2b" stroke-width="0.7" stroke-linecap="round"/>
+<line x1="91.2" y1="84.0" x2="91.2" y2="20.0" stroke="#8d5a2b" stroke-width="0.7" stroke-linecap="round"/>
+<line x1="107.2" y1="84.0" x2="107.2" y2="20.0" stroke="#8d5a2b" stroke-width="0.7" stroke-linecap="round"/>
+<line x1="27.2" y1="68.0" x2="123.2" y2="68.0" stroke="#8d5a2b" stroke-width="0.7" stroke-linecap="round"/>
+<line x1="27.2" y1="52.0" x2="123.2" y2="52.0" stroke="#8d5a2b" stroke-width="0.7" stroke-linecap="round"/>
+<line x1="27.2" y1="36.0" x2="123.2" y2="36.0" stroke="#8d5a2b" stroke-width="0.7" stroke-linecap="round"/>
+<line x1="59.2" y1="90.0" x2="59.2" y2="14.0" stroke="#263238" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="5 3"/>
+<line x1="91.2" y1="90.0" x2="91.2" y2="14.0" stroke="#263238" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="5 3"/>
+<line x1="21.2" y1="52.0" x2="129.2" y2="52.0" stroke="#263238" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="5 3"/>
+<polygon points="155.2,84.0 251.2,84.0 251.2,20.0 155.2,20.0" fill="#d7a35b" stroke="#8d5a2b" stroke-width="2" stroke-linejoin="round"/>
+<line x1="171.2" y1="84.0" x2="171.2" y2="20.0" stroke="#8d5a2b" stroke-width="0.7" stroke-linecap="round"/>
+<line x1="187.2" y1="84.0" x2="187.2" y2="20.0" stroke="#8d5a2b" stroke-width="0.7" stroke-linecap="round"/>
+<line x1="203.2" y1="84.0" x2="203.2" y2="20.0" stroke="#8d5a2b" stroke-width="0.7" stroke-linecap="round"/>
+<line x1="219.2" y1="84.0" x2="219.2" y2="20.0" stroke="#8d5a2b" stroke-width="0.7" stroke-linecap="round"/>
+<line x1="235.2" y1="84.0" x2="235.2" y2="20.0" stroke="#8d5a2b" stroke-width="0.7" stroke-linecap="round"/>
+<line x1="155.2" y1="68.0" x2="251.2" y2="68.0" stroke="#8d5a2b" stroke-width="0.7" stroke-linecap="round"/>
+<line x1="155.2" y1="52.0" x2="251.2" y2="52.0" stroke="#8d5a2b" stroke-width="0.7" stroke-linecap="round"/>
+<line x1="155.2" y1="36.0" x2="251.2" y2="36.0" stroke="#8d5a2b" stroke-width="0.7" stroke-linecap="round"/>
+<line x1="187.2" y1="90.0" x2="187.2" y2="14.0" stroke="#263238" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="5 3"/>
+<line x1="219.2" y1="90.0" x2="219.2" y2="14.0" stroke="#263238" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="5 3"/>
+<line x1="155.2" y1="20.0" x2="187.2" y2="84.0" stroke="#263238" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="5 3"/>
+<line x1="187.2" y1="20.0" x2="219.2" y2="84.0" stroke="#263238" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="5 3"/>
+<line x1="219.2" y1="20.0" x2="251.2" y2="84.0" stroke="#263238" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="5 3"/>
+<text x="75.2" y="104.2" font-size="12" fill="#263238" text-anchor="middle" font-weight="bold">six 2 × 2 squares</text>
+<text x="203.2" y="104.2" font-size="12" fill="#263238" text-anchor="middle" font-weight="bold">six triangles</text>
+</svg>
