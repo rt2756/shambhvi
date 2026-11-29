@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 202 202" width="202" height="202" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<polygon points="101.2,41.0 31.2,162.2 171.2,162.2" fill="#e3f2fd" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="101.2" cy="41.0" r="3.6" fill="#263238"/>
+<text x="101.2" y="31.2" font-size="15" fill="#263238" text-anchor="middle">A</text>
+<circle cx="31.2" cy="162.2" r="3.6" fill="#263238"/>
+<text x="18.2" y="174.9" font-size="15" fill="#263238" text-anchor="middle">B</text>
+<circle cx="171.2" cy="162.2" r="3.6" fill="#263238"/>
+<text x="184.2" y="174.9" font-size="15" fill="#263238" text-anchor="middle">C</text>
+<line x1="101.2" y1="41.0" x2="101.2" y2="162.2" stroke="#c62828" stroke-width="2.2" stroke-linecap="round"/>
+<polyline points="111.2,162.2 111.2,152.2 101.2,152.2" fill="none" stroke="#263238" stroke-width="1.6"/>
+<circle cx="101.2" cy="162.2" r="3.6" fill="#263238"/>
+<text x="101.2" y="187.1" font-size="14" fill="#263238" text-anchor="middle" font-weight="bold">D</text>
+<text x="51.2" y="97.5" font-size="13" fill="#1565c0" text-anchor="middle">2a</text>
+<text x="66.2" y="177.8" font-size="13" fill="#1565c0" text-anchor="middle">a</text>
+<text x="136.2" y="177.8" font-size="13" fill="#1565c0" text-anchor="middle">a</text>
+<text x="123.1" y="106.1" font-size="13" fill="#c62828" text-anchor="middle">a√3</text>
+<path d="M57.2,162.2 A26,26 0 0 0 44.2,139.7" fill="none" stroke="#c62828" stroke-width="1.8"/>
+<text x="66.7" y="146.9" font-size="15" fill="#c62828" text-anchor="middle" font-weight="bold">60°</text>
+<path d="M84.2,70.4 A34,34 0 0 0 101.2,75.0" fill="none" stroke="#c62828" stroke-width="1.8"/>
+<text x="88.5" y="93.5" font-size="15" fill="#c62828" text-anchor="middle" font-weight="bold">30°</text>
+</svg>

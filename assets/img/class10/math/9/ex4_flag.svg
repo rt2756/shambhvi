@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 226 195" width="226" height="195" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<line x1="14.0" y1="155.2" x2="182.0" y2="155.2" stroke="#8a969c" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="149.2,155.2 170.2,155.2 170.2,85.2 149.2,85.2" fill="#b0bec5" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<line x1="149.2" y1="85.2" x2="149.2" y2="34.0" stroke="#8d6e63" stroke-width="3" stroke-linecap="round"/>
+<polygon points="149.2,34.0 170.2,39.6 149.2,45.2" fill="#ff9800" stroke="#ff9800" stroke-width="2" stroke-linejoin="round"/>
+<line x1="28.0" y1="155.2" x2="149.2" y2="85.2" stroke="#1565c0" stroke-width="1.8" stroke-linecap="round" stroke-dasharray="6 4"/>
+<line x1="28.0" y1="155.2" x2="149.2" y2="34.0" stroke="#c62828" stroke-width="1.8" stroke-linecap="round" stroke-dasharray="6 4"/>
+<path d="M74.0,155.2 A46,46 0 0 0 67.8,132.2" fill="none" stroke="#1565c0" stroke-width="1.8"/>
+<text x="86.9" y="144.8" font-size="15" fill="#1565c0" text-anchor="middle">30°</text>
+<path d="M58.0,155.2 A30,30 0 0 0 49.2,134.0" fill="none" stroke="#c62828" stroke-width="1.8"/>
+<text x="69.6" y="143.2" font-size="15" fill="#c62828" text-anchor="middle" font-weight="bold">45°</text>
+<circle cx="28.0" cy="155.2" r="3.6" fill="#263238"/>
+<text x="28.0" y="179.8" font-size="13" fill="#263238" text-anchor="middle" font-weight="bold">P</text>
+<circle cx="149.2" cy="155.2" r="3.6" fill="#263238"/>
+<text x="149.2" y="179.8" font-size="13" fill="#263238" text-anchor="middle" font-weight="bold">A</text>
+<circle cx="149.2" cy="85.2" r="3.6" fill="#263238"/>
+<text x="141.2" y="81.8" font-size="13" fill="#263238" text-anchor="end" font-weight="bold">B</text>
+<circle cx="149.2" cy="34.0" r="3.6" fill="#263238"/>
+<text x="141.2" y="30.6" font-size="13" fill="#263238" text-anchor="end" font-weight="bold">D</text>
+<text x="183.2" y="124.4" font-size="12" fill="#1565c0" text-anchor="start" font-weight="bold">10 m</text>
+</svg>

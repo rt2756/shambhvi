@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 239 206" width="239" height="206" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<line x1="14.0" y1="166.5" x2="209.5" y2="166.5" stroke="#8a969c" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="21.0,166.5 35.0,166.5 35.0,34.0 21.0,34.0" fill="#b0bec5" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="167.5,166.5 188.5,166.5 188.5,110.5 167.5,110.5" fill="#d7ccc8" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<line x1="35.0" y1="34.0" x2="195.5" y2="34.0" stroke="#8a969c" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="3 3"/>
+<line x1="167.5" y1="110.5" x2="35.0" y2="110.5" stroke="#8a969c" stroke-width="2" stroke-linecap="round" stroke-dasharray="3 3"/>
+<line x1="35.0" y1="34.0" x2="167.5" y2="110.5" stroke="#1565c0" stroke-width="1.8" stroke-linecap="round" stroke-dasharray="6 4"/>
+<line x1="35.0" y1="34.0" x2="167.5" y2="166.5" stroke="#c62828" stroke-width="1.8" stroke-linecap="round" stroke-dasharray="6 4"/>
+<path d="M87.0,64.0 A60,60 0 0 0 95.0,34.0" fill="none" stroke="#1565c0" stroke-width="1.8"/>
+<text x="107.4" y="58.6" font-size="15" fill="#1565c0" text-anchor="middle">30°</text>
+<path d="M57.6,56.6 A32,32 0 0 0 67.0,34.0" fill="none" stroke="#c62828" stroke-width="1.8"/>
+<text x="78.4" y="57.2" font-size="15" fill="#c62828" text-anchor="middle" font-weight="bold">45°</text>
+<polyline points="43.0,110.5 43.0,102.5 35.0,102.5" fill="none" stroke="#263238" stroke-width="1.6"/>
+<circle cx="35.0" cy="34.0" r="3.6" fill="#263238"/>
+<text x="27.0" y="30.6" font-size="13" fill="#263238" text-anchor="end" font-weight="bold">P</text>
+<circle cx="35.0" cy="166.5" r="3.6" fill="#263238"/>
+<text x="35.0" y="191.1" font-size="13" fill="#263238" text-anchor="middle" font-weight="bold">C</text>
+<circle cx="167.5" cy="166.5" r="3.6" fill="#263238"/>
+<text x="167.5" y="191.1" font-size="13" fill="#263238" text-anchor="middle" font-weight="bold">A</text>
+<circle cx="167.5" cy="110.5" r="3.6" fill="#263238"/>
+<text x="177.5" y="107.0" font-size="13" fill="#263238" text-anchor="start" font-weight="bold">B</text>
+<circle cx="35.0" cy="110.5" r="3.6" fill="#263238"/>
+<text x="27.0" y="107.0" font-size="13" fill="#263238" text-anchor="end" font-weight="bold">D</text>
+<circle cx="195.5" cy="34.0" r="3.6" fill="#263238"/>
+<text x="203.5" y="30.6" font-size="13" fill="#263238" text-anchor="start" font-weight="bold">Q</text>
+<text x="203.5" y="142.7" font-size="12" fill="#1565c0" text-anchor="start" font-weight="bold">8 m</text>
+</svg>

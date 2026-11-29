@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 414 176" width="414" height="176" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<polygon points="14.0,136.0 134.0,136.0 134.0,16.0 14.0,16.0" fill="#e3f2fd" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<line x1="14.0" y1="136.0" x2="134.0" y2="16.0" stroke="#c62828" stroke-width="2.6" stroke-linecap="round"/>
+<polyline points="25.0,136.0 25.0,125.0 14.0,125.0" fill="none" stroke="#263238" stroke-width="1.6"/>
+<polyline points="134.0,125.0 123.0,125.0 123.0,136.0" fill="none" stroke="#263238" stroke-width="1.6"/>
+<polyline points="123.0,16.0 123.0,27.0 134.0,27.0" fill="none" stroke="#263238" stroke-width="1.6"/>
+<polyline points="14.0,27.0 25.0,27.0 25.0,16.0" fill="none" stroke="#263238" stroke-width="1.6"/>
+<text x="74.0" y="161.2" font-size="15" fill="#263238" text-anchor="middle" font-weight="bold">1</text>
+<text x="150.0" y="86.2" font-size="15" fill="#263238" text-anchor="middle" font-weight="bold">1</text>
+<text x="52.0" y="73.6" font-size="16" fill="#c62828" text-anchor="middle" font-weight="bold">√2</text>
+<text x="174.0" y="30.6" font-size="13" fill="#263238" text-anchor="start">diagonal² = 1² + 1² = 2</text>
+<text x="174.0" y="54.5" font-size="13" fill="#263238" text-anchor="start">so the diagonal is √2</text>
+<text x="174.0" y="78.5" font-size="13" fill="#c62828" text-anchor="start" font-weight="bold">No fraction p/q squares to 2.</text>
+</svg>

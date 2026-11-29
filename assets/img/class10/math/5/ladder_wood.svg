@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 374 256" width="374" height="256" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<line x1="101.3" y1="214.0" x2="131.3" y2="14.0" stroke="#bcaaa4" stroke-width="4" stroke-linecap="round"/>
+<line x1="272.3" y1="214.0" x2="242.3" y2="14.0" stroke="#bcaaa4" stroke-width="4" stroke-linecap="round"/>
+<line x1="119.3" y1="204.0" x2="254.3" y2="204.0" stroke="#6d4c41" stroke-width="4" stroke-linecap="round"/>
+<text x="284.3" y="213.2" font-size="12" fill="#1565c0" text-anchor="start" font-weight="bold">45 cm</text>
+<line x1="122.3" y1="186.0" x2="251.3" y2="186.0" stroke="#6d4c41" stroke-width="4" stroke-linecap="round"/>
+<text x="284.3" y="195.2" font-size="12" fill="#1565c0" text-anchor="start" font-weight="bold">43 cm</text>
+<line x1="125.3" y1="168.0" x2="248.3" y2="168.0" stroke="#6d4c41" stroke-width="4" stroke-linecap="round"/>
+<text x="284.3" y="177.2" font-size="12" fill="#1565c0" text-anchor="start" font-weight="bold">41 cm</text>
+<line x1="128.3" y1="150.0" x2="245.3" y2="150.0" stroke="#6d4c41" stroke-width="4" stroke-linecap="round"/>
+<text x="284.3" y="159.2" font-size="12" fill="#1565c0" text-anchor="start" font-weight="bold">39 cm</text>
+<line x1="131.3" y1="132.0" x2="242.3" y2="132.0" stroke="#6d4c41" stroke-width="4" stroke-linecap="round"/>
+<text x="284.3" y="141.2" font-size="12" fill="#1565c0" text-anchor="start" font-weight="bold">37 cm</text>
+<line x1="134.3" y1="114.0" x2="239.3" y2="114.0" stroke="#6d4c41" stroke-width="4" stroke-linecap="round"/>
+<text x="284.3" y="123.2" font-size="12" fill="#1565c0" text-anchor="start" font-weight="bold">35 cm</text>
+<line x1="137.3" y1="96.0" x2="236.3" y2="96.0" stroke="#6d4c41" stroke-width="4" stroke-linecap="round"/>
+<text x="284.3" y="105.2" font-size="12" fill="#1565c0" text-anchor="start" font-weight="bold">33 cm</text>
+<line x1="140.3" y1="78.0" x2="233.3" y2="78.0" stroke="#6d4c41" stroke-width="4" stroke-linecap="round"/>
+<text x="284.3" y="87.2" font-size="12" fill="#1565c0" text-anchor="start" font-weight="bold">31 cm</text>
+<line x1="143.3" y1="60.0" x2="230.3" y2="60.0" stroke="#6d4c41" stroke-width="4" stroke-linecap="round"/>
+<text x="284.3" y="69.2" font-size="12" fill="#1565c0" text-anchor="start" font-weight="bold">29 cm</text>
+<line x1="146.3" y1="42.0" x2="227.3" y2="42.0" stroke="#6d4c41" stroke-width="4" stroke-linecap="round"/>
+<text x="284.3" y="51.2" font-size="12" fill="#1565c0" text-anchor="start" font-weight="bold">27 cm</text>
+<line x1="149.3" y1="24.0" x2="224.3" y2="24.0" stroke="#6d4c41" stroke-width="4" stroke-linecap="round"/>
+<text x="284.3" y="33.2" font-size="12" fill="#1565c0" text-anchor="start" font-weight="bold">25 cm</text>
+<text x="186.8" y="240.2" font-size="12" fill="#2e7d32" text-anchor="middle" font-weight="bold">11 rungs, 25 cm apart: 45 + 43 + … + 25 = 385 cm</text>
+</svg>

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 331 316" width="331" height="316" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<line x1="19.0" y1="274.0" x2="19.0" y2="34.0" stroke="#eceff1" stroke-width="1" stroke-linecap="round"/>
+<line x1="55.0" y1="274.0" x2="55.0" y2="34.0" stroke="#eceff1" stroke-width="1" stroke-linecap="round"/>
+<line x1="91.0" y1="274.0" x2="91.0" y2="34.0" stroke="#eceff1" stroke-width="1" stroke-linecap="round"/>
+<line x1="127.0" y1="274.0" x2="127.0" y2="34.0" stroke="#eceff1" stroke-width="1" stroke-linecap="round"/>
+<line x1="163.0" y1="274.0" x2="163.0" y2="34.0" stroke="#eceff1" stroke-width="1" stroke-linecap="round"/>
+<line x1="199.0" y1="274.0" x2="199.0" y2="34.0" stroke="#eceff1" stroke-width="1" stroke-linecap="round"/>
+<line x1="235.0" y1="274.0" x2="235.0" y2="34.0" stroke="#eceff1" stroke-width="1" stroke-linecap="round"/>
+<line x1="271.0" y1="274.0" x2="271.0" y2="34.0" stroke="#eceff1" stroke-width="1" stroke-linecap="round"/>
+<line x1="307.0" y1="274.0" x2="307.0" y2="34.0" stroke="#eceff1" stroke-width="1" stroke-linecap="round"/>
+<line x1="19.0" y1="274.0" x2="307.0" y2="274.0" stroke="#eceff1" stroke-width="1" stroke-linecap="round"/>
+<line x1="19.0" y1="234.0" x2="307.0" y2="234.0" stroke="#eceff1" stroke-width="1" stroke-linecap="round"/>
+<line x1="19.0" y1="194.0" x2="307.0" y2="194.0" stroke="#eceff1" stroke-width="1" stroke-linecap="round"/>
+<line x1="19.0" y1="154.0" x2="307.0" y2="154.0" stroke="#eceff1" stroke-width="1" stroke-linecap="round"/>
+<line x1="19.0" y1="114.0" x2="307.0" y2="114.0" stroke="#eceff1" stroke-width="1" stroke-linecap="round"/>
+<line x1="19.0" y1="74.0" x2="307.0" y2="74.0" stroke="#eceff1" stroke-width="1" stroke-linecap="round"/>
+<line x1="19.0" y1="34.0" x2="307.0" y2="34.0" stroke="#eceff1" stroke-width="1" stroke-linecap="round"/>
+<line x1="19.0" y1="274.0" x2="307.0" y2="274.0" stroke="#263238" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="19.0" y1="274.0" x2="19.0" y2="34.0" stroke="#263238" stroke-width="1.6" stroke-linecap="round"/>
+<text x="55.0" y="291.5" font-size="10" fill="#8a969c" text-anchor="middle">2</text>
+<text x="91.0" y="291.5" font-size="10" fill="#8a969c" text-anchor="middle">4</text>
+<text x="127.0" y="291.5" font-size="10" fill="#8a969c" text-anchor="middle">6</text>
+<text x="163.0" y="291.5" font-size="10" fill="#8a969c" text-anchor="middle">8</text>
+<text x="199.0" y="291.5" font-size="10" fill="#8a969c" text-anchor="middle">10</text>
+<text x="235.0" y="291.5" font-size="10" fill="#8a969c" text-anchor="middle">12</text>
+<text x="271.0" y="291.5" font-size="10" fill="#8a969c" text-anchor="middle">14</text>
+<text x="307.0" y="291.5" font-size="10" fill="#8a969c" text-anchor="middle">16</text>
+<text x="14.0" y="241.5" font-size="10" fill="#8a969c" text-anchor="end">10</text>
+<text x="14.0" y="201.5" font-size="10" fill="#8a969c" text-anchor="end">20</text>
+<text x="14.0" y="161.5" font-size="10" fill="#8a969c" text-anchor="end">30</text>
+<text x="14.0" y="121.5" font-size="10" fill="#8a969c" text-anchor="end">40</text>
+<text x="14.0" y="81.5" font-size="10" fill="#8a969c" text-anchor="end">50</text>
+<text x="14.0" y="41.5" font-size="10" fill="#8a969c" text-anchor="end">60</text>
+<text x="317.0" y="282.2" font-size="12" fill="#263238" text-anchor="middle" font-weight="bold">x</text>
+<text x="19.0" y="30.2" font-size="12" fill="#263238" text-anchor="middle" font-weight="bold">y</text>
+<text x="163.0" y="300.6" font-size="13" fill="#263238" text-anchor="middle" font-weight="bold">t = daughter's age, s = Aftab's age</text>
+<line x1="127.0" y1="274.0" x2="281.3" y2="34.0" stroke="#1e88e5" stroke-width="2.4" stroke-linecap="round"/>
+<text x="280.0" y="56.2" font-size="12" fill="#1e88e5" text-anchor="end" font-weight="bold">s − 7t + 42 = 0</text>
+<line x1="19.0" y1="250.0" x2="307.0" y2="58.0" stroke="#e53935" stroke-width="2.4" stroke-linecap="round"/>
+<text x="37.0" y="218.2" font-size="12" fill="#e53935" text-anchor="start" font-weight="bold">s − 3t = 6</text>
+<circle cx="235.0" cy="106.0" r="3.6" fill="#2e7d32"/>
+<text x="225.0" y="102.2" font-size="12" fill="#2e7d32" text-anchor="end" font-weight="bold">(12, 42)</text>
+</svg>

@@ -106,12 +106,12 @@ batch's *Done* entry saying why it is fine (e.g. "no figures: a chapter on numbe
 - [x] Ch 7 Probability · Ch 8 Sequences and progressions (2026-11-29) — **class 9 maths done**
 
 **Class 10 maths** (rationalised book — see *Learnings* for dropped topics)
-- [ ] Ch 1 Real numbers · Ch 2 Polynomials · Ch 3 Pair of linear equations
-- [ ] Ch 4 Quadratic equations · Ch 5 Arithmetic progressions
-- [ ] Ch 6 Triangles · Ch 7 Coordinate geometry (figure-heavy)
-- [ ] Ch 8 Introduction to trigonometry · Ch 9 Applications of trigonometry (figure-heavy)
-- [ ] Ch 10 Circles · Ch 11 Areas related to circles (figure-heavy)
-- [ ] Ch 12 Surface areas and volumes · Ch 13 Statistics · Ch 14 Probability
+- [x] Ch 1 Real numbers · Ch 2 Polynomials · Ch 3 Pair of linear equations (2026-11-29)
+- [x] Ch 4 Quadratic equations · Ch 5 Arithmetic progressions (2026-11-29)
+- [x] Ch 6 Triangles · Ch 7 Coordinate geometry (figure-heavy) (2026-11-29)
+- [x] Ch 8 Introduction to trigonometry · Ch 9 Applications of trigonometry (figure-heavy) (2026-11-29)
+- [x] Ch 10 Circles · Ch 11 Areas related to circles (figure-heavy) (2026-11-29)
+- [x] Ch 12 Surface areas and volumes · Ch 13 Statistics · Ch 14 Probability (2026-11-29) — **class 10 maths done**
 
 **Class 5 maths** (*Maths Mela*)
 - [ ] Ch 1 We the Travellers — I · Ch 2 Fractions · Ch 3 Angles as turns
@@ -511,6 +511,62 @@ with nothing but the question in front of her:
   recursive rule is written t₀ = 1, tₙ = 3tₙ₋₁ (the printed t₁ = 1 clashes with stages starting at 0). End Q6: 100 =
   18 + … + 22 = 9 + … + 16 (two ways); Q11 r = −3/4 or −4/3 (terms 4/3, −1, 3/4); Q13 terms 2, 6, 18.
 
+- 2026-11-29 — Class 10 maths Ch 1, 2 and 3 rewritten to the notes standard (26 + 14 + 32 Check-yourself answers,
+  5 + 12 + 9 exercises; 24 + 17 + 27 figures from `tools/figures/class10_math_{1,2,3}.py`). Checker passes with **no soft
+  warnings** for the three. The class 10 book has its exercises mid-chapter and no separate end set, so the **last exercise
+  set of each chapter is "Exercises — try first"** (1.2, 2.2, 3.3) and the earlier sets are Check yourself (plus a few own
+  questions for sections with none). All answers match the key (PDF pp 264-266) and were re-solved with Fractions. Choices:
+  Ch 1 figures are prime-factor Venn diagrams (each prime copy goes in the region of the numbers with at least that many
+  copies, so middle = HCF, everything = LCM, and HCF × LCM = a × b is visible); Ch 2's two six-graph pictures are our own
+  polynomials with the printed zero counts (example 1, 2, 3, 1, 1, 4; exercise none, 1, 3, 2, 4, 3), counted from the curve
+  by the script; Ch 3 Q6(i) uses 3x − 2y − 1 = 0 (key: 3x + 2y − 7 = 0, both said). No book slips found.
+
+- 2026-11-29 — Class 10 maths Ch 4 and Ch 5 rewritten to the notes standard (27 + 93 Check-yourself answers, 8 + 5
+  exercises; 17 + 16 figures from `tools/figures/class10_math_{4,5}.py`). Checker passes; Ch 4 has no soft warnings, Ch 5 keeps
+  "avg words per answer" (32): about 40 of its answers are one-line "write four terms / give a and d / which option" items.
+  End sets: Ch 4 uses Exercise 4.3, Ch 5 uses Exercise 5.4 (printed as "optional", but every question is answered). The book
+  now gives the quadratic formula without proof, so the notes derive it by completing the square (with a tile picture). All
+  answers match the key. Choices: Ch 4 Q4/Q5 answers add graphs of the product/area showing why 48 is impossible (max 36) and
+  400 is exactly the maximum; Ch 5's "well digging" Q1(iii) reads the costs as 150, 200, 250, … as the key does; Ch 5 5.4 Q2 has
+  two APs (d = ±1/2), so the sum is 76 or 20 (the key lists both); Ch 5 spiral Q18 puts B 0.5 cm to the right of A so the
+  semicircles join up (asserted).
+
+- 2026-11-29 — Class 10 maths Ch 6 and Ch 7 rewritten to the notes standard (23 + 17 Check-yourself answers, 27 + 10
+  exercises; 52 + 29 figures from `tools/figures/class10_math_{6,7}.py`). Checker passes with **no soft warnings** for either.
+  End sets: Ch 6 uses Exercise 6.3, Ch 7 Exercise 7.2. All answers match the key; every proof exercise (6.2 Q3-Q10, 6.3 Q3-Q16)
+  is written out with reasons. Choices: Ch 6 theorems keep their proofs (BPT by areas, converse by contradiction, AAA/SSS/SAS by
+  "cut DP = AB"); the "find ∠P" example is drawn as a 30-60-90 pair (sides 3, 6, 3√3 and 6, 12, 6√3, so ∠P = 30°) because the
+  printed values (AB 3.8 with ∠A 80°, ∠B 60°, BC 6, CA 3√3) can't all hold at once; Ex 6.3 Q1's six pairs were read off the page and
+  drawn exactly (pair (v) is two sides and a non-included angle, drawn by the sine rule). Ch 7's classroom desks (Ex 7.1 Q5) were
+  read off the page as A(3, 4), B(6, 7), C(9, 4), D(6, 1); the sports-ground flags are (2, 25), (8, 20), midpoint (5, 22.5).
+
+- 2026-11-29 — Class 10 maths Ch 8 and Ch 9 rewritten to the notes standard (35 + 5 Check-yourself answers, 16 + 15
+  exercises; 17 + 22 figures from `tools/figures/class10_math_{8,9}.py`). Checker passes; Ch 9 has no soft warnings, Ch 8 keeps
+  "avg words per answer" (37): its Exercise 8.1 Q11 and 8.2 Q2/Q4 are one-line true/false and multiple-choice items. End sets:
+  Ch 8 uses Exercise 8.3 (all ten identities proved step by step), Ch 9 uses its only set, Exercise 9.1, so its Check yourself
+  questions are our own. All answers match the key. Ch 9's figures are drawn to scale from each answer, so every marked
+  angle is checked by the script (this caught two of my own drawing slips: a shadow tip and a tower placed off the sight line).
+
+- 2026-11-29 — Class 10 maths Ch 10 and Ch 11 rewritten to the notes standard (9 + 4 Check-yourself answers, 13 + 19
+  exercises; 21 + 16 figures from `tools/figures/class10_math_{10,11}.py`). Checker passes; Ch 10 has no soft warnings, Ch 11
+  keeps "avg words per answer" (31): most of its answers are one-formula calculations. End sets: Ch 10 Exercise 10.2, Ch 11 its
+  only set 11.1 (so its Check yourself is our own). Both tangent theorems are proved; every proof exercise (10.2 Q4, Q5, Q8-Q11,
+  Q13) is written out; 10.2 Q12 (incircle, AB = 15, AC = 13) uses equal tangents plus Heron's formula (class 9 Ch 6). Key
+  slips: 10.1 Q3 option (D) prints "119 cm" for √119 cm; 11.1 Q8(ii) prints 58.875 cm² for 58.875 m². Figures: tangents are
+  built from the circle (`tangent_meet`, `tangents_from`), so tangential quadrilaterals and the incircle are exact; Ch 11's shaded
+  sectors and segments have their measured areas asserted against the formulas.
+
+- 2026-11-29 — Class 10 maths Ch 12, 13 and 14 rewritten to the notes standard (11 + 17 + 5 Check-yourself answers,
+  8 + 7 + 57 exercises; 26 + 10 + 12 figures from `tools/figures/class10_math_{12,13,14}.py`). **All 14 class 10 maths
+  chapters are now in the new style** (307 figures, 529 Show-answer blocks on the page). Checker passes; soft warning left:
+  Ch 14 "avg words per answer" (16): its 57 end-of-chapter parts are one-count probabilities (the card and marble answers
+  were given "all outcomes / favourable / P" steps). End sets: Ch 12 Exercise 12.2, Ch 13 Exercise 13.3, Ch 14 its only set
+  14.1 (own Check yourself). Every grouped mean, mode and median was computed by script (Fractions) and matches the key;
+  13.3 Q1's key values 137.05 and 135.76 are the cut-off forms of 137.06 and 135.77. Ch 13's mode is also shown by the
+  crossing-lines construction in the modal bar (asserted to land on the formula's value); the median by a "line of 53
+  students" picture; ogives are left out (not in the rationalised book). Ch 12 solids are front views to scale with
+  elliptical faces; Ch 14's own helicopter-lake position is ours (only the areas matter).
+
 ## Learnings
 
 - Always check the chapter list against the PDF in `ncert_books/class_<N>/` — books changed a lot.
@@ -676,3 +732,39 @@ with nothing but the question in front of her:
   left-to-right tree diagram, labels branches and leaves with Fractions, and asserts the leaves add to 1 — reuse for
   class 10 probability. `class9_math_8.py` has `axes()` (simple labelled axes) and recursive Sierpiński triangle/carpet
   drawers that assert 3ⁿ / 8ⁿ pieces and (3/4)ⁿ / (8/9)ⁿ area.
+
+- Class 10 PDF (`ncert_books/class_10/maths.pdf`, 276 pages): book page = PDF page − 14. Ch 1 PDF 15–23, Ch 2 24–37, Ch 3 38–51,
+  Ch 4 52–62, Ch 5 63–86; answer key starts PDF 264 (Appendix "Answers/Hints"; Ex 1.1 to 5.x on 264–267).
+- `class10_math_2.py` has `Graph` (separate x/y scales, offsets for panels, `curve(fn)` sampled and clipped, `title=` under the
+  panel) and `count_zeros()` (sign changes on an offset grid + asserted touching points). `class10_math_3.py` imports it and adds
+  `draw(g, (a, b, c))` for ax + by + c = 0 (label slides along the line until it is inside the window), `solve()`, `kind()`
+  (intersect/parallel/coincide from the ratios) and `pair_fig()`. A figure script can import another one's helpers
+  (`from class10_math_2 import Graph`): its `__main__` guard keeps it from writing figures.
+- `class10_math_1.py` has `ladder()` (factor tree dividing by the smallest prime), `venn()` (2- or 3-circle prime-factor Venn,
+  asserted against gcd/lcm), `timeline()` (LCM of two periods) and `chain()` (a boxed proof chain with arrows).
+- `class10_math_4.py` has `dim()` (dimension line with the label outside), `rect()`, tile pictures (`tiles_2x2_7x_3`,
+  `complete_square`) and `right_tri()`; `class10_math_5.py` has `ladder()`, `jumps()` (AP as equal arcs on a number line),
+  `staircase_pair()` (Gauss's two staircases, asserts 2S = n(a + l)) and drawers for logs, spirals of semicircles and steps.
+  `class10_math_2.zero_graph()` now takes `kx=` and `xstep=` for narrow windows (defaults unchanged).
+- `class10_math_6.py` imports the class 8 quadrilateral helpers (`shape`, `ang`, `rmark`, `eq_ticks`, `eq_arcs`, `par`, `side`)
+  and adds `tri_sss`, `tri_asa`, `tri_sas`, `foot` (perpendicular foot), `cross` (line meeting point), `is_par`, `collinear` and
+  `slabel` (a side label asserted against the drawn length). Similarity pictures: build the small triangle, `scale()`/`shift()`
+  it for the big one. `class10_math_7.py` has `Pl` (a coordinate plane on `Graph` with `pt`, `seg`, `poly`, `right`) and
+  `section()` with exact Fractions — reuse for Ch 9 (heights and distances) and any coordinate figure.
+- Class 10 PDF: Ch 6 PDF 87–112, Ch 7 113–126 (book page = PDF − 14); Ch 8 starts at 127.
+- Class 10 PDF: Ch 8 PDF 127–146, Ch 9 147–160 (its text ends at 157), Ch 10 Circles starts at 158.
+- `class10_math_9.py` has `Scene` (metres × k, `ground`, `block`, `pole`, `sight`, `horiz`, `angle` with an asserted value,
+  `right`, `name`, `length` asserted) for any heights-and-distances or side-view picture. Draw the scene from the **answer**
+  and let the angle asserts check it.
+- Class 10 PDF: Ch 10 PDF 158–167, Ch 11 168–174, Ch 12 starts at 175. Ch 9 and Ch 11 have only one exercise set, at the end:
+  that set is "Exercises — try first" and the Check yourself questions are our own.
+- `class10_math_10.py` has `tpt()` (point on the circle at an angle), `tangent_meet()` (where the tangents at two angles meet —
+  gives exact circumscribed polygons), `tangents_from()` (contact angles from an outside point) and `tline()`.
+  `class10_math_11.py` has `sector()` / `segment()` that fill a sampled region and assert its area — reuse for any shaded
+  circle-part (Ch 12 combined solids' faces, class 9 Ch 6).
+
+- Class 10 PDF: Ch 12 PDF 175–184, Ch 13 185–215, Ch 14 216–231; answers PDF 264–274.
+- `class10_math_12.py` has `Solid` (front-view `cyl`, `cone`, `hemi`, `box` with oblique depth, `dim_v`/`dim_h` dimension lines)
+  for any combined-solid sketch. `class10_math_13.py` has `stats()` (exact grouped mean/mode/median), `hist()` (histogram with
+  mean/median/mode lines asserted) and `mode_construction()`. `class10_math_14.py` has `dice_grid()` (6 × 6 grid highlighting
+  cells by a test, count asserted) and `coin_tree()` — reuse for probability chapters in other classes.

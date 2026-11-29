@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 514 392" width="514" height="392" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<polygon points="91.5,76.7 31.5,196.7 201.5,196.7" fill="#e3f2fd" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="91.5" cy="76.7" r="3.6" fill="#263238"/>
+<text x="88.4" y="67.2" font-size="15" fill="#263238" text-anchor="middle">A</text>
+<circle cx="31.5" cy="196.7" r="3.6" fill="#263238"/>
+<text x="18.2" y="208.8" font-size="15" fill="#263238" text-anchor="middle">B</text>
+<circle cx="201.5" cy="196.7" r="3.6" fill="#263238"/>
+<text x="215.3" y="207.8" font-size="15" fill="#263238" text-anchor="middle">C</text>
+<line x1="91.5" y1="76.7" x2="116.5" y2="196.7" stroke="#c62828" stroke-width="2.2" stroke-linecap="round"/>
+<circle cx="116.5" cy="196.7" r="3.6" fill="#263238"/>
+<text x="116.5" y="220.6" font-size="14" fill="#263238" text-anchor="middle" font-weight="bold">D</text>
+<line x1="74.0" y1="189.7" x2="74.0" y2="203.7" stroke="#263238" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="159.0" y1="189.7" x2="159.0" y2="203.7" stroke="#263238" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="116.5" y1="196.7" x2="141.5" y2="316.7" stroke="#c62828" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="6 4"/>
+<line x1="201.5" y1="196.7" x2="141.5" y2="316.7" stroke="#8a969c" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="6 4"/>
+<circle cx="141.5" cy="316.7" r="3.6" fill="#263238"/>
+<text x="141.5" y="340.6" font-size="14" fill="#263238" text-anchor="middle" font-weight="bold">E</text>
+<polygon points="339.5,40.7 261.5,196.7 482.5,196.7" fill="#fff3e0" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="339.5" cy="40.7" r="3.6" fill="#263238"/>
+<text x="336.4" y="31.2" font-size="15" fill="#263238" text-anchor="middle">P</text>
+<circle cx="261.5" cy="196.7" r="3.6" fill="#263238"/>
+<text x="248.2" y="208.8" font-size="15" fill="#263238" text-anchor="middle">Q</text>
+<circle cx="482.5" cy="196.7" r="3.6" fill="#263238"/>
+<text x="496.3" y="207.8" font-size="15" fill="#263238" text-anchor="middle">R</text>
+<line x1="339.5" y1="40.7" x2="372.0" y2="196.7" stroke="#c62828" stroke-width="2.2" stroke-linecap="round"/>
+<circle cx="372.0" cy="196.7" r="3.6" fill="#263238"/>
+<text x="372.0" y="220.6" font-size="14" fill="#263238" text-anchor="middle" font-weight="bold">M</text>
+<line x1="316.7" y1="189.7" x2="316.7" y2="203.7" stroke="#263238" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="427.2" y1="189.7" x2="427.2" y2="203.7" stroke="#263238" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="372.0" y1="196.7" x2="404.5" y2="352.7" stroke="#c62828" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="6 4"/>
+<line x1="482.5" y1="196.7" x2="404.5" y2="352.7" stroke="#8a969c" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="6 4"/>
+<circle cx="404.5" cy="352.7" r="3.6" fill="#263238"/>
+<text x="404.5" y="376.6" font-size="14" fill="#263238" text-anchor="middle" font-weight="bold">N</text>
+</svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 250" width="260" height="250" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<polygon points="39.6,39.3 39.6,219.3 228.6,219.3" fill="#e3f2fd" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="39.6" cy="39.3" r="3.6" fill="#263238"/>
+<text x="32.6" y="31.2" font-size="15" fill="#263238" text-anchor="middle">A</text>
+<circle cx="39.6" cy="219.3" r="3.6" fill="#263238"/>
+<text x="28.7" y="234.8" font-size="15" fill="#263238" text-anchor="middle">C</text>
+<circle cx="228.6" cy="219.3" r="3.6" fill="#263238"/>
+<text x="242.1" y="230.9" font-size="15" fill="#263238" text-anchor="middle">B</text>
+<polyline points="49.6,219.3 49.6,209.3 39.6,209.3" fill="none" stroke="#263238" stroke-width="1.6"/>
+<text x="134.1" y="234.9" font-size="13" fill="#1565c0" text-anchor="middle">21</text>
+<text x="145.1" y="122.2" font-size="13" fill="#1565c0" text-anchor="middle">29</text>
+<text x="21.3" y="133.9" font-size="13" fill="#c62828" text-anchor="middle">20</text>
+<path d="M206.8,198.6 A30,30 0 0 0 198.6,219.3" fill="none" stroke="#c62828" stroke-width="1.8"/>
+<text x="186.8" y="207.8" font-size="15" fill="#c62828" text-anchor="middle" font-weight="bold">θ</text>
+</svg>

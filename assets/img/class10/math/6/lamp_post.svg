@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 386 219" width="386" height="219" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<line x1="44.0" y1="179.4" x2="372.0" y2="179.4" stroke="#8a969c" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="64.0" y1="179.4" x2="64.0" y2="21.0" stroke="#546e7a" stroke-width="4" stroke-linecap="round"/>
+<circle cx="64.0" cy="21.0" r="7.0" fill="none" stroke="#f9a825" stroke-width="3"/>
+<line x1="275.2" y1="179.4" x2="275.2" y2="139.8" stroke="#c62828" stroke-width="4" stroke-linecap="round"/>
+<line x1="64.0" y1="21.0" x2="345.6" y2="179.4" stroke="#f9a825" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="6 4"/>
+<line x1="275.2" y1="179.4" x2="345.6" y2="179.4" stroke="#455a64" stroke-width="5" stroke-linecap="round"/>
+<polyline points="74.0,179.4 74.0,169.4 64.0,169.4" fill="none" stroke="#263238" stroke-width="1.6"/>
+<polyline points="285.2,179.4 285.2,169.4 275.2,169.4" fill="none" stroke="#263238" stroke-width="1.6"/>
+<circle cx="64.0" cy="21.0" r="3.6" fill="#263238"/>
+<text x="50.0" y="30.9" font-size="14" fill="#263238" text-anchor="middle" font-weight="bold">A</text>
+<circle cx="64.0" cy="179.4" r="3.6" fill="#263238"/>
+<text x="54.1" y="199.2" font-size="14" fill="#263238" text-anchor="middle" font-weight="bold">B</text>
+<circle cx="275.2" cy="139.8" r="3.6" fill="#263238"/>
+<text x="270.4" y="136.5" font-size="14" fill="#263238" text-anchor="middle" font-weight="bold">C</text>
+<circle cx="275.2" cy="179.4" r="3.6" fill="#263238"/>
+<text x="275.2" y="203.3" font-size="14" fill="#263238" text-anchor="middle" font-weight="bold">D</text>
+<circle cx="345.6" cy="179.4" r="3.6" fill="#263238"/>
+<text x="352.6" y="201.4" font-size="14" fill="#263238" text-anchor="middle" font-weight="bold">E</text>
+<text x="50.0" y="104.4" font-size="12" fill="#1565c0" text-anchor="end" font-weight="bold">3.6 m</text>
+<text x="285.2" y="168.8" font-size="12" fill="#1565c0" text-anchor="start" font-weight="bold">0.9 m</text>
+<text x="169.6" y="203.6" font-size="12" fill="#1565c0" text-anchor="middle" font-weight="bold">4.8 m</text>
+<text x="310.4" y="204.0" font-size="13" fill="#c62828" text-anchor="middle" font-weight="bold">x</text>
+</svg>

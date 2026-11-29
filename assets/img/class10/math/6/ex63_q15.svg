@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 344 346" width="344" height="346" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<line x1="43.6" y1="308.0" x2="43.6" y2="266.0" stroke="#546e7a" stroke-width="4" stroke-linecap="round"/>
+<line x1="43.6" y1="308.0" x2="71.6" y2="308.0" stroke="#455a64" stroke-width="5" stroke-linecap="round"/>
+<line x1="43.6" y1="266.0" x2="71.6" y2="308.0" stroke="#f9a825" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="6 4"/>
+<polyline points="51.6,308.0 51.6,300.0 43.6,300.0" fill="none" stroke="#263238" stroke-width="1.6"/>
+<text x="35.6" y="296.2" font-size="12" fill="#1565c0" text-anchor="end" font-weight="bold">6 m</text>
+<text x="57.6" y="330.2" font-size="12" fill="#1565c0" text-anchor="middle" font-weight="bold">4 m</text>
+<line x1="133.6" y1="308.0" x2="133.6" y2="14.0" stroke="#546e7a" stroke-width="4" stroke-linecap="round"/>
+<line x1="133.6" y1="308.0" x2="329.6" y2="308.0" stroke="#455a64" stroke-width="5" stroke-linecap="round"/>
+<line x1="133.6" y1="14.0" x2="329.6" y2="308.0" stroke="#f9a825" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="6 4"/>
+<polyline points="141.6,308.0 141.6,300.0 133.6,300.0" fill="none" stroke="#263238" stroke-width="1.6"/>
+<text x="125.6" y="170.2" font-size="12" fill="#c62828" text-anchor="end" font-weight="bold">h</text>
+<text x="231.6" y="330.2" font-size="12" fill="#1565c0" text-anchor="middle" font-weight="bold">28 m</text>
+</svg>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 231 127" width="231" height="127" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<polygon points="54.1,35.6 54.1,95.6 198.1,95.6" fill="#e3f2fd" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="54.1" cy="35.6" r="3.6" fill="#263238"/>
+<text x="42.6" y="31.2" font-size="15" fill="#263238" text-anchor="middle">P</text>
+<circle cx="54.1" cy="95.6" r="3.6" fill="#263238"/>
+<text x="40.3" y="106.7" font-size="15" fill="#263238" text-anchor="middle">Q</text>
+<circle cx="198.1" cy="95.6" r="3.6" fill="#263238"/>
+<text x="212.8" y="104.0" font-size="15" fill="#263238" text-anchor="middle">R</text>
+<polyline points="64.1,95.6 64.1,85.6 54.1,85.6" fill="none" stroke="#263238" stroke-width="1.6"/>
+<text x="28.6" y="70.1" font-size="13" fill="#1565c0" text-anchor="middle">5 cm</text>
+<text x="126.1" y="111.1" font-size="13" fill="#c62828" text-anchor="middle">12 cm</text>
+<text x="133.0" y="53.5" font-size="13" fill="#c62828" text-anchor="middle">13 cm</text>
+</svg>

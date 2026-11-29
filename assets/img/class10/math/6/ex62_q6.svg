@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 349 273" width="349" height="273" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<polygon points="165.0,41.0 32.0,231.0 317.0,246.2" fill="#e3f2fd" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="165.0" cy="41.0" r="3.6" fill="#263238"/>
+<text x="164.3" y="31.2" font-size="15" fill="#263238" text-anchor="middle">P</text>
+<circle cx="32.0" cy="231.0" r="3.6" fill="#263238"/>
+<text x="18.2" y="242.1" font-size="15" fill="#263238" text-anchor="middle">Q</text>
+<circle cx="317.0" cy="246.2" r="3.6" fill="#263238"/>
+<text x="330.4" y="258.1" font-size="15" fill="#263238" text-anchor="middle">R</text>
+<line x1="176.4" y1="162.6" x2="165.0" y2="41.0" stroke="#8a969c" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="176.4" y1="162.6" x2="32.0" y2="231.0" stroke="#8a969c" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="176.4" y1="162.6" x2="317.0" y2="246.2" stroke="#8a969c" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="170.7" y1="101.8" x2="104.2" y2="196.8" stroke="#c62828" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="170.7" y1="101.8" x2="246.7" y2="204.4" stroke="#c62828" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="104.2" y1="196.8" x2="246.7" y2="204.4" stroke="#2e7d32" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="6 4"/>
+<circle cx="176.4" cy="162.6" r="3.6" fill="#263238"/>
+<text x="182.4" y="182.9" font-size="14" fill="#263238" text-anchor="middle" font-weight="bold">O</text>
+<circle cx="170.7" cy="101.8" r="3.6" fill="#263238"/>
+<text x="157.6" y="106.9" font-size="14" fill="#263238" text-anchor="middle" font-weight="bold">A</text>
+<circle cx="104.2" cy="196.8" r="3.6" fill="#263238"/>
+<text x="91.1" y="211.5" font-size="14" fill="#263238" text-anchor="middle" font-weight="bold">B</text>
+<circle cx="246.7" cy="204.4" r="3.6" fill="#263238"/>
+<text x="258.9" y="221.3" font-size="14" fill="#263238" text-anchor="middle" font-weight="bold">C</text>
+<line x1="139.2" y1="155.8" x2="139.2" y2="146.8" stroke="#263238" stroke-width="2" stroke-linecap="round"/>
+<line x1="130.8" y1="149.9" x2="139.2" y2="146.8" stroke="#263238" stroke-width="2" stroke-linecap="round"/>
+<line x1="100.3" y1="142.5" x2="100.3" y2="133.5" stroke="#263238" stroke-width="2" stroke-linecap="round"/>
+<line x1="91.8" y1="136.6" x2="100.3" y2="133.5" stroke="#263238" stroke-width="2" stroke-linecap="round"/>
+<line x1="199.6" y1="149.4" x2="208.1" y2="152.3" stroke="#263238" stroke-width="2" stroke-linecap="round"/>
+<line x1="207.9" y1="143.3" x2="208.1" y2="152.3" stroke="#263238" stroke-width="2" stroke-linecap="round"/>
+<line x1="203.8" y1="155.1" x2="212.3" y2="157.9" stroke="#263238" stroke-width="2" stroke-linecap="round"/>
+<line x1="212.1" y1="148.9" x2="212.3" y2="157.9" stroke="#263238" stroke-width="2" stroke-linecap="round"/>
+<line x1="231.9" y1="139.9" x2="240.4" y2="142.8" stroke="#263238" stroke-width="2" stroke-linecap="round"/>
+<line x1="240.2" y1="133.8" x2="240.4" y2="142.8" stroke="#263238" stroke-width="2" stroke-linecap="round"/>
+<line x1="236.1" y1="145.6" x2="244.6" y2="148.4" stroke="#263238" stroke-width="2" stroke-linecap="round"/>
+<line x1="244.4" y1="139.4" x2="244.6" y2="148.4" stroke="#263238" stroke-width="2" stroke-linecap="round"/>
+</svg>

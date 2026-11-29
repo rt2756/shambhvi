@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 587 205" width="587" height="205" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<polygon points="71.4,106.5 32.4,174.1 188.4,174.1" fill="#e3f2fd" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="71.4" cy="106.5" r="3.6" fill="#263238"/>
+<text x="63.9" y="98.8" font-size="15" fill="#263238" text-anchor="middle">A</text>
+<circle cx="32.4" cy="174.1" r="3.6" fill="#263238"/>
+<text x="18.2" y="184.2" font-size="15" fill="#263238" text-anchor="middle">B</text>
+<circle cx="188.4" cy="174.1" r="3.6" fill="#263238"/>
+<text x="202.9" y="182.9" font-size="15" fill="#263238" text-anchor="middle">C</text>
+<polygon points="476.4,39.0 242.4,174.1 554.4,174.1" fill="#fff3e0" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="476.4" cy="39.0" r="3.6" fill="#263238"/>
+<text x="483.9" y="31.2" font-size="15" fill="#263238" text-anchor="middle">R</text>
+<circle cx="242.4" cy="174.1" r="3.6" fill="#263238"/>
+<text x="227.8" y="182.9" font-size="15" fill="#263238" text-anchor="middle">P</text>
+<circle cx="554.4" cy="174.1" r="3.6" fill="#263238"/>
+<text x="568.5" y="184.2" font-size="15" fill="#263238" text-anchor="middle">Q</text>
+<path d="M52.4,174.1 A20,20 0 0 0 42.4,156.8" fill="none" stroke="#1565c0" stroke-width="1.8"/>
+<text x="62.7" y="161.8" font-size="15" fill="#1565c0" text-anchor="middle">60°</text>
+<path d="M61.4,123.9 A20,20 0 0 0 88.7,116.5" fill="none" stroke="#1565c0" stroke-width="1.8"/>
+<text x="80.4" y="145.6" font-size="15" fill="#1565c0" text-anchor="middle">90°</text>
+<path d="M262.4,174.1 A20,20 0 0 0 259.7,164.1" fill="none" stroke="#c62828" stroke-width="1.8"/>
+<text x="276.2" y="170.2" font-size="15" fill="#c62828" text-anchor="middle" font-weight="bold">?</text>
+<text x="39.8" y="137.6" font-size="12" fill="#1565c0" text-anchor="middle">3</text>
+<text x="110.4" y="189.3" font-size="12" fill="#1565c0" text-anchor="middle">6</text>
+<text x="137.9" y="130.6" font-size="12" fill="#1565c0" text-anchor="middle">3√3</text>
+<text x="527.4" y="103.8" font-size="12" fill="#1565c0" text-anchor="middle">6</text>
+<text x="398.4" y="189.3" font-size="12" fill="#1565c0" text-anchor="middle">12</text>
+<text x="351.4" y="96.8" font-size="12" fill="#1565c0" text-anchor="middle">6√3</text>
+</svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 611 192" width="611" height="192" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<line x1="40.2" y1="132.0" x2="240.2" y2="132.0" stroke="#8a969c" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="4 4"/>
+<line x1="40.2" y1="132.0" x2="210.2" y2="32.0" stroke="#c62828" stroke-width="2" stroke-linecap="round"/>
+<circle cx="40.2" cy="132.0" r="3.6" fill="#263238"/>
+<circle cx="210.2" cy="32.0" r="3.6" fill="#c62828"/>
+<path d="M100.2,132.0 A60,60 0 0 0 91.9,101.6" fill="none" stroke="#c62828" stroke-width="1.8"/>
+<text x="131.8" y="112.2" font-size="15" fill="#c62828" text-anchor="middle" font-weight="bold">elevation</text>
+<text x="34.2" y="142.2" font-size="12" fill="#263238" text-anchor="end">eye</text>
+<text x="215.2" y="30.2" font-size="12" fill="#263238" text-anchor="start">object above</text>
+<line x1="340.2" y1="32.0" x2="540.2" y2="32.0" stroke="#8a969c" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="4 4"/>
+<line x1="340.2" y1="32.0" x2="510.2" y2="132.0" stroke="#1565c0" stroke-width="2" stroke-linecap="round"/>
+<circle cx="340.2" cy="32.0" r="3.6" fill="#263238"/>
+<circle cx="510.2" cy="132.0" r="3.6" fill="#1565c0"/>
+<path d="M391.9,62.4 A60,60 0 0 0 400.2,32.0" fill="none" stroke="#1565c0" stroke-width="1.8"/>
+<text x="431.8" y="62.2" font-size="15" fill="#1565c0" text-anchor="middle">depression</text>
+<text x="334.2" y="30.2" font-size="12" fill="#263238" text-anchor="end">eye</text>
+<text x="516.2" y="142.2" font-size="12" fill="#263238" text-anchor="start">object below</text>
+<text x="140.2" y="176.2" font-size="12" fill="#c62828" text-anchor="middle" font-weight="bold">look up: angle of elevation</text>
+<text x="440.2" y="176.2" font-size="12" fill="#1565c0" text-anchor="middle" font-weight="bold">look down: angle of depression</text>
+</svg>

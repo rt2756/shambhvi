@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 323 288" width="323" height="288" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<polygon points="161.3,41.0 31.3,261.0 291.3,261.0" fill="#e3f2fd" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="161.3" cy="41.0" r="3.6" fill="#263238"/>
+<text x="161.3" y="31.2" font-size="15" fill="#263238" text-anchor="middle">P</text>
+<circle cx="31.3" cy="261.0" r="3.6" fill="#263238"/>
+<text x="18.2" y="273.6" font-size="15" fill="#263238" text-anchor="middle">Q</text>
+<circle cx="291.3" cy="261.0" r="3.6" fill="#263238"/>
+<text x="304.3" y="273.6" font-size="15" fill="#263238" text-anchor="middle">R</text>
+<line x1="102.8" y1="140.0" x2="219.8" y2="140.0" stroke="#c62828" stroke-width="2.4" stroke-linecap="round"/>
+<circle cx="102.8" cy="140.0" r="3.6" fill="#263238"/>
+<text x="88.8" y="149.9" font-size="14" fill="#263238" text-anchor="middle" font-weight="bold">S</text>
+<circle cx="219.8" cy="140.0" r="3.6" fill="#263238"/>
+<text x="233.8" y="149.9" font-size="14" fill="#263238" text-anchor="middle" font-weight="bold">T</text>
+<path d="M120.8,140.0 A18,18 0 0 0 111.9,124.5" fill="none" stroke="#263238" stroke-width="1.8"/>
+<text x="131.4" y="128.8" font-size="15" fill="#263238" text-anchor="middle"></text>
+<path d="M282.1,245.5 A18,18 0 0 0 273.3,261.0" fill="none" stroke="#263238" stroke-width="1.8"/>
+<text x="262.6" y="249.8" font-size="15" fill="#263238" text-anchor="middle"></text>
+</svg>

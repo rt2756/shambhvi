@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 275 152" width="275" height="152" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<line x1="14.0" y1="110.0" x2="200.8" y2="110.0" stroke="#8a969c" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="181.6,110.0 194.4,110.0 194.4,14.0 181.6,14.0" fill="#b0bec5" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<line x1="23.6" y1="110.0" x2="23.6" y2="105.2" stroke="#5c6bc0" stroke-width="4" stroke-linecap="round"/>
+<circle cx="23.6" cy="105.2" r="4.0" fill="none" stroke="#5c6bc0" stroke-width="2"/>
+<line x1="128.9" y1="110.0" x2="128.9" y2="105.2" stroke="#5c6bc0" stroke-width="4" stroke-linecap="round"/>
+<circle cx="128.9" cy="105.2" r="4.0" fill="none" stroke="#5c6bc0" stroke-width="2"/>
+<line x1="23.6" y1="105.2" x2="181.6" y2="105.2" stroke="#8a969c" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="3 3"/>
+<line x1="23.6" y1="105.2" x2="181.6" y2="14.0" stroke="#1565c0" stroke-width="1.8" stroke-linecap="round" stroke-dasharray="6 4"/>
+<line x1="128.9" y1="105.2" x2="181.6" y2="14.0" stroke="#c62828" stroke-width="1.8" stroke-linecap="round" stroke-dasharray="6 4"/>
+<path d="M69.6,105.2 A46,46 0 0 0 63.4,82.2" fill="none" stroke="#1565c0" stroke-width="1.8"/>
+<text x="82.5" y="94.7" font-size="15" fill="#1565c0" text-anchor="middle">30°</text>
+<path d="M152.9,105.2 A24,24 0 0 0 140.9,84.4" fill="none" stroke="#c62828" stroke-width="1.8"/>
+<text x="162.7" y="91.0" font-size="15" fill="#c62828" text-anchor="middle" font-weight="bold">60°</text>
+<text x="76.3" y="136.2" font-size="12" fill="#2e7d32" text-anchor="middle" font-weight="bold">walked 19√3 m</text>
+<text x="217.6" y="63.8" font-size="12" fill="#1565c0" text-anchor="start" font-weight="bold">28.5 m</text>
+</svg>

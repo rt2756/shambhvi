@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 252 146" width="252" height="146" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<polygon points="36.0,102.0 216.3,102.0 216.3,115.2 36.0,115.2" fill="#90caf9" stroke="#90caf9" stroke-width="2" stroke-linejoin="round"/>
+<line x1="14.0" y1="36.0" x2="238.3" y2="36.0" stroke="#8d6e63" stroke-width="4" stroke-linecap="round"/>
+<line x1="150.3" y1="36.0" x2="36.0" y2="102.0" stroke="#1565c0" stroke-width="1.8" stroke-linecap="round" stroke-dasharray="6 4"/>
+<line x1="150.3" y1="36.0" x2="216.3" y2="102.0" stroke="#c62828" stroke-width="1.8" stroke-linecap="round" stroke-dasharray="6 4"/>
+<line x1="150.3" y1="36.0" x2="150.3" y2="102.0" stroke="#8a969c" stroke-width="2" stroke-linecap="round" stroke-dasharray="3 3"/>
+<polyline points="150.3,94.0 142.3,94.0 142.3,102.0" fill="none" stroke="#263238" stroke-width="1.6"/>
+<path d="M76.0,102.0 A40,40 0 0 0 70.6,82.0" fill="none" stroke="#1565c0" stroke-width="1.8"/>
+<text x="89.1" y="93.0" font-size="15" fill="#1565c0" text-anchor="middle">30°</text>
+<path d="M195.1,80.8 A30,30 0 0 0 186.3,102.0" fill="none" stroke="#c62828" stroke-width="1.8"/>
+<text x="174.7" y="90.0" font-size="15" fill="#c62828" text-anchor="middle" font-weight="bold">45°</text>
+<circle cx="36.0" cy="102.0" r="3.6" fill="#263238"/>
+<text x="36.0" y="130.6" font-size="13" fill="#263238" text-anchor="middle" font-weight="bold">A</text>
+<circle cx="216.3" cy="102.0" r="3.6" fill="#263238"/>
+<text x="216.3" y="130.6" font-size="13" fill="#263238" text-anchor="middle" font-weight="bold">B</text>
+<circle cx="150.3" cy="102.0" r="3.6" fill="#263238"/>
+<text x="150.3" y="130.6" font-size="13" fill="#263238" text-anchor="middle" font-weight="bold">D</text>
+<circle cx="150.3" cy="36.0" r="3.6" fill="#263238"/>
+<text x="150.3" y="30.6" font-size="13" fill="#263238" text-anchor="middle" font-weight="bold">P</text>
+<text x="158.3" y="73.2" font-size="12" fill="#1565c0" text-anchor="start" font-weight="bold">3 m</text>
+</svg>

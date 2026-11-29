@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 503 288" width="503" height="288" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<polygon points="16.6,44.0 486.6,44.0 486.6,14.0 16.6,14.0" fill="#fff59d" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="251.6" y="38.2" font-size="12" fill="#263238" text-anchor="middle" font-weight="bold">Suppose √2 = a/b, with a and b co-prime (fraction in lowest terms)</text>
+<line x1="251.6" y1="44.0" x2="251.6" y2="59.0" stroke="#8a969c" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="251.6" y1="59.0" x2="247.8" y2="51.9" stroke="#8a969c" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="251.6" y1="59.0" x2="255.4" y2="51.9" stroke="#8a969c" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="16.6,90.0 486.6,90.0 486.6,60.0 16.6,60.0" fill="#ffffff" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="251.6" y="84.2" font-size="12" fill="#263238" text-anchor="middle">Square: 2b² = a², so 2 divides a²</text>
+<line x1="251.6" y1="90.0" x2="251.6" y2="105.0" stroke="#8a969c" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="251.6" y1="105.0" x2="247.8" y2="97.9" stroke="#8a969c" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="251.6" y1="105.0" x2="255.4" y2="97.9" stroke="#8a969c" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="16.6,136.0 486.6,136.0 486.6,106.0 16.6,106.0" fill="#ffffff" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="251.6" y="130.2" font-size="12" fill="#263238" text-anchor="middle">2 is prime, so 2 divides a: write a = 2c</text>
+<line x1="251.6" y1="136.0" x2="251.6" y2="151.0" stroke="#8a969c" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="251.6" y1="151.0" x2="247.8" y2="143.9" stroke="#8a969c" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="251.6" y1="151.0" x2="255.4" y2="143.9" stroke="#8a969c" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="16.6,182.0 486.6,182.0 486.6,152.0 16.6,152.0" fill="#ffffff" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="251.6" y="176.2" font-size="12" fill="#263238" text-anchor="middle">2b² = 4c², so b² = 2c², so 2 divides b², so 2 divides b</text>
+<line x1="251.6" y1="182.0" x2="251.6" y2="197.0" stroke="#8a969c" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="251.6" y1="197.0" x2="247.8" y2="189.9" stroke="#8a969c" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="251.6" y1="197.0" x2="255.4" y2="189.9" stroke="#8a969c" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="16.6,228.0 486.6,228.0 486.6,198.0 16.6,198.0" fill="#ffffff" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="251.6" y="222.2" font-size="12" fill="#263238" text-anchor="middle">2 divides both a and b, but they were co-prime: impossible!</text>
+<line x1="251.6" y1="228.0" x2="251.6" y2="243.0" stroke="#8a969c" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="251.6" y1="243.0" x2="247.8" y2="235.9" stroke="#8a969c" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="251.6" y1="243.0" x2="255.4" y2="235.9" stroke="#8a969c" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="16.6,274.0 486.6,274.0 486.6,244.0 16.6,244.0" fill="#a5d6a7" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="251.6" y="268.2" font-size="12" fill="#263238" text-anchor="middle" font-weight="bold">So the supposition was false: √2 is irrational</text>
+</svg>

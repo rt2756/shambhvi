@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 243 155" width="243" height="155" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<polygon points="54.1,37.3 54.1,127.3 210.0,127.3" fill="#e3f2fd" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="54.1" cy="37.3" r="3.6" fill="#263238"/>
+<text x="44.3" y="31.2" font-size="15" fill="#263238" text-anchor="middle">P</text>
+<circle cx="54.1" cy="127.3" r="3.6" fill="#263238"/>
+<text x="41.1" y="140.1" font-size="15" fill="#263238" text-anchor="middle">Q</text>
+<circle cx="210.0" cy="127.3" r="3.6" fill="#263238"/>
+<text x="224.4" y="136.8" font-size="15" fill="#263238" text-anchor="middle">R</text>
+<polyline points="64.1,127.3 64.1,117.3 54.1,117.3" fill="none" stroke="#263238" stroke-width="1.6"/>
+<text x="28.6" y="86.8" font-size="13" fill="#1565c0" text-anchor="middle">3 cm</text>
+<text x="141.2" y="71.0" font-size="13" fill="#1565c0" text-anchor="middle">6 cm</text>
+<path d="M175.4,107.3 A40,40 0 0 0 170.0,127.3" fill="none" stroke="#c62828" stroke-width="1.8"/>
+<text x="156.9" y="118.3" font-size="15" fill="#c62828" text-anchor="middle" font-weight="bold">30°</text>
+<path d="M54.1,61.3 A24,24 0 0 0 74.9,49.3" fill="none" stroke="#c62828" stroke-width="1.8"/>
+<text x="73.6" y="76.3" font-size="15" fill="#c62828" text-anchor="middle" font-weight="bold">60°</text>
+</svg>

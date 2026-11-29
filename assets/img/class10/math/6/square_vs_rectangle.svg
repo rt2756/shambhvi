@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 364 159" width="364" height="159" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<polygon points="28.8,96.6 88.8,96.6 88.8,36.6 28.8,36.6" fill="#e3f2fd" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="28.8" cy="96.6" r="3.6" fill="#263238"/>
+<text x="18.2" y="112.5" font-size="15" fill="#263238" text-anchor="middle">A</text>
+<circle cx="88.8" cy="96.6" r="3.6" fill="#263238"/>
+<text x="99.4" y="112.5" font-size="15" fill="#263238" text-anchor="middle">B</text>
+<circle cx="88.8" cy="36.6" r="3.6" fill="#263238"/>
+<text x="99.4" y="31.2" font-size="15" fill="#263238" text-anchor="middle">C</text>
+<circle cx="28.8" cy="36.6" r="3.6" fill="#263238"/>
+<text x="18.2" y="31.2" font-size="15" fill="#263238" text-anchor="middle">D</text>
+<polyline points="38.8,96.6 38.8,86.6 28.8,86.6" fill="none" stroke="#263238" stroke-width="1.6"/>
+<polyline points="88.8,86.6 78.8,86.6 78.8,96.6" fill="none" stroke="#263238" stroke-width="1.6"/>
+<polyline points="78.8,36.6 78.8,46.6 88.8,46.6" fill="none" stroke="#263238" stroke-width="1.6"/>
+<polyline points="28.8,46.6 38.8,46.6 38.8,36.6" fill="none" stroke="#263238" stroke-width="1.6"/>
+<polygon points="138.8,96.6 258.8,96.6 258.8,36.6 138.8,36.6" fill="#e3f2fd" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="138.8" cy="96.6" r="3.6" fill="#263238"/>
+<text x="125.4" y="108.5" font-size="15" fill="#263238" text-anchor="middle">P</text>
+<circle cx="258.8" cy="96.6" r="3.6" fill="#263238"/>
+<text x="272.2" y="108.5" font-size="15" fill="#263238" text-anchor="middle">Q</text>
+<circle cx="258.8" cy="36.6" r="3.6" fill="#263238"/>
+<text x="272.2" y="35.1" font-size="15" fill="#263238" text-anchor="middle">R</text>
+<circle cx="138.8" cy="36.6" r="3.6" fill="#263238"/>
+<text x="125.4" y="35.1" font-size="15" fill="#263238" text-anchor="middle">S</text>
+<polyline points="148.8,96.6 148.8,86.6 138.8,86.6" fill="none" stroke="#263238" stroke-width="1.6"/>
+<polyline points="258.8,86.6 248.8,86.6 248.8,96.6" fill="none" stroke="#263238" stroke-width="1.6"/>
+<polyline points="248.8,36.6 248.8,46.6 258.8,46.6" fill="none" stroke="#263238" stroke-width="1.6"/>
+<polyline points="138.8,46.6 148.8,46.6 148.8,36.6" fill="none" stroke="#263238" stroke-width="1.6"/>
+<text x="58.8" y="111.8" font-size="12" fill="#1565c0" text-anchor="middle">2 cm</text>
+<text x="113.2" y="70.8" font-size="12" fill="#1565c0" text-anchor="middle">2 cm</text>
+<text x="198.8" y="111.8" font-size="12" fill="#1565c0" text-anchor="middle">4 cm</text>
+<text x="283.2" y="70.8" font-size="12" fill="#1565c0" text-anchor="middle">2 cm</text>
+<text x="198.8" y="142.8" font-size="12" fill="#c62828" text-anchor="middle" font-weight="bold">angles all 90°, but 2/4 ≠ 2/2: NOT similar</text>
+</svg>

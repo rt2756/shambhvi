@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 643 140" width="643" height="140" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="98.0" y="62.9" font-size="14" fill="#263238" text-anchor="end" font-weight="bold">36 = 6 × 6</text>
+<polygon points="150.0,58.0 149.3,53.9 147.2,50.3 144.0,47.6 140.1,46.2 135.9,46.2 132.0,47.6 128.8,50.3 126.7,53.9 126.0,58.0 126.7,62.1 128.8,65.7 132.0,68.4 135.9,69.8 140.1,69.8 144.0,68.4 147.2,65.7 149.3,62.1" fill="#fff59d" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="138.0" y="67.2" font-size="12" fill="#263238" text-anchor="middle" font-weight="bold">2</text>
+<polygon points="180.0,58.0 179.3,53.9 177.2,50.3 174.0,47.6 170.1,46.2 165.9,46.2 162.0,47.6 158.8,50.3 156.7,53.9 156.0,58.0 156.7,62.1 158.8,65.7 162.0,68.4 165.9,69.8 170.1,69.8 174.0,68.4 177.2,65.7 179.3,62.1" fill="#fff59d" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="168.0" y="67.2" font-size="12" fill="#263238" text-anchor="middle" font-weight="bold">3</text>
+<polygon points="240.0,58.0 239.3,53.9 237.2,50.3 234.0,47.6 230.1,46.2 225.9,46.2 222.0,47.6 218.8,50.3 216.7,53.9 216.0,58.0 216.7,62.1 218.8,65.7 222.0,68.4 225.9,69.8 230.1,69.8 234.0,68.4 237.2,65.7 239.3,62.1" fill="#fff59d" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="228.0" y="67.2" font-size="12" fill="#263238" text-anchor="middle" font-weight="bold">2</text>
+<polygon points="270.0,58.0 269.3,53.9 267.2,50.3 264.0,47.6 260.1,46.2 255.9,46.2 252.0,47.6 248.8,50.3 246.7,53.9 246.0,58.0 246.7,62.1 248.8,65.7 252.0,68.4 255.9,69.8 260.1,69.8 264.0,68.4 267.2,65.7 269.3,62.1" fill="#fff59d" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="258.0" y="67.2" font-size="12" fill="#263238" text-anchor="middle" font-weight="bold">3</text>
+<circle cx="138.0" cy="58.0" r="17.0" fill="none" stroke="#c62828" stroke-width="2.2"/>
+<circle cx="228.0" cy="58.0" r="17.0" fill="none" stroke="#c62828" stroke-width="2.2"/>
+<text x="183.0" y="30.2" font-size="12" fill="#c62828" text-anchor="middle" font-weight="bold">4 = 2 × 2 takes one 2 from each 6</text>
+<text x="118.0" y="104.2" font-size="12" fill="#263238" text-anchor="start">4 divides 36, but 4 does not divide 6: a composite can split itself</text>
+<text x="118.0" y="124.2" font-size="12" fill="#263238" text-anchor="start">between the two copies. A prime can't split, so it must sit inside one copy.</text>
+</svg>

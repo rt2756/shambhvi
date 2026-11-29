@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 255" width="320" height="255" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<polygon points="31.8,225.1 231.8,225.1 287.8,105.1 87.8,105.1" fill="#e3f2fd" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="31.8" cy="225.1" r="3.6" fill="#263238"/>
+<text x="18.2" y="236.8" font-size="15" fill="#263238" text-anchor="middle">A</text>
+<circle cx="231.8" cy="225.1" r="3.6" fill="#263238"/>
+<text x="243.3" y="239.9" font-size="15" fill="#263238" text-anchor="middle">B</text>
+<circle cx="287.8" cy="105.1" r="3.6" fill="#263238"/>
+<text x="301.4" y="104.0" font-size="15" fill="#263238" text-anchor="middle">C</text>
+<circle cx="87.8" cy="105.1" r="3.6" fill="#263238"/>
+<text x="76.3" y="100.8" font-size="15" fill="#263238" text-anchor="middle">D</text>
+<line x1="87.8" y1="105.1" x2="121.4" y2="33.1" stroke="#8a969c" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="6 4"/>
+<line x1="231.8" y1="225.1" x2="121.4" y2="33.1" stroke="#c62828" stroke-width="2.2" stroke-linecap="round"/>
+<circle cx="121.4" cy="33.1" r="3.6" fill="#263238"/>
+<text x="114.4" y="30.9" font-size="14" fill="#263238" text-anchor="middle" font-weight="bold">E</text>
+<circle cx="162.8" cy="105.1" r="3.6" fill="#263238"/>
+<text x="168.8" y="104.6" font-size="14" fill="#263238" text-anchor="middle" font-weight="bold">F</text>
+<line x1="127.4" y1="230.3" x2="134.8" y2="225.1" stroke="#263238" stroke-width="2" stroke-linecap="round"/>
+<line x1="127.4" y1="220.0" x2="134.8" y2="225.1" stroke="#263238" stroke-width="2" stroke-linecap="round"/>
+<line x1="183.4" y1="110.3" x2="190.8" y2="105.1" stroke="#263238" stroke-width="2" stroke-linecap="round"/>
+<line x1="183.4" y1="100.0" x2="190.8" y2="105.1" stroke="#263238" stroke-width="2" stroke-linecap="round"/>
+<line x1="60.9" y1="174.9" x2="59.4" y2="166.0" stroke="#263238" stroke-width="2" stroke-linecap="round"/>
+<line x1="51.6" y1="170.5" x2="59.4" y2="166.0" stroke="#263238" stroke-width="2" stroke-linecap="round"/>
+<line x1="63.9" y1="168.6" x2="62.3" y2="159.7" stroke="#263238" stroke-width="2" stroke-linecap="round"/>
+<line x1="54.5" y1="164.2" x2="62.3" y2="159.7" stroke="#263238" stroke-width="2" stroke-linecap="round"/>
+<line x1="260.9" y1="174.9" x2="259.4" y2="166.0" stroke="#263238" stroke-width="2" stroke-linecap="round"/>
+<line x1="251.6" y1="170.5" x2="259.4" y2="166.0" stroke="#263238" stroke-width="2" stroke-linecap="round"/>
+<line x1="263.9" y1="168.6" x2="262.3" y2="159.7" stroke="#263238" stroke-width="2" stroke-linecap="round"/>
+<line x1="254.5" y1="164.2" x2="262.3" y2="159.7" stroke="#263238" stroke-width="2" stroke-linecap="round"/>
+</svg>
