@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 232 232" width="232" height="232" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<polygon points="14.0,218.0 218.0,218.0 218.0,116.0 116.0,14.0 14.0,150.0" fill="#a5d6a7" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="26.0,218.0 26.0,206.0 14.0,206.0" fill="none" stroke="#263238" stroke-width="1.6"/>
+<text x="42.3" y="193.9" font-size="12" fill="#263238" text-anchor="middle" font-weight="bold">right</text>
+<polyline points="218.0,206.0 206.0,206.0 206.0,218.0" fill="none" stroke="#263238" stroke-width="1.6"/>
+<text x="189.7" y="193.9" font-size="12" fill="#263238" text-anchor="middle" font-weight="bold">right</text>
+<path d="M205.3,103.3 A18,18 0 0 0 218.0,134.0" fill="none" stroke="#1565c0" stroke-width="1.8"/>
+<text x="187.5" y="133.8" font-size="15" fill="#1565c0" text-anchor="middle"></text>
+<text x="181.0" y="135.5" font-size="12" fill="#1565c0" text-anchor="middle" font-weight="bold">obtuse</text>
+<path d="M105.2,28.4 A18,18 0 0 0 128.7,26.7" fill="none" stroke="#c62828" stroke-width="1.8"/>
+<text x="118.3" y="52.1" font-size="15" fill="#c62828" text-anchor="middle" font-weight="bold"></text>
+<text x="118.8" y="58.1" font-size="12" fill="#c62828" text-anchor="middle" font-weight="bold">acute</text>
+<path d="M14.0,168.0 A18,18 0 0 0 24.8,135.6" fill="none" stroke="#1565c0" stroke-width="1.8"/>
+<text x="45.3" y="165.7" font-size="15" fill="#1565c0" text-anchor="middle"></text>
+<text x="51.9" y="166.8" font-size="12" fill="#1565c0" text-anchor="middle" font-weight="bold">obtuse</text>
+</svg>

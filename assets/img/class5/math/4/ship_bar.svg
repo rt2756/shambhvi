@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 548 108" width="548" height="108" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<polygon points="14.0,44.0 534.0,44.0 534.0,14.0 14.0,14.0" fill="#eceff1" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="274.0" y="33.5" font-size="13" fill="#263238" text-anchor="middle" font-weight="bold">Mumbai to Chennai: 2,700 km</text>
+<polygon points="14.0,94.0 222.6,94.0 222.6,64.0 14.0,64.0" fill="#90caf9" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="118.3" y="83.2" font-size="12" fill="#263238" text-anchor="middle" font-weight="bold">to Cochin: 1,083 km</text>
+<polygon points="222.6,94.0 534.0,94.0 534.0,64.0 222.6,64.0" fill="#fff59d" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="378.3" y="83.2" font-size="12" fill="#c62828" text-anchor="middle" font-weight="bold">Cochin to Chennai = ?</text>
+</svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 467 296" width="467" height="296" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<polygon points="30.0,217.8 343.0,217.8 343.0,40.0 30.0,40.0" fill="#fff59d" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="186.5" y="132.8" font-size="11" fill="#263238" text-anchor="middle" font-weight="bold">40 × 60 = 2,400</text>
+<polygon points="30.0,253.8 343.0,253.8 343.0,217.8 30.0,217.8" fill="#a5d6a7" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="186.5" y="239.7" font-size="11" fill="#263238" text-anchor="middle" font-weight="bold">5 × 60 = 300</text>
+<text x="186.5" y="30.2" font-size="12" fill="#1565c0" text-anchor="middle" font-weight="bold">60</text>
+<polygon points="343.0,217.8 453.0,217.8 453.0,40.0 343.0,40.0" fill="#a5d6a7" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="398.0" y="132.8" font-size="11" fill="#263238" text-anchor="middle" font-weight="bold">40 × 9 = 360</text>
+<polygon points="343.0,253.8 453.0,253.8 453.0,217.8 343.0,217.8" fill="#90caf9" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="398.0" y="239.7" font-size="11" fill="#263238" text-anchor="middle" font-weight="bold">5 × 9 = 45</text>
+<text x="398.0" y="30.2" font-size="12" fill="#1565c0" text-anchor="middle" font-weight="bold">9</text>
+<text x="14.0" y="133.1" font-size="12" fill="#1565c0" text-anchor="middle" font-weight="bold">40</text>
+<text x="14.0" y="240.0" font-size="12" fill="#1565c0" text-anchor="middle" font-weight="bold">5</text>
+<text x="241.5" y="280.0" font-size="12" fill="#2e7d32" text-anchor="middle" font-weight="bold">69 × 45 = 2,400 + 360 + 300 + 45 = 3,105</text>
+</svg>

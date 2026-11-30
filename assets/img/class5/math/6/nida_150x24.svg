@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 404 285" width="404" height="285" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<polygon points="30.0,206.7 270.0,206.7 270.0,40.0 30.0,40.0" fill="#fff59d" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="150.0" y="127.1" font-size="11" fill="#263238" text-anchor="middle" font-weight="bold">20 × 100 = 2,000</text>
+<polygon points="30.0,242.7 270.0,242.7 270.0,206.7 30.0,206.7" fill="#a5d6a7" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="150.0" y="228.5" font-size="11" fill="#263238" text-anchor="middle" font-weight="bold">4 × 100 = 400</text>
+<text x="150.0" y="30.2" font-size="12" fill="#1565c0" text-anchor="middle" font-weight="bold">100</text>
+<polygon points="270.0,206.7 390.0,206.7 390.0,40.0 270.0,40.0" fill="#a5d6a7" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="330.0" y="127.1" font-size="11" fill="#263238" text-anchor="middle" font-weight="bold">20 × 50 = 1,000</text>
+<polygon points="270.0,242.7 390.0,242.7 390.0,206.7 270.0,206.7" fill="#90caf9" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="330.0" y="228.5" font-size="11" fill="#263238" text-anchor="middle" font-weight="bold">4 × 50 = 200</text>
+<text x="330.0" y="30.2" font-size="12" fill="#1565c0" text-anchor="middle" font-weight="bold">50</text>
+<text x="14.0" y="127.5" font-size="12" fill="#1565c0" text-anchor="middle" font-weight="bold">20</text>
+<text x="14.0" y="228.9" font-size="12" fill="#1565c0" text-anchor="middle" font-weight="bold">4</text>
+<text x="210.0" y="268.9" font-size="12" fill="#2e7d32" text-anchor="middle" font-weight="bold">150 × 24 = 2,000 + 1,000 + 400 + 200 = 3,600</text>
+</svg>

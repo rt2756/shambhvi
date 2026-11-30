@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 604 130" width="604" height="130" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<line x1="14.5" y1="56.0" x2="590.5" y2="56.0" stroke="#263238" stroke-width="2" stroke-linecap="round"/>
+<line x1="22.5" y1="64.0" x2="22.5" y2="48.0" stroke="#263238" stroke-width="1.8" stroke-linecap="round"/>
+<text x="22.5" y="84.2" font-size="12" fill="#263238" text-anchor="middle" font-weight="bold">4,000</text>
+<line x1="78.5" y1="61.0" x2="78.5" y2="51.0" stroke="#263238" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="134.5" y1="61.0" x2="134.5" y2="51.0" stroke="#263238" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="190.5" y1="61.0" x2="190.5" y2="51.0" stroke="#263238" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="246.5" y1="61.0" x2="246.5" y2="51.0" stroke="#263238" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="302.5" y1="61.0" x2="302.5" y2="51.0" stroke="#263238" stroke-width="1.2" stroke-linecap="round"/>
+<text x="302.5" y="84.2" font-size="12" fill="#263238" text-anchor="middle">4,500</text>
+<line x1="358.5" y1="61.0" x2="358.5" y2="51.0" stroke="#263238" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="414.5" y1="61.0" x2="414.5" y2="51.0" stroke="#263238" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="470.5" y1="61.0" x2="470.5" y2="51.0" stroke="#263238" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="526.5" y1="61.0" x2="526.5" y2="51.0" stroke="#263238" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="582.5" y1="64.0" x2="582.5" y2="48.0" stroke="#263238" stroke-width="1.8" stroke-linecap="round"/>
+<text x="582.5" y="84.2" font-size="12" fill="#263238" text-anchor="middle" font-weight="bold">5,000</text>
+<polygon points="22.5,46.0 302.5,46.0 302.5,40.0 22.5,40.0" fill="#a5d6a7" stroke="#a5d6a7" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="302.5,46.0 582.5,46.0 582.5,40.0 302.5,40.0" fill="#ffcc80" stroke="#ffcc80" stroke-width="2" stroke-linejoin="round"/>
+<text x="162.5" y="30.2" font-size="12" fill="#2e7d32" text-anchor="middle">hundreds digit 0-4: round DOWN to 4,000</text>
+<text x="442.5" y="30.2" font-size="12" fill="#e65100" text-anchor="middle">hundreds digit 5-9: round UP to 5,000</text>
+<polygon points="36.5,56.0 36.3,54.6 35.6,53.4 34.6,52.4 33.4,51.7 32.0,51.5 30.6,51.7 29.4,52.4 28.4,53.4 27.7,54.6 27.5,56.0 27.7,57.4 28.4,58.6 29.4,59.6 30.6,60.3 32.0,60.5 33.4,60.3 34.6,59.6 35.6,58.6 36.3,57.4" fill="#1565c0" stroke="#1565c0" stroke-width="2" stroke-linejoin="round"/>
+<text x="32.0" y="114.2" font-size="12" fill="#1565c0" text-anchor="middle" font-weight="bold">4,017</text>
+<polygon points="475.0,56.0 474.8,54.6 474.1,53.4 473.1,52.4 471.9,51.7 470.5,51.5 469.1,51.7 467.8,52.4 466.8,53.4 466.2,54.6 466.0,56.0 466.2,57.4 466.8,58.6 467.8,59.6 469.1,60.3 470.5,60.5 471.9,60.3 473.1,59.6 474.1,58.6 474.8,57.4" fill="#1565c0" stroke="#1565c0" stroke-width="2" stroke-linejoin="round"/>
+<text x="470.5" y="114.2" font-size="12" fill="#1565c0" text-anchor="middle" font-weight="bold">4,800</text>
+</svg>

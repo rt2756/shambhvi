@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 391 184" width="391" height="184" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<polygon points="14.0,131.0 36.5,144.0 36.5,118.0 14.0,105.0" fill="#ffe082" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="126.6,144.0 149.1,131.0 149.1,105.0 126.6,118.0" fill="#ffb300" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="59.0,27.0 81.5,40.0 104.1,27.0 81.5,14.0" fill="#fff9c4" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="104.1,157.0 126.6,144.0 126.6,118.0 104.1,131.0" fill="#ffb300" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="36.5,144.0 59.0,157.0 59.0,131.0 36.5,118.0" fill="#ffe082" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="14.0,105.0 36.5,118.0 36.5,92.0 14.0,79.0" fill="#ffe082" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="126.6,118.0 149.1,105.0 149.1,79.0 126.6,92.0" fill="#ffb300" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="81.5,40.0 104.1,53.0 126.6,40.0 104.1,27.0" fill="#fff9c4" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="36.5,40.0 59.0,53.0 81.5,40.0 59.0,27.0" fill="#fff9c4" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="59.0,157.0 81.5,170.0 81.5,144.0 59.0,131.0" fill="#ffe082" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="81.5,170.0 104.1,157.0 104.1,131.0 81.5,144.0" fill="#ffb300" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="36.5,118.0 59.0,131.0 59.0,105.0 36.5,92.0" fill="#ffe082" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="104.1,131.0 126.6,118.0 126.6,92.0 104.1,105.0" fill="#ffb300" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="104.1,53.0 126.6,66.0 149.1,53.0 126.6,40.0" fill="#fff9c4" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="126.6,92.0 149.1,79.0 149.1,53.0 126.6,66.0" fill="#ffb300" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="59.0,53.0 81.5,66.0 104.1,53.0 81.5,40.0" fill="#fff9c4" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="14.0,53.0 36.5,66.0 59.0,53.0 36.5,40.0" fill="#fff9c4" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="14.0,79.0 36.5,92.0 36.5,66.0 14.0,53.0" fill="#ffe082" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="59.0,131.0 81.5,144.0 81.5,118.0 59.0,105.0" fill="#ffe082" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="81.5,144.0 104.1,131.0 104.1,105.0 81.5,118.0" fill="#ffb300" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="81.5,66.0 104.1,79.0 126.6,66.0 104.1,53.0" fill="#fff9c4" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="104.1,105.0 126.6,92.0 126.6,66.0 104.1,79.0" fill="#ffb300" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="36.5,66.0 59.0,79.0 81.5,66.0 59.0,53.0" fill="#fff9c4" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="36.5,92.0 59.0,105.0 59.0,79.0 36.5,66.0" fill="#ffe082" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="59.0,79.0 81.5,92.0 104.1,79.0 81.5,66.0" fill="#fff9c4" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="59.0,105.0 81.5,118.0 81.5,92.0 59.0,79.0" fill="#ffe082" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="81.5,118.0 104.1,105.0 104.1,79.0 81.5,92.0" fill="#ffb300" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="154.0" y="85.2" font-size="12" fill="#263238" text-anchor="start" font-weight="bold">corners: 3 faces (8)</text>
+<text x="154.0" y="105.2" font-size="12" fill="#263238" text-anchor="start" font-weight="bold">edge middles: 2 faces (12)</text>
+<text x="154.0" y="125.2" font-size="12" fill="#263238" text-anchor="start" font-weight="bold">face centres: 1 face (6)</text>
+<text x="154.0" y="145.2" font-size="12" fill="#263238" text-anchor="start" font-weight="bold">the hidden centre: no paint (1)</text>
+</svg>

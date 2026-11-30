@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 538 214" width="538" height="214" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<polygon points="54.7,53.0 54.7,35.0 22.0,44.0" fill="#ef9a9a" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="26.0,44.0 25.2,41.0 23.0,38.8 20.0,38.0 17.0,38.8 14.8,41.0 14.0,44.0 14.8,47.0 17.0,49.2 20.0,50.0 23.0,49.2 25.2,47.0" fill="#263238" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<line x1="94.0" y1="44.0" x2="144.0" y2="44.0" stroke="#263238" stroke-width="2" stroke-linecap="round"/>
+<line x1="136.0" y1="38.0" x2="144.0" y2="44.0" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="136.0" y1="50.0" x2="144.0" y2="44.0" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<polygon points="185.0,54.7 203.0,54.7 194.0,22.0" fill="#ef9a9a" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="200.0,20.0 199.2,17.0 197.0,14.8 194.0,14.0 191.0,14.8 188.8,17.0 188.0,20.0 188.8,23.0 191.0,25.2 194.0,26.0 197.0,25.2 199.2,23.0" fill="#263238" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="119.0" y="88.2" font-size="12" fill="#2e7d32" text-anchor="middle" font-weight="bold">(a) ladybird: clockwise</text>
+<polygon points="333.3,35.0 333.3,53.0 366.0,44.0" fill="#ffcc80" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="374.0,44.0 373.2,41.0 371.0,38.8 368.0,38.0 365.0,38.8 362.8,41.0 362.0,44.0 362.8,47.0 365.0,49.2 368.0,50.0 371.0,49.2 373.2,47.0" fill="#263238" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<line x1="394.0" y1="44.0" x2="444.0" y2="44.0" stroke="#263238" stroke-width="2" stroke-linecap="round"/>
+<line x1="436.0" y1="38.0" x2="444.0" y2="44.0" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="436.0" y1="50.0" x2="444.0" y2="44.0" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<polygon points="503.0,33.3 485.0,33.3 494.0,66.0" fill="#ffcc80" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="500.0,68.0 499.2,65.0 497.0,62.8 494.0,62.0 491.0,62.8 488.8,65.0 488.0,68.0 488.8,71.0 491.0,73.2 494.0,74.0 497.0,73.2 499.2,71.0" fill="#263238" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="419.0" y="88.2" font-size="12" fill="#2e7d32" text-anchor="middle" font-weight="bold">(b) snail: clockwise</text>
+<polygon points="54.7,163.0 54.7,145.0 22.0,154.0" fill="#fff59d" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="26.0,154.0 25.2,151.0 23.0,148.8 20.0,148.0 17.0,148.8 14.8,151.0 14.0,154.0 14.8,157.0 17.0,159.2 20.0,160.0 23.0,159.2 25.2,157.0" fill="#263238" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<line x1="94.0" y1="154.0" x2="144.0" y2="154.0" stroke="#263238" stroke-width="2" stroke-linecap="round"/>
+<line x1="136.0" y1="148.0" x2="144.0" y2="154.0" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="136.0" y1="160.0" x2="144.0" y2="154.0" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<polygon points="203.0,143.3 185.0,143.3 194.0,176.0" fill="#fff59d" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="200.0,178.0 199.2,175.0 197.0,172.8 194.0,172.0 191.0,172.8 188.8,175.0 188.0,178.0 188.8,181.0 191.0,183.2 194.0,184.0 197.0,183.2 199.2,181.0" fill="#263238" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="119.0" y="198.2" font-size="12" fill="#2e7d32" text-anchor="middle" font-weight="bold">(c) bee: anticlockwise</text>
+<polygon points="335.0,164.7 353.0,164.7 344.0,132.0" fill="#eceff1" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="350.0,130.0 349.2,127.0 347.0,124.8 344.0,124.0 341.0,124.8 338.8,127.0 338.0,130.0 338.8,133.0 341.0,135.2 344.0,136.0 347.0,135.2 349.2,133.0" fill="#263238" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<line x1="394.0" y1="154.0" x2="444.0" y2="154.0" stroke="#263238" stroke-width="2" stroke-linecap="round"/>
+<line x1="436.0" y1="148.0" x2="444.0" y2="154.0" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="436.0" y1="160.0" x2="444.0" y2="154.0" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<polygon points="483.3,145.0 483.3,163.0 516.0,154.0" fill="#eceff1" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="524.0,154.0 523.2,151.0 521.0,148.8 518.0,148.0 515.0,148.8 512.8,151.0 512.0,154.0 512.8,157.0 515.0,159.2 518.0,160.0 521.0,159.2 523.2,157.0" fill="#263238" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="419.0" y="198.2" font-size="12" fill="#2e7d32" text-anchor="middle" font-weight="bold">(d) ant: clockwise</text>
+</svg>

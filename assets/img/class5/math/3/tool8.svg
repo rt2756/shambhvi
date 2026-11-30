@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 528 188" width="528" height="188" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<polygon points="94.0,94.0 174.0,94.0 173.5,85.0 172.0,76.2 169.5,67.6 166.1,59.3 161.7,51.4 156.5,44.1 150.6,37.4" fill="#eceff1" stroke="#eceff1" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="94.0,94.0 150.6,37.4 143.9,31.5 136.6,26.3 128.7,21.9 120.4,18.5 111.8,16.0 103.0,14.5 94.0,14.0" fill="#cfd8dc" stroke="#cfd8dc" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="94.0,94.0 94.0,14.0 85.0,14.5 76.2,16.0 67.6,18.5 59.3,21.9 51.4,26.3 44.1,31.5 37.4,37.4" fill="#eceff1" stroke="#eceff1" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="94.0,94.0 37.4,37.4 31.5,44.1 26.3,51.4 21.9,59.3 18.5,67.6 16.0,76.2 14.5,85.0 14.0,94.0" fill="#cfd8dc" stroke="#cfd8dc" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="94.0,94.0 14.0,94.0 14.5,103.0 16.0,111.8 18.5,120.4 21.9,128.7 26.3,136.6 31.5,143.9 37.4,150.6" fill="#eceff1" stroke="#eceff1" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="94.0,94.0 37.4,150.6 44.1,156.5 51.4,161.7 59.3,166.1 67.6,169.5 76.2,172.0 85.0,173.5 94.0,174.0" fill="#cfd8dc" stroke="#cfd8dc" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="94.0,94.0 94.0,174.0 103.0,173.5 111.8,172.0 120.4,169.5 128.7,166.1 136.6,161.7 143.9,156.5 150.6,150.6" fill="#eceff1" stroke="#eceff1" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="94.0,94.0 150.6,150.6 156.5,143.9 161.7,136.6 166.1,128.7 169.5,120.4 172.0,111.8 173.5,103.0 174.0,94.0" fill="#cfd8dc" stroke="#cfd8dc" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="94.0" cy="94.0" r="80.0" fill="none" stroke="#263238" stroke-width="1.6"/>
+<line x1="94.0" y1="94.0" x2="174.0" y2="94.0" stroke="#8a969c" stroke-width="1" stroke-linecap="round" stroke-dasharray="4,3"/>
+<line x1="94.0" y1="94.0" x2="150.6" y2="37.4" stroke="#8a969c" stroke-width="1" stroke-linecap="round" stroke-dasharray="4,3"/>
+<line x1="94.0" y1="94.0" x2="94.0" y2="14.0" stroke="#8a969c" stroke-width="1" stroke-linecap="round" stroke-dasharray="4,3"/>
+<line x1="94.0" y1="94.0" x2="37.4" y2="37.4" stroke="#8a969c" stroke-width="1" stroke-linecap="round" stroke-dasharray="4,3"/>
+<line x1="94.0" y1="94.0" x2="14.0" y2="94.0" stroke="#8a969c" stroke-width="1" stroke-linecap="round" stroke-dasharray="4,3"/>
+<line x1="94.0" y1="94.0" x2="37.4" y2="150.6" stroke="#8a969c" stroke-width="1" stroke-linecap="round" stroke-dasharray="4,3"/>
+<line x1="94.0" y1="94.0" x2="94.0" y2="174.0" stroke="#8a969c" stroke-width="1" stroke-linecap="round" stroke-dasharray="4,3"/>
+<line x1="94.0" y1="94.0" x2="150.6" y2="150.6" stroke="#8a969c" stroke-width="1" stroke-linecap="round" stroke-dasharray="4,3"/>
+<line x1="94.0" y1="94.0" x2="188.0" y2="94.0" stroke="#c62828" stroke-width="3" stroke-linecap="round"/>
+<text x="204.0" y="98.2" font-size="12" fill="#c62828" text-anchor="start" font-weight="bold">start (A)</text>
+<polygon points="294.0,134.0 374.0,134.0 373.5,125.0 372.0,116.2 369.5,107.6 366.1,99.3 361.7,91.4 356.5,84.1 350.6,77.4" fill="#fff59d" stroke="#fff59d" stroke-width="2" stroke-linejoin="round"/>
+<text x="334.0" y="154.2" font-size="12" fill="#263238" text-anchor="middle" font-weight="bold">1/8 tool</text>
+<polygon points="424.0,134.0 504.0,134.0 503.6,125.6 502.3,117.4 500.1,109.3 497.1,101.5 493.3,94.0 488.7,87.0 483.5,80.5 477.5,74.5 471.0,69.3 464.0,64.7 456.5,60.9 448.7,57.9 440.6,55.7 432.4,54.4 424.0,54.0" fill="#ffcc80" stroke="#ffcc80" stroke-width="2" stroke-linejoin="round"/>
+<text x="464.0" y="154.2" font-size="12" fill="#263238" text-anchor="middle" font-weight="bold">2/8 = 1/4 tool</text>
+</svg>

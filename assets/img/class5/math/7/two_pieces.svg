@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 819 163" width="819" height="163" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<polygon points="80.0,83.3 80.0,14.0 40.0,83.3" fill="#90caf9" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="80.0,83.3 80.0,14.0 120.0,83.3" fill="#a5d6a7" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="80.0" y="147.2" font-size="11" fill="#263238" text-anchor="middle" font-weight="bold">equilateral triangle</text>
+<polygon points="229.3,83.3 298.6,83.3 229.3,43.3" fill="#90caf9" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="229.3,83.3 160.0,83.3 229.3,43.3" fill="#a5d6a7" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="229.3" y="147.2" font-size="11" fill="#263238" text-anchor="middle" font-weight="bold">isosceles triangle</text>
+<polygon points="338.6,83.3 407.8,83.3 338.6,43.3" fill="#90caf9" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="407.8,43.3 338.6,43.3 407.8,83.3" fill="#a5d6a7" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="373.2" y="147.2" font-size="11" fill="#263238" text-anchor="middle" font-weight="bold">rectangle</text>
+<polygon points="447.8,83.3 517.1,83.3 447.8,43.3" fill="#90caf9" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="482.5,23.3 517.1,83.3 447.8,43.3" fill="#a5d6a7" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="482.5" y="147.2" font-size="11" fill="#263238" text-anchor="middle" font-weight="bold">kite</text>
+<polygon points="557.1,83.3 626.4,83.3 557.1,43.3" fill="#90caf9" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="626.4,83.3 626.4,123.3 557.1,83.3" fill="#a5d6a7" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="591.8" y="147.2" font-size="11" fill="#263238" text-anchor="middle" font-weight="bold">parallelogram</text>
+<polygon points="735.7,83.3 805.0,83.3 735.7,43.3" fill="#90caf9" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="735.7,43.3 666.4,43.3 735.7,83.3" fill="#a5d6a7" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="735.7" y="147.2" font-size="11" fill="#263238" text-anchor="middle" font-weight="bold">parallelogram</text>
+</svg>

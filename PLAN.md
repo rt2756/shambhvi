@@ -114,11 +114,11 @@ batch's *Done* entry saying why it is fine (e.g. "no figures: a chapter on numbe
 - [x] Ch 12 Surface areas and volumes · Ch 13 Statistics · Ch 14 Probability (2026-11-29) — **class 10 maths done**
 
 **Class 5 maths** (*Maths Mela*)
-- [ ] Ch 1 We the Travellers — I · Ch 2 Fractions · Ch 3 Angles as turns
-- [ ] Ch 4 We the Travellers — II · Ch 5 Far and Near · Ch 6 The Dairy Farm
-- [ ] Ch 7 Shapes and patterns · Ch 10 Symmetrical designs · Ch 11 Grandmother's quilt (figure-heavy)
-- [ ] Ch 8 Weight and capacity · Ch 9 Coconut farm
-- [ ] Ch 12 Racing seconds · Ch 13 Animal jumps
+- [x] Ch 1 We the Travellers — I · Ch 2 Fractions · Ch 3 Angles as turns (2026-11-29)
+- [x] Ch 4 We the Travellers — II · Ch 5 Far and Near · Ch 6 The Dairy Farm (2026-11-29)
+- [x] Ch 7 Shapes and patterns · Ch 10 Symmetrical designs · Ch 11 Grandmother's quilt (figure-heavy) (2026-11-29)
+- [x] Ch 8 Weight and capacity · Ch 9 Coconut farm (2026-11-29)
+- [x] Ch 12 Racing seconds · Ch 13 Animal jumps (2026-11-29)
 - [ ] Ch 14 Maps and locations · Ch 15 Data through pictures
 
 ### Phase 2 — science and English (later; plan the details when Phase 1 is done)
@@ -567,6 +567,61 @@ with nothing but the question in front of her:
   students" picture; ogives are left out (not in the rationalised book). Ch 12 solids are front views to scale with
   elliptical faces; Ch 14's own helicopter-lake position is ours (only the areas matter).
 
+- 2026-11-29 — Class 5 maths Ch 1, 2 and 3 rewritten to the notes standard (48 + 76 + 60 Check-yourself answers,
+  28 + 12 + 24 exercises; 12 + 27 + 27 figures from `tools/figures/class5_math_{1,2,3}.py`). Checker passes; Ch 1 has no
+  soft warnings; Ch 2 and Ch 3 keep "avg words per answer" (31, 32): most answers are one-line comparisons (< or >),
+  equivalent-fraction blanks and "acute/right/obtuse" names, now given as short reasoned steps. *Maths Mela* has **no
+  answer key** and **no end-of-chapter set**: each chapter's last "Let Us Do" block (plus its closing puzzle) became
+  "Exercises — try first". Choices: Ch 1 King's Horses solved with "total = 20 − horses in corners" (min 10, so 8 more can
+  be stolen after 18; 14 if every room must hold a horse); Mira's 9 puzzle drawn as a chain graph (digit difference 2 or 9
+  gives the longest, 5 subtractions). Ch 2 grids are 8 × 6 = 48 squares (read off the page); the fraction-kit sheet became a
+  fraction wall. Ch 3 has many picture-only questions (book-cover house, gymnasts, dot-paper angles, turning arrows, three
+  shapes, given lines, creatures, Padma's street): all redrawn with our own values in turns (no degrees in class 5), and
+  the answers match our pictures; Fun-with-Turns last row prints no number of clockwise right angles, so it is solved for 2
+  (and 1). Let Us Think "starting point" circles read as clockwise turns (the page's dashed arrows).
+
+- 2026-11-29 — Class 5 maths Ch 4, 5 and 6 rewritten to the notes standard (99 + 50 + 153 Check-yourself answers,
+  24 + 15 + 14 exercises; 12 + 14 + 14 figures from `tools/figures/class5_math_{4,5,6}.py`). Checker passes; soft warning
+  left on all three: "avg words per answer" (27–31), because most answers are single sums, differences, conversions or
+  products (now written as short numbered steps). Exercises = the last Let Us Do / Let Us Solve block (+ Ch 4's Math Metric
+  Mela, Ch 5's sign-grid puzzle). Ch 6's method answers (Nida's grid, Kanti, John, Mili's father) are generated from the
+  numbers by a small script, so the partial products can't slip. Book quirks (said so in the notes): Ch 4 last Let Us Do
+  labels two parts "(f)" in Q1 and Q2 (here (a)–(i)), and 50,050 + 55,000 = 1,05,050 goes past five digits; Ch 6 "Which
+  number am I?" clues (d) odd and (g) even ones digit contradict (18 fits the rest); Ch 6 box puzzle (i) has no solution as
+  printed; the shapes puzzle has five all-different answers (only pentagon = 1 is forced); Fun-with-numbers grid can't make
+  0 or 19 with two numbers. Ch 5's race (water every 500 m etc.) counts a mark at the finish line and says so.
+
+- 2026-11-29 — Class 5 maths Ch 7, 10 and 11 rewritten to the notes standard (52 + 13 + 28 Check-yourself answers,
+  15 + 14 + 8 exercises; 20 + 7 + 20 figures from `tools/figures/class5_math_{7,10,11}.py`). Checker passes; soft warning
+  left on all three: "avg words per answer" (33–37): most answers are short "yes, because …" or one count. All three are
+  activity-heavy: cut-outs, weaving, tangram/kite folding, firki, palm/leaf tracing, measuring the classroom, the tile game
+  became Try this. Picture-only questions were redrawn with our own shapes and sizes (Ch 7 tessellation patterns, rhombus
+  pieces, cube frames; Ch 10 letters, designs, block prints; Ch 11 quilt 15 × 10, tables, desk, rectangles A–C, gardens,
+  mats, same-area/same-perimeter shapes, rectangles to measure), so answers match our pictures. Choices: Ch 7's rhombus is
+  two equilateral triangles (pieces are 1/4–1/6–1/12-turn right triangles); with 4 pieces a rectangle, triangle, pentagon,
+  hexagon (L) and octagon (pinwheel) are built and area-checked, a square is shown impossible by side lengths; cube
+  frames are edge frames (7, 32, 81 removed); 7-shapes puzzle solved by brute force (one order). Ch 10's checker turns or
+  reflects each polygon design to confirm every symmetry claim; letter/digit symmetry depends on the writing style (said so).
+  Ch 11 Q6 figure read as one 32 × (6 + 12) rectangle = 576 square cm.
+
+- 2026-11-29 — Class 5 maths Ch 8 and Ch 9 rewritten to the notes standard (91 + 104 Check-yourself answers, 9 + 29
+  exercises; 11 + 6 figures from `tools/figures/class5_math_{8,9}.py`). Checker passes; soft warning left: "avg words per
+  answer" (18, 35): conversions, comparisons and one-line divisions. Ch 8's dial scales and measuring jugs are picture-only
+  in the book: redrawn with our own readings (750 g, 1 kg 250 g, …) and levels. Ch 9's long-division answers are generated
+  from the numbers by a template script (place by place, with the 0 written where a place can't be shared, and the
+  N = D × Q + R check), so no digit can slip. Book quirks (said so): Ch 9 Let Us Solve Q5 B prints 384 ÷ 8 twice; the 1–8
+  operations puzzle has exactly two answers; the cycle-rally map gives Mumbai–Ratnagiri 344 km and Ratnagiri–Goa 232 km;
+  "missing information" Q7(c) actually has all it needs (₹700 a bat). Exercises: Ch 8 the last Let Us Solve; Ch 9 the
+  division drill 1–12 plus Mathematical Statements.
+
+- 2026-11-29 — Class 5 maths Ch 12 and Ch 13 rewritten to the notes standard (41 + 41 Check-yourself answers, 7 + 23
+  exercises; 12 + 9 figures from `tools/figures/class5_math_{12,13}.py`). Checker passes; soft warning left: "avg words per
+  answer" (20, 26): conversions and factor lists. Ch 12's yoga clocks and seconds clocks are picture-only, so redrawn with our
+  own times (the script recomputes every "took __ seconds" from the hands); stopwatch activities became Try this. Ch 13's
+  trail is redrawn as a numbered track with the positions the text gives; Q10(a) answer is "factors of 30 that are not factors
+  of 25" (2, 3, 6, 10, 15, 30); Q11 shows "divisible by 10 only" is empty. Book quirk: Ch 13 Let Us Do Q1 and Q7 label two
+  parts "(f)". Exercises: Ch 12 the last ten-question block's Q4–Q10; Ch 13 Q7–Q11.
+
 ## Learnings
 
 - Always check the chapter list against the PDF in `ncert_books/class_<N>/` — books changed a lot.
@@ -768,3 +823,29 @@ with nothing but the question in front of her:
   for any combined-solid sketch. `class10_math_13.py` has `stats()` (exact grouped mean/mode/median), `hist()` (histogram with
   mean/median/mode lines asserted) and `mode_construction()`. `class10_math_14.py` has `dice_grid()` (6 × 6 grid highlighting
   cells by a test, count asserted) and `coin_tree()` — reuse for probability chapters in other classes.
+- Class 5 PDF (`ncert_books/class_5/maths.pdf`, *Maths Mela*, 216 pages): book page = PDF page − 16. Ch 1 PDF 17–32, Ch 2 33–47,
+  Ch 3 48–57, Ch 4 starts at 58. **No answer key and no end-of-chapter exercises**: use the last Let Us Do block as the Exercises.
+- `class5_math_1.py` has `NL` (number line with ticks, marks and hop arcs) and `rabbit()` (nearest ten/hundred/thousand with
+  computed jumps) and `stable()` (square-of-rooms counting); `class5_math_2.py` has `strip()`, `wall_rows()` (fraction-wall
+  equivalences asserted), `FL` (fraction number line with exact jumps), `compare_bars(rel=…)` and `pizza()`;
+  `class5_math_3.py` has `turn_pic()`/`sector()` (angles as turns with Fractions), `kind()` (acute/right/obtuse from a turn),
+  `clock()`, `bug()` and `turn_dir()` (compass turns) — reuse for class 5 Ch 7/10/14 (shapes, symmetry, maps).
+- A `Fig.label()` placed with an absolute y inside a loop over rows draws every row's labels on top of each other: always
+  offset from the row's own centre (`c[1] - 78`, not `-78`).
+- Class 5 PDF: Ch 4 PDF 58–72, Ch 5 73–85, Ch 6 86–107, Ch 7 starts at 108.
+- For chapters with many "solve like X" multiplication answers, write the notes as a template with `{{GROUP NIDA 78x4 …}}`
+  placeholders and expand them with a short script (see the Ch 6 session): every partial product is computed, not typed.
+- A one-line answer whose parts are joined by "; " can be split into numbered steps by a regex (the checker counts lines
+  starting `> 1.` as steps); check the result reads well (it sometimes needs a better first step).
+- Class 5 PDF: Ch 7 PDF 108–119, Ch 10 152–157, Ch 11 158–170, Ch 12 starts at 171 (Ch 8, 9 are PDF 120–151).
+- `class5_math_10.py` has a polygon-design symmetry checker (`turns()`, `mirror_lines()`: turn or reflect every polygon and
+  compare vertex sets) — reuse for any "does it look the same after a turn" picture. `class5_math_11.py` has `perim()` and
+  `shape_panel()` (cells → drawn shapes with computed area and perimeter labels). `class5_math_7.py` imports
+  `class8_math_11.draw_iso` for cube pictures.
+- Class 5 PDF: Ch 8 PDF 120–134, Ch 9 135–151.
+- `class5_math_8.py` imports `double_line` from `class5_math_5.py` (and has `dial()` scales and `jug()` measuring jugs).
+  For long division, write the notes as a template with `{{DIV 887/3 283/8 …}}` (labels as `1:506/5`) and expand it with
+  the Ch 9 session's `expand9.py` logic: place-by-place steps, zeros in the quotient, and the N = D × Q + R check.
+- Class 5 PDF: Ch 12 PDF 171–179, Ch 13 180–186, Ch 14 starts at 187.
+- `class5_math_12.py` has `clock()` (hour, minute and seconds hands from a time) and `timeline()` (flat hops with a minimum
+  width so labels fit); `class5_math_13.py` has `jump_line()` (two jump sizes, common landings computed) and a divisibility Venn.

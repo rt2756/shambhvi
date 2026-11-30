@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 164" width="500" height="164" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<polygon points="96.2,44.0 196.2,44.0 196.2,14.0 96.2,14.0" fill="#ffcc80" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="196.2,44.0 296.2,44.0 296.2,14.0 196.2,14.0" fill="#ffffff" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="296.2,44.0 396.2,44.0 396.2,14.0 296.2,14.0" fill="#ffffff" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="84.2" y="33.5" font-size="13" fill="#263238" text-anchor="end" font-weight="bold">Sevi 1/3</text>
+<polygon points="96.2,100.0 196.2,100.0 196.2,70.0 96.2,70.0" fill="#90caf9" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="196.2,100.0 296.2,100.0 296.2,70.0 196.2,70.0" fill="#90caf9" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="296.2,100.0 396.2,100.0 396.2,70.0 296.2,70.0" fill="#ffffff" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="84.2" y="89.5" font-size="13" fill="#263238" text-anchor="end" font-weight="bold">Shami 2/3</text>
+<text x="96.2" y="148.6" font-size="13" fill="#2e7d32" text-anchor="start" font-weight="bold">same size pieces: 2 pieces > 1 piece, so 2/3 > 1/3</text>
+</svg>

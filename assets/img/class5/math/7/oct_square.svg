@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 568 246" width="568" height="246" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<polygon points="221.2,157.9 202.8,139.5 176.8,139.5 158.5,157.9 158.5,183.9 176.8,202.3 202.8,202.3 221.2,183.9" fill="#a5d6a7" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="221.2,95.2 202.8,76.8 176.8,76.8 158.5,95.2 158.5,121.2 176.8,139.5 202.8,139.5 221.2,121.2" fill="#a5d6a7" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="221.2,32.4 202.8,14.0 176.8,14.0 158.5,32.4 158.5,58.4 176.8,76.8 202.8,76.8 221.2,58.4" fill="#a5d6a7" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="284.0,157.9 265.6,139.5 239.6,139.5 221.2,157.9 221.2,183.9 239.6,202.3 265.6,202.3 284.0,183.9" fill="#a5d6a7" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="284.0,95.2 265.6,76.8 239.6,76.8 221.2,95.2 221.2,121.2 239.6,139.5 265.6,139.5 284.0,121.2" fill="#a5d6a7" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="284.0,32.4 265.6,14.0 239.6,14.0 221.2,32.4 221.2,58.4 239.6,76.8 265.6,76.8 284.0,58.4" fill="#a5d6a7" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="346.8,157.9 328.4,139.5 302.4,139.5 284.0,157.9 284.0,183.9 302.4,202.3 328.4,202.3 346.8,183.9" fill="#a5d6a7" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="346.8,95.2 328.4,76.8 302.4,76.8 284.0,95.2 284.0,121.2 302.4,139.5 328.4,139.5 346.8,121.2" fill="#a5d6a7" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="346.8,32.4 328.4,14.0 302.4,14.0 284.0,32.4 284.0,58.4 302.4,76.8 328.4,76.8 346.8,58.4" fill="#a5d6a7" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="409.5,157.9 391.2,139.5 365.2,139.5 346.8,157.9 346.8,183.9 365.2,202.3 391.2,202.3 409.5,183.9" fill="#a5d6a7" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="409.5,95.2 391.2,76.8 365.2,76.8 346.8,95.2 346.8,121.2 365.2,139.5 391.2,139.5 409.5,121.2" fill="#a5d6a7" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="409.5,32.4 391.2,14.0 365.2,14.0 346.8,32.4 346.8,58.4 365.2,76.8 391.2,76.8 409.5,58.4" fill="#a5d6a7" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="239.6,139.5 221.2,121.2 202.8,139.5 221.2,157.9" fill="#90caf9" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="239.6,76.8 221.2,58.4 202.8,76.8 221.2,95.2" fill="#90caf9" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="302.4,139.5 284.0,121.2 265.6,139.5 284.0,157.9" fill="#90caf9" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="302.4,76.8 284.0,58.4 265.6,76.8 284.0,95.2" fill="#90caf9" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="365.2,139.5 346.8,121.2 328.4,139.5 346.8,157.9" fill="#90caf9" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="365.2,76.8 346.8,58.4 328.4,76.8 346.8,95.2" fill="#90caf9" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="284.0" y="230.1" font-size="12" fill="#263238" text-anchor="middle" font-weight="bold">at every corner: octagon + octagon + square = 3/8 + 3/8 + 1/4 = 1 full turn</text>
+</svg>

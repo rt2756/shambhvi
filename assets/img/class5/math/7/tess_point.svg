@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 802 212" width="802" height="212" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<polygon points="54.0,86.4 94.0,86.4 74.0,51.8" fill="#ce93d8" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="54.0,86.4 74.0,51.8 34.0,51.8" fill="#ce93d8" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="54.0,86.4 34.0,51.8 14.0,86.4" fill="#ce93d8" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="54.0,86.4 14.0,86.4 34.0,121.1" fill="#ce93d8" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="54.0,86.4 34.0,121.1 74.0,121.1" fill="#ce93d8" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="54.0,86.4 74.0,121.1 94.0,86.4" fill="#ce93d8" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="54.0" y="180.6" font-size="12" fill="#2e7d32" text-anchor="middle" font-weight="bold">6 triangles</text>
+<text x="54.0" y="196.2" font-size="11" fill="#8a969c" text-anchor="middle">fits exactly</text>
+<polygon points="224.0,86.4 264.0,86.4 264.0,46.4 224.0,46.4" fill="#a5d6a7" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="224.0,86.4 224.0,46.4 184.0,46.4 184.0,86.4" fill="#a5d6a7" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="224.0,86.4 184.0,86.4 184.0,126.4 224.0,126.4" fill="#a5d6a7" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="224.0,86.4 224.0,126.4 264.0,126.4 264.0,86.4" fill="#a5d6a7" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="224.0" y="180.6" font-size="12" fill="#2e7d32" text-anchor="middle" font-weight="bold">4 squares</text>
+<text x="224.0" y="196.2" font-size="11" fill="#8a969c" text-anchor="middle">fits exactly</text>
+<polygon points="394.0,86.4 424.0,86.4 439.0,60.4 424.0,34.5 394.0,34.5 379.0,60.4" fill="#90caf9" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="394.0,86.4 379.0,60.4 349.0,60.4 334.0,86.4 349.0,112.4 379.0,112.4" fill="#90caf9" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="394.0,86.4 379.0,112.4 394.0,138.4 424.0,138.4 439.0,112.4 424.0,86.4" fill="#90caf9" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="394.0" y="180.6" font-size="12" fill="#2e7d32" text-anchor="middle" font-weight="bold">3 hexagons</text>
+<text x="394.0" y="196.2" font-size="11" fill="#8a969c" text-anchor="middle">fits exactly</text>
+<polygon points="564.0,86.4 604.0,86.4 616.4,48.4 584.0,24.9 551.6,48.4" fill="#fff59d" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="564.0,86.4 551.6,48.4 511.6,48.4 499.3,86.4 531.6,109.9" fill="#fff59d" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="564.0,86.4 531.6,109.9 544.0,148.0 584.0,148.0 596.4,109.9" fill="#fff59d" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="564.0" y="180.6" font-size="12" fill="#c62828" text-anchor="middle" font-weight="bold">3 pentagons: gap</text>
+<text x="564.0" y="196.2" font-size="11" fill="#8a969c" text-anchor="middle">a gap is left</text>
+<polygon points="734.0,86.4 764.0,86.4 785.2,65.2 785.2,35.2 764.0,14.0 734.0,14.0 712.8,35.2 712.8,65.2" fill="#ffcc80" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="734.0,86.4 712.8,65.2 682.8,65.2 661.6,86.4 661.6,116.4 682.8,137.6 712.8,137.6 734.0,116.4" fill="#ffcc80" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="734.0" y="180.6" font-size="12" fill="#c62828" text-anchor="middle" font-weight="bold">2 octagons: gap</text>
+<text x="734.0" y="196.2" font-size="11" fill="#8a969c" text-anchor="middle">a gap is left</text>
+</svg>

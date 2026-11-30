@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 489 158" width="489" height="158" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<polygon points="95.5,92.0 121.5,92.0 121.5,66.0 95.5,66.0" fill="#bcaaa4" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="95.5,66.0 121.5,66.0 121.5,40.0 95.5,40.0" fill="#efebe9" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="121.5,92.0 147.5,92.0 147.5,66.0 121.5,66.0" fill="#bcaaa4" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="121.5,66.0 147.5,66.0 147.5,40.0 121.5,40.0" fill="#efebe9" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="335.5,92.0 361.5,92.0 361.5,66.0 335.5,66.0" fill="#bcaaa4" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="335.5,66.0 361.5,66.0 361.5,40.0 335.5,40.0" fill="#bcaaa4" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="335.5,40.0 361.5,40.0 361.5,14.0 335.5,14.0" fill="#bcaaa4" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="361.5,92.0 387.5,92.0 387.5,66.0 361.5,66.0" fill="#efebe9" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="361.5,66.0 387.5,66.0 387.5,40.0 361.5,40.0" fill="#efebe9" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="361.5,40.0 387.5,40.0 387.5,14.0 361.5,14.0" fill="#efebe9" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="387.5,92.0 413.5,92.0 413.5,66.0 387.5,66.0" fill="#efebe9" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="387.5,66.0 413.5,66.0 413.5,40.0 387.5,40.0" fill="#efebe9" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="387.5,40.0 413.5,40.0 413.5,14.0 387.5,14.0" fill="#efebe9" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="121.5" y="114.2" font-size="12" fill="#263238" text-anchor="middle">1/2 of the small one = 2 squares</text>
+<text x="374.5" y="114.2" font-size="12" fill="#263238" text-anchor="middle">1/3 of the big one = 3 squares</text>
+<text x="255.5" y="142.2" font-size="12" fill="#c62828" text-anchor="middle" font-weight="bold">3 squares > 2 squares: here 1/3 is MORE than 1/2</text>
+</svg>

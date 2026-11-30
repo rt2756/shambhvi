@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 146" width="448" height="146" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<polygon points="14.0,90.0 134.0,90.0 134.0,40.0 14.0,40.0" fill="#37474f" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="74.0" y="72.0" font-size="20" fill="#c6ff00" text-anchor="middle" font-weight="bold">01:56</text>
+<text x="74.0" y="108.2" font-size="12" fill="#263238" text-anchor="middle" font-weight="bold">Akira</text>
+<text x="74.0" y="30.2" font-size="12" fill="#2e7d32" text-anchor="middle" font-weight="bold">place 2</text>
+<polygon points="164.0,90.0 284.0,90.0 284.0,40.0 164.0,40.0" fill="#37474f" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="224.0" y="72.0" font-size="20" fill="#c6ff00" text-anchor="middle" font-weight="bold">01:55</text>
+<text x="224.0" y="108.2" font-size="12" fill="#263238" text-anchor="middle" font-weight="bold">Sunita</text>
+<text x="224.0" y="30.2" font-size="12" fill="#2e7d32" text-anchor="middle" font-weight="bold">place 1</text>
+<polygon points="314.0,90.0 434.0,90.0 434.0,40.0 314.0,40.0" fill="#37474f" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="374.0" y="72.0" font-size="20" fill="#c6ff00" text-anchor="middle" font-weight="bold">01:57</text>
+<text x="374.0" y="108.2" font-size="12" fill="#263238" text-anchor="middle" font-weight="bold">Mary</text>
+<text x="374.0" y="30.2" font-size="12" fill="#2e7d32" text-anchor="middle" font-weight="bold">place 3</text>
+<text x="224.0" y="129.8" font-size="11" fill="#8a969c" text-anchor="middle">min:sec  (1 min 55 s is the shortest time, so Sunita won)</text>
+</svg>

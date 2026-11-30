@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 604 283" width="604" height="283" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<line x1="14.0" y1="185.2" x2="590.0" y2="185.2" stroke="#263238" stroke-width="2" stroke-linecap="round"/>
+<line x1="22.0" y1="193.2" x2="22.0" y2="177.2" stroke="#263238" stroke-width="1.8" stroke-linecap="round"/>
+<text x="22.0" y="213.4" font-size="12" fill="#263238" text-anchor="middle" font-weight="bold">2,300</text>
+<line x1="78.0" y1="190.2" x2="78.0" y2="180.2" stroke="#263238" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="134.0" y1="190.2" x2="134.0" y2="180.2" stroke="#263238" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="190.0" y1="190.2" x2="190.0" y2="180.2" stroke="#263238" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="246.0" y1="190.2" x2="246.0" y2="180.2" stroke="#263238" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="302.0" y1="190.2" x2="302.0" y2="180.2" stroke="#263238" stroke-width="1.2" stroke-linecap="round"/>
+<text x="302.0" y="213.4" font-size="12" fill="#8a969c" text-anchor="middle">2,350</text>
+<line x1="358.0" y1="190.2" x2="358.0" y2="180.2" stroke="#263238" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="414.0" y1="190.2" x2="414.0" y2="180.2" stroke="#263238" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="470.0" y1="190.2" x2="470.0" y2="180.2" stroke="#263238" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="526.0" y1="190.2" x2="526.0" y2="180.2" stroke="#263238" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="582.0" y1="193.2" x2="582.0" y2="177.2" stroke="#263238" stroke-width="1.8" stroke-linecap="round"/>
+<text x="582.0" y="213.4" font-size="12" fill="#263238" text-anchor="middle" font-weight="bold">2,400</text>
+<polygon points="284.1,185.2 283.9,183.8 283.2,182.6 282.2,181.6 281.0,180.9 279.6,180.7 278.2,180.9 277.0,181.6 276.0,182.6 275.3,183.8 275.1,185.2 275.3,186.6 276.0,187.8 277.0,188.8 278.2,189.5 279.6,189.7 281.0,189.5 282.2,188.8 283.2,187.8 283.9,186.6" fill="#c62828" stroke="#c62828" stroke-width="2" stroke-linejoin="round"/>
+<text x="279.6" y="237.4" font-size="12" fill="#c62828" text-anchor="middle" font-weight="bold">rabbit 2,346</text>
+<path d="M279.6,185.2 A128.8,128.8 0 0 0 22.0,185.2" fill="none" stroke="#2e7d32" stroke-width="1.8"/>
+<text x="150.8" y="52.6" font-size="12" fill="#2e7d32" text-anchor="middle" font-weight="bold">46 back</text>
+<path d="M582.0,185.2 A151.2,151.2 0 0 0 279.6,185.2" fill="none" stroke="#8a969c" stroke-width="1.8"/>
+<text x="430.8" y="30.2" font-size="12" fill="#8a969c" text-anchor="middle" font-weight="bold">54 forward</text>
+<text x="22.0" y="267.8" font-size="13" fill="#263238" text-anchor="start" font-weight="bold">Neighbouring hundreds of 2,346  →  nearest is 2,300</text>
+</svg>
