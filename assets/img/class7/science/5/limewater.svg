@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 374 240" width="374" height="240" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<polygon points="51.0,186.0 131.0,186.0 131.0,126.0 51.0,126.0" fill="#bbdefb" stroke="#bbdefb" stroke-width="2" stroke-linejoin="round"/>
+<line x1="47.0" y1="76.0" x2="51.0" y2="186.0" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="135.0" y1="76.0" x2="131.0" y2="186.0" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="51.0" y1="186.0" x2="131.0" y2="186.0" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="99.0" y1="166.0" x2="121.0" y2="46.0" stroke="#e57373" stroke-width="4" stroke-linecap="round"/>
+<circle cx="103.0" cy="156.0" r="3.5" fill="none" stroke="#5c6bc0" stroke-width="1.2"/>
+<circle cx="93.0" cy="142.0" r="3.5" fill="none" stroke="#5c6bc0" stroke-width="1.2"/>
+<circle cx="107.0" cy="134.0" r="3.5" fill="none" stroke="#5c6bc0" stroke-width="1.2"/>
+<circle cx="87.0" cy="160.0" r="3.5" fill="none" stroke="#5c6bc0" stroke-width="1.2"/>
+<text x="91.0" y="208.2" font-size="12" fill="#263238" text-anchor="middle" font-weight="bold">A: tap water</text>
+<text x="91.0" y="223.8" font-size="11" fill="#263238" text-anchor="middle">bubbles only, stays clear</text>
+<polygon points="221.0,186.0 301.0,186.0 301.0,126.0 221.0,126.0" fill="#eceff1" stroke="#eceff1" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="221.0,186.0 301.0,186.0 301.0,178.0 221.0,178.0" fill="#ffffff" stroke="#9e9e9e" stroke-width="2" stroke-linejoin="round"/>
+<line x1="217.0" y1="76.0" x2="221.0" y2="186.0" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="305.0" y1="76.0" x2="301.0" y2="186.0" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="221.0" y1="186.0" x2="301.0" y2="186.0" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="269.0" y1="166.0" x2="291.0" y2="46.0" stroke="#e57373" stroke-width="4" stroke-linecap="round"/>
+<circle cx="273.0" cy="156.0" r="3.5" fill="none" stroke="#5c6bc0" stroke-width="1.2"/>
+<circle cx="263.0" cy="142.0" r="3.5" fill="none" stroke="#5c6bc0" stroke-width="1.2"/>
+<circle cx="277.0" cy="134.0" r="3.5" fill="none" stroke="#5c6bc0" stroke-width="1.2"/>
+<circle cx="257.0" cy="160.0" r="3.5" fill="none" stroke="#5c6bc0" stroke-width="1.2"/>
+<text x="261.0" y="208.2" font-size="12" fill="#263238" text-anchor="middle" font-weight="bold">B: lime water</text>
+<text x="261.0" y="223.8" font-size="11" fill="#263238" text-anchor="middle">turns milky, white solid settles</text>
+<text x="176.0" y="30.2" font-size="12" fill="#263238" text-anchor="middle" font-weight="bold">blow gently through a straw (never suck)</text>
+</svg>

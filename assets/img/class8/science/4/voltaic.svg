@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 352 268" width="352" height="268" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<polygon points="92.8,230.0 252.8,230.0 252.8,160.0 92.8,160.0" fill="#e1f5fe" stroke="#e1f5fe" stroke-width="2" stroke-linejoin="round"/>
+<line x1="92.8" y1="120.0" x2="92.8" y2="230.0" stroke="#263238" stroke-width="2" stroke-linecap="round"/>
+<line x1="252.8" y1="120.0" x2="252.8" y2="230.0" stroke="#263238" stroke-width="2" stroke-linecap="round"/>
+<line x1="92.8" y1="230.0" x2="252.8" y2="230.0" stroke="#263238" stroke-width="2" stroke-linecap="round"/>
+<polygon points="125.8,218.0 139.8,218.0 139.8,100.0 125.8,100.0" fill="#bdbdbd" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="84.8" y="251.8" font-size="11" fill="#263238" text-anchor="middle">electrode 1 (e.g. zinc)</text>
+<polygon points="205.8,218.0 219.8,218.0 219.8,100.0 205.8,100.0" fill="#d4834a" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="260.8" y="251.8" font-size="11" fill="#263238" text-anchor="middle">electrode 2 (e.g. copper)</text>
+<text x="172.8" y="203.8" font-size="11" fill="#263238" text-anchor="middle" font-weight="bold">electrolyte</text>
+<line x1="132.8" y1="100.0" x2="132.8" y2="50.0" stroke="#37474f" stroke-width="2" stroke-linecap="round"/>
+<line x1="132.8" y1="50.0" x2="158.8" y2="50.0" stroke="#37474f" stroke-width="2" stroke-linecap="round"/>
+<line x1="186.8" y1="50.0" x2="212.8" y2="50.0" stroke="#37474f" stroke-width="2" stroke-linecap="round"/>
+<line x1="212.8" y1="50.0" x2="212.8" y2="100.0" stroke="#37474f" stroke-width="2" stroke-linecap="round"/>
+<polygon points="186.8,50.0 186.4,46.4 185.0,43.0 182.7,40.1 179.8,37.9 176.5,36.5 172.8,36.0 169.2,36.5 165.8,37.9 162.9,40.1 160.7,43.0 159.3,46.4 158.8,50.0 159.3,53.6 160.7,57.0 162.9,59.9 165.8,62.1 169.2,63.5 172.8,64.0 176.5,63.5 179.8,62.1 182.7,59.9 185.0,57.0 186.4,53.6" fill="#fff59d" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="172.8" y="29.9" font-size="11" fill="#263238" text-anchor="middle">lamp</text>
+</svg>

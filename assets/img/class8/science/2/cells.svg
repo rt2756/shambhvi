@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1083 254" width="1083" height="254" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<polygon points="295.1,116.0 298.5,96.1 296.0,74.5 287.0,53.1 259.6,54.5 244.0,41.6 224.1,33.0 201.0,30.0 188.6,54.5 169.6,61.6 152.2,74.5 138.1,93.0 153.1,116.0 149.7,135.9 152.2,157.5 161.1,178.9 188.6,177.5 204.2,190.4 224.1,199.0 247.1,202.0 259.6,177.5 278.5,170.4 296.0,157.5 310.0,139.0" fill="#ffe0b2" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="256.1,108.0 253.1,97.0 245.1,88.9 234.1,86.0 223.1,88.9 215.0,97.0 212.1,108.0 215.0,119.0 223.1,127.1 234.1,130.0 245.1,127.1 253.1,119.0" fill="#ce93d8" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="190.1,146.0 188.3,141.8 184.1,140.0 179.8,141.8 178.1,146.0 179.8,150.2 184.1,152.0 188.3,150.2" fill="#bbdefb" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="275.1,151.0 273.3,146.8 269.1,145.0 264.8,146.8 263.1,151.0 264.8,155.2 269.1,157.0 273.3,155.2" fill="#bbdefb" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="195.1,76.0 193.3,71.8 189.1,70.0 184.8,71.8 183.1,76.0 184.8,80.2 189.1,82.0 193.3,80.2" fill="#bbdefb" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<line x1="234.1" y1="108.0" x2="94.1" y2="26.0" stroke="#8a969c" stroke-width="1" stroke-linecap="round"/>
+<text x="94.1" y="29.9" font-size="11" fill="#263238" text-anchor="end">nucleus</text>
+<line x1="174.1" y1="126.0" x2="94.1" y2="126.0" stroke="#8a969c" stroke-width="1" stroke-linecap="round"/>
+<text x="94.1" y="129.8" font-size="11" fill="#263238" text-anchor="end">cytoplasm</text>
+<line x1="264.1" y1="185.3" x2="94.1" y2="206.0" stroke="#8a969c" stroke-width="1" stroke-linecap="round"/>
+<text x="94.1" y="209.8" font-size="11" fill="#263238" text-anchor="end">cell membrane</text>
+<text x="224.1" y="238.6" font-size="13" fill="#263238" text-anchor="middle" font-weight="bold">animal cell</text>
+<polygon points="434.1,196.0 614.1,196.0 614.1,36.0 434.1,36.0" fill="#a5d6a7" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="442.1,188.0 606.1,188.0 606.1,44.0 442.1,44.0" fill="#e8f5e9" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="484.1,166.0 584.1,166.0 584.1,76.0 484.1,76.0" fill="#e1f5fe" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="476.1,70.0 474.2,63.0 469.1,57.9 462.1,56.0 455.1,57.9 450.0,63.0 448.1,70.0 450.0,77.0 455.1,82.1 462.1,84.0 469.1,82.1 474.2,77.0" fill="#ce93d8" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="465.1,156.0 464.1,152.5 461.6,149.9 458.1,149.0 454.6,149.9 452.0,152.5 451.1,156.0 452.0,159.5 454.6,162.1 458.1,163.0 461.6,162.1 464.1,159.5" fill="#43a047" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="465.1,116.0 464.1,112.5 461.6,109.9 458.1,109.0 454.6,109.9 452.0,112.5 451.1,116.0 452.0,119.5 454.6,122.1 458.1,123.0 461.6,122.1 464.1,119.5" fill="#43a047" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="603.1,60.0 602.1,56.5 599.6,53.9 596.1,53.0 592.6,53.9 590.0,56.5 589.1,60.0 590.0,63.5 592.6,66.1 596.1,67.0 599.6,66.1 602.1,63.5" fill="#43a047" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="511.1,58.0 510.1,54.5 507.6,51.9 504.1,51.0 500.6,51.9 498.0,54.5 497.1,58.0 498.0,61.5 500.6,64.1 504.1,65.0 507.6,64.1 510.1,61.5" fill="#43a047" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<line x1="614.1" y1="116.0" x2="654.1" y2="116.0" stroke="#8a969c" stroke-width="1" stroke-linecap="round"/>
+<text x="654.1" y="119.8" font-size="11" fill="#263238" text-anchor="start">cell wall</text>
+<line x1="606.1" y1="156.0" x2="654.1" y2="156.0" stroke="#8a969c" stroke-width="1" stroke-linecap="round"/>
+<text x="654.1" y="159.8" font-size="11" fill="#263238" text-anchor="start">cell membrane</text>
+<line x1="534.1" y1="121.0" x2="654.1" y2="76.0" stroke="#8a969c" stroke-width="1" stroke-linecap="round"/>
+<text x="654.1" y="79.8" font-size="11" fill="#263238" text-anchor="start">vacuole</text>
+<line x1="462.1" y1="70.0" x2="654.1" y2="36.0" stroke="#8a969c" stroke-width="1" stroke-linecap="round"/>
+<text x="654.1" y="39.9" font-size="11" fill="#263238" text-anchor="start">nucleus</text>
+<line x1="458.1" y1="156.0" x2="654.1" y2="196.0" stroke="#8a969c" stroke-width="1" stroke-linecap="round"/>
+<text x="654.1" y="199.8" font-size="11" fill="#263238" text-anchor="start">chloroplast</text>
+<text x="524.1" y="238.6" font-size="13" fill="#263238" text-anchor="middle" font-weight="bold">plant cell</text>
+<polygon points="804.1,146.0 924.1,146.0 934.1,116.0 924.1,86.0 804.1,86.0 794.1,116.0" fill="#b2dfdb" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="812.1,138.0 916.1,138.0 924.1,116.0 916.1,94.0 812.1,94.0 804.1,116.0" fill="#e0f2f1" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<line x1="839.1" y1="110.0" x2="849.1" y2="122.0" stroke="#6a1b9a" stroke-width="2" stroke-linecap="round"/>
+<line x1="849.1" y1="122.0" x2="859.1" y2="110.0" stroke="#6a1b9a" stroke-width="2" stroke-linecap="round"/>
+<line x1="859.1" y1="110.0" x2="869.1" y2="122.0" stroke="#6a1b9a" stroke-width="2" stroke-linecap="round"/>
+<line x1="869.1" y1="122.0" x2="879.1" y2="110.0" stroke="#6a1b9a" stroke-width="2" stroke-linecap="round"/>
+<line x1="879.1" y1="110.0" x2="889.1" y2="122.0" stroke="#6a1b9a" stroke-width="2" stroke-linecap="round"/>
+<line x1="864.1" y1="112.0" x2="884.1" y2="46.0" stroke="#8a969c" stroke-width="1" stroke-linecap="round"/>
+<text x="884.1" y="49.9" font-size="11" fill="#263238" text-anchor="start">nucleoid (no nuclear membrane)</text>
+<line x1="798.1" y1="128.0" x2="844.1" y2="186.0" stroke="#8a969c" stroke-width="1" stroke-linecap="round"/>
+<text x="844.1" y="189.8" font-size="11" fill="#263238" text-anchor="start">cell wall</text>
+<text x="864.1" y="238.6" font-size="13" fill="#263238" text-anchor="middle" font-weight="bold">bacterial cell</text>
+</svg>

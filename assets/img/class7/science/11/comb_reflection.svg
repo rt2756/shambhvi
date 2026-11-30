@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 421 228" width="421" height="228" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<line x1="319.2" y1="54.0" x2="319.2" y2="194.0" stroke="#263238" stroke-width="4" stroke-linecap="round"/>
+<text x="333.2" y="67.8" font-size="11" fill="#263238" text-anchor="start">plane mirror</text>
+<line x1="319.2" y1="64.0" x2="327.2" y2="72.0" stroke="#263238" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="319.2" y1="88.0" x2="327.2" y2="96.0" stroke="#263238" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="319.2" y1="112.0" x2="327.2" y2="120.0" stroke="#263238" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="319.2" y1="136.0" x2="327.2" y2="144.0" stroke="#263238" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="319.2" y1="160.0" x2="327.2" y2="168.0" stroke="#263238" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="319.2" y1="184.0" x2="327.2" y2="192.0" stroke="#263238" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="139.2" y1="44.0" x2="319.2" y2="124.0" stroke="#f9a825" stroke-width="2" stroke-linecap="round"/>
+<line x1="220.2" y1="84.6" x2="229.2" y2="84.0" stroke="#f9a825" stroke-width="2" stroke-linecap="round"/>
+<line x1="223.7" y1="76.9" x2="229.2" y2="84.0" stroke="#f9a825" stroke-width="2" stroke-linecap="round"/>
+<line x1="319.2" y1="124.0" x2="145.6" y2="201.2" stroke="#f9a825" stroke-width="2" stroke-linecap="round"/>
+<line x1="237.9" y1="155.5" x2="232.4" y2="162.6" stroke="#f9a825" stroke-width="2" stroke-linecap="round"/>
+<line x1="241.4" y1="163.2" x2="232.4" y2="162.6" stroke="#f9a825" stroke-width="2" stroke-linecap="round"/>
+<line x1="319.2" y1="124.0" x2="199.2" y2="124.0" stroke="#8a969c" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="5,4"/>
+<text x="149.2" y="29.9" font-size="11" fill="#8a969c" text-anchor="middle">light through the comb's slit</text>
+<text x="159.2" y="211.8" font-size="11" fill="#2e7d32" text-anchor="middle" font-weight="bold">reflected light comes back at the same slant</text>
+</svg>

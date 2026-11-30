@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 308 214" width="308" height="214" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<line x1="44.0" y1="194.0" x2="44.0" y2="14.0" stroke="#263238" stroke-width="4" stroke-linecap="round"/>
+<polygon points="14.0,200.0 74.0,200.0 74.0,194.0 14.0,194.0" fill="#5d4037" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="44.0,34.0 294.0,34.0 294.0,26.0 44.0,26.0" fill="#b0bec5" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<line x1="124.0" y1="34.0" x2="124.0" y2="52.0" stroke="#6d4c41" stroke-width="2.4" stroke-linecap="round"/>
+<polygon points="127.0,34.0 126.1,31.9 124.0,31.0 121.9,31.9 121.0,34.0 121.9,36.1 124.0,37.0 126.1,36.1" fill="#fff8e1" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="124.0" y="68.2" font-size="12" fill="#263238" text-anchor="middle" font-weight="bold">IV</text>
+<line x1="169.0" y1="34.0" x2="169.0" y2="52.0" stroke="#6d4c41" stroke-width="2.4" stroke-linecap="round"/>
+<polygon points="172.0,34.0 171.1,31.9 169.0,31.0 166.9,31.9 166.0,34.0 166.9,36.1 169.0,37.0 171.1,36.1" fill="#fff8e1" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="169.0" y="68.2" font-size="12" fill="#263238" text-anchor="middle" font-weight="bold">III</text>
+<line x1="229.0" y1="34.0" x2="229.0" y2="52.0" stroke="#6d4c41" stroke-width="2.4" stroke-linecap="round"/>
+<polygon points="232.0,34.0 231.1,31.9 229.0,31.0 226.9,31.9 226.0,34.0 226.9,36.1 229.0,37.0 231.1,36.1" fill="#fff8e1" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="229.0" y="68.2" font-size="12" fill="#263238" text-anchor="middle" font-weight="bold">II</text>
+<line x1="274.0" y1="34.0" x2="274.0" y2="52.0" stroke="#6d4c41" stroke-width="2.4" stroke-linecap="round"/>
+<polygon points="277.0,34.0 276.1,31.9 274.0,31.0 271.9,31.9 271.0,34.0 271.9,36.1 274.0,37.0 276.1,36.1" fill="#fff8e1" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="274.0" y="68.2" font-size="12" fill="#263238" text-anchor="middle" font-weight="bold">I</text>
+<polygon points="192.0,194.0 206.0,194.0 206.0,74.0 192.0,74.0" fill="#fff8e1" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="199.0,72.0 193.0,62.0 199.0,46.0 205.0,62.0" fill="#ffb300" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+</svg>

@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 358 368" width="358" height="368" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="14.0" y="52.5" font-size="13" fill="#263238" text-anchor="start" font-weight="bold">electric cell</text>
+<line x1="224.0" y1="48.0" x2="254.0" y2="48.0" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="314.0" y1="48.0" x2="344.0" y2="48.0" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="287.0" y1="63.0" x2="287.0" y2="33.0" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="281.0" y1="56.0" x2="281.0" y2="40.0" stroke="#263238" stroke-width="4" stroke-linecap="round"/>
+<text x="14.0" y="102.5" font-size="13" fill="#263238" text-anchor="start" font-weight="bold">battery (two cells)</text>
+<line x1="224.0" y1="98.0" x2="254.0" y2="98.0" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="314.0" y1="98.0" x2="344.0" y2="98.0" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="283.0" y1="113.0" x2="283.0" y2="83.0" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="277.0" y1="106.0" x2="277.0" y2="90.0" stroke="#263238" stroke-width="4" stroke-linecap="round"/>
+<line x1="283.0" y1="98.0" x2="285.0" y2="98.0" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="291.0" y1="113.0" x2="291.0" y2="83.0" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="285.0" y1="106.0" x2="285.0" y2="90.0" stroke="#263238" stroke-width="4" stroke-linecap="round"/>
+<text x="14.0" y="152.6" font-size="13" fill="#263238" text-anchor="start" font-weight="bold">electric lamp</text>
+<line x1="224.0" y1="148.0" x2="254.0" y2="148.0" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="314.0" y1="148.0" x2="344.0" y2="148.0" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<polygon points="298.0,148.0 297.5,144.4 296.1,141.0 293.9,138.1 291.0,135.9 287.6,134.5 284.0,134.0 280.4,134.5 277.0,135.9 274.1,138.1 271.9,141.0 270.5,144.4 270.0,148.0 270.5,151.6 271.9,155.0 274.1,157.9 277.0,160.1 280.4,161.5 284.0,162.0 287.6,161.5 291.0,160.1 293.9,157.9 296.1,155.0 297.5,151.6" fill="#ffffff" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<line x1="293.9" y1="138.1" x2="274.1" y2="157.9" stroke="#263238" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="274.1" y1="138.1" x2="293.9" y2="157.9" stroke="#263238" stroke-width="1.8" stroke-linecap="round"/>
+<text x="14.0" y="202.6" font-size="13" fill="#263238" text-anchor="start" font-weight="bold">LED</text>
+<line x1="224.0" y1="198.0" x2="254.0" y2="198.0" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="314.0" y1="198.0" x2="344.0" y2="198.0" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<polygon points="272.0,187.0 272.0,209.0 294.0,198.0" fill="#ffffff" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<line x1="294.0" y1="210.0" x2="294.0" y2="186.0" stroke="#263238" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="270.0" y1="198.0" x2="298.0" y2="198.0" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="280.0" y1="184.0" x2="288.0" y2="172.0" stroke="#263238" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="287.6" y1="178.0" x2="288.0" y2="172.0" stroke="#263238" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="282.6" y1="174.7" x2="288.0" y2="172.0" stroke="#263238" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="288.0" y1="184.0" x2="296.0" y2="172.0" stroke="#263238" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="295.6" y1="178.0" x2="296.0" y2="172.0" stroke="#263238" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="290.6" y1="174.7" x2="296.0" y2="172.0" stroke="#263238" stroke-width="1.6" stroke-linecap="round"/>
+<text x="14.0" y="252.6" font-size="13" fill="#263238" text-anchor="start" font-weight="bold">switch ON (closed)</text>
+<line x1="224.0" y1="248.0" x2="254.0" y2="248.0" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="314.0" y1="248.0" x2="344.0" y2="248.0" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<circle cx="270.0" cy="248.0" r="3.0" fill="none" stroke="#263238" stroke-width="1.6"/>
+<circle cx="298.0" cy="248.0" r="3.0" fill="none" stroke="#263238" stroke-width="1.6"/>
+<line x1="264.0" y1="248.0" x2="267.0" y2="248.0" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="301.0" y1="248.0" x2="304.0" y2="248.0" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="270.0" y1="248.0" x2="298.0" y2="248.0" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<text x="14.0" y="302.6" font-size="13" fill="#263238" text-anchor="start" font-weight="bold">switch OFF (open)</text>
+<line x1="224.0" y1="298.0" x2="254.0" y2="298.0" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="314.0" y1="298.0" x2="344.0" y2="298.0" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<circle cx="270.0" cy="298.0" r="3.0" fill="none" stroke="#263238" stroke-width="1.6"/>
+<circle cx="298.0" cy="298.0" r="3.0" fill="none" stroke="#263238" stroke-width="1.6"/>
+<line x1="264.0" y1="298.0" x2="267.0" y2="298.0" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="301.0" y1="298.0" x2="304.0" y2="298.0" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="270.0" y1="298.0" x2="294.0" y2="285.0" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<text x="14.0" y="352.6" font-size="13" fill="#263238" text-anchor="start" font-weight="bold">wire</text>
+<line x1="224.0" y1="348.0" x2="344.0" y2="348.0" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<text x="270.0" y="30.6" font-size="13" fill="#263238" text-anchor="middle" font-weight="bold">−</text>
+<text x="296.0" y="30.6" font-size="13" fill="#263238" text-anchor="middle" font-weight="bold">+</text>
+</svg>

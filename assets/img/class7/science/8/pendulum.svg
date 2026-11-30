@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 268" width="440" height="268" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<polygon points="51.6,54.0 171.6,54.0 171.6,42.0 51.6,42.0" fill="#8d6e63" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<path d="M47.9,211.6 A170.0,170.0 0 0 0 175.2,211.6" fill="none" stroke="#8a969c" stroke-width="1.4" stroke-dasharray="5 4"/>
+<line x1="111.6" y1="54.0" x2="111.6" y2="224.0" stroke="#263238" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="121.6,224.0 120.2,219.0 116.6,215.3 111.6,214.0 106.6,215.3 102.9,219.0 101.6,224.0 102.9,229.0 106.6,232.7 111.6,234.0 116.6,232.7 120.2,229.0" fill="#90a4ae" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="111.6" y="251.8" font-size="11" fill="#263238" text-anchor="middle" font-weight="bold">O (mean position)</text>
+<line x1="111.6" y1="54.0" x2="47.9" y2="211.6" stroke="#9e9e9e" stroke-width="1" stroke-linecap="round" stroke-dasharray="4 4"/>
+<polygon points="57.9,211.6 56.5,206.6 52.9,203.0 47.9,201.6 42.9,203.0 39.2,206.6 37.9,211.6 39.2,216.6 42.9,220.3 47.9,221.6 52.9,220.3 56.5,216.6" fill="#eceff1" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="47.9" y="239.4" font-size="11" fill="#263238" text-anchor="middle">A (extreme)</text>
+<line x1="111.6" y1="54.0" x2="175.2" y2="211.6" stroke="#9e9e9e" stroke-width="1" stroke-linecap="round" stroke-dasharray="4 4"/>
+<polygon points="185.2,211.6 183.9,206.6 180.2,203.0 175.2,201.6 170.2,203.0 166.6,206.6 165.2,211.6 166.6,216.6 170.2,220.3 175.2,221.6 180.2,220.3 183.9,216.6" fill="#eceff1" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="175.2" y="239.4" font-size="11" fill="#263238" text-anchor="middle">B (extreme)</text>
+<text x="181.6" y="108.2" font-size="12" fill="#263238" text-anchor="start" font-weight="bold">one oscillation: O → A → O → B → O</text>
+<text x="181.6" y="128.2" font-size="12" fill="#263238" text-anchor="start">(or A → B → A)</text>
+<text x="181.6" y="157.8" font-size="11" fill="#8a969c" text-anchor="start">thread</text>
+<text x="111.6" y="29.9" font-size="11" fill="#263238" text-anchor="middle">rigid support</text>
+</svg>

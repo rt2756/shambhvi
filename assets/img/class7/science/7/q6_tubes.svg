@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 290" width="440" height="290" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<polygon points="31.9,161.5 121.9,71.5 138.9,88.5 48.9,178.5" fill="#bbdefb" stroke="#bbdefb" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="31.9,161.5 30.0,164.0 28.8,166.9 28.4,170.0 28.8,173.1 30.0,176.0 31.9,178.5 34.4,180.4 37.3,181.6 40.4,182.0 43.5,181.6 46.4,180.4 48.9,178.5" fill="#bbdefb" stroke="#bbdefb" stroke-width="2" stroke-linejoin="round"/>
+<line x1="31.9" y1="161.5" x2="151.9" y2="41.5" stroke="#263238" stroke-width="2" stroke-linecap="round"/>
+<line x1="48.9" y1="178.5" x2="168.9" y2="58.5" stroke="#263238" stroke-width="2" stroke-linecap="round"/>
+<path d="M31.9,161.5 A12.0,12.0 0 0 0 48.9,178.5" fill="none" stroke="#263238" stroke-width="2"/>
+<polygon points="51.4,244.0 65.4,244.0 65.4,194.0 51.4,194.0" fill="#fff8e1" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="58.4,192.0 52.4,182.0 58.4,166.0 64.4,182.0" fill="#ffb300" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<line x1="114.8" y1="95.6" x2="196.4" y2="14.0" stroke="#757575" stroke-width="2.4" stroke-linecap="round"/>
+<polygon points="118.8,95.6 117.6,92.8 114.8,91.6 112.0,92.8 110.8,95.6 112.0,98.4 114.8,99.6 117.6,98.4" fill="#e53935" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="261.9,161.5 351.9,71.5 368.9,88.5 278.9,178.5" fill="#bbdefb" stroke="#bbdefb" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="261.9,161.5 260.0,164.0 258.8,166.9 258.4,170.0 258.8,173.1 260.0,176.0 261.9,178.5 264.4,180.4 267.3,181.6 270.4,182.0 273.5,181.6 276.4,180.4 278.9,178.5" fill="#bbdefb" stroke="#bbdefb" stroke-width="2" stroke-linejoin="round"/>
+<line x1="261.9" y1="161.5" x2="381.9" y2="41.5" stroke="#263238" stroke-width="2" stroke-linecap="round"/>
+<line x1="278.9" y1="178.5" x2="398.9" y2="58.5" stroke="#263238" stroke-width="2" stroke-linecap="round"/>
+<path d="M261.9,161.5 A12.0,12.0 0 0 0 278.9,178.5" fill="none" stroke="#263238" stroke-width="2"/>
+<polygon points="343.8,181.6 357.8,181.6 357.8,131.6 343.8,131.6" fill="#fff8e1" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="350.8,129.6 344.8,119.6 350.8,103.6 356.8,119.6" fill="#ffb300" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<line x1="282.4" y1="158.0" x2="426.4" y2="14.0" stroke="#757575" stroke-width="2.4" stroke-linecap="round"/>
+<polygon points="286.4,158.0 285.2,155.2 282.4,154.0 279.6,155.2 278.4,158.0 279.6,160.8 282.4,162.0 285.2,160.8" fill="#e53935" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="100.4" y="274.2" font-size="12" fill="#263238" text-anchor="middle" font-weight="bold">(a) heated at the bottom</text>
+<text x="330.4" y="274.2" font-size="12" fill="#263238" text-anchor="middle" font-weight="bold">(b) heated near the top</text>
+</svg>

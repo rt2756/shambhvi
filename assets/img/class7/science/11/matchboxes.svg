@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 379 234" width="379" height="234" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<polygon points="39.5,70.0 38.3,65.5 35.0,62.2 30.5,61.0 26.0,62.2 22.7,65.5 21.5,70.0 22.7,74.5 26.0,77.8 30.5,79.0 35.0,77.8 38.3,74.5" fill="#fff59d" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="30.5" y="93.8" font-size="11" fill="#263238" text-anchor="middle" font-weight="bold">torch</text>
+<polygon points="110.5,95.0 136.5,95.0 136.5,45.0 110.5,45.0" fill="#ffcc80" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="119.5,73.0 127.5,73.0 127.5,67.0 119.5,67.0" fill="#ffffff" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="180.5,95.0 206.5,95.0 206.5,45.0 180.5,45.0" fill="#ffcc80" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="189.5,73.0 197.5,73.0 197.5,67.0 189.5,67.0" fill="#ffffff" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="250.5,95.0 276.5,95.0 276.5,45.0 250.5,45.0" fill="#ffcc80" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="259.5,73.0 267.5,73.0 267.5,67.0 259.5,67.0" fill="#ffffff" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<line x1="350.5" y1="110.0" x2="350.5" y2="30.0" stroke="#263238" stroke-width="4" stroke-linecap="round"/>
+<line x1="38.5" y1="70.0" x2="350.5" y2="70.0" stroke="#f9a825" stroke-width="2" stroke-linecap="round"/>
+<line x1="186.6" y1="74.2" x2="194.5" y2="70.0" stroke="#f9a825" stroke-width="2" stroke-linecap="round"/>
+<line x1="186.6" y1="65.8" x2="194.5" y2="70.0" stroke="#f9a825" stroke-width="2" stroke-linecap="round"/>
+<polygon points="354.5,70.0 354.0,68.0 352.5,66.5 350.5,66.0 348.5,66.5 347.0,68.0 346.5,70.0 347.0,72.0 348.5,73.5 350.5,74.0 352.5,73.5 354.0,72.0" fill="#f9a825" stroke="#f9a825" stroke-width="2" stroke-linejoin="round"/>
+<text x="190.5" y="29.9" font-size="11" fill="#2e7d32" text-anchor="middle" font-weight="bold">holes in a straight line: a bright spot on the screen</text>
+<polygon points="39.5,180.0 38.3,175.5 35.0,172.2 30.5,171.0 26.0,172.2 22.7,175.5 21.5,180.0 22.7,184.5 26.0,187.8 30.5,189.0 35.0,187.8 38.3,184.5" fill="#fff59d" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="30.5" y="203.8" font-size="11" fill="#263238" text-anchor="middle" font-weight="bold">torch</text>
+<polygon points="110.5,205.0 136.5,205.0 136.5,155.0 110.5,155.0" fill="#ffcc80" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="119.5,183.0 127.5,183.0 127.5,177.0 119.5,177.0" fill="#ffffff" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="180.5,189.0 206.5,189.0 206.5,139.0 180.5,139.0" fill="#ffcc80" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="189.5,167.0 197.5,167.0 197.5,161.0 189.5,161.0" fill="#ffffff" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="250.5,205.0 276.5,205.0 276.5,155.0 250.5,155.0" fill="#ffcc80" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="259.5,183.0 267.5,183.0 267.5,177.0 259.5,177.0" fill="#ffffff" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<line x1="350.5" y1="220.0" x2="350.5" y2="140.0" stroke="#263238" stroke-width="4" stroke-linecap="round"/>
+<line x1="38.5" y1="180.0" x2="180.5" y2="180.0" stroke="#f9a825" stroke-width="2" stroke-linecap="round"/>
+<line x1="101.6" y1="184.2" x2="109.5" y2="180.0" stroke="#f9a825" stroke-width="2" stroke-linecap="round"/>
+<line x1="101.6" y1="175.8" x2="109.5" y2="180.0" stroke="#f9a825" stroke-width="2" stroke-linecap="round"/>
+<text x="190.5" y="139.8" font-size="11" fill="#c62828" text-anchor="middle" font-weight="bold">middle box moved: the light is blocked, no spot</text>
+</svg>

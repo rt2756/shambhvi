@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 630 262" width="630" height="262" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<polygon points="82.0,134.0 77.4,117.0 65.0,104.6 48.0,100.0 31.0,104.6 18.6,117.0 14.0,134.0 18.6,151.0 31.0,163.4 48.0,168.0 65.0,163.4 77.4,151.0" fill="#ffcdd2" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="48.0" y="131.8" font-size="11" fill="#263238" text-anchor="middle" font-weight="bold">infected</text>
+<text x="48.0" y="145.8" font-size="11" fill="#263238" text-anchor="middle" font-weight="bold">person</text>
+<line x1="86.0" y1="109.0" x2="158.0" y2="34.0" stroke="#c62828" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="155.4" y1="41.6" x2="158.0" y2="34.0" stroke="#c62828" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="150.5" y1="36.9" x2="158.0" y2="34.0" stroke="#c62828" stroke-width="1.8" stroke-linecap="round"/>
+<text x="166.0" y="30.2" font-size="12" fill="#263238" text-anchor="start" font-weight="bold">through the air</text>
+<text x="166.0" y="45.9" font-size="11" fill="#263238" text-anchor="start">coughs and sneezes: cold, flu, TB, chickenpox, measles</text>
+<line x1="86.0" y1="121.5" x2="158.0" y2="84.0" stroke="#c62828" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="153.1" y1="90.3" x2="158.0" y2="84.0" stroke="#c62828" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="150.0" y1="84.4" x2="158.0" y2="84.0" stroke="#c62828" stroke-width="1.8" stroke-linecap="round"/>
+<text x="166.0" y="80.2" font-size="12" fill="#263238" text-anchor="start" font-weight="bold">direct and indirect contact</text>
+<text x="166.0" y="95.8" font-size="11" fill="#263238" text-anchor="start">touching, sharing towels and cups</text>
+<line x1="86.0" y1="134.0" x2="158.0" y2="134.0" stroke="#c62828" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="150.7" y1="137.4" x2="158.0" y2="134.0" stroke="#c62828" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="150.7" y1="130.6" x2="158.0" y2="134.0" stroke="#c62828" stroke-width="1.8" stroke-linecap="round"/>
+<text x="166.0" y="130.2" font-size="12" fill="#263238" text-anchor="start" font-weight="bold">food and water</text>
+<text x="166.0" y="145.8" font-size="11" fill="#263238" text-anchor="start">contaminated food or drinking water: cholera, typhoid, hepatitis A, worms</text>
+<line x1="86.0" y1="146.5" x2="158.0" y2="184.0" stroke="#c62828" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="150.0" y1="183.6" x2="158.0" y2="184.0" stroke="#c62828" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="153.1" y1="177.7" x2="158.0" y2="184.0" stroke="#c62828" stroke-width="1.8" stroke-linecap="round"/>
+<text x="166.0" y="180.2" font-size="12" fill="#263238" text-anchor="start" font-weight="bold">vectors (insects)</text>
+<text x="166.0" y="195.8" font-size="11" fill="#263238" text-anchor="start">mosquitoes: malaria, dengue; houseflies carry germs to food</text>
+<line x1="86.0" y1="159.0" x2="158.0" y2="234.0" stroke="#c62828" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="150.5" y1="231.1" x2="158.0" y2="234.0" stroke="#c62828" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="155.4" y1="226.4" x2="158.0" y2="234.0" stroke="#c62828" stroke-width="1.8" stroke-linecap="round"/>
+<text x="166.0" y="230.2" font-size="12" fill="#263238" text-anchor="start" font-weight="bold">animal bites</text>
+<text x="166.0" y="245.8" font-size="11" fill="#263238" text-anchor="start">a rabid animal: rabies</text>
+</svg>

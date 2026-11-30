@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 648 191" width="648" height="191" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<line x1="14.0" y1="152.9" x2="194.0" y2="152.9" stroke="#8a969c" stroke-width="2" stroke-linecap="round"/>
+<line x1="104.0" y1="152.9" x2="104.0" y2="92.9" stroke="#263238" stroke-width="5" stroke-linecap="round"/>
+<line x1="104.0" y1="152.9" x2="189.7" y2="152.9" stroke="#37474f" stroke-width="6" stroke-linecap="round"/>
+<polygon points="56.7,52.8 55.3,47.8 51.7,44.1 46.7,42.8 41.7,44.1 38.0,47.8 36.7,52.8 38.0,57.8 41.7,61.4 46.7,62.8 51.7,61.4 55.3,57.8" fill="#fff59d" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<line x1="46.7" y1="52.8" x2="189.7" y2="152.9" stroke="#f9a825" stroke-width="1.2" stroke-linecap="round"/>
+<text x="104.0" y="174.8" font-size="11" fill="#263238" text-anchor="middle" font-weight="bold">9 a.m.: shadow 1.4 × height</text>
+<line x1="234.0" y1="152.9" x2="414.0" y2="152.9" stroke="#8a969c" stroke-width="2" stroke-linecap="round"/>
+<line x1="324.0" y1="152.9" x2="324.0" y2="92.9" stroke="#263238" stroke-width="5" stroke-linecap="round"/>
+<line x1="324.0" y1="152.9" x2="334.6" y2="152.9" stroke="#37474f" stroke-width="6" stroke-linecap="round"/>
+<polygon points="321.8,24.0 320.5,19.0 316.8,15.3 311.8,14.0 306.8,15.3 303.2,19.0 301.8,24.0 303.2,29.0 306.8,32.7 311.8,34.0 316.8,32.7 320.5,29.0" fill="#fff59d" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<line x1="311.8" y1="24.0" x2="334.6" y2="152.9" stroke="#f9a825" stroke-width="1.2" stroke-linecap="round"/>
+<text x="324.0" y="174.8" font-size="11" fill="#263238" text-anchor="middle" font-weight="bold">12 noon: shadow 0.2 × height</text>
+<line x1="454.0" y1="152.9" x2="634.0" y2="152.9" stroke="#8a969c" stroke-width="2" stroke-linecap="round"/>
+<line x1="544.0" y1="152.9" x2="544.0" y2="92.9" stroke="#263238" stroke-width="5" stroke-linecap="round"/>
+<line x1="544.0" y1="152.9" x2="440.1" y2="152.9" stroke="#37474f" stroke-width="6" stroke-linecap="round"/>
+<polygon points="614.6,57.9 613.3,52.9 609.6,49.3 604.6,47.9 599.6,49.3 596.0,52.9 594.6,57.9 596.0,62.9 599.6,66.6 604.6,67.9 609.6,66.6 613.3,62.9" fill="#fff59d" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<line x1="604.6" y1="57.9" x2="440.1" y2="152.9" stroke="#f9a825" stroke-width="1.2" stroke-linecap="round"/>
+<text x="544.0" y="174.8" font-size="11" fill="#263238" text-anchor="middle" font-weight="bold">4 p.m.: shadow 1.7 × height</text>
+</svg>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 615 138" width="615" height="138" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<polygon points="30.0,76.0 28.9,72.0 26.0,69.1 22.0,68.0 18.0,69.1 15.1,72.0 14.0,76.0 15.1,80.0 18.0,82.9 22.0,84.0 26.0,82.9 28.9,80.0" fill="#ffffff" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="25.0,76.0 24.6,74.5 23.5,73.4 22.0,73.0 20.5,73.4 19.4,74.5 19.0,76.0 19.4,77.5 20.5,78.6 22.0,79.0 23.5,78.6 24.6,77.5" fill="#263238" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<line x1="22.0" y1="76.0" x2="522.0" y2="51.0" stroke="#8a969c" stroke-width="1" stroke-linecap="round" stroke-dasharray="4 4"/>
+<line x1="22.0" y1="76.0" x2="522.0" y2="101.0" stroke="#8a969c" stroke-width="1" stroke-linecap="round" stroke-dasharray="4 4"/>
+<polygon points="78.0,79.0 86.0,79.0 86.0,73.0 78.0,73.0" fill="#ffcc80" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="547.0,76.0 543.7,63.5 534.5,54.3 522.0,51.0 509.5,54.3 500.3,63.5 497.0,76.0 500.3,88.5 509.5,97.7 522.0,101.0 534.5,97.7 543.7,88.5" fill="#ffe0b2" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="82.0" y="109.8" font-size="11" fill="#263238" text-anchor="middle" font-weight="bold">thumb (near, small)</text>
+<text x="522.0" y="121.8" font-size="11" fill="#263238" text-anchor="middle" font-weight="bold">friend's head (far, big)</text>
+<text x="272.0" y="29.9" font-size="11" fill="#263238" text-anchor="middle">both fill the same angle at the eye, so they look the same size</text>
+</svg>

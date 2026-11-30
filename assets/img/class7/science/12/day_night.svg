@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 589 260" width="589" height="260" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<polygon points="119.8,115.9 127.1,107.1 116.4,103.1 118.3,91.8 107.0,93.8 103.1,83.0 94.3,90.4 85.5,83.0 81.5,93.8 70.2,91.8 72.2,103.1 61.4,107.1 68.8,115.9 61.4,124.7 72.2,128.6 70.2,139.9 81.5,138.0 85.5,148.7 94.3,141.4 103.1,148.7 107.0,138.0 118.3,139.9 116.4,128.6 127.1,124.7" fill="#ffb300" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<line x1="144.3" y1="175.9" x2="214.3" y2="175.9" stroke="#ffb300" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="207.0" y1="179.3" x2="214.3" y2="175.9" stroke="#ffb300" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="207.0" y1="172.5" x2="214.3" y2="175.9" stroke="#ffb300" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="144.3" y1="135.9" x2="214.3" y2="135.9" stroke="#ffb300" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="207.0" y1="139.3" x2="214.3" y2="135.9" stroke="#ffb300" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="207.0" y1="132.5" x2="214.3" y2="135.9" stroke="#ffb300" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="144.3" y1="95.9" x2="214.3" y2="95.9" stroke="#ffb300" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="207.0" y1="99.3" x2="214.3" y2="95.9" stroke="#ffb300" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="207.0" y1="92.5" x2="214.3" y2="95.9" stroke="#ffb300" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="144.3" y1="55.9" x2="214.3" y2="55.9" stroke="#ffb300" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="207.0" y1="59.3" x2="214.3" y2="55.9" stroke="#ffb300" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="207.0" y1="52.5" x2="214.3" y2="55.9" stroke="#ffb300" stroke-width="1.8" stroke-linecap="round"/>
+<polygon points="294.3,45.9 285.1,46.5 276.2,48.3 267.5,51.2 259.3,55.3 251.7,60.3 244.8,66.4 238.7,73.3 233.7,80.9 229.6,89.1 226.7,97.8 224.9,106.7 224.3,115.9 224.9,125.0 226.7,134.0 229.6,142.7 233.7,150.9 238.7,158.5 244.8,165.4 251.7,171.4 259.3,176.5 267.5,180.5 276.2,183.5 285.1,185.3 294.3,185.9" fill="#90caf9" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="294.3,185.9 303.4,185.3 312.4,183.5 321.1,180.5 329.3,176.5 336.9,171.4 343.8,165.4 349.8,158.5 354.9,150.9 359.0,142.7 361.9,134.0 363.7,125.0 364.3,115.9 363.7,106.7 361.9,97.8 359.0,89.1 354.9,80.9 349.8,73.3 343.8,66.4 336.9,60.3 329.3,55.3 321.1,51.2 312.4,48.3 303.4,46.5 294.3,45.9" fill="#37474f" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<line x1="260.0" y1="37.0" x2="328.6" y2="194.7" stroke="#263238" stroke-width="2" stroke-linecap="round" stroke-dasharray="6 3"/>
+<text x="255.2" y="30.2" font-size="12" fill="#263238" text-anchor="middle" font-weight="bold">NP</text>
+<text x="333.4" y="209.9" font-size="12" fill="#263238" text-anchor="middle" font-weight="bold">SP</text>
+<text x="259.3" y="120.8" font-size="14" fill="#263238" text-anchor="middle" font-weight="bold">day</text>
+<text x="329.3" y="120.8" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="bold">night</text>
+<text x="294.3" y="243.8" font-size="11" fill="#263238" text-anchor="middle">the half facing the Sun has day; turning West to East carries each place into day and night</text>
+</svg>

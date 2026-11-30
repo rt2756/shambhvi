@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 422 232" width="422" height="232" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<circle cx="211.1" cy="102.0" r="88.0" fill="none" stroke="#263238" stroke-width="2"/>
+<polygon points="211.1,32.0 150.5,137.0 271.7,137.0" fill="#e3f2fd" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<line x1="211.1" y1="32.0" x2="150.5" y2="137.0" stroke="#90caf9" stroke-width="5" stroke-linecap="round"/>
+<line x1="150.5" y1="137.0" x2="271.7" y2="137.0" stroke="#90caf9" stroke-width="5" stroke-linecap="round"/>
+<line x1="271.7" y1="137.0" x2="211.1" y2="32.0" stroke="#90caf9" stroke-width="5" stroke-linecap="round"/>
+<polygon points="218.1,80.0 217.2,76.5 214.6,73.9 211.1,73.0 207.6,73.9 205.1,76.5 204.1,80.0 205.1,83.5 207.6,86.1 211.1,87.0 214.6,86.1 217.2,83.5" fill="#ef9a9a" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="199.1,113.0 198.1,109.5 195.6,106.9 192.1,106.0 188.6,106.9 186.0,109.5 185.1,113.0 186.0,116.5 188.6,119.1 192.1,120.0 195.6,119.1 198.1,116.5" fill="#fff59d" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="237.2,113.0 236.2,109.5 233.7,106.9 230.2,106.0 226.7,106.9 224.1,109.5 223.2,113.0 224.1,116.5 226.7,119.1 230.2,120.0 233.7,119.1 236.2,116.5" fill="#a5d6a7" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="211.1" y="215.8" font-size="11" fill="#8a969c" text-anchor="middle">three mirror strips in a triangle, seen from the end of the tube</text>
+</svg>

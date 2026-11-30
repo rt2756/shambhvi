@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 422 211" width="422" height="211" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<polygon points="44.8,139.0 68.8,139.0 68.8,63.0 44.8,63.0" fill="#e53935" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="51.8,63.0 61.8,63.0 61.8,57.0 51.8,57.0" fill="#cfd8dc" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="56.8" y="79.9" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="bold">+</text>
+<text x="56.8" y="131.9" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="bold">−</text>
+<polygon points="181.8,29.0 181.3,25.1 179.8,21.5 177.4,18.4 174.3,16.0 170.7,14.5 166.8,14.0 162.9,14.5 159.3,16.0 156.2,18.4 153.8,21.5 152.3,25.1 151.8,29.0 152.3,32.9 153.8,36.5 156.2,39.6 159.3,42.0 162.9,43.5 166.8,44.0 170.7,43.5 174.3,42.0 177.4,39.6 179.8,36.5 181.3,32.9" fill="#fff176" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<line x1="162.8" y1="42.0" x2="163.8" y2="27.0" stroke="#263238" stroke-width="1" stroke-linecap="round"/>
+<line x1="170.8" y1="42.0" x2="169.8" y2="27.0" stroke="#263238" stroke-width="1" stroke-linecap="round"/>
+<polygon points="163.8,27.0 166.8,23.0 169.8,27.0" fill="#e3f2fd" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="157.8,59.0 175.8,59.0 175.8,43.0 157.8,43.0" fill="#cfd8dc" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="162.8,59.0 170.8,59.0 168.8,64.0 164.8,64.0" fill="#90a4ae" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<line x1="56.8" y1="57.0" x2="56.8" y2="41.0" stroke="#37474f" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="56.8" y1="41.0" x2="206.8" y2="41.0" stroke="#37474f" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="206.8" y1="41.0" x2="206.8" y2="51.0" stroke="#37474f" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="206.8" y1="51.0" x2="175.8" y2="51.0" stroke="#37474f" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="166.8" y1="64.0" x2="166.8" y2="81.0" stroke="#37474f" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="166.8" y1="81.0" x2="256.8" y2="81.0" stroke="#37474f" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="256.8" y1="81.0" x2="256.8" y2="121.0" stroke="#37474f" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="56.8" y1="139.0" x2="56.8" y2="161.0" stroke="#37474f" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="56.8" y1="161.0" x2="356.8" y2="161.0" stroke="#37474f" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="356.8" y1="161.0" x2="356.8" y2="121.0" stroke="#37474f" stroke-width="2.4" stroke-linecap="round"/>
+<polygon points="256.8,127.0 356.8,127.0 356.8,115.0 256.8,115.0" fill="#b0bec5" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="306.8" y="146.8" font-size="11" fill="#263238" text-anchor="middle">a metal key between the free ends</text>
+<circle cx="256.8" cy="121.0" r="3.6" fill="#263238"/>
+<circle cx="356.8" cy="121.0" r="3.6" fill="#263238"/>
+<text x="186.8" y="195.2" font-size="12" fill="#263238" text-anchor="middle" font-weight="bold">the key completes the circuit, so the lamp glows</text>
+</svg>

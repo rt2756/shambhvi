@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 457 158" width="457" height="158" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<polygon points="165.7,36.0 375.7,36.0 375.7,16.0 165.7,16.0" fill="#64b5f6" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="155.7" y="29.9" font-size="11" fill="#263238" text-anchor="end">oxygen, inhaled</text>
+<text x="383.7" y="29.9" font-size="11" fill="#263238" text-anchor="start" font-weight="bold">about 21%</text>
+<polygon points="165.7,64.0 330.7,64.0 330.7,44.0 165.7,44.0" fill="#ef5350" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="155.7" y="57.9" font-size="11" fill="#263238" text-anchor="end">oxygen, exhaled</text>
+<text x="338.7" y="57.9" font-size="11" fill="#263238" text-anchor="start" font-weight="bold">about 16–17%</text>
+<polygon points="165.7,116.0 166.1,116.0 166.1,96.0 165.7,96.0" fill="#64b5f6" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="155.7" y="109.8" font-size="11" fill="#263238" text-anchor="end">carbon dioxide, inhaled</text>
+<text x="174.1" y="109.8" font-size="11" fill="#263238" text-anchor="start" font-weight="bold">about 0.04%</text>
+<polygon points="165.7,144.0 210.7,144.0 210.7,124.0 165.7,124.0" fill="#ef5350" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="155.7" y="137.8" font-size="11" fill="#263238" text-anchor="end">carbon dioxide, exhaled</text>
+<text x="218.7" y="137.8" font-size="11" fill="#263238" text-anchor="start" font-weight="bold">about 4–5%</text>
+</svg>

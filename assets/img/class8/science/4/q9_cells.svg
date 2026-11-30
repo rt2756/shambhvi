@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 404 200" width="404" height="200" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<polygon points="16.4,162.0 136.4,162.0 136.4,102.0 16.4,102.0" fill="#e3f2fd" stroke="#e3f2fd" stroke-width="2" stroke-linejoin="round"/>
+<line x1="16.4" y1="72.0" x2="16.4" y2="162.0" stroke="#263238" stroke-width="2" stroke-linecap="round"/>
+<line x1="136.4" y1="72.0" x2="136.4" y2="162.0" stroke="#263238" stroke-width="2" stroke-linecap="round"/>
+<line x1="16.4" y1="162.0" x2="136.4" y2="162.0" stroke="#263238" stroke-width="2" stroke-linecap="round"/>
+<polygon points="46.4,152.0 54.4,152.0 54.4,52.0 46.4,52.0" fill="#90a4ae" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="98.4,152.0 106.4,152.0 106.4,52.0 98.4,52.0" fill="#d4834a" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<line x1="50.4" y1="52.0" x2="50.4" y2="22.0" stroke="#37474f" stroke-width="2" stroke-linecap="round"/>
+<line x1="50.4" y1="22.0" x2="66.4" y2="22.0" stroke="#37474f" stroke-width="2" stroke-linecap="round"/>
+<line x1="102.4" y1="52.0" x2="102.4" y2="22.0" stroke="#37474f" stroke-width="2" stroke-linecap="round"/>
+<line x1="102.4" y1="22.0" x2="86.4" y2="22.0" stroke="#37474f" stroke-width="2" stroke-linecap="round"/>
+<polygon points="66.4,30.0 80.4,30.0 86.4,22.0 80.4,14.0 66.4,14.0" fill="#ffffff" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="36.4" y="141.5" font-size="10" fill="#263238" text-anchor="end">iron</text>
+<text x="116.4" y="141.5" font-size="10" fill="#263238" text-anchor="start">copper</text>
+<text x="76.4" y="184.2" font-size="12" fill="#263238" text-anchor="middle" font-weight="bold">(a) pure water</text>
+<polygon points="256.4,162.0 376.4,162.0 376.4,102.0 256.4,102.0" fill="#fff9c4" stroke="#e3f2fd" stroke-width="2" stroke-linejoin="round"/>
+<line x1="256.4" y1="72.0" x2="256.4" y2="162.0" stroke="#263238" stroke-width="2" stroke-linecap="round"/>
+<line x1="376.4" y1="72.0" x2="376.4" y2="162.0" stroke="#263238" stroke-width="2" stroke-linecap="round"/>
+<line x1="256.4" y1="162.0" x2="376.4" y2="162.0" stroke="#263238" stroke-width="2" stroke-linecap="round"/>
+<polygon points="286.4,152.0 294.4,152.0 294.4,52.0 286.4,52.0" fill="#90a4ae" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="338.4,152.0 346.4,152.0 346.4,52.0 338.4,52.0" fill="#d4834a" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<line x1="290.4" y1="52.0" x2="290.4" y2="22.0" stroke="#37474f" stroke-width="2" stroke-linecap="round"/>
+<line x1="290.4" y1="22.0" x2="306.4" y2="22.0" stroke="#37474f" stroke-width="2" stroke-linecap="round"/>
+<line x1="342.4" y1="52.0" x2="342.4" y2="22.0" stroke="#37474f" stroke-width="2" stroke-linecap="round"/>
+<line x1="342.4" y1="22.0" x2="326.4" y2="22.0" stroke="#37474f" stroke-width="2" stroke-linecap="round"/>
+<polygon points="306.4,30.0 320.4,30.0 326.4,22.0 320.4,14.0 306.4,14.0" fill="#ffffff" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="276.4" y="141.5" font-size="10" fill="#263238" text-anchor="end">iron</text>
+<text x="356.4" y="141.5" font-size="10" fill="#263238" text-anchor="start">copper</text>
+<text x="316.4" y="184.2" font-size="12" fill="#263238" text-anchor="middle" font-weight="bold">(b) lemon juice</text>
+</svg>

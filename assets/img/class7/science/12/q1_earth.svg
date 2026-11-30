@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 268 226" width="268" height="226" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<polygon points="184.0,45.9 174.9,46.5 165.9,48.3 157.2,51.2 149.0,55.3 141.4,60.3 134.5,66.4 128.5,73.3 123.4,80.9 119.3,89.1 116.4,97.8 114.6,106.7 114.0,115.9 114.6,125.0 116.4,134.0 119.3,142.7 123.4,150.9 128.5,158.5 134.5,165.4 141.4,171.4 149.0,176.5 157.2,180.5 165.9,183.5 174.9,185.3 184.0,185.9" fill="#90caf9" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="184.0,185.9 193.1,185.3 202.1,183.5 210.8,180.5 219.0,176.5 226.6,171.4 233.5,165.4 239.5,158.5 244.6,150.9 248.7,142.7 251.6,134.0 253.4,125.0 254.0,115.9 253.4,106.7 251.6,97.8 248.7,89.1 244.6,80.9 239.5,73.3 233.5,66.4 226.6,60.3 219.0,55.3 210.8,51.2 202.1,48.3 193.1,46.5 184.0,45.9" fill="#37474f" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<line x1="218.3" y1="37.0" x2="149.7" y2="194.7" stroke="#263238" stroke-width="2" stroke-linecap="round" stroke-dasharray="6 3"/>
+<text x="223.1" y="30.2" font-size="12" fill="#263238" text-anchor="middle" font-weight="bold">NP</text>
+<text x="144.9" y="209.9" font-size="12" fill="#263238" text-anchor="middle" font-weight="bold">SP</text>
+<line x1="14.0" y1="165.9" x2="94.0" y2="165.9" stroke="#ffb300" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="86.7" y1="169.3" x2="94.0" y2="165.9" stroke="#ffb300" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="86.7" y1="162.5" x2="94.0" y2="165.9" stroke="#ffb300" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="14.0" y1="115.9" x2="94.0" y2="115.9" stroke="#ffb300" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="86.7" y1="119.3" x2="94.0" y2="115.9" stroke="#ffb300" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="86.7" y1="112.5" x2="94.0" y2="115.9" stroke="#ffb300" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="14.0" y1="65.9" x2="94.0" y2="65.9" stroke="#ffb300" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="86.7" y1="69.3" x2="94.0" y2="65.9" stroke="#ffb300" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="86.7" y1="62.5" x2="94.0" y2="65.9" stroke="#ffb300" stroke-width="1.8" stroke-linecap="round"/>
+<text x="54.0" y="45.8" font-size="11" fill="#263238" text-anchor="middle" font-weight="bold">sunlight</text>
+</svg>

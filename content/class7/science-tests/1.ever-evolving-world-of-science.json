@@ -1,0 +1,421 @@
+{
+ "title": "1. The Ever-Evolving World of Science",
+ "tests": [
+  {
+   "q": [
+    {
+     "t": "Which best describes science?",
+     "o": [
+      "A way of finding things out by asking questions and testing ideas",
+      "A list of facts to learn by heart",
+      "Whatever a famous person says",
+      "Only experiments done in a laboratory"
+     ],
+     "e": "Science is a process: curiosity, questions, experiments and evidence. The facts come out of that process."
+    },
+    {
+     "t": "What is an observation?",
+     "o": [
+      "Something you notice with your senses or measure",
+      "A guess about why something happens",
+      "The final answer to a question",
+      "An opinion about what is best"
+     ],
+     "e": "Observing means noticing or measuring what is really there, like seeing a stain change colour."
+    },
+    {
+     "t": "A sensible guess that you can test is called a…",
+     "o": [
+      "hypothesis",
+      "conclusion",
+      "control",
+      "result"
+     ],
+     "e": "A hypothesis is a testable guess. The experiment then checks whether it is supported."
+    },
+    {
+     "t": "Which step comes first in the science loop?",
+     "o": [
+      "Observe",
+      "Conclude",
+      "Test",
+      "Record"
+     ],
+     "e": "You need to notice something before you can ask about it, guess, or test."
+    },
+    {
+     "t": "In a fair test, how many things should you change on purpose?",
+     "o": [
+      "Only one",
+      "Two",
+      "As many as possible",
+      "None at all"
+     ],
+     "e": "If only one thing is different, any change in the result must be due to it."
+    },
+    {
+     "t": "Why do we say science is 'ever-evolving'?",
+     "o": [
+      "New evidence can improve ideas, and answers lead to new questions",
+      "Scientists change their minds for no reason",
+      "Facts in science never change",
+      "It is only about how living things evolve"
+     ],
+     "e": "Ideas are tested against evidence, so better evidence can change them, and every answer raises new questions."
+    },
+    {
+     "t": "Which of these is a question science can test?",
+     "o": [
+      "Does salt water freeze at a lower temperature than plain water?",
+      "Is blue a nicer colour than green?",
+      "Which song is the best ever?",
+      "Is cricket more fun than football?"
+     ],
+     "e": "Freezing temperatures can be measured in an experiment; the others are opinions."
+    },
+    {
+     "t": "What should you do with a result that doesn't match your guess?",
+     "o": [
+      "Record it honestly",
+      "Leave it out",
+      "Change it to match the guess",
+      "Forget the experiment"
+     ],
+     "e": "An unexpected result is still true evidence and shows the guess needs changing."
+    },
+    {
+     "t": "Why do scientists repeat experiments?",
+     "o": [
+      "One result could be a fluke caused by a mistake or luck",
+      "To make the experiment last longer",
+      "Because the first result is always wrong",
+      "To use up materials"
+     ],
+     "e": "If a repeated experiment gives the same result, we can trust it much more."
+    },
+    {
+     "t": "Haldi turns red with soap. Which chapter this year explains why?",
+     "o": [
+      "Acidic, basic and neutral substances",
+      "Heat transfer",
+      "Light: shadows and reflections",
+      "Time and motion"
+     ],
+     "e": "Soap is a base and haldi is an indicator; Chapter 2 is about acids, bases and indicators."
+    }
+   ]
+  },
+  {
+   "q": [
+    {
+     "t": "Seeds on wet cotton in a sunny window sprout; seeds on dry cotton in a dark cupboard don't. Why can't we conclude that seeds need water?",
+     "o": [
+      "Water and light were both different, so either could be the cause",
+      "Seeds never need water",
+      "Three days is always too short",
+      "The seeds were all dead"
+     ],
+     "e": "Two things changed at once, so the test was unfair: we can't tell which one caused the difference."
+    },
+    {
+     "t": "In the haldi test, one strip got plain water only. What is that strip called?",
+     "o": [
+      "The control",
+      "The hypothesis",
+      "The conclusion",
+      "The variable"
+     ],
+     "e": "A control shows what happens when nothing special is added, so you can compare."
+    },
+    {
+     "t": "To test whether plants need sunlight, which should be DIFFERENT for the two plants?",
+     "o": [
+      "The amount of light",
+      "The amount of water",
+      "The kind of plant",
+      "The size of the pot"
+     ],
+     "e": "Only the thing being tested (light) changes; everything else stays the same."
+    },
+    {
+     "t": "Why use 10 seeds in each dish instead of 1?",
+     "o": [
+      "One seed might be damaged and mislead you",
+      "More seeds make the dish heavier",
+      "One seed always sprouts",
+      "It is a rule with no reason"
+     ],
+     "e": "With several seeds, you see what usually happens and one odd seed can't fool you."
+    },
+    {
+     "t": "Why should you write results down straight away?",
+     "o": [
+      "Memory can change what we think we saw",
+      "It looks neat",
+      "Results disappear after an hour",
+      "Teachers don't allow memory"
+     ],
+     "e": "Writing at once keeps the record exact and honest, uncoloured by what you expected."
+    },
+    {
+     "t": "People long believed the Sun went round the Earth. Why did that idea change?",
+     "o": [
+      "Careful observations of planets did not fit it",
+      "A king ordered it to change",
+      "The Sun changed its path",
+      "People got bored of the old idea"
+     ],
+     "e": "Better evidence showed the old idea did not fit, so it was replaced by a better one: science improving."
+    },
+    {
+     "t": "Which chapters both use the idea of shadows?",
+     "o": [
+      "Light (11) and Earth, Moon and the Sun (12)",
+      "Acids (2) and Adolescence (6)",
+      "Heat (7) and Metals (4)",
+      "Plants (10) and Electricity (3)"
+     ],
+     "e": "The Earth and Moon cast shadows, which cause eclipses."
+    },
+    {
+     "t": "Which of these changes can be reversed?",
+     "o": [
+      "Ice melting",
+      "A fruit ripening",
+      "A torch battery running out",
+      "Paper burning"
+     ],
+     "e": "Melted ice can be frozen again; the others form new substances that can't be turned back."
+    },
+    {
+     "t": "How did people tell the time before clocks?",
+     "o": [
+      "From the shadows cast by the Sun",
+      "From the colour of the sky only",
+      "By counting stars in daytime",
+      "From the temperature of water"
+     ],
+     "e": "A stick's shadow changes length and direction as the Sun moves, so it shows the time of day."
+    },
+    {
+     "t": "Which is the best testable version of 'Do plants like music?'",
+     "o": [
+      "Do bean plants grow taller in two weeks if music is played to them daily?",
+      "Are plants happy?",
+      "Which music is the best?",
+      "Do plants like people?"
+     ],
+     "e": "It names what to measure (height), for how long, and what to change (music)."
+    }
+   ]
+  },
+  {
+   "q": [
+    {
+     "t": "Sana puts salt water in a wide plate in the Sun and plain water in a narrow glass in the shade, to see which evaporates faster. What is wrong?",
+     "o": [
+      "She changed the container and the place as well as the salt",
+      "Nothing, it is a fair test",
+      "She should use only salt water",
+      "Evaporation can't be measured"
+     ],
+     "e": "A wide plate and sunshine both speed up evaporation, so she can't tell if the salt made any difference."
+    },
+    {
+     "t": "Kabir's narrow-wing plane flew 6 m once and the wide-wing plane 4 m once. What should he do before concluding?",
+     "o": [
+      "Throw each plane several times the same way and compare",
+      "Conclude at once that narrow wings are better",
+      "Throw only the narrow-wing plane again",
+      "Change the paper too"
+     ],
+     "e": "One throw each could be luck; repeating shows the usual distance."
+    },
+    {
+     "t": "Arjun drops a big and a small stone together and they land at the same time. His guess was 'heavier things fall faster.' What is the right conclusion?",
+     "o": [
+      "His guess is not supported by this test",
+      "His guess is proved right",
+      "The experiment failed and should be ignored",
+      "Stones can't be used for experiments"
+     ],
+     "e": "The result didn't match the guess, so honestly the guess is not supported."
+    },
+    {
+     "t": "Ravi gives fertiliser to a plant on a sunny balcony and none to a plant in his dark room. Why is this unfair?",
+     "o": [
+      "Light is different as well as fertiliser",
+      "Fertiliser never helps plants",
+      "He used two plants",
+      "Balconies are too windy"
+     ],
+     "e": "Two things changed, so any difference in height could come from either."
+    },
+    {
+     "t": "Why does heat transfer (Ch 7) link to the Earth and Sun (Ch 12)?",
+     "o": [
+      "The Sun's heat evaporates water from the seas, which later falls as rain",
+      "The Earth produces all its own heat",
+      "The Moon heats the Earth",
+      "Heat only flows in kitchens"
+     ],
+     "e": "Heat from the Sun drives evaporation and the water cycle."
+    },
+    {
+     "t": "Why does Electricity (Ch 3) connect to Metals and non-metals (Ch 4)?",
+     "o": [
+      "Whether a material lets a bulb glow helps tell a metal from a non-metal",
+      "Both chapters are about plants",
+      "Metals produce electricity on their own",
+      "Non-metals always make bulbs glow"
+     ],
+     "e": "Metals let electricity pass, so they complete a circuit; most non-metals do not."
+    },
+    {
+     "t": "Which question best leads to a fair test?",
+     "o": [
+      "Does bread go mouldy faster in a warm place than in a cool place?",
+      "Is mould bad?",
+      "What is mould?",
+      "Do people like mouldy bread?"
+     ],
+     "e": "It tells you what to change (warmth) and what to watch (mould), so you can set up a fair test."
+    },
+    {
+     "t": "An experiment gives a surprising result. What should a scientist do first?",
+     "o": [
+      "Check the setup and repeat it",
+      "Throw the result away",
+      "Report it as proved straight away",
+      "Change the result to the expected one"
+     ],
+     "e": "A surprise might be a mistake or a real discovery; repeating with a checked setup tells you which."
+    },
+    {
+     "t": "Why are LED lamps better for the environment?",
+     "o": [
+      "They give the same light using less electricity",
+      "They never need electricity",
+      "They are made of plants",
+      "They make no light"
+     ],
+     "e": "Less electricity means less fuel burnt in power stations, so less pollution."
+    },
+    {
+     "t": "Which shows science helping to solve an environmental problem?",
+     "o": [
+      "Learning that burning fuels warms the Earth, so we switch to cleaner energy",
+      "Throwing old batteries in the garbage",
+      "Leaving lights on all day",
+      "Cutting forests for more space"
+     ],
+     "e": "To fix a problem we must understand its cause; science provides that understanding."
+    }
+   ]
+  },
+  {
+   "q": [
+    {
+     "t": "To test whether a candle burns longer under a big jar than a small jar, what must stay the same?",
+     "o": [
+      "The kind and size of candle and the moment the jars are put over",
+      "The size of the jar",
+      "Nothing needs to stay the same",
+      "Only the colour of the jars"
+     ],
+     "e": "The jar size is the one thing changed; candles and timing must match so the jar is the only cause."
+    },
+    {
+     "t": "You test 10 seeds with water and 10 without. 9 of the watered seeds sprout and 1 unwatered seed sprouts. What is the best conclusion?",
+     "o": [
+      "Seeds need water to sprout (the one odd seed doesn't change the overall pattern)",
+      "Water makes no difference",
+      "Seeds sprout better without water",
+      "The experiment proves nothing"
+     ],
+     "e": "Most watered seeds sprouted and nearly all dry ones didn't; using many seeds lets you see the usual pattern."
+    },
+    {
+     "t": "A test compares fertiliser on Plant A and none on Plant B, both in the same sunny spot with the same water. A grows taller. What else would make the conclusion stronger?",
+     "o": [
+      "Using several plants in each group",
+      "Moving Plant B to the dark",
+      "Giving Plant A more water",
+      "Measuring only Plant A"
+     ],
+     "e": "With many plants per group, one unusually strong or weak plant can't decide the result."
+    },
+    {
+     "t": "Riya mixes haldi with lemon juice and it stays yellow; with soap it turns red. Which new question follows most naturally?",
+     "o": [
+      "What other substances turn haldi red?",
+      "Why is haldi a spice?",
+      "Is soap tasty?",
+      "Why is lemon yellow?"
+     ],
+     "e": "Each answer raises a new question: if soap turns haldi red, which other things do too, and why?"
+    },
+    {
+     "t": "Why do the light and shadows chapter and the time chapter belong together?",
+     "o": [
+      "A stick's shadow moves as the Sun moves, so shadows can measure time",
+      "Light is faster than time",
+      "Shadows stop clocks",
+      "Clocks make shadows"
+     ],
+     "e": "A sundial uses the straight-line travel of light (shadows) to measure time."
+    },
+    {
+     "t": "Which statement about science is TRUE?",
+     "o": [
+      "A well-tested idea can still be improved if new evidence appears",
+      "Once in a book, an idea can never change",
+      "Science only happens in laboratories",
+      "Experiments must always match our guesses"
+     ],
+     "e": "Science is ever-evolving: ideas stay open to better evidence."
+    },
+    {
+     "t": "Why does a growing body (Ch 6) connect to life processes in animals (Ch 9)?",
+     "o": [
+      "Growing needs food, breathing and blood to carry nutrients",
+      "Bodies grow without food",
+      "Animals don't grow",
+      "Only plants need food"
+     ],
+     "e": "Growth uses nutrients, which need eating, breathing and circulation: the life processes."
+    },
+    {
+     "t": "Which answer could fit the question 'How many legs do seven ants have?'",
+     "o": [
+      "42",
+      "28",
+      "56",
+      "14"
+     ],
+     "e": "An ant has 6 legs, so 7 × 6 = 42."
+    },
+    {
+     "t": "In 'Question the answer', why is it useful to invent questions for an answer like 'Just add some milk'?",
+     "o": [
+      "It trains you to imagine many situations, like imagining possible explanations in science",
+      "It tests your spelling",
+      "There is only one right question",
+      "It teaches you to cook"
+     ],
+     "e": "Thinking of many possible questions is the same creative skill as thinking of many possible causes."
+    },
+    {
+     "t": "Two strips of haldi cloth are tested: one with soap, one with lemon juice, and there is no plain-water strip. What is missing?",
+     "o": [
+      "A control, to show what happens with nothing special added",
+      "A second soap strip",
+      "A hypothesis written in red",
+      "Nothing is missing"
+     ],
+     "e": "Without the plain-water strip you can't be sure the soap, rather than just the wetting, caused the change."
+    }
+   ]
+  }
+ ]
+}

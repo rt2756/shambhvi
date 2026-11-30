@@ -119,7 +119,7 @@ batch's *Done* entry saying why it is fine (e.g. "no figures: a chapter on numbe
 - [x] Ch 7 Shapes and patterns · Ch 10 Symmetrical designs · Ch 11 Grandmother's quilt (figure-heavy) (2026-11-29)
 - [x] Ch 8 Weight and capacity · Ch 9 Coconut farm (2026-11-29)
 - [x] Ch 12 Racing seconds · Ch 13 Animal jumps (2026-11-29)
-- [ ] Ch 14 Maps and locations · Ch 15 Data through pictures
+- [x] Ch 14 Maps and locations · Ch 15 Data through pictures (2026-11-30) — **class 5 maths done; Phase 1 (all maths) done**
 
 ### Phase 2 — science and English (later; plan the details when Phase 1 is done)
 
@@ -127,20 +127,26 @@ Do **not** start these until all maths boxes are ticked. Then, as for maths, fir
 pilot chapter** per subject, get the user's approval, and add it to `PILOTS` in `tools/check_notes.py`
 so the soft check compares against it.
 
-- [ ] **Science pilot:** pick one class 7 science chapter with diagrams (e.g. Ch 11 Light: shadows &
+- [x] **Science pilot:** pick one class 7 science chapter with diagrams (e.g. Ch 11 Light: shadows &
   reflections), rewrite it to the standard, user reviews, then set it as the science pilot.
-- [ ] **English grammar pilot:** one grammar lesson rewritten with a Check yourself set; user reviews.
+  - 2026-11-30: written; **approved by the user 2026-11-30 and set in `PILOTS`** — `content/class7/science/11.light-shadows-reflections.md`
+    (27 Check yourself + 13 exercises, 14 figures from `tools/figures/class7_science_11.py`, checker passes).
+- [x] **English grammar pilot:** one grammar lesson rewritten with a Check yourself set; user reviews.
+  - 2026-11-30: written; **approved by the user 2026-11-30 and set in `PILOTS`** — `content/grammar/notes/9.subject-verb-agreement.md`
+    (taught in class 7–8; 31 Check yourself in 7 sets + 21 exercises, all our own sentences, ~4,000 words, no figures).
+    `tools/check_notes.py` now checks `grammar/notes` too (`python3 tools/check_notes.py grammar`); a grammar lesson
+    counts as rewritten once it has `## Exercises — try first`.
 
 **Class 7 science** (*Curiosity*) — Ch 1 *The Ever-Evolving World of Science* is in the book but
 **missing from both the notes and the tests**: write `1.<name>.md` and its 4-level test file and add
 both to their manifests (run `python3 tools/check_tests.py 7-science`).
-- [ ] Ch 1 The Ever-Evolving World of Science (new notes + test) · Ch 2 Acidic, basic & neutral · Ch 3 Electricity: circuits & components
-- [ ] Ch 4 Metals & non-metals · Ch 5 Physical & chemical changes · Ch 6 Adolescence
-- [ ] Ch 7 Heat transfer in nature · Ch 8 Measurement of time & motion · Ch 9 Life processes in animals
-- [ ] Ch 10 Life processes in plants · Ch 11 Light: shadows & reflections · Ch 12 Earth, Moon & the Sun
+- [x] Ch 1 The Ever-Evolving World of Science (new notes + test) · Ch 2 Acidic, basic & neutral · Ch 3 Electricity: circuits & components (2026-11-30)
+- [x] Ch 4 Metals & non-metals · Ch 5 Physical & chemical changes · Ch 6 Adolescence (2026-11-30)
+- [x] Ch 7 Heat transfer in nature · Ch 8 Measurement of time & motion · Ch 9 Life processes in animals (2026-11-30)
+- [x] Ch 10 Life processes in plants · Ch 11 Light: shadows & reflections (the science pilot) · Ch 12 Earth, Moon & the Sun (2026-11-30) — **class 7 science done**
 
 **Class 8 science** (*Curiosity*)
-- [ ] Ch 1 Investigative world of science · Ch 2 The invisible living world · Ch 3 Health · Ch 4 Electricity — magnetic and heating effects
+- [x] Ch 1 Investigative world of science · Ch 2 The invisible living world · Ch 3 Health · Ch 4 Electricity — magnetic and heating effects (2026-11-30)
 - [ ] Ch 5 Exploring forces · Ch 6 Pressure, winds, storms and cyclones · Ch 7 Particulate nature of matter
 - [ ] Ch 8 Elements, compounds and mixtures · Ch 9 Solutes, solvents and solutions · Ch 10 Light — mirrors and lenses
 - [ ] Ch 11 Keeping time with the skies · Ch 12 How nature works in harmony · Ch 13 Our home — Earth
@@ -622,6 +628,20 @@ with nothing but the question in front of her:
   of 25" (2, 3, 6, 10, 15, 30); Q11 shows "divisible by 10 only" is empty. Book quirk: Ch 13 Let Us Do Q1 and Q7 label two
   parts "(f)". Exercises: Ch 12 the last ten-question block's Q4–Q10; Ch 13 Q7–Q11.
 
+- 2026-11-30 — Class 5 maths Ch 14 and Ch 15 rewritten to the notes standard (27 + 19 Check-yourself answers, 18 + 14
+  exercises; 11 + 7 figures from `tools/figures/class5_math_{14,15}.py`). **All 15 class 5 maths chapters, and so all of
+  Phase 1 (maths, classes 5–10), are now in the new style** (class 5 page: 209 figures, 1,156 Show-answer blocks). Checker
+  passes; soft warnings left: Ch 14 "avg words per answer" (24), Ch 15 the same (20) plus sections and steps (a short data
+  chapter of one-line reads off a graph). Both chapters are entirely picture-based in the book (camp, room, street map, Delhi
+  metro map, ant grid, zoo grid; TV table, pictographs, routines, food-wastage graph, picture of children), so all maps and
+  data are our own; the metro is a made-up city (Tower to Court) so no real station counts are claimed. The true/false
+  statements are evaluated by the script on the list of children the picture is drawn from.
+
+- 2026-11-30 — **Class 7 science rewritten to the standard** (all 12 chapters; Ch 1 notes and test new). Science pilot
+  (Ch 11) and grammar pilot (lesson 9, subject–verb agreement) approved and set in `PILOTS`. `check_notes.py` now covers
+  `grammar/notes`; `check_tests.py` skips the per-class `manifest-class<N>.json` files. Science syllabus pages no longer
+  mention the removed practice-set pages. Class 8 science Ch 1–4 also rewritten. Not committed yet.
+
 ## Learnings
 
 - Always check the chapter list against the PDF in `ncert_books/class_<N>/` — books changed a lot.
@@ -849,3 +869,57 @@ with nothing but the question in front of her:
 - Class 5 PDF: Ch 12 PDF 171–179, Ch 13 180–186, Ch 14 starts at 187.
 - `class5_math_12.py` has `clock()` (hour, minute and seconds hands from a time) and `timeline()` (flat hops with a minimum
   width so labels fit); `class5_math_13.py` has `jump_line()` (two jump sizes, common landings computed) and a divisibility Venn.
+- Class 5 PDF: Ch 14 PDF 187–194, Ch 15 195–206; learning-material sheets follow.
+- `class5_math_14.py` has `direction(a, b)` (8-point compass direction between grid points), a street-map drawer and a
+  metro-route finder (`routes()`, all simple paths with their line changes); `class5_math_15.py` has `pictograph()` (asserts
+  icons × scale) and `bar_graph()`.
+- Science Ch 11 (class 7) PDF 173–188, no answer key. In-chapter questions (asked inside the activities and the
+  Table 11.1/11.2 predict-and-observe tables) became the Check yourself sets; "Let Us Enhance Our Learning" = Exercises.
+  `class7_science_11.py` has `ray()`, `lamp()`, `shadow_scene()` (shadow size by similar triangles, asserted),
+  `reflect()` and `trace()` (a ray bounced mirror by mirror, for periscopes) — reuse for any ray-diagram chapter.
+- marked.js: a `]` inside image alt text breaks the image (it showed as plain text). Never put brackets in alt text.
+- Grammar lessons have no book, so their `notes_coverage.json` counts are the lesson's own questions. `check_tests.py`
+  used to report every `manifest-class<N>.json` in `grammar/tests` as "not in manifest"; it now skips `manifest*` files.
+- Class 7 science Ch 1 (PDF 21–26) is a welcome chapter with one activity and no questions: the notes teach the way of
+  thinking it describes (science loop, fair tests with a control, repeating, honest records) with our own questions, and the
+  "Question the answer" activity became Exercises 1–4. Soft warning on Try-this count (3 vs the pilot's 10) is fine for an
+  introduction. `class7_science_1.py` has a step-cycle and a chapter-link map. The science syllabus pages no longer
+  mention the removed "practice set" pages.
+- Class 7 science Ch 2 PDF 27–42 (no answer key; Q3 strips: P green = basic, Q unchanged = neutral, R red = acidic).
+  `class7_science_2.py` has `colour(indicator, nature)` (litmus, red rose, turmeric rules) — reuse it for any later
+  indicator picture so colours are never typed by hand. The site supports `> [!CAUTION]` callouts.
+- Class 7 science Ch 3 PDF 43–60. Book picture answers: Table 3.1 arrangements 1 and 6 glow; Fig 3.20 only (c) fails
+  (battery against the LED); Fig 3.21 cells joined − to − (no glow); Fig 3.18 is one loop (both lamps need S1 and S2 ON).
+  `class7_science_3.py` has a circuit toolkit: `Loop(...)` + `draw_loop()` draws a one-loop diagram from a part list and
+  `Loop.glows()` decides from the same list; `p_cell`/`p_lamp`/`p_led`/`wire` draw picture-style parts and `wired()`
+  (union-find) decides if a picture lamp glows. Reuse for any later circuit chapter (class 8 electricity).
+- Class 7 science Ch 4 PDF 61–76. Q7 flowchart: red litmus → blue so the ash is basic → a metal (magnesium); blue litmus
+  no change. Q8's list includes iron and copper. `class7_science_4.py` imports `colour` from `class7_science_2.py`.
+  A practice question outside a `### Check yourself` heading is not counted: give every in-chapter question set its heading.
+- Class 7 science Ch 5 PDF 77–92. Fig 5.11: lime water milky in (a) vinegar + baking soda and (d) lemon juice + baking soda.
+  Table 5.2 (reversible?) folded into the Table 5.1 parts. The soft check's "answers giving reasons" counts words like
+  because/since/so: write the reason into the sentence ("Physical, since no new substance forms"), not only in brackets.
+- Class 7 science Ch 6 PDF 93–108 (Q2 pictures: (i) junk food, (ii) a thali). Soft warning on Try-this count is expected
+  for this chapter (only one class activity in the book). Kept the book's calm, factual tone on puberty and menstruation.
+- Class 7 science Ch 7 PDF 109–124. Book picture answers: Fig 7.14 (c) A good, B poor; Fig 7.15 candle between II and III
+  → (d); Fig 7.16 (a) higher (heated at the bottom, bulb high). Table 7.4 is blank in the book: the notes use our own
+  sample readings (soil +10 °C, water +4 °C in 20 min) and say so.
+- Class 7 science Ch 8 PDF 125–140. Q7 gaps (uniform 0.8 m/s): 16 m at 20 s, 40 s for 32 m, 60 s and 48 m. Q10 average
+  0.6 m/s; Q11 needs 20 m/s, average 10 m/s. The book's Examples 8.1–8.3 are replaced by our own numbers; Tables 8.1/8.2
+  use our own sample readings, checked in `class7_science_8.py` (pendulum against T = 2π√(L/g)).
+- Class 7 science Ch 9 PDF 141–156. Q1 boxes: food pipe, small intestine, large intestine; Q9 photo: A blue-black,
+  B iodine-brown. `class7_science_9.py` has `iodine_colour(starch_left)` and a test-tube drawer for iodine/starch tests.
+- Class 7 science Ch 10 PDF 157–172. `class7_science_10.py` has `makes_starch(light, chlorophyll, co2, water)`; Q7 answer
+  (only (a) sunlight + CO2 makes starch and oxygen) is asserted from it. Imports `iodine_colour` from `class7_science_9.py`.
+- Class 7 science Ch 12 PDF 189–206. Fig 12.17 (Q1): lit from the left, North Pole tilted away → NP 0 h, SP 24 h.
+  `class7_science_12.py` has `earth()` (lit half faces the Sun, axis drawn) and `pole_light()`; its seasons assertion
+  caught June/December drawn on the wrong sides — keep such assertions.
+- Class 8 science Ch 1 PDF 21–27: welcome chapter; the three "Probe and ponder" questions are Exercises 1–3. Notes teach
+  change / keep the same / measure (puri example) and estimating (8 sand grains per mm³ at 0.5 mm → 8000 per cm³).
+- Class 8 science Ch 2 PDF 28–48 ("Keep the curiosity alive" = exercises). Q1 three-circle answer (asserted in
+  `class8_science_2.py` from a parts table): all three = membrane, cytoplasm; animal+plant = nucleus; plant+bacteria =
+  cell wall; plant only = chloroplast; bacteria only = nucleoid.
+- Class 8 science Ch 3 PDF 48–65. Q7 dengue data: Jan 10 … Jun 40, Jul–Sep 65 (peak), Oct 30, Nov 30, Dec 20 (lowest Jan);
+  Q10 water-borne: hepatitis A, polio, cholera. Avoid the phrase "the book" even in our own activities (checker flags it).
+- Class 8 science Ch 4 PDF 66–81. Fig 4.12: LED glows only in (b) lemon juice; Fig 4.13: all four coils deflect (any
+  current-carrying conductor). Full-circle `carc(..., 0, 360)` does not render in `geo.py`; use `f.circle` for loops.

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 633 196" width="633" height="196" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<line x1="80.6" y1="66.0" x2="584.6" y2="66.0" stroke="#263238" stroke-width="2" stroke-linecap="round"/>
+<text x="68.6" y="70.5" font-size="13" fill="#263238" text-anchor="end" font-weight="bold">Train X</text>
+<polygon points="85.6,66.0 84.1,62.5 80.6,61.0 77.1,62.5 75.6,66.0 77.1,69.5 80.6,71.0 84.1,69.5" fill="#42a5f5" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="169.6,66.0 168.1,62.5 164.6,61.0 161.1,62.5 159.6,66.0 161.1,69.5 164.6,71.0 168.1,69.5" fill="#42a5f5" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="122.6" y="55.9" font-size="11" fill="#263238" text-anchor="middle" font-weight="bold">20</text>
+<polygon points="253.6,66.0 252.1,62.5 248.6,61.0 245.1,62.5 243.6,66.0 245.1,69.5 248.6,71.0 252.1,69.5" fill="#42a5f5" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="206.6" y="55.9" font-size="11" fill="#263238" text-anchor="middle" font-weight="bold">20</text>
+<polygon points="337.6,66.0 336.1,62.5 332.6,61.0 329.1,62.5 327.6,66.0 329.1,69.5 332.6,71.0 336.1,69.5" fill="#42a5f5" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="290.6" y="55.9" font-size="11" fill="#263238" text-anchor="middle" font-weight="bold">20</text>
+<polygon points="421.6,66.0 420.1,62.5 416.6,61.0 413.1,62.5 411.6,66.0 413.1,69.5 416.6,71.0 420.1,69.5" fill="#42a5f5" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="374.6" y="55.9" font-size="11" fill="#263238" text-anchor="middle" font-weight="bold">20</text>
+<polygon points="505.6,66.0 504.1,62.5 500.6,61.0 497.1,62.5 495.6,66.0 497.1,69.5 500.6,71.0 504.1,69.5" fill="#42a5f5" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="458.6" y="55.9" font-size="11" fill="#263238" text-anchor="middle" font-weight="bold">20</text>
+<polygon points="589.6,66.0 588.1,62.5 584.6,61.0 581.1,62.5 579.6,66.0 581.1,69.5 584.6,71.0 588.1,69.5" fill="#42a5f5" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="542.6" y="55.9" font-size="11" fill="#263238" text-anchor="middle" font-weight="bold">20</text>
+<text x="80.6" y="85.5" font-size="10" fill="#263238" text-anchor="middle">0 km</text>
+<text x="584.6" y="85.5" font-size="10" fill="#263238" text-anchor="middle">120 km</text>
+<line x1="80.6" y1="136.0" x2="584.6" y2="136.0" stroke="#263238" stroke-width="2" stroke-linecap="round"/>
+<text x="68.6" y="140.6" font-size="13" fill="#263238" text-anchor="end" font-weight="bold">Train Y</text>
+<polygon points="85.6,136.0 84.1,132.5 80.6,131.0 77.1,132.5 75.6,136.0 77.1,139.5 80.6,141.0 84.1,139.5" fill="#ef5350" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="169.6,136.0 168.1,132.5 164.6,131.0 161.1,132.5 159.6,136.0 161.1,139.5 164.6,141.0 168.1,139.5" fill="#ef5350" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="122.6" y="125.8" font-size="11" fill="#263238" text-anchor="middle" font-weight="bold">20</text>
+<polygon points="232.6,136.0 231.1,132.5 227.6,131.0 224.1,132.5 222.6,136.0 224.1,139.5 227.6,141.0 231.1,139.5" fill="#ef5350" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="196.1" y="125.8" font-size="11" fill="#263238" text-anchor="middle" font-weight="bold">15</text>
+<polygon points="295.6,136.0 294.1,132.5 290.6,131.0 287.1,132.5 285.6,136.0 287.1,139.5 290.6,141.0 294.1,139.5" fill="#ef5350" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="259.1" y="125.8" font-size="11" fill="#263238" text-anchor="middle" font-weight="bold">15</text>
+<polygon points="400.6,136.0 399.1,132.5 395.6,131.0 392.1,132.5 390.6,136.0 392.1,139.5 395.6,141.0 399.1,139.5" fill="#ef5350" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="343.1" y="125.8" font-size="11" fill="#263238" text-anchor="middle" font-weight="bold">25</text>
+<polygon points="484.6,136.0 483.1,132.5 479.6,131.0 476.1,132.5 474.6,136.0 476.1,139.5 479.6,141.0 483.1,139.5" fill="#ef5350" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="437.6" y="125.8" font-size="11" fill="#263238" text-anchor="middle" font-weight="bold">20</text>
+<polygon points="589.6,136.0 588.1,132.5 584.6,131.0 581.1,132.5 579.6,136.0 581.1,139.5 584.6,141.0 588.1,139.5" fill="#ef5350" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="532.1" y="125.8" font-size="11" fill="#263238" text-anchor="middle" font-weight="bold">25</text>
+<text x="80.6" y="155.5" font-size="10" fill="#263238" text-anchor="middle">0 km</text>
+<text x="584.6" y="155.5" font-size="10" fill="#263238" text-anchor="middle">120 km</text>
+<text x="332.6" y="29.9" font-size="11" fill="#8a969c" text-anchor="middle">dots: positions every 10 minutes from 10:00 to 11:00 · numbers: km covered in each 10 minutes</text>
+<text x="332.6" y="180.2" font-size="12" fill="#263238" text-anchor="middle" font-weight="bold">X: equal gaps (uniform)   ·   Y: unequal gaps (non-uniform)</text>
+</svg>

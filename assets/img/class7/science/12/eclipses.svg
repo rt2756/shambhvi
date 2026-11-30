@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 447 310" width="447" height="310" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<polygon points="82.6,70.0 91.3,59.6 78.6,55.0 80.9,41.7 67.6,44.0 63.0,31.4 52.6,40.0 42.3,31.4 37.6,44.0 24.4,41.7 26.7,55.0 14.0,59.6 22.6,70.0 14.0,80.4 26.7,85.0 24.4,98.3 37.6,96.0 42.3,108.6 52.6,100.0 63.0,108.6 67.6,96.0 80.9,98.3 78.6,85.0 91.3,80.4" fill="#ffb300" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="291.6,70.0 291.3,67.7 290.4,65.5 289.0,63.6 287.1,62.2 285.0,61.3 282.6,61.0 280.3,61.3 278.1,62.2 276.3,63.6 274.8,65.5 273.9,67.7 273.6,70.0 273.9,72.3 274.8,74.5 276.3,76.4 278.1,77.8 280.3,78.7 282.6,79.0 285.0,78.7 287.1,77.8 289.0,76.4 290.4,74.5 291.3,72.3" fill="#e0e0e0" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="282.6" y="96.8" font-size="11" fill="#263238" text-anchor="middle" font-weight="bold">Moon</text>
+<polygon points="404.6,70.0 403.9,64.3 401.7,59.0 398.2,54.4 393.6,50.9 388.3,48.7 382.6,48.0 376.9,48.7 371.6,50.9 367.1,54.4 363.6,59.0 361.4,64.3 360.6,70.0 361.4,75.7 363.6,81.0 367.1,85.6 371.6,89.1 376.9,91.3 382.6,92.0 388.3,91.3 393.6,89.1 398.2,85.6 401.7,81.0 403.9,75.7" fill="#90caf9" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="382.6" y="109.8" font-size="11" fill="#263238" text-anchor="middle" font-weight="bold">Earth</text>
+<polygon points="282.6,61.0 432.6,67.0 432.6,73.0 282.6,79.0" fill="#455a64" stroke="#455a64" stroke-width="2" stroke-linejoin="round"/>
+<line x1="92.6" y1="94.0" x2="282.6" y2="79.0" stroke="#ffb300" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="92.6" y1="46.0" x2="282.6" y2="61.0" stroke="#ffb300" stroke-width="1.2" stroke-linecap="round"/>
+<text x="52.6" y="129.8" font-size="11" fill="#263238" text-anchor="middle" font-weight="bold">Sun</text>
+<text x="222.6" y="30.2" font-size="12" fill="#263238" text-anchor="middle" font-weight="bold">solar eclipse: the Moon's shadow falls on the Earth</text>
+<polygon points="82.6,220.0 91.3,209.6 78.6,205.0 80.9,191.7 67.6,194.0 63.0,181.4 52.6,190.0 42.3,181.4 37.6,194.0 24.4,191.7 26.7,205.0 14.0,209.6 22.6,220.0 14.0,230.4 26.7,235.0 24.4,248.3 37.6,246.0 42.3,258.6 52.6,250.0 63.0,258.6 67.6,246.0 80.9,248.3 78.6,235.0 91.3,230.4" fill="#ffb300" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="304.6,220.0 303.9,214.3 301.7,209.0 298.2,204.4 293.6,200.9 288.3,198.7 282.6,198.0 276.9,198.7 271.6,200.9 267.1,204.4 263.6,209.0 261.4,214.3 260.6,220.0 261.4,225.7 263.6,231.0 267.1,235.6 271.6,239.1 276.9,241.3 282.6,242.0 288.3,241.3 293.6,239.1 298.2,235.6 301.7,231.0 303.9,225.7" fill="#90caf9" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="282.6" y="259.9" font-size="11" fill="#263238" text-anchor="middle" font-weight="bold">Earth</text>
+<polygon points="391.6,220.0 391.3,217.7 390.4,215.5 389.0,213.6 387.1,212.2 385.0,211.3 382.6,211.0 380.3,211.3 378.1,212.2 376.3,213.6 374.8,215.5 373.9,217.7 373.6,220.0 373.9,222.3 374.8,224.5 376.3,226.4 378.1,227.8 380.3,228.7 382.6,229.0 385.0,228.7 387.1,227.8 389.0,226.4 390.4,224.5 391.3,222.3" fill="#e0e0e0" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="382.6" y="246.8" font-size="11" fill="#263238" text-anchor="middle" font-weight="bold">Moon</text>
+<polygon points="282.6,198.0 432.6,217.0 432.6,223.0 282.6,242.0" fill="#455a64" stroke="#455a64" stroke-width="2" stroke-linejoin="round"/>
+<line x1="92.6" y1="244.0" x2="282.6" y2="242.0" stroke="#ffb300" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="92.6" y1="196.0" x2="282.6" y2="198.0" stroke="#ffb300" stroke-width="1.2" stroke-linecap="round"/>
+<text x="52.6" y="279.9" font-size="11" fill="#263238" text-anchor="middle" font-weight="bold">Sun</text>
+<text x="222.6" y="180.2" font-size="12" fill="#263238" text-anchor="middle" font-weight="bold">lunar eclipse: the Moon moves into the Earth's shadow</text>
+<text x="222.6" y="293.9" font-size="11" fill="#8a969c" text-anchor="middle">sizes and distances not to scale</text>
+</svg>

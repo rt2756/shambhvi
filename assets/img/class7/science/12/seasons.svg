@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 654 280" width="654" height="280" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<polygon points="352.7,146.0 360.0,137.2 349.2,133.2 351.2,122.0 339.9,123.9 336.0,113.2 327.2,120.5 318.4,113.2 314.4,123.9 303.1,122.0 305.1,133.2 294.3,137.2 301.7,146.0 294.3,154.8 305.1,158.8 303.1,170.0 314.4,168.1 318.4,178.8 327.2,171.5 336.0,178.8 339.9,168.1 351.2,170.0 349.2,158.8 360.0,154.8" fill="#ffb300" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<path d="M557.2,146.0 A230.0,230.0 0 0 0 557.2,146.0" fill="none" stroke="#8a969c" stroke-width="1.2" stroke-dasharray="5 5"/>
+<polygon points="557.2,96.0 550.6,96.4 544.2,97.7 538.0,99.8 532.2,102.7 526.7,106.3 521.8,110.6 517.5,115.6 513.9,121.0 511.0,126.9 508.9,133.1 507.6,139.5 507.2,146.0 507.6,152.5 508.9,158.9 511.0,165.1 513.9,171.0 517.5,176.4 521.8,181.4 526.7,185.7 532.2,189.3 538.0,192.2 544.2,194.3 550.6,195.6 557.2,196.0" fill="#90caf9" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="557.2,196.0 563.7,195.6 570.1,194.3 576.3,192.2 582.2,189.3 587.6,185.7 592.5,181.4 596.8,176.4 600.5,171.0 603.4,165.1 605.5,158.9 606.7,152.5 607.2,146.0 606.7,139.5 605.5,133.1 603.4,126.9 600.5,121.0 596.8,115.6 592.5,110.6 587.6,106.3 582.2,102.7 576.3,99.8 570.1,97.7 563.7,96.4 557.2,96.0" fill="#37474f" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<line x1="530.8" y1="85.5" x2="583.5" y2="206.5" stroke="#263238" stroke-width="2" stroke-linecap="round" stroke-dasharray="6 3"/>
+<text x="526.1" y="78.7" font-size="12" fill="#263238" text-anchor="middle" font-weight="bold">NP</text>
+<text x="588.3" y="221.7" font-size="12" fill="#263238" text-anchor="middle" font-weight="bold">SP</text>
+<text x="557.2" y="246.6" font-size="13" fill="#263238" text-anchor="middle" font-weight="bold">June</text>
+<text x="557.2" y="263.9" font-size="11" fill="#263238" text-anchor="middle">Northern Hemisphere: summer</text>
+<polygon points="97.2,196.0 103.7,195.6 110.1,194.3 116.3,192.2 122.2,189.3 127.6,185.7 132.5,181.4 136.8,176.4 140.5,171.0 143.4,165.1 145.5,158.9 146.7,152.5 147.2,146.0 146.7,139.5 145.5,133.1 143.4,126.9 140.5,121.0 136.8,115.6 132.5,110.6 127.6,106.3 122.2,102.7 116.3,99.8 110.1,97.7 103.7,96.4 97.2,96.0" fill="#90caf9" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="97.2,96.0 90.6,96.4 84.2,97.7 78.0,99.8 72.2,102.7 66.7,106.3 61.8,110.6 57.5,115.6 53.9,121.0 51.0,126.9 48.9,133.1 47.6,139.5 47.2,146.0 47.6,152.5 48.9,158.9 51.0,165.1 53.9,171.0 57.5,176.4 61.8,181.4 66.7,185.7 72.2,189.3 78.0,192.2 84.2,194.3 90.6,195.6 97.2,196.0" fill="#37474f" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<line x1="70.8" y1="85.5" x2="123.5" y2="206.5" stroke="#263238" stroke-width="2" stroke-linecap="round" stroke-dasharray="6 3"/>
+<text x="66.1" y="78.7" font-size="12" fill="#263238" text-anchor="middle" font-weight="bold">NP</text>
+<text x="128.3" y="221.7" font-size="12" fill="#263238" text-anchor="middle" font-weight="bold">SP</text>
+<text x="97.2" y="246.6" font-size="13" fill="#263238" text-anchor="middle" font-weight="bold">December</text>
+<text x="97.2" y="263.9" font-size="11" fill="#263238" text-anchor="middle">Northern Hemisphere: winter</text>
+<text x="327.2" y="29.9" font-size="11" fill="#8a969c" text-anchor="middle">the axis stays tilted the same way all year (sizes and distances not to scale)</text>
+</svg>

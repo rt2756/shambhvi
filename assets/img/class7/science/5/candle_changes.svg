@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 510 218" width="510" height="218" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<polygon points="14.0,204.0 54.0,204.0 54.0,94.0 14.0,94.0" fill="#fff8e1" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="14.0,94.0 54.0,94.0 46.0,88.0 22.0,88.0" fill="#ffe082" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<line x1="34.0" y1="94.0" x2="34.0" y2="76.0" stroke="#263238" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="34.0,78.0 24.0,58.0 34.0,24.0 44.0,58.0" fill="#ffb300" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="54.0,144.0 60.0,144.0 60.0,174.0 54.0,174.0" fill="#fff8e1" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="74.0" y="29.9" font-size="11" fill="#c62828" text-anchor="start" font-weight="bold">wax vapour burns → carbon dioxide, water, heat, light (chemical)</text>
+<text x="74.0" y="61.9" font-size="11" fill="#263238" text-anchor="start">liquid wax evaporates near the flame (physical)</text>
+<text x="74.0" y="87.8" font-size="11" fill="#263238" text-anchor="start">liquid wax rises up the wick (physical)</text>
+<text x="74.0" y="107.8" font-size="11" fill="#263238" text-anchor="start">solid wax melts at the top (physical)</text>
+<text x="74.0" y="163.8" font-size="11" fill="#263238" text-anchor="start">melted wax drips and becomes solid again (physical)</text>
+</svg>

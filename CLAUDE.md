@@ -89,7 +89,8 @@ maths = class 7 Ch 5) — why-explanations, worked examples, callouts, figures, 
 answer length, and how many answers give reasons and steps — and prints `⚠ soft (vs pilot)` when a
 measure is under half the pilot's. `--compare <notes file>` shows the full table. Treat each warning as
 a prompt to look again, not as a rule: improve the chapter, or record why it is fine in `PLAN.md`.
-Science and grammar get their own pilots later. A script can't
+Science's pilot is class 7 Ch 11 (`content/class7/science/11.light-shadows-reflections.md`) and grammar's is
+lesson 9 (`content/grammar/notes/9.subject-verb-agreement.md`), both approved 2026-11-30. A script can't
 judge whether an answer is right or a figure matches the book — check those against the PDF by hand,
 and list any differences from the book's answer key in `PLAN.md`.
 

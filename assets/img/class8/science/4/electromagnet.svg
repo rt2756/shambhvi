@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 538 146" width="538" height="146" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<polygon points="28.2,76.0 208.2,76.0 208.2,64.0 28.2,64.0" fill="#90a4ae" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="52.2" cy="70.0" r="14.0" fill="none" stroke="#d4834a" stroke-width="2"/>
+<circle cx="64.2" cy="70.0" r="14.0" fill="none" stroke="#d4834a" stroke-width="2"/>
+<circle cx="76.2" cy="70.0" r="14.0" fill="none" stroke="#d4834a" stroke-width="2"/>
+<circle cx="88.2" cy="70.0" r="14.0" fill="none" stroke="#d4834a" stroke-width="2"/>
+<circle cx="100.2" cy="70.0" r="14.0" fill="none" stroke="#d4834a" stroke-width="2"/>
+<circle cx="112.2" cy="70.0" r="14.0" fill="none" stroke="#d4834a" stroke-width="2"/>
+<circle cx="124.2" cy="70.0" r="14.0" fill="none" stroke="#d4834a" stroke-width="2"/>
+<circle cx="136.2" cy="70.0" r="14.0" fill="none" stroke="#d4834a" stroke-width="2"/>
+<circle cx="148.2" cy="70.0" r="14.0" fill="none" stroke="#d4834a" stroke-width="2"/>
+<circle cx="160.2" cy="70.0" r="14.0" fill="none" stroke="#d4834a" stroke-width="2"/>
+<circle cx="172.2" cy="70.0" r="14.0" fill="none" stroke="#d4834a" stroke-width="2"/>
+<circle cx="184.2" cy="70.0" r="14.0" fill="none" stroke="#d4834a" stroke-width="2"/>
+<text x="18.2" y="56.9" font-size="14" fill="#e53935" text-anchor="middle" font-weight="bold">N</text>
+<text x="218.2" y="56.9" font-size="14" fill="#1e88e5" text-anchor="middle" font-weight="bold">S</text>
+<circle cx="216.2" cy="86.0" r="5.0" fill="none" stroke="#757575" stroke-width="1.6"/>
+<circle cx="20.2" cy="86.0" r="5.0" fill="none" stroke="#757575" stroke-width="1.6"/>
+<circle cx="216.2" cy="100.0" r="5.0" fill="none" stroke="#757575" stroke-width="1.6"/>
+<circle cx="20.2" cy="100.0" r="5.0" fill="none" stroke="#757575" stroke-width="1.6"/>
+<polygon points="328.2,76.0 508.2,76.0 508.2,64.0 328.2,64.0" fill="#90a4ae" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="352.2" cy="70.0" r="14.0" fill="none" stroke="#d4834a" stroke-width="2"/>
+<circle cx="364.2" cy="70.0" r="14.0" fill="none" stroke="#d4834a" stroke-width="2"/>
+<circle cx="376.2" cy="70.0" r="14.0" fill="none" stroke="#d4834a" stroke-width="2"/>
+<circle cx="388.2" cy="70.0" r="14.0" fill="none" stroke="#d4834a" stroke-width="2"/>
+<circle cx="400.2" cy="70.0" r="14.0" fill="none" stroke="#d4834a" stroke-width="2"/>
+<circle cx="412.2" cy="70.0" r="14.0" fill="none" stroke="#d4834a" stroke-width="2"/>
+<circle cx="424.2" cy="70.0" r="14.0" fill="none" stroke="#d4834a" stroke-width="2"/>
+<circle cx="436.2" cy="70.0" r="14.0" fill="none" stroke="#d4834a" stroke-width="2"/>
+<circle cx="448.2" cy="70.0" r="14.0" fill="none" stroke="#d4834a" stroke-width="2"/>
+<circle cx="460.2" cy="70.0" r="14.0" fill="none" stroke="#d4834a" stroke-width="2"/>
+<circle cx="472.2" cy="70.0" r="14.0" fill="none" stroke="#d4834a" stroke-width="2"/>
+<circle cx="484.2" cy="70.0" r="14.0" fill="none" stroke="#d4834a" stroke-width="2"/>
+<text x="318.2" y="56.9" font-size="14" fill="#1e88e5" text-anchor="middle" font-weight="bold">S</text>
+<text x="518.2" y="56.9" font-size="14" fill="#e53935" text-anchor="middle" font-weight="bold">N</text>
+<circle cx="516.2" cy="86.0" r="5.0" fill="none" stroke="#757575" stroke-width="1.6"/>
+<circle cx="320.2" cy="86.0" r="5.0" fill="none" stroke="#757575" stroke-width="1.6"/>
+<circle cx="516.2" cy="100.0" r="5.0" fill="none" stroke="#757575" stroke-width="1.6"/>
+<circle cx="320.2" cy="100.0" r="5.0" fill="none" stroke="#757575" stroke-width="1.6"/>
+<text x="118.2" y="129.8" font-size="11" fill="#263238" text-anchor="middle" font-weight="bold">current one way: left end N</text>
+<text x="418.2" y="129.8" font-size="11" fill="#263238" text-anchor="middle" font-weight="bold">current reversed: the poles swap</text>
+<text x="268.2" y="29.9" font-size="11" fill="#263238" text-anchor="middle">a coil with an iron nail core attracts paper clips while current flows</text>
+</svg>

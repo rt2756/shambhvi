@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 315 252" width="315" height="252" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<polygon points="43.1,146.0 71.1,146.0 71.1,86.0 43.1,86.0" fill="#1a237e" stroke="#1a237e" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="43.1,146.0 43.6,149.6 45.0,153.0 47.2,155.9 50.1,158.1 53.5,159.5 57.1,160.0 60.7,159.5 64.1,158.1 67.0,155.9 69.2,153.0 70.6,149.6 71.1,146.0" fill="#1a237e" stroke="#1a237e" stroke-width="2" stroke-linejoin="round"/>
+<line x1="43.1" y1="46.0" x2="43.1" y2="146.0" stroke="#263238" stroke-width="2" stroke-linecap="round"/>
+<line x1="71.1" y1="46.0" x2="71.1" y2="146.0" stroke="#263238" stroke-width="2" stroke-linecap="round"/>
+<path d="M43.1,146.0 A14.0,14.0 0 0 0 71.1,146.0" fill="none" stroke="#263238" stroke-width="2"/>
+<text x="57.1" y="184.2" font-size="12" fill="#263238" text-anchor="middle" font-weight="bold">A</text>
+<text x="57.1" y="199.8" font-size="11" fill="#263238" text-anchor="middle">boiled rice</text>
+<polygon points="213.1,146.0 241.1,146.0 241.1,86.0 213.1,86.0" fill="#ef8f2f" stroke="#ef8f2f" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="213.1,146.0 213.6,149.6 215.0,153.0 217.2,155.9 220.1,158.1 223.5,159.5 227.1,160.0 230.7,159.5 234.1,158.1 237.0,155.9 239.2,153.0 240.6,149.6 241.1,146.0" fill="#ef8f2f" stroke="#ef8f2f" stroke-width="2" stroke-linejoin="round"/>
+<line x1="213.1" y1="46.0" x2="213.1" y2="146.0" stroke="#263238" stroke-width="2" stroke-linecap="round"/>
+<line x1="241.1" y1="46.0" x2="241.1" y2="146.0" stroke="#263238" stroke-width="2" stroke-linecap="round"/>
+<path d="M213.1,146.0 A14.0,14.0 0 0 0 241.1,146.0" fill="none" stroke="#263238" stroke-width="2"/>
+<text x="227.1" y="184.2" font-size="12" fill="#263238" text-anchor="middle" font-weight="bold">B</text>
+<text x="227.1" y="199.8" font-size="11" fill="#263238" text-anchor="middle">chewed boiled rice</text>
+<text x="142.1" y="30.2" font-size="12" fill="#263238" text-anchor="middle" font-weight="bold">after adding iodine solution</text>
+<text x="57.1" y="219.8" font-size="11" fill="#1a237e" text-anchor="middle">blue-black:</text>
+<text x="57.1" y="235.8" font-size="11" fill="#1a237e" text-anchor="middle">starch present</text>
+<text x="227.1" y="219.8" font-size="11" fill="#263238" text-anchor="middle">little or no blue-black:</text>
+<text x="227.1" y="235.8" font-size="11" fill="#263238" text-anchor="middle">starch broken down</text>
+</svg>

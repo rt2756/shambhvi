@@ -3,13 +3,15 @@
 
     python3 tools/check_notes.py               # strict check of every rewritten chapter
     python3 tools/check_notes.py class7/math   # only chapters under content/class7/math
+    python3 tools/check_notes.py grammar       # only the grammar lessons (content/grammar/notes)
     python3 tools/check_notes.py --survey      # count book pointers in EVERY notes file (no failure)
     python3 tools/check_notes.py --compare class8/math/4.quadrilaterals.md   # measure a chapter against its pilot
 
 A chapter counts as "rewritten" once it has a "## Exercises — try first" section. Every rewritten
 chapter must be listed in tools/notes_coverage.json with the number of practice questions
 ("check") and end-of-chapter questions ("exercises") the book has; the checker makes sure the
-notes answer exactly that many. Strict checks:
+notes answer exactly that many. (Grammar lessons have no book: their counts are just the lesson's own
+questions, recorded so a question can't silently lose its answer.) Strict checks:
 
   1. no pointers to the book ("the book", NCERT, Example 6, Fig. 5.3, Activity 2, Exercise 5.2,
      "selected", "the rest are similar", ...) outside HTML comments;
@@ -33,7 +35,7 @@ import glob, json, os, re, subprocess, sys, tempfile, filecmp
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CONTENT = os.path.join(ROOT, "content")
 COVERAGE = os.path.join(ROOT, "tools", "notes_coverage.json")
-NOTES_DIRS = ["class*/math", "class*/science"]
+NOTES_DIRS = ["class*/math", "class*/science", "grammar/notes"]
 MIN_WORDS = 2000
 
 BANNED = [
@@ -185,8 +187,10 @@ def check_file(rel, coverage, problems):
 
 # ---------------------------------------------------------------- soft check against the pilot
 # Not rules: warnings when a rewritten chapter is much thinner than the approved pilot for its
-# subject. They never fail the check or block a commit. Science and grammar get a pilot later.
-PILOTS = {"math": "class7/math/5.parallel-and-intersecting-lines.md"}
+# subject. They never fail the check or block a commit.
+PILOTS = {"math": "class7/math/5.parallel-and-intersecting-lines.md",
+          "science": "class7/science/11.light-shadows-reflections.md",     # approved 2026-11-30
+          "grammar": "grammar/notes/9.subject-verb-agreement.md"}           # approved 2026-11-30
 SOFT_RATIO = 0.5          # warn below half the pilot's value
 
 
@@ -215,6 +219,7 @@ def profile(text):
 
 
 def subject_of(rel):
+    if rel.startswith("grammar/"): return "grammar"
     m = re.match(r"class\d+/(math|science)/", rel)
     return m and m.group(1)
 

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 555 158" width="555" height="158" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<polygon points="65.9,116.0 245.9,116.0 245.9,16.0 65.9,16.0" fill="#efebe9" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="185.9,66.0 184.9,58.2 181.9,51.0 177.1,44.8 170.9,40.0 163.7,37.0 155.9,36.0 148.1,37.0 140.9,40.0 134.7,44.8 129.9,51.0 126.9,58.2 125.9,66.0 126.9,73.8 129.9,81.0 134.7,87.2 140.9,92.0 148.1,95.0 155.9,96.0 163.7,95.0 170.9,92.0 177.1,87.2 181.9,81.0 184.9,73.8" fill="#ffffff" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="155.9,42.0 150.9,66.0 155.9,66.0 160.9,66.0" fill="#e53935" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="155.9,90.0 150.9,66.0 155.9,66.0 160.9,66.0" fill="#1e88e5" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="155.9" y="29.5" font-size="10" fill="#263238" text-anchor="middle" font-weight="bold">N</text>
+<line x1="55.9" y1="66.0" x2="255.9" y2="66.0" stroke="#37474f" stroke-width="3" stroke-linecap="round"/>
+<text x="155.9" y="141.8" font-size="11" fill="#263238" text-anchor="middle" font-weight="bold">switch OFF: no current, needle points north</text>
+<polygon points="325.9,116.0 505.9,116.0 505.9,16.0 325.9,16.0" fill="#efebe9" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="445.9,66.0 444.9,58.2 441.9,51.0 437.1,44.8 430.9,40.0 423.7,37.0 415.9,36.0 408.1,37.0 400.9,40.0 394.7,44.8 389.9,51.0 386.9,58.2 385.9,66.0 386.9,73.8 389.9,81.0 394.7,87.2 400.9,92.0 408.1,95.0 415.9,96.0 423.7,95.0 430.9,92.0 437.1,87.2 441.9,81.0 444.9,73.8" fill="#ffffff" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="434.3,50.6 412.7,62.2 415.9,66.0 419.1,69.8" fill="#e53935" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="397.5,81.4 412.7,62.2 415.9,66.0 419.1,69.8" fill="#1e88e5" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="446.5" y="43.8" font-size="10" fill="#263238" text-anchor="middle" font-weight="bold">N</text>
+<line x1="315.9" y1="66.0" x2="515.9" y2="66.0" stroke="#d4834a" stroke-width="3" stroke-linecap="round"/>
+<line x1="335.9" y1="56.0" x2="375.9" y2="56.0" stroke="#e53935" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="368.6" y1="59.4" x2="375.9" y2="56.0" stroke="#e53935" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="368.6" y1="52.6" x2="375.9" y2="56.0" stroke="#e53935" stroke-width="1.8" stroke-linecap="round"/>
+<text x="415.9" y="141.8" font-size="11" fill="#263238" text-anchor="middle" font-weight="bold">switch ON: current flows, needle turns</text>
+</svg>

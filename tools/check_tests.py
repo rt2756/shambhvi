@@ -82,7 +82,8 @@ def main():
         label = f"class{sci.group(1)}/science-tests" if sci else (f"class{c}/tests" if c.isdigit() else f"{c}/tests")
         d = os.path.join(ROOT, f"content/{label}")
         manifest = json.load(open(os.path.join(d, "manifest.json")))
-        on_disk = {os.path.basename(p) for p in glob.glob(os.path.join(d, "*.json"))} - {"manifest.json"}
+        on_disk = {os.path.basename(p) for p in glob.glob(os.path.join(d, "*.json"))
+                   if not os.path.basename(p).startswith("manifest")}   # manifest-class<N>.json are per-class views
         for extra in sorted(on_disk - set(manifest)): problems.append(f"{label}: {extra} not in manifest")
         for f in manifest:
             p = os.path.join(d, f)

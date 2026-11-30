@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 473 184" width="473" height="184" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<polygon points="43.1,114.0 71.1,114.0 71.1,54.0 43.1,54.0" fill="#1a237e" stroke="#1a237e" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="43.1,114.0 43.6,117.6 45.0,121.0 47.2,123.9 50.1,126.1 53.5,127.5 57.1,128.0 60.7,127.5 64.1,126.1 67.0,123.9 69.2,121.0 70.6,117.6 71.1,114.0" fill="#1a237e" stroke="#1a237e" stroke-width="2" stroke-linejoin="round"/>
+<line x1="43.1" y1="14.0" x2="43.1" y2="114.0" stroke="#263238" stroke-width="2" stroke-linecap="round"/>
+<line x1="71.1" y1="14.0" x2="71.1" y2="114.0" stroke="#263238" stroke-width="2" stroke-linecap="round"/>
+<path d="M43.1,114.0 A14.0,14.0 0 0 0 71.1,114.0" fill="none" stroke="#263238" stroke-width="2"/>
+<text x="57.1" y="152.2" font-size="12" fill="#263238" text-anchor="middle" font-weight="bold">A</text>
+<text x="57.1" y="167.8" font-size="11" fill="#263238" text-anchor="middle">chapati pieces</text>
+<polygon points="213.1,114.0 241.1,114.0 241.1,54.0 213.1,54.0" fill="#ef8f2f" stroke="#ef8f2f" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="213.1,114.0 213.6,117.6 215.0,121.0 217.2,123.9 220.1,126.1 223.5,127.5 227.1,128.0 230.7,127.5 234.1,126.1 237.0,123.9 239.2,121.0 240.6,117.6 241.1,114.0" fill="#ef8f2f" stroke="#ef8f2f" stroke-width="2" stroke-linejoin="round"/>
+<line x1="213.1" y1="14.0" x2="213.1" y2="114.0" stroke="#263238" stroke-width="2" stroke-linecap="round"/>
+<line x1="241.1" y1="14.0" x2="241.1" y2="114.0" stroke="#263238" stroke-width="2" stroke-linecap="round"/>
+<path d="M213.1,114.0 A14.0,14.0 0 0 0 241.1,114.0" fill="none" stroke="#263238" stroke-width="2"/>
+<text x="227.1" y="152.2" font-size="12" fill="#263238" text-anchor="middle" font-weight="bold">B</text>
+<text x="227.1" y="167.8" font-size="11" fill="#263238" text-anchor="middle">chewed chapati</text>
+<polygon points="383.1,114.0 411.1,114.0 411.1,54.0 383.1,54.0" fill="#1a237e" stroke="#1a237e" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="383.1,114.0 383.6,117.6 385.0,121.0 387.2,123.9 390.1,126.1 393.5,127.5 397.1,128.0 400.7,127.5 404.1,126.1 407.0,123.9 409.2,121.0 410.6,117.6 411.1,114.0" fill="#1a237e" stroke="#1a237e" stroke-width="2" stroke-linejoin="round"/>
+<line x1="383.1" y1="14.0" x2="383.1" y2="114.0" stroke="#263238" stroke-width="2" stroke-linecap="round"/>
+<line x1="411.1" y1="14.0" x2="411.1" y2="114.0" stroke="#263238" stroke-width="2" stroke-linecap="round"/>
+<path d="M383.1,114.0 A14.0,14.0 0 0 0 411.1,114.0" fill="none" stroke="#263238" stroke-width="2"/>
+<text x="397.1" y="152.2" font-size="12" fill="#263238" text-anchor="middle" font-weight="bold">C</text>
+<text x="397.1" y="167.8" font-size="11" fill="#263238" text-anchor="middle">boiled mashed potato</text>
+</svg>
