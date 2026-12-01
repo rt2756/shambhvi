@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 417 282" width="417" height="282" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<polygon points="79.4,244.0 199.4,244.0 199.4,154.0 79.4,154.0" fill="#ffccbc" stroke="#ffccbc" stroke-width="2" stroke-linejoin="round"/>
+<line x1="79.4" y1="244.0" x2="79.4" y2="124.0" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="199.4" y1="244.0" x2="199.4" y2="124.0" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="79.4" y1="244.0" x2="199.4" y2="244.0" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<polygon points="134.4,214.0 144.4,214.0 144.4,14.0 134.4,14.0" fill="#fff8e1" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="146.4,218.0 145.5,214.5 142.9,211.9 139.4,211.0 135.9,211.9 133.3,214.5 132.4,218.0 133.3,221.5 135.9,224.1 139.4,225.0 142.9,224.1 145.5,221.5" fill="#e53935" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="137.9,218.0 140.9,218.0 140.9,74.0 137.9,74.0" fill="#e53935" stroke="#e53935" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="249.4" cy="74.0" r="8.0" fill="none" stroke="#263238" stroke-width="2"/>
+<line x1="241.4" y1="74.0" x2="147.4" y2="74.0" stroke="#43a047" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="4,3"/>
+<text x="263.4" y="77.5" font-size="10" fill="#263238" text-anchor="start">eye level with the column</text>
+<text x="215.4" y="217.5" font-size="10" fill="#263238" text-anchor="start">bulb under water, not touching</text>
+<text x="215.4" y="235.5" font-size="10" fill="#263238" text-anchor="start">the bottom or the sides</text>
+<text x="139.4" y="265.9" font-size="11" fill="#263238" text-anchor="middle" font-weight="bold">upright, read while still in the water</text>
+</svg>

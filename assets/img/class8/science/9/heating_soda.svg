@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 457 218" width="457" height="218" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<polygon points="33.4,166.0 123.4,166.0 123.4,86.0 33.4,86.0" fill="#bbdefb" stroke="#bbdefb" stroke-width="2" stroke-linejoin="round"/>
+<line x1="33.4" y1="166.0" x2="33.4" y2="56.0" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="123.4" y1="166.0" x2="123.4" y2="56.0" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="33.4" y1="166.0" x2="123.4" y2="166.0" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<polygon points="53.4,166.0 103.4,166.0 91.4,156.0 65.4,156.0" fill="#ffffff" stroke="#90a4ae" stroke-width="2" stroke-linejoin="round"/>
+<text x="78.4" y="186.2" font-size="12" fill="#263238" text-anchor="middle" font-weight="bold">20 °C</text>
+<text x="78.4" y="201.5" font-size="10" fill="#263238" text-anchor="middle">some left at the bottom</text>
+<polygon points="193.4,166.0 283.4,166.0 283.4,86.0 193.4,86.0" fill="#bbdefb" stroke="#bbdefb" stroke-width="2" stroke-linejoin="round"/>
+<line x1="193.4" y1="166.0" x2="193.4" y2="56.0" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="283.4" y1="166.0" x2="283.4" y2="56.0" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="193.4" y1="166.0" x2="283.4" y2="166.0" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<text x="238.4" y="186.2" font-size="12" fill="#263238" text-anchor="middle" font-weight="bold">50 °C</text>
+<text x="238.4" y="201.5" font-size="10" fill="#263238" text-anchor="middle">all dissolved</text>
+<polygon points="353.4,166.0 443.4,166.0 443.4,86.0 353.4,86.0" fill="#bbdefb" stroke="#bbdefb" stroke-width="2" stroke-linejoin="round"/>
+<line x1="353.4" y1="166.0" x2="353.4" y2="56.0" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="443.4" y1="166.0" x2="443.4" y2="56.0" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="353.4" y1="166.0" x2="443.4" y2="166.0" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<text x="398.4" y="186.2" font-size="12" fill="#263238" text-anchor="middle" font-weight="bold">70 °C</text>
+<text x="398.4" y="201.5" font-size="10" fill="#263238" text-anchor="middle">all dissolved</text>
+<text x="238.4" y="29.9" font-size="11" fill="#263238" text-anchor="middle">the same 4 spoons of baking soda, warmed</text>
+</svg>

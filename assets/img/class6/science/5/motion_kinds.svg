@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 188" width="600" height="188" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<circle cx="89.9" cy="34.0" r="7.0" fill="none" stroke="#263238" stroke-width="2"/>
+<circle cx="89.9" cy="60.0" r="7.0" fill="none" stroke="#90a4ae" stroke-width="2"/>
+<circle cx="89.9" cy="86.0" r="7.0" fill="none" stroke="#90a4ae" stroke-width="2"/>
+<circle cx="89.9" cy="112.0" r="7.0" fill="none" stroke="#90a4ae" stroke-width="2"/>
+<circle cx="89.9" cy="138.0" r="7.0" fill="none" stroke="#90a4ae" stroke-width="2"/>
+<line x1="109.9" y1="34.0" x2="109.9" y2="144.0" stroke="#e53935" stroke-width="2" stroke-linecap="round"/>
+<line x1="106.5" y1="136.7" x2="109.9" y2="144.0" stroke="#e53935" stroke-width="2" stroke-linecap="round"/>
+<line x1="113.3" y1="136.7" x2="109.9" y2="144.0" stroke="#e53935" stroke-width="2" stroke-linecap="round"/>
+<text x="89.9" y="171.8" font-size="11" fill="#263238" text-anchor="middle" font-weight="bold">linear: a straight line</text>
+<circle cx="309.9" cy="84.0" r="50.0" fill="none" stroke="#90a4ae" stroke-width="1.4"/>
+<line x1="309.9" y1="84.0" x2="353.2" y2="59.0" stroke="#6d4c41" stroke-width="1.4" stroke-linecap="round"/>
+<circle cx="353.2" cy="59.0" r="7.0" fill="none" stroke="#263238" stroke-width="2"/>
+<path d="M363.6,53.0 A62.0,62.0 0 0 0 278.9,30.3" fill="none" stroke="#e53935" stroke-width="2"/>
+<line x1="286.7" y1="26.5" x2="277.0" y2="31.4" stroke="#e53935" stroke-width="2" stroke-linecap="round"/>
+<line x1="282.0" y1="25.1" x2="277.0" y2="31.4" stroke="#e53935" stroke-width="2" stroke-linecap="round"/>
+<line x1="285.0" y1="31.1" x2="277.0" y2="31.4" stroke="#e53935" stroke-width="2" stroke-linecap="round"/>
+<text x="309.9" y="171.8" font-size="11" fill="#263238" text-anchor="middle" font-weight="bold">circular: round a circle</text>
+<line x1="509.9" y1="14.0" x2="459.9" y2="100.6" stroke="#90a4ae" stroke-width="1.4" stroke-linecap="round"/>
+<circle cx="459.9" cy="100.6" r="7.0" fill="none" stroke="#90a4ae" stroke-width="2"/>
+<line x1="509.9" y1="14.0" x2="509.9" y2="114.0" stroke="#263238" stroke-width="1.4" stroke-linecap="round"/>
+<circle cx="509.9" cy="114.0" r="7.0" fill="none" stroke="#263238" stroke-width="2"/>
+<line x1="509.9" y1="14.0" x2="559.9" y2="100.6" stroke="#90a4ae" stroke-width="1.4" stroke-linecap="round"/>
+<circle cx="559.9" cy="100.6" r="7.0" fill="none" stroke="#90a4ae" stroke-width="2"/>
+<line x1="467.9" y1="117.8" x2="551.9" y2="117.8" stroke="#e53935" stroke-width="2" stroke-linecap="round"/>
+<line x1="544.6" y1="121.2" x2="551.9" y2="117.8" stroke="#e53935" stroke-width="2" stroke-linecap="round"/>
+<line x1="544.6" y1="114.5" x2="551.9" y2="117.8" stroke="#e53935" stroke-width="2" stroke-linecap="round"/>
+<line x1="551.9" y1="117.8" x2="467.9" y2="117.8" stroke="#e53935" stroke-width="2" stroke-linecap="round"/>
+<line x1="475.2" y1="114.5" x2="467.9" y2="117.8" stroke="#e53935" stroke-width="2" stroke-linecap="round"/>
+<line x1="475.2" y1="121.2" x2="467.9" y2="117.8" stroke="#e53935" stroke-width="2" stroke-linecap="round"/>
+<text x="509.9" y="171.8" font-size="11" fill="#263238" text-anchor="middle" font-weight="bold">oscillatory: to and fro</text>
+</svg>

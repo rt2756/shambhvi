@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 431 204" width="431" height="204" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<polygon points="16.8,164.0 176.8,164.0 176.8,44.0 16.8,44.0" fill="#bbdefb" stroke="#bbdefb" stroke-width="2" stroke-linejoin="round"/>
+<line x1="16.8" y1="14.0" x2="16.8" y2="164.0" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="176.8" y1="14.0" x2="176.8" y2="164.0" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="16.8" y1="164.0" x2="176.8" y2="164.0" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<polygon points="84.8,164.0 108.8,164.0 108.8,159.0 84.8,159.0" fill="#ffd54f" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<line x1="126.8" y1="124.0" x2="126.8" y2="164.0" stroke="#e53935" stroke-width="2" stroke-linecap="round"/>
+<line x1="123.0" y1="155.8" x2="126.8" y2="164.0" stroke="#e53935" stroke-width="2" stroke-linecap="round"/>
+<line x1="130.6" y1="155.8" x2="126.8" y2="164.0" stroke="#e53935" stroke-width="2" stroke-linecap="round"/>
+<text x="134.8" y="145.5" font-size="10" fill="#e53935" text-anchor="start">weight</text>
+<line x1="66.8" y1="144.0" x2="66.8" y2="134.0" stroke="#1e88e5" stroke-width="2" stroke-linecap="round"/>
+<line x1="70.6" y1="142.2" x2="66.8" y2="134.0" stroke="#1e88e5" stroke-width="2" stroke-linecap="round"/>
+<line x1="63.0" y1="142.2" x2="66.8" y2="134.0" stroke="#1e88e5" stroke-width="2" stroke-linecap="round"/>
+<text x="58.8" y="137.5" font-size="10" fill="#1e88e5" text-anchor="end">upthrust</text>
+<text x="96.8" y="188.2" font-size="12" fill="#263238" text-anchor="middle" font-weight="bold">coin sinks</text>
+<polygon points="256.8,164.0 416.8,164.0 416.8,44.0 256.8,44.0" fill="#bbdefb" stroke="#bbdefb" stroke-width="2" stroke-linejoin="round"/>
+<line x1="256.8" y1="14.0" x2="256.8" y2="164.0" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="416.8" y1="14.0" x2="416.8" y2="164.0" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="256.8" y1="164.0" x2="416.8" y2="164.0" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<polygon points="306.8,74.0 366.8,74.0 366.8,24.0 306.8,24.0" fill="#d7a86e" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<line x1="336.8" y1="49.0" x2="336.8" y2="99.0" stroke="#e53935" stroke-width="2" stroke-linecap="round"/>
+<line x1="333.0" y1="90.8" x2="336.8" y2="99.0" stroke="#e53935" stroke-width="2" stroke-linecap="round"/>
+<line x1="340.6" y1="90.8" x2="336.8" y2="99.0" stroke="#e53935" stroke-width="2" stroke-linecap="round"/>
+<text x="344.8" y="92.5" font-size="10" fill="#e53935" text-anchor="start">weight</text>
+<line x1="286.8" y1="104.0" x2="286.8" y2="54.0" stroke="#1e88e5" stroke-width="2" stroke-linecap="round"/>
+<line x1="290.6" y1="62.2" x2="286.8" y2="54.0" stroke="#1e88e5" stroke-width="2" stroke-linecap="round"/>
+<line x1="283.0" y1="62.2" x2="286.8" y2="54.0" stroke="#1e88e5" stroke-width="2" stroke-linecap="round"/>
+<text x="286.8" y="45.5" font-size="10" fill="#1e88e5" text-anchor="middle">upthrust</text>
+<text x="336.8" y="188.2" font-size="12" fill="#263238" text-anchor="middle" font-weight="bold">wooden block floats</text>
+</svg>

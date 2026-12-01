@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 504 291" width="504" height="291" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<line x1="44.2" y1="22.0" x2="44.2" y2="277.0" stroke="#90a4ae" stroke-width="1" stroke-linecap="round"/>
+<line x1="39.2" y1="22.0" x2="49.2" y2="22.0" stroke="#90a4ae" stroke-width="1" stroke-linecap="round"/>
+<text x="34.2" y="29.1" font-size="9" fill="#90a4ae" text-anchor="end">0 m</text>
+<line x1="39.2" y1="52.0" x2="49.2" y2="52.0" stroke="#90a4ae" stroke-width="1" stroke-linecap="round"/>
+<text x="34.2" y="59.1" font-size="9" fill="#90a4ae" text-anchor="end">10 m</text>
+<line x1="39.2" y1="82.0" x2="49.2" y2="82.0" stroke="#90a4ae" stroke-width="1" stroke-linecap="round"/>
+<text x="34.2" y="89.2" font-size="9" fill="#90a4ae" text-anchor="end">20 m</text>
+<line x1="39.2" y1="112.0" x2="49.2" y2="112.0" stroke="#90a4ae" stroke-width="1" stroke-linecap="round"/>
+<text x="34.2" y="119.2" font-size="9" fill="#90a4ae" text-anchor="end">30 m</text>
+<line x1="39.2" y1="142.0" x2="49.2" y2="142.0" stroke="#90a4ae" stroke-width="1" stroke-linecap="round"/>
+<text x="34.2" y="149.2" font-size="9" fill="#90a4ae" text-anchor="end">40 m</text>
+<line x1="39.2" y1="172.0" x2="49.2" y2="172.0" stroke="#90a4ae" stroke-width="1" stroke-linecap="round"/>
+<text x="34.2" y="179.2" font-size="9" fill="#90a4ae" text-anchor="end">50 m</text>
+<line x1="39.2" y1="202.0" x2="49.2" y2="202.0" stroke="#90a4ae" stroke-width="1" stroke-linecap="round"/>
+<text x="34.2" y="209.2" font-size="9" fill="#90a4ae" text-anchor="end">60 m</text>
+<line x1="39.2" y1="232.0" x2="49.2" y2="232.0" stroke="#90a4ae" stroke-width="1" stroke-linecap="round"/>
+<text x="34.2" y="239.2" font-size="9" fill="#90a4ae" text-anchor="end">70 m</text>
+<line x1="39.2" y1="262.0" x2="49.2" y2="262.0" stroke="#90a4ae" stroke-width="1" stroke-linecap="round"/>
+<text x="34.2" y="269.1" font-size="9" fill="#90a4ae" text-anchor="end">80 m</text>
+<polygon points="81.2,22.0 81.1,21.1 80.9,20.2 80.6,19.3 80.2,18.5 79.7,17.7 79.1,17.1 78.4,16.4 77.7,15.9 76.8,15.5 76.0,15.2 75.1,15.1 74.2,15.0 73.2,15.1 72.3,15.2 71.5,15.5 70.7,15.9 69.9,16.4 69.2,17.1 68.6,17.7 68.1,18.5 67.7,19.3 67.4,20.2 67.2,21.1 67.2,22.0 67.2,22.9 67.4,23.8 67.7,24.7 68.1,25.5 68.6,26.3 69.2,26.9 69.9,27.6 70.7,28.1 71.5,28.5 72.3,28.8 73.2,28.9 74.2,29.0 75.1,28.9 76.0,28.8 76.8,28.5 77.7,28.1 78.4,27.6 79.1,26.9 79.7,26.3 80.2,25.5 80.6,24.7 80.9,23.8 81.1,22.9" fill="#ef5350" stroke="#e53935" stroke-width="2" stroke-linejoin="round"/>
+<text x="92.2" y="29.5" font-size="10" fill="#263238" text-anchor="start">t = 0 s:  fallen 0.0 m,  v = 0.0 m/s</text>
+<polygon points="81.2,36.7 81.1,35.8 80.9,34.9 80.6,34.0 80.2,33.2 79.7,32.4 79.1,31.8 78.4,31.1 77.7,30.6 76.8,30.2 76.0,29.9 75.1,29.8 74.2,29.7 73.2,29.8 72.3,29.9 71.5,30.2 70.7,30.6 69.9,31.1 69.2,31.8 68.6,32.4 68.1,33.2 67.7,34.0 67.4,34.9 67.2,35.8 67.2,36.7 67.2,37.6 67.4,38.5 67.7,39.4 68.1,40.2 68.6,41.0 69.2,41.6 69.9,42.3 70.7,42.8 71.5,43.2 72.3,43.5 73.2,43.6 74.2,43.7 75.1,43.6 76.0,43.5 76.8,43.2 77.7,42.8 78.4,42.3 79.1,41.6 79.7,41.0 80.2,40.2 80.6,39.4 80.9,38.5 81.1,37.6" fill="#ef5350" stroke="#e53935" stroke-width="2" stroke-linejoin="round"/>
+<text x="92.2" y="44.2" font-size="10" fill="#263238" text-anchor="start">t = 1 s:  fallen 4.9 m,  v = 9.8 m/s</text>
+<text x="374.2" y="36.5" font-size="9" fill="#1e88e5" text-anchor="start">+9.8 m/s in this second</text>
+<polygon points="81.2,80.8 81.1,79.9 80.9,79.0 80.6,78.1 80.2,77.3 79.7,76.5 79.1,75.9 78.4,75.2 77.7,74.7 76.8,74.3 76.0,74.0 75.1,73.9 74.2,73.8 73.2,73.9 72.3,74.0 71.5,74.3 70.7,74.7 69.9,75.2 69.2,75.9 68.6,76.5 68.1,77.3 67.7,78.1 67.4,79.0 67.2,79.9 67.2,80.8 67.2,81.7 67.4,82.6 67.7,83.5 68.1,84.3 68.6,85.1 69.2,85.7 69.9,86.4 70.7,86.9 71.5,87.3 72.3,87.6 73.2,87.7 74.2,87.8 75.1,87.7 76.0,87.6 76.8,87.3 77.7,86.9 78.4,86.4 79.1,85.7 79.7,85.1 80.2,84.3 80.6,83.5 80.9,82.6 81.1,81.7" fill="#ef5350" stroke="#e53935" stroke-width="2" stroke-linejoin="round"/>
+<text x="92.2" y="88.3" font-size="10" fill="#263238" text-anchor="start">t = 2 s:  fallen 19.6 m,  v = 19.6 m/s</text>
+<text x="374.2" y="66.0" font-size="9" fill="#1e88e5" text-anchor="start">+9.8 m/s in this second</text>
+<polygon points="81.2,154.3 81.1,153.4 80.9,152.5 80.6,151.6 80.2,150.8 79.7,150.0 79.1,149.4 78.4,148.7 77.7,148.2 76.8,147.8 76.0,147.5 75.1,147.4 74.2,147.3 73.2,147.4 72.3,147.5 71.5,147.8 70.7,148.2 69.9,148.7 69.2,149.4 68.6,150.0 68.1,150.8 67.7,151.6 67.4,152.5 67.2,153.4 67.2,154.3 67.2,155.2 67.4,156.1 67.7,157.0 68.1,157.8 68.6,158.6 69.2,159.2 69.9,159.9 70.7,160.4 71.5,160.8 72.3,161.1 73.2,161.2 74.2,161.3 75.1,161.2 76.0,161.1 76.8,160.8 77.7,160.4 78.4,159.9 79.1,159.2 79.7,158.6 80.2,157.8 80.6,157.0 80.9,156.1 81.1,155.2" fill="#ef5350" stroke="#e53935" stroke-width="2" stroke-linejoin="round"/>
+<text x="92.2" y="161.8" font-size="10" fill="#263238" text-anchor="start">t = 3 s:  fallen 44.1 m,  v = 29.4 m/s</text>
+<text x="374.2" y="124.8" font-size="9" fill="#1e88e5" text-anchor="start">+9.8 m/s in this second</text>
+<polygon points="81.2,257.2 81.1,256.3 80.9,255.4 80.6,254.5 80.2,253.7 79.7,252.9 79.1,252.3 78.4,251.6 77.7,251.1 76.8,250.7 76.0,250.4 75.1,250.3 74.2,250.2 73.2,250.3 72.3,250.4 71.5,250.7 70.7,251.1 69.9,251.6 69.2,252.3 68.6,252.9 68.1,253.7 67.7,254.5 67.4,255.4 67.2,256.3 67.2,257.2 67.2,258.1 67.4,259.0 67.7,259.9 68.1,260.7 68.6,261.5 69.2,262.1 69.9,262.8 70.7,263.3 71.5,263.7 72.3,264.0 73.2,264.1 74.2,264.2 75.1,264.1 76.0,264.0 76.8,263.7 77.7,263.3 78.4,262.8 79.1,262.1 79.7,261.5 80.2,260.7 80.6,259.9 80.9,259.0 81.1,258.1" fill="#ef5350" stroke="#e53935" stroke-width="2" stroke-linejoin="round"/>
+<text x="92.2" y="264.7" font-size="10" fill="#263238" text-anchor="start">t = 4 s:  fallen 78.4 m,  v = 39.2 m/s</text>
+<text x="374.2" y="213.0" font-size="9" fill="#1e88e5" text-anchor="start">+9.8 m/s in this second</text>
+</svg>

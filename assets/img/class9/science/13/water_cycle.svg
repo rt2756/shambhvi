@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 518 376" width="518" height="376" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<polygon points="184.0,72.0 334.0,72.0 334.0,40.0 184.0,40.0" fill="#eceff1" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="259.0" y="59.5" font-size="10" fill="#263238" text-anchor="middle" font-weight="bold">clouds</text>
+<polygon points="14.0,232.0 164.0,232.0 164.0,200.0 14.0,200.0" fill="#bbdefb" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="89.0" y="219.5" font-size="10" fill="#263238" text-anchor="middle" font-weight="bold">ocean, lakes, rivers</text>
+<polygon points="354.0,232.0 504.0,232.0 504.0,200.0 354.0,200.0" fill="#c8e6c9" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="429.0" y="219.5" font-size="10" fill="#263238" text-anchor="middle" font-weight="bold">land and plants</text>
+<polygon points="184.0,362.0 334.0,362.0 334.0,330.0 184.0,330.0" fill="#d7ccc8" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="259.0" y="349.5" font-size="10" fill="#263238" text-anchor="middle" font-weight="bold">groundwater</text>
+<line x1="126.9" y1="180.4" x2="221.1" y2="91.6" stroke="#90a4ae" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="218.2" y1="99.1" x2="221.1" y2="91.6" stroke="#90a4ae" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="213.5" y1="94.1" x2="221.1" y2="91.6" stroke="#90a4ae" stroke-width="1.8" stroke-linecap="round"/>
+<text x="165.8" y="130.4" font-size="9" fill="#90a4ae" text-anchor="middle" font-weight="bold">evaporation</text>
+<line x1="391.1" y1="180.4" x2="296.9" y2="91.6" stroke="#90a4ae" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="304.5" y1="94.1" x2="296.9" y2="91.6" stroke="#90a4ae" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="299.8" y1="99.1" x2="296.9" y2="91.6" stroke="#90a4ae" stroke-width="1.8" stroke-linecap="round"/>
+<text x="352.2" y="130.4" font-size="9" fill="#90a4ae" text-anchor="middle" font-weight="bold">transpiration</text>
+<line x1="296.9" y1="91.6" x2="391.1" y2="180.4" stroke="#90a4ae" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="383.5" y1="177.9" x2="391.1" y2="180.4" stroke="#90a4ae" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="388.2" y1="172.9" x2="391.1" y2="180.4" stroke="#90a4ae" stroke-width="1.8" stroke-linecap="round"/>
+<text x="335.8" y="147.8" font-size="9" fill="#90a4ae" text-anchor="middle" font-weight="bold">rain, snow (precipitation)</text>
+<line x1="387.7" y1="247.6" x2="300.3" y2="314.4" stroke="#90a4ae" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="304.0" y1="307.3" x2="300.3" y2="314.4" stroke="#90a4ae" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="308.1" y1="312.7" x2="300.3" y2="314.4" stroke="#90a4ae" stroke-width="1.8" stroke-linecap="round"/>
+<text x="336.7" y="274.6" font-size="9" fill="#90a4ae" text-anchor="middle" font-weight="bold">infiltration</text>
+<line x1="377.0" y1="216.0" x2="141.0" y2="216.0" stroke="#90a4ae" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="148.3" y1="212.6" x2="141.0" y2="216.0" stroke="#90a4ae" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="148.3" y1="219.4" x2="141.0" y2="216.0" stroke="#90a4ae" stroke-width="1.8" stroke-linecap="round"/>
+<text x="259.0" y="231.2" font-size="9" fill="#90a4ae" text-anchor="middle" font-weight="bold">run-off</text>
+<line x1="217.7" y1="314.4" x2="130.3" y2="247.6" stroke="#90a4ae" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="138.1" y1="249.3" x2="130.3" y2="247.6" stroke="#90a4ae" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="134.0" y1="254.7" x2="130.3" y2="247.6" stroke="#90a4ae" stroke-width="1.8" stroke-linecap="round"/>
+<text x="181.3" y="274.6" font-size="9" fill="#90a4ae" text-anchor="middle" font-weight="bold">seeps back</text>
+<text x="259.0" y="29.5" font-size="10" fill="#90a4ae" text-anchor="middle">water vapour condenses into clouds (condensation)</text>
+</svg>

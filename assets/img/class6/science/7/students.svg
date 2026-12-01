@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 272" width="512" height="272" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<polygon points="14.0,234.0 78.0,234.0 78.0,154.0 14.0,154.0" fill="#e3f2fd" stroke="#e3f2fd" stroke-width="2" stroke-linejoin="round"/>
+<line x1="14.0" y1="234.0" x2="14.0" y2="134.0" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="78.0" y1="234.0" x2="78.0" y2="134.0" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="14.0" y1="234.0" x2="78.0" y2="234.0" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="46.0" y1="194.0" x2="121.0" y2="64.1" stroke="#c49157" stroke-width="6" stroke-linecap="round"/>
+<circle cx="46.0" cy="194.0" r="3.6" fill="#e53935"/>
+<text x="46.0" y="255.8" font-size="11" fill="#263238" text-anchor="middle" font-weight="bold">Student 1</text>
+<polygon points="154.0,234.0 218.0,234.0 218.0,154.0 154.0,154.0" fill="#e3f2fd" stroke="#e3f2fd" stroke-width="2" stroke-linejoin="round"/>
+<line x1="154.0" y1="234.0" x2="154.0" y2="134.0" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="218.0" y1="234.0" x2="218.0" y2="134.0" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="154.0" y1="234.0" x2="218.0" y2="234.0" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="186.0" y1="194.0" x2="186.0" y2="44.0" stroke="#c49157" stroke-width="6" stroke-linecap="round"/>
+<circle cx="186.0" cy="194.0" r="3.6" fill="#e53935"/>
+<text x="186.0" y="255.8" font-size="11" fill="#263238" text-anchor="middle" font-weight="bold">Student 2</text>
+<polygon points="294.0,234.0 358.0,234.0 358.0,154.0 294.0,154.0" fill="#e3f2fd" stroke="#e3f2fd" stroke-width="2" stroke-linejoin="round"/>
+<line x1="294.0" y1="234.0" x2="294.0" y2="134.0" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="358.0" y1="234.0" x2="358.0" y2="134.0" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="294.0" y1="234.0" x2="358.0" y2="234.0" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="326.0" y1="230.0" x2="326.0" y2="80.0" stroke="#c49157" stroke-width="6" stroke-linecap="round"/>
+<circle cx="326.0" cy="230.0" r="3.6" fill="#e53935"/>
+<text x="326.0" y="255.8" font-size="11" fill="#263238" text-anchor="middle" font-weight="bold">Student 3</text>
+<polygon points="434.0,234.0 498.0,234.0 498.0,154.0 434.0,154.0" fill="#e3f2fd" stroke="#e3f2fd" stroke-width="2" stroke-linejoin="round"/>
+<line x1="434.0" y1="234.0" x2="434.0" y2="134.0" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="498.0" y1="234.0" x2="498.0" y2="134.0" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="434.0" y1="234.0" x2="498.0" y2="234.0" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="440.0" y1="164.0" x2="440.0" y2="14.0" stroke="#c49157" stroke-width="6" stroke-linecap="round"/>
+<circle cx="440.0" cy="164.0" r="3.6" fill="#e53935"/>
+<text x="466.0" y="255.8" font-size="11" fill="#263238" text-anchor="middle" font-weight="bold">Student 4</text>
+</svg>

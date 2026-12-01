@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 491 176" width="491" height="176" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<polygon points="41.8,124.0 131.8,124.0 131.8,44.0 41.8,44.0" fill="#bbdefb" stroke="#bbdefb" stroke-width="2" stroke-linejoin="round"/>
+<line x1="41.8" y1="124.0" x2="41.8" y2="14.0" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="131.8" y1="124.0" x2="131.8" y2="14.0" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="41.8" y1="124.0" x2="131.8" y2="124.0" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<text x="86.8" y="143.8" font-size="11" fill="#263238" text-anchor="middle" font-weight="bold">1 spoon</text>
+<text x="86.8" y="159.5" font-size="10" fill="#1e88e5" text-anchor="middle">unsaturated: all dissolved</text>
+<polygon points="201.8,124.0 291.8,124.0 291.8,44.0 201.8,44.0" fill="#bbdefb" stroke="#bbdefb" stroke-width="2" stroke-linejoin="round"/>
+<line x1="201.8" y1="124.0" x2="201.8" y2="14.0" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="291.8" y1="124.0" x2="291.8" y2="14.0" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="201.8" y1="124.0" x2="291.8" y2="124.0" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<text x="246.8" y="143.8" font-size="11" fill="#263238" text-anchor="middle" font-weight="bold">3 spoons</text>
+<text x="246.8" y="159.5" font-size="10" fill="#1e88e5" text-anchor="middle">unsaturated: all dissolved</text>
+<polygon points="361.8,124.0 451.8,124.0 451.8,44.0 361.8,44.0" fill="#bbdefb" stroke="#bbdefb" stroke-width="2" stroke-linejoin="round"/>
+<line x1="361.8" y1="124.0" x2="361.8" y2="14.0" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="451.8" y1="124.0" x2="451.8" y2="14.0" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="361.8" y1="124.0" x2="451.8" y2="124.0" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<polygon points="376.8,124.0 436.8,124.0 421.8,116.0 391.8,116.0" fill="#ffffff" stroke="#90a4ae" stroke-width="2" stroke-linejoin="round"/>
+<text x="406.8" y="143.8" font-size="11" fill="#263238" text-anchor="middle" font-weight="bold">6 spoons</text>
+<text x="406.8" y="159.5" font-size="10" fill="#e53935" text-anchor="middle">saturated: some left over</text>
+</svg>

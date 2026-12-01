@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 478 222" width="478" height="222" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<polygon points="52.3,184.0 57.5,183.3 62.3,181.3 66.4,178.1 69.6,174.0 71.6,169.2 72.3,164.0 72.3,34.0 71.6,28.8 69.6,24.0 66.4,19.9 62.3,16.7 57.5,14.7 52.3,14.0 48.3,14.0 43.1,14.7 38.3,16.7 34.2,19.9 31.0,24.0 29.0,28.8 28.3,34.0 28.3,164.0 29.0,169.2 31.0,174.0 34.2,178.1 38.3,181.3 43.1,183.3 48.3,184.0" fill="#ffffff" stroke="#78909c" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="52.3,182.0 57.0,181.4 61.3,179.6 65.0,176.7 67.9,173.0 69.7,168.7 70.3,164.0 70.3,52.0 69.7,47.3 67.9,43.0 65.0,39.3 61.3,36.4 57.0,34.6 52.3,34.0 48.3,34.0 43.6,34.6 39.3,36.4 35.6,39.3 32.7,43.0 30.9,47.3 30.3,52.0 30.3,164.0 30.9,168.7 32.7,173.0 35.6,176.7 39.3,179.6 43.6,181.4 48.3,182.0" fill="#c62828" stroke="#c62828" stroke-width="2" stroke-linejoin="round"/>
+<text x="50.3" y="205.8" font-size="11" fill="#263238" text-anchor="middle" font-weight="bold">whole blood</text>
+<polygon points="272.3,184.0 277.5,183.3 282.3,181.3 286.4,178.1 289.6,174.0 291.6,169.2 292.3,164.0 292.3,34.0 291.6,28.8 289.6,24.0 286.4,19.9 282.3,16.7 277.5,14.7 272.3,14.0 268.3,14.0 263.1,14.7 258.3,16.7 254.2,19.9 251.0,24.0 249.0,28.8 248.3,34.0 248.3,164.0 249.0,169.2 251.0,174.0 254.2,178.1 258.3,181.3 263.1,183.3 268.3,184.0" fill="#ffffff" stroke="#78909c" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="272.3,182.0 277.0,181.4 281.3,179.6 285.0,176.7 287.9,173.0 289.7,168.7 290.3,164.0 290.3,136.0 289.7,131.3 287.9,127.0 285.0,123.3 281.3,120.4 277.0,118.6 272.3,118.0 268.3,118.0 263.6,118.6 259.3,120.4 255.6,123.3 252.7,127.0 250.9,131.3 250.3,136.0 250.3,164.0 250.9,168.7 252.7,173.0 255.6,176.7 259.3,179.6 263.6,181.4 268.3,182.0" fill="#c62828" stroke="#c62828" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="250.3,118.0 290.3,118.0 290.3,110.0 250.3,110.0" fill="#eeeeee" stroke="#bdbdbd" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="250.3,110.0 290.3,110.0 290.3,34.0 250.3,34.0" fill="#fff59d" stroke="#fbc02d" stroke-width="2" stroke-linejoin="round"/>
+<line x1="290.3" y1="72.0" x2="320.3" y2="72.0" stroke="#90a4ae" stroke-width="1.2" stroke-linecap="round"/>
+<circle cx="290.3" cy="72.0" r="3.6" fill="#263238"/>
+<text x="324.3" y="79.5" font-size="10" fill="#263238" text-anchor="start">plasma (lightest)</text>
+<line x1="290.3" y1="114.0" x2="320.3" y2="114.0" stroke="#90a4ae" stroke-width="1.2" stroke-linecap="round"/>
+<circle cx="290.3" cy="114.0" r="3.6" fill="#263238"/>
+<text x="324.3" y="121.5" font-size="10" fill="#263238" text-anchor="start">white cells and platelets</text>
+<line x1="290.3" y1="154.0" x2="320.3" y2="154.0" stroke="#90a4ae" stroke-width="1.2" stroke-linecap="round"/>
+<circle cx="290.3" cy="154.0" r="3.6" fill="#263238"/>
+<text x="324.3" y="161.5" font-size="10" fill="#263238" text-anchor="start">red cells (heaviest)</text>
+<text x="270.3" y="205.8" font-size="11" fill="#263238" text-anchor="middle" font-weight="bold">after spinning</text>
+<line x1="90.3" y1="99.0" x2="230.3" y2="99.0" stroke="#263238" stroke-width="2" stroke-linecap="round"/>
+<line x1="223.0" y1="102.4" x2="230.3" y2="99.0" stroke="#263238" stroke-width="2" stroke-linecap="round"/>
+<line x1="223.0" y1="95.6" x2="230.3" y2="99.0" stroke="#263238" stroke-width="2" stroke-linecap="round"/>
+<text x="160.3" y="91.5" font-size="10" fill="#263238" text-anchor="middle">spin fast</text>
+</svg>

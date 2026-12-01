@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 332" width="384" height="332" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<polygon points="198.2,146.0 198.1,145.2 198.0,144.4 197.7,143.7 197.4,143.0 197.0,142.3 196.4,141.7 195.9,141.2 195.2,140.8 194.5,140.4 193.8,140.2 193.0,140.0 192.2,140.0 191.4,140.0 190.6,140.2 189.9,140.4 189.2,140.8 188.5,141.2 188.0,141.7 187.4,142.3 187.0,143.0 186.7,143.7 186.4,144.4 186.3,145.2 186.2,146.0 186.3,146.7 186.4,147.5 186.7,148.3 187.0,149.0 187.4,149.6 188.0,150.2 188.5,150.7 189.2,151.2 189.9,151.5 190.6,151.8 191.4,151.9 192.2,152.0 193.0,151.9 193.8,151.8 194.5,151.5 195.2,151.2 195.9,150.7 196.4,150.2 197.0,149.6 197.4,149.0 197.7,148.3 198.0,147.5 198.1,146.7" fill="#e53935" stroke="#e53935" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="192.2" cy="146.0" r="40.0" fill="none" stroke="#90caf9" stroke-width="1.6"/>
+<circle cx="192.2" cy="146.0" r="80.0" fill="none" stroke="#90caf9" stroke-width="1.6"/>
+<circle cx="192.2" cy="146.0" r="120.0" fill="none" stroke="#90caf9" stroke-width="1.6"/>
+<line x1="201.6" y1="142.5" x2="318.1" y2="100.1" stroke="#90a4ae" stroke-width="1" stroke-linecap="round"/>
+<line x1="312.5" y1="105.8" x2="318.1" y2="100.1" stroke="#90a4ae" stroke-width="1" stroke-linecap="round"/>
+<line x1="310.1" y1="99.4" x2="318.1" y2="100.1" stroke="#90a4ae" stroke-width="1" stroke-linecap="round"/>
+<line x1="193.9" y1="136.1" x2="215.5" y2="14.0" stroke="#90a4ae" stroke-width="1" stroke-linecap="round"/>
+<line x1="217.5" y1="21.7" x2="215.5" y2="14.0" stroke="#90a4ae" stroke-width="1" stroke-linecap="round"/>
+<line x1="210.9" y1="20.6" x2="215.5" y2="14.0" stroke="#90a4ae" stroke-width="1" stroke-linecap="round"/>
+<line x1="184.5" y1="139.5" x2="89.6" y2="59.8" stroke="#90a4ae" stroke-width="1" stroke-linecap="round"/>
+<line x1="97.3" y1="61.9" x2="89.6" y2="59.8" stroke="#90a4ae" stroke-width="1" stroke-linecap="round"/>
+<line x1="92.9" y1="67.1" x2="89.6" y2="59.8" stroke="#90a4ae" stroke-width="1" stroke-linecap="round"/>
+<line x1="182.8" y1="149.4" x2="66.3" y2="191.8" stroke="#90a4ae" stroke-width="1" stroke-linecap="round"/>
+<line x1="71.9" y1="186.1" x2="66.3" y2="191.8" stroke="#90a4ae" stroke-width="1" stroke-linecap="round"/>
+<line x1="74.3" y1="192.5" x2="66.3" y2="191.8" stroke="#90a4ae" stroke-width="1" stroke-linecap="round"/>
+<line x1="190.5" y1="155.8" x2="168.9" y2="277.9" stroke="#90a4ae" stroke-width="1" stroke-linecap="round"/>
+<line x1="166.9" y1="270.2" x2="168.9" y2="277.9" stroke="#90a4ae" stroke-width="1" stroke-linecap="round"/>
+<line x1="173.5" y1="271.4" x2="168.9" y2="277.9" stroke="#90a4ae" stroke-width="1" stroke-linecap="round"/>
+<line x1="199.9" y1="152.4" x2="294.8" y2="232.1" stroke="#90a4ae" stroke-width="1" stroke-linecap="round"/>
+<line x1="287.1" y1="230.0" x2="294.8" y2="232.1" stroke="#90a4ae" stroke-width="1" stroke-linecap="round"/>
+<line x1="291.5" y1="224.8" x2="294.8" y2="232.1" stroke="#90a4ae" stroke-width="1" stroke-linecap="round"/>
+<text x="192.2" y="299.9" font-size="11" fill="#263238" text-anchor="middle" font-weight="bold">the same energy spreads over a bigger and bigger area,</text>
+<text x="192.2" y="315.9" font-size="11" fill="#263238" text-anchor="middle" font-weight="bold">so the sound gets weaker with distance</text>
+</svg>

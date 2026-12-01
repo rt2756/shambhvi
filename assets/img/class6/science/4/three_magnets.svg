@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 364 232" width="364" height="232" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<polygon points="57.0,58.0 117.0,58.0 117.0,38.0 57.0,38.0" fill="#e53935" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="117.0,58.0 177.0,58.0 177.0,38.0 117.0,38.0" fill="#1e88e5" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="71.0" y="52.2" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="bold">N</text>
+<text x="163.0" y="52.2" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="bold">S</text>
+<polygon points="197.0,198.0 197.0,128.0 177.0,128.0 177.0,198.0" fill="#1e88e5" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="197.0,128.0 197.0,58.0 177.0,58.0 177.0,128.0" fill="#e53935" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="187.0" y="188.2" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="bold">S</text>
+<text x="187.0" y="76.2" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="bold">N</text>
+<polygon points="187.0,218.0 247.0,218.0 247.0,198.0 187.0,198.0" fill="#e53935" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="247.0,218.0 307.0,218.0 307.0,198.0 247.0,198.0" fill="#1e88e5" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="201.0" y="212.2" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="bold">N</text>
+<text x="293.0" y="212.2" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="bold">S</text>
+<text x="47.0" y="51.9" font-size="11" fill="#263238" text-anchor="end" font-weight="bold">1 = N</text>
+<text x="187.0" y="29.9" font-size="11" fill="#263238" text-anchor="middle" font-weight="bold">2 = S</text>
+<text x="207.0" y="61.9" font-size="11" fill="#263238" text-anchor="start" font-weight="bold">3 = N</text>
+<text x="207.0" y="193.8" font-size="11" fill="#263238" text-anchor="start" font-weight="bold">4 = S</text>
+<text x="175.0" y="211.8" font-size="11" fill="#263238" text-anchor="end" font-weight="bold">5 = N</text>
+<text x="317.0" y="211.8" font-size="11" fill="#263238" text-anchor="start" font-weight="bold">6 = S</text>
+</svg>

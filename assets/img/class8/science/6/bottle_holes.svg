@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 388 224" width="388" height="224" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<polygon points="144.0,184.0 244.0,184.0 244.0,34.0 144.0,34.0" fill="#bbdefb" stroke="#bbdefb" stroke-width="2" stroke-linejoin="round"/>
+<line x1="144.0" y1="184.0" x2="144.0" y2="14.0" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="244.0" y1="184.0" x2="244.0" y2="14.0" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="144.0" y1="184.0" x2="244.0" y2="184.0" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="144.0" y1="164.0" x2="134.0" y2="164.6" stroke="#1e88e5" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="134.0" y1="164.6" x2="124.0" y2="166.4" stroke="#1e88e5" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="124.0" y1="166.4" x2="114.0" y2="169.4" stroke="#1e88e5" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="114.0" y1="169.4" x2="104.0" y2="173.6" stroke="#1e88e5" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="104.0" y1="173.6" x2="94.0" y2="179.0" stroke="#1e88e5" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="94.0" y1="179.0" x2="84.0" y2="185.6" stroke="#1e88e5" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="244.0" y1="164.0" x2="254.0" y2="164.6" stroke="#1e88e5" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="254.0" y1="164.6" x2="264.0" y2="166.4" stroke="#1e88e5" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="264.0" y1="166.4" x2="274.0" y2="169.4" stroke="#1e88e5" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="274.0" y1="169.4" x2="284.0" y2="173.6" stroke="#1e88e5" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="284.0" y1="173.6" x2="294.0" y2="179.0" stroke="#1e88e5" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="294.0" y1="179.0" x2="304.0" y2="185.6" stroke="#1e88e5" stroke-width="2.5" stroke-linecap="round"/>
+<circle cx="194.0" cy="164.0" r="3.6" fill="#1e88e5"/>
+<text x="194.0" y="208.2" font-size="12" fill="#263238" text-anchor="middle" font-weight="bold">holes at the same height: equal jets on every side</text>
+</svg>

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 310 272" width="310" height="272" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<polygon points="42.7,210.0 82.7,210.0 82.7,100.0 42.7,100.0" fill="#bbdefb" stroke="#bbdefb" stroke-width="2" stroke-linejoin="round"/>
+<line x1="42.7" y1="210.0" x2="42.7" y2="34.0" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="82.7" y1="210.0" x2="82.7" y2="34.0" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="32.7" y1="210.0" x2="92.7" y2="210.0" stroke="#263238" stroke-width="3" stroke-linecap="round"/>
+<line x1="72.7" y1="210.0" x2="82.7" y2="210.0" stroke="#263238" stroke-width="1" stroke-linecap="round"/>
+<line x1="72.7" y1="188.0" x2="82.7" y2="188.0" stroke="#263238" stroke-width="1" stroke-linecap="round"/>
+<line x1="72.7" y1="166.0" x2="82.7" y2="166.0" stroke="#263238" stroke-width="1" stroke-linecap="round"/>
+<line x1="72.7" y1="144.0" x2="82.7" y2="144.0" stroke="#263238" stroke-width="1" stroke-linecap="round"/>
+<line x1="72.7" y1="122.0" x2="82.7" y2="122.0" stroke="#263238" stroke-width="1" stroke-linecap="round"/>
+<line x1="72.7" y1="100.0" x2="82.7" y2="100.0" stroke="#263238" stroke-width="1" stroke-linecap="round"/>
+<line x1="72.7" y1="78.0" x2="82.7" y2="78.0" stroke="#263238" stroke-width="1" stroke-linecap="round"/>
+<line x1="72.7" y1="56.0" x2="82.7" y2="56.0" stroke="#263238" stroke-width="1" stroke-linecap="round"/>
+<line x1="72.7" y1="34.0" x2="82.7" y2="34.0" stroke="#263238" stroke-width="1" stroke-linecap="round"/>
+<line x1="36.7" y1="100.0" x2="88.7" y2="100.0" stroke="#e53935" stroke-width="1.4" stroke-linecap="round"/>
+<text x="94.7" y="103.8" font-size="11" fill="#e53935" text-anchor="start">50 mL</text>
+<text x="62.7" y="231.8" font-size="11" fill="#263238" text-anchor="middle" font-weight="bold">(a) water only</text>
+<polygon points="212.7,210.0 252.7,210.0 252.7,89.0 212.7,89.0" fill="#bbdefb" stroke="#bbdefb" stroke-width="2" stroke-linejoin="round"/>
+<line x1="212.7" y1="210.0" x2="212.7" y2="34.0" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="252.7" y1="210.0" x2="252.7" y2="34.0" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="202.7" y1="210.0" x2="262.7" y2="210.0" stroke="#263238" stroke-width="3" stroke-linecap="round"/>
+<line x1="242.7" y1="210.0" x2="252.7" y2="210.0" stroke="#263238" stroke-width="1" stroke-linecap="round"/>
+<line x1="242.7" y1="188.0" x2="252.7" y2="188.0" stroke="#263238" stroke-width="1" stroke-linecap="round"/>
+<line x1="242.7" y1="166.0" x2="252.7" y2="166.0" stroke="#263238" stroke-width="1" stroke-linecap="round"/>
+<line x1="242.7" y1="144.0" x2="252.7" y2="144.0" stroke="#263238" stroke-width="1" stroke-linecap="round"/>
+<line x1="242.7" y1="122.0" x2="252.7" y2="122.0" stroke="#263238" stroke-width="1" stroke-linecap="round"/>
+<line x1="242.7" y1="100.0" x2="252.7" y2="100.0" stroke="#263238" stroke-width="1" stroke-linecap="round"/>
+<line x1="242.7" y1="78.0" x2="252.7" y2="78.0" stroke="#263238" stroke-width="1" stroke-linecap="round"/>
+<line x1="242.7" y1="56.0" x2="252.7" y2="56.0" stroke="#263238" stroke-width="1" stroke-linecap="round"/>
+<line x1="242.7" y1="34.0" x2="252.7" y2="34.0" stroke="#263238" stroke-width="1" stroke-linecap="round"/>
+<line x1="206.7" y1="89.0" x2="258.7" y2="89.0" stroke="#e53935" stroke-width="1.4" stroke-linecap="round"/>
+<text x="264.7" y="92.8" font-size="11" fill="#e53935" text-anchor="start">55 mL</text>
+<line x1="232.7" y1="14.0" x2="232.7" y2="180.0" stroke="#90a4ae" stroke-width="1" stroke-linecap="round"/>
+<polygon points="224.7,196.0 240.7,198.0 242.7,182.0 226.7,178.0" fill="#8d6e63" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="232.7" y="231.8" font-size="11" fill="#263238" text-anchor="middle" font-weight="bold">(b) stone in</text>
+<text x="142.7" y="255.8" font-size="11" fill="#263238" text-anchor="middle" font-weight="bold">stone's volume = 55 − 50 = 5 mL = 5 cm³</text>
+</svg>

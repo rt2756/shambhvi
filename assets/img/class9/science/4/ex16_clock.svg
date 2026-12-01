@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 264 288" width="264" height="288" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<polygon points="246.0,130.0 245.6,119.9 244.2,109.9 242.0,100.0 239.0,90.3 235.1,81.0 230.5,72.0 225.0,63.5 218.9,55.4 212.0,48.0 204.6,41.1 196.5,35.0 188.0,29.5 179.0,24.9 169.7,21.0 160.0,18.0 150.1,15.8 140.1,14.4 130.0,14.0 119.9,14.4 109.9,15.8 100.0,18.0 90.3,21.0 81.0,24.9 72.0,29.5 63.5,35.0 55.4,41.1 48.0,48.0 41.1,55.4 35.0,63.5 29.5,72.0 24.9,81.0 21.0,90.3 18.0,100.0 15.8,109.9 14.4,119.9 14.0,130.0 14.4,140.1 15.8,150.1 18.0,160.0 21.0,169.7 24.9,179.0 29.5,188.0 35.0,196.5 41.1,204.6 48.0,212.0 55.4,218.9 63.5,225.0 72.0,230.5 81.0,235.1 90.3,239.0 100.0,242.0 109.9,244.2 119.9,245.6 130.0,246.0 140.1,245.6 150.1,244.2 160.0,242.0 169.7,239.0 179.0,235.1 188.0,230.5 196.5,225.0 204.6,218.9 212.0,212.0 218.9,204.6 225.0,196.5 230.5,188.0 235.1,179.0 239.0,169.7 242.0,160.0 244.2,150.1 245.6,140.1" fill="#fffde7" stroke="#8d6e63" stroke-width="2" stroke-linejoin="round"/>
+<text x="130.0" y="29.9" font-size="11" fill="#263238" text-anchor="middle">12</text>
+<text x="182.0" y="43.8" font-size="11" fill="#263238" text-anchor="middle">1</text>
+<text x="220.1" y="81.8" font-size="11" fill="#263238" text-anchor="middle">2</text>
+<text x="234.0" y="133.8" font-size="11" fill="#263238" text-anchor="middle">3</text>
+<text x="220.1" y="185.8" font-size="11" fill="#263238" text-anchor="middle">4</text>
+<text x="182.0" y="223.9" font-size="11" fill="#263238" text-anchor="middle">5</text>
+<text x="130.0" y="237.8" font-size="11" fill="#263238" text-anchor="middle">6</text>
+<text x="78.0" y="223.9" font-size="11" fill="#263238" text-anchor="middle">7</text>
+<text x="39.9" y="185.8" font-size="11" fill="#263238" text-anchor="middle">8</text>
+<text x="26.0" y="133.8" font-size="11" fill="#263238" text-anchor="middle">9</text>
+<text x="39.9" y="81.8" font-size="11" fill="#263238" text-anchor="middle">10</text>
+<text x="78.0" y="43.8" font-size="11" fill="#263238" text-anchor="middle">11</text>
+<line x1="130.0" y1="130.0" x2="130.0" y2="51.6" stroke="#90a4ae" stroke-width="3" stroke-linecap="round" stroke-dasharray="5,4"/>
+<line x1="130.0" y1="130.0" x2="130.0" y2="208.4" stroke="#263238" stroke-width="3" stroke-linecap="round"/>
+<circle cx="130.0" cy="51.6" r="3.6" fill="#1e88e5"/>
+<circle cx="130.0" cy="208.4" r="3.6" fill="#e53935"/>
+<line x1="130.0" y1="51.6" x2="130.0" y2="208.4" stroke="#43a047" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="126.6" y1="201.1" x2="130.0" y2="208.4" stroke="#43a047" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="133.4" y1="201.1" x2="130.0" y2="208.4" stroke="#43a047" stroke-width="2.4" stroke-linecap="round"/>
+<text x="120.0" y="63.1" font-size="10" fill="#1e88e5" text-anchor="end">tip at 6:00</text>
+<text x="140.0" y="221.9" font-size="10" fill="#e53935" text-anchor="start">tip at 7:30</text>
+<text x="142.0" y="103.5" font-size="10" fill="#43a047" text-anchor="start" font-weight="bold">displacement 14 cm</text>
+<text x="130.0" y="271.9" font-size="11" fill="#263238" text-anchor="middle" font-weight="bold">distance = 1½ × 2π × 7 cm ≈ 66 cm</text>
+</svg>

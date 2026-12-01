@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 617 152" width="617" height="152" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<line x1="14.0" y1="118.0" x2="274.0" y2="118.0" stroke="#263238" stroke-width="2" stroke-linecap="round"/>
+<polygon points="74.0,118.0 154.0,118.0 154.0,68.0 74.0,68.0" fill="#ffcc80" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<line x1="164.0" y1="93.0" x2="219.0" y2="93.0" stroke="#43a047" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="210.8" y1="96.8" x2="219.0" y2="93.0" stroke="#43a047" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="210.8" y1="89.2" x2="219.0" y2="93.0" stroke="#43a047" stroke-width="2.4" stroke-linecap="round"/>
+<text x="194.0" y="83.8" font-size="11" fill="#263238" text-anchor="middle">motion</text>
+<line x1="114.0" y1="114.0" x2="54.0" y2="114.0" stroke="#e53935" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="62.2" y1="110.2" x2="54.0" y2="114.0" stroke="#e53935" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="62.2" y1="117.8" x2="54.0" y2="114.0" stroke="#e53935" stroke-width="2.4" stroke-linecap="round"/>
+<text x="79.0" y="135.8" font-size="11" fill="#e53935" text-anchor="middle">friction</text>
+<polygon points="384.0,38.0 384.0,80.0 394.0,90.0 404.0,82.0 414.0,88.0 424.0,84.0 434.0,89.0 444.0,83.0 454.0,92.0 464.0,83.0 474.0,92.0 484.0,82.0 494.0,89.0 504.0,83.0 514.0,89.0 524.0,80.0 534.0,92.0 544.0,80.0 554.0,91.0 564.0,84.0 564.0,38.0" fill="#ffcc80" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="384.0,138.0 384.0,85.0 394.0,95.0 404.0,86.0 414.0,93.0 424.0,87.0 434.0,93.0 444.0,84.0 454.0,93.0 464.0,88.0 474.0,96.0 484.0,87.0 494.0,93.0 504.0,85.0 514.0,92.0 524.0,84.0 534.0,93.0 544.0,85.0 554.0,93.0 564.0,85.0 564.0,138.0" fill="#cfd8dc" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="474.0" y="29.9" font-size="11" fill="#263238" text-anchor="middle">magnified: tiny bumps lock into each other</text>
+<text x="474.0" y="66.8" font-size="11" fill="#263238" text-anchor="middle">box's surface</text>
+<text x="474.0" y="126.8" font-size="11" fill="#263238" text-anchor="middle">floor's surface</text>
+</svg>

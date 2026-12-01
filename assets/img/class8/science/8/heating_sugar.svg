@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 551 141" width="551" height="141" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<line x1="18.4" y1="83.2" x2="122.3" y2="23.2" stroke="#263238" stroke-width="2" stroke-linecap="round"/>
+<line x1="27.4" y1="98.8" x2="131.3" y2="38.8" stroke="#263238" stroke-width="2" stroke-linecap="round"/>
+<path d="M18.4,83.2 A9.0,9.0 0 0 0 27.4,98.8" fill="none" stroke="#263238" stroke-width="2"/>
+<polygon points="18.9,84.1 44.9,69.1 52.9,82.9 26.9,97.9" fill="#ffffff" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="62.9" y="124.8" font-size="11" fill="#263238" text-anchor="middle" font-weight="bold">(a) sugar</text>
+<line x1="188.4" y1="83.2" x2="292.3" y2="23.2" stroke="#263238" stroke-width="2" stroke-linecap="round"/>
+<line x1="197.4" y1="98.8" x2="301.3" y2="38.8" stroke="#263238" stroke-width="2" stroke-linecap="round"/>
+<path d="M188.4,83.2 A9.0,9.0 0 0 0 197.4,98.8" fill="none" stroke="#263238" stroke-width="2"/>
+<polygon points="188.9,84.1 214.9,69.1 222.9,82.9 196.9,97.9" fill="#a1887f" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="272.7" cy="39.2" r="2.5" fill="none" stroke="#1e88e5" stroke-width="1.5"/>
+<circle cx="281.4" cy="34.2" r="2.5" fill="none" stroke="#1e88e5" stroke-width="1.5"/>
+<text x="305.5" y="29.5" font-size="10" fill="#1e88e5" text-anchor="start">water drops</text>
+<text x="232.9" y="124.8" font-size="11" fill="#263238" text-anchor="middle" font-weight="bold">(b) turns brown</text>
+<line x1="358.4" y1="83.2" x2="462.3" y2="23.2" stroke="#263238" stroke-width="2" stroke-linecap="round"/>
+<line x1="367.4" y1="98.8" x2="471.3" y2="38.8" stroke="#263238" stroke-width="2" stroke-linecap="round"/>
+<path d="M358.4,83.2 A9.0,9.0 0 0 0 367.4,98.8" fill="none" stroke="#263238" stroke-width="2"/>
+<polygon points="358.9,84.1 384.9,69.1 392.9,82.9 366.9,97.9" fill="#212121" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="442.7" cy="39.2" r="2.5" fill="none" stroke="#1e88e5" stroke-width="1.5"/>
+<circle cx="451.4" cy="34.2" r="2.5" fill="none" stroke="#1e88e5" stroke-width="1.5"/>
+<text x="475.5" y="29.5" font-size="10" fill="#1e88e5" text-anchor="start">water drops</text>
+<text x="402.9" y="124.8" font-size="11" fill="#263238" text-anchor="middle" font-weight="bold">(c) black carbon left</text>
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 356 152" width="356" height="152" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<polygon points="64.8,114.0 134.8,114.0 134.8,64.0 64.8,64.0" fill="#bbdefb" stroke="#bbdefb" stroke-width="2" stroke-linejoin="round"/>
+<line x1="64.8" y1="114.0" x2="64.8" y2="14.0" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="134.8" y1="114.0" x2="134.8" y2="14.0" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="64.8" y1="114.0" x2="134.8" y2="114.0" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<text x="99.8" y="135.8" font-size="11" fill="#263238" text-anchor="middle" font-weight="bold">(a) half full: less volume</text>
+<polygon points="214.8,114.0 284.8,114.0 284.8,22.0 214.8,22.0" fill="#bbdefb" stroke="#bbdefb" stroke-width="2" stroke-linejoin="round"/>
+<line x1="214.8" y1="114.0" x2="214.8" y2="14.0" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="284.8" y1="114.0" x2="284.8" y2="14.0" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="214.8" y1="114.0" x2="284.8" y2="114.0" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<text x="249.8" y="135.8" font-size="11" fill="#263238" text-anchor="middle" font-weight="bold">(b) nearly full: more volume</text>
+</svg>

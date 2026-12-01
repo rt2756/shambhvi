@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 474 194" width="474" height="194" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<polygon points="65.1,60.0 205.1,60.0 205.1,44.0 65.1,44.0" fill="#ffccbc" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="57.1" y="55.9" font-size="11" fill="#263238" text-anchor="end">Anish</text>
+<text x="213.1" y="55.5" font-size="10" fill="#263238" text-anchor="start">handspan 10.0 cm → a bit more than 13 spans</text>
+<polygon points="65.1,90.0 207.9,90.0 207.9,74.0 65.1,74.0" fill="#ffccbc" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="57.1" y="85.8" font-size="11" fill="#263238" text-anchor="end">Padma</text>
+<text x="215.9" y="85.5" font-size="10" fill="#263238" text-anchor="start">handspan 10.2 cm → 13 spans</text>
+<polygon points="65.1,120.0 210.7,120.0 210.7,104.0 65.1,104.0" fill="#ffccbc" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="57.1" y="115.8" font-size="11" fill="#263238" text-anchor="end">Tasneem</text>
+<text x="218.7" y="115.5" font-size="10" fill="#263238" text-anchor="start">handspan 10.4 cm → a bit less than 13 spans</text>
+<polygon points="65.1,150.0 200.9,150.0 200.9,134.0 65.1,134.0" fill="#ffccbc" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="57.1" y="145.8" font-size="11" fill="#263238" text-anchor="end">Deepa</text>
+<text x="208.9" y="145.5" font-size="10" fill="#263238" text-anchor="start">handspan 9.7 cm → between 13 and 14 spans</text>
+<polygon points="65.1,180.0 195.3,180.0 195.3,164.0 65.1,164.0" fill="#ffccbc" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="57.1" y="175.8" font-size="11" fill="#263238" text-anchor="end">Hardeep</text>
+<text x="203.3" y="175.5" font-size="10" fill="#263238" text-anchor="start">handspan 9.3 cm → 14 spans</text>
+<text x="135.1" y="30.2" font-size="12" fill="#263238" text-anchor="middle" font-weight="bold">the same table, different hands</text>
+</svg>

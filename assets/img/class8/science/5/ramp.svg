@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 464 188" width="464" height="188" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<polygon points="30.2,152.0 30.2,32.0 150.2,152.0" fill="#d7ccc8" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<line x1="150.2" y1="152.0" x2="450.2" y2="152.0" stroke="#263238" stroke-width="2" stroke-linecap="round"/>
+<circle cx="42.2" cy="28.0" r="10.0" fill="none" stroke="#263238" stroke-width="2"/>
+<text x="18.2" y="30.9" font-size="14" fill="#263238" text-anchor="middle" font-weight="bold">P</text>
+<circle cx="330.2" cy="152.0" r="3.6" fill="#263238"/>
+<text x="330.2" y="172.9" font-size="14" fill="#263238" text-anchor="middle" font-weight="bold">A</text>
+<line x1="160.2" y1="140.0" x2="320.2" y2="140.0" stroke="#90a4ae" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="5,4"/>
+<line x1="290.2" y1="140.0" x2="318.2" y2="140.0" stroke="#90a4ae" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="312.8" y1="142.5" x2="318.2" y2="140.0" stroke="#90a4ae" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="312.8" y1="137.5" x2="318.2" y2="140.0" stroke="#90a4ae" stroke-width="1.4" stroke-linecap="round"/>
+</svg>

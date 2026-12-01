@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 202" width="448" height="202" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<polygon points="14.0,166.0 114.0,166.0 114.0,56.0 14.0,56.0" fill="#bbdefb" stroke="#bbdefb" stroke-width="2" stroke-linejoin="round"/>
+<line x1="14.0" y1="166.0" x2="14.0" y2="46.0" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="114.0" y1="166.0" x2="114.0" y2="46.0" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="14.0" y1="166.0" x2="114.0" y2="166.0" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<polygon points="113.0,162.0 112.3,149.8 110.0,138.1 106.4,127.0 101.5,117.0 95.5,108.4 88.5,101.4 80.8,96.2 72.5,93.1 64.0,92.0 55.5,93.1 47.2,96.2 39.5,101.4 32.5,108.4 26.5,117.0 21.6,127.0 18.0,138.1 15.7,149.8 15.0,162.0" fill="#f48fb1" stroke="#f48fb1" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="64.0" cy="162.0" r="3.6" fill="#6a1b9a"/>
+<text x="64.0" y="185.8" font-size="11" fill="#263238" text-anchor="middle" font-weight="bold">hot</text>
+<polygon points="174.0,166.0 274.0,166.0 274.0,56.0 174.0,56.0" fill="#bbdefb" stroke="#bbdefb" stroke-width="2" stroke-linejoin="round"/>
+<line x1="174.0" y1="166.0" x2="174.0" y2="46.0" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="274.0" y1="166.0" x2="274.0" y2="46.0" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="174.0" y1="166.0" x2="274.0" y2="166.0" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<polygon points="255.5,162.0 255.0,154.2 253.6,146.6 251.3,139.5 248.1,133.1 244.2,127.5 239.8,123.0 234.8,119.7 229.5,117.7 224.0,117.0 218.5,117.7 213.2,119.7 208.2,123.0 203.8,127.5 199.9,133.1 196.7,139.5 194.4,146.6 193.0,154.2 192.5,162.0" fill="#f48fb1" stroke="#f48fb1" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="224.0" cy="162.0" r="3.6" fill="#6a1b9a"/>
+<text x="224.0" y="185.8" font-size="11" fill="#263238" text-anchor="middle" font-weight="bold">room temperature</text>
+<polygon points="334.0,166.0 434.0,166.0 434.0,56.0 334.0,56.0" fill="#bbdefb" stroke="#bbdefb" stroke-width="2" stroke-linejoin="round"/>
+<line x1="334.0" y1="166.0" x2="334.0" y2="46.0" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="434.0" y1="166.0" x2="434.0" y2="46.0" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="334.0" y1="166.0" x2="434.0" y2="166.0" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<polygon points="399.4,162.0 399.2,158.2 398.5,154.5 397.3,151.0 395.8,147.9 393.9,145.1 391.7,142.9 389.3,141.3 386.7,140.3 384.0,140.0 381.3,140.3 378.7,141.3 376.3,142.9 374.1,145.1 372.2,147.9 370.7,151.0 369.5,154.5 368.8,158.2 368.6,162.0" fill="#f48fb1" stroke="#f48fb1" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="384.0" cy="162.0" r="3.6" fill="#6a1b9a"/>
+<text x="384.0" y="185.8" font-size="11" fill="#263238" text-anchor="middle" font-weight="bold">ice-cold</text>
+<text x="224.0" y="29.9" font-size="11" fill="#263238" text-anchor="middle">after the same time</text>
+</svg>

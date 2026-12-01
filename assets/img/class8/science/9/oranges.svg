@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 337 190" width="337" height="190" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<polygon points="23.3,154.0 143.3,154.0 143.3,44.0 23.3,44.0" fill="#bbdefb" stroke="#bbdefb" stroke-width="2" stroke-linejoin="round"/>
+<line x1="23.3" y1="154.0" x2="23.3" y2="14.0" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="143.3" y1="154.0" x2="143.3" y2="14.0" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="23.3" y1="154.0" x2="143.3" y2="154.0" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<polygon points="107.3,54.0 106.5,47.8 104.1,42.0 100.3,37.0 95.3,33.2 89.5,30.8 83.3,30.0 77.1,30.8 71.3,33.2 66.3,37.0 62.5,42.0 60.1,47.8 59.3,54.0 60.1,60.2 62.5,66.0 66.3,71.0 71.3,74.8 77.1,77.2 83.3,78.0 89.5,77.2 95.3,74.8 100.3,71.0 104.1,66.0 106.5,60.2" fill="#ff9800" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="83.3" y="173.8" font-size="11" fill="#263238" text-anchor="middle" font-weight="bold">(a) with peel: floats</text>
+<polygon points="203.3,154.0 323.3,154.0 323.3,44.0 203.3,44.0" fill="#bbdefb" stroke="#bbdefb" stroke-width="2" stroke-linejoin="round"/>
+<line x1="203.3" y1="154.0" x2="203.3" y2="14.0" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="323.3" y1="154.0" x2="323.3" y2="14.0" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="203.3" y1="154.0" x2="323.3" y2="154.0" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<polygon points="283.3,130.0 282.6,124.8 280.6,120.0 277.4,115.9 273.3,112.7 268.5,110.7 263.3,110.0 258.1,110.7 253.3,112.7 249.2,115.9 246.0,120.0 244.0,124.8 243.3,130.0 244.0,135.2 246.0,140.0 249.2,144.1 253.3,147.3 258.1,149.3 263.3,150.0 268.5,149.3 273.3,147.3 277.4,144.1 280.6,140.0 282.6,135.2" fill="#ffcc80" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="263.3" y="173.8" font-size="11" fill="#263238" text-anchor="middle" font-weight="bold">(b) peeled: sinks</text>
+</svg>

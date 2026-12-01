@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 648 214" width="648" height="214" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<circle cx="44.2" cy="40.0" r="26.0" fill="none" stroke="#263238" stroke-width="1.6"/>
+<text x="44.2" y="79.2" font-size="9" fill="#263238" text-anchor="middle">filter paper</text>
+<path d="M150.2,50.0 A26.0,26.0 0 0 0 98.2,50.0" fill="none" stroke="#263238" stroke-width="1.6"/>
+<line x1="98.2" y1="50.0" x2="150.2" y2="50.0" stroke="#263238" stroke-width="1.6" stroke-linecap="round"/>
+<text x="124.2" y="79.2" font-size="9" fill="#263238" text-anchor="middle">fold once</text>
+<path d="M217.2,50.0 A26.0,26.0 0 0 0 191.2,24.0" fill="none" stroke="#263238" stroke-width="1.6"/>
+<line x1="191.2" y1="50.0" x2="217.2" y2="50.0" stroke="#263238" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="191.2" y1="50.0" x2="191.2" y2="24.0" stroke="#263238" stroke-width="1.6" stroke-linecap="round"/>
+<text x="204.2" y="79.2" font-size="9" fill="#263238" text-anchor="middle">fold again</text>
+<polygon points="262.2,24.0 306.2,24.0 284.2,60.0" fill="#ffffff" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="284.2" y="79.2" font-size="9" fill="#263238" text-anchor="middle">open into a cone</text>
+<polygon points="374.2,80.0 474.2,80.0 430.2,130.0 418.2,130.0" fill="#e3f2fd" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="384.2,84.0 464.2,84.0 424.2,126.0" fill="#ffffff" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="394.2,96.0 454.2,96.0 424.2,118.0" fill="#a1887f" stroke="#a1887f" stroke-width="2" stroke-linejoin="round"/>
+<line x1="420.2" y1="130.0" x2="420.2" y2="170.0" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="428.2" y1="130.0" x2="428.2" y2="170.0" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<polygon points="384.2,200.0 464.2,200.0 438.2,150.0 410.2,150.0" fill="#ffffff" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="388.2,198.0 460.2,198.0 452.2,182.0 396.2,182.0" fill="#bbdefb" stroke="#bbdefb" stroke-width="2" stroke-linejoin="round"/>
+<text x="484.2" y="103.5" font-size="10" fill="#263238" text-anchor="start" font-weight="bold">mud: the residue</text>
+<text x="484.2" y="193.5" font-size="10" fill="#263238" text-anchor="start" font-weight="bold">clear water: the filtrate</text>
+</svg>

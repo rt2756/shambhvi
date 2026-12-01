@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 528 334" width="528" height="334" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<polygon points="14.0,14.0 514.0,14.0 514.0,274.0 14.0,274.0" fill="#e3f2fd" stroke="#e3f2fd" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="154.0,14.0 274.0,14.0 254.0,34.0 174.0,34.0" fill="#90a4ae" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="34.0,274.0 514.0,274.0 514.0,294.0 34.0,294.0" fill="#d7ccc8" stroke="#a1887f" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="314.0,244.0 313.5,241.9 312.0,239.9 309.4,237.9 306.0,236.0 301.6,234.3 296.4,232.7 290.5,231.3 284.0,230.1 277.0,229.2 269.5,228.5 261.8,228.1 254.0,228.0 246.2,228.1 238.5,228.5 231.0,229.2 224.0,230.1 217.5,231.3 211.6,232.7 206.4,234.3 202.0,236.0 198.6,237.9 196.0,239.9 194.5,241.9 194.0,244.0 194.5,246.1 196.0,248.1 198.6,250.1 202.0,252.0 206.4,253.7 211.6,255.3 217.5,256.7 224.0,257.9 231.0,258.8 238.5,259.5 246.2,259.9 254.0,260.0 261.8,259.9 269.5,259.5 277.0,258.8 284.0,257.9 290.5,256.7 296.4,255.3 301.6,253.7 306.0,252.0 309.4,250.1 312.0,248.1 313.5,246.1" fill="#78909c" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<path d="M193.7,62.2 A30.0,30.0 0 0 0 214.3,62.2" fill="none" stroke="#e53935" stroke-width="1.6"/>
+<path d="M181.4,96.0 A66.0,66.0 0 0 0 226.6,96.0" fill="none" stroke="#e53935" stroke-width="1.6"/>
+<path d="M169.1,129.8 A102.0,102.0 0 0 0 238.9,129.8" fill="none" stroke="#e53935" stroke-width="1.6"/>
+<path d="M156.8,163.7 A138.0,138.0 0 0 0 251.2,163.7" fill="none" stroke="#e53935" stroke-width="1.6"/>
+<path d="M144.5,197.5 A174.0,174.0 0 0 0 263.5,197.5" fill="none" stroke="#e53935" stroke-width="1.6"/>
+<path d="M264.3,215.8 A30.0,30.0 0 0 0 243.7,215.8" fill="none" stroke="#1e88e5" stroke-width="1.6"/>
+<path d="M276.6,182.0 A66.0,66.0 0 0 0 231.4,182.0" fill="none" stroke="#1e88e5" stroke-width="1.6"/>
+<path d="M288.9,148.2 A102.0,102.0 0 0 0 219.1,148.2" fill="none" stroke="#1e88e5" stroke-width="1.6"/>
+<path d="M301.2,114.3 A138.0,138.0 0 0 0 206.8,114.3" fill="none" stroke="#1e88e5" stroke-width="1.6"/>
+<text x="94.0" y="117.8" font-size="11" fill="#e53935" text-anchor="middle" font-weight="bold">ultrasound sent down</text>
+<text x="384.0" y="137.8" font-size="11" fill="#1e88e5" text-anchor="middle" font-weight="bold">echo from the object</text>
+<text x="264.0" y="317.9" font-size="11" fill="#263238" text-anchor="middle" font-weight="bold">distance = speed × time ÷ 2 (the sound goes there and back)</text>
+</svg>

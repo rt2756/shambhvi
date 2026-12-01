@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 709 108" width="709" height="108" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<polygon points="14.0,56.0 74.0,56.0 74.0,28.0 14.0,28.0" fill="#bbdefb" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="44.0" y="45.9" font-size="11" fill="#263238" text-anchor="middle" font-weight="bold">fish</text>
+<polygon points="169.7,56.0 258.3,56.0 258.3,28.0 169.7,28.0" fill="#fff59d" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="214.0" y="45.9" font-size="11" fill="#263238" text-anchor="middle" font-weight="bold">dragonflies</text>
+<polygon points="339.9,56.0 468.1,56.0 468.1,28.0 339.9,28.0" fill="#fff59d" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="404.0" y="45.9" font-size="11" fill="#263238" text-anchor="middle" font-weight="bold">bees, butterflies</text>
+<polygon points="533.4,56.0 694.6,56.0 694.6,28.0 533.4,28.0" fill="#a5d6a7" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="614.0" y="45.9" font-size="11" fill="#263238" text-anchor="middle" font-weight="bold">seeds of nearby plants</text>
+<line x1="76.0" y1="42.0" x2="167.7" y2="42.0" stroke="#e53935" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="160.4" y1="45.4" x2="167.7" y2="42.0" stroke="#e53935" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="160.4" y1="38.6" x2="167.7" y2="42.0" stroke="#e53935" stroke-width="2.2" stroke-linecap="round"/>
+<text x="121.8" y="29.5" font-size="10" fill="#e53935" text-anchor="middle" font-weight="bold">fewer</text>
+<line x1="260.3" y1="42.0" x2="337.9" y2="42.0" stroke="#e53935" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="330.6" y1="45.4" x2="337.9" y2="42.0" stroke="#e53935" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="330.6" y1="38.6" x2="337.9" y2="42.0" stroke="#e53935" stroke-width="2.2" stroke-linecap="round"/>
+<text x="299.1" y="29.5" font-size="10" fill="#e53935" text-anchor="middle" font-weight="bold">fewer</text>
+<line x1="470.1" y1="42.0" x2="531.4" y2="42.0" stroke="#2e7d32" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="524.1" y1="45.4" x2="531.4" y2="42.0" stroke="#2e7d32" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="524.1" y1="38.6" x2="531.4" y2="42.0" stroke="#2e7d32" stroke-width="2.2" stroke-linecap="round"/>
+<text x="500.8" y="29.5" font-size="10" fill="#2e7d32" text-anchor="middle" font-weight="bold">more</text>
+<line x1="44.0" y1="72.0" x2="614.0" y2="72.0" stroke="#2e7d32" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="5,4"/>
+<line x1="584.0" y1="72.0" x2="614.0" y2="68.0" stroke="#2e7d32" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="607.3" y1="72.3" x2="614.0" y2="68.0" stroke="#2e7d32" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="606.4" y1="65.6" x2="614.0" y2="68.0" stroke="#2e7d32" stroke-width="1.6" stroke-linecap="round"/>
+<text x="329.0" y="91.8" font-size="11" fill="#2e7d32" text-anchor="middle" font-weight="bold">overall: more fish → more seeds (an indirect effect)</text>
+</svg>

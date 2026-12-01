@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 648 218" width="648" height="218" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<line x1="324.0" y1="42.0" x2="154.0" y2="84.0" stroke="#90a4ae" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="324.0" y1="42.0" x2="494.0" y2="84.0" stroke="#90a4ae" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="154.0" y1="112.0" x2="74.0" y2="154.0" stroke="#90a4ae" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="154.0" y1="112.0" x2="234.0" y2="154.0" stroke="#90a4ae" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="494.0" y1="112.0" x2="414.0" y2="154.0" stroke="#90a4ae" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="494.0" y1="112.0" x2="574.0" y2="154.0" stroke="#90a4ae" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="264.0,42.0 384.0,42.0 384.0,14.0 264.0,14.0" fill="#e3f2fd" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="324.0" y="31.9" font-size="11" fill="#263238" text-anchor="middle" font-weight="bold">matter</text>
+<polygon points="94.0,112.0 214.0,112.0 214.0,84.0 94.0,84.0" fill="#e3f2fd" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="154.0" y="101.8" font-size="11" fill="#263238" text-anchor="middle" font-weight="bold">pure substance</text>
+<polygon points="434.0,112.0 554.0,112.0 554.0,84.0 434.0,84.0" fill="#e3f2fd" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="494.0" y="101.8" font-size="11" fill="#263238" text-anchor="middle" font-weight="bold">mixture</text>
+<polygon points="14.0,182.0 134.0,182.0 134.0,154.0 14.0,154.0" fill="#e3f2fd" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="74.0" y="171.8" font-size="11" fill="#263238" text-anchor="middle" font-weight="bold">element</text>
+<polygon points="174.0,182.0 294.0,182.0 294.0,154.0 174.0,154.0" fill="#e3f2fd" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="234.0" y="171.8" font-size="11" fill="#263238" text-anchor="middle" font-weight="bold">compound</text>
+<polygon points="354.0,182.0 474.0,182.0 474.0,154.0 354.0,154.0" fill="#e3f2fd" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="414.0" y="171.8" font-size="11" fill="#263238" text-anchor="middle" font-weight="bold">uniform</text>
+<polygon points="514.0,182.0 634.0,182.0 634.0,154.0 514.0,154.0" fill="#e3f2fd" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="574.0" y="171.8" font-size="11" fill="#263238" text-anchor="middle" font-weight="bold">non-uniform</text>
+<text x="74.0" y="201.5" font-size="10" fill="#263238" text-anchor="middle">iron, oxygen, gold</text>
+<text x="234.0" y="201.5" font-size="10" fill="#263238" text-anchor="middle">water, salt, sugar</text>
+<text x="414.0" y="201.5" font-size="10" fill="#263238" text-anchor="middle">air, seawater, brass</text>
+<text x="574.0" y="201.5" font-size="10" fill="#263238" text-anchor="middle">salad, muddy water</text>
+</svg>

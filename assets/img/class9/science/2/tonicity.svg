@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 688 286" width="688" height="286" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<polygon points="14.0,233.0 214.0,233.0 214.0,43.0 14.0,43.0" fill="#e3f2fd" stroke="#90a4ae" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="159.0,138.0 158.6,132.7 157.5,127.5 155.6,122.5 153.0,117.8 149.7,113.3 145.8,109.4 141.4,105.9 136.5,102.9 131.2,100.6 125.6,98.9 119.9,97.8 114.0,97.5 108.1,97.8 102.4,98.9 96.8,100.6 91.5,102.9 86.6,105.9 82.2,109.4 78.3,113.3 75.0,117.8 72.4,122.5 70.5,127.5 69.4,132.7 69.0,138.0 69.4,143.3 70.5,148.5 72.4,153.5 75.0,158.2 78.3,162.7 82.2,166.6 86.6,170.1 91.5,173.1 96.8,175.4 102.4,177.1 108.1,178.2 114.0,178.5 119.9,178.2 125.6,177.1 131.2,175.4 136.5,173.1 141.4,170.1 145.8,166.6 149.7,162.7 153.0,158.3 155.6,153.5 157.5,148.5 158.6,143.3" fill="#ffcdd2" stroke="#e53935" stroke-width="2" stroke-linejoin="round"/>
+<line x1="186.2" y1="105.3" x2="159.9" y2="114.9" stroke="#1e88e5" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="165.5" y1="109.3" x2="159.9" y2="114.9" stroke="#1e88e5" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="167.8" y1="115.6" x2="159.9" y2="114.9" stroke="#1e88e5" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="164.0" y1="126.2" x2="190.3" y2="116.6" stroke="#1e88e5" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="184.6" y1="122.3" x2="190.3" y2="116.6" stroke="#1e88e5" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="182.3" y1="115.9" x2="190.3" y2="116.6" stroke="#1e88e5" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="49.6" y1="91.8" x2="71.1" y2="109.8" stroke="#1e88e5" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="63.3" y1="107.7" x2="71.1" y2="109.8" stroke="#1e88e5" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="67.7" y1="102.6" x2="71.1" y2="109.8" stroke="#1e88e5" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="78.8" y1="100.6" x2="57.3" y2="82.6" stroke="#1e88e5" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="65.1" y1="84.7" x2="57.3" y2="82.6" stroke="#1e88e5" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="60.7" y1="89.9" x2="57.3" y2="82.6" stroke="#1e88e5" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="106.2" y1="216.8" x2="111.1" y2="189.3" stroke="#1e88e5" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="113.1" y1="197.0" x2="111.1" y2="189.3" stroke="#1e88e5" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="106.5" y1="195.8" x2="111.1" y2="189.3" stroke="#1e88e5" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="99.2" y1="187.2" x2="94.4" y2="214.8" stroke="#1e88e5" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="92.3" y1="207.0" x2="94.4" y2="214.8" stroke="#1e88e5" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="99.0" y1="208.2" x2="94.4" y2="214.8" stroke="#1e88e5" stroke-width="1.4" stroke-linecap="round"/>
+<text x="114.0" y="30.6" font-size="13" fill="#263238" text-anchor="middle" font-weight="bold">isotonic</text>
+<text x="114.0" y="253.5" font-size="10" fill="#263238" text-anchor="middle">same in and out: no change</text>
+<text x="114.0" y="269.5" font-size="10" fill="#90a4ae" text-anchor="middle">outside = inside</text>
+<polygon points="244.0,233.0 444.0,233.0 444.0,43.0 244.0,43.0" fill="#e3f2fd" stroke="#90a4ae" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="406.0,138.0 405.5,130.7 403.9,123.6 401.3,116.6 397.7,110.1 393.2,104.0 387.8,98.5 381.7,93.7 375.0,89.7 367.7,86.4 360.0,84.1 352.1,82.7 344.0,82.2 335.9,82.7 328.0,84.1 320.3,86.4 313.0,89.7 306.3,93.7 300.2,98.5 294.8,104.0 290.3,110.1 286.7,116.6 284.1,123.6 282.5,130.7 282.0,138.0 282.5,145.3 284.1,152.4 286.7,159.4 290.3,165.9 294.8,172.0 300.2,177.5 306.3,182.3 313.0,186.3 320.3,189.6 328.0,191.9 335.9,193.3 344.0,193.8 352.1,193.3 360.0,191.9 367.7,189.6 375.0,186.3 381.7,182.3 387.8,177.5 393.2,172.0 397.7,165.9 401.3,159.4 403.9,152.4 405.5,145.3" fill="#ffcdd2" stroke="#e53935" stroke-width="2" stroke-linejoin="round"/>
+<line x1="434.2" y1="105.2" x2="407.9" y2="114.7" stroke="#1e88e5" stroke-width="2" stroke-linecap="round"/>
+<line x1="413.6" y1="109.1" x2="407.9" y2="114.7" stroke="#1e88e5" stroke-width="2" stroke-linecap="round"/>
+<line x1="415.9" y1="115.4" x2="407.9" y2="114.7" stroke="#1e88e5" stroke-width="2" stroke-linecap="round"/>
+<line x1="270.5" y1="76.3" x2="291.9" y2="94.3" stroke="#1e88e5" stroke-width="2" stroke-linecap="round"/>
+<line x1="284.2" y1="92.2" x2="291.9" y2="94.3" stroke="#1e88e5" stroke-width="2" stroke-linecap="round"/>
+<line x1="288.5" y1="87.0" x2="291.9" y2="94.3" stroke="#1e88e5" stroke-width="2" stroke-linecap="round"/>
+<line x1="327.3" y1="232.5" x2="332.2" y2="205.0" stroke="#1e88e5" stroke-width="2" stroke-linecap="round"/>
+<line x1="334.3" y1="212.7" x2="332.2" y2="205.0" stroke="#1e88e5" stroke-width="2" stroke-linecap="round"/>
+<line x1="327.6" y1="211.5" x2="332.2" y2="205.0" stroke="#1e88e5" stroke-width="2" stroke-linecap="round"/>
+<text x="344.0" y="30.6" font-size="13" fill="#263238" text-anchor="middle" font-weight="bold">hypotonic</text>
+<text x="344.0" y="253.5" font-size="10" fill="#263238" text-anchor="middle">water moves in: cell swells</text>
+<text x="344.0" y="269.5" font-size="10" fill="#90a4ae" text-anchor="middle">outside weaker than inside</text>
+<polygon points="474.0,233.0 674.0,233.0 674.0,43.0 474.0,43.0" fill="#e3f2fd" stroke="#90a4ae" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="604.0,138.0 603.7,134.5 603.0,131.0 601.7,127.7 600.0,124.5 597.8,121.6 595.2,118.9 592.3,116.6 589.0,114.6 585.5,113.1 581.8,111.9 577.9,111.2 574.0,111.0 570.1,111.2 566.2,111.9 562.5,113.1 559.0,114.6 555.7,116.6 552.8,118.9 550.2,121.6 548.0,124.5 546.3,127.7 545.0,131.0 544.3,134.5 544.0,138.0 544.3,141.5 545.0,145.0 546.3,148.3 548.0,151.5 550.2,154.4 552.8,157.1 555.7,159.4 559.0,161.4 562.5,162.9 566.2,164.1 570.1,164.8 574.0,165.0 577.9,164.8 581.8,164.1 585.5,162.9 589.0,161.4 592.3,159.4 595.2,157.1 597.8,154.4 600.0,151.5 601.7,148.3 603.0,145.0 603.7,141.5" fill="#ffcdd2" stroke="#e53935" stroke-width="2" stroke-linejoin="round"/>
+<line x1="607.8" y1="125.7" x2="634.1" y2="116.1" stroke="#1e88e5" stroke-width="2" stroke-linecap="round"/>
+<line x1="628.5" y1="121.8" x2="634.1" y2="116.1" stroke="#1e88e5" stroke-width="2" stroke-linecap="round"/>
+<line x1="626.2" y1="115.4" x2="634.1" y2="116.1" stroke="#1e88e5" stroke-width="2" stroke-linecap="round"/>
+<line x1="546.4" y1="114.9" x2="525.0" y2="96.9" stroke="#1e88e5" stroke-width="2" stroke-linecap="round"/>
+<line x1="532.7" y1="98.9" x2="525.0" y2="96.9" stroke="#1e88e5" stroke-width="2" stroke-linecap="round"/>
+<line x1="528.4" y1="104.1" x2="525.0" y2="96.9" stroke="#1e88e5" stroke-width="2" stroke-linecap="round"/>
+<line x1="567.7" y1="173.5" x2="562.9" y2="201.0" stroke="#1e88e5" stroke-width="2" stroke-linecap="round"/>
+<line x1="560.8" y1="193.3" x2="562.9" y2="201.0" stroke="#1e88e5" stroke-width="2" stroke-linecap="round"/>
+<line x1="567.5" y1="194.5" x2="562.9" y2="201.0" stroke="#1e88e5" stroke-width="2" stroke-linecap="round"/>
+<text x="574.0" y="30.6" font-size="13" fill="#263238" text-anchor="middle" font-weight="bold">hypertonic</text>
+<text x="574.0" y="253.5" font-size="10" fill="#263238" text-anchor="middle">water moves out: cell shrinks</text>
+<text x="574.0" y="269.5" font-size="10" fill="#90a4ae" text-anchor="middle">outside stronger than inside</text>
+</svg>

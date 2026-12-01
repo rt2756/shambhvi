@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 551 230" width="551" height="230" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<line x1="30.8" y1="112.0" x2="536.8" y2="112.0" stroke="#263238" stroke-width="2" stroke-linecap="round"/>
+<line x1="30.8" y1="117.0" x2="30.8" y2="107.0" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<text x="30.8" y="135.5" font-size="10" fill="#263238" text-anchor="middle">0.1 nm</text>
+<line x1="76.8" y1="117.0" x2="76.8" y2="107.0" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<text x="76.8" y="135.5" font-size="10" fill="#263238" text-anchor="middle">1 nm</text>
+<line x1="122.8" y1="117.0" x2="122.8" y2="107.0" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<text x="122.8" y="135.5" font-size="10" fill="#263238" text-anchor="middle">10 nm</text>
+<line x1="168.8" y1="117.0" x2="168.8" y2="107.0" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<text x="168.8" y="135.5" font-size="10" fill="#263238" text-anchor="middle">100 nm</text>
+<line x1="214.8" y1="117.0" x2="214.8" y2="107.0" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<text x="214.8" y="135.5" font-size="10" fill="#263238" text-anchor="middle">1 µm</text>
+<line x1="260.8" y1="117.0" x2="260.8" y2="107.0" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<text x="260.8" y="135.5" font-size="10" fill="#263238" text-anchor="middle">10 µm</text>
+<line x1="306.8" y1="117.0" x2="306.8" y2="107.0" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<text x="306.8" y="135.5" font-size="10" fill="#263238" text-anchor="middle">100 µm</text>
+<line x1="352.8" y1="117.0" x2="352.8" y2="107.0" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<text x="352.8" y="135.5" font-size="10" fill="#263238" text-anchor="middle">1 mm</text>
+<line x1="398.8" y1="117.0" x2="398.8" y2="107.0" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<text x="398.8" y="135.5" font-size="10" fill="#263238" text-anchor="middle">1 cm</text>
+<line x1="444.8" y1="117.0" x2="444.8" y2="107.0" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<text x="444.8" y="135.5" font-size="10" fill="#263238" text-anchor="middle">10 cm</text>
+<line x1="490.8" y1="117.0" x2="490.8" y2="107.0" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<text x="490.8" y="135.5" font-size="10" fill="#263238" text-anchor="middle">1 m</text>
+<line x1="30.8" y1="112.0" x2="30.8" y2="86.0" stroke="#90a4ae" stroke-width="1" stroke-linecap="round"/>
+<circle cx="30.8" cy="112.0" r="3.6" fill="#e53935"/>
+<text x="30.8" y="83.2" font-size="9" fill="#263238" text-anchor="middle">atom</text>
+<line x1="76.8" y1="112.0" x2="76.8" y2="68.0" stroke="#90a4ae" stroke-width="1" stroke-linecap="round"/>
+<circle cx="76.8" cy="112.0" r="3.6" fill="#e53935"/>
+<text x="76.8" y="65.2" font-size="9" fill="#263238" text-anchor="middle">small molecule</text>
+<line x1="141.1" y1="112.0" x2="141.1" y2="50.0" stroke="#90a4ae" stroke-width="1" stroke-linecap="round"/>
+<circle cx="141.1" cy="112.0" r="3.6" fill="#e53935"/>
+<text x="141.1" y="47.1" font-size="9" fill="#263238" text-anchor="middle">ribosome</text>
+<line x1="168.8" y1="112.0" x2="168.8" y2="32.0" stroke="#90a4ae" stroke-width="1" stroke-linecap="round"/>
+<circle cx="168.8" cy="112.0" r="3.6" fill="#e53935"/>
+<text x="168.8" y="29.1" font-size="9" fill="#263238" text-anchor="middle">virus</text>
+<line x1="228.6" y1="112.0" x2="228.6" y2="86.0" stroke="#90a4ae" stroke-width="1" stroke-linecap="round"/>
+<circle cx="228.6" cy="112.0" r="3.6" fill="#e53935"/>
+<text x="228.6" y="83.2" font-size="9" fill="#263238" text-anchor="middle">bacterium</text>
+<line x1="228.6" y1="112.0" x2="228.6" y2="68.0" stroke="#90a4ae" stroke-width="1" stroke-linecap="round"/>
+<circle cx="228.6" cy="112.0" r="3.6" fill="#e53935"/>
+<text x="228.6" y="65.2" font-size="9" fill="#263238" text-anchor="middle">mitochondrion</text>
+<line x1="260.8" y1="112.0" x2="260.8" y2="50.0" stroke="#90a4ae" stroke-width="1" stroke-linecap="round"/>
+<circle cx="260.8" cy="112.0" r="3.6" fill="#e53935"/>
+<text x="260.8" y="47.1" font-size="9" fill="#263238" text-anchor="middle">nucleus</text>
+<line x1="293.0" y1="112.0" x2="293.0" y2="32.0" stroke="#90a4ae" stroke-width="1" stroke-linecap="round"/>
+<circle cx="293.0" cy="112.0" r="3.6" fill="#e53935"/>
+<text x="293.0" y="29.1" font-size="9" fill="#263238" text-anchor="middle">typical plant/animal cell</text>
+<line x1="320.6" y1="112.0" x2="320.6" y2="86.0" stroke="#90a4ae" stroke-width="1" stroke-linecap="round"/>
+<circle cx="320.6" cy="112.0" r="3.6" fill="#e53935"/>
+<text x="320.6" y="83.2" font-size="9" fill="#263238" text-anchor="middle">onion peel cell</text>
+<line x1="339.0" y1="112.0" x2="339.0" y2="68.0" stroke="#90a4ae" stroke-width="1" stroke-linecap="round"/>
+<circle cx="339.0" cy="112.0" r="3.6" fill="#e53935"/>
+<text x="339.0" y="65.2" font-size="9" fill="#263238" text-anchor="middle">amoeba</text>
+<line x1="360.9" y1="112.0" x2="360.9" y2="50.0" stroke="#90a4ae" stroke-width="1" stroke-linecap="round"/>
+<circle cx="360.9" cy="112.0" r="3.6" fill="#e53935"/>
+<text x="360.9" y="47.1" font-size="9" fill="#263238" text-anchor="middle">fish egg</text>
+<line x1="431.0" y1="112.0" x2="431.0" y2="32.0" stroke="#90a4ae" stroke-width="1" stroke-linecap="round"/>
+<circle cx="431.0" cy="112.0" r="3.6" fill="#e53935"/>
+<text x="431.0" y="29.1" font-size="9" fill="#263238" text-anchor="middle">hen's egg</text>
+<line x1="498.9" y1="112.0" x2="498.9" y2="86.0" stroke="#90a4ae" stroke-width="1" stroke-linecap="round"/>
+<circle cx="498.9" cy="112.0" r="3.6" fill="#e53935"/>
+<text x="498.9" y="83.2" font-size="9" fill="#263238" text-anchor="middle">you</text>
+<line x1="306.8" y1="156.0" x2="536.8" y2="156.0" stroke="#43a047" stroke-width="3" stroke-linecap="round"/>
+<line x1="529.5" y1="159.4" x2="536.8" y2="156.0" stroke="#43a047" stroke-width="3" stroke-linecap="round"/>
+<line x1="529.5" y1="152.6" x2="536.8" y2="156.0" stroke="#43a047" stroke-width="3" stroke-linecap="round"/>
+<line x1="306.8" y1="162.0" x2="306.8" y2="150.0" stroke="#43a047" stroke-width="3" stroke-linecap="round"/>
+<text x="312.8" y="173.5" font-size="10" fill="#43a047" text-anchor="start" font-weight="bold">unaided eye: about 0.1 mm and bigger</text>
+<line x1="182.6" y1="176.0" x2="536.8" y2="176.0" stroke="#1e88e5" stroke-width="3" stroke-linecap="round"/>
+<line x1="529.5" y1="179.4" x2="536.8" y2="176.0" stroke="#1e88e5" stroke-width="3" stroke-linecap="round"/>
+<line x1="529.5" y1="172.6" x2="536.8" y2="176.0" stroke="#1e88e5" stroke-width="3" stroke-linecap="round"/>
+<line x1="182.6" y1="182.0" x2="182.6" y2="170.0" stroke="#1e88e5" stroke-width="3" stroke-linecap="round"/>
+<text x="188.6" y="193.5" font-size="10" fill="#1e88e5" text-anchor="start" font-weight="bold">light microscope: down to about 0.2 µm</text>
+<line x1="30.8" y1="196.0" x2="536.8" y2="196.0" stroke="#8e24aa" stroke-width="3" stroke-linecap="round"/>
+<line x1="529.5" y1="199.4" x2="536.8" y2="196.0" stroke="#8e24aa" stroke-width="3" stroke-linecap="round"/>
+<line x1="529.5" y1="192.6" x2="536.8" y2="196.0" stroke="#8e24aa" stroke-width="3" stroke-linecap="round"/>
+<line x1="30.8" y1="202.0" x2="30.8" y2="190.0" stroke="#8e24aa" stroke-width="3" stroke-linecap="round"/>
+<text x="36.8" y="213.5" font-size="10" fill="#8e24aa" text-anchor="start" font-weight="bold">electron microscope: down to about 0.1 nm</text>
+</svg>

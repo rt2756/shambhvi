@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 588 275" width="588" height="275" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<line x1="14.0" y1="219.0" x2="574.0" y2="219.0" stroke="#90a4ae" stroke-width="2" stroke-linecap="round"/>
+<polygon points="86.0,219.0 102.0,219.0 102.0,109.0 86.0,109.0" fill="#6d4c41" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="149.0,69.0 147.1,54.8 141.6,41.5 132.9,30.1 121.5,21.4 108.2,15.9 94.0,14.0 79.8,15.9 66.5,21.4 55.1,30.1 46.4,41.5 40.9,54.8 39.0,69.0 40.9,83.2 46.4,96.5 55.1,107.9 66.5,116.6 79.8,122.1 94.0,124.0 108.2,122.1 121.5,116.6 132.9,107.9 141.6,96.5 147.1,83.2" fill="#a5d6a7" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<line x1="294.0" y1="219.0" x2="329.0" y2="158.4" stroke="#6d4c41" stroke-width="3" stroke-linecap="round"/>
+<line x1="294.0" y1="219.0" x2="306.2" y2="150.1" stroke="#6d4c41" stroke-width="3" stroke-linecap="round"/>
+<line x1="294.0" y1="219.0" x2="281.8" y2="150.1" stroke="#6d4c41" stroke-width="3" stroke-linecap="round"/>
+<line x1="294.0" y1="219.0" x2="259.0" y2="158.4" stroke="#6d4c41" stroke-width="3" stroke-linecap="round"/>
+<polygon points="340.0,149.0 332.6,138.6 333.8,126.0 322.3,120.7 317.0,109.2 304.4,110.4 294.0,103.0 283.6,110.4 271.0,109.2 265.7,120.7 254.2,126.0 255.4,138.6 248.0,149.0 255.4,159.4 254.2,172.0 265.7,177.3 271.0,188.8 283.6,187.6 294.0,195.0 304.4,187.6 317.0,188.8 322.3,177.3 333.8,172.0 332.6,159.4" fill="#a5d6a7" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<line x1="474.0" y1="219.0" x2="474.0" y2="174.0" stroke="#43a047" stroke-width="2" stroke-linecap="round"/>
+<polygon points="474.0,204.0 490.0,198.0 474.0,196.0" fill="#a5d6a7" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="474.0,194.0 458.0,188.0 474.0,186.0" fill="#a5d6a7" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="474.0,184.0 490.0,178.0 474.0,176.0" fill="#a5d6a7" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="94.0" y="241.6" font-size="13" fill="#263238" text-anchor="middle" font-weight="bold">tree</text>
+<text x="294.0" y="241.6" font-size="13" fill="#263238" text-anchor="middle" font-weight="bold">shrub</text>
+<text x="474.0" y="241.6" font-size="13" fill="#263238" text-anchor="middle" font-weight="bold">herb</text>
+<text x="94.0" y="258.5" font-size="10" fill="#263238" text-anchor="middle">e.g. mango</text>
+<text x="294.0" y="258.5" font-size="10" fill="#263238" text-anchor="middle">e.g. rose</text>
+<text x="474.0" y="258.5" font-size="10" fill="#263238" text-anchor="middle">e.g. tomato</text>
+</svg>

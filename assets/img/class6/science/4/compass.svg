@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 237 194" width="237" height="194" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<circle cx="118.7" cy="84.0" r="70.0" fill="none" stroke="#263238" stroke-width="3"/>
+<circle cx="118.7" cy="84.0" r="60.0" fill="none" stroke="#90a4ae" stroke-width="1"/>
+<text x="118.7" y="40.5" font-size="13" fill="#263238" text-anchor="middle" font-weight="bold">N</text>
+<text x="118.7" y="136.6" font-size="13" fill="#263238" text-anchor="middle" font-weight="bold">S</text>
+<text x="166.7" y="88.5" font-size="13" fill="#263238" text-anchor="middle" font-weight="bold">E</text>
+<text x="70.7" y="88.5" font-size="13" fill="#263238" text-anchor="middle" font-weight="bold">W</text>
+<polygon points="118.7,44.0 124.7,84.0 118.7,86.0 112.7,84.0" fill="#e53935" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="118.7,124.0 124.7,84.0 118.7,82.0 112.7,84.0" fill="#cfd8dc" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="118.7" cy="84.0" r="3.6" fill="#263238"/>
+<text x="118.7" y="177.8" font-size="11" fill="#263238" text-anchor="middle">red end of the needle points north</text>
+</svg>

@@ -1,0 +1,167 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 510 434" width="510" height="434" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<line x1="40.4" y1="176.0" x2="220.4" y2="176.0" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="40.4" y1="176.0" x2="40.4" y2="56.0" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="40.4" y1="180.0" x2="40.4" y2="172.0" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<text x="40.4" y="196.8" font-size="8" fill="#263238" text-anchor="middle">0</text>
+<line x1="70.4" y1="180.0" x2="70.4" y2="172.0" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<text x="70.4" y="196.8" font-size="8" fill="#263238" text-anchor="middle">1</text>
+<line x1="100.4" y1="180.0" x2="100.4" y2="172.0" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<text x="100.4" y="196.8" font-size="8" fill="#263238" text-anchor="middle">2</text>
+<line x1="130.4" y1="180.0" x2="130.4" y2="172.0" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<text x="130.4" y="196.8" font-size="8" fill="#263238" text-anchor="middle">3</text>
+<line x1="160.4" y1="180.0" x2="160.4" y2="172.0" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<text x="160.4" y="196.8" font-size="8" fill="#263238" text-anchor="middle">4</text>
+<line x1="190.4" y1="180.0" x2="190.4" y2="172.0" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<text x="190.4" y="196.8" font-size="8" fill="#263238" text-anchor="middle">5</text>
+<line x1="220.4" y1="180.0" x2="220.4" y2="172.0" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<text x="220.4" y="196.8" font-size="8" fill="#263238" text-anchor="middle">6</text>
+<line x1="36.4" y1="176.0" x2="44.4" y2="176.0" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="40.4" y1="176.0" x2="220.4" y2="176.0" stroke="#eceff1" stroke-width="1" stroke-linecap="round"/>
+<text x="32.4" y="182.8" font-size="8" fill="#263238" text-anchor="end">0</text>
+<line x1="36.4" y1="156.0" x2="44.4" y2="156.0" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="40.4" y1="156.0" x2="220.4" y2="156.0" stroke="#eceff1" stroke-width="1" stroke-linecap="round"/>
+<text x="32.4" y="162.8" font-size="8" fill="#263238" text-anchor="end">1</text>
+<line x1="36.4" y1="136.0" x2="44.4" y2="136.0" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="40.4" y1="136.0" x2="220.4" y2="136.0" stroke="#eceff1" stroke-width="1" stroke-linecap="round"/>
+<text x="32.4" y="142.8" font-size="8" fill="#263238" text-anchor="end">2</text>
+<line x1="36.4" y1="116.0" x2="44.4" y2="116.0" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="40.4" y1="116.0" x2="220.4" y2="116.0" stroke="#eceff1" stroke-width="1" stroke-linecap="round"/>
+<text x="32.4" y="122.8" font-size="8" fill="#263238" text-anchor="end">3</text>
+<line x1="36.4" y1="96.0" x2="44.4" y2="96.0" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="40.4" y1="96.0" x2="220.4" y2="96.0" stroke="#eceff1" stroke-width="1" stroke-linecap="round"/>
+<text x="32.4" y="102.8" font-size="8" fill="#263238" text-anchor="end">4</text>
+<line x1="36.4" y1="76.0" x2="44.4" y2="76.0" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="40.4" y1="76.0" x2="220.4" y2="76.0" stroke="#eceff1" stroke-width="1" stroke-linecap="round"/>
+<text x="32.4" y="82.8" font-size="8" fill="#263238" text-anchor="end">5</text>
+<line x1="36.4" y1="56.0" x2="44.4" y2="56.0" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="40.4" y1="56.0" x2="220.4" y2="56.0" stroke="#eceff1" stroke-width="1" stroke-linecap="round"/>
+<text x="32.4" y="62.8" font-size="8" fill="#263238" text-anchor="end">6</text>
+<text x="130.4" y="217.8" font-size="11" fill="#263238" text-anchor="middle" font-weight="bold">time</text>
+<text x="40.4" y="43.9" font-size="11" fill="#263238" text-anchor="middle" font-weight="bold">position</text>
+<line x1="40.4" y1="116.0" x2="220.4" y2="116.0" stroke="#1e88e5" stroke-width="2.4" stroke-linecap="round"/>
+<text x="130.4" y="29.9" font-size="11" fill="#1e88e5" text-anchor="middle" font-weight="bold">at rest: position constant</text>
+<line x1="300.4" y1="176.0" x2="480.4" y2="176.0" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="300.4" y1="176.0" x2="300.4" y2="56.0" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="300.4" y1="180.0" x2="300.4" y2="172.0" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<text x="300.4" y="196.8" font-size="8" fill="#263238" text-anchor="middle">0</text>
+<line x1="330.4" y1="180.0" x2="330.4" y2="172.0" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<text x="330.4" y="196.8" font-size="8" fill="#263238" text-anchor="middle">1</text>
+<line x1="360.4" y1="180.0" x2="360.4" y2="172.0" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<text x="360.4" y="196.8" font-size="8" fill="#263238" text-anchor="middle">2</text>
+<line x1="390.4" y1="180.0" x2="390.4" y2="172.0" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<text x="390.4" y="196.8" font-size="8" fill="#263238" text-anchor="middle">3</text>
+<line x1="420.4" y1="180.0" x2="420.4" y2="172.0" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<text x="420.4" y="196.8" font-size="8" fill="#263238" text-anchor="middle">4</text>
+<line x1="450.4" y1="180.0" x2="450.4" y2="172.0" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<text x="450.4" y="196.8" font-size="8" fill="#263238" text-anchor="middle">5</text>
+<line x1="480.4" y1="180.0" x2="480.4" y2="172.0" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<text x="480.4" y="196.8" font-size="8" fill="#263238" text-anchor="middle">6</text>
+<line x1="296.4" y1="176.0" x2="304.4" y2="176.0" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="300.4" y1="176.0" x2="480.4" y2="176.0" stroke="#eceff1" stroke-width="1" stroke-linecap="round"/>
+<text x="292.4" y="182.8" font-size="8" fill="#263238" text-anchor="end">0</text>
+<line x1="296.4" y1="156.0" x2="304.4" y2="156.0" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="300.4" y1="156.0" x2="480.4" y2="156.0" stroke="#eceff1" stroke-width="1" stroke-linecap="round"/>
+<text x="292.4" y="162.8" font-size="8" fill="#263238" text-anchor="end">1</text>
+<line x1="296.4" y1="136.0" x2="304.4" y2="136.0" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="300.4" y1="136.0" x2="480.4" y2="136.0" stroke="#eceff1" stroke-width="1" stroke-linecap="round"/>
+<text x="292.4" y="142.8" font-size="8" fill="#263238" text-anchor="end">2</text>
+<line x1="296.4" y1="116.0" x2="304.4" y2="116.0" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="300.4" y1="116.0" x2="480.4" y2="116.0" stroke="#eceff1" stroke-width="1" stroke-linecap="round"/>
+<text x="292.4" y="122.8" font-size="8" fill="#263238" text-anchor="end">3</text>
+<line x1="296.4" y1="96.0" x2="304.4" y2="96.0" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="300.4" y1="96.0" x2="480.4" y2="96.0" stroke="#eceff1" stroke-width="1" stroke-linecap="round"/>
+<text x="292.4" y="102.8" font-size="8" fill="#263238" text-anchor="end">4</text>
+<line x1="296.4" y1="76.0" x2="304.4" y2="76.0" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="300.4" y1="76.0" x2="480.4" y2="76.0" stroke="#eceff1" stroke-width="1" stroke-linecap="round"/>
+<text x="292.4" y="82.8" font-size="8" fill="#263238" text-anchor="end">5</text>
+<line x1="296.4" y1="56.0" x2="304.4" y2="56.0" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="300.4" y1="56.0" x2="480.4" y2="56.0" stroke="#eceff1" stroke-width="1" stroke-linecap="round"/>
+<text x="292.4" y="62.8" font-size="8" fill="#263238" text-anchor="end">6</text>
+<text x="390.4" y="217.8" font-size="11" fill="#263238" text-anchor="middle" font-weight="bold">time</text>
+<text x="300.4" y="43.9" font-size="11" fill="#263238" text-anchor="middle" font-weight="bold">velocity</text>
+<line x1="300.4" y1="176.0" x2="480.4" y2="176.0" stroke="#1e88e5" stroke-width="2.4" stroke-linecap="round"/>
+<text x="390.4" y="29.9" font-size="11" fill="#1e88e5" text-anchor="middle" font-weight="bold">at rest: velocity zero</text>
+<line x1="40.4" y1="376.0" x2="220.4" y2="376.0" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="40.4" y1="376.0" x2="40.4" y2="256.0" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="40.4" y1="380.0" x2="40.4" y2="372.0" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<text x="40.4" y="396.8" font-size="8" fill="#263238" text-anchor="middle">0</text>
+<line x1="70.4" y1="380.0" x2="70.4" y2="372.0" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<text x="70.4" y="396.8" font-size="8" fill="#263238" text-anchor="middle">1</text>
+<line x1="100.4" y1="380.0" x2="100.4" y2="372.0" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<text x="100.4" y="396.8" font-size="8" fill="#263238" text-anchor="middle">2</text>
+<line x1="130.4" y1="380.0" x2="130.4" y2="372.0" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<text x="130.4" y="396.8" font-size="8" fill="#263238" text-anchor="middle">3</text>
+<line x1="160.4" y1="380.0" x2="160.4" y2="372.0" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<text x="160.4" y="396.8" font-size="8" fill="#263238" text-anchor="middle">4</text>
+<line x1="190.4" y1="380.0" x2="190.4" y2="372.0" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<text x="190.4" y="396.8" font-size="8" fill="#263238" text-anchor="middle">5</text>
+<line x1="220.4" y1="380.0" x2="220.4" y2="372.0" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<text x="220.4" y="396.8" font-size="8" fill="#263238" text-anchor="middle">6</text>
+<line x1="36.4" y1="376.0" x2="44.4" y2="376.0" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="40.4" y1="376.0" x2="220.4" y2="376.0" stroke="#eceff1" stroke-width="1" stroke-linecap="round"/>
+<text x="32.4" y="382.8" font-size="8" fill="#263238" text-anchor="end">0</text>
+<line x1="36.4" y1="356.0" x2="44.4" y2="356.0" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="40.4" y1="356.0" x2="220.4" y2="356.0" stroke="#eceff1" stroke-width="1" stroke-linecap="round"/>
+<text x="32.4" y="362.8" font-size="8" fill="#263238" text-anchor="end">1</text>
+<line x1="36.4" y1="336.0" x2="44.4" y2="336.0" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="40.4" y1="336.0" x2="220.4" y2="336.0" stroke="#eceff1" stroke-width="1" stroke-linecap="round"/>
+<text x="32.4" y="342.8" font-size="8" fill="#263238" text-anchor="end">2</text>
+<line x1="36.4" y1="316.0" x2="44.4" y2="316.0" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="40.4" y1="316.0" x2="220.4" y2="316.0" stroke="#eceff1" stroke-width="1" stroke-linecap="round"/>
+<text x="32.4" y="322.8" font-size="8" fill="#263238" text-anchor="end">3</text>
+<line x1="36.4" y1="296.0" x2="44.4" y2="296.0" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="40.4" y1="296.0" x2="220.4" y2="296.0" stroke="#eceff1" stroke-width="1" stroke-linecap="round"/>
+<text x="32.4" y="302.8" font-size="8" fill="#263238" text-anchor="end">4</text>
+<line x1="36.4" y1="276.0" x2="44.4" y2="276.0" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="40.4" y1="276.0" x2="220.4" y2="276.0" stroke="#eceff1" stroke-width="1" stroke-linecap="round"/>
+<text x="32.4" y="282.8" font-size="8" fill="#263238" text-anchor="end">5</text>
+<line x1="36.4" y1="256.0" x2="44.4" y2="256.0" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="40.4" y1="256.0" x2="220.4" y2="256.0" stroke="#eceff1" stroke-width="1" stroke-linecap="round"/>
+<text x="32.4" y="262.8" font-size="8" fill="#263238" text-anchor="end">6</text>
+<text x="130.4" y="417.9" font-size="11" fill="#263238" text-anchor="middle" font-weight="bold">time</text>
+<text x="40.4" y="243.8" font-size="11" fill="#263238" text-anchor="middle" font-weight="bold">position</text>
+<line x1="40.4" y1="376.0" x2="220.4" y2="276.0" stroke="#e53935" stroke-width="2.4" stroke-linecap="round"/>
+<text x="130.4" y="229.8" font-size="11" fill="#e53935" text-anchor="middle" font-weight="bold">steady motion: straight line</text>
+<line x1="300.4" y1="376.0" x2="480.4" y2="376.0" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="300.4" y1="376.0" x2="300.4" y2="256.0" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="300.4" y1="380.0" x2="300.4" y2="372.0" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<text x="300.4" y="396.8" font-size="8" fill="#263238" text-anchor="middle">0</text>
+<line x1="330.4" y1="380.0" x2="330.4" y2="372.0" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<text x="330.4" y="396.8" font-size="8" fill="#263238" text-anchor="middle">1</text>
+<line x1="360.4" y1="380.0" x2="360.4" y2="372.0" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<text x="360.4" y="396.8" font-size="8" fill="#263238" text-anchor="middle">2</text>
+<line x1="390.4" y1="380.0" x2="390.4" y2="372.0" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<text x="390.4" y="396.8" font-size="8" fill="#263238" text-anchor="middle">3</text>
+<line x1="420.4" y1="380.0" x2="420.4" y2="372.0" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<text x="420.4" y="396.8" font-size="8" fill="#263238" text-anchor="middle">4</text>
+<line x1="450.4" y1="380.0" x2="450.4" y2="372.0" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<text x="450.4" y="396.8" font-size="8" fill="#263238" text-anchor="middle">5</text>
+<line x1="480.4" y1="380.0" x2="480.4" y2="372.0" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<text x="480.4" y="396.8" font-size="8" fill="#263238" text-anchor="middle">6</text>
+<line x1="296.4" y1="376.0" x2="304.4" y2="376.0" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="300.4" y1="376.0" x2="480.4" y2="376.0" stroke="#eceff1" stroke-width="1" stroke-linecap="round"/>
+<text x="292.4" y="382.8" font-size="8" fill="#263238" text-anchor="end">0</text>
+<line x1="296.4" y1="356.0" x2="304.4" y2="356.0" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="300.4" y1="356.0" x2="480.4" y2="356.0" stroke="#eceff1" stroke-width="1" stroke-linecap="round"/>
+<text x="292.4" y="362.8" font-size="8" fill="#263238" text-anchor="end">1</text>
+<line x1="296.4" y1="336.0" x2="304.4" y2="336.0" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="300.4" y1="336.0" x2="480.4" y2="336.0" stroke="#eceff1" stroke-width="1" stroke-linecap="round"/>
+<text x="292.4" y="342.8" font-size="8" fill="#263238" text-anchor="end">2</text>
+<line x1="296.4" y1="316.0" x2="304.4" y2="316.0" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="300.4" y1="316.0" x2="480.4" y2="316.0" stroke="#eceff1" stroke-width="1" stroke-linecap="round"/>
+<text x="292.4" y="322.8" font-size="8" fill="#263238" text-anchor="end">3</text>
+<line x1="296.4" y1="296.0" x2="304.4" y2="296.0" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="300.4" y1="296.0" x2="480.4" y2="296.0" stroke="#eceff1" stroke-width="1" stroke-linecap="round"/>
+<text x="292.4" y="302.8" font-size="8" fill="#263238" text-anchor="end">4</text>
+<line x1="296.4" y1="276.0" x2="304.4" y2="276.0" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="300.4" y1="276.0" x2="480.4" y2="276.0" stroke="#eceff1" stroke-width="1" stroke-linecap="round"/>
+<text x="292.4" y="282.8" font-size="8" fill="#263238" text-anchor="end">5</text>
+<line x1="296.4" y1="256.0" x2="304.4" y2="256.0" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="300.4" y1="256.0" x2="480.4" y2="256.0" stroke="#eceff1" stroke-width="1" stroke-linecap="round"/>
+<text x="292.4" y="262.8" font-size="8" fill="#263238" text-anchor="end">6</text>
+<text x="390.4" y="417.9" font-size="11" fill="#263238" text-anchor="middle" font-weight="bold">time</text>
+<text x="300.4" y="243.8" font-size="11" fill="#263238" text-anchor="middle" font-weight="bold">velocity</text>
+<line x1="300.4" y1="316.0" x2="480.4" y2="316.0" stroke="#e53935" stroke-width="2.4" stroke-linecap="round"/>
+<text x="390.4" y="229.8" font-size="11" fill="#e53935" text-anchor="middle" font-weight="bold">steady motion: velocity constant</text>
+</svg>

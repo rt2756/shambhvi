@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 557 346" width="557" height="346" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<polygon points="222.0,70.0 342.0,70.0 342.0,42.0 222.0,42.0" fill="#e3f2fd" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="282.0" y="63.9" font-size="11" fill="#263238" text-anchor="middle" font-weight="bold">Kingdom</text>
+<text x="212.0" y="63.5" font-size="10" fill="#ef6c00" text-anchor="end" font-weight="bold">Animalia</text>
+<text x="352.0" y="63.5" font-size="10" fill="#43a047" text-anchor="start" font-weight="bold">Plantae</text>
+<polygon points="202.0,106.0 362.0,106.0 362.0,78.0 202.0,78.0" fill="#bbdefb" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="282.0" y="99.8" font-size="11" fill="#263238" text-anchor="middle" font-weight="bold">Phylum</text>
+<text x="192.0" y="99.5" font-size="10" fill="#ef6c00" text-anchor="end" font-weight="bold">Chordata</text>
+<text x="372.0" y="99.5" font-size="10" fill="#43a047" text-anchor="start" font-weight="bold">Magnoliophyta</text>
+<polygon points="182.0,142.0 382.0,142.0 382.0,114.0 182.0,114.0" fill="#90caf9" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="282.0" y="135.8" font-size="11" fill="#263238" text-anchor="middle" font-weight="bold">Class</text>
+<text x="172.0" y="135.5" font-size="10" fill="#ef6c00" text-anchor="end" font-weight="bold">Mammalia</text>
+<text x="392.0" y="135.5" font-size="10" fill="#43a047" text-anchor="start" font-weight="bold">Magnoliopsida</text>
+<polygon points="162.0,178.0 402.0,178.0 402.0,150.0 162.0,150.0" fill="#64b5f6" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="282.0" y="171.8" font-size="11" fill="#263238" text-anchor="middle" font-weight="bold">Order</text>
+<text x="152.0" y="171.5" font-size="10" fill="#ef6c00" text-anchor="end" font-weight="bold">Carnivora</text>
+<text x="412.0" y="171.5" font-size="10" fill="#43a047" text-anchor="start" font-weight="bold">Fabales</text>
+<polygon points="142.0,214.0 422.0,214.0 422.0,186.0 142.0,186.0" fill="#42a5f5" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="282.0" y="207.8" font-size="11" fill="#ffffff" text-anchor="middle" font-weight="bold">Family</text>
+<text x="132.0" y="207.5" font-size="10" fill="#ef6c00" text-anchor="end" font-weight="bold">Felidae</text>
+<text x="432.0" y="207.5" font-size="10" fill="#43a047" text-anchor="start" font-weight="bold">Fabaceae</text>
+<polygon points="122.0,250.0 442.0,250.0 442.0,222.0 122.0,222.0" fill="#2196f3" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="282.0" y="243.8" font-size="11" fill="#ffffff" text-anchor="middle" font-weight="bold">Genus</text>
+<text x="112.0" y="243.5" font-size="10" fill="#ef6c00" text-anchor="end" font-weight="bold">Panthera</text>
+<text x="452.0" y="243.5" font-size="10" fill="#43a047" text-anchor="start" font-weight="bold">Pisum</text>
+<polygon points="102.0,286.0 462.0,286.0 462.0,258.0 102.0,258.0" fill="#1e88e5" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="282.0" y="279.9" font-size="11" fill="#ffffff" text-anchor="middle" font-weight="bold">Species</text>
+<text x="92.0" y="279.5" font-size="10" fill="#ef6c00" text-anchor="end" font-weight="bold">P. tigris</text>
+<text x="472.0" y="279.5" font-size="10" fill="#43a047" text-anchor="start" font-weight="bold">P. sativum</text>
+<text x="32.0" y="30.2" font-size="12" fill="#ef6c00" text-anchor="middle" font-weight="bold">tiger</text>
+<text x="532.0" y="30.2" font-size="12" fill="#43a047" text-anchor="middle" font-weight="bold">pea</text>
+<text x="282.0" y="329.9" font-size="11" fill="#263238" text-anchor="middle" font-weight="bold">going down: smaller groups, more features shared</text>
+</svg>

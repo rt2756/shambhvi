@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 588 214" width="588" height="214" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<polygon points="24.0,146.0 114.0,146.0 124.0,76.0 14.0,76.0" fill="#d7a86e" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="19.0,106.0 119.0,106.0 122.0,84.0 16.0,84.0" fill="#bcaaa4" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="69.0" y="166.2" font-size="12" fill="#263238" text-anchor="middle" font-weight="bold">Pot A</text>
+<text x="69.0" y="181.2" font-size="9" fill="#263238" text-anchor="middle">sunlight, no water</text>
+<text x="69.0" y="197.5" font-size="10" fill="#e53935" text-anchor="middle" font-weight="bold">no sprout</text>
+<polygon points="174.0,146.0 264.0,146.0 274.0,76.0 164.0,76.0" fill="#d7a86e" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="169.0,106.0 269.0,106.0 272.0,84.0 166.0,84.0" fill="#6d4c41" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="166.0,84.0 272.0,84.0 273.0,76.0 165.0,76.0" fill="#bbdefb" stroke="#bbdefb" stroke-width="2" stroke-linejoin="round"/>
+<text x="219.0" y="166.2" font-size="12" fill="#263238" text-anchor="middle" font-weight="bold">Pot B</text>
+<text x="219.0" y="181.2" font-size="9" fill="#263238" text-anchor="middle">sunlight, water above the soil</text>
+<text x="219.0" y="197.5" font-size="10" fill="#e53935" text-anchor="middle" font-weight="bold">no sprout</text>
+<polygon points="324.0,146.0 414.0,146.0 424.0,76.0 314.0,76.0" fill="#d7a86e" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="319.0,106.0 419.0,106.0 422.0,84.0 316.0,84.0" fill="#6d4c41" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<line x1="369.0" y1="84.0" x2="369.0" y2="46.0" stroke="#c5e1a5" stroke-width="3" stroke-linecap="round"/>
+<polygon points="369.0,46.0 383.0,38.0 371.0,42.0" fill="#c5e1a5" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="369.0,46.0 355.0,38.0 367.0,42.0" fill="#c5e1a5" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="369.0" y="166.2" font-size="12" fill="#263238" text-anchor="middle" font-weight="bold">Pot C</text>
+<text x="369.0" y="181.2" font-size="9" fill="#263238" text-anchor="middle">dark, moist soil</text>
+<text x="369.0" y="197.5" font-size="10" fill="#43a047" text-anchor="middle" font-weight="bold">sprouts</text>
+<text x="369.0" y="29.1" font-size="9" fill="#263238" text-anchor="middle">(kept in the dark: pale shoot)</text>
+<polygon points="474.0,146.0 564.0,146.0 574.0,76.0 464.0,76.0" fill="#d7a86e" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="469.0,106.0 569.0,106.0 572.0,84.0 466.0,84.0" fill="#6d4c41" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<line x1="519.0" y1="84.0" x2="519.0" y2="46.0" stroke="#43a047" stroke-width="3" stroke-linecap="round"/>
+<polygon points="519.0,46.0 533.0,38.0 521.0,42.0" fill="#43a047" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="519.0,46.0 505.0,38.0 517.0,42.0" fill="#43a047" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="519.0" y="166.2" font-size="12" fill="#263238" text-anchor="middle" font-weight="bold">Pot D</text>
+<text x="519.0" y="181.2" font-size="9" fill="#263238" text-anchor="middle">sunlight, moist soil</text>
+<text x="519.0" y="197.5" font-size="10" fill="#43a047" text-anchor="middle" font-weight="bold">sprouts</text>
+</svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 401 142" width="401" height="142" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<polygon points="111.6,20.0 117.5,20.6 123.2,22.4 128.6,25.4 133.5,29.4 137.6,34.3 141.0,40.0 143.5,46.3 145.1,53.1 145.6,60.0 145.1,66.9 143.5,73.7 141.0,80.0 137.6,85.7 133.5,90.6 128.6,94.6 123.2,97.6 117.5,99.4 111.6,100.0" fill="#ffe0b2" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="103.6,20.0 97.7,20.6 92.0,22.4 86.6,25.4 81.7,29.4 77.6,34.3 74.2,40.0 71.7,46.3 70.1,53.1 69.6,60.0 70.1,66.9 71.7,73.7 74.2,80.0 77.6,85.7 81.7,90.6 86.6,94.6 92.0,97.6 97.7,99.4 103.6,100.0" fill="#ffe0b2" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="107.6" y="126.2" font-size="12" fill="#263238" text-anchor="middle" font-weight="bold">(a) chickpea: 2 cotyledons</text>
+<polygon points="277.6,100.0 337.6,100.0 341.6,50.0 307.6,14.0 273.6,50.0" fill="#fff176" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="297.6,90.0 311.6,90.0 315.6,40.0 301.6,36.0" fill="#ffe0b2" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="321.6" y="73.5" font-size="10" fill="#263238" text-anchor="start">1 cotyledon</text>
+<text x="307.6" y="126.2" font-size="12" fill="#263238" text-anchor="middle" font-weight="bold">(b) maize: 1 cotyledon</text>
+</svg>

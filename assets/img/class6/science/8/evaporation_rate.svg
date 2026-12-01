@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 678 170" width="678" height="170" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<polygon points="83.0,134.0 131.0,134.0 131.0,116.0 83.0,116.0" fill="#ffffff" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="85.0,132.0 129.0,132.0 129.0,120.0 85.0,120.0" fill="#bbdefb" stroke="#bbdefb" stroke-width="2" stroke-linejoin="round"/>
+<text x="107.0" y="153.5" font-size="10" fill="#263238" text-anchor="middle" font-weight="bold">bottle cap: small surface, slow</text>
+<polygon points="187.0,134.0 367.0,134.0 377.0,124.0 177.0,124.0" fill="#eceff1" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="197.0,130.0 357.0,130.0 357.0,126.0 197.0,126.0" fill="#bbdefb" stroke="#bbdefb" stroke-width="2" stroke-linejoin="round"/>
+<text x="277.0" y="153.5" font-size="10" fill="#263238" text-anchor="middle" font-weight="bold">plate: large surface, fast</text>
+<polygon points="625.0,44.0 623.9,37.8 620.8,32.4 616.0,28.4 610.1,26.3 603.9,26.3 598.0,28.4 593.2,32.4 590.1,37.8 589.0,44.0 590.1,50.2 593.2,55.6 598.0,59.6 603.9,61.7 610.1,61.7 616.0,59.6 620.8,55.6 623.9,50.2" fill="#ffb300" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<line x1="629.0" y1="44.0" x2="637.0" y2="44.0" stroke="#ffb300" stroke-width="2" stroke-linecap="round"/>
+<line x1="622.6" y1="28.4" x2="628.2" y2="22.8" stroke="#ffb300" stroke-width="2" stroke-linecap="round"/>
+<line x1="607.0" y1="22.0" x2="607.0" y2="14.0" stroke="#ffb300" stroke-width="2" stroke-linecap="round"/>
+<line x1="591.4" y1="28.4" x2="585.8" y2="22.8" stroke="#ffb300" stroke-width="2" stroke-linecap="round"/>
+<line x1="585.0" y1="44.0" x2="577.0" y2="44.0" stroke="#ffb300" stroke-width="2" stroke-linecap="round"/>
+<line x1="591.4" y1="59.6" x2="585.8" y2="65.2" stroke="#ffb300" stroke-width="2" stroke-linecap="round"/>
+<line x1="607.0" y1="66.0" x2="607.0" y2="74.0" stroke="#ffb300" stroke-width="2" stroke-linecap="round"/>
+<line x1="622.6" y1="59.6" x2="628.2" y2="65.2" stroke="#ffb300" stroke-width="2" stroke-linecap="round"/>
+<polygon points="427.0,74.0 507.0,74.0 507.0,64.0 427.0,64.0" fill="#8d6e63" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="447.0,134.0 487.0,134.0 487.0,120.0 447.0,120.0" fill="#ffffff" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="449.0,132.0 485.0,132.0 485.0,124.0 449.0,124.0" fill="#bbdefb" stroke="#bbdefb" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="587.0,134.0 627.0,134.0 627.0,120.0 587.0,120.0" fill="#ffffff" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="589.0,132.0 625.0,132.0 625.0,124.0 589.0,124.0" fill="#bbdefb" stroke="#bbdefb" stroke-width="2" stroke-linejoin="round"/>
+<text x="467.0" y="153.5" font-size="10" fill="#263238" text-anchor="middle" font-weight="bold">in shade: slower</text>
+<text x="607.0" y="153.5" font-size="10" fill="#263238" text-anchor="middle" font-weight="bold">in sunlight: faster</text>
+</svg>

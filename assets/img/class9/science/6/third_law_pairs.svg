@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 788 288" width="788" height="288" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<line x1="58.4" y1="158.0" x2="178.4" y2="158.0" stroke="#8d6e63" stroke-width="3" stroke-linecap="round"/>
+<polygon points="98.4,154.0 138.4,154.0 142.4,138.0 104.4,136.0" fill="#455a64" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<line x1="108.4" y1="168.0" x2="54.4" y2="168.0" stroke="#1e88e5" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="61.7" y1="164.6" x2="54.4" y2="168.0" stroke="#1e88e5" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="61.7" y1="171.4" x2="54.4" y2="168.0" stroke="#1e88e5" stroke-width="2.6" stroke-linecap="round"/>
+<text x="78.4" y="191.5" font-size="10" fill="#1e88e5" text-anchor="middle">foot pushes ground back</text>
+<line x1="128.4" y1="128.0" x2="182.4" y2="128.0" stroke="#e53935" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="175.1" y1="131.4" x2="182.4" y2="128.0" stroke="#e53935" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="175.1" y1="124.6" x2="182.4" y2="128.0" stroke="#e53935" stroke-width="2.6" stroke-linecap="round"/>
+<text x="158.4" y="115.5" font-size="10" fill="#e53935" text-anchor="middle">ground pushes foot forward</text>
+<text x="118.4" y="222.2" font-size="12" fill="#263238" text-anchor="middle" font-weight="bold">walking</text>
+<polygon points="308.4,148.0 448.4,148.0 428.4,164.0 328.4,164.0" fill="#a1887f" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<line x1="358.4" y1="118.0" x2="338.4" y2="188.0" stroke="#6d4c41" stroke-width="4" stroke-linecap="round"/>
+<polygon points="578.4,164.0 178.4,164.0" fill="#bbdefb" stroke="#90caf9" stroke-width="2" stroke-linejoin="round"/>
+<line x1="333.4" y1="182.0" x2="279.4" y2="182.0" stroke="#1e88e5" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="286.7" y1="178.6" x2="279.4" y2="182.0" stroke="#1e88e5" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="286.7" y1="185.4" x2="279.4" y2="182.0" stroke="#1e88e5" stroke-width="2.6" stroke-linecap="round"/>
+<text x="306.4" y="205.5" font-size="10" fill="#1e88e5" text-anchor="middle">paddle pushes water back</text>
+<line x1="398.4" y1="132.0" x2="452.4" y2="132.0" stroke="#e53935" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="445.1" y1="135.4" x2="452.4" y2="132.0" stroke="#e53935" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="445.1" y1="128.6" x2="452.4" y2="132.0" stroke="#e53935" stroke-width="2.6" stroke-linecap="round"/>
+<text x="426.4" y="119.5" font-size="10" fill="#e53935" text-anchor="middle">water pushes canoe forward</text>
+<text x="378.4" y="222.2" font-size="12" fill="#263238" text-anchor="middle" font-weight="bold">rowing</text>
+<polygon points="624.4,178.0 652.4,178.0 652.4,98.0 638.4,74.0 624.4,98.0" fill="#eceff1" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<line x1="638.4" y1="184.0" x2="638.4" y2="238.0" stroke="#1e88e5" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="635.0" y1="230.7" x2="638.4" y2="238.0" stroke="#1e88e5" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="641.8" y1="230.7" x2="638.4" y2="238.0" stroke="#1e88e5" stroke-width="2.6" stroke-linecap="round"/>
+<text x="650.4" y="221.5" font-size="10" fill="#1e88e5" text-anchor="start">rocket pushes gas down</text>
+<line x1="638.4" y1="68.0" x2="638.4" y2="14.0" stroke="#e53935" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="641.8" y1="21.3" x2="638.4" y2="14.0" stroke="#e53935" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="635.0" y1="21.3" x2="638.4" y2="14.0" stroke="#e53935" stroke-width="2.6" stroke-linecap="round"/>
+<text x="650.4" y="31.5" font-size="10" fill="#e53935" text-anchor="start">gas pushes rocket up</text>
+<text x="638.4" y="252.2" font-size="12" fill="#263238" text-anchor="middle" font-weight="bold">rocket</text>
+<text x="378.4" y="271.9" font-size="11" fill="#263238" text-anchor="middle" font-weight="bold">each pair: equal size, opposite directions, acting on two DIFFERENT objects</text>
+</svg>

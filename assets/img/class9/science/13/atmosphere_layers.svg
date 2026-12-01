@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 652 366" width="652" height="366" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<polygon points="55.6,342.0 275.6,342.0 275.6,303.6 55.6,303.6" fill="#bbdefb" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="165.6" y="330.7" font-size="11" fill="#263238" text-anchor="middle" font-weight="bold">troposphere</text>
+<text x="47.6" y="311.1" font-size="10" fill="#263238" text-anchor="end">12 km</text>
+<text x="285.6" y="330.3" font-size="10" fill="#263238" text-anchor="start">weather happens here; colder as you go up (about 6.5 °C per km)</text>
+<polygon points="55.6,303.6 275.6,303.6 275.6,182.0 55.6,182.0" fill="#c5cae9" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="165.6" y="250.7" font-size="11" fill="#263238" text-anchor="middle" font-weight="bold">stratosphere</text>
+<text x="47.6" y="189.5" font-size="10" fill="#263238" text-anchor="end">50 km</text>
+<text x="285.6" y="250.3" font-size="10" fill="#263238" text-anchor="start">ozone layer absorbs UV; warmer as you go up</text>
+<polygon points="55.6,182.0 275.6,182.0 275.6,86.0 55.6,86.0" fill="#d1c4e9" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="165.6" y="141.8" font-size="11" fill="#263238" text-anchor="middle" font-weight="bold">mesosphere</text>
+<text x="47.6" y="93.5" font-size="10" fill="#263238" text-anchor="end">80 km</text>
+<polygon points="55.6,86.0 275.6,86.0 275.6,22.0 55.6,22.0" fill="#e1bee7" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="165.6" y="61.9" font-size="11" fill="#263238" text-anchor="middle" font-weight="bold">thermosphere</text>
+<text x="47.6" y="29.5" font-size="10" fill="#263238" text-anchor="end">100 km</text>
+<text x="285.6" y="61.5" font-size="10" fill="#263238" text-anchor="start">outer space begins near 100 km</text>
+<text x="47.6" y="349.5" font-size="10" fill="#263238" text-anchor="end">0 km</text>
+<polygon points="55.6,284.4 275.6,284.4 275.6,265.2 55.6,265.2" fill="#9fa8da" stroke="#5c6bc0" stroke-width="2" stroke-linejoin="round"/>
+<text x="165.6" y="281.9" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="bold">ozone</text>
+<polygon points="205.6,342.0 230.6,313.8 255.6,342.0" fill="#eceff1" stroke="#90a4ae" stroke-width="2" stroke-linejoin="round"/>
+<text x="230.6" y="314.8" font-size="9" fill="#263238" text-anchor="middle">Everest 8.8 km</text>
+</svg>

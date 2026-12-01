@@ -147,24 +147,24 @@ both to their manifests (run `python3 tools/check_tests.py 7-science`).
 
 **Class 8 science** (*Curiosity*)
 - [x] Ch 1 Investigative world of science · Ch 2 The invisible living world · Ch 3 Health · Ch 4 Electricity — magnetic and heating effects (2026-11-30)
-- [ ] Ch 5 Exploring forces · Ch 6 Pressure, winds, storms and cyclones · Ch 7 Particulate nature of matter
-- [ ] Ch 8 Elements, compounds and mixtures · Ch 9 Solutes, solvents and solutions · Ch 10 Light — mirrors and lenses
-- [ ] Ch 11 Keeping time with the skies · Ch 12 How nature works in harmony · Ch 13 Our home — Earth
+- [x] Ch 5 Exploring forces · Ch 6 Pressure, winds, storms and cyclones · Ch 7 Particulate nature of matter (2026-11-30)
+- [x] Ch 8 Elements, compounds and mixtures · Ch 9 Solutes, solvents and solutions · Ch 10 Light — mirrors and lenses (2026-11-30)
+- [x] Ch 11 Keeping time with the skies · Ch 12 How nature works in harmony · Ch 13 Our home — Earth (2026-11-30) — **class 8 science done**
 
 **Class 6 science** (*Curiosity*)
-- [ ] Ch 1 The wonderful world of science · Ch 2 Diversity in the living world · Ch 3 Mindful eating
-- [ ] Ch 4 Exploring magnets · Ch 5 Measurement of length & motion · Ch 6 Materials around us
-- [ ] Ch 7 Temperature & its measurement · Ch 8 States of water · Ch 9 Methods of separation
-- [ ] Ch 10 Living creatures · Ch 11 Nature's treasures · Ch 12 Beyond Earth
+- [x] Ch 1 The wonderful world of science · Ch 2 Diversity in the living world · Ch 3 Mindful eating (2026-11-30)
+- [x] Ch 4 Exploring magnets · Ch 5 Measurement of length & motion · Ch 6 Materials around us (2026-11-30)
+- [x] Ch 7 Temperature & its measurement · Ch 8 States of water · Ch 9 Methods of separation (2026-11-30)
+- [x] Ch 10 Living creatures · Ch 11 Nature's treasures · Ch 12 Beyond Earth (2026-11-30) — **class 6 science done**
 
 **Class 9 science** (long chapters, two per session)
-- [ ] Ch 1 Exploration · Ch 2 Cell
-- [ ] Ch 3 Tissues in action · Ch 4 Describing motion
-- [ ] Ch 5 Mixtures and separation · Ch 6 How forces affect motion
-- [ ] Ch 7 Work, energy and simple machines · Ch 8 Journey inside the atom
-- [ ] Ch 9 Atomic foundations of matter · Ch 10 Sound waves
-- [ ] Ch 11 Reproduction · Ch 12 Diversity and classification
-- [ ] Ch 13 Earth as a system
+- [x] Ch 1 Exploration · Ch 2 Cell (2026-11-30)
+- [x] Ch 3 Tissues in action · Ch 4 Describing motion (2026-11-30)
+- [x] Ch 5 Mixtures and separation · Ch 6 How forces affect motion (2026-11-30)
+- [x] Ch 7 Work, energy and simple machines · Ch 8 Journey inside the atom (2026-11-30)
+- [x] Ch 9 Atomic foundations of matter · Ch 10 Sound waves (2026-11-30)
+- [x] Ch 11 Reproduction · Ch 12 Diversity and classification (2026-11-30)
+- [x] Ch 13 Earth as a system (2026-12-01) — **class 9 science done**
 
 **Class 10 science** (long chapters, two per session)
 - [ ] Ch 1 Chemical reactions and equations · Ch 2 Acids, bases and salts
@@ -641,6 +641,108 @@ with nothing but the question in front of her:
   (Ch 11) and grammar pilot (lesson 9, subject–verb agreement) approved and set in `PILOTS`. `check_notes.py` now covers
   `grammar/notes`; `check_tests.py` skips the per-class `manifest-class<N>.json` files. Science syllabus pages no longer
   mention the removed practice-set pages. Class 8 science Ch 1–4 also rewritten. Not committed yet.
+- 2026-11-30 — Class 8 science Ch 5, 6, 7 rewritten to the standard (30 + 22 + 26 Check-yourself answers, 19 + 19 + 17
+  exercises; 11 + 16 + 12 figures from `tools/figures/class8_science_{5,6,7}.py`). Checker passes with **no soft warnings**
+  for any of the three. No answer key in the book; picture answers: Fig 5.17 object 1 deepest → w1 > w2 > w3 (ii); Fig 6.21
+  joined vessels → equal levels; Fig 6.22 → pA = pB, FA < FB; Fig 6.24 balloons at the same depth bulge equally; Fig 6.25 the
+  trees lean towards A, so the wind blows B → A, and a summer-afternoon sea breeze makes **A the land**; Fig 7.16 candle: body
+  solid, pool liquid, wisp vapour. Ch 6 Q5 boats count only the people (A 500 Pa, B 600 Pa, B more by 100 Pa). Ch 7 Q2(vi) is
+  false (smell is camphor particles, not energy). Not committed yet.
+- 2026-11-30 — Class 8 science Ch 8, 9, 10 rewritten to the standard (29 + 20 + 25 Check-yourself answers, 12 + 19 + 21
+  exercises; 10 + 10 + 12 figures from `tools/figures/class8_science_{8,9,10}.py`). Checker passes with **no soft warnings**.
+  No answer key; picture answers: Fig 8.24 gas A = hydrogen; Fig 10.23 (i) convex (ii) concave (iii) plane; Fig 10.24 (i)
+  convex lens (ii) concave lens (iii) flat glass; Fig 10.25 left convex, middle plane, right concave; Fig 10.27 → (i). Ch 9 Q11
+  600 ÷ 7.9 ≈ 75.9 cm³; Ch 9 opening picture (people scraping salt on a seashore, Dandi 1930) is described in words; Ch 8
+  Probe-and-ponder picture question uses our own list of things. Not committed yet.
+- 2026-11-30 — Class 8 science Ch 11, 12, 13 rewritten to the standard (16 + 26 + 16 Check-yourself answers, 19 + 9 + 12
+  exercises; 11 + 9 + 9 figures from `tools/figures/class8_science_{11,12,13}.py`). **All 13 class 8 science chapters are now
+  in the new style** (page: 117 figures, 480 Show-answer blocks, none broken); checker passes with no soft warnings for Ch 5–13.
+  Picture answers: Fig 11.10 — stars drawn on the Moon's dark part and the Moon drawn in front of a cloud; Fig 11.11 matched by
+  amount lit (D, E, A, C, B; F never seen) with a note that A and C are lit on the waxing side; Fig 12.19 (iii) wrong;
+  Fig 12.20 grass → hare, deer; hare → fox, eagle. Ch 11 Q10 (no leap years) answered as about 730 years (half a year of drift
+  at a day per 4 years). Ch 11 has few in-book questions, so 2 Check-yourself items (leap years, extra month) are our own.
+  Not committed yet.
+- 2026-11-30 — Class 6 science Ch 1, 2, 3 rewritten to the standard (14 + 17 + 17 Check-yourself answers, 9 + 10 + 18
+  exercises; 3 + 9 + 6 figures from `tools/figures/class6_science_{1,2,3}.py`). Checker passes; the only soft warning is
+  Ch 1's 'Try this' count (2): a welcome chapter with three think-and-write activities, which became Exercises 1–3 (the
+  other Check-yourself items and Exercises 4–9 are our own, as for class 7 and 8 Ch 1). No answer key; Ch 2 Q7 flowchart:
+  reticulate → A (hibiscus, mango), otherwise B (grass, wheat); Ch 3 Q11: the saree was starched. Not committed yet.
+- 2026-11-30 — Class 6 science Ch 4, 5, 6 rewritten to the standard (18 + 20 + 20 Check-yourself answers, 20 + 18 + 24
+  exercises; 9 + 9 + 6 figures from `tools/figures/class6_science_{4,5,6}.py`). Checker passes with no soft warnings for any
+  of the three (class 6 page: 42 figures, 205 Show-answer blocks). Picture answers: Fig 4.15 ends A and C → (i); Fig 4.17
+  (touching ends must be unlike, 5 = N) → 1 N, 2 S, 3 N, 4 S, 6 S; Fig 5.19 A–B linear, loop C–D–E circular, E–F linear.
+  Ch 6's two "Let us play" games are left as games (not questions). Ch 6 Activity 6.8 (cups of water, sand, pebbles): the
+  notes say only that sand and pebbles are heavier than water, since which of the two is heavier depends on the samples.
+  Not committed yet.
+- 2026-11-30 — Class 6 science Ch 7, 8, 9 rewritten to the standard (14 + 26 + 19 Check-yourself answers, 20 + 11 + 18
+  exercises; 8 + 7 + 8 figures from `tools/figures/class6_science_{7,8,9}.py`). Checker passes with no soft warnings for any
+  of the three (class 6 page: 65 figures, 313 Show-answer blocks, none broken). Picture answers: Fig 7.6 Student 2 (upright,
+  bulb clear of the beaker); Fig 7.8 laboratory thermometer reading 26 °C, 1 °C divisions; Fig 7.9 (b), 0.5 °C divisions;
+  Fig 7.10 27.5 °C; Fig 8.5 A solid, B liquid, C gas, 1 melts, 2 evaporates, 3 freezes, 4 condenses. Ch 9 Q4(ii) taken as
+  true (handpicking suits small amounts); Q10 Leela: thirsty, water, unfit, filtered, muslin, boiled, boiling, filtered, fit.
+  Not committed yet.
+- 2026-11-30 — Class 6 science Ch 10, 11, 12 rewritten to the standard (23 + 18 + 14 Check-yourself answers, 12 + 21 + 15
+  exercises; 7 + 6 + 7 figures from `tools/figures/class6_science_{10,11,12}.py`). **All 12 class 6 science chapters are now
+  in the new style** (page: 89 figures, 416 Show-answer blocks, none broken); checker passes with no soft warnings except
+  Ch 1's Try-this count (a welcome chapter). Fig 10.9/10.10: shoots turn up and roots down however the seed lies; Fig 11.9
+  rock, forest, wind, water; Ch 11 Q10 picture is a dish solar cooker; Fig 12.12 swaps Saturn and Uranus; the Q7/Q8 star
+  fields are our own (pointer stars → Pole Star at 5 gaps, Orion's belt → Sirius, both asserted); riddle answer MARS.
+  Not committed yet.
+- 2026-11-30 — Class 9 science Ch 1 and Ch 2 rewritten to the standard (11 + 22 Check-yourself answers, 10 + 16
+  exercises; 3 + 14 figures from `tools/figures/class9_science_{1,2}.py`). Ch 1 is a welcome chapter (soft warning:
+  2 Try-this). Ch 2: Pause and Ponder 1-7 sit in the Check yourself sections; Revise Q1-16 = Exercises 1-16. Answers
+  worked out from the chapter text (the book prints none here): Q2 (iii), Q4 (i), Q5 Renu (roots have leucoplasts),
+  Q7 (ii), Q11 (ii) is the wrong pair (SER makes lipids, not cellulose), Q13 contact inhibition, plants get crown gall,
+  Q15 chromosome number would double each generation, Q16 osmosis. Exercise 3 uses our own lettered plant cell
+  (a mitochondrion, b nucleus, c Golgi, d chloroplast, e membrane, f wall, g vacuole) because the book's Fig 2.20
+  arrows for wall and membrane are hard to tell apart. Not committed yet.
+- 2026-11-30 — Class 9 science Ch 3 and Ch 4 rewritten to the standard (20 + 19 Check-yourself answers, 15 + 16
+  exercises; 14 + 18 figures from `tools/figures/class9_science_{3,4}.py`). Ch 3 answers: Q1 (iii), Q2 (ii), Q3 (iii),
+  Q5 hinge, Q6 A (iii), B (i), C (iv), D (iii); Fig 3.23 cutting B has the node; Steward's table (light/air/medium)
+  written out as a table. Ch 4 answers: Q1 1000 m, 0; Q2 18 m, 6 m up; Q4 4 m/s², 72 m; Q5 −4 m/s², 7 s; Q7 (i) and
+  (ii); Q8 450 m; Q9 310 m; Q10 stops (25 m < 30 m); Q12 320 m, 1/60 m/s²; Q13 ≈ 46 km (readings off Fig 4.31:
+  7, 7, 7.5, 7.5, 7, 6.5, 6.5 km/h at 0, 0.5, 1.5, 3, 4.5, 5.5, 6.5 h); Q14 774 m; Q15 12.5 m and 15 m; Q16 66 cm,
+  14 cm. Fig 4.30 starts at the origin (0 → 3 m/s in 20 s). Not committed yet.
+- 2026-11-30 — Class 9 science Ch 5 and Ch 6 rewritten to the standard (19 + 18 Check-yourself answers, 15 + 16
+  exercises; 12 + 13 figures from `tools/figures/class9_science_{5,6}.py`). Ch 5 answers: Q1 (iv), Q2 (iii), Q6 (iii),
+  Q11 order sublimation → dissolve and filter → evaporate (book's steps 1, 3, 2), Q13 31 g, ≈ 18 g per 100 g water
+  crystallises, Q14 A 20%, B 16.7%, C 27.3%, Q15 distillation, A flask, B condenser, C receiver, (a) and (b) only.
+  Fig 5.6 curves redrawn through B = 241 g (40 °C) and 287 g (60 °C). PP9 clouds treated as a colloid (noting big
+  drops fall as rain). Ch 6 answers: Q3 (i), Q4 18,000 N, Q5 (iv), Q6 C only, Q9 (iv), Q10 flat line at 5 N (Fig 6.40
+  points 10, 5, 2.5 m/s² at 0.5, 1, 2 kg), Q11 25 N (Fig 6.41: 10 → 30 m/s in 8 s), Q12 500 N, Q13 0.015 s, Q14 10 m,
+  Q15 a₁a₂/(a₁ + a₂). PP2 (arm wrestling): Fig 6.9 doesn't show who pushes which way, so the answer names "the player
+  pushing the hands towards you". Not committed yet.
+- 2026-11-30 — Class 9 science Ch 7 and Ch 8 rewritten to the standard (22 + 23 Check-yourself answers, 15 + 15
+  exercises; 14 + 11 figures from `tools/figures/class9_science_{7,8}.py`). Ch 7 answers: Q3 (iii) and (iv); Q5 36,250 J
+  both ways; Q6 double energy, same power; Q8 4 : 5; Q10 −12 J; Q11 6 m/s and √66 ≈ 8.1 m/s, never decelerates
+  (Fig 7.37: 0 → 50 N over 0–1 m, 50 N to 3 m, 0 at 4 m); Q12 48 m; Q13 612,500 J (Fig 7.38: 35 m/s for 1 s, 0 at 3 s);
+  Q14 P ≈ 6.3 m/s, Q 0, R unreachable (Fig 7.39: O 30 J, P 20 J, Q 30 J, R 40 J); Q15 ≈ 14.1 m/s, 5 cm. Worked
+  examples use our own numbers (ball 128 J, jet 56.6 m/s, escape ramp 20 m kept as the method). Ch 8 answers: Q1 (ii)
+  and (iii); Q2 (iii) only; Q3 Y–Z isotopes, Z–X isobars; Q5 iv, ii, iii, i; Q7 (ii); Q9 Fig 8.17 = Li 2,1 / N 2,5 /
+  Al 2,8,3 / F 2,7; Q11 39; Q12 118 and 79; Q13 rows B-11, N-14, Mg-24, P-31, H-1; Q15 mass ≈ 27 u, others unchanged;
+  PP7 (ii); PP18 ≈ 80.0 u. Not committed yet.
+- 2026-11-30 — Class 9 science Ch 9 and Ch 10 rewritten to the standard (27 + 17 Check-yourself answers, 15 + 15
+  exercises; 10 + 15 figures from `tools/figures/class9_science_{9,10}.py`). Ch 9 answers: Q1 Na₂O-type A₂B; Q2 X=X,
+  YX; Q3 (iii); Q4 only (iv) true; Q7 (ii) (Fig 9.18: (i) 2,7,8 (ii) 2,8,8 (iii) 2,8,9 (iv) 2,8,7); Q8 80, 98, 84 u;
+  Q9 Mg₃N₂, Li₃N, Na₂S, Al₂O₃; Q11 11.3 g both sides; Q12 Na⁺; Q13 B more reactive, covalent, AB₃; Q14 (iii);
+  Q15 Al 13 e 14 n, Br⁻ 36 e 45 n, Hg²⁺ 78 e 121 n. PP7 answered (iii): R says "by mass" but Dalton's whole-number
+  ratio is by number of atoms (flag if the book's key says otherwise). Ch 10 answers: Q1 (ii), Q2 (iii), Q3 (ii) 5 Hz,
+  Q4 reverberation, Q5 (a) and (a), Q6 shortest-wavelength curve is A, Q9 0.01 s, Q10 3812.5 m, Q11 ≈ 0.007 s,
+  Q12 ≈ 0.2 s, Q13 λ 4 cm and 8500 Hz (8 cm = 2 λ in Fig 10.32), Q14 A 2.5 cm 13,800 Hz, B 5 cm 6,900 Hz, Q15 2 : 9;
+  PP9 1.5 cm (Fig 10.19 λ = 3 cm); PP11 0.932 s. Not committed yet.
+- 2026-11-30 — Class 9 science Ch 11 and Ch 12 rewritten to the standard (18 + 14 Check-yourself answers, 13 + 15
+  exercises; 10 + 6 figures from `tools/figures/class9_science_{11,12}.py`). Ch 11 answers: Q1 (ii); Q2 iii, i, ii, iv;
+  Q3: both A and R are false, so no option fits exactly (answer says so, naming (iv) as nearest; check the book's key);
+  Q11 tomato and wheat self, papaya cross; Q12 fruit set 26% vs 40%, drop 35% vs 8% (Fig 11.24); Q13 claim incorrect;
+  PP7 2 April. Human reproductive anatomy is described in text, not drawn. Ch 12 answers: Q1 (ii) jointed legs;
+  Q2 (iii) (cells bounded only by a membrane, no wall); Q5 Protista; Q12 genus; Q13 single-celled eukaryote;
+  Q14 chitin wall + absorptive heterotroph; Q15 Q fungus, P Monera, S vertebrate (amphibian), T virus, (vii) Fungi.
+  Not committed yet.
+- 2026-12-01 — Class 9 science Ch 13 rewritten to the standard (12 Check-yourself answers, 15 exercises; 13 figures
+  from `tools/figures/class9_science_13.py`). **All 13 class 9 science chapters are now in the new style** (page: 153
+  figures, none broken); checker passes, only soft warning Ch 1's Try-this count. Ch 13 answers: Q1 (ii), Q2 (iii),
+  Q5 bare rock gives the colder night breeze, Q6 troposphere, Q12 flat disc → even heating, no planetary winds.
+  Albedo values beyond snow/ice and the CO₂ curve are typical values / our own approximation. Not committed yet.
 
 ## Learnings
 
@@ -921,5 +1023,64 @@ with nothing but the question in front of her:
   cell wall; plant only = chloroplast; bacteria only = nucleoid.
 - Class 8 science Ch 3 PDF 48–65. Q7 dengue data: Jan 10 … Jun 40, Jul–Sep 65 (peak), Oct 30, Nov 30, Dec 20 (lowest Jan);
   Q10 water-borne: hepatitis A, polio, cholera. Avoid the phrase "the book" even in our own activities (checker flags it).
+- Class 8 science PDF: Ch 5 82–99, Ch 6 100–117, Ch 7 118–135, Ch 8 starts 136 (book page = PDF page − 20).
+  `class8_science_5.py` has force-arrow pictures (`friction_dir`, ring magnets `floats()`, `charge_force()`), a spring
+  balance with an asserted least count, and floating blocks; `class8_science_6.py` has `pressure(F, A)` with Fractions,
+  `liquid_p(h)` and `wind_dir()` (high → low) used for breezes and the coast-tree question; `class8_science_7.py` has
+  `particles(state)` + `spacing()` (solid/liquid/gas boxes, spacing asserted solid < liquid < gas) — reuse for class 6/9
+  states-of-matter chapters. A random "place until far enough apart" loop hung forever once: place gas particles in
+  shuffled grid cells instead.
+- Class 8 science PDF: Ch 8 136–153, Ch 9 154–171, Ch 10 172–189, Ch 11 190–209, Ch 12 starts 210.
+  `class8_science_8.py` has `molecule()` / `classify()` particle boxes (element / compound / mixture decided from the
+  particle list); `class8_science_9.py` has `density()`, a measuring cylinder with an asserted least count and a
+  displacement picture; `class8_science_10.py` has `reflect(d, n)` and exact concave/convex mirror ray tracing (asserts
+  i = r and that parallel rays meet near R/2) plus thin-lens rays — reuse for class 10 Ch 9 (reflection and refraction).
+- Class 8 science PDF: Ch 11 190–209, Ch 12 210–229, Ch 13 230–248. `class8_science_11.py` has `phase_disc()` (Moon phase
+  from the Sun–Earth–Moon angle, lit area asserted) and an orbit picture — reuse for class 6/7 Moon chapters;
+  `class8_science_12.py` has `chains()` (food chains from an edge list, asserted to start at a producer), `box()` and a
+  food-web drawer; `class8_science_13.py` has a planet table chart and a habitable-zone picture at real distances.
+- In zsh, `set -- $c` does not split a quoted string: loop over explicit commands instead.
+- Class 6 science PDF (`ncert_books/class_6/science.pdf`, 272 pages): book page = PDF page − 18. Ch 1 PDF 19–26, Ch 2 27–52,
+  Ch 3 53–78, Ch 4 79–96, Ch 5 97–118, Ch 6 119–140, Ch 7 141–160, Ch 8 161–180, Ch 9 181–200, Ch 10 201–224, Ch 11 225–248,
+  Ch 12 249–272. End-of-chapter questions are "Let us enhance our learning". `class6_science_2.py` has a plant-group rule
+  table (`PLANTS`, `consistent()`, `plant_type()`); `class6_science_3.py` draws food tests from one `FOODS` table.
+- `/private/tmp/.../scratchpad/addcov.py` (recreate if gone): `python3 addcov.py <key> <check> <exercises> "<note>" <after-prefix>`
+  inserts one coverage line after the last key with that prefix, fixing the trailing commas.
+- `class6_science_4.py` has `force(p, q)` and `bar()` (bar magnets at any angle) and a pole-assignment puzzle solver;
+  `class6_science_5.py` has `scale()` (a ruler with mm divisions, optional broken end) — reuse for any measuring picture.
+- The book-pointer check flags the word "selected" anywhere (even "potters selected clay"): use "chose".
+- `class6_science_7.py` has `thermo()` (a laboratory thermometer from range, division and reading) and a line chart of a
+  temperature table; `class6_science_8.py` has a state-change diagram from a `CHANGES` table; `class6_science_9.py` has
+  sieve/winnow/filter/decant pictures driven by `passes()` and `blown()` — reuse for class 9 Ch 5 (mixtures and separation).
+- `class6_science_10.py` has `germinates()` pots and seedling bending; `class6_science_12.py` has star-field scenes
+  (Big Dipper → Pole Star, Orion → Sirius) and a Big-Dipper-through-the-night drawer — reuse for class 7/8 sky chapters.
+- If the preview server has stopped ("No preview is open"), restart it with `preview_start` name `static`.
+- After writing a chapter, check every SVG the script draws is embedded (an unused figure is easy to miss).
 - Class 8 science Ch 4 PDF 66–81. Fig 4.12: LED glows only in (b) lemon juice; Fig 4.13: all four coils deflect (any
   current-carrying conductor). Full-circle `carc(..., 0, 360)` does not render in `geo.py`; use `f.circle` for loops.
+- Class 9 science PDF (`ncert_books/class_9/science.pdf`, in the main checkout, not the worktree): Ch 1 PDF 21–27,
+  Ch 2 28–47, Ch 3 starts 48, Ch 4 starts 68. End-of-chapter questions are "Revise, Reflect, Refine"; in-chapter
+  questions are "Pause and Ponder".
+- `class9_science_2.py` has `ellipse()`, `rrect()` (rounded rectangle), `pointer()` (label lines out to the side),
+  `plant_cell()` (named parts, or lettered for a quiz), tonicity and mitosis/meiosis drawers with counted chromosomes —
+  reuse for class 9 Ch 3 (tissues), Ch 11 (reproduction) and class 10 life-processes chapters.
+- Class 9 science PDF page = book page + 20 (Ch 3 book 28–47 = PDF 48–67; Ch 4 book 48–71 = PDF 68–91; Ch 5 starts PDF 92).
+- `class9_science_3.py` has `axes()` (labelled graph axes with gridlines, returns a data→picture mapper);
+  `class9_science_4.py` has `plot()`, `shade()` and `area()` for velocity-time graphs (area asserted against the
+  worked answer) — reuse for class 9 Ch 6/7/10 and class 10 graph questions. Words like "a book on a table" trip the
+  book-pointer check: use another object.
+- Class 9 science chapters start at PDF 92 (Ch 5), 114 (Ch 6), 136 (Ch 7); PDF page = book page + 20 throughout.
+- `class9_science_5.py` has `beaker()`, `flask()` and a labelled distillation set-up (A/B/C), Tyndall beakers driven by
+  particle size, solubility-curve plotting from a table; `class9_science_6.py` has `force()` (arrow length ∝ newtons,
+  asserted) and `block()` — reuse for class 9 Ch 7 (work, simple machines) and class 10 chemistry/physics.
+
+- Class 9 science chapter starts: Ch 7 PDF 136, Ch 8 PDF 160, Ch 9 PDF 182 (PDF = book page + 20).
+- `class9_science_8.py` has `config(z)` and `atom()` (shell diagram drawn from the atomic number, dot count asserted)
+  and `nucleus()` (p and n counted) — reuse for class 9 Ch 9 (atoms and molecules) and class 10 chemistry.
+- Underscores in plain text (v_A, ᴬ_Z X) can turn into italics in marked; write v(A) or describe the notation.
+- Class 9 science chapter starts: Ch 10 PDF 204, Ch 11 PDF 228, Ch 12 PDF 248, Ch 13 PDF 272 (book page + 20).
+- `class9_science_9.py` has `molecule()` (covalent overlapping-shell drawings; asserts every atom ends with an octet,
+  or 2 for H) and `shells()` (ions with charge); `class9_science_10.py` has `wave()`, `density_axes()`, `particles()`
+  (compression/rarefaction dot pictures) — reuse for class 10 chemistry (bonding) and any wave chapter.
+- `class9_science_13.py` has `cycle()` (box-and-arrow cycle diagrams, optional label offset per edge) and `larrow()`
+  — reuse for class 10 life-processes and environment chapters.

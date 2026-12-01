@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 555 164" width="555" height="164" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<polygon points="63.4,108.0 133.4,108.0 133.4,64.0 63.4,64.0" fill="#e3f2fd" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="98.4" y="93.8" font-size="11" fill="#263238" text-anchor="middle" font-weight="bold">trolley</text>
+<line x1="133.4" y1="80.0" x2="214.4" y2="80.0" stroke="#e53935" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="207.1" y1="83.4" x2="214.4" y2="80.0" stroke="#e53935" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="207.1" y1="76.6" x2="214.4" y2="80.0" stroke="#e53935" stroke-width="2.6" stroke-linecap="round"/>
+<text x="173.9" y="73.8" font-size="11" fill="#e53935" text-anchor="middle" font-weight="bold">force</text>
+<line x1="63.4" y1="126.0" x2="178.4" y2="126.0" stroke="#1e88e5" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="171.1" y1="129.4" x2="178.4" y2="126.0" stroke="#1e88e5" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="171.1" y1="122.6" x2="178.4" y2="126.0" stroke="#1e88e5" stroke-width="2.4" stroke-linecap="round"/>
+<text x="120.4" y="147.8" font-size="11" fill="#1e88e5" text-anchor="middle" font-weight="bold">displacement</text>
+<text x="118.4" y="30.2" font-size="12" fill="#43a047" text-anchor="middle" font-weight="bold">same direction: POSITIVE work</text>
+<polygon points="460.4,86.0 460.2,83.1 459.7,80.3 458.7,77.6 457.5,75.0 455.9,72.6 454.0,70.4 451.8,68.5 449.4,66.9 446.8,65.7 444.1,64.7 441.3,64.2 438.4,64.0 435.5,64.2 432.7,64.7 430.0,65.7 427.4,66.9 425.0,68.5 422.8,70.4 420.9,72.6 419.3,75.0 418.1,77.6 417.1,80.3 416.6,83.1 416.4,86.0 416.6,88.9 417.1,91.7 418.1,94.4 419.3,97.0 420.9,99.4 422.8,101.6 425.0,103.5 427.4,105.1 430.0,106.3 432.7,107.3 435.5,107.8 438.4,108.0 441.3,107.8 444.1,107.3 446.8,106.3 449.4,105.1 451.8,103.5 454.0,101.6 455.9,99.4 457.5,97.0 458.7,94.4 459.7,91.7 460.2,88.9" fill="#ffffff" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<line x1="416.4" y1="80.0" x2="335.4" y2="80.0" stroke="#e53935" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="342.7" y1="76.6" x2="335.4" y2="80.0" stroke="#e53935" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="342.7" y1="83.4" x2="335.4" y2="80.0" stroke="#e53935" stroke-width="2.6" stroke-linecap="round"/>
+<text x="368.4" y="65.8" font-size="11" fill="#e53935" text-anchor="middle" font-weight="bold">force of the hands</text>
+<line x1="378.4" y1="126.0" x2="488.4" y2="126.0" stroke="#1e88e5" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="481.1" y1="129.4" x2="488.4" y2="126.0" stroke="#1e88e5" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="481.1" y1="122.6" x2="488.4" y2="126.0" stroke="#1e88e5" stroke-width="2.4" stroke-linecap="round"/>
+<text x="438.4" y="147.8" font-size="11" fill="#1e88e5" text-anchor="middle" font-weight="bold">displacement of the ball</text>
+<text x="418.4" y="30.2" font-size="12" fill="#e53935" text-anchor="middle" font-weight="bold">opposite directions: NEGATIVE work</text>
+</svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 468 358" width="468" height="358" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<polygon points="164.0,44.0 304.0,44.0 304.0,14.0 164.0,14.0" fill="#fff8e1" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="234.0" y="32.5" font-size="10" fill="#263238" text-anchor="middle" font-weight="bold">move</text>
+<line x1="234.0" y1="139.0" x2="234.0" y2="47.0" stroke="#90a4ae" stroke-width="1" stroke-linecap="round"/>
+<polygon points="270.1,87.9 410.1,87.9 410.1,57.9 270.1,57.9" fill="#fff8e1" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="340.1" y="76.4" font-size="10" fill="#263238" text-anchor="middle" font-weight="bold">need food</text>
+<line x1="262.3" y1="150.7" x2="327.3" y2="85.7" stroke="#90a4ae" stroke-width="1" stroke-linecap="round"/>
+<polygon points="314.0,194.0 454.0,194.0 454.0,164.0 314.0,164.0" fill="#fff8e1" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="384.0" y="182.5" font-size="10" fill="#263238" text-anchor="middle" font-weight="bold">grow</text>
+<line x1="274.0" y1="179.0" x2="366.0" y2="179.0" stroke="#90a4ae" stroke-width="1" stroke-linecap="round"/>
+<polygon points="270.1,300.1 410.1,300.1 410.1,270.1 270.1,270.1" fill="#fff8e1" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="340.1" y="288.6" font-size="10" fill="#263238" text-anchor="middle" font-weight="bold">respire (breathe)</text>
+<line x1="262.3" y1="207.3" x2="327.3" y2="272.3" stroke="#90a4ae" stroke-width="1" stroke-linecap="round"/>
+<polygon points="164.0,344.0 304.0,344.0 304.0,314.0 164.0,314.0" fill="#fff8e1" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="234.0" y="332.5" font-size="10" fill="#263238" text-anchor="middle" font-weight="bold">excrete wastes</text>
+<line x1="234.0" y1="219.0" x2="234.0" y2="311.0" stroke="#90a4ae" stroke-width="1" stroke-linecap="round"/>
+<polygon points="57.9,300.1 197.9,300.1 197.9,270.1 57.9,270.1" fill="#fff8e1" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="127.9" y="288.6" font-size="10" fill="#263238" text-anchor="middle" font-weight="bold">respond to stimuli</text>
+<line x1="205.7" y1="207.3" x2="140.7" y2="272.3" stroke="#90a4ae" stroke-width="1" stroke-linecap="round"/>
+<polygon points="14.0,194.0 154.0,194.0 154.0,164.0 14.0,164.0" fill="#fff8e1" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="84.0" y="182.5" font-size="10" fill="#263238" text-anchor="middle" font-weight="bold">reproduce</text>
+<line x1="194.0" y1="179.0" x2="102.0" y2="179.0" stroke="#90a4ae" stroke-width="1" stroke-linecap="round"/>
+<polygon points="57.9,87.9 197.9,87.9 197.9,57.9 57.9,57.9" fill="#fff8e1" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="127.9" y="76.4" font-size="10" fill="#263238" text-anchor="middle" font-weight="bold">die</text>
+<line x1="205.7" y1="150.7" x2="140.7" y2="85.7" stroke="#90a4ae" stroke-width="1" stroke-linecap="round"/>
+<polygon points="179.0,194.0 289.0,194.0 289.0,164.0 179.0,164.0" fill="#e8f5e9" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="234.0" y="182.8" font-size="11" fill="#263238" text-anchor="middle" font-weight="bold">living beings</text>
+</svg>
