@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 204" width="720" height="204" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<line x1="170.0" y1="164.0" x2="170.0" y2="14.0" stroke="#e65100" stroke-width="5" stroke-linecap="round"/>
+<line x1="130.0" y1="164.0" x2="210.0" y2="164.0" stroke="#e65100" stroke-width="5" stroke-linecap="round"/>
+<line x1="60.0" y1="14.0" x2="280.0" y2="14.0" stroke="#90a4ae" stroke-width="4" stroke-linecap="round"/>
+<circle cx="170.0" cy="14.0" r="3.6" fill="#e65100"/>
+<line x1="60.0" y1="14.0" x2="20.0" y2="104.0" stroke="#263238" stroke-width="1" stroke-linecap="round"/>
+<line x1="60.0" y1="14.0" x2="100.0" y2="104.0" stroke="#263238" stroke-width="1" stroke-linecap="round"/>
+<polygon points="14.0,104.0 106.0,104.0 96.0,114.0 24.0,114.0" fill="#cfd8dc" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="27.0,104.0 91.0,104.0 91.0,82.0 27.0,82.0" fill="#fff59d" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="59.0" y="95.8" font-size="11" fill="#263238" text-anchor="middle" font-weight="bold">pencil</text>
+<line x1="280.0" y1="14.0" x2="240.0" y2="104.0" stroke="#263238" stroke-width="1" stroke-linecap="round"/>
+<line x1="280.0" y1="14.0" x2="320.0" y2="104.0" stroke="#263238" stroke-width="1" stroke-linecap="round"/>
+<polygon points="234.0,104.0 326.0,104.0 316.0,114.0 244.0,114.0" fill="#cfd8dc" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="238.0,104.0 264.0,104.0 264.0,82.0 238.0,82.0" fill="#ffffff" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="251.0" y="95.8" font-size="11" fill="#263238" text-anchor="middle" font-weight="bold">e</text>
+<polygon points="266.0,104.0 292.0,104.0 292.0,82.0 266.0,82.0" fill="#ffffff" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="279.0" y="95.8" font-size="11" fill="#263238" text-anchor="middle" font-weight="bold">e</text>
+<polygon points="294.0,104.0 320.0,104.0 320.0,82.0 294.0,82.0" fill="#ffffff" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="307.0" y="95.8" font-size="11" fill="#263238" text-anchor="middle" font-weight="bold">e</text>
+<text x="170.0" y="188.6" font-size="13" fill="#263238" text-anchor="middle" font-weight="bold">a pencil balances 3 erasers</text>
+<line x1="550.0" y1="164.0" x2="550.0" y2="14.0" stroke="#e65100" stroke-width="5" stroke-linecap="round"/>
+<line x1="510.0" y1="164.0" x2="590.0" y2="164.0" stroke="#e65100" stroke-width="5" stroke-linecap="round"/>
+<line x1="440.0" y1="14.0" x2="660.0" y2="14.0" stroke="#90a4ae" stroke-width="4" stroke-linecap="round"/>
+<circle cx="550.0" cy="14.0" r="3.6" fill="#e65100"/>
+<line x1="440.0" y1="14.0" x2="400.0" y2="104.0" stroke="#263238" stroke-width="1" stroke-linecap="round"/>
+<line x1="440.0" y1="14.0" x2="480.0" y2="104.0" stroke="#263238" stroke-width="1" stroke-linecap="round"/>
+<polygon points="394.0,104.0 486.0,104.0 476.0,114.0 404.0,114.0" fill="#cfd8dc" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="407.0,104.0 471.0,104.0 471.0,82.0 407.0,82.0" fill="#ffcc80" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="439.0" y="95.8" font-size="11" fill="#263238" text-anchor="middle" font-weight="bold">ball</text>
+<line x1="660.0" y1="14.0" x2="620.0" y2="104.0" stroke="#263238" stroke-width="1" stroke-linecap="round"/>
+<line x1="660.0" y1="14.0" x2="700.0" y2="104.0" stroke="#263238" stroke-width="1" stroke-linecap="round"/>
+<polygon points="614.0,104.0 706.0,104.0 696.0,114.0 624.0,114.0" fill="#cfd8dc" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="618.0,104.0 658.0,104.0 658.0,82.0 618.0,82.0" fill="#ffffff" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="638.0" y="95.8" font-size="11" fill="#263238" text-anchor="middle" font-weight="bold">e</text>
+<polygon points="660.0,104.0 700.0,104.0 700.0,82.0 660.0,82.0" fill="#ffffff" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="680.0" y="95.8" font-size="11" fill="#263238" text-anchor="middle" font-weight="bold">e</text>
+<text x="550.0" y="188.6" font-size="13" fill="#263238" text-anchor="middle" font-weight="bold">a ping-pong ball balances 2 erasers</text>
+</svg>

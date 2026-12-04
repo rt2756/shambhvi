@@ -385,8 +385,43 @@ manifest would show a blank page. `check_notes.py` already picks up `content/cla
     straight number lines. Notation: a × b = "a groups of b", as the book uses it. The envelope puzzle's answer
     (1·7, 3·6, 4·8, 2·10, 5·9) is checked unique by the script. 0 problems, 0 soft warnings (after adding 4 Try this
     and steps to 16 answers). Test clarity pass: one stem reworded ("cycles can be fitted with 12 wheels"); no wrong keys.
-- [ ] Ch 8 Fair share
-- [ ] Ch 9 House of hundreds — II · Ch 10 Fun at class party · Ch 11 Filling and lifting
+- [x] Ch 8 Fair share
+  - 2026-12-05: `content/class3/math/8.fair-share.md` (41 Check yourself + 15 exercises, ~4,900 words, 29 figures
+    from `class3_math_8.py`, which measures every coloured piece's area so "half" and "quarter" are asserted).
+    Book pp 107-116, no answer key, nearly every question a picture — all redrawn as our own exact shapes with the
+    same kind of question. Read from renders: the chikki eaten from 3 sides has 12 of 24 left (exactly half);
+    8 birds each (4 and 2 coloured); 16 flowers each. The mango bowl's count is unreadable, so we use 8. The book's
+    six-pointed star in "cut and colour" became a four-pointed star (6 points can't split into 4 equal quarters by
+    points); the answer explains both. The last Let us Do set (quarters and whole) is the Exercises. 0 problems,
+    0 soft warnings. Test clarity pass: no wrong keys, no changes.
+- [x] Ch 9 House of hundreds — II
+  - 2026-12-05: `content/class3/math/9.house-of-hundreds-2.md` (46 Check yourself + 22 exercises, ~5,200 words,
+    15 figures from `class3_math_9.py`: place-value tiles, number lines with empty label boxes, the crane lines,
+    the tambola grid (struck numbers computed from the clues), the skip-and-solve puzzle, paper slips). Book pp 117-131,
+    no answer key. Read from renders: the driver's tiles = 632; blank labels 540/580/640 and 755/815/895; cranes at
+    667 and 773 (17, 33, 23, 27 steps); skip puzzle answers 740, 770, 780, 650, 950, 890, 920, 950. The crocodile
+    and circle puzzles' conditions were written out in words. 0 problems, 0 soft warnings (after 3 callouts and
+    steps in answers). Test clarity pass: no wrong keys, no changes.
+- [x] Ch 10 Fun at class party
+  - 2026-12-05: `content/class3/math/10.fun-at-class-party.md` (36 Check yourself + 12 exercises, ~5,500 words,
+    21 figures from `class3_math_10.py`: hand spans on a table, strings to line up, window strings, the board
+    border, the moustache, string lights measured along the wire (bulbs at equal steps, 13 vs 17), threads for
+    the table and door, pencil-to-strip units, the metre rope, the child on a box, metre folds, jump lines, rope
+    cuts). Book pp 128-138, no answer key; almost all activities and pictures, redrawn as our own with the same
+    kind of question (the girl standing on a box only looks tallest, as in the book). Only metre, half and
+    quarter metre are used, as in the chapter (no centimetres). Body-rule answers say "nearly true for many",
+    not "true". 0 problems, 0 soft warnings. Test clarity pass: no wrong keys; one explanation's "a metre is
+    about a big step" (a stride is shorter) changed to "a door handle is about 1 metre up".
+- [x] Ch 11 Filling and lifting
+  - 2026-12-05: `content/class3/math/11.filling-and-lifting.md` (31 Check yourself + 12 exercises, ~5,000 words,
+    9 figures from `class3_math_11.py`: the juice glasses, the milk glasses as cylinders with the levels after
+    pouring computed, the ladle-bowl-glass-jug chain, litre/half/quarter bottles, and a `balance()` helper whose
+    beam tilts only by comparing the two pans — reuse it for any weighing picture). Book pp 139-149, no answer key.
+    Read from renders: Ritu's milk most, Nita's least (Nita's glass looks biggest); 2 ladles = bowl, 2 bowls =
+    glass, 2 glasses = jug; mug = half litre, glass = quarter litre; 2 daal / 4 tea packets balance 1 kg. Grams
+    are not used (not in the chapter). Tricky-balls puzzle 2 answered as "2 or 3 weighings". 0 problems, 0 soft
+    warnings. Test clarity pass: no wrong keys; one question that reused Ritu/Monu/Nita with different milk
+    amounts renamed (Asha/Babu/Chitra) so it can't contradict the notes.
 - [ ] Ch 12 Give and take · Ch 13 Time goes on · Ch 14 The Surajkund fair
 
 **Class 4 maths** (*Maths Mela*)

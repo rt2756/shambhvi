@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 221" width="760" height="221" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<line x1="198.0" y1="181.2" x2="198.0" y2="31.2" stroke="#e65100" stroke-width="5" stroke-linecap="round"/>
+<line x1="158.0" y1="181.2" x2="238.0" y2="181.2" stroke="#e65100" stroke-width="5" stroke-linecap="round"/>
+<line x1="88.0" y1="31.2" x2="308.0" y2="31.2" stroke="#90a4ae" stroke-width="4" stroke-linecap="round"/>
+<circle cx="198.0" cy="31.2" r="3.6" fill="#e65100"/>
+<line x1="88.0" y1="31.2" x2="48.0" y2="121.2" stroke="#263238" stroke-width="1" stroke-linecap="round"/>
+<line x1="88.0" y1="31.2" x2="128.0" y2="121.2" stroke="#263238" stroke-width="1" stroke-linecap="round"/>
+<polygon points="42.0,121.2 134.0,121.2 124.0,131.2 52.0,131.2" fill="#cfd8dc" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="55.0,121.2 119.0,121.2 119.0,99.2 55.0,99.2" fill="#cfd8dc" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="87.0" y="113.0" font-size="11" fill="#263238" text-anchor="middle" font-weight="bold">1</text>
+<line x1="308.0" y1="31.2" x2="268.0" y2="121.2" stroke="#263238" stroke-width="1" stroke-linecap="round"/>
+<line x1="308.0" y1="31.2" x2="348.0" y2="121.2" stroke="#263238" stroke-width="1" stroke-linecap="round"/>
+<polygon points="262.0,121.2 354.0,121.2 344.0,131.2 272.0,131.2" fill="#cfd8dc" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="275.0,121.2 339.0,121.2 339.0,99.2 275.0,99.2" fill="#cfd8dc" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="307.0" y="113.0" font-size="11" fill="#263238" text-anchor="middle" font-weight="bold">2</text>
+<text x="198.0" y="205.8" font-size="13" fill="#263238" text-anchor="middle" font-weight="bold">level: ball 3 is the heavy one</text>
+<circle cx="28.0" cy="167.2" r="14.0" fill="none" stroke="#263238" stroke-width="2"/>
+<text x="28.0" y="171.8" font-size="13" fill="#263238" text-anchor="middle" font-weight="bold">3</text>
+<line x1="578.0" y1="181.2" x2="578.0" y2="31.2" stroke="#e65100" stroke-width="5" stroke-linecap="round"/>
+<line x1="538.0" y1="181.2" x2="618.0" y2="181.2" stroke="#e65100" stroke-width="5" stroke-linecap="round"/>
+<line x1="469.4" y1="48.4" x2="686.6" y2="14.0" stroke="#90a4ae" stroke-width="4" stroke-linecap="round"/>
+<circle cx="578.0" cy="31.2" r="3.6" fill="#e65100"/>
+<line x1="469.4" y1="48.4" x2="429.4" y2="138.4" stroke="#263238" stroke-width="1" stroke-linecap="round"/>
+<line x1="469.4" y1="48.4" x2="509.4" y2="138.4" stroke="#263238" stroke-width="1" stroke-linecap="round"/>
+<polygon points="423.4,138.4 515.4,138.4 505.4,148.4 433.4,148.4" fill="#cfd8dc" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="436.4,138.4 500.4,138.4 500.4,116.4 436.4,116.4" fill="#cfd8dc" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="468.4" y="130.2" font-size="11" fill="#263238" text-anchor="middle" font-weight="bold">1</text>
+<line x1="686.6" y1="14.0" x2="646.6" y2="104.0" stroke="#263238" stroke-width="1" stroke-linecap="round"/>
+<line x1="686.6" y1="14.0" x2="726.6" y2="104.0" stroke="#263238" stroke-width="1" stroke-linecap="round"/>
+<polygon points="640.6,104.0 732.6,104.0 722.6,114.0 650.6,114.0" fill="#cfd8dc" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="653.6,104.0 717.6,104.0 717.6,82.0 653.6,82.0" fill="#cfd8dc" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="685.6" y="95.8" font-size="11" fill="#263238" text-anchor="middle" font-weight="bold">2</text>
+<text x="578.0" y="205.8" font-size="13" fill="#263238" text-anchor="middle" font-weight="bold">not level: the lower pan has the heavy ball</text>
+</svg>
