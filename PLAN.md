@@ -1084,3 +1084,6 @@ with nothing but the question in front of her:
   (compression/rarefaction dot pictures) — reuse for class 10 chemistry (bonding) and any wave chapter.
 - `class9_science_13.py` has `cycle()` (box-and-arrow cycle diagrams, optional label offset per edge) and `larrow()`
   — reuse for class 10 life-processes and environment chapters.
+- 2026-12-04: three committed figures (class 10 maths `venn_510_92`, `q9_brooch`; class 5 maths `tile_game`) stopped matching
+  their scripts after a Python update (last-digit rounding, draw order). The pictures were unchanged, so re-running the
+  scripts fixed it. If the checker says "differs from what the script draws", diff the SVG first; then re-run the script.
