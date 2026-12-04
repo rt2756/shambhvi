@@ -338,7 +338,16 @@ manifest would show a blank page. `check_notes.py` already picks up `content/cla
     4 command-style stems ("Increase 147 by ten.") made into questions; no wrong keys.
 
 **Class 3 maths** (*Maths Mela*)
-- [ ] Ch 1 What's in a name? · Ch 2 Toy joy · Ch 3 Double century · Ch 4 Vacation with my Nani Maa
+- [x] Ch 1 What's in a name? · Ch 2 Toy joy
+  - 2026-12-04: split from the four-chapter box (each chapter is about as big as the pilot). Ch 1 (17 Check yourself +
+    7 exercises, ~2,800 words, 3 figures: the 47-mark wall, Hemant's tally, animal-name letter boxes); Ch 2 (11 + 25,
+    ~2,900 words, 14 figures from `class3_math_2.py`). No answer key in the book. Ch 1's end set prints "longest name"
+    twice; Q2 is read as "shortest name" (said in the chapter's top comment). Ch 1's friends' names question uses our
+    own name list. Both chapters 0 problems, 0 soft warnings after adding worked examples (the first drafts had too
+    few). Test clarity pass: Ch 2 "toy engine" of 3 cylinders renamed "toy train" so it can't be confused with the
+    notes' engine (1 cylinder); notes now say "dice" throughout, as the tests do. No wrong keys.
+- [ ] Ch 3 Double century
+- [ ] Ch 4 Vacation with my Nani Maa
 - [ ] Ch 5 Fun with shapes · Ch 7 Raksha Bandhan · Ch 8 Fair share
 - [ ] Ch 9 House of hundreds — II · Ch 10 Fun at class party · Ch 11 Filling and lifting
 - [ ] Ch 12 Give and take · Ch 13 Time goes on · Ch 14 The Surajkund fair
@@ -959,6 +968,14 @@ file names), and run a Phase 3-style clarity pass on that chapter's test file wh
   trays, shaded houses). Render the page at 200–400 dpi (`pdftoppm -r 400 -f P -l P`) and crop with PIL to count
   them; for a grid of coloured cells, sample each cell's colour with PIL instead of eyeballing. Write every count
   into the question text so the notes stand alone, and list the counts in the chapter's top comment.
+- **3D solids for classes 2–4:** `tools/figures/class3_math_2.py` has a `Scene(Fig)` with `box`, `cube`, `cylinder`,
+  `cylinder_lying`, `cone`, `cone_lying`, `sphere` in a simple oblique projection, and `count(cube=…, cone=…)` asserts
+  how many of each a picture holds. Reuse it (move it into `geo.py` if a second chapter needs it). Draw back-to-front
+  so nearer shapes cover farther ones, and check no counted shape is fully hidden.
+- **Preview figures without a file:** inject an `<img>` gallery into an already-open page with the browser pane's
+  JavaScript tool; don't write a preview HTML into the repo.
+- **Young-class drafts tend to lack worked examples** — the soft check flags it. Add 2–4 short "**Worked example N.**"
+  walk-throughs per chapter (count edges in three groups, read a tally by gates, split a number name into tens + ones).
 - **Young-class voice** (class 3 pilot): short sentences, one idea per line, "Why:" in one or two plain sentences,
   answers of 1–5 steps. The class 3 book calls the bottom floor of a building the ground floor (house 13 is on
   floor 1), so floor = number of tens, column = ones digit, and a number ending in 0 is the last house of the

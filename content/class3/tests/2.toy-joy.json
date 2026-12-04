@@ -19,7 +19,7 @@
 {"t": "On a dice, which number is on the face opposite 3?", "n": 4, "e": "Opposite faces add up to 7, and 3 + 4 = 7."},
 {"t": "Which shape has only flat faces?", "o": ["cuboid", "cylinder", "cone", "sphere"], "e": "All 6 faces of a cuboid are flat. The others have a curved face."},
 {"t": "Which shape has both flat and curved faces?", "o": ["cylinder", "cube", "cuboid", "sphere"], "e": "A cylinder has 2 flat ends and a curved side. Cubes and cuboids are all flat; a sphere is all curved."},
-{"t": "A toy engine is made of 3 cylinders, 2 cubes and 1 cone. How many shapes are used?", "n": 6, "u": "shapes", "k": "3+2+1", "e": "Add all the parts: 3 + 2 + 1 = 6."},
+{"t": "A toy train is made of 3 cylinders, 2 cubes and 1 cone. How many shapes are used?", "n": 6, "u": "shapes", "k": "3+2+1", "e": "Add all the parts: 3 + 2 + 1 = 6."},
 {"t": "The line where two faces of a box meet is called:", "o": ["an edge", "a corner", "a face", "a centre"], "e": "Two faces meet along an edge; edges meet at a corner."},
 {"t": "Which shape is a special kind of cuboid?", "o": ["cube", "cone", "cylinder", "sphere"], "e": "A cube is a cuboid whose faces are all equal squares."},
 {"t": "Which shape always has ALL its faces as squares?", "o": ["cube", "cuboid", "cylinder", "cone"], "e": "A cube’s 6 faces are equal squares. A cuboid usually has rectangle faces."},
