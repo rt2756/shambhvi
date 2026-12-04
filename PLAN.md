@@ -168,7 +168,7 @@ both to their manifests (run `python3 tools/check_tests.py 7-science`).
 
 **Class 10 science** (long chapters, two per session)
 - [x] Ch 1 Chemical reactions and equations · Ch 2 Acids, bases and salts (2026-12-04)
-- [ ] Ch 3 Metals and non-metals · Ch 4 Carbon and its compounds
+- [x] Ch 3 Metals and non-metals · Ch 4 Carbon and its compounds (2026-12-04)
 - [ ] Ch 5 Life processes · Ch 6 Control and coordination
 - [ ] Ch 7 How do organisms reproduce? · Ch 8 Heredity
 - [ ] Ch 9 Light — reflection and refraction · Ch 10 The human eye (figure-heavy: ray diagrams)
@@ -749,6 +749,12 @@ with nothing but the question in front of her:
   Q3 (a); Ch 2 Q1 (d), Q2 (b), Q3 (d) 16 mL, Q4 (c). Ch 1 Q8(a) keeps the exercise's "barium bromide(s)" state as asked
   (it is really soluble). Ch 2 pH values of everyday liquids (saliva, drinks, juices) are typical values, not the book's.
   Ch 1 committed `2c4e0f7`; Ch 2 committed with this entry.
+- 2026-12-04 — Class 10 science Ch 3 and Ch 4 rewritten to the standard (28 + 35 Check-yourself answers, 16 + 15
+  exercises; 6 + 19 figures from `tools/figures/class10_science_{3,4}.py`). Checker passes with **no soft warnings** for
+  either; page check: all figures load, every Show answer opens (44 + 50). Answer key matches: Ch 3 Q1 (d), Q2 (c),
+  Q3 (a), Q4 (c); Ch 4 Q1 (b), Q2 (c), Q3 (b). Ch 3's extraction figure groups Cu and Hg as "heat the sulphide ore", as
+  the text does. Ch 4 adds our own reversed-micelle picture, a bromine-water test beside the book's burning test (Ex 14)
+  and the sodium stearate scum equation (Ex 10). Ch 3 committed `0547c1b`; Ch 4 committed with this entry.
 
 ## Learnings
 
@@ -1100,3 +1106,8 @@ with nothing but the question in front of her:
   `balanced("2H2 + O2 -> 2H2O")`; figure scripts assert every equation they draw. Run it over a notes file to catch an
   unbalanced equation (skeleton equations in questions are meant to be unbalanced). It can't read `½`; write
   `(CaSO4)2.H2O` instead. `class10_science_1.py` has `tube()` (test tube with liquid) and `molecule()` (formula as balls).
+- Class 10 science Ch 3 is PDF 49–69, Ch 4 is PDF 70–90. `class10_science_4.py` has `struct()`, which draws a
+  structural formula from a text grid (atoms on even rows/columns; `-` `=` `#` across, `|` `‖` down; a run of `|` is one
+  long bond, so a branch can reach past a row of H) and asserts every atom's valency; `isomer_set()` asserts isomers share
+  a formula and differ in carbon skeleton. `class9_science_9.molecule()` now takes `lone_dirs={atom: [angles]}` to move
+  lone pairs off a crowded side (old figures unchanged).

@@ -20,8 +20,9 @@ def electron(f, p, cross):
     else:
         blob(f, p, 3.6, 3.6, "#1e88e5", color="#0d47a1")
 
-def molecule(f, atoms, bonds, R=34, title=None, ty=-70):
-    """atoms: list of (symbol, centre, outer electrons, marker) ; bonds: (i, j, order). Shared pairs go in the overlap."""
+def molecule(f, atoms, bonds, R=34, title=None, ty=-70, lone_dirs=None):
+    """atoms: list of (symbol, centre, outer electrons, marker) ; bonds: (i, j, order). Shared pairs go in the overlap.
+    lone_dirs: optional {atom index: [angles]} to place that atom's lone pairs by hand where the free sides are crowded."""
     shared = {i: 0 for i in range(len(atoms))}
     used_dirs = {i: [] for i in range(len(atoms))}
     for i, j, order in bonds:
@@ -42,6 +43,7 @@ def molecule(f, atoms, bonds, R=34, title=None, ty=-70):
         assert n + shared[idx] == full, f"{sym}: {n} own + {shared[idx]} shared != {full}"
         # place lone electrons in pairs in the free directions
         free = [a for a in range(0, 360, 90) if all(abs(((a - u + 180) % 360) - 180) > 50 for u in used_dirs[idx])]
+        if lone_dirs and idx in lone_dirs: free = lone_dirs[idx]
         pairs = lone // 2; single = lone % 2
         for k in range(pairs):
             a = free[k % len(free)]
