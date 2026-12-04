@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 656 224" width="656" height="224" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<circle cx="162.8" cy="112.0" r="34.0" fill="none" stroke="#90a4ae" stroke-width="1.8"/>
+<polygon points="184.0,90.8 160.0,109.2 165.6,114.8" fill="#e53935" stroke="#e53935" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="141.6,133.2 160.0,109.2 165.6,114.8" fill="#cfd8dc" stroke="#90a4ae" stroke-width="2" stroke-linejoin="round"/>
+<line x1="162.8" y1="182.0" x2="162.8" y2="42.0" stroke="#e65100" stroke-width="3" stroke-linecap="round"/>
+<line x1="162.8" y1="52.0" x2="162.8" y2="82.0" stroke="#e65100" stroke-width="3" stroke-linecap="round"/>
+<line x1="159.4" y1="74.7" x2="162.8" y2="82.0" stroke="#e65100" stroke-width="3" stroke-linecap="round"/>
+<line x1="166.2" y1="74.7" x2="162.8" y2="82.0" stroke="#e65100" stroke-width="3" stroke-linecap="round"/>
+<text x="170.8" y="45.9" font-size="11" fill="#e65100" text-anchor="start">wire</text>
+<text x="162.8" y="208.2" font-size="12" fill="#263238" text-anchor="middle" font-weight="bold">(a) current north → south</text>
+<text x="206.8" y="155.8" font-size="11" fill="#e53935" text-anchor="start">N end swings east</text>
+<circle cx="492.8" cy="112.0" r="34.0" fill="none" stroke="#90a4ae" stroke-width="1.8"/>
+<polygon points="471.6,90.8 490.0,114.8 495.6,109.2" fill="#e53935" stroke="#e53935" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="514.0,133.2 490.0,114.8 495.6,109.2" fill="#cfd8dc" stroke="#90a4ae" stroke-width="2" stroke-linejoin="round"/>
+<line x1="492.8" y1="182.0" x2="492.8" y2="42.0" stroke="#e65100" stroke-width="3" stroke-linecap="round"/>
+<line x1="492.8" y1="172.0" x2="492.8" y2="142.0" stroke="#e65100" stroke-width="3" stroke-linecap="round"/>
+<line x1="496.2" y1="149.3" x2="492.8" y2="142.0" stroke="#e65100" stroke-width="3" stroke-linecap="round"/>
+<line x1="489.4" y1="149.3" x2="492.8" y2="142.0" stroke="#e65100" stroke-width="3" stroke-linecap="round"/>
+<text x="500.8" y="45.9" font-size="11" fill="#e65100" text-anchor="start">wire</text>
+<text x="492.8" y="208.2" font-size="12" fill="#263238" text-anchor="middle" font-weight="bold">(b) current south → north</text>
+<text x="536.8" y="155.8" font-size="11" fill="#e53935" text-anchor="start">N end swings west</text>
+<line x1="42.8" y1="52.0" x2="42.8" y2="36.0" stroke="#90a4ae" stroke-width="1.4" stroke-linecap="round"/>
+<text x="42.8" y="29.5" font-size="10" fill="#90a4ae" text-anchor="middle">N</text>
+<line x1="42.8" y1="52.0" x2="58.8" y2="52.0" stroke="#90a4ae" stroke-width="1.4" stroke-linecap="round"/>
+<text x="68.8" y="55.5" font-size="10" fill="#90a4ae" text-anchor="middle">E</text>
+<line x1="42.8" y1="52.0" x2="42.8" y2="68.0" stroke="#90a4ae" stroke-width="1.4" stroke-linecap="round"/>
+<text x="42.8" y="81.5" font-size="10" fill="#90a4ae" text-anchor="middle">S</text>
+<line x1="42.8" y1="52.0" x2="26.8" y2="52.0" stroke="#90a4ae" stroke-width="1.4" stroke-linecap="round"/>
+<text x="16.8" y="55.5" font-size="10" fill="#90a4ae" text-anchor="middle">W</text>
+</svg>

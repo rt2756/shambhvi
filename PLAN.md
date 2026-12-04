@@ -173,7 +173,7 @@ both to their manifests (run `python3 tools/check_tests.py 7-science`).
 - [x] Ch 7 How do organisms reproduce? · Ch 8 Heredity (2026-12-04)
 - [x] Ch 9 Light — reflection and refraction · Ch 10 The human eye (2026-12-04)
 - [x] Ch 11 Electricity (2026-12-04)
-- [ ] Ch 12 Magnetic effects of electric current (circuit and field diagrams)
+- [x] Ch 12 Magnetic effects of electric current (2026-12-04)
 - [x] Ch 13 Our environment (2026-12-04)
 
 **Class 5 science** (*Our Wondrous World*) — this also covers the old *Later* idea of adding the
@@ -805,6 +805,15 @@ with nothing but the question in front of her:
   the Montreal Protocol (the tests ask for it). Same session: **clarity pass on the Ch 13 test** — all 40 questions
   reworded into full sentences, numeric questions now say "using the 10% rule" and the unit, joke distractors replaced.
   Committed with this entry.
+- 2026-12-04 — Class 10 science Ch 12 rewritten to the standard (28 Check-yourself answers, 9 exercises; 19 figures from
+  `tools/figures/class10_science_12.py`). Checker passes with **no soft warnings**; page check: all 20 images load (one
+  figure is shown twice), every Show answer opens (37). Answer key matches: Q1 (d), Q2 (c), Q3 (a) True (b) False, Q6
+  vertically downwards, Q7 (i) right-hand thumb rule (ii) Fleming's left-hand rule; the key has no answer for Q7 (iii), given
+  here as Fleming's right-hand rule with a short why (induction is not taught in this chapter). In-text answers worked out
+  here: proton (c) and (d); alpha particle (d) upward. The book's figure for the solenoid says it magnetises a *steel* rod
+  while its text says soft iron: the notes explain both (steel → permanent magnet, soft iron → electromagnet). Notes add DC,
+  why the mains is AC, three-pin plugs and parallel wires attracting, which the tests ask about. Tests: clarity pass, all
+  40 questions reworded into full sentences (heater fuse question no longer leans on the one before it). Committed with this entry.
 
 - 2026-12-04 — **Class 5 science, all 10 chapters** rewritten to the standard (Check yourself / exercises: Ch 1 23/10,
   Ch 2 30/12, Ch 3 16/11, Ch 4 43/11, Ch 5 21/7, Ch 6 36/14, Ch 7 26/8, Ch 8 13/7, Ch 9 23/11, Ch 10 27/3; 59 figures
@@ -1193,6 +1202,12 @@ with nothing but the question in front of her:
   along any wire, with labels placed beside vertical parts.
 - Science test JSON is written one question per line, like grammar's; rewrite it with a `dump()` that round-trips the
   untouched files exactly, so the diff shows only changed questions.
+- Class 10 science Ch 12 is PDF 207–219 (Ch 13 starts on 220); answer key PDF 231. `class10_science_12.py` has `cross()`
+  (draw directions as 3-vectors: x right, y up, z out of the page; assert I × r for a field, I × B for a force),
+  `out_of_page()` / `into_page()` (⊙ / ⊗), `needle()` / `compass()`, and `trace()`, which follows a field line with RK4 in
+  pure Python (so SVGs match on every machine) from straight wires `(x, y, I)` or exact current sheets `(a, b, y, I)`;
+  `sheet(L, R)` is a solenoid (and, with the same field, a bar magnet). Reuse for any field-line picture. Discrete wires
+  trap traced lines between them; use the sheet form.
 - Grammar clarity pass: the usual flaw is a **distractor that is also correct** in some English (US usage,
   *angry at*, *different to*, *died from*, *to the hospital*, *many of the books*). Read every option, not just the
   key, and swap such distractors for plainly wrong ones. Keep tests and notes on the same example and the same
