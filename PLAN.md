@@ -356,7 +356,16 @@ manifest would show a blank page. `check_notes.py` already picks up `content/cla
     the page edge got our own questions. 0 problems, 0 soft warnings (after adding steps to answers and 4 callouts).
     Test clarity pass: no wrong keys, no changes; the notes now say "one hundred (and) twenty-three" are both right, as
     the test uses "and".
-- [ ] Ch 4 Vacation with my Nani Maa
+- [x] Ch 4 Vacation with my Nani Maa
+  - 2026-12-04: `content/class3/math/4.vacation-with-my-nani-maa.md` (46 Check yourself + 19 exercises, ~5,500 words,
+    32 figures from `class3_math_4.py`: tens frames, hop number lines, the ant line, jump tables, the 1-100 grid with
+    paths, magic sums and squares, box diagrams, carrot bundle choices). Book pp 29-43, no answer key. Picture-only
+    numbers read from renders: ants hidden 5-25, 53-64, 73-83 (21, 12, 11); jump tables (column 3 counts down);
+    carrot choices 30/34/35/52; Nandini 85 and Chirag 67 apples. **Book error:** the second magic-sum puzzle
+    (rows 12, 15, 18; columns 7, 15, 23; shown 3, 5, 7, 4) has no answer — its last column would need 19 from two
+    boxes — so (b) is our own puzzle with the same totals; the third puzzle has two answers and both are given.
+    The book's "solve these on a number line" is folded into each estimate answer; the race-to-100 game got two
+    questions. 0 problems, 0 soft warnings (after 4 more callouts). Test clarity pass: no wrong keys, no changes.
 - [ ] Ch 5 Fun with shapes · Ch 7 Raksha Bandhan · Ch 8 Fair share
 - [ ] Ch 9 House of hundreds — II · Ch 10 Fun at class party · Ch 11 Filling and lifting
 - [ ] Ch 12 Give and take · Ch 13 Time goes on · Ch 14 The Surajkund fair
@@ -987,6 +996,10 @@ file names), and run a Phase 3-style clarity pass on that chapter's test file wh
   rather than copying them. `NL.hop` draws a half-circle, far too tall for long jumps; `class3_math_3.py` has a flat
   `hop(nl, v1, v2, label)` — use that for jumps on number lines. Draw board numbers **after** snakes and ladders (on a
   small white patch) so nothing hides them.
+- **Solve every book puzzle by script before writing the answer** (e.g. brute-force the 1-9 magic sums with
+  `itertools.permutations`): it finds puzzles with no answer (class 3 Ch 4) or with more than one.
+- **Don't reuse geo.py's colour names** (`GIVEN`, `ASK`, `INK`, `HELP`) as variable names in a figure script —
+  `GIVEN = {...}` silently turned every blue line into an invalid colour and they vanished from the SVG.
 - **Young-class drafts tend to lack worked examples** — the soft check flags it. Add 2–4 short "**Worked example N.**"
   walk-throughs per chapter (count edges in three groups, read a tally by gates, split a number name into tens + ones).
 - **Young-class voice** (class 3 pilot): short sentences, one idea per line, "Why:" in one or two plain sentences,
