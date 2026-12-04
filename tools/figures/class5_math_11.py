@@ -28,9 +28,9 @@ def grid_bg(f, x0, y0, w, h, s):
     for j in range(h + 1): f.seg(P(x0, y0 + j * s), P(x0 + w * s, y0 + j * s), color="#b3e5fc", w=1)
 
 def draw_cells(f, cells, s, fill, x0=0, y0=0):
-    for (x, y) in cells: box(f, x0 + x * s, y0 + y * s, s, s, fill=fill, color=HELP)
+    for (x, y) in sorted(cells): box(f, x0 + x * s, y0 + y * s, s, s, fill=fill, color=HELP)
     # outline
-    for (x, y) in cells:
+    for (x, y) in sorted(cells):
         for (dx, dy), (a, b) in (((1, 0), ((1, 0), (1, 1))), ((-1, 0), ((0, 0), (0, 1))), ((0, 1), ((0, 1), (1, 1))), ((0, -1), ((0, 0), (1, 0)))):
             if (x + dx, y + dy) not in cells:
                 f.seg(P(x0 + (x + a[0]) * s, y0 + (y + a[1]) * s), P(x0 + (x + b[0]) * s, y0 + (y + b[1]) * s), w=2.2)

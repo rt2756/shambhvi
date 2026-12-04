@@ -4,7 +4,7 @@
   {
    "q": [
     {
-     "t": "Which best describes science?",
+     "t": "Which of these best describes science?",
      "o": [
       "A way of finding things out by asking questions and testing ideas",
       "A list of facts to learn by heart",
@@ -24,7 +24,7 @@
      "e": "Observing means noticing or measuring what is really there, like seeing a stain change colour."
     },
     {
-     "t": "A sensible guess that you can test is called a…",
+     "t": "What do we call a sensible guess that can be tested?",
      "o": [
       "hypothesis",
       "conclusion",
@@ -34,7 +34,7 @@
      "e": "A hypothesis is a testable guess. The experiment then checks whether it is supported."
     },
     {
-     "t": "Which step comes first in the science loop?",
+     "t": "Scientists observe, ask a question, make a testable guess, test it, record the results and draw a conclusion. Which of these steps comes first?",
      "o": [
       "Observe",
       "Conclude",
@@ -94,21 +94,21 @@
      "e": "If a repeated experiment gives the same result, we can trust it much more."
     },
     {
-     "t": "Haldi turns red with soap. Which chapter this year explains why?",
+     "t": "Haldi (turmeric) turns red when soap touches it. Which topic in science explains why?",
      "o": [
       "Acidic, basic and neutral substances",
       "Heat transfer",
       "Light: shadows and reflections",
       "Time and motion"
      ],
-     "e": "Soap is a base and haldi is an indicator; Chapter 2 is about acids, bases and indicators."
+     "e": "Soap is a base and haldi is an indicator; the topic of acidic, basic and neutral substances explains indicators."
     }
    ]
   },
   {
    "q": [
     {
-     "t": "Seeds on wet cotton in a sunny window sprout; seeds on dry cotton in a dark cupboard don't. Why can't we conclude that seeds need water?",
+     "t": "Seeds on wet cotton by a sunny window sprout, while seeds on dry cotton in a dark cupboard don't. Why can't we conclude from this that seeds need water?",
      "o": [
       "Water and light were both different, so either could be the cause",
       "Seeds never need water",
@@ -118,7 +118,7 @@
      "e": "Two things changed at once, so the test was unfair: we can't tell which one caused the difference."
     },
     {
-     "t": "In the haldi test, one strip got plain water only. What is that strip called?",
+     "t": "Three strips of cloth dyed with haldi are tested: one with soap solution, one with lemon juice and one with plain water only. What is the plain-water strip called?",
      "o": [
       "The control",
       "The hypothesis",
@@ -128,7 +128,7 @@
      "e": "A control shows what happens when nothing special is added, so you can compare."
     },
     {
-     "t": "To test whether plants need sunlight, which should be DIFFERENT for the two plants?",
+     "t": "You want to test whether plants need sunlight, using two plants. Which one thing should be DIFFERENT for the two plants?",
      "o": [
       "The amount of light",
       "The amount of water",
@@ -138,7 +138,7 @@
      "e": "Only the thing being tested (light) changes; everything else stays the same."
     },
     {
-     "t": "Why use 10 seeds in each dish instead of 1?",
+     "t": "In an experiment to see whether seeds need water to sprout, why should you put 10 seeds in each dish instead of just 1?",
      "o": [
       "One seed might be damaged and mislead you",
       "More seeds make the dish heavier",
@@ -148,7 +148,7 @@
      "e": "With several seeds, you see what usually happens and one odd seed can't fool you."
     },
     {
-     "t": "Why should you write results down straight away?",
+     "t": "During an experiment, why should you write down your results straight away?",
      "o": [
       "Memory can change what we think we saw",
       "It looks neat",
@@ -168,12 +168,12 @@
      "e": "Better evidence showed the old idea did not fit, so it was replaced by a better one: science improving."
     },
     {
-     "t": "Which chapters both use the idea of shadows?",
+     "t": "Which two science topics both use the idea of shadows?",
      "o": [
-      "Light (11) and Earth, Moon and the Sun (12)",
-      "Acids (2) and Adolescence (6)",
-      "Heat (7) and Metals (4)",
-      "Plants (10) and Electricity (3)"
+      "Light, and the Earth, Moon and Sun",
+      "Acids, and the growing body",
+      "Heat, and metals",
+      "Plants, and electricity"
      ],
      "e": "The Earth and Moon cast shadows, which cause eclipses."
     },
@@ -188,7 +188,7 @@
      "e": "Melted ice can be frozen again; the others form new substances that can't be turned back."
     },
     {
-     "t": "How did people tell the time before clocks?",
+     "t": "How did people tell the time before there were clocks?",
      "o": [
       "From the shadows cast by the Sun",
       "From the colour of the sky only",
@@ -198,7 +198,7 @@
      "e": "A stick's shadow changes length and direction as the Sun moves, so it shows the time of day."
     },
     {
-     "t": "Which is the best testable version of 'Do plants like music?'",
+     "t": "Which of these is the best way to turn the question 'Do plants like music?' into a question that can be tested?",
      "o": [
       "Do bean plants grow taller in two weeks if music is played to them daily?",
       "Are plants happy?",
@@ -212,7 +212,7 @@
   {
    "q": [
     {
-     "t": "Sana puts salt water in a wide plate in the Sun and plain water in a narrow glass in the shade, to see which evaporates faster. What is wrong?",
+     "t": "Sana wants to find out if salt water evaporates faster than plain water. She puts salt water in a wide plate in the Sun and plain water in a narrow glass in the shade. What is wrong with her test?",
      "o": [
       "She changed the container and the place as well as the salt",
       "Nothing, it is a fair test",
@@ -222,7 +222,7 @@
      "e": "A wide plate and sunshine both speed up evaporation, so she can't tell if the salt made any difference."
     },
     {
-     "t": "Kabir's narrow-wing plane flew 6 m once and the wide-wing plane 4 m once. What should he do before concluding?",
+     "t": "Kabir makes two paper planes, one with narrow wings and one with wide wings. He throws each once: the narrow-wing plane flies 6 m and the wide-wing plane 4 m. What should he do before he decides which wing shape is better?",
      "o": [
       "Throw each plane several times the same way and compare",
       "Conclude at once that narrow wings are better",
@@ -232,7 +232,7 @@
      "e": "One throw each could be luck; repeating shows the usual distance."
     },
     {
-     "t": "Arjun drops a big and a small stone together and they land at the same time. His guess was 'heavier things fall faster.' What is the right conclusion?",
+     "t": "Arjun guesses that heavier things fall faster. He drops a big stone and a small stone together from the same height, and they land at the same time. What is the right conclusion?",
      "o": [
       "His guess is not supported by this test",
       "His guess is proved right",
@@ -242,7 +242,7 @@
      "e": "The result didn't match the guess, so honestly the guess is not supported."
     },
     {
-     "t": "Ravi gives fertiliser to a plant on a sunny balcony and none to a plant in his dark room. Why is this unfair?",
+     "t": "Ravi wants to know if fertiliser helps plants grow. He gives fertiliser to a plant on a sunny balcony and none to a plant in his dark room. Why is this test unfair?",
      "o": [
       "Light is different as well as fertiliser",
       "Fertiliser never helps plants",
@@ -252,7 +252,7 @@
      "e": "Two things changed, so any difference in height could come from either."
     },
     {
-     "t": "Why does heat transfer (Ch 7) link to the Earth and Sun (Ch 12)?",
+     "t": "How is the topic of heat transfer linked to the topic of the Earth and the Sun?",
      "o": [
       "The Sun's heat evaporates water from the seas, which later falls as rain",
       "The Earth produces all its own heat",
@@ -262,7 +262,7 @@
      "e": "Heat from the Sun drives evaporation and the water cycle."
     },
     {
-     "t": "Why does Electricity (Ch 3) connect to Metals and non-metals (Ch 4)?",
+     "t": "How is the topic of electric circuits linked to the topic of metals and non-metals?",
      "o": [
       "Whether a material lets a bulb glow helps tell a metal from a non-metal",
       "Both chapters are about plants",
@@ -272,7 +272,7 @@
      "e": "Metals let electricity pass, so they complete a circuit; most non-metals do not."
     },
     {
-     "t": "Which question best leads to a fair test?",
+     "t": "Which of these questions best leads to a fair test?",
      "o": [
       "Does bread go mouldy faster in a warm place than in a cool place?",
       "Is mould bad?",
@@ -292,7 +292,7 @@
      "e": "A surprise might be a mistake or a real discovery; repeating with a checked setup tells you which."
     },
     {
-     "t": "Why are LED lamps better for the environment?",
+     "t": "Why are LED lamps better for the environment than ordinary bulbs?",
      "o": [
       "They give the same light using less electricity",
       "They never need electricity",
@@ -302,7 +302,7 @@
      "e": "Less electricity means less fuel burnt in power stations, so less pollution."
     },
     {
-     "t": "Which shows science helping to solve an environmental problem?",
+     "t": "Which of these shows science helping to solve an environmental problem?",
      "o": [
       "Learning that burning fuels warms the Earth, so we switch to cleaner energy",
       "Throwing old batteries in the garbage",
@@ -316,7 +316,7 @@
   {
    "q": [
     {
-     "t": "To test whether a candle burns longer under a big jar than a small jar, what must stay the same?",
+     "t": "You want to test whether a candle burns longer under a big jar than under a small jar. What must stay the same in both set-ups?",
      "o": [
       "The kind and size of candle and the moment the jars are put over",
       "The size of the jar",
@@ -326,7 +326,7 @@
      "e": "The jar size is the one thing changed; candles and timing must match so the jar is the only cause."
     },
     {
-     "t": "You test 10 seeds with water and 10 without. 9 of the watered seeds sprout and 1 unwatered seed sprouts. What is the best conclusion?",
+     "t": "You put 10 seeds on wet cotton and 10 seeds on dry cotton, with everything else the same. 9 of the watered seeds sprout, and 1 of the unwatered seeds sprouts. What is the best conclusion?",
      "o": [
       "Seeds need water to sprout (the one odd seed doesn't change the overall pattern)",
       "Water makes no difference",
@@ -336,7 +336,7 @@
      "e": "Most watered seeds sprouted and nearly all dry ones didn't; using many seeds lets you see the usual pattern."
     },
     {
-     "t": "A test compares fertiliser on Plant A and none on Plant B, both in the same sunny spot with the same water. A grows taller. What else would make the conclusion stronger?",
+     "t": "Plant A gets fertiliser and Plant B gets none. Both stand in the same sunny spot and get the same water. Plant A grows taller. What would make the conclusion stronger?",
      "o": [
       "Using several plants in each group",
       "Moving Plant B to the dark",
@@ -346,7 +346,7 @@
      "e": "With many plants per group, one unusually strong or weak plant can't decide the result."
     },
     {
-     "t": "Riya mixes haldi with lemon juice and it stays yellow; with soap it turns red. Which new question follows most naturally?",
+     "t": "Riya mixes haldi with lemon juice and it stays yellow; she mixes it with soap and it turns red. Which new question follows most naturally?",
      "o": [
       "What other substances turn haldi red?",
       "Why is haldi a spice?",
@@ -356,7 +356,7 @@
      "e": "Each answer raises a new question: if soap turns haldi red, which other things do too, and why?"
     },
     {
-     "t": "Why do the light and shadows chapter and the time chapter belong together?",
+     "t": "How is the topic of light and shadows linked to the topic of measuring time?",
      "o": [
       "A stick's shadow moves as the Sun moves, so shadows can measure time",
       "Light is faster than time",
@@ -366,7 +366,7 @@
      "e": "A sundial uses the straight-line travel of light (shadows) to measure time."
     },
     {
-     "t": "Which statement about science is TRUE?",
+     "t": "Which of these statements about science is TRUE?",
      "o": [
       "A well-tested idea can still be improved if new evidence appears",
       "Once in a book, an idea can never change",
@@ -376,7 +376,7 @@
      "e": "Science is ever-evolving: ideas stay open to better evidence."
     },
     {
-     "t": "Why does a growing body (Ch 6) connect to life processes in animals (Ch 9)?",
+     "t": "How is the topic of the growing body linked to the topic of life processes in animals?",
      "o": [
       "Growing needs food, breathing and blood to carry nutrients",
       "Bodies grow without food",
@@ -386,7 +386,7 @@
      "e": "Growth uses nutrients, which need eating, breathing and circulation: the life processes."
     },
     {
-     "t": "Which answer could fit the question 'How many legs do seven ants have?'",
+     "t": "An ant has 6 legs. How many legs do seven ants have altogether?",
      "o": [
       "42",
       "28",
@@ -396,7 +396,7 @@
      "e": "An ant has 6 legs, so 7 × 6 = 42."
     },
     {
-     "t": "In 'Question the answer', why is it useful to invent questions for an answer like 'Just add some milk'?",
+     "t": "In a game, you are given an answer, such as 'Just add some milk', and you must invent questions that it could answer. Why is this useful practice for science?",
      "o": [
       "It trains you to imagine many situations, like imagining possible explanations in science",
       "It tests your spelling",
@@ -406,7 +406,7 @@
      "e": "Thinking of many possible questions is the same creative skill as thinking of many possible causes."
     },
     {
-     "t": "Two strips of haldi cloth are tested: one with soap, one with lemon juice, and there is no plain-water strip. What is missing?",
+     "t": "Two strips of cloth dyed with haldi are tested, one with soap solution and one with lemon juice. There is no strip with plain water. What is missing from this test?",
      "o": [
       "A control, to show what happens with nothing special added",
       "A second soap strip",

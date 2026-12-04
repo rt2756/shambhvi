@@ -216,8 +216,54 @@ with nothing but the question in front of her:
 - Fix by rewording in plain words, keeping the facts and numbers; re-run `check_tests.py` /
   `check_notes.py` after edits.
 
-- [ ] Maths tests and notes, classes 5–10
-- [ ] Science tests and notes, classes 5–10
+- [x] Maths tests and notes, classes 5–10 (all done 2026-12-04, uncommitted)
+  - 2026-12-04: class 7 done. Read all 600 test questions; reworded ~430 note-style stems ("HCF of 12 and 16?",
+    "3 × 1/4 = ?", "Snacks ₹25 a plate + ₹50 delivery…", "Fill in: … the bisector passes through its…") into full,
+    self-contained questions that name the set-up (counter buttons, token model, magic square rules, Virahāṅka,
+    cryptarithm rules, the game in "Fire in the Mountain"), the unit and the form of the answer. Fixed: Ch 10 smallest
+    value from 3, −2, 5, −6 with +, −, × is **−60**, not −55 (the notes already said −60); Ch 12 leap-year counts now
+    name the years (2101–2200, 2001–3000), since the number of century and 400-years in "1000 years" depends on which
+    ones; Ch 5 T4 Q2 leaned on a missing figure (AB ∥ CD ∥ EF) and became a self-contained interior-angles question;
+    Ch 14 T4 Q8 (trefoil arch) replaced by constructing 22.5°; Ch 5 Q3.5 (bent path) now names points so the angle is
+    unambiguous; explanations that pointed at "the book's" example rewritten. Notes: questions are in context already;
+    one shorthand item (Ch 1 "5-digit × 5-digit = ? or ?") written out.
+  - 2026-12-04: class 8 done (560 questions, 0 problems). Same kind of rewording, plus fixes: Ch 12 Q2.3 ("any value
+    keeps median 41" had no single answer) now asks for the median after adding 45 and 50 (**43**); Ch 12 Q3.2 now
+    gives the Rameswaram data itself; Ch 12 Q3.9 distractor "13, 13, 13" was *also* right, replaced by "13, 14, 15";
+    Ch 14 Q4.5 called an octagon "regular" when its angles are not equal, now "an octagon with all sides 5 m";
+    Ch 13 Q4.9 now asks plainly which is "NOT divisible by 13". Notes: flagged items read fine in context.
+  - 2026-12-04: class 6 done (400 questions, 0 problems). `3.number-play.json` was one long line; re-saved one
+    question per line. Questions that leaned on a game or data set from an earlier question now restate it
+    (idli-vada rules, Jumpy's jumps, Collatz and Kaprekar steps, supercells, game of 21, Mudhol-dog and bowler data,
+    the lift/floor model, bank credits and debits, Koch snowflake, rectangle ABCD with moving X and Y). Ch 5 Q4.9 was
+    two questions in one; now only the remainder. No wrong answers found. Notes: flagged items read fine in context.
+  - 2026-12-04: three figures failed `check_notes` without any edit (class 5 Ch 11 `tile_game.svg`, class 10 Ch 1
+    `venn_510_92.svg`, Ch 11 `q9_brooch.svg`): set iteration order and a .x5 rounding differ between Python versions.
+    `class5_math_11.py` now draws cells in `sorted()` order; all three re-drawn. Classes 5, 9 and 10 maths and science
+    6–9 were handed to parallel child sessions (user's request).
+  - 2026-12-04: class 5 done (600 questions, 0 problems; ~200 stems like "1 m = how many cm?", "5,792 cm = ?", "A right
+    angle is:" rewritten). Fixed: angles 3.5 "add two acute turns" said "acute or obtuse", but two 1/8 turns make a
+    right angle — now "acute, right or obtuse"; shapes 1.1 defined "regular" as "all sides equal" (a rhombus fits) —
+    now "all sides and all corners equal". Set-ups restated (weaving over/under rule, TV-table, pictograph, survey and
+    quilt data, robot trip); conditions added ("whole number", "same day", "touching but not overlapping"). Notes: 7
+    shorthand items written out (symmetry, quilt "Compare them.", four Munshi Lal market questions).
+  - 2026-12-04: class 9 done (320 questions, 199 rewritten, 0 problems). Fixed: circles 3.8 asked for "exterior angle
+    ∠CDE" with E on CD extended — a straight angle; now ∠ADE (= ∠ABC); circles 4.9 had two options naming the same
+    line, 3.9 an option naming an undefined point B; perimeter-and-area 4.10 path "around" a square could be inside or
+    outside (answers differ) — now "outside"; numbers 2.9 "strictly between". Set-ups restated (auto fare, data plan,
+    ball draws, tyre table, √2 proof steps, Sierpiński rule, matchstick hexagons). Notes: 3 questions reworded (Ch 5, 6).
+  - 2026-12-04: class 10 done (560 questions, 309 stems rewritten, 0 problems). Fixed: Ch 1 Q3.6 "product 1080, HCF 30"
+    is impossible (LCM 36 is not a multiple of 30) — now HCF 6, LCM **180** (e.g. 30 and 36). Missing set-ups added:
+    "D on AB, E on AC" (Ch 6), "θ acute" (Ch 8), "vertical tower, level ground" (Ch 9), "fair die / well-shuffled pack"
+    (Ch 14), incircle/excircle sides (Ch 10). Notes: no changes needed.
+  - Learnings from the child sessions: check that the given facts can all be true together (HCF must divide LCM) — the
+    key checker can't, because the formula agrees with the wrong set-up; check "always / it depends" answers for a
+    missed in-between case (right angle between acute and obtuse) and definitions against a counter-example (rhombus vs
+    "regular"); in geometry, check the named angle is not a straight line and every point in an option is defined.
+  - Learning: re-solve every answer and check that no distractor is *also* right — about one wrong key per class.
+    A small script that prints each question as `T.Q: stem / answer / explanation` and applies JSON patches by
+    `T.Q` keeps the edits fast and leaves untouched lines byte-for-byte the same.
+- [x] Science tests and notes, classes 5–10 (all done 2026-12-04; 6–9 uncommitted)
   - 2026-12-04: class 10 science Ch 1–4 done. All 160 test questions rewritten from note-style fragments ("Gain of
     oxygen is…") into full questions, explanations into full sentences with the reason, and "sulfur" spelt "sulphur" as
     in the notes. Fixed: balancing questions now say "smallest whole numbers"; Ch 1 "precipitation goes to
@@ -235,6 +281,23 @@ with nothing but the question in front of her:
     the mechanism, "Unknown" in the test cross). Made 6 notes questions self-contained (the variegated-leaf and bell-jar
     starch tests, the seedling-in-flask test, the endocrine-gland and hormone-table questions, the series-circuit redraw).
     Every answer re-solved; `check_tests.py 10-science` 0 problems.
+  - 2026-12-04: class 6 and 7 science done (child session; 960 questions, ~840 stems reworded, 0 problems). Experiments
+    the child never sees are now written into the stem (four-pot germination A–D, wax-and-pin strip, rust bottles A/B/C,
+    half-leaf in caustic soda, bottle-and-balloon lungs, invisible ink, "in the last question" items); book/chapter
+    pointers removed (class 6 Ch 1, class 7 Ch 1). Fixed: class 7 Ch 6 distractor "Vitamin K" was arguably also right
+    (made by gut bacteria); class 6 Ch 3 food test could also mean "starch and fat" — now says no blue-black with iodine;
+    class 6 Ch 12 Pole Star answer made precise, Sun's diameter "to the nearest hundred" (true figure ≈109×). 32 `k`
+    formulas added. Notes: class 7 Ch 1 exercises 1–4 and Ch 2 Q14 written out. Learning: grep stems for "pot/bottle/tube
+    + letter", "the experiment", "the last question", "(Ch N)" to find hidden set-ups fast; class 7 Ch 1's test file is
+    multi-line per question (qtool can't read it).
+  - 2026-12-04: class 8 and 9 science done (child session; 1,040 questions, ~1,020 reworded, 0 problems). Fixed: class 9
+    Ch 5 Q4.10 used made-up temperatures for ammonium chloride — now the notes' 24 g at 10 °C and 66 g at 80 °C (answer
+    still 42 g); answers that disagreed with the notes (aircraft fuel error = pounds vs kilograms; cheek cells "thin,
+    flat, irregular", not "polygon-shaped"; Paris goal "well below 2 °C, aiming for 1.5 °C"; a lightning answer that
+    repeated the question; an unsupported Ramanathan claim removed). Follow-ons ("that stone/block/train", pond study,
+    pea-flower bags, Galvani and Volta, onion root tip, planet-weight table) now restate their set-up; book pointers
+    removed in tests and 2 notes lines. Learning: check given data against the notes' tables, not just the arithmetic,
+    and match the notes' wording and spelling (class 8 says "sulfur", class 10 "sulphur").
 - [x] English grammar tests and notes
   - 2026-12-04: read all 840 test questions and every notes question. Fixed 12 test items (lesson 1 *Help!*
     now asks for exclamatory, with no imperative option; lesson 5 "none" options now say "no article", a

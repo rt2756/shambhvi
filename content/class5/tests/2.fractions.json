@@ -9,7 +9,7 @@
 {"t": "1/3 = ▢/6. What is ▢?", "n": 2, "k": "F(1,3)*6", "e": "The bottom was multiplied by 2 (3 → 6), so the top must be too: 1 × 2 = 2."},
 {"t": "Maa takes 5 pieces, each 1/2 of a paratha. How many parathas is that?", "o": ["2 1/2", "5 1/2", "1 1/2", "2 1/5"], "k": "F(5,2)", "e": "2 halves make 1 whole, so 5 halves = 2 wholes and 1 half left over."},
 {"t": "How many quarters are there in 2 wholes?", "n": 8, "k": "2*4", "e": "Each whole has 4 quarters, so 2 wholes have 4 + 4 = 8."},
-{"t": "6/2 is how many wholes?", "n": 3, "k": "F(6,2)", "e": "2 halves make a whole, and 6 halves make 3 such wholes."},
+{"t": "How many wholes is 6/2 (six halves)?", "n": 3, "k": "F(6,2)", "e": "2 halves make a whole, and 6 halves make 3 such wholes."},
 {"t": "A pizza is cut into 8 equal slices and Raju eats 3. What fraction did he eat?", "o": ["3/8", "3/5", "5/8", "8/3"], "k": "F(3,8)", "e": "The bottom counts all 8 equal slices; the top counts the 3 he ate."},
 {"t": "In the fraction 3/7, what does the 7 tell us?", "o": ["How many equal parts the whole is cut into", "How many parts are taken", "How many wholes there are", "How big the cake is"], "e": "The bottom number counts the equal pieces in the whole; the top counts the pieces you have."}
 ]},
@@ -19,8 +19,8 @@
 {"t": "Which fraction is NOT equal to 1/3?", "o": ["2/4", "2/6", "3/9", "4/12"], "e": "2/6, 3/9 and 4/12 are 1/3 with top and bottom multiplied by the same number. 2/4 is equal to 1/2."},
 {"t": "Which is the biggest: 3/7, 3/5, 3/10, 3/8?", "o": ["3/5", "3/7", "3/10", "3/8"], "k": "max(F(3,7),F(3,5),F(3,10),F(3,8))", "e": "Same top number: the smallest bottom means the biggest pieces."},
 {"t": "Which is the smallest: 5/9, 2/9, 7/9, 4/9?", "o": ["2/9", "5/9", "7/9", "4/9"], "k": "min(F(5,9),F(2,9),F(7,9),F(4,9))", "e": "Same bottom number: the pieces are the same size, so fewest pieces is smallest."},
-{"t": "Write 9/4 as wholes and a part.", "o": ["2 1/4", "4 1/2", "2 3/4", "1 1/4"], "k": "F(9,4)", "e": "4 quarters make a whole. 9 = 4 + 4 + 1, so 2 wholes and 1 quarter."},
-{"t": "7 half-parathas make how many parathas?", "o": ["3 1/2", "2 1/2", "3 1/4", "7 1/2"], "k": "F(7,2)", "e": "6 halves make 3 parathas, and 1 half is left over."},
+{"t": "Write 9/4 as a mixed number (wholes and a part).", "o": ["2 1/4", "4 1/2", "2 3/4", "1 1/4"], "k": "F(9,4)", "e": "4 quarters make a whole. 9 = 4 + 4 + 1, so 2 wholes and 1 quarter."},
+{"t": "Each piece is half of a paratha. How many parathas do 7 such half-pieces make?", "o": ["3 1/2", "2 1/2", "3 1/4", "7 1/2"], "k": "F(7,2)", "e": "6 halves make 3 parathas, and 1 half is left over."},
 {"t": "Are 6/9 and 2/3 equivalent?", "o": ["Yes — divide top and bottom of 6/9 by 3", "No — 6 is not 2", "No — you must add 4 to get 6", "Yes — take 4 away from top and bottom"], "e": "6 ÷ 3 = 2 and 9 ÷ 3 = 3, so 6/9 is just 2/3 cut into smaller pieces."},
 {"t": "1/2 = ▢/100. What is ▢?", "n": 50, "k": "F(1,2)*100", "e": "2 × 50 = 100, so multiply the top by 50 too: 1 × 50 = 50."},
 {"t": "Sevi ate 4/6 of a paratha and Shami ate 4/5 of a same-size paratha. Who ate more?", "o": ["Shami", "Sevi", "Both ate the same"], "e": "Both ate 4 pieces, but fifths are bigger than sixths, so Shami’s 4 pieces were more."}

@@ -2,8 +2,8 @@
 {"q": [
 {"t": "Find 12².", "n": 144, "k": "12**2", "e": "12 × 12 = 144 — the number of unit squares in a 12 by 12 square."},
 {"t": "Find √81.", "n": 9, "k": "81**F(1,2)", "e": "The square root undoes squaring: 9 × 9 = 81."},
-{"t": "In the 100-locker game, which lockers stay open?", "o": ["The square numbers: 1, 4, 9, …, 100", "The prime numbers", "The even numbers", "The odd numbers"], "e": "A locker is toggled once per factor. Only squares have an odd number of factors (one factor is its own partner, like 6 × 6 = 36), so only they end open."},
-{"t": "Which lockers are touched exactly twice?", "o": ["The prime numbers", "The squares", "The cubes", "The multiples of 10"], "e": "Exactly two factors — 1 and itself — means a prime."},
+{"t": "100 closed lockers are numbered 1 to 100. Person 1 toggles (opens or closes) every locker, person 2 toggles every 2nd locker, person 3 every 3rd locker, and so on up to person 100. Which lockers are open at the end?", "o": ["The square numbers: 1, 4, 9, …, 100", "The prime numbers", "The even numbers", "The odd numbers"], "e": "A locker is toggled once per factor. Only squares have an odd number of factors (one factor is its own partner, like 6 × 6 = 36), so only they end open."},
+{"t": "In the same 100-locker game, which lockers are toggled exactly twice?", "o": ["The prime numbers", "The squares", "The cubes", "The multiples of 10"], "e": "Exactly two factors — 1 and itself — means a prime."},
 {"t": "Which digit can NEVER be the units digit of a perfect square?", "o": ["7", "1", "4", "6"], "e": "Squaring the digits 0–9 gives last digits 0, 1, 4, 9, 6, 5, 6, 9, 4, 1 only — never 2, 3, 7 or 8."},
 {"t": "Find 1 + 3 + 5 + 7.", "n": 16, "k": "1+3+5+7", "e": "The sum of the first n odd numbers is n². Here n = 4, so 4² = 16 — each odd number adds an L-shaped border to a square."},
 {"t": "Find 4³.", "n": 64, "k": "4**3", "e": "4 × 4 × 4 = 64 — the number of unit cubes in a 4 by 4 by 4 cube (4 layers of 16)."},
@@ -30,20 +30,20 @@
 {"t": "Estimate: √250 lies between which two whole numbers?", "o": ["15 and 16", "12 and 13", "16 and 17", "25 and 26"], "e": "15² = 225 and 16² = 256, so 15 < √250 < 16 (closer to 16)."},
 {"t": "A square cloth has area 125 cm². What is the largest whole-number side of a square handkerchief cut from it (in cm)?", "n": 11, "u": "cm", "k": "max(n for n in range(1,20) if n*n<=125)", "e": "11² = 121 fits but 12² = 144 is too big."},
 {"t": "Fill the blank: 4² + 5² + 20² = (__)².", "n": 21, "k": "(4**2+5**2+20**2)**F(1,2)", "e": "Pattern n² + (n+1)² + (n(n+1))² = (n(n+1) + 1)²: 4 × 5 + 1 = 21. Check 16 + 25 + 400 = 441."},
-{"t": "What is the sum 91 + 93 + 95 + … + 109 (ten odd numbers)?", "n": 1000, "k": "sum(range(91,110,2))", "e": "These ten odd numbers are centred on 100 = 10², so they are the tenth row of the cube pattern: 10³ = 1000."},
-{"t": "1729 is famous because it is:", "o": ["The smallest number that is a sum of two cubes in two ways", "The largest 4-digit cube", "A perfect square", "The sum of the first 1729 odd numbers"], "e": "Ramanujan: 1729 = 1³ + 12³ = 9³ + 10³."},
+{"t": "What is the sum 91 + 93 + 95 + … + 109 (ten odd numbers)?", "n": 1000, "k": "sum(range(91,110,2))", "e": "There are ten odd numbers, and they are centred on 100 (91 + 109 = 200, 93 + 107 = 200, …), so their average is 100 and their sum is 10 × 100 = 1000 = 10³. They are the tenth row of the pattern 1 = 1³, 3 + 5 = 2³, 7 + 9 + 11 = 3³, …"},
+{"t": "Why is the number 1729 famous?", "o": ["The smallest number that is a sum of two cubes in two ways", "The largest 4-digit cube", "A perfect square", "The sum of the first 1729 odd numbers"], "e": "Ramanujan: 1729 = 1³ + 12³ = 9³ + 10³."},
 {"t": "What number must 1323 be multiplied by to make a perfect cube?", "n": 7, "k": "min(n for n in range(1,50) if round((1323*n)**(1/3))**3==1323*n)", "e": "1323 = 3³ × 7². The 7s need one more to form a triplet: 1323 × 7 = 9261 = 21³."},
 {"t": "Find ∛10648.", "n": 22, "k": "round(10648**(1/3))", "e": "10648 = 2³ × 11³, so ∛ = 2 × 11 = 22."}
 ]},
 {"q": [
-{"t": "4104 = 2³ + 16³. Which is its other way as a sum of two cubes?", "o": ["9³ + 15³", "10³ + 14³", "12³ + 12³", "1³ + 16³"], "e": "729 + 3375 = 4104, so 4104 is a taxicab number."},
-{"t": "Which is the greatest?", "o": ["67³ − 66³", "43³ − 42³", "67² − 66²", "43² − 42²"], "e": "(n+1)³ − n³ = 3n² + 3n + 1, which grows fast: 13267, 5419, while the square gaps are only 133 and 85."},
+{"t": "4104 = 2³ + 16³. 4104 can also be written as a sum of two cubes in another way. Which?", "o": ["9³ + 15³", "10³ + 14³", "12³ + 12³", "1³ + 16³"], "e": "729 + 3375 = 4104, so 4104 is a taxicab number."},
+{"t": "Which of these is the greatest?", "o": ["67³ − 66³", "43³ − 42³", "67² − 66²", "43² − 42²"], "e": "(n+1)³ − n³ = 3n² + 3n + 1, which grows fast: 13267, 5419, while the square gaps are only 133 and 85."},
 {"t": "12167 is a perfect cube. Find its cube root.", "n": 23, "k": "round(12167**(1/3))", "e": "Units digit 7 → root ends in 3 (only 3³ ends in 7). The front part 12 lies between 2³ = 8 and 3³ = 27 → tens digit 2. So 23."},
 {"t": "32768 is a perfect cube. Find its cube root.", "n": 32, "k": "round(32768**(1/3))", "e": "Ends in 8 → root ends in 2. Front 32 lies between 3³ = 27 and 4³ = 64 → tens digit 3. So 32."},
 {"t": "True or false: the cube of a 2-digit number can have 7 digits.", "o": ["False — even 99³ = 970299 has only 6", "True — 99³ has 7 digits", "True — 50³ has 7 digits", "False — cubes never have 7 digits"], "e": "The largest 2-digit cube is 99³ = 970299, 6 digits. (100³ = 1 000 000 is the first 7-digit cube.)"},
 {"t": "Why can't a cube end in exactly two zeros?", "o": ["Each zero in the root gives three zeros in the cube", "Cubes never end in 0", "Cubes are always odd", "Two zeros is too many"], "e": "(a × 10ᵏ)³ = a³ × 10³ᵏ, so the number of zeros is 0, 3, 6, … — always a multiple of 3."},
 {"t": "How many 4-digit perfect cubes are there?", "n": 12, "k": "len([n for n in range(1,30) if 1000<=n**3<=9999])", "e": "10³ = 1000 up to 21³ = 9261; 22³ = 10648 is too big. That is 10, 11, …, 21 — 12 numbers."},
-{"t": "Successive differences of the cubes 1, 8, 27, 64, 125, … become constant at which value?", "n": 6, "e": "7, 19, 37, 61 → 12, 18, 24 → 6, 6, 6. Cubes need three levels; squares need two (constant 2)."},
+{"t": "Write the cubes 1, 8, 27, 64, 125, … in a row. Below them write the differences between neighbours, then the differences of those differences, and so on. At what value do the differences become constant?", "n": 6, "e": "7, 19, 37, 61 → 12, 18, 24 → 6, 6, 6. Cubes need three levels; squares need two (constant 2)."},
 {"t": "A general has 8160 soldiers. He arranges them in a solid square and 60 are left over. How many soldiers are in each row?", "n": 90, "k": "(8160-60)**F(1,2)", "e": "8160 − 60 = 8100 soldiers form the square, and √8100 = 90."},
 {"t": "True or false: every cube number has an odd number of factors.", "o": ["False — 8 has 4 factors (1, 2, 4, 8)", "True — like squares", "True — cubes are odd", "False — cubes have no factors"], "e": "An odd count needs a factor that is its own partner, i.e. a square. 8 is not a square. Only cubes that are also squares (64, 729…) have an odd count."}
 ]}
