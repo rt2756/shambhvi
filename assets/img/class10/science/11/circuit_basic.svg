@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 358 241" width="358" height="241" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<line x1="28.8" y1="50.0" x2="174.8" y2="50.0" stroke="#263238" stroke-width="2" stroke-linecap="round"/>
+<line x1="182.8" y1="50.0" x2="328.8" y2="50.0" stroke="#263238" stroke-width="2" stroke-linecap="round"/>
+<line x1="182.8" y1="37.0" x2="182.8" y2="63.0" stroke="#263238" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="174.8" y1="43.0" x2="174.8" y2="57.0" stroke="#263238" stroke-width="4" stroke-linecap="round"/>
+<text x="192.8" y="39.2" font-size="12" fill="#263238" text-anchor="middle" font-weight="bold">+</text>
+<text x="164.8" y="39.2" font-size="12" fill="#263238" text-anchor="middle" font-weight="bold">−</text>
+<text x="178.8" y="29.9" font-size="11" fill="#263238" text-anchor="middle" font-weight="bold">cell</text>
+<line x1="328.8" y1="50.0" x2="328.8" y2="118.0" stroke="#263238" stroke-width="2" stroke-linecap="round"/>
+<line x1="328.8" y1="142.0" x2="328.8" y2="210.0" stroke="#263238" stroke-width="2" stroke-linecap="round"/>
+<circle cx="328.8" cy="130.0" r="12.0" fill="none" stroke="#263238" stroke-width="2"/>
+<line x1="337.3" y1="121.5" x2="320.3" y2="138.5" stroke="#263238" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="320.3" y1="121.5" x2="337.3" y2="138.5" stroke="#263238" stroke-width="1.6" stroke-linecap="round"/>
+<text x="306.8" y="137.8" font-size="11" fill="#263238" text-anchor="end" font-weight="bold">bulb</text>
+<line x1="328.8" y1="210.0" x2="266.8" y2="210.0" stroke="#263238" stroke-width="2" stroke-linecap="round"/>
+<line x1="240.8" y1="210.0" x2="178.8" y2="210.0" stroke="#263238" stroke-width="2" stroke-linecap="round"/>
+<circle cx="253.8" cy="210.0" r="13.0" fill="none" stroke="#263238" stroke-width="2"/>
+<text x="253.8" y="219.6" font-size="13" fill="#263238" text-anchor="middle" font-weight="bold">A</text>
+<text x="272.8" y="224.8" font-size="11" fill="#263238" text-anchor="middle" font-weight="bold">+</text>
+<text x="253.8" y="185.8" font-size="11" fill="#263238" text-anchor="middle" font-weight="bold">ammeter</text>
+<line x1="178.8" y1="210.0" x2="112.8" y2="210.0" stroke="#263238" stroke-width="2" stroke-linecap="round"/>
+<line x1="94.8" y1="210.0" x2="28.8" y2="210.0" stroke="#263238" stroke-width="2" stroke-linecap="round"/>
+<circle cx="103.8" cy="210.0" r="9.0" fill="none" stroke="#263238" stroke-width="2"/>
+<polygon points="108.3,210.0 108.3,209.4 108.2,208.8 108.0,208.3 107.7,207.8 107.4,207.3 107.0,206.8 106.6,206.4 106.1,206.1 105.5,205.8 105.0,205.7 104.4,205.5 103.8,205.5 103.2,205.5 102.7,205.7 102.1,205.8 101.6,206.1 101.1,206.4 100.6,206.8 100.2,207.3 99.9,207.8 99.7,208.3 99.5,208.8 99.4,209.4 99.3,210.0 99.4,210.6 99.5,211.2 99.7,211.7 99.9,212.2 100.2,212.7 100.6,213.2 101.1,213.6 101.6,213.9 102.1,214.2 102.7,214.3 103.2,214.5 103.8,214.5 104.4,214.5 105.0,214.3 105.5,214.2 106.1,213.9 106.6,213.6 107.0,213.2 107.4,212.7 107.7,212.2 108.0,211.7 108.2,211.2 108.3,210.6" fill="#263238" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="103.8" y="185.8" font-size="11" fill="#263238" text-anchor="middle" font-weight="bold">plug key (closed)</text>
+<line x1="28.8" y1="210.0" x2="28.8" y2="50.0" stroke="#263238" stroke-width="2" stroke-linecap="round"/>
+<line x1="265.8" y1="53.8" x2="272.8" y2="50.0" stroke="#e53935" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="265.8" y1="46.2" x2="272.8" y2="50.0" stroke="#e53935" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="325.1" y1="126.9" x2="328.8" y2="134.0" stroke="#e53935" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="332.6" y1="126.9" x2="328.8" y2="134.0" stroke="#e53935" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="66.9" y1="206.2" x2="59.8" y2="210.0" stroke="#e53935" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="66.9" y1="213.8" x2="59.8" y2="210.0" stroke="#e53935" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="32.6" y1="133.1" x2="28.8" y2="126.0" stroke="#e53935" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="25.1" y1="133.1" x2="28.8" y2="126.0" stroke="#e53935" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="308.8" y1="38.0" x2="228.8" y2="38.0" stroke="#1e88e5" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="4,3"/>
+<line x1="239.1" y1="35.2" x2="233.8" y2="38.0" stroke="#1e88e5" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="239.1" y1="40.8" x2="233.8" y2="38.0" stroke="#1e88e5" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="340.8" y1="170.0" x2="340.8" y2="90.0" stroke="#1e88e5" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="4,3"/>
+<line x1="343.6" y1="100.3" x2="340.8" y2="95.0" stroke="#1e88e5" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="338.0" y1="100.3" x2="340.8" y2="95.0" stroke="#1e88e5" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="38.8" y1="222.0" x2="78.8" y2="222.0" stroke="#1e88e5" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="4,3"/>
+<line x1="72.5" y1="224.8" x2="77.8" y2="222.0" stroke="#1e88e5" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="72.5" y1="219.2" x2="77.8" y2="222.0" stroke="#1e88e5" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="16.8" y1="90.0" x2="16.8" y2="170.0" stroke="#1e88e5" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="4,3"/>
+<line x1="14.0" y1="159.7" x2="16.8" y2="165.0" stroke="#1e88e5" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="19.6" y1="159.7" x2="16.8" y2="165.0" stroke="#1e88e5" stroke-width="1.6" stroke-linecap="round"/>
+<text x="178.8" y="103.8" font-size="11" fill="#e53935" text-anchor="middle" font-weight="bold">red: conventional current, + to −</text>
+<text x="178.8" y="121.8" font-size="11" fill="#1e88e5" text-anchor="middle" font-weight="bold">blue: electrons, − to +</text>
+<text x="178.8" y="153.5" font-size="10" fill="#90a4ae" text-anchor="middle">a closed loop: break it anywhere and the current stops</text>
+</svg>

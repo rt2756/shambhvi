@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 530 272" width="530" height="272" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<polygon points="86.2,197.0 86.2,147.0 114.2,147.0 114.2,197.0 114.2,197.0 113.8,200.6 112.4,204.0 110.1,206.9 107.2,209.1 103.9,210.5 100.2,211.0 96.6,210.5 93.2,209.1 90.3,206.9 88.1,204.0 86.7,200.6 86.2,197.0" fill="#eceff1" stroke="#eceff1" stroke-width="2" stroke-linejoin="round"/>
+<line x1="85.2" y1="82.0" x2="85.2" y2="197.0" stroke="#78909c" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="115.2" y1="82.0" x2="115.2" y2="197.0" stroke="#78909c" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M85.2,197.0 A15.0,15.0 0 0 0 115.2,197.0" fill="none" stroke="#78909c" stroke-width="2.2"/>
+<line x1="100.2" y1="192.0" x2="100.2" y2="42.0" stroke="#78909c" stroke-width="3" stroke-linecap="round"/>
+<circle cx="95.2" cy="186.0" r="2.5" fill="none" stroke="#90a4ae" stroke-width="1"/>
+<circle cx="105.2" cy="178.0" r="2.5" fill="none" stroke="#90a4ae" stroke-width="1"/>
+<circle cx="95.2" cy="170.0" r="2.5" fill="none" stroke="#90a4ae" stroke-width="1"/>
+<circle cx="105.2" cy="162.0" r="2.5" fill="none" stroke="#90a4ae" stroke-width="1"/>
+<circle cx="95.2" cy="154.0" r="2.5" fill="none" stroke="#90a4ae" stroke-width="1"/>
+<text x="100.2" y="29.9" font-size="11" fill="#263238" text-anchor="middle" font-weight="bold">breathe out through a tube</text>
+<text x="100.2" y="240.2" font-size="12" fill="#263238" text-anchor="middle" font-weight="bold">milky quickly</text>
+<text x="100.2" y="255.8" font-size="11" fill="#90a4ae" text-anchor="middle">much CO₂ in breathed-out air</text>
+<polygon points="326.2,197.0 326.2,147.0 354.2,147.0 354.2,197.0 354.2,197.0 353.8,200.6 352.4,204.0 350.1,206.9 347.2,209.1 343.9,210.5 340.2,211.0 336.6,210.5 333.2,209.1 330.3,206.9 328.1,204.0 326.7,200.6 326.2,197.0" fill="#f5fbff" stroke="#f5fbff" stroke-width="2" stroke-linejoin="round"/>
+<line x1="325.2" y1="82.0" x2="325.2" y2="197.0" stroke="#78909c" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="355.2" y1="82.0" x2="355.2" y2="197.0" stroke="#78909c" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M325.2,197.0 A15.0,15.0 0 0 0 355.2,197.0" fill="none" stroke="#78909c" stroke-width="2.2"/>
+<line x1="340.2" y1="192.0" x2="340.2" y2="52.0" stroke="#78909c" stroke-width="3" stroke-linecap="round"/>
+<line x1="340.2" y1="52.0" x2="400.2" y2="52.0" stroke="#78909c" stroke-width="3" stroke-linecap="round"/>
+<polygon points="400.2,62.0 480.2,62.0 480.2,42.0 400.2,42.0" fill="#fafafa" stroke="#90a4ae" stroke-width="2" stroke-linejoin="round"/>
+<line x1="480.2" y1="52.0" x2="510.2" y2="52.0" stroke="#263238" stroke-width="3" stroke-linecap="round"/>
+<circle cx="335.2" cy="186.0" r="2.5" fill="none" stroke="#90a4ae" stroke-width="1"/>
+<circle cx="345.2" cy="178.0" r="2.5" fill="none" stroke="#90a4ae" stroke-width="1"/>
+<circle cx="335.2" cy="170.0" r="2.5" fill="none" stroke="#90a4ae" stroke-width="1"/>
+<circle cx="345.2" cy="162.0" r="2.5" fill="none" stroke="#90a4ae" stroke-width="1"/>
+<circle cx="335.2" cy="154.0" r="2.5" fill="none" stroke="#90a4ae" stroke-width="1"/>
+<text x="440.2" y="29.9" font-size="11" fill="#263238" text-anchor="middle" font-weight="bold">syringe pushes room air</text>
+<text x="340.2" y="240.2" font-size="12" fill="#263238" text-anchor="middle" font-weight="bold">milky only slowly</text>
+<text x="340.2" y="255.8" font-size="11" fill="#90a4ae" text-anchor="middle">little CO₂ in room air</text>
+</svg>

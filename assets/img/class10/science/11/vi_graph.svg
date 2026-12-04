@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 494 436" width="494" height="436" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<line x1="48.0" y1="360.4" x2="48.0" y2="52.4" stroke="#eeeeee" stroke-width="1" stroke-linecap="round"/>
+<line x1="128.0" y1="360.4" x2="128.0" y2="52.4" stroke="#eeeeee" stroke-width="1" stroke-linecap="round"/>
+<line x1="208.0" y1="360.4" x2="208.0" y2="52.4" stroke="#eeeeee" stroke-width="1" stroke-linecap="round"/>
+<line x1="288.0" y1="360.4" x2="288.0" y2="52.4" stroke="#eeeeee" stroke-width="1" stroke-linecap="round"/>
+<line x1="368.0" y1="360.4" x2="368.0" y2="52.4" stroke="#eeeeee" stroke-width="1" stroke-linecap="round"/>
+<line x1="48.0" y1="360.4" x2="408.0" y2="360.4" stroke="#eeeeee" stroke-width="1" stroke-linecap="round"/>
+<line x1="48.0" y1="316.4" x2="408.0" y2="316.4" stroke="#eeeeee" stroke-width="1" stroke-linecap="round"/>
+<line x1="48.0" y1="272.4" x2="408.0" y2="272.4" stroke="#eeeeee" stroke-width="1" stroke-linecap="round"/>
+<line x1="48.0" y1="228.4" x2="408.0" y2="228.4" stroke="#eeeeee" stroke-width="1" stroke-linecap="round"/>
+<line x1="48.0" y1="184.4" x2="408.0" y2="184.4" stroke="#eeeeee" stroke-width="1" stroke-linecap="round"/>
+<line x1="48.0" y1="140.4" x2="408.0" y2="140.4" stroke="#eeeeee" stroke-width="1" stroke-linecap="round"/>
+<line x1="48.0" y1="96.4" x2="408.0" y2="96.4" stroke="#eeeeee" stroke-width="1" stroke-linecap="round"/>
+<line x1="48.0" y1="52.4" x2="408.0" y2="52.4" stroke="#eeeeee" stroke-width="1" stroke-linecap="round"/>
+<line x1="48.0" y1="360.4" x2="416.0" y2="360.4" stroke="#263238" stroke-width="2" stroke-linecap="round"/>
+<line x1="48.0" y1="360.4" x2="48.0" y2="39.2" stroke="#263238" stroke-width="2" stroke-linecap="round"/>
+<text x="48.0" y="380.2" font-size="11" fill="#263238" text-anchor="middle">0</text>
+<text x="128.0" y="380.2" font-size="11" fill="#263238" text-anchor="middle">1</text>
+<text x="208.0" y="380.2" font-size="11" fill="#263238" text-anchor="middle">2</text>
+<text x="288.0" y="380.2" font-size="11" fill="#263238" text-anchor="middle">3</text>
+<text x="368.0" y="380.2" font-size="11" fill="#263238" text-anchor="middle">4</text>
+<text x="40.0" y="368.2" font-size="11" fill="#263238" text-anchor="end">0</text>
+<text x="40.0" y="324.2" font-size="11" fill="#263238" text-anchor="end">2</text>
+<text x="40.0" y="280.2" font-size="11" fill="#263238" text-anchor="end">4</text>
+<text x="40.0" y="236.2" font-size="11" fill="#263238" text-anchor="end">6</text>
+<text x="40.0" y="192.2" font-size="11" fill="#263238" text-anchor="end">8</text>
+<text x="40.0" y="148.2" font-size="11" fill="#263238" text-anchor="end">10</text>
+<text x="40.0" y="104.2" font-size="11" fill="#263238" text-anchor="end">12</text>
+<text x="40.0" y="60.2" font-size="11" fill="#263238" text-anchor="end">14</text>
+<text x="232.0" y="400.6" font-size="12" fill="#263238" text-anchor="middle" font-weight="bold">current I (A)</text>
+<text x="14.0" y="30.2" font-size="12" fill="#263238" text-anchor="start" font-weight="bold">potential difference V (V)</text>
+<line x1="48.0" y1="360.4" x2="392.0" y2="44.5" stroke="#1e88e5" stroke-width="2" stroke-linecap="round"/>
+<circle cx="88.0" cy="325.2" r="3.6" fill="#e53935"/>
+<text x="96.0" y="344.7" font-size="10" fill="#e53935" text-anchor="start">(0.5, 1.6)</text>
+<circle cx="128.0" cy="285.6" r="3.6" fill="#e53935"/>
+<text x="136.0" y="305.1" font-size="10" fill="#e53935" text-anchor="start">(1.0, 3.4)</text>
+<circle cx="208.0" cy="213.0" r="3.6" fill="#e53935"/>
+<text x="216.0" y="232.5" font-size="10" fill="#e53935" text-anchor="start">(2.0, 6.7)</text>
+<circle cx="288.0" cy="136.0" r="3.6" fill="#e53935"/>
+<text x="296.0" y="155.5" font-size="10" fill="#e53935" text-anchor="start">(3.0, 10.2)</text>
+<circle cx="368.0" cy="70.0" r="3.6" fill="#e53935"/>
+<text x="376.0" y="89.5" font-size="10" fill="#e53935" text-anchor="start">(4.0, 13.2)</text>
+<line x1="128.0" y1="286.9" x2="368.0" y2="286.9" stroke="#43a047" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="4,3"/>
+<line x1="368.0" y1="286.9" x2="368.0" y2="66.6" stroke="#43a047" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="4,3"/>
+<text x="248.0" y="304.4" font-size="10" fill="#43a047" text-anchor="middle">I goes up by 3 A</text>
+<text x="374.0" y="180.3" font-size="10" fill="#43a047" text-anchor="start">V goes up by 10.0 V</text>
+<text x="232.0" y="420.6" font-size="12" fill="#1e88e5" text-anchor="middle" font-weight="bold">slope = V ÷ I ≈ 3.3 Ω = the resistance</text>
+</svg>

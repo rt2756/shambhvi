@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 743 468" width="743" height="468" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<polygon points="299.2,14.0 206.7,174.2 391.7,174.2" fill="#e1f5fe" stroke="#0277bd" stroke-width="2" stroke-linejoin="round"/>
+<line x1="51.4" y1="136.8" x2="248.3" y2="102.1" stroke="#9e9e9e" stroke-width="5" stroke-linecap="round"/>
+<line x1="100.6" y1="122.2" x2="100.6" y2="78.2" stroke="#263238" stroke-width="6" stroke-linecap="round"/>
+<line x1="100.6" y1="134.2" x2="100.6" y2="178.2" stroke="#263238" stroke-width="6" stroke-linecap="round"/>
+<text x="100.6" y="67.7" font-size="10" fill="#263238" text-anchor="middle">slit in cardboard</text>
+<text x="86.6" y="166.0" font-size="11" fill="#263238" text-anchor="end" font-weight="bold">white light</text>
+<line x1="248.3" y1="102.1" x2="357.0" y2="114.1" stroke="#8e24aa" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="357.0" y1="114.1" x2="679.2" y2="397.7" stroke="#8e24aa" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="248.3" y1="102.1" x2="356.6" y2="113.5" stroke="#3949ab" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="356.6" y1="113.5" x2="679.2" y2="367.4" stroke="#3949ab" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="248.3" y1="102.1" x2="356.3" y2="112.8" stroke="#1e88e5" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="356.3" y1="112.8" x2="679.2" y2="342.7" stroke="#1e88e5" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="248.3" y1="102.1" x2="355.9" y2="112.2" stroke="#43a047" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="355.9" y1="112.2" x2="679.2" y2="321.7" stroke="#43a047" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="248.3" y1="102.1" x2="355.5" y2="111.5" stroke="#fbc02d" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="355.5" y1="111.5" x2="679.2" y2="303.1" stroke="#fbc02d" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="248.3" y1="102.1" x2="355.1" y2="110.8" stroke="#fb8c00" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="355.1" y1="110.8" x2="679.2" y2="286.5" stroke="#fb8c00" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="248.3" y1="102.1" x2="354.6" y2="110.0" stroke="#e53935" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="354.6" y1="110.0" x2="679.2" y2="271.3" stroke="#e53935" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="679.2" y1="427.7" x2="679.2" y2="241.3" stroke="#263238" stroke-width="4" stroke-linecap="round"/>
+<text x="689.2" y="405.6" font-size="11" fill="#8e24aa" text-anchor="start" font-weight="bold">violet</text>
+<text x="689.2" y="375.2" font-size="11" fill="#3949ab" text-anchor="start" font-weight="bold">indigo</text>
+<text x="689.2" y="350.6" font-size="11" fill="#1e88e5" text-anchor="start" font-weight="bold">blue</text>
+<text x="689.2" y="329.6" font-size="11" fill="#43a047" text-anchor="start" font-weight="bold">green</text>
+<text x="689.2" y="311.0" font-size="11" fill="#fbc02d" text-anchor="start" font-weight="bold">yellow</text>
+<text x="689.2" y="294.4" font-size="11" fill="#fb8c00" text-anchor="start" font-weight="bold">orange</text>
+<text x="689.2" y="279.2" font-size="11" fill="#e53935" text-anchor="start" font-weight="bold">red</text>
+<text x="679.2" y="231.2" font-size="11" fill="#263238" text-anchor="middle" font-weight="bold">screen</text>
+<text x="399.2" y="451.6" font-size="11" fill="#263238" text-anchor="middle" font-weight="bold">violet bends the most, red the least (spread exaggerated)</text>
+</svg>

@@ -169,10 +169,11 @@ both to their manifests (run `python3 tools/check_tests.py 7-science`).
 **Class 10 science** (long chapters, two per session)
 - [x] Ch 1 Chemical reactions and equations · Ch 2 Acids, bases and salts (2026-12-04)
 - [x] Ch 3 Metals and non-metals · Ch 4 Carbon and its compounds (2026-12-04)
-- [ ] Ch 5 Life processes · Ch 6 Control and coordination
-- [ ] Ch 7 How do organisms reproduce? · Ch 8 Heredity
-- [ ] Ch 9 Light — reflection and refraction · Ch 10 The human eye (figure-heavy: ray diagrams)
-- [ ] Ch 11 Electricity · Ch 12 Magnetic effects of electric current (circuit and field diagrams)
+- [x] Ch 5 Life processes · Ch 6 Control and coordination (2026-12-04)
+- [x] Ch 7 How do organisms reproduce? · Ch 8 Heredity (2026-12-04)
+- [x] Ch 9 Light — reflection and refraction · Ch 10 The human eye (2026-12-04)
+- [x] Ch 11 Electricity (2026-12-04)
+- [ ] Ch 12 Magnetic effects of electric current (circuit and field diagrams)
 - [ ] Ch 13 Our environment
 
 **Class 5 science** (*Our Wondrous World*) — this also covers the old *Later* idea of adding the
@@ -217,6 +218,13 @@ with nothing but the question in front of her:
 
 - [ ] Maths tests and notes, classes 5–10
 - [ ] Science tests and notes, classes 5–10
+  - 2026-12-04: class 10 science Ch 5–11 done (tests and notes). Reworded 264 of the 280 test questions into full,
+    self-contained sentences (shorthand like "Tt × tt gives…", "V = 12 V, R = 4 Ω. Current (A)?", "Mirror formula:" and
+    questions leaning on the one before, "that lens", "that F₂"), each numeric ask now names its unit and sign; replaced
+    distractors that were partly right ("Viral only" for HIV/gonorrhoea, a Copper-T option that described placement as
+    the mechanism, "Unknown" in the test cross). Made 6 notes questions self-contained (the variegated-leaf and bell-jar
+    starch tests, the seedling-in-flask test, the endocrine-gland and hormone-table questions, the series-circuit redraw).
+    Every answer re-solved; `check_tests.py 10-science` 0 problems.
 - [x] English grammar tests and notes
   - 2026-12-04: read all 840 test questions and every notes question. Fixed 12 test items (lesson 1 *Help!*
     now asks for exclamatory, with no imperative option; lesson 5 "none" options now say "no article", a
@@ -769,6 +777,14 @@ with nothing but the question in front of her:
   Q3 (a), Q4 (c); Ch 4 Q1 (b), Q2 (c), Q3 (b). Ch 3's extraction figure groups Cu and Hg as "heat the sulphide ore", as
   the text does. Ch 4 adds our own reversed-micelle picture, a bromine-water test beside the book's burning test (Ex 14)
   and the sodium stearate scum equation (Ex 10). Ch 3 committed `0547c1b`; Ch 4 committed with this entry.
+- 2026-12-04 — Class 10 science Ch 5–11 rewritten to the standard (Check yourself / exercises: Ch 5 34/13, Ch 6 24/12,
+  Ch 7 22/11, Ch 8 10/4, Ch 9 23/17, Ch 10 8/12, Ch 11 23/18; 22 + 14 + 21 + 9 + 18 + 11 + 14 = 109 figures from
+  `tools/figures/class10_science_{5..11}.py`). Checker: 0 problems and **no soft warnings** for any of them; page check:
+  every figure loads and every Show answer opens. Answer key matches (PDF 230): Ch 9 Ex 1 (d), 2 (d), 3 (b), 4 (a), 5 (d),
+  6 (c), 10–13 and 15–17 as the key; Ch 10 Ex 1 (b), 2 (d), 3 (c), 4 (c), 5–7 as the key; Ch 11 Ex 1 (d), 2 (b), 3 (d), 5–18 as the key.
+  **Differences from the key:** Ch 9 Ex 14 image height: key 2.2 cm, ours 2.1 cm (5 × 8.57/20 = 2.14; the key rounds v to
+  8.6 first). Ch 11 Ex 4 has no key entry; ours is (c) 1 : 4. Ch 11 Ex 7: key 3.33 Ω, our best line through the origin
+  gives 3.34, written as about 3.3 Ω. Ch 12 and 13 are in their own threads. Committed with this entry.
 
 - 2026-12-04 — **Class 5 science, all 10 chapters** rewritten to the standard (Check yourself / exercises: Ch 1 23/10,
   Ch 2 30/12, Ch 3 16/11, Ch 4 43/11, Ch 5 21/7, Ch 6 36/14, Ch 7 26/8, Ch 8 13/7, Ch 9 23/11, Ch 10 27/3; 59 figures
@@ -1144,6 +1160,17 @@ with nothing but the question in front of her:
   long bond, so a branch can reach past a row of H) and asserts every atom's valency; `isomer_set()` asserts isomers share
   a formula and differ in carbon skeleton. `class9_science_9.molecule()` now takes `lone_dirs={atom: [angles]}` to move
   lone pairs off a crowded side (old figures unchanged).
+- Class 10 science PDF pages: Ch 5 91–111, Ch 6 112–124, Ch 7 125–139, Ch 8 140–145, Ch 9 146–172, Ch 10 173–182,
+  Ch 11 183–206, Ch 12 207–219, Ch 13 220–229; answer key PDF 230.
+- Reusable class 10 figure helpers: `class10_science_7.py` has `smooth()` (Catmull-Rom curve through points), `wavy()`,
+  `rot()`, `dna_row()`; `class10_science_8.py` `cross()` builds Punnett crosses and asserts the ratios;
+  `class10_science_9.py` has the ray-diagram engines (`mirror_image`/`lens_image` intersect two traced rays and assert
+  the mirror/lens formula, `mirror_panel`/`lens_panel`, `clip`, `snell`); `class10_science_10.py` has `refract()` (vector
+  Snell, None on total internal reflection), a thin-lens `trace()` for eye + spectacles, and `draw_eye()`;
+  `class10_science_11.py` has `comp(f, a, b, kind)` for circuit symbols (cell, battery, R, rheostat, bulb, A, V, key, fuse)
+  along any wire, with labels placed beside vertical parts.
+- Science test JSON is written one question per line, like grammar's; rewrite it with a `dump()` that round-trips the
+  untouched files exactly, so the diff shows only changed questions.
 - Grammar clarity pass: the usual flaw is a **distractor that is also correct** in some English (US usage,
   *angry at*, *different to*, *died from*, *to the hospital*, *many of the books*). Read every option, not just the
   key, and swap such distractors for plainly wrong ones. Keep tests and notes on the same example and the same

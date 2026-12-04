@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 323 239" width="323" height="239" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<polygon points="72.6,164.0 72.6,107.5 100.6,107.5 100.6,164.0 100.6,164.0 100.1,167.6 98.7,171.0 96.5,173.9 93.6,176.1 90.2,177.5 86.6,178.0 83.0,177.5 79.6,176.1 76.7,173.9 74.5,171.0 73.1,167.6 72.6,164.0" fill="#fff8e1" stroke="#fff8e1" stroke-width="2" stroke-linejoin="round"/>
+<line x1="71.6" y1="49.0" x2="71.6" y2="164.0" stroke="#78909c" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="101.6" y1="49.0" x2="101.6" y2="164.0" stroke="#78909c" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M71.6,164.0 A15.0,15.0 0 0 0 101.6,164.0" fill="none" stroke="#78909c" stroke-width="2.2"/>
+<circle cx="78.6" cy="165.0" r="3.6" fill="#8d6e63"/>
+<circle cx="84.6" cy="157.0" r="3.6" fill="#8d6e63"/>
+<circle cx="90.6" cy="149.0" r="3.6" fill="#8d6e63"/>
+<circle cx="78.6" cy="141.0" r="3.6" fill="#8d6e63"/>
+<circle cx="84.6" cy="133.0" r="3.6" fill="#8d6e63"/>
+<circle cx="90.6" cy="125.0" r="3.6" fill="#8d6e63"/>
+<polygon points="69.6,59.0 103.6,59.0 101.6,41.0 71.6,41.0" fill="#8d6e63" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<line x1="86.6" y1="41.0" x2="86.6" y2="14.0" stroke="#78909c" stroke-width="3" stroke-linecap="round"/>
+<line x1="86.6" y1="14.0" x2="236.6" y2="14.0" stroke="#78909c" stroke-width="3" stroke-linecap="round"/>
+<line x1="236.6" y1="14.0" x2="236.6" y2="157.0" stroke="#78909c" stroke-width="3" stroke-linecap="round"/>
+<polygon points="222.6,164.0 222.6,107.5 250.6,107.5 250.6,164.0 250.6,164.0 250.1,167.6 248.7,171.0 246.5,173.9 243.6,176.1 240.2,177.5 236.6,178.0 233.0,177.5 229.6,176.1 226.7,173.9 224.5,171.0 223.1,167.6 222.6,164.0" fill="#eceff1" stroke="#eceff1" stroke-width="2" stroke-linejoin="round"/>
+<line x1="221.6" y1="49.0" x2="221.6" y2="164.0" stroke="#78909c" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="251.6" y1="49.0" x2="251.6" y2="164.0" stroke="#78909c" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M221.6,164.0 A15.0,15.0 0 0 0 251.6,164.0" fill="none" stroke="#78909c" stroke-width="2.2"/>
+<circle cx="230.6" cy="149.0" r="2.5" fill="none" stroke="#90a4ae" stroke-width="1"/>
+<circle cx="240.6" cy="142.0" r="2.5" fill="none" stroke="#90a4ae" stroke-width="1"/>
+<circle cx="230.6" cy="135.0" r="2.5" fill="none" stroke="#90a4ae" stroke-width="1"/>
+<circle cx="240.6" cy="128.0" r="2.5" fill="none" stroke="#90a4ae" stroke-width="1"/>
+<circle cx="230.6" cy="121.0" r="2.5" fill="none" stroke="#90a4ae" stroke-width="1"/>
+<circle cx="240.6" cy="114.0" r="2.5" fill="none" stroke="#90a4ae" stroke-width="1"/>
+<text x="86.6" y="206.8" font-size="11" fill="#263238" text-anchor="middle" font-weight="bold">sugar solution + yeast</text>
+<text x="86.6" y="222.8" font-size="11" fill="#90a4ae" text-anchor="middle">(fruit juice works too)</text>
+<text x="236.6" y="206.8" font-size="11" fill="#263238" text-anchor="middle" font-weight="bold">lime water turns milky</text>
+<text x="236.6" y="222.8" font-size="11" fill="#90a4ae" text-anchor="middle">the yeast gives off CO₂</text>
+</svg>

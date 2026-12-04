@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 663 368" width="663" height="368" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<polygon points="234.0,46.0 434.0,46.0 434.0,14.0 234.0,14.0" fill="#fff9c4" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="334.0" y="34.5" font-size="13" fill="#263238" text-anchor="middle" font-weight="bold">Reproduction</text>
+<line x1="334.0" y1="46.0" x2="164.0" y2="72.0" stroke="#90a4ae" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="49.0,106.0 279.0,106.0 279.0,74.0 49.0,74.0" fill="#e3f2fd" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="164.0" y="94.2" font-size="12" fill="#263238" text-anchor="middle" font-weight="bold">Asexual: one parent</text>
+<line x1="164.0" y1="106.0" x2="164.0" y2="124.0" stroke="#90a4ae" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="14.0,154.0 314.0,154.0 314.0,126.0 14.0,126.0" fill="#ffffff" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="164.0" y="143.8" font-size="11" fill="#263238" text-anchor="middle" font-weight="bold">fission: Amoeba, Leishmania, Plasmodium</text>
+<line x1="164.0" y1="156.0" x2="164.0" y2="164.0" stroke="#90a4ae" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="14.0,194.0 314.0,194.0 314.0,166.0 14.0,166.0" fill="#ffffff" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="164.0" y="183.8" font-size="11" fill="#263238" text-anchor="middle" font-weight="bold">budding: yeast, Hydra</text>
+<line x1="164.0" y1="196.0" x2="164.0" y2="204.0" stroke="#90a4ae" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="14.0,234.0 314.0,234.0 314.0,206.0 14.0,206.0" fill="#ffffff" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="164.0" y="223.8" font-size="11" fill="#263238" text-anchor="middle" font-weight="bold">fragmentation: Spirogyra</text>
+<line x1="164.0" y1="236.0" x2="164.0" y2="244.0" stroke="#90a4ae" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="14.0,274.0 314.0,274.0 314.0,246.0 14.0,246.0" fill="#ffffff" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="164.0" y="263.9" font-size="11" fill="#263238" text-anchor="middle" font-weight="bold">regeneration: Planaria, Hydra</text>
+<line x1="164.0" y1="276.0" x2="164.0" y2="284.0" stroke="#90a4ae" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="14.0,314.0 314.0,314.0 314.0,286.0 14.0,286.0" fill="#ffffff" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="164.0" y="303.9" font-size="11" fill="#263238" text-anchor="middle" font-weight="bold">vegetative propagation: potato, Bryophyllum</text>
+<line x1="164.0" y1="316.0" x2="164.0" y2="324.0" stroke="#90a4ae" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="14.0,354.0 314.0,354.0 314.0,326.0 14.0,326.0" fill="#ffffff" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="164.0" y="343.9" font-size="11" fill="#263238" text-anchor="middle" font-weight="bold">spore formation: Rhizopus (bread mould)</text>
+<line x1="334.0" y1="46.0" x2="524.0" y2="72.0" stroke="#90a4ae" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="409.0,106.0 639.0,106.0 639.0,74.0 409.0,74.0" fill="#fce4ec" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="524.0" y="94.2" font-size="12" fill="#263238" text-anchor="middle" font-weight="bold">Sexual: two parents</text>
+<line x1="524.0" y1="106.0" x2="524.0" y2="124.0" stroke="#90a4ae" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="399.0,154.0 649.0,154.0 649.0,126.0 399.0,126.0" fill="#ffffff" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="524.0" y="143.8" font-size="11" fill="#263238" text-anchor="middle" font-weight="bold">flowering plants: pollen + ovule</text>
+<line x1="524.0" y1="156.0" x2="524.0" y2="164.0" stroke="#90a4ae" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="399.0,194.0 649.0,194.0 649.0,166.0 399.0,166.0" fill="#ffffff" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="524.0" y="183.8" font-size="11" fill="#263238" text-anchor="middle" font-weight="bold">human beings: sperm + egg</text>
+<text x="524.0" y="243.8" font-size="11" fill="#c2185b" text-anchor="middle" font-weight="bold">new combinations of DNA:</text>
+<text x="524.0" y="261.9" font-size="11" fill="#c2185b" text-anchor="middle" font-weight="bold">more variation</text>
+</svg>

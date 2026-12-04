@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 444 232" width="444" height="232" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<polygon points="104.7,151.0 104.7,106.0 132.7,106.0 132.7,151.0 132.7,151.0 132.2,154.6 130.8,158.0 128.6,160.9 125.7,163.1 122.3,164.5 118.7,165.0 115.1,164.5 111.7,163.1 108.8,160.9 106.6,158.0 105.2,154.6 104.7,151.0" fill="#fff59d" stroke="#fff59d" stroke-width="2" stroke-linejoin="round"/>
+<line x1="103.7" y1="46.0" x2="103.7" y2="151.0" stroke="#78909c" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="133.7" y1="46.0" x2="133.7" y2="151.0" stroke="#78909c" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M103.7,151.0 A15.0,15.0 0 0 0 133.7,151.0" fill="none" stroke="#78909c" stroke-width="2.2"/>
+<text x="118.7" y="30.2" font-size="12" fill="#263238" text-anchor="middle" font-weight="bold">A: starch + saliva</text>
+<text x="118.7" y="193.8" font-size="11" fill="#263238" text-anchor="middle">stays yellow-brown: no starch left</text>
+<polygon points="304.7,151.0 304.7,106.0 332.7,106.0 332.7,151.0 332.7,151.0 332.2,154.6 330.8,158.0 328.6,160.9 325.7,163.1 322.3,164.5 318.7,165.0 315.1,164.5 311.7,163.1 308.8,160.9 306.6,158.0 305.2,154.6 304.7,151.0" fill="#283593" stroke="#283593" stroke-width="2" stroke-linejoin="round"/>
+<line x1="303.7" y1="46.0" x2="303.7" y2="151.0" stroke="#78909c" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="333.7" y1="46.0" x2="333.7" y2="151.0" stroke="#78909c" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M303.7,151.0 A15.0,15.0 0 0 0 333.7,151.0" fill="none" stroke="#78909c" stroke-width="2.2"/>
+<text x="318.7" y="30.2" font-size="12" fill="#263238" text-anchor="middle" font-weight="bold">B: starch only</text>
+<text x="318.7" y="193.8" font-size="11" fill="#263238" text-anchor="middle">turns blue-black: starch still there</text>
+<text x="218.7" y="215.8" font-size="11" fill="#90a4ae" text-anchor="middle">after 20–30 minutes, add a few drops of iodine to each</text>
+</svg>

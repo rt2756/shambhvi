@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 805 414" width="805" height="414" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<polygon points="496.4,178.0 495.9,172.0 494.4,166.1 491.8,160.4 488.4,155.0 484.0,150.0 478.8,145.5 472.9,141.5 466.4,138.2 459.4,135.5 451.9,133.6 444.2,132.4 436.4,132.0 428.6,132.4 420.9,133.6 413.4,135.5 406.4,138.2 399.9,141.5 394.0,145.5 388.8,150.0 384.4,155.0 381.0,160.4 378.4,166.1 376.9,172.0 376.4,178.0 376.9,184.0 378.4,189.9 381.0,195.6 384.4,201.0 388.8,206.0 394.0,210.5 399.9,214.5 406.4,217.8 413.4,220.5 420.9,222.4 428.6,223.6 436.4,224.0 444.2,223.6 451.9,222.4 459.4,220.5 466.4,217.8 472.9,214.5 478.8,210.5 484.0,206.0 488.4,201.0 491.8,195.6 494.4,189.9 495.9,184.0" fill="#fff8e1" stroke="#8d6e63" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="410.4,178.0 426.4,154.0 446.4,154.0 462.4,178.0 446.4,202.0 426.4,202.0" fill="#d7ccc8" stroke="#8d6e63" stroke-width="2" stroke-linejoin="round"/>
+<text x="436.4" y="124.2" font-size="12" fill="#263238" text-anchor="middle" font-weight="bold">spinal cord</text>
+<polygon points="138.4,218.0 138.2,216.2 137.5,214.4 136.4,212.6 134.9,211.0 133.0,209.5 130.8,208.1 128.2,206.9 125.4,205.9 122.3,205.1 119.1,204.5 115.8,204.1 112.4,204.0 109.0,204.1 105.7,204.5 102.5,205.1 99.4,205.9 96.6,206.9 94.0,208.1 91.8,209.5 89.9,211.0 88.4,212.6 87.3,214.4 86.6,216.2 86.4,218.0 86.6,219.8 87.3,221.6 88.4,223.4 89.9,225.0 91.8,226.5 94.0,227.9 96.6,229.1 99.4,230.1 102.5,230.9 105.7,231.5 109.0,231.9 112.4,232.0 115.8,231.9 119.1,231.5 122.3,230.9 125.4,230.1 128.2,229.1 130.8,227.9 133.0,226.5 134.9,225.0 136.4,223.4 137.5,221.6 138.2,219.8" fill="#ffe0b2" stroke="#8d6e63" stroke-width="2" stroke-linejoin="round"/>
+<text x="112.4" y="251.5" font-size="10" fill="#263238" text-anchor="middle">skin of the hand</text>
+<line x1="46.4" y1="228.0" x2="66.4" y2="208.0" stroke="#ef6c00" stroke-width="2" stroke-linecap="round"/>
+<line x1="54.4" y1="228.0" x2="74.4" y2="208.0" stroke="#ef6c00" stroke-width="2" stroke-linecap="round"/>
+<line x1="62.4" y1="228.0" x2="82.4" y2="208.0" stroke="#ef6c00" stroke-width="2" stroke-linecap="round"/>
+<text x="40.4" y="225.8" font-size="11" fill="#ef6c00" text-anchor="end" font-weight="bold">heat</text>
+<line x1="136.4" y1="218.0" x2="256.4" y2="158.0" stroke="#1e88e5" stroke-width="3" stroke-linecap="round"/>
+<line x1="256.4" y1="158.0" x2="376.4" y2="158.0" stroke="#1e88e5" stroke-width="3" stroke-linecap="round"/>
+<line x1="376.4" y1="158.0" x2="422.4" y2="172.0" stroke="#1e88e5" stroke-width="3" stroke-linecap="round"/>
+<polygon points="326.4,158.0 326.3,156.7 326.1,155.4 325.6,154.2 325.1,153.0 324.3,151.9 323.5,150.9 322.5,150.1 321.4,149.3 320.2,148.8 319.0,148.3 317.7,148.1 316.4,148.0 315.1,148.1 313.8,148.3 312.6,148.8 311.4,149.3 310.3,150.1 309.3,150.9 308.5,151.9 307.7,153.0 307.2,154.2 306.7,155.4 306.5,156.7 306.4,158.0 306.5,159.3 306.7,160.6 307.2,161.8 307.7,163.0 308.5,164.1 309.3,165.1 310.3,165.9 311.4,166.7 312.6,167.2 313.8,167.7 315.1,167.9 316.4,168.0 317.7,167.9 319.0,167.7 320.2,167.2 321.4,166.7 322.5,165.9 323.5,165.1 324.3,164.1 325.1,163.0 325.6,161.8 326.1,160.6 326.3,159.3" fill="#bbdefb" stroke="#1e88e5" stroke-width="2" stroke-linejoin="round"/>
+<line x1="422.4" y1="172.0" x2="450.4" y2="184.0" stroke="#8e24aa" stroke-width="3" stroke-linecap="round"/>
+<line x1="450.4" y1="184.0" x2="496.4" y2="278.0" stroke="#e53935" stroke-width="3" stroke-linecap="round"/>
+<line x1="496.4" y1="278.0" x2="256.4" y2="278.0" stroke="#e53935" stroke-width="3" stroke-linecap="round"/>
+<line x1="256.4" y1="278.0" x2="176.4" y2="318.0" stroke="#e53935" stroke-width="3" stroke-linecap="round"/>
+<polygon points="184.0,320.3 182.9,318.2 181.1,316.4 178.8,314.9 175.9,313.7 172.5,312.8 168.6,312.4 164.4,312.3 159.9,312.5 155.1,313.1 150.2,314.1 145.2,315.4 140.2,317.1 135.4,319.0 130.7,321.2 126.3,323.6 122.3,326.2 118.6,328.9 115.5,331.7 112.8,334.6 110.8,337.4 109.3,340.2 108.5,342.8 108.3,345.4 108.8,347.7 109.9,349.8 111.7,351.6 114.0,353.1 116.9,354.3 120.3,355.2 124.2,355.6 128.4,355.7 132.9,355.5 137.7,354.9 142.6,353.9 147.6,352.6 152.6,350.9 157.4,349.0 162.1,346.8 166.5,344.4 170.5,341.8 174.2,339.1 177.3,336.3 180.0,333.4 182.0,330.6 183.5,327.8 184.3,325.2 184.5,322.6" fill="#ffcdd2" stroke="#e53935" stroke-width="2" stroke-linejoin="round"/>
+<line x1="436.4" y1="154.0" x2="436.4" y2="38.0" stroke="#90a4ae" stroke-width="2" stroke-linecap="round" stroke-dasharray="6,4"/>
+<text x="436.4" y="29.5" font-size="10" fill="#90a4ae" text-anchor="middle">also up to the brain (you feel the pain a moment later)</text>
+<text x="112.4" y="187.8" font-size="11" fill="#263238" text-anchor="middle" font-weight="bold">1. receptor in the skin</text>
+<text x="256.4" y="145.8" font-size="11" fill="#1e88e5" text-anchor="middle" font-weight="bold">2. sensory neuron</text>
+<text x="566.4" y="171.8" font-size="11" fill="#8e24aa" text-anchor="start" font-weight="bold">3. relay neuron in the spinal cord</text>
+<text x="376.4" y="297.9" font-size="11" fill="#e53935" text-anchor="middle" font-weight="bold">4. motor neuron</text>
+<text x="146.4" y="367.9" font-size="11" fill="#e53935" text-anchor="middle" font-weight="bold">5. muscle (effector)</text>
+<line x1="216.4" y1="178.0" x2="236.4" y2="168.0" stroke="#1e88e5" stroke-width="2" stroke-linecap="round"/>
+<line x1="231.4" y1="174.3" x2="236.4" y2="168.0" stroke="#1e88e5" stroke-width="2" stroke-linecap="round"/>
+<line x1="228.4" y1="168.2" x2="236.4" y2="168.0" stroke="#1e88e5" stroke-width="2" stroke-linecap="round"/>
+<line x1="336.4" y1="278.0" x2="316.4" y2="278.0" stroke="#e53935" stroke-width="2" stroke-linecap="round"/>
+<line x1="323.7" y1="274.6" x2="316.4" y2="278.0" stroke="#e53935" stroke-width="2" stroke-linecap="round"/>
+<line x1="323.7" y1="281.4" x2="316.4" y2="278.0" stroke="#e53935" stroke-width="2" stroke-linecap="round"/>
+<text x="256.4" y="397.9" font-size="11" fill="#90a4ae" text-anchor="middle">the muscle pulls the hand away before the brain has 'thought' about it</text>
+</svg>
