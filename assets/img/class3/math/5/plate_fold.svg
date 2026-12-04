@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 188 188" width="188" height="188" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<circle cx="94.0" cy="94.0" r="80.0" fill="none" stroke="#263238" stroke-width="2"/>
+<line x1="14.0" y1="94.0" x2="174.0" y2="94.0" stroke="#c62828" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="94.0" y1="174.0" x2="94.0" y2="14.0" stroke="#1565c0" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="32.7" y1="145.4" x2="155.3" y2="42.6" stroke="#2e7d32" stroke-width="2.6" stroke-linecap="round"/>
+<polygon points="99.0,94.0 98.9,93.1 98.7,92.3 98.3,91.5 97.8,90.8 97.2,90.2 96.5,89.7 95.7,89.3 94.9,89.1 94.0,89.0 93.1,89.1 92.3,89.3 91.5,89.7 90.8,90.2 90.2,90.8 89.7,91.5 89.3,92.3 89.1,93.1 89.0,94.0 89.1,94.9 89.3,95.7 89.7,96.5 90.2,97.2 90.8,97.8 91.5,98.3 92.3,98.7 93.1,98.9 94.0,99.0 94.9,98.9 95.7,98.7 96.5,98.3 97.2,97.8 97.8,97.2 98.3,96.5 98.7,95.7 98.9,94.9" fill="#263238" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="114.0" y="114.2" font-size="12" fill="#263238" text-anchor="middle" font-weight="bold">centre</text>
+</svg>

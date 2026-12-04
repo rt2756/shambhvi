@@ -366,7 +366,17 @@ manifest would show a blank page. `check_notes.py` already picks up `content/cla
     boxes — so (b) is our own puzzle with the same totals; the third puzzle has two answers and both are given.
     The book's "solve these on a number line" is folded into each estimate answer; the race-to-100 game got two
     questions. 0 problems, 0 soft warnings (after 4 more callouts). Test clarity pass: no wrong keys, no changes.
-- [ ] Ch 5 Fun with shapes · Ch 7 Raksha Bandhan · Ch 8 Fair share
+- [x] Ch 5 Fun with shapes
+  - 2026-12-04: `content/class3/math/5.fun-with-shapes.md` (44 Check yourself + 14 exercises, ~5,100 words,
+    32 figures from `class3_math_5.py`: rangoli, box nets, count-the-rectangles/squares/triangles pictures,
+    complete-the-rectangle/square on dots, square-corner marking, matchstick puzzles, largest rectangle, torn
+    papers, split-the-shape, plate folding). Book pp 44-63, no answer key. Picture-only puzzles were redrawn
+    with exact shapes and every count is asserted by the script's shape counter. Reading choices: the boat's
+    flag top slopes, so it has 17 corners but only 6 square corners; "squares on all sides" read as a cross of
+    5 squares; triabolos 4, tetrabolos 14. 0 problems, 0 soft warnings (after steps in answers and callouts).
+    Test clarity pass: no wrong keys, no changes.
+- [ ] Ch 7 Raksha Bandhan
+- [ ] Ch 8 Fair share
 - [ ] Ch 9 House of hundreds — II · Ch 10 Fun at class party · Ch 11 Filling and lifting
 - [ ] Ch 12 Give and take · Ch 13 Time goes on · Ch 14 The Surajkund fair
 
@@ -1390,3 +1400,7 @@ file names), and run a Phase 3-style clarity pass on that chapter's test file wh
   answer (e.g. *Help!*), or the student meets two answers for one question.
 - Grammar test JSON is written one question per line; rewrite it with the same layout (a small `dump()` that
   round-trips the untouched files exactly) so diffs stay to the changed lines.
+- **Counting shapes in a picture:** `count_shapes(segs)` in `tools/figures/class3_math_5.py` counts triangles,
+  rectangles and squares in any line drawing (it first `merge()`s collinear touching sticks, or shapes made of
+  several sticks are missed). Reuse it for every "how many triangles/rectangles?" puzzle and assert the answer
+  in the figure script — hand counts were wrong twice in Ch 5.
