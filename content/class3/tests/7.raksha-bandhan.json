@@ -7,7 +7,7 @@
 {"t": "A box has 3 rows of 3 laddoos. How many laddoos?", "n": 9, "u": "laddoos", "k": "3*3", "e": "3 rows of 3 is 3 × 3 = 3 + 3 + 3 = 9."},
 {"t": "18 laddoos are shared equally among 9 people. How many does each get?", "n": 2, "u": "laddoos", "k": "18//9", "e": "Give one each to 9 people (9 used), then one more each (18 used): 2 each."},
 {"t": "Find 20 ÷ 5.", "n": 4, "k": "20//5", "e": "20 shared equally into 5 plates gives 4 on each, because 5 × 4 = 20."},
-{"t": "Each cycle needs 2 wheels. How many cycles can get wheels from 12 wheels?", "n": 6, "u": "cycles", "k": "12//2", "e": "Take away 2 wheels for each cycle: 12 → 10 → 8 → 6 → 4 → 2 → 0, that is 6 cycles."},
+{"t": "Each cycle needs 2 wheels. How many cycles can be fitted with 12 wheels?", "n": 6, "u": "cycles", "k": "12//2", "e": "Take away 2 wheels for each cycle: 12 → 10 → 8 → 6 → 4 → 2 → 0, that is 6 cycles."},
 {"t": "4 + 4 + 4 + 4 + 4 + 4 is the same as:", "o": ["6 × 4", "4 × 4", "6 + 4", "10 × 4"], "e": "Six fours added together is 6 times 4."},
 {"t": "Skip jumping by 3: 3, 6, 9, ___. What comes next?", "n": 12, "k": "9+3", "e": "Each jump adds 3: 9 + 3 = 12."},
 {"t": "A chicken has 2 legs. How many legs do 5 chickens have?", "n": 10, "u": "legs", "k": "5*2", "e": "5 times 2 is 10."},

@@ -375,7 +375,16 @@ manifest would show a blank page. `check_notes.py` already picks up `content/cla
     flag top slopes, so it has 17 corners but only 6 square corners; "squares on all sides" read as a cross of
     5 squares; triabolos 4, tetrabolos 14. 0 problems, 0 soft warnings (after steps in answers and callouts).
     Test clarity pass: no wrong keys, no changes.
-- [ ] Ch 7 Raksha Bandhan
+- [x] Ch 7 Raksha Bandhan
+  - 2026-12-04: `content/class3/math/7.raksha-bandhan.md` (73 Check yourself + 26 exercises, ~9,400 words — the book
+    chapter is 25 pages; 34 figures from `class3_math_7.py`: Rakhi kits, laddoo boxes, sharing round by round, jalebi
+    plates, the flower bed grouped three ways, chick stairs, skip-jump lines, the flower game, stick tables, rath
+    spokes, the necklace bar, the envelope puzzle). Book pp 82-106, no answer key. Picture-only numbers read from
+    renders: Rakhi = 1 flower, 2 threads, 4 beads; 20 and 16 kaju katlis; 6 plates of 4 jalebis; flower bed 6 rows of
+    8; Gopal jumps in 9s. The busy house picture (count leaves, glasses…) became our own picture; curvy tracks became
+    straight number lines. Notation: a × b = "a groups of b", as the book uses it. The envelope puzzle's answer
+    (1·7, 3·6, 4·8, 2·10, 5·9) is checked unique by the script. 0 problems, 0 soft warnings (after adding 4 Try this
+    and steps to 16 answers). Test clarity pass: one stem reworded ("cycles can be fitted with 12 wheels"); no wrong keys.
 - [ ] Ch 8 Fair share
 - [ ] Ch 9 House of hundreds — II · Ch 10 Fun at class party · Ch 11 Filling and lifting
 - [ ] Ch 12 Give and take · Ch 13 Time goes on · Ch 14 The Surajkund fair
@@ -1404,3 +1413,8 @@ file names), and run a Phase 3-style clarity pass on that chapter's test file wh
   rectangles and squares in any line drawing (it first `merge()`s collinear touching sticks, or shapes made of
   several sticks are missed). Reuse it for every "how many triangles/rectangles?" puzzle and assert the answer
   in the figure script — hand counts were wrong twice in Ch 5.
+- **Sharing, groups and stick tables (class 3 Ch 7):** `share_rounds()`, `plate_with()`, `stick_grid()` and
+  `skip()` in `tools/figures/class3_math_7.py` draw division round by round, sweets on plates, stick-crossing
+  tables and skip-jump lines, each asserting its own count — reuse them for class 2/4 multiplication chapters.
+  A worked-example label must end `.**` right after the number (`**Worked example 1.** Flowers.`), not
+  `**Worked example 1 — flowers.**`, or the book-example check fires.
