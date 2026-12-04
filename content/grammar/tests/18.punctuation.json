@@ -3,7 +3,7 @@
 "tests": [
 {"q": [
 {"t": "Which sentence is correctly punctuated?", "o": ["Where are you going?", "Where are you going.", "where are you going?", "Where are you going!"], "e": "A question starts with a capital and ends with ‘?’."},
-{"t": "Which word needs a capital letter? <em>we visited jaipur last summer.</em>", "o": ["we and jaipur", "only summer", "only last", "visited and summer"], "e": "The first word of a sentence and a proper noun (Jaipur). Seasons take no capital."},
+{"t": "Which words need a capital letter? <em>we visited jaipur last summer.</em>", "o": ["we and jaipur", "only summer", "only last", "visited and summer"], "e": "The first word of a sentence and a proper noun (Jaipur). Seasons take no capital."},
 {"t": "Choose the correct contraction of <em>do not</em>.", "o": ["don't", "do'nt", "dont'", "d'not"], "e": "The apostrophe goes where the letter ‘o’ of ‘not’ was removed."},
 {"t": "Choose the correct one: <em>___ raining outside.</em>", "o": ["It's", "Its", "Its'", "It is'"], "e": "It's = It is."},
 {"t": "Choose the correctly punctuated list.", "o": ["I bought apples, bananas and grapes.", "I bought apples bananas and grapes.", "I bought, apples, bananas, and, grapes.", "I bought apples; bananas; and grapes."], "e": "Commas separate items in a list."},

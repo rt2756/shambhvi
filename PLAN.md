@@ -183,8 +183,11 @@ book's activities and questions.
 - [ ] Ch 9 Rhythms of nature · Ch 10 Earth — our shared home
 
 **English grammar** (class-free, 21 lessons)
-- [ ] Check all lessons against the standard: remove the few pointers to "the book" / NCERT, and add a
+- [x] Check all lessons against the standard: remove the few pointers to "the book" / NCERT, and add a
   short **Check yourself** set with `[!ANSWER]` blocks to each lesson.
+  - 2026-12-04: all 20 lessons (1–8, 10–21) rewritten in the pilot's style (lesson 9): "What this lesson is
+    about", example → idea → rule with **Why**, worked examples, Check yourself sets and Exercises with one
+    `[!ANSWER]` each, In a nutshell, Top traps. `check_notes.py grammar`: 21 chapters, 0 problems, 0 soft warnings.
 
 ### Phase 3 — clarity sanity check (agreed 2026-11-28; do last, after Phases 1 and 2)
 
@@ -214,7 +217,14 @@ with nothing but the question in front of her:
 
 - [ ] Maths tests and notes, classes 5–10
 - [ ] Science tests and notes, classes 5–10
-- [ ] English grammar tests and notes
+- [x] English grammar tests and notes
+  - 2026-12-04: read all 840 test questions and every notes question. Fixed 12 test items (lesson 1 *Help!*
+    now asks for exclamatory, with no imperative option; lesson 5 "none" options now say "no article", a
+    clashing "far away / this shelf" stem, a second right answer *many of*, and *to hospital* (also right in US
+    English) swapped for *in bed*; lesson 6 empty stem; lesson 11 distractors *angry at*, *different to*, *died
+    from* that are also accepted English; lesson 13 two stems; lesson 14 *his teacher* guessed from *sir*;
+    lesson 18 "which word" with a two-word answer; lesson 19 vague "does not belong"; lesson 20 *thunder roared*
+    (roaring is an animal's action, so personification was arguable) → *the moon smiled*, notes changed to match).
 
 ## Later (not agreed yet — ask the user before starting)
 
@@ -222,6 +232,8 @@ with nothing but the question in front of her:
 
 ## Done
 
+- 2026-12-04 — English grammar: rewrote lessons 1–8 and 10–21 to the notes standard and did the grammar clarity
+  pass on all 21 test sets and notes (see the two grammar boxes above).
 - 2026-12-04 — Removed the five old redirect stubs (`links`, `saved`, `questions`, `science`,
   `science-questions` .html); nothing linked to them. `todo.html` kept by choice (live tick-off page).
 - 2026-11-26 — Page layout: six tabs per class 5–10 (Maths, Maths Tests, Science, Science Tests,
@@ -1113,3 +1125,9 @@ with nothing but the question in front of her:
   long bond, so a branch can reach past a row of H) and asserts every atom's valency; `isomer_set()` asserts isomers share
   a formula and differ in carbon skeleton. `class9_science_9.molecule()` now takes `lone_dirs={atom: [angles]}` to move
   lone pairs off a crowded side (old figures unchanged).
+- Grammar clarity pass: the usual flaw is a **distractor that is also correct** in some English (US usage,
+  *angry at*, *different to*, *died from*, *to the hospital*, *many of the books*). Read every option, not just the
+  key, and swap such distractors for plainly wrong ones. Keep tests and notes on the same example and the same
+  answer (e.g. *Help!*), or the student meets two answers for one question.
+- Grammar test JSON is written one question per line; rewrite it with the same layout (a small `dump()` that
+  round-trips the untouched files exactly) so diffs stay to the changed lines.

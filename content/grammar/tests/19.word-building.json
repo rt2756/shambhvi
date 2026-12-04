@@ -26,7 +26,7 @@
 {"t": "Choose the synonym of <em>courageous</em>.", "o": ["brave", "afraid", "careful", "clever"], "e": "courageous ≈ brave."}
 ]},
 {"q": [
-{"t": "Which word does NOT belong with the others?", "o": ["creative", "creation", "creator", "creativity"], "e": "creative is an adjective; the other three are nouns."},
+{"t": "Which word is NOT a noun?", "o": ["creative", "creation", "creator", "creativity"], "e": "creative is an adjective (it describes: a creative child); creation, creator and creativity are all nouns."},
 {"t": "Use the correct form: <em>Her ___ surprised everyone.</em> (succeed)", "o": ["success", "succeed", "successful", "successfully"], "e": "After ‘Her’ we need a noun: success."},
 {"t": "Use the correct form: <em>He answered ___.</em> (confident)", "o": ["confidently", "confident", "confidence", "confide"], "e": "It describes how he answered → adverb (-ly)."},
 {"t": "Use the correct form: <em>We must ___ the road.</em> (wide)", "o": ["widen", "width", "widely", "wideness"], "e": "After ‘must’ we need a verb; -en makes a verb: widen."},
