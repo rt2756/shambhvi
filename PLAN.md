@@ -346,7 +346,16 @@ manifest would show a blank page. `check_notes.py` already picks up `content/cla
     own name list. Both chapters 0 problems, 0 soft warnings after adding worked examples (the first drafts had too
     few). Test clarity pass: Ch 2 "toy engine" of 3 cylinders renamed "toy train" so it can't be confused with the
     notes' engine (1 cylinder); notes now say "dice" throughout, as the tests do. No wrong keys.
-- [ ] Ch 3 Double century
+- [x] Ch 3 Double century
+  - 2026-12-04: `content/class3/math/3.double-century.md` (54 Check yourself + 20 exercises, ~5,300 words, 23 figures
+    from `class3_math_3.py`, which imports the matchstick and number-line helpers from `class3_math_6.py`). Book pp 16-28,
+    no answer key. Picture-only numbers read from renders: the snakes-and-ladders board (zigzag; snakes 99→53, 90→66,
+    61→36, 30→8, 25→2; ladders 13→50, 26→65, 86→96 — redrawn by script from these), the making-100 bundles (7+3, 8+2,
+    5+5), the bundle table (133, 135, 131, 142, 104, 150, 120), the match pictures, the end-table pictures (114, 154).
+    "Fill the missing numbers on the board" became our own zigzag questions; the clap-snap-pat game and the stones round
+    the page edge got our own questions. 0 problems, 0 soft warnings (after adding steps to answers and 4 callouts).
+    Test clarity pass: no wrong keys, no changes; the notes now say "one hundred (and) twenty-three" are both right, as
+    the test uses "and".
 - [ ] Ch 4 Vacation with my Nani Maa
 - [ ] Ch 5 Fun with shapes · Ch 7 Raksha Bandhan · Ch 8 Fair share
 - [ ] Ch 9 House of hundreds — II · Ch 10 Fun at class party · Ch 11 Filling and lifting
@@ -974,6 +983,10 @@ file names), and run a Phase 3-style clarity pass on that chapter's test file wh
   so nearer shapes cover farther ones, and check no counted shape is fully hidden.
 - **Preview figures without a file:** inject an `<img>` gallery into an already-open page with the browser pane's
   JavaScript tool; don't write a preview HTML into the repo.
+- **Reuse figure helpers across a class's chapters by import** (`from class3_math_6 import stick, ten_bundle, NL, line…`)
+  rather than copying them. `NL.hop` draws a half-circle, far too tall for long jumps; `class3_math_3.py` has a flat
+  `hop(nl, v1, v2, label)` — use that for jumps on number lines. Draw board numbers **after** snakes and ladders (on a
+  small white patch) so nothing hides them.
 - **Young-class drafts tend to lack worked examples** — the soft check flags it. Add 2–4 short "**Worked example N.**"
   walk-throughs per chapter (count edges in three groups, read a tally by gates, split a number name into tens + ones).
 - **Young-class voice** (class 3 pilot): short sentences, one idea per line, "Why:" in one or two plain sentences,
