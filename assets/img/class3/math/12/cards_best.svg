@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 301 202" width="301" height="202" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<polygon points="14.0,54.0 44.0,54.0 44.0,14.0 14.0,14.0" fill="#fffde7" stroke="#c62828" stroke-width="2" stroke-linejoin="round"/>
+<text x="29.0" y="40.3" font-size="18" fill="#c62828" text-anchor="middle" font-weight="bold">5</text>
+<polygon points="48.0,54.0 78.0,54.0 78.0,14.0 48.0,14.0" fill="#fffde7" stroke="#c62828" stroke-width="2" stroke-linejoin="round"/>
+<text x="63.0" y="40.3" font-size="18" fill="#c62828" text-anchor="middle" font-weight="bold">3</text>
+<polygon points="82.0,54.0 112.0,54.0 112.0,14.0 82.0,14.0" fill="#fffde7" stroke="#c62828" stroke-width="2" stroke-linejoin="round"/>
+<text x="97.0" y="40.3" font-size="18" fill="#c62828" text-anchor="middle" font-weight="bold">1</text>
+<polygon points="144.0,54.0 174.0,54.0 174.0,14.0 144.0,14.0" fill="#fffde7" stroke="#c62828" stroke-width="2" stroke-linejoin="round"/>
+<text x="159.0" y="40.3" font-size="18" fill="#c62828" text-anchor="middle" font-weight="bold">4</text>
+<polygon points="178.0,54.0 208.0,54.0 208.0,14.0 178.0,14.0" fill="#fffde7" stroke="#c62828" stroke-width="2" stroke-linejoin="round"/>
+<text x="193.0" y="40.3" font-size="18" fill="#c62828" text-anchor="middle" font-weight="bold">2</text>
+<polygon points="212.0,54.0 242.0,54.0 242.0,14.0 212.0,14.0" fill="#fffde7" stroke="#c62828" stroke-width="2" stroke-linejoin="round"/>
+<text x="227.0" y="40.3" font-size="18" fill="#c62828" text-anchor="middle" font-weight="bold">0</text>
+<text x="14.0" y="76.5" font-size="13" fill="#2e7d32" text-anchor="start" font-weight="bold">biggest sum: 531 + 420 = 951</text>
+<polygon points="14.0,164.0 44.0,164.0 44.0,124.0 14.0,124.0" fill="#fffde7" stroke="#c62828" stroke-width="2" stroke-linejoin="round"/>
+<text x="29.0" y="150.3" font-size="18" fill="#c62828" text-anchor="middle" font-weight="bold">3</text>
+<polygon points="48.0,164.0 78.0,164.0 78.0,124.0 48.0,124.0" fill="#fffde7" stroke="#c62828" stroke-width="2" stroke-linejoin="round"/>
+<text x="63.0" y="150.3" font-size="18" fill="#c62828" text-anchor="middle" font-weight="bold">0</text>
+<polygon points="82.0,164.0 112.0,164.0 112.0,124.0 82.0,124.0" fill="#fffde7" stroke="#c62828" stroke-width="2" stroke-linejoin="round"/>
+<text x="97.0" y="150.3" font-size="18" fill="#c62828" text-anchor="middle" font-weight="bold">1</text>
+<polygon points="144.0,164.0 174.0,164.0 174.0,124.0 144.0,124.0" fill="#fffde7" stroke="#c62828" stroke-width="2" stroke-linejoin="round"/>
+<text x="159.0" y="150.3" font-size="18" fill="#c62828" text-anchor="middle" font-weight="bold">2</text>
+<polygon points="178.0,164.0 208.0,164.0 208.0,124.0 178.0,124.0" fill="#fffde7" stroke="#c62828" stroke-width="2" stroke-linejoin="round"/>
+<text x="193.0" y="150.3" font-size="18" fill="#c62828" text-anchor="middle" font-weight="bold">5</text>
+<polygon points="212.0,164.0 242.0,164.0 242.0,124.0 212.0,124.0" fill="#fffde7" stroke="#c62828" stroke-width="2" stroke-linejoin="round"/>
+<text x="227.0" y="150.3" font-size="18" fill="#c62828" text-anchor="middle" font-weight="bold">4</text>
+<text x="14.0" y="186.6" font-size="13" fill="#2e7d32" text-anchor="start" font-weight="bold">smallest difference: 301 − 254 = 47</text>
+</svg>

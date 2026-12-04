@@ -422,7 +422,38 @@ manifest would show a blank page. `check_notes.py` already picks up `content/cla
     are not used (not in the chapter). Tricky-balls puzzle 2 answered as "2 or 3 weighings". 0 problems, 0 soft
     warnings. Test clarity pass: no wrong keys; one question that reused Ritu/Monu/Nita with different milk
     amounts renamed (Asha/Babu/Chitra) so it can't contradict the notes.
-- [ ] Ch 12 Give and take · Ch 13 Time goes on · Ch 14 The Surajkund fair
+- [x] Ch 12 Give and take
+  - 2026-12-05: `content/class3/math/12.give-and-take.md` (26 Check yourself + 12 exercises, ~5,600 words,
+    19 figures from `class3_math_12.py`: box diagrams via a value-scaled `bar()`, `hto_row()` blocks that may hold
+    more than 9 tens or ones (to show the step before and after regrouping), the 451-530 grid, notes and coins with
+    asserted totals, the number loop, the digit cards (best sum 951 / smallest difference 47 found by brute force)).
+    Book pp 150-164, no answer key; the + signs are missing from the PDF's text, so all sums were read from renders.
+    **Book slips:** the grid question 405 + 23 = 428 is not on its 451-530 grid (ours: 495 + 23); one money pair
+    (5 + 5 + 1 against 10 + 1 + 1) does not match, so the matching picture uses our own sets; the arrow loop has
+    many answers, so ours has one. 0 problems, 0 soft warnings (after adding 4 Try this). Test clarity pass: no
+    wrong keys, no changes.
+- [x] Ch 13 Time goes on
+  - 2026-12-05: `content/class3/math/13.time-goes-on.md` (28 Check yourself + 10 exercises, ~4,700 words,
+    10 figures from `class3_math_13.py`: the July 2024 calendar from Python's `calendar` module, a `clock()` helper
+    that places hands from the time (hour hand moves half a degree a minute), clock pairs with computed minutes,
+    analog vs digital, an age time line). Book pp 165-176, no answer key. July 1 and January 1, 2024 are both
+    Mondays (asserted). The book's birth certificate is replaced by our own (Asha, 04/06/2016, issued 16 days later)
+    with the same six questions; the small "minutes passed" clocks can't be read exactly, so the pairs are our own.
+    0 problems, 0 soft warnings. Test clarity pass: no wrong keys, no changes (tests use the book's certificate
+    numbers, which is fine on their own).
+- [x] Ch 14 The Surajkund fair — **class 3 maths complete.**
+  - 2026-12-05: `content/class3/math/14.the-surajkund-fair.md` (24 Check yourself + 8 exercises, 18 figures from
+    `class3_math_14.py`: symmetrical malas found by trying all 70 orders of 4 + 4 beads (6 symmetrical; 4 for 6 + 2),
+    dot-grid rangoli halves reflected point by point, mirror-game boards built by a `mirror()` function, a 4 red /
+    3 blue grid asserted to be its own mirror image (1,456 colourings work, so the answer is the rule: one blue on
+    the line), hexagon tilings whose pieces must add up to the hexagon's area, Micy/Catty balls with the minimum of
+    3 moves found by trying every shift, a fair map whose two routes are walked by a turtle, a BFS-solved maze).
+    Book pp 177-191 (192 on are cut-outs), no answer key. The book's fair map and maze are pictures we can't copy, so
+    both are our own with the same kind of questions (2 exits, entry to chaupal, chaupal to ATM). 0 problems,
+    0 soft warnings. Test clarity pass: no wrong keys; one question named a blue-to-green right turn that our map
+    doesn't have, so it now speaks of lanes in general.
+  - **Learning:** describe a route or a maze path from the script's own data (the step list), never from memory of
+    the picture — the first draft of the maze answer named a "dead end" that actually reaches the exit.
 
 **Class 4 maths** (*Maths Mela*)
 - [ ] Ch 1 Shapes around us · Ch 2 Hide and seek · Ch 3 Pattern around us · Ch 4 Thousands around us
