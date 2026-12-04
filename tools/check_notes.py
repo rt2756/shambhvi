@@ -190,7 +190,8 @@ def check_file(rel, coverage, problems):
 # subject. They never fail the check or block a commit.
 PILOTS = {"math": "class7/math/5.parallel-and-intersecting-lines.md",
           "science": "class7/science/11.light-shadows-reflections.md",     # approved 2026-11-30
-          "grammar": "grammar/notes/9.subject-verb-agreement.md"}           # approved 2026-11-30
+          "grammar": "grammar/notes/9.subject-verb-agreement.md",           # approved 2026-11-30
+          "math-early": "class3/math/6.house-of-hundreds-1.md"}             # classes 2-4, approved 2026-12-04
 SOFT_RATIO = 0.5          # warn below half the pilot's value
 
 
@@ -220,8 +221,11 @@ def profile(text):
 
 def subject_of(rel):
     if rel.startswith("grammar/"): return "grammar"
-    m = re.match(r"class\d+/(math|science)/", rel)
-    return m and m.group(1)
+    m = re.match(r"class(\d+)/(math|science)/", rel)
+    if not m: return None
+    # classes 2-4 are measured against their own, shorter pilot (once one exists for the subject)
+    early = m.group(2) + "-early"
+    return early if int(m.group(1)) < 5 and early in PILOTS else m.group(2)
 
 
 def pilot_profile(subject):

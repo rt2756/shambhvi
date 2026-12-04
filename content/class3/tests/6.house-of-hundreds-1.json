@@ -10,8 +10,8 @@
 {"t": "Which is the greatest number?", "o": ["321", "231", "213", "123"], "e": "321 has 3 hundreds; the others have only 2 or 1."},
 {"t": "How many boxes of 10 sweets fit in one box of 100?", "n": 10, "u": "boxes", "k": "100//10", "e": "Ten tens make one hundred."},
 {"t": "What is 15 less than 250?", "n": 235, "k": "250-15", "e": "250 − 10 = 240, then 240 − 5 = 235."},
-{"t": "Increase 147 by ten.", "n": 157, "k": "147+10", "e": "Adding ten changes only the tens digit: 4 tens become 5 tens."},
-{"t": "Decrease 367 by 2.", "n": 365, "k": "367-2", "e": "Take 2 from the ones: 7 − 2 = 5."}
+{"t": "Start at 147 and increase it by ten. What number do you get?", "n": 157, "k": "147+10", "e": "Adding ten changes only the tens digit: 4 tens become 5 tens."},
+{"t": "Start at 367 and decrease it by 2. What number do you get?", "n": 365, "k": "367-2", "e": "Take 2 from the ones: 7 − 2 = 5."}
 ]},
 {"q": [
 {"t": "Which sign makes this true? 209 ___ 290", "o": ["<", ">", "="], "e": "Both have 2 hundreds. 209 has 0 tens but 290 has 9 tens, so 209 is smaller."},
@@ -21,8 +21,8 @@
 {"t": "How far is 393 from 400?", "n": 7, "k": "400-393", "e": "Count on from 393: 394 … 400 is 7 steps."},
 {"t": "How many boxes of 10 fit in four boxes of 100?", "n": 40, "u": "boxes", "k": "4*10", "e": "Each box of 100 holds 10 boxes of 10: 10 + 10 + 10 + 10 = 40."},
 {"t": "In the apartment, the house one floor up is always 10 more. What is the house number one floor above 237?", "n": 247, "k": "237+10", "e": "Going up one floor adds 10, so only the tens digit changes."},
-{"t": "Increase 290 by 20.", "n": 310, "k": "290+20", "e": "290 + 10 = 300, then + 10 = 310."},
-{"t": "Decrease 289 by 10.", "n": 279, "k": "289-10", "e": "Taking away ten changes only the tens digit: 8 tens become 7 tens."},
+{"t": "Start at 290 and increase it by 20. What number do you get?", "n": 310, "k": "290+20", "e": "290 + 10 = 300, then + 10 = 310."},
+{"t": "Start at 289 and decrease it by 10. What number do you get?", "n": 279, "k": "289-10", "e": "Taking away ten changes only the tens digit: 8 tens become 7 tens."},
 {"t": "3 hundreds, 0 tens and 6 ones make which number?", "n": 306, "k": "300+6", "e": "No tens, so 0 holds the tens place: 3 0 6."}
 ]},
 {"q": [

@@ -216,7 +216,7 @@ with nothing but the question in front of her:
 - Fix by rewording in plain words, keeping the facts and numbers; re-run `check_tests.py` /
   `check_notes.py` after edits.
 
-- [x] Maths tests and notes, classes 5–10 (all done 2026-12-04, uncommitted)
+- [x] Maths tests and notes, classes 5–10 (all done 2026-12-04, commit `f92d992`)
   - 2026-12-04: class 7 done. Read all 600 test questions; reworded ~430 note-style stems ("HCF of 12 and 16?",
     "3 × 1/4 = ?", "Snacks ₹25 a plate + ₹50 delivery…", "Fill in: … the bisector passes through its…") into full,
     self-contained questions that name the set-up (counter buttons, token model, magic square rules, Virahāṅka,
@@ -263,7 +263,7 @@ with nothing but the question in front of her:
   - Learning: re-solve every answer and check that no distractor is *also* right — about one wrong key per class.
     A small script that prints each question as `T.Q: stem / answer / explanation` and applies JSON patches by
     `T.Q` keeps the edits fast and leaves untouched lines byte-for-byte the same.
-- [x] Science tests and notes, classes 5–10 (all done 2026-12-04; 6–9 uncommitted)
+- [x] Science tests and notes, classes 5–10 (all done 2026-12-04, commit `f92d992`)
   - 2026-12-04: class 10 science Ch 1–4 done. All 160 test questions rewritten from note-style fragments ("Gain of
     oxygen is…") into full questions, explanations into full sentences with the reason, and "sulfur" spelt "sulphur" as
     in the notes. Fixed: balancing questions now say "smallest whole numbers"; Ch 1 "precipitation goes to
@@ -307,9 +307,70 @@ with nothing but the question in front of her:
     lesson 18 "which word" with a two-word answer; lesson 19 vague "does not belong"; lesson 20 *thunder roared*
     (roaring is an animal's action, so personification was arguable) → *the moon smiled*, notes changed to match).
 
+### Phase 4 — notes for classes 2–4 (agreed 2026-12-04)
+
+Classes 2–4 have **tests only** today. Give each chapter notes on the same chapter list as its tests (same
+file names), following the notes standard, but written for a **7–9-year-old**: short sentences, big
+friendly examples from daily life, lots of pictures, few words per idea. The *why* rule still holds, said
+simply ("because 10 ones make 1 ten"). Questions are still solved step by step behind **Show answer**.
+
+| Class | Maths book (tests in `content/class<N>/tests/`) | World Around Us / EVS (tests in `science-tests/`) |
+|---|---|---|
+| 2 | *Joyful Mathematics* — 11 ch, `ncert_books/class_2/maths.pdf` | none (no EVS book in class 2) |
+| 3 | *Maths Mela* — 14 ch, `class_3/raw/cemm1dd/cemm1NN.pdf` | *Our Wondrous World* — 12 ch, `class_3/raw/ceev1/` |
+| 4 | *Maths Mela* — 14 ch, `class_4/raw/demm1NN.pdf` | *Our Wondrous World* — 10 ch, `class_4/raw/deev1/` |
+
+Notes go in `content/class<N>/math/` and `content/class<N>/science/` (the EVS tab keeps its "World" name).
+Add a class's notes page (`class<N>-math.html` / `class<N>-science.html`, copied from `class3-math.html`), its
+tab on the test pages and its `index.html` card **in the session that writes its first chapter** — an empty
+manifest would show a blank page. `check_notes.py` already picks up `content/class<N>/math` for any N.
+
+- [x] **Setup + pilot:** add the notes pages and tabs for classes 2–4; rewrite **one pilot chapter** —
+  class 3 maths Ch 6 *House of Hundreds — I* (place value, figure-heavy) — in the young-child voice; the
+  user reviews it; then set it as the pilot for classes 2–4 (a separate soft-check pilot, since the
+  class 7 pilot is far longer than a class 3 chapter should be).
+  - 2026-12-04: **approved by the user 2026-12-04 and set in `PILOTS` as `math-early`** (`subject_of` gives
+    `<subject>-early` for classes 2–4 when such a pilot exists; science-early comes with the EVS pilot). `content/class3/math/6.house-of-hundreds-1.md`
+    (80 Check yourself in 16 sets + 16 exercises, ~7,700 words, 41 figures from `tools/figures/class3_math_6.py`);
+    `class3-math.html` added with its manifest, Maths tab on both class 3 test pages, class 3 card on `index.html`
+    now opens the notes. `check_notes.py class3/math`: 0 problems; one soft warning (answers average 33 words vs
+    the class 7 pilot's 79) — expected for an 8-year-old and the reason this pilot exists. Test clarity pass:
+    4 command-style stems ("Increase 147 by ten.") made into questions; no wrong keys.
+
+**Class 3 maths** (*Maths Mela*)
+- [ ] Ch 1 What's in a name? · Ch 2 Toy joy · Ch 3 Double century · Ch 4 Vacation with my Nani Maa
+- [ ] Ch 5 Fun with shapes · Ch 7 Raksha Bandhan · Ch 8 Fair share
+- [ ] Ch 9 House of hundreds — II · Ch 10 Fun at class party · Ch 11 Filling and lifting
+- [ ] Ch 12 Give and take · Ch 13 Time goes on · Ch 14 The Surajkund fair
+
+**Class 4 maths** (*Maths Mela*)
+- [ ] Ch 1 Shapes around us · Ch 2 Hide and seek · Ch 3 Pattern around us · Ch 4 Thousands around us
+- [ ] Ch 5 Sharing and measuring · Ch 6 Measuring length · Ch 7 The cleanest village
+- [ ] Ch 8 Weigh it, pour it · Ch 9 Equal groups · Ch 10 Elephants, tigers and leopards
+- [ ] Ch 11 Fun with symmetry · Ch 12 Ticking clocks and turning calendar · Ch 13 The transport museum · Ch 14 Data handling
+
+**Class 2 maths** (*Joyful Mathematics*)
+- [ ] Ch 1 A day at the beach · Ch 2 Shapes around us · Ch 3 Fun with numbers · Ch 4 Shadow story
+- [ ] Ch 5 Playing with lines · Ch 6 Decoration for festival · Ch 7 Rani's gift · Ch 8 Grouping and sharing
+- [ ] Ch 9 Which season is it? · Ch 10 Fun at the fair · Ch 11 Data handling
+
+**Class 3 World Around Us** (*Our Wondrous World*) — first rewrite one EVS chapter as a second pilot, user reviews.
+- [ ] Ch 1 Family and friends (EVS pilot) · Ch 2 Going to the mela · Ch 3 Celebrating festivals
+- [ ] Ch 4 Getting to know plants · Ch 5 Plants and animals live together · Ch 6 Living in harmony
+- [ ] Ch 7 Water — a precious gift · Ch 8 Food we eat · Ch 9 Staying healthy and happy
+- [ ] Ch 10 This world of things · Ch 11 Making things · Ch 12 Taking charge of waste
+
+**Class 4 World Around Us** (*Our Wondrous World*)
+- [ ] Ch 1 Living together · Ch 2 Exploring our neighbourhood · Ch 3 Nature trail
+- [ ] Ch 4 Growing up with nature · Ch 5 Food for health · Ch 6 Happy and healthy living
+- [ ] Ch 7 How things work · Ch 8 How things are made · Ch 9 Different lands, different lives · Ch 10 Our sky
+
+**Each session:** check the chapter names against the book PDF first (the plan's names come from the test
+file names), and run a Phase 3-style clarity pass on that chapter's test file while you are in it.
+
 ## Later (not agreed yet — ask the user before starting)
 
-- Classes 2–4: notes to go with the existing tests.
+- English for classes 2–4 (no grammar lessons are tagged for these classes yet).
 
 ## Done
 
@@ -893,6 +954,15 @@ with nothing but the question in front of her:
   (Ch 4 "which saves more water" now gives the numbers, so the dripping tap is clearly the bigger saving).
 
 ## Learnings
+
+- **Classes 2–4 (Maths Mela / Joyful Mathematics) put many numbers only in pictures** (matchstick bundles, sweet
+  trays, shaded houses). Render the page at 200–400 dpi (`pdftoppm -r 400 -f P -l P`) and crop with PIL to count
+  them; for a grid of coloured cells, sample each cell's colour with PIL instead of eyeballing. Write every count
+  into the question text so the notes stand alone, and list the counts in the chapter's top comment.
+- **Young-class voice** (class 3 pilot): short sentences, one idea per line, "Why:" in one or two plain sentences,
+  answers of 1–5 steps. The class 3 book calls the bottom floor of a building the ground floor (house 13 is on
+  floor 1), so floor = number of tens, column = ones digit, and a number ending in 0 is the last house of the
+  floor below.
 
 - Class 5 science PDF (`ncert_books/class_5/world-around-us.pdf`, *Our Wondrous World*): book page = PDF page − 16. Ch 1 PDF
   17–36, Ch 2 37–55, Ch 3 56–70, Ch 4 71–90, Ch 5 91–109, Ch 6 110–129, Ch 7 130–146, Ch 8 147–162, Ch 9 163–176, Ch 10
