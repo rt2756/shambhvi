@@ -3,14 +3,16 @@
 ## 1. English vocabulary builder (in-site feature)
 
 **v1 — done ✅** A `Vocabulary` page (`vocabulary.html` + `content/vocab/`, `vocab` mode in `app.js`):
-- Leveled flashcards (Level 1 → 2 → 3, ~46 words) — tap a word to reveal meaning + example.
-- Word-roots track (roots / prefixes / suffixes) to build vocabulary fast.
+- Leveled flashcards (Level 1 → 2 → 3, 196 words each = 588) — tap a word to reveal meaning + example.
+- Word-roots track (roots / prefixes / suffixes) to build vocabulary fast — 44 roots.
 - "Word of the Day" banner.
 
 **v2 — backlog**
-- [ ] Grow the word lists (seed is small & curated → aim for 100+).
-- [ ] Quiz mode (multiple-choice / type-the-meaning) + "mark as known" with progress saved
-      in the browser (localStorage); light spaced repetition.
+- [x] Grow the word lists — 588 words; roots grown 14 → 44 (2026-12-04).
+- [x] Quiz mode — `vocab-quiz.html` + `assets/js/vocab-quiz.js` (2026-12-04): self-marking rounds
+      of 10 built from the flashcard files (meaning, word, fill-the-gap, synonym, opposite; roots:
+      meaning / which word). "✓ I know this", Leitner-box spaced repetition in localStorage.
+- [ ] Type-the-meaning questions (needs fuzzy marking) — not done.
 - [ ] "Word of the Day" to draw only from real words, not roots.
 
 ## 2. Acquire supplementary books (legally)

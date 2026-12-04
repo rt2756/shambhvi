@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vocabulary Quiz</title>
+<meta name="description" content="Self-marking vocabulary quiz — rounds of 10, with words you miss coming back until you know them.">
+<link rel="stylesheet" href="assets/css/style.css?v=26">
+<script src="assets/js/theme.js?v=1"></script>
+</head>
+<body>
+  <!-- Rounds are built from content/vocab/*.md (the flashcard files) by assets/js/vocab-quiz.js.
+       vocab-quiz.html = pick a level; vocab-quiz.html?l=<file> = one round. -->
+  <div class="wrap questions">
+    <header class="hero">
+      <span class="pill">🔤 English · Word Power</span>
+      <h1 class="title"><span class="grad" id="vq-title">Vocabulary Quiz</span></h1>
+      <nav class="nav-toggle" aria-label="Layout">
+        <a href="index.html">🏠 Home</a>
+        <a href="vocabulary.html">🔤 Flashcards</a>
+        <a class="active" href="vocab-quiz.html">🧠 Quiz</a>
+      </nav>
+    </header>
+
+    <div id="vquiz">
+      <div class="empty"><div class="big">⏳</div><strong>Loading words…</strong></div>
+    </div>
+  </div>
+
+  <script src="assets/js/vocab-quiz.js?v=1"></script>
+</body>
+</html>

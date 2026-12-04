@@ -462,3 +462,16 @@ html[data-theme="dark"] .topic-body img{ border-color:var(--line); }
 .sa-board-cal .sa-cell{ min-height:64px; }
 .sa-board-tables.compact .sa-cell{ white-space:nowrap; font-size:clamp(.65rem,1.15vw,1.05rem); min-height:32px; }
 .sa-board-tables.compact .sa-cell.head{ font-size:clamp(.6rem,1vw,.9rem); }
+
+/* ---------- vocabulary quiz (vocab-quiz.html) ---------- */
+.vq-bar{ display:flex; height:10px; border-radius:999px; overflow:hidden; background:var(--card-soft);
+  border:1px solid var(--line); margin:4px 0 6px; }
+.vq-bar .vq-seg-known{ background:var(--tip); }
+.vq-bar .vq-seg-learning{ background:#e7c76a; }
+.vq-counts{ color:var(--soft); font-size:.86rem; font-weight:700; margin-bottom:8px; }
+.test-result .vq-counts{ margin:.4em 0 0; }
+.vq-start{ max-width:220px; }
+.vq-gap{ display:inline-block; min-width:5em; border-bottom:2px solid var(--brand); }
+.vq-known{ font:inherit; font-size:.85rem; font-weight:700; margin-top:.6em; padding:5px 12px; cursor:pointer;
+  border-radius:999px; border:1px solid var(--line); background:var(--card-soft); color:var(--ink); }
+.vq-known.on{ background:var(--tip-bg); border-color:var(--tip); color:var(--tip); }
