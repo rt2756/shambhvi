@@ -238,7 +238,7 @@ def soft_compare(rel):
     for key, want in ref.items():
         if key == "words": continue
         if key == "figures /1000 words":
-            if me[key] == 0: warns.append(f"{rel}: no figures at all (the pilot has {want:.1f} per 1000 words; most maths chapters need some)")
+            if me[key] == 0 and want: warns.append(f"{rel}: no figures at all (the pilot has {want:.1f} per 1000 words; most maths chapters need some)")
             continue
         if want and me[key] < SOFT_RATIO * want:
             warns.append(f"{rel}: {key} = {me[key]:.1f}, pilot {want:.1f}")

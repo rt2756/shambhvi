@@ -9,7 +9,7 @@ STAGED=$(git diff --cached --name-only --diff-filter=ACMRD)
 FAIL=0
 
 # Notes: every rewritten chapter must pass the notes checker.
-if echo "$STAGED" | grep -qE '^(content/class[0-9]+/(math|science)/|assets/img/|tools/figures/|tools/notes_coverage\.json|tools/check_notes\.py)'; then
+if echo "$STAGED" | grep -qE '^(content/class[0-9]+/(math|science)/|content/grammar/notes/|assets/img/|tools/figures/|tools/notes_coverage\.json|tools/check_notes\.py)'; then
   echo "pre-commit: checking notes (tools/check_notes.py)…"
   python3 tools/check_notes.py || FAIL=1
 fi
