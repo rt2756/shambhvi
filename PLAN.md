@@ -217,6 +217,16 @@ with nothing but the question in front of her:
 
 - [ ] Maths tests and notes, classes 5–10
 - [ ] Science tests and notes, classes 5–10
+  - 2026-12-04: class 10 science Ch 1–4 done. All 160 test questions rewritten from note-style fragments ("Gain of
+    oxygen is…") into full questions, explanations into full sentences with the reason, and "sulfur" spelt "sulphur" as
+    in the notes. Fixed: balancing questions now say "smallest whole numbers"; Ch 1 "precipitation goes to
+    completion" (not taught) replaced by lead nitrate's brown fumes; burning methane no longer called a "combination";
+    distractors that were also right swapped out (Ch 2 methyl orange "Pink", phenolphthalein "Red"; Ch 3 ore vs
+    "Mineral"; Ch 4 "Smell" to tell ethanol from ethanoic acid); Ch 2 bleaching powder written Ca(ClO)₂ as in the
+    notes; Ch 2 "1 M" (molarity not taught) reworded; Ch 4 denatured alcohol (not in the notes) replaced by ethanol as a
+    fuel, isobutane called 2-methylpropane as in the notes. Notes: 6 in-text questions that leaned on "the test above"
+    now state the set-up (Ch 1 Q1 lead iodide; Ch 2 zinc + acids; Ch 3 metals with water, copper/iron swap, salts tests,
+    rusting tubes).
 - [x] English grammar tests and notes
   - 2026-12-04: read all 840 test questions and every notes question. Fixed 12 test items (lesson 1 *Help!*
     now asks for exclamatory, with no imperative option; lesson 5 "none" options now say "no article", a
