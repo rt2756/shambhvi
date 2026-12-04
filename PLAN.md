@@ -177,10 +177,10 @@ both to their manifests (run `python3 tools/check_tests.py 7-science`).
 
 **Class 5 science** (*Our Wondrous World*) — this also covers the old *Later* idea of adding the
 book's activities and questions.
-- [ ] Ch 1 Water · Ch 2 Journey of a river · Ch 3 The mystery of food
-- [ ] Ch 4 Our school · Ch 5 Our vibrant country · Ch 6 Some unique places
-- [ ] Ch 7 Energy · Ch 8 Clothes
-- [ ] Ch 9 Rhythms of nature · Ch 10 Earth — our shared home
+- [x] Ch 1 Water · Ch 2 Journey of a river · Ch 3 The mystery of food (2026-12-04)
+- [x] Ch 4 Our school · Ch 5 Our vibrant country · Ch 6 Some unique places (2026-12-04)
+- [x] Ch 7 Energy · Ch 8 Clothes (2026-12-04)
+- [x] Ch 9 Rhythms of nature · Ch 10 Earth — our shared home (2026-12-04)
 
 **English grammar** (class-free, 21 lessons)
 - [x] Check all lessons against the standard: remove the few pointers to "the book" / NCERT, and add a
@@ -770,8 +770,27 @@ with nothing but the question in front of her:
   the text does. Ch 4 adds our own reversed-micelle picture, a bromine-water test beside the book's burning test (Ex 14)
   and the sodium stearate scum equation (Ex 10). Ch 3 committed `0547c1b`; Ch 4 committed with this entry.
 
+- 2026-12-04 — **Class 5 science, all 10 chapters** rewritten to the standard (Check yourself / exercises: Ch 1 23/10,
+  Ch 2 30/12, Ch 3 16/11, Ch 4 43/11, Ch 5 21/7, Ch 6 36/14, Ch 7 26/8, Ch 8 13/7, Ch 9 23/11, Ch 10 27/3; 59 figures
+  from `tools/figures/class5_science_{1..10}.py`, sharing `class5_science_kit.py`). Every in-chapter Write / Discuss /
+  Find out / activity question of the book is answered; Ch 4, 6, 9 add a few of our own (noted in
+  `notes_coverage.json`). The book has no answer key; open-ended questions get a sample answer plus how to find your own.
+  Checker passes; soft warnings remain only for few "Try this" (the book's activities are mostly surveys, games and
+  discussions, written up as questions, not experiments) and a low worked-example rate in the descriptive chapters
+  (5, 6, 8, 10) — fine for EVS. Ch 9 adds why seasons happen (tilted Earth) and why the monsoon comes, which the book
+  doesn't explain but the tests ask about; the six seasons use the usual two-month spans (Vasanta = Mar–Apr …
+  Shishir = Jan–Feb) and the test explanations now match. Ch 10's "three-fourths of Brazil's milk" is the book's
+  figure. Same session: **Phase 3 clarity pass on the class 5 science tests** — 37 questions reworded into full
+  sentences (no arrows or note-style fragments, no leaning on another chapter or "the experiment"); one answer fixed
+  (Ch 4 "which saves more water" now gives the numbers, so the dripping tap is clearly the bigger saving).
+
 ## Learnings
 
+- Class 5 science PDF (`ncert_books/class_5/world-around-us.pdf`, *Our Wondrous World*): book page = PDF page − 16. Ch 1 PDF
+  17–36, Ch 2 37–55, Ch 3 56–70, Ch 4 71–90, Ch 5 91–109, Ch 6 110–129, Ch 7 130–146, Ch 8 147–162, Ch 9 163–176, Ch 10
+  177–192, then the Seasons' Journal (folded into Ch 10's notes). `tools/figures/class5_science_kit.py` has simple
+  picture pieces (`box`, `blob`, `cloud`, `sun`, `tree`, `drop`, `arrow`) and `bars()`, which asserts every bar is value ×
+  scale; reuse it for classes 2–4 if notes are ever added there.
 - Always check the chapter list against the PDF in `ncert_books/class_<N>/` — books changed a lot.
   Class 9 maths is the **new 8-chapter book** (not the old 12); classes 6–8 maths are *Ganita Prakash*.
 - `pdftotext -f A -l B book.pdf -` extracts pages; contents pages list book page numbers, so find the

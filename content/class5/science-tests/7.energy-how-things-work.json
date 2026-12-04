@@ -30,7 +30,7 @@
 {"t": "Trace the energy chain: you run after eating a chapati. Where did the energy first come from?", "o": ["The Sun, which grew the wheat", "The chapati only", "The stove", "Your legs"], "e": "The plant grew using sunlight; follow the chain back and you reach the Sun."},
 {"t": "Petrol's energy came originally from…", "o": ["Sunlight captured by ancient living things", "The Moon", "The petrol pump", "Wind"], "e": "Petrol formed from very ancient living things that grew in sunlight."},
 {"t": "The hardest part of using clean energy is…", "o": ["Storing it until needed", "Capturing it", "Paying for sunlight", "Finding wind"], "e": "The Sun doesn't shine at night, so better batteries matter."},
-{"t": "Switching off a fan in an empty room is…", "o": ["Removing waste, not going without", "A sacrifice", "Bad for the fan", "Unnecessary"], "e": "No comfort was being delivered to anyone."},
+{"t": "Switching off a fan in an empty room is best described as…", "o": ["Removing waste, not going without", "A sacrifice", "Bad for the fan", "Unnecessary"], "e": "No comfort was being delivered to anyone."},
 {"t": "Why do smoke-free stoves matter?", "o": ["Smoke in a closed kitchen harms health", "They cook faster only", "They are prettier", "They use coal"], "e": "Cleaner fuel is a health question first."},
 {"t": "Why does a rocket move in empty space with nothing to push against?", "o": ["It pushes on its own exhaust", "Air pushes it", "Gravity pulls it forward", "It doesn't move"], "e": "Like the balloon, it pushes gas out and is pushed the other way."},
 {"t": "Families in Ladakh keep cattle on the ground floor because…", "o": ["The animals' body heat warms the home above", "Cattle like stairs", "It's cleaner", "For safety from floods"], "e": "A traditional use of energy from living bodies."},
@@ -44,7 +44,7 @@
 {"t": "Bhadla Solar Park in Rajasthan is…", "o": ["One of the world's largest solar plants", "A coal mine", "A wind farm in the sea", "A dam"], "e": "It captures sunlight on a huge scale."},
 {"t": "Why are safety rules about electricity 'stay away', not 'be careful'?", "o": ["Electricity gives no warning", "Wires are always safe", "Adults like rules", "It's slow"], "e": "You can't inspect your way to safety."},
 {"t": "Ancient traders from Gujarat sailed to Africa using…", "o": ["Wind", "Coal", "Electricity", "Petrol"], "e": "Sails catch wind — clean energy used for centuries."},
-{"t": "Which change is energy efficiency?", "o": ["Replacing old bulbs with LEDs", "Leaving lights on", "Using two bulbs instead of one", "Using a bigger fan"], "e": "Same light, less electricity."},
+{"t": "Which change is an example of using energy efficiently?", "o": ["Replacing old bulbs with LEDs", "Leaving lights on", "Using two bulbs instead of one", "Using a bigger fan"], "e": "Same light, less electricity."},
 {"t": "Your brain uses energy…", "o": ["Even when you are asleep", "Only when awake", "Only when running", "Never"], "e": "It never stops working."},
 {"t": "Which is the best reason solar power needs batteries for a village?", "o": ["People want light at night when there's no sun", "Batteries make sunlight", "Panels only work at night", "Batteries are free"], "e": "Energy must be kept until it's needed."},
 {"t": "A solar cooker uses mirrors to…", "o": ["Concentrate sunlight onto the pot", "Make the sun bigger", "Store coal", "Block heat"], "e": "Same principle as the magnifying glass."}

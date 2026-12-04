@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 567 208" width="567" height="208" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<polygon points="40.6,174.0 360.6,174.0 360.6,14.0 40.6,14.0" fill="#d7ccc8" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="250.6,94.0 250.2,87.5 248.9,81.1 246.8,74.9 243.9,69.0 240.3,63.6 236.0,58.6 231.0,54.3 225.6,50.7 219.7,47.8 213.5,45.7 207.1,44.4 200.6,44.0 194.1,44.4 187.7,45.7 181.5,47.8 175.6,50.7 170.2,54.3 165.2,58.6 160.9,63.6 157.3,69.0 154.4,74.9 152.3,81.1 151.0,87.5 150.6,94.0 151.0,100.5 152.3,106.9 154.4,113.1 157.3,119.0 160.9,124.4 165.2,129.4 170.2,133.7 175.6,137.3 181.5,140.2 187.7,142.3 194.1,143.6 200.6,144.0 207.1,143.6 213.5,142.3 219.7,140.2 225.6,137.3 231.0,133.7 236.0,129.4 240.3,124.4 243.9,119.0 246.8,113.1 248.9,106.9 250.2,100.5" fill="#5d4037" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="70.6,154.0 80.6,154.0 80.6,34.0 70.6,34.0" fill="#fff59d" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<line x1="34.6" y1="134.0" x2="366.6" y2="134.0" stroke="#e65100" stroke-width="6" stroke-linecap="round"/>
+<text x="374.6" y="137.8" font-size="11" fill="#263238" text-anchor="start" font-weight="bold">thick band: low, deep sound</text>
+<line x1="34.6" y1="94.0" x2="366.6" y2="94.0" stroke="#e65100" stroke-width="3.5" stroke-linecap="round"/>
+<text x="374.6" y="97.8" font-size="11" fill="#263238" text-anchor="start" font-weight="bold">medium band: middle</text>
+<line x1="34.6" y1="54.0" x2="366.6" y2="54.0" stroke="#e65100" stroke-width="1.5" stroke-linecap="round"/>
+<text x="374.6" y="57.9" font-size="11" fill="#263238" text-anchor="start" font-weight="bold">thin band: high sound</text>
+<text x="75.6" y="191.5" font-size="10" fill="#263238" text-anchor="middle">pencil lifts the bands</text>
+<text x="200.6" y="191.5" font-size="10" fill="#263238" text-anchor="middle">box with a hole</text>
+</svg>

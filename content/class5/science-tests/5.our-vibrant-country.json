@@ -34,7 +34,7 @@
 {"t": "Your Aadhaar card carries which symbol?", "o": ["The National Emblem", "The tiger", "The peacock", "The lotus"], "e": "The three-lion emblem appears on official documents."},
 {"t": "A school emblem that needs a paragraph of explanation is…", "o": ["Not yet a good symbol", "Perfect", "Too simple", "Illegal"], "e": "A symbol should say a big idea at a glance."},
 {"t": "A child learning coding and Bharatanatyam shows…", "o": ["New things can sit alongside old ones", "Old things must go", "New things are bad", "Only one can be learnt"], "e": "Modern changes add to tradition rather than replacing it."},
-{"t": "'Diversity makes our country stronger' is like a forest because…", "o": ["Many skills and traditions solve problems in many ways", "All people are the same", "Forests are quiet", "Gardens grow faster"], "e": "Variety is a strength in both."},
+{"t": "How is the idea 'diversity makes our country stronger' like a forest?", "o": ["Many skills and traditions solve problems in many ways", "All people are the same", "Forests are quiet", "Gardens grow faster"], "e": "Variety is a strength in both."},
 {"t": "Which is India's biggest digital ID system?", "o": ["Aadhaar", "UPI", "MANI", "ISRO"], "e": "Aadhaar is the world's biggest digital ID."}
 ]},
 {"q": [
@@ -45,8 +45,8 @@
 {"t": "Why do national symbols get taught and displayed repeatedly?", "o": ["Everyone must agree on their meaning", "To fill walls", "Because they change", "For tourists only"], "e": "The agreeing is the whole mechanism of a symbol."},
 {"t": "If one kind of tree fails in a forest…", "o": ["The others carry on", "The forest ends", "All trees die", "Animals leave forever"], "e": "Variety means one failure doesn't end everything."},
 {"t": "Ayurveda and yoga are…", "o": ["Thousands of years old and still practised", "Modern inventions", "Digital systems", "Types of drums"], "e": "Old traditions continue alongside modern science."},
-{"t": "The 'threads' metaphor for India means…", "o": ["Many threads make a strong, colourful fabric", "One thread is strongest", "Threads must be cut", "Cloth is weak"], "e": "Many different threads woven together are stronger than one."},
-{"t": "Why is using money a 'design' question?", "o": ["Money must work for every citizen", "Money must be pretty", "Money must be heavy", "Design doesn't matter"], "e": "Raised marks make notes usable by people who can't see."},
+{"t": "People say India is like a cloth woven from many different threads. What does this mean?", "o": ["Many threads make a strong, colourful fabric", "One thread is strongest", "Threads must be cut", "Cloth is weak"], "e": "Many different threads woven together are stronger than one."},
+{"t": "Why must the people who design currency notes think about everyone who will use them?", "o": ["Money must work for every citizen", "Money must be pretty", "Money must be heavy", "Design doesn't matter"], "e": "Raised marks make notes usable by people who can't see."},
 {"t": "The three lions of the emblem stand for…", "o": ["Strength, courage and confidence", "Rain and rivers", "Music and dance", "Food and farming"], "e": "They stand in for those ideas on official documents."}
 ]}
 ]}

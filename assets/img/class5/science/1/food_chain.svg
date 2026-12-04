@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 859 92" width="859" height="92" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<polygon points="14.0,78.0 164.0,78.0 164.0,42.0 14.0,42.0" fill="#a5d6a7" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="89.0" y="63.9" font-size="11" fill="#263238" text-anchor="middle" font-weight="bold">water plants, algae</text>
+<polygon points="184.0,78.0 334.0,78.0 334.0,42.0 184.0,42.0" fill="#90caf9" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="259.0" y="63.9" font-size="11" fill="#263238" text-anchor="middle" font-weight="bold">insects, tadpoles</text>
+<line x1="164.0" y1="60.0" x2="184.0" y2="60.0" stroke="#43a047" stroke-width="2" stroke-linecap="round"/>
+<line x1="176.7" y1="63.4" x2="184.0" y2="60.0" stroke="#43a047" stroke-width="2" stroke-linecap="round"/>
+<line x1="176.7" y1="56.6" x2="184.0" y2="60.0" stroke="#43a047" stroke-width="2" stroke-linecap="round"/>
+<polygon points="354.0,78.0 504.0,78.0 504.0,42.0 354.0,42.0" fill="#90caf9" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="429.0" y="63.9" font-size="11" fill="#263238" text-anchor="middle" font-weight="bold">small fish</text>
+<line x1="334.0" y1="60.0" x2="354.0" y2="60.0" stroke="#43a047" stroke-width="2" stroke-linecap="round"/>
+<line x1="346.7" y1="63.4" x2="354.0" y2="60.0" stroke="#43a047" stroke-width="2" stroke-linecap="round"/>
+<line x1="346.7" y1="56.6" x2="354.0" y2="60.0" stroke="#43a047" stroke-width="2" stroke-linecap="round"/>
+<polygon points="524.0,78.0 674.0,78.0 674.0,42.0 524.0,42.0" fill="#90caf9" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="599.0" y="63.9" font-size="11" fill="#263238" text-anchor="middle" font-weight="bold">big fish</text>
+<line x1="504.0" y1="60.0" x2="524.0" y2="60.0" stroke="#43a047" stroke-width="2" stroke-linecap="round"/>
+<line x1="516.7" y1="63.4" x2="524.0" y2="60.0" stroke="#43a047" stroke-width="2" stroke-linecap="round"/>
+<line x1="516.7" y1="56.6" x2="524.0" y2="60.0" stroke="#43a047" stroke-width="2" stroke-linecap="round"/>
+<polygon points="694.0,78.0 844.0,78.0 844.0,42.0 694.0,42.0" fill="#ffe0b2" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="769.0" y="63.9" font-size="11" fill="#263238" text-anchor="middle" font-weight="bold">heron, otter, crocodile</text>
+<line x1="674.0" y1="60.0" x2="694.0" y2="60.0" stroke="#43a047" stroke-width="2" stroke-linecap="round"/>
+<line x1="686.7" y1="63.4" x2="694.0" y2="60.0" stroke="#43a047" stroke-width="2" stroke-linecap="round"/>
+<line x1="686.7" y1="56.6" x2="694.0" y2="60.0" stroke="#43a047" stroke-width="2" stroke-linecap="round"/>
+<text x="429.0" y="29.9" font-size="11" fill="#43a047" text-anchor="middle" font-weight="bold">arrow = "is eaten by"</text>
+</svg>

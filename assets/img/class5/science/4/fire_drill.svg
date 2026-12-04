@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 504 214" width="504" height="214" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<polygon points="14.0,174.0 314.0,174.0 314.0,14.0 14.0,14.0" fill="#fff8e1" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="14.0,84.0 114.0,84.0 114.0,14.0 14.0,14.0" fill="#ffffff" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="64.0" y="52.5" font-size="10" fill="#263238" text-anchor="middle">class 3</text>
+<polygon points="114.0,84.0 214.0,84.0 214.0,14.0 114.0,14.0" fill="#ffffff" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="164.0" y="52.5" font-size="10" fill="#263238" text-anchor="middle">class 4</text>
+<polygon points="214.0,84.0 314.0,84.0 314.0,14.0 214.0,14.0" fill="#ffffff" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="264.0" y="52.5" font-size="10" fill="#263238" text-anchor="middle">class 5</text>
+<polygon points="14.0,114.0 314.0,114.0 314.0,84.0 14.0,84.0" fill="#eeeeee" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="54.0" y="111.2" font-size="9" fill="#263238" text-anchor="middle">corridor</text>
+<polygon points="314.0,124.0 326.0,124.0 326.0,74.0 314.0,74.0" fill="#43a047" stroke="#43a047" stroke-width="2" stroke-linejoin="round"/>
+<text x="344.0" y="65.8" font-size="11" fill="#43a047" text-anchor="middle" font-weight="bold">EXIT</text>
+<polygon points="174.0,144.0 173.9,143.0 173.7,141.9 173.2,140.9 172.7,140.0 171.9,139.1 171.1,138.3 170.1,137.7 169.0,137.1 167.8,136.6 166.6,136.3 165.3,136.1 164.0,136.0 162.7,136.1 161.4,136.3 160.2,136.6 159.0,137.1 157.9,137.7 156.9,138.3 156.1,139.1 155.3,140.0 154.8,140.9 154.3,141.9 154.1,143.0 154.0,144.0 154.1,145.0 154.3,146.1 154.8,147.1 155.3,148.0 156.1,148.9 156.9,149.7 157.9,150.3 159.0,150.9 160.2,151.4 161.4,151.7 162.7,151.9 164.0,152.0 165.3,151.9 166.6,151.7 167.8,151.4 169.0,150.9 170.1,150.3 171.1,149.7 171.9,148.9 172.7,148.0 173.2,147.1 173.7,146.1 173.9,145.0" fill="#e53935" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="164.0" y="167.5" font-size="10" fill="#263238" text-anchor="middle">fire extinguisher</text>
+<line x1="64.0" y1="82.0" x2="84.0" y2="99.0" stroke="#43a047" stroke-width="2" stroke-linecap="round"/>
+<line x1="76.3" y1="96.9" x2="84.0" y2="99.0" stroke="#43a047" stroke-width="2" stroke-linecap="round"/>
+<line x1="80.7" y1="91.7" x2="84.0" y2="99.0" stroke="#43a047" stroke-width="2" stroke-linecap="round"/>
+<line x1="164.0" y1="82.0" x2="184.0" y2="99.0" stroke="#43a047" stroke-width="2" stroke-linecap="round"/>
+<line x1="176.3" y1="96.9" x2="184.0" y2="99.0" stroke="#43a047" stroke-width="2" stroke-linecap="round"/>
+<line x1="180.7" y1="91.7" x2="184.0" y2="99.0" stroke="#43a047" stroke-width="2" stroke-linecap="round"/>
+<line x1="264.0" y1="82.0" x2="284.0" y2="99.0" stroke="#43a047" stroke-width="2" stroke-linecap="round"/>
+<line x1="276.3" y1="96.9" x2="284.0" y2="99.0" stroke="#43a047" stroke-width="2" stroke-linecap="round"/>
+<line x1="280.7" y1="91.7" x2="284.0" y2="99.0" stroke="#43a047" stroke-width="2" stroke-linecap="round"/>
+<line x1="94.0" y1="99.0" x2="312.0" y2="99.0" stroke="#43a047" stroke-width="3" stroke-linecap="round"/>
+<line x1="304.7" y1="102.4" x2="312.0" y2="99.0" stroke="#43a047" stroke-width="3" stroke-linecap="round"/>
+<line x1="304.7" y1="95.6" x2="312.0" y2="99.0" stroke="#43a047" stroke-width="3" stroke-linecap="round"/>
+<line x1="328.0" y1="99.0" x2="414.0" y2="99.0" stroke="#43a047" stroke-width="3" stroke-linecap="round"/>
+<line x1="406.7" y1="102.4" x2="414.0" y2="99.0" stroke="#43a047" stroke-width="3" stroke-linecap="round"/>
+<line x1="406.7" y1="95.6" x2="414.0" y2="99.0" stroke="#43a047" stroke-width="3" stroke-linecap="round"/>
+<polygon points="490.0,99.0 489.7,95.3 488.8,91.8 487.3,88.3 485.2,85.0 482.6,82.0 479.5,79.2 475.9,76.8 472.0,74.8 467.8,73.1 463.3,72.0 458.7,71.2 454.0,71.0 449.3,71.2 444.7,72.0 440.2,73.1 436.0,74.8 432.1,76.8 428.5,79.2 425.4,82.0 422.8,85.0 420.7,88.3 419.2,91.8 418.3,95.3 418.0,99.0 418.3,102.7 419.2,106.2 420.7,109.7 422.8,113.0 425.4,116.0 428.5,118.8 432.1,121.2 436.0,123.2 440.2,124.9 444.7,126.0 449.3,126.8 454.0,127.0 458.7,126.8 463.3,126.0 467.8,124.9 472.0,123.2 475.9,121.2 479.5,118.8 482.6,116.0 485.2,113.0 487.3,109.7 488.8,106.2 489.7,102.7" fill="#a5d6a7" stroke="#43a047" stroke-width="2" stroke-linejoin="round"/>
+<text x="454.0" y="102.5" font-size="10" fill="#263238" text-anchor="middle" font-weight="bold">assembly</text>
+<text x="454.0" y="115.5" font-size="10" fill="#263238" text-anchor="middle" font-weight="bold">point</text>
+<text x="234.0" y="197.8" font-size="11" fill="#263238" text-anchor="middle" font-weight="bold">walk, don't run · stay low under smoke · never go back in</text>
+</svg>
