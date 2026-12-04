@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 452 204" width="452" height="204" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="14.0" y="30.2" font-size="12" fill="#263238" text-anchor="start" font-weight="bold">indicator</text>
+<text x="264.0" y="30.2" font-size="12" fill="#e53935" text-anchor="middle" font-weight="bold">in acid</text>
+<text x="384.0" y="30.2" font-size="12" fill="#1e88e5" text-anchor="middle" font-weight="bold">in base</text>
+<text x="14.0" y="64.2" font-size="12" fill="#263238" text-anchor="start">red litmus</text>
+<polygon points="210.0,70.0 318.0,70.0 318.0,42.0 210.0,42.0" fill="#e53935" stroke="#90a4ae" stroke-width="2" stroke-linejoin="round"/>
+<text x="264.0" y="63.9" font-size="11" fill="#ffffff" text-anchor="middle" font-weight="bold">red</text>
+<polygon points="330.0,70.0 438.0,70.0 438.0,42.0 330.0,42.0" fill="#1e88e5" stroke="#90a4ae" stroke-width="2" stroke-linejoin="round"/>
+<text x="384.0" y="63.9" font-size="11" fill="#ffffff" text-anchor="middle" font-weight="bold">blue</text>
+<text x="14.0" y="104.2" font-size="12" fill="#263238" text-anchor="start">blue litmus</text>
+<polygon points="210.0,110.0 318.0,110.0 318.0,82.0 210.0,82.0" fill="#e53935" stroke="#90a4ae" stroke-width="2" stroke-linejoin="round"/>
+<text x="264.0" y="103.8" font-size="11" fill="#ffffff" text-anchor="middle" font-weight="bold">red</text>
+<polygon points="330.0,110.0 438.0,110.0 438.0,82.0 330.0,82.0" fill="#1e88e5" stroke="#90a4ae" stroke-width="2" stroke-linejoin="round"/>
+<text x="384.0" y="103.8" font-size="11" fill="#ffffff" text-anchor="middle" font-weight="bold">blue</text>
+<text x="14.0" y="144.2" font-size="12" fill="#263238" text-anchor="start">phenolphthalein</text>
+<polygon points="210.0,150.0 318.0,150.0 318.0,122.0 210.0,122.0" fill="#ffffff" stroke="#90a4ae" stroke-width="2" stroke-linejoin="round"/>
+<text x="264.0" y="143.8" font-size="11" fill="#263238" text-anchor="middle" font-weight="bold">colourless</text>
+<polygon points="330.0,150.0 438.0,150.0 438.0,122.0 330.0,122.0" fill="#ec407a" stroke="#90a4ae" stroke-width="2" stroke-linejoin="round"/>
+<text x="384.0" y="143.8" font-size="11" fill="#ffffff" text-anchor="middle" font-weight="bold">pink</text>
+<text x="14.0" y="184.2" font-size="12" fill="#263238" text-anchor="start">methyl orange</text>
+<polygon points="210.0,190.0 318.0,190.0 318.0,162.0 210.0,162.0" fill="#e53935" stroke="#90a4ae" stroke-width="2" stroke-linejoin="round"/>
+<text x="264.0" y="183.8" font-size="11" fill="#ffffff" text-anchor="middle" font-weight="bold">red</text>
+<polygon points="330.0,190.0 438.0,190.0 438.0,162.0 330.0,162.0" fill="#fdd835" stroke="#90a4ae" stroke-width="2" stroke-linejoin="round"/>
+<text x="384.0" y="183.8" font-size="11" fill="#263238" text-anchor="middle" font-weight="bold">yellow</text>
+</svg>

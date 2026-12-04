@@ -167,7 +167,7 @@ both to their manifests (run `python3 tools/check_tests.py 7-science`).
 - [x] Ch 13 Earth as a system (2026-12-01) — **class 9 science done**
 
 **Class 10 science** (long chapters, two per session)
-- [ ] Ch 1 Chemical reactions and equations · Ch 2 Acids, bases and salts
+- [x] Ch 1 Chemical reactions and equations · Ch 2 Acids, bases and salts (2026-12-04)
 - [ ] Ch 3 Metals and non-metals · Ch 4 Carbon and its compounds
 - [ ] Ch 5 Life processes · Ch 6 Control and coordination
 - [ ] Ch 7 How do organisms reproduce? · Ch 8 Heredity
@@ -743,6 +743,12 @@ with nothing but the question in front of her:
   figures, none broken); checker passes, only soft warning Ch 1's Try-this count. Ch 13 answers: Q1 (ii), Q2 (iii),
   Q5 bare rock gives the colder night breeze, Q6 troposphere, Q12 flat disc → even heating, no planetary winds.
   Albedo values beyond snow/ice and the CO₂ curve are typical values / our own approximation. Not committed yet.
+- 2026-12-04 — Class 10 science Ch 1 and Ch 2 rewritten to the standard (17 + 34 Check-yourself answers, 20 + 15
+  exercises; 7 + 8 figures from `tools/figures/class10_science_{1,2}.py`). Checker passes with **no soft warnings** for
+  either; page check: all figures load, every Show answer opens (37 + 49). Answer key matches: Ch 1 Q1 (i), Q2 (d),
+  Q3 (a); Ch 2 Q1 (d), Q2 (b), Q3 (d) 16 mL, Q4 (c). Ch 1 Q8(a) keeps the exercise's "barium bromide(s)" state as asked
+  (it is really soluble). Ch 2 pH values of everyday liquids (saliva, drinks, juices) are typical values, not the book's.
+  Ch 1 committed `2c4e0f7`; Ch 2 committed with this entry.
 
 ## Learnings
 
@@ -1087,3 +1093,10 @@ with nothing but the question in front of her:
 - 2026-12-04: three committed figures (class 10 maths `venn_510_92`, `q9_brooch`; class 5 maths `tile_game`) stopped matching
   their scripts after a Python update (last-digit rounding, draw order). The pictures were unchanged, so re-running the
   scripts fixed it. If the checker says "differs from what the script draws", diff the SVG first; then re-run the script.
+- Class 10 science PDF (`ncert_books/class_10/science.pdf`, 232 pages): Ch 1 PDF 13–28, Ch 2 29–48 (Ch 3 starts on 49);
+  answer key PDF 230 (multiple-choice only). The PDFs live only on the user's Mac (`~/Downloads/shambhvi/ncert_books/`);
+  a cloud session stages them with the device tools (ncert.nic.in is blocked from the cloud).
+- `tools/figures/chem.py` parses formulas (`atoms("Ca(OH)2")`, hydrates with `.`/`·`, ions as `Na+`, `SO4 2-`) and checks
+  `balanced("2H2 + O2 -> 2H2O")`; figure scripts assert every equation they draw. Run it over a notes file to catch an
+  unbalanced equation (skeleton equations in questions are meant to be unbalanced). It can't read `½`; write
+  `(CaSO4)2.H2O` instead. `class10_science_1.py` has `tube()` (test tube with liquid) and `molecule()` (formula as balls).

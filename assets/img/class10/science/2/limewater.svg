@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 345 280" width="345" height="280" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<polygon points="88.4,207.0 88.4,176.5 116.4,176.5 116.4,207.0 116.4,207.0 115.9,210.6 114.5,214.0 112.3,216.9 109.4,219.1 106.0,220.5 102.4,221.0 98.8,220.5 95.4,219.1 92.5,216.9 90.3,214.0 88.9,210.6 88.4,207.0" fill="#e3f2fd" stroke="#e3f2fd" stroke-width="2" stroke-linejoin="round"/>
+<line x1="87.4" y1="92.0" x2="87.4" y2="207.0" stroke="#78909c" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="117.4" y1="92.0" x2="117.4" y2="207.0" stroke="#78909c" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M87.4,207.0 A15.0,15.0 0 0 0 117.4,207.0" fill="none" stroke="#78909c" stroke-width="2.2"/>
+<polygon points="90.4,216.0 114.4,216.0 114.4,206.0 90.4,206.0" fill="#fafafa" stroke="#90a4ae" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="97.4" cy="198.0" r="2.5" fill="none" stroke="#90a4ae" stroke-width="1"/>
+<circle cx="105.4" cy="191.0" r="2.5" fill="none" stroke="#90a4ae" stroke-width="1"/>
+<circle cx="97.4" cy="184.0" r="2.5" fill="none" stroke="#90a4ae" stroke-width="1"/>
+<circle cx="105.4" cy="177.0" r="2.5" fill="none" stroke="#90a4ae" stroke-width="1"/>
+<polygon points="85.4,102.0 119.4,102.0 117.4,84.0 87.4,84.0" fill="#8d6e63" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<line x1="102.4" y1="84.0" x2="102.4" y2="57.0" stroke="#78909c" stroke-width="3" stroke-linecap="round"/>
+<line x1="102.4" y1="57.0" x2="242.4" y2="57.0" stroke="#78909c" stroke-width="3" stroke-linecap="round"/>
+<line x1="242.4" y1="57.0" x2="242.4" y2="200.0" stroke="#78909c" stroke-width="3" stroke-linecap="round"/>
+<polygon points="228.4,207.0 228.4,150.5 256.4,150.5 256.4,207.0 256.4,207.0 255.9,210.6 254.5,214.0 252.3,216.9 249.4,219.1 246.0,220.5 242.4,221.0 238.8,220.5 235.4,219.1 232.5,216.9 230.3,214.0 228.9,210.6 228.4,207.0" fill="#eceff1" stroke="#eceff1" stroke-width="2" stroke-linejoin="round"/>
+<line x1="227.4" y1="92.0" x2="227.4" y2="207.0" stroke="#78909c" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="257.4" y1="92.0" x2="257.4" y2="207.0" stroke="#78909c" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M227.4,207.0 A15.0,15.0 0 0 0 257.4,207.0" fill="none" stroke="#78909c" stroke-width="2.2"/>
+<circle cx="236.4" cy="192.0" r="2.5" fill="none" stroke="#90a4ae" stroke-width="1"/>
+<circle cx="246.4" cy="185.0" r="2.5" fill="none" stroke="#90a4ae" stroke-width="1"/>
+<circle cx="236.4" cy="178.0" r="2.5" fill="none" stroke="#90a4ae" stroke-width="1"/>
+<circle cx="246.4" cy="171.0" r="2.5" fill="none" stroke="#90a4ae" stroke-width="1"/>
+<circle cx="236.4" cy="164.0" r="2.5" fill="none" stroke="#90a4ae" stroke-width="1"/>
+<circle cx="246.4" cy="157.0" r="2.5" fill="none" stroke="#90a4ae" stroke-width="1"/>
+<text x="102.4" y="249.8" font-size="11" fill="#263238" text-anchor="middle">Na₂CO₃ or NaHCO₃</text>
+<text x="102.4" y="263.9" font-size="11" fill="#263238" text-anchor="middle">+ dilute HCl</text>
+<text x="242.4" y="249.8" font-size="11" fill="#263238" text-anchor="middle">lime water</text>
+<text x="242.4" y="263.9" font-size="11" fill="#263238" text-anchor="middle" font-weight="bold">turns milky</text>
+<text x="172.4" y="30.2" font-size="12" fill="#1e88e5" text-anchor="middle" font-weight="bold">the gas is CO₂:  Ca(OH)₂ + CO₂ → CaCO₃ + H₂O</text>
+</svg>
