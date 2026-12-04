@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 623 229" width="623" height="229" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<polygon points="209.0,46.0 409.0,46.0 409.0,14.0 209.0,14.0" fill="#eceff1" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="309.0" y="34.2" font-size="12" fill="#263238" text-anchor="middle" font-weight="bold">household waste</text>
+<polygon points="14.0,126.0 244.0,126.0 244.0,94.0 14.0,94.0" fill="#c8e6c9" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="129.0" y="113.8" font-size="11" fill="#263238" text-anchor="middle" font-weight="bold">biodegradable (green bin)</text>
+<polygon points="369.0,126.0 609.0,126.0 609.0,94.0 369.0,94.0" fill="#bbdefb" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="489.0" y="113.8" font-size="11" fill="#263238" text-anchor="middle" font-weight="bold">non-biodegradable (blue bin)</text>
+<line x1="269.0" y1="47.0" x2="169.0" y2="93.0" stroke="#263238" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="174.2" y1="86.9" x2="169.0" y2="93.0" stroke="#263238" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="177.0" y1="93.0" x2="169.0" y2="93.0" stroke="#263238" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="349.0" y1="47.0" x2="449.0" y2="93.0" stroke="#263238" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="441.0" y1="93.0" x2="449.0" y2="93.0" stroke="#263238" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="443.8" y1="86.9" x2="449.0" y2="93.0" stroke="#263238" stroke-width="1.8" stroke-linecap="round"/>
+<text x="129.0" y="149.5" font-size="10" fill="#90a4ae" text-anchor="middle">peels, leftover food, tea leaves, leaves</text>
+<text x="489.0" y="149.5" font-size="10" fill="#90a4ae" text-anchor="middle">plastic, glass, metal, foil strips</text>
+<polygon points="14.0,215.0 244.0,215.0 244.0,185.0 14.0,185.0" fill="#fff8e1" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="129.0" y="203.8" font-size="11" fill="#263238" text-anchor="middle" font-weight="bold">compost pit → manure for soil</text>
+<polygon points="369.0,215.0 609.0,215.0 609.0,185.0 369.0,185.0" fill="#fff8e1" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="489.0" y="203.8" font-size="11" fill="#263238" text-anchor="middle" font-weight="bold">recycle, or dispose of safely</text>
+<line x1="129.0" y1="160.0" x2="129.0" y2="183.0" stroke="#263238" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="125.6" y1="175.7" x2="129.0" y2="183.0" stroke="#263238" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="132.4" y1="175.7" x2="129.0" y2="183.0" stroke="#263238" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="489.0" y1="160.0" x2="489.0" y2="183.0" stroke="#263238" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="485.6" y1="175.7" x2="489.0" y2="183.0" stroke="#263238" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="492.4" y1="175.7" x2="489.0" y2="183.0" stroke="#263238" stroke-width="1.8" stroke-linecap="round"/>
+</svg>

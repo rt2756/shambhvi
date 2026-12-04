@@ -174,7 +174,7 @@ both to their manifests (run `python3 tools/check_tests.py 7-science`).
 - [x] Ch 9 Light — reflection and refraction · Ch 10 The human eye (2026-12-04)
 - [x] Ch 11 Electricity (2026-12-04)
 - [ ] Ch 12 Magnetic effects of electric current (circuit and field diagrams)
-- [ ] Ch 13 Our environment
+- [x] Ch 13 Our environment (2026-12-04)
 
 **Class 5 science** (*Our Wondrous World*) — this also covers the old *Later* idea of adding the
 book's activities and questions.
@@ -795,6 +795,16 @@ with nothing but the question in front of her:
   **Differences from the key:** Ch 9 Ex 14 image height: key 2.2 cm, ours 2.1 cm (5 × 8.57/20 = 2.14; the key rounds v to
   8.6 first). Ch 11 Ex 4 has no key entry; ours is (c) 1 : 4. Ch 11 Ex 7: key 3.33 Ω, our best line through the origin
   gives 3.34, written as about 3.3 Ω. Ch 12 and 13 are in their own threads. Committed with this entry.
+- 2026-12-04 — Class 10 science Ch 13 rewritten to the standard (45 Check-yourself answers, 9 exercises; 9 figures from
+  `tools/figures/class10_science_13.py`). Checker passes with no soft warnings (`--compare` shows figures /1000 words at 0.9
+  against the pilot's 3.0: the answers are long, since every activity question is answered; fine). Page check: all 9
+  figures load, 54 Show answer buttons. Answer key matches: Q1 (a), (c), (d) (leather counts as biodegradable), Q2 (b),
+  Q3 (d). Every question inside Activities 13.1–13.9 and the Think it over box (paper vs plastic cups) is a Check yourself
+  question; the e-waste, plastic-recycling, ozone-hole and "how long does it last" answers are our own (ozone: WMO 2025
+  bulletin, Antarctic recovery around the 2060s; durations are labelled rough estimates). The 1987 agreement is named as
+  the Montreal Protocol (the tests ask for it). Same session: **clarity pass on the Ch 13 test** — all 40 questions
+  reworded into full sentences, numeric questions now say "using the 10% rule" and the unit, joke distractors replaced.
+  Committed with this entry.
 
 - 2026-12-04 — **Class 5 science, all 10 chapters** rewritten to the standard (Check yourself / exercises: Ch 1 23/10,
   Ch 2 30/12, Ch 3 16/11, Ch 4 43/11, Ch 5 21/7, Ch 6 36/14, Ch 7 26/8, Ch 8 13/7, Ch 9 23/11, Ch 10 27/3; 59 figures
@@ -1165,6 +1175,8 @@ with nothing but the question in front of her:
   `balanced("2H2 + O2 -> 2H2O")`; figure scripts assert every equation they draw. Run it over a notes file to catch an
   unbalanced equation (skeleton equations in questions are meant to be unbalanced). It can't read `½`; write
   `(CaSO4)2.H2O` instead. `class10_science_1.py` has `tube()` (test tube with liquid) and `molecule()` (formula as balls).
+- Class 10 science Ch 13 is PDF 220–229 (answer key PDF 231). `class10_science_13.py` has `chains()` (all food chains from an
+  edge list, asserted to start at a producer, no loops) and `energy_levels()` (1% then 10% per level); reuse for food webs.
 - Class 10 science Ch 3 is PDF 49–69, Ch 4 is PDF 70–90. `class10_science_4.py` has `struct()`, which draws a
   structural formula from a text grid (atoms on even rows/columns; `-` `=` `#` across, `|` `‖` down; a run of `|` is one
   long bond, so a branch can reach past a row of H) and asserts every atom's valency; `isomer_set()` asserts isomers share
