@@ -222,6 +222,8 @@ with nothing but the question in front of her:
 
 ## Done
 
+- 2026-12-04 — Removed the five old redirect stubs (`links`, `saved`, `questions`, `science`,
+  `science-questions` .html); nothing linked to them. `todo.html` kept by choice (live tick-off page).
 - 2026-11-26 — Page layout: six tabs per class 5–10 (Maths, Maths Tests, Science, Science Tests,
   English, English Tests); extra pages removed. Commit `1dda33d`.
 - 2026-11-26 — Science notes deepened from the book: class 6 (`7e11681`), 7 (`dfcae04`), 8 (`02c1639`),

@@ -49,7 +49,6 @@ Content is bucketed **by class** (5–10); vocabulary and the to-do list are cla
 | `test.html` | The one page that runs any test (see *Chapter tests* below). |
 | `class<N>-science-tests.html` · `content/class<N>/science-tests/*.json` | **Science chapter tests** (classes 3–10; classes 3–4 follow NCERT *Our Wondrous World*, classes 1–2 have no EVS book) — same four-level format, one file per science chapter. |
 | `assets/js/tests.js` · `tools/check_tests.py` | The test engine, and the script that re-checks every answer key. |
-| `questions.html` · `science.html` · `science-questions.html` · `saved.html` · `links.html` | Redirect stubs kept so old bookmarks still work. |
 | `assets/js/app.js` | Loads a manifest + `.md` files and builds the page; one engine drives every layout (chosen by `#app`'s `data-mode`). |
 | `assets/js/marked.min.js` | The Markdown parser (vendored — `marked` v12.0.2). |
 | `assets/css/style.css` | All the styling, in one commented stylesheet. |
