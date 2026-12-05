@@ -559,9 +559,25 @@ manifest would show a blank page. `check_notes.py` already picks up `content/cla
     question. 0 problems. Test clarity pass: no changes. Commit `a8b208c`.
 
 **Class 2 maths** (*Joyful Mathematics*)
-- [ ] Ch 1 A day at the beach · Ch 2 Shapes around us · Ch 3 Fun with numbers · Ch 4 Shadow story
-- [ ] Ch 5 Playing with lines · Ch 6 Decoration for festival · Ch 7 Rani's gift · Ch 8 Grouping and sharing
-- [ ] Ch 9 Which season is it? · Ch 10 Fun at the fair · Ch 11 Data handling
+- 2026-12-05: **four parallel child sessions of the orchestrating session, started at 4:55 PM with Remote Control on, by the user's choice.** No commits:
+  all four work in the orchestrator's worktree (`/Users/ranjeet/Downloads/shambhvi/.claude/worktrees/busy-rhodes-4ad555`), each touching only its own chapters'
+  files, and add to `manifest.json` / `notes_coverage.json` with a quick read-modify-write. Each writes its Done notes
+  to `tmp/class2-progress/<A-D>.md` (gitignored); the orchestrator copies them here and commits after review.
+  Book: one PDF `ncert_books/class_2/maths.pdf`, chapters at PDF pages 1: 15-29 · 2: 30-36 · 3: 37-45 · 4: 46-57 ·
+  5: 58-63 · 6: 64-84 · 7: 85-96 · 8: 97-111 · 9: 112-126 · 10: 127-136 · 11: 137-146. Split by size:
+  A = Ch 2, 5, 6 · B = Ch 1, 8 · C = Ch 3, 4, 9 · D = Ch 7, 10, 11. The notes page, empty manifest, Maths tab and
+  `index.html` card were added and committed first (`da9e790`).
+- [ ] Ch 1 A day at the beach
+- [ ] Ch 2 Shapes around us
+- [ ] Ch 3 Fun with numbers
+- [ ] Ch 4 Shadow story
+- [ ] Ch 5 Playing with lines
+- [ ] Ch 6 Decoration for festival
+- [ ] Ch 7 Rani's gift
+- [ ] Ch 8 Grouping and sharing
+- [ ] Ch 9 Which season is it?
+- [ ] Ch 10 Fun at the fair
+- [ ] Ch 11 Data handling
 
 **Class 3 World Around Us** (*Our Wondrous World*) — first rewrite one EVS chapter as a second pilot, user reviews.
 - [ ] Ch 1 Family and friends (EVS pilot) · Ch 2 Going to the mela · Ch 3 Celebrating festivals
