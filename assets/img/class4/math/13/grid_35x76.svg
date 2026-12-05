@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 376 220" width="376" height="220" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<polygon points="14.0,56.0 74.0,56.0 74.0,14.0 14.0,14.0" fill="#e0e0e0" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="44.0" y="40.2" font-size="15" fill="#263238" text-anchor="middle" font-weight="bold">×</text>
+<polygon points="74.0,56.0 178.0,56.0 178.0,14.0 74.0,14.0" fill="#90caf9" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="126.0" y="40.2" font-size="15" fill="#263238" text-anchor="middle" font-weight="bold">70</text>
+<polygon points="178.0,56.0 282.0,56.0 282.0,14.0 178.0,14.0" fill="#90caf9" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="230.0" y="40.2" font-size="15" fill="#263238" text-anchor="middle" font-weight="bold">6</text>
+<polygon points="14.0,98.0 74.0,98.0 74.0,56.0 14.0,56.0" fill="#f48fb1" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="44.0" y="82.2" font-size="15" fill="#263238" text-anchor="middle" font-weight="bold">30</text>
+<polygon points="74.0,98.0 178.0,98.0 178.0,56.0 74.0,56.0" fill="#ffffff" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="126.0" y="81.5" font-size="13" fill="#263238" text-anchor="middle">30 × 70 = 2100</text>
+<polygon points="178.0,98.0 282.0,98.0 282.0,56.0 178.0,56.0" fill="#ffffff" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="230.0" y="81.5" font-size="13" fill="#263238" text-anchor="middle">30 × 6 = 180</text>
+<text x="294.0" y="82.2" font-size="15" fill="#1565c0" text-anchor="start" font-weight="bold">→ 2280</text>
+<polygon points="14.0,140.0 74.0,140.0 74.0,98.0 14.0,98.0" fill="#f48fb1" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="44.0" y="124.2" font-size="15" fill="#263238" text-anchor="middle" font-weight="bold">5</text>
+<polygon points="74.0,140.0 178.0,140.0 178.0,98.0 74.0,98.0" fill="#ffffff" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="126.0" y="123.5" font-size="13" fill="#263238" text-anchor="middle">5 × 70 = 350</text>
+<polygon points="178.0,140.0 282.0,140.0 282.0,98.0 178.0,98.0" fill="#ffffff" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="230.0" y="123.5" font-size="13" fill="#263238" text-anchor="middle">5 × 6 = 30</text>
+<text x="294.0" y="124.2" font-size="15" fill="#1565c0" text-anchor="start" font-weight="bold">→ 380</text>
+<text x="14.0" y="205.2" font-size="15" fill="#2e7d32" text-anchor="start" font-weight="bold">35 × 76 = 2280 + 380 = 2660</text>
+</svg>
