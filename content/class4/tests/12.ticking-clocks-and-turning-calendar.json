@@ -35,13 +35,13 @@
 {"t": "2 hours = how many minutes?", "n": 120, "u": "minutes", "k": "2*60", "e": "Each hour is 60 minutes: 60 + 60."},
 {"t": "How many days are there in July and August together?", "n": 62, "u": "days", "k": "31+31", "e": "July has 31 days and so does August."},
 {"t": "15 July is a Monday. July has 31 days. Which day is 15 August?", "o": ["Thursday", "Monday", "Wednesday", "Friday"], "e": "15 July → 15 August is 31 days = 4 weeks + 3 days, so move 3 days on from Monday."},
-{"t": "Parv was born on 29 February 2016. How many times will 29 February come after his birth, up to the end of 2028?", "n": 3, "k": "len([y for y in range(2017,2029) if y%4==0])", "e": "29 February only comes in leap years: 2020, 2024 and 2028."}
+{"t": "Parv was born on 29 February 2016. After the day he was born, how many more times does 29 February come, up to the end of 2028?", "n": 3, "k": "len([y for y in range(2017,2029) if y%4==0])", "e": "29 February only comes in leap years: 2020, 2024 and 2028."}
 ]},
 {"q": [
 {"t": "School assembly ends at 8:15 AM. Then there are 4 periods of 40 minutes each with no break. When does the 4th period end?", "o": ["10:55 AM", "10:15 AM", "12:15 PM", "9:55 AM"], "e": "4 × 40 = 160 minutes = 2 hours 40 minutes; 8:15 + 2 hours = 10:15, + 40 minutes = 10:55."},
 {"t": "A biscuit packet was made on 10 January 2025 and is safe for 6 months. Until which date is it safe?", "o": ["10 July 2025", "10 June 2025", "10 August 2025", "10 January 2026"], "e": "Count 6 months on from January: Feb, Mar, Apr, May, Jun, Jul."},
 {"t": "A train leaves at 21:30 and the journey takes 3 hours 45 minutes. When does it arrive?", "o": ["1:15 AM the next day", "12:75 AM", "11:15 PM", "1:15 PM the next day"], "e": "21:30 + 3 hours = 00:30 (just after midnight), + 45 minutes = 01:15, which is 1:15 AM."},
-{"t": "The doctor sleeps from 10 PM to 5 AM. How many hours does she sleep?", "n": 7, "u": "hours", "k": "2+5", "e": "10 PM → 12 midnight is 2 hours, and midnight → 5 AM is 5 hours."},
+{"t": "The doctor goes to sleep at 10 PM and wakes up at 6 AM. How many hours does she sleep?", "n": 8, "u": "hours", "k": "2+6", "e": "10 PM → 12 midnight is 2 hours, and midnight → 6 AM is 6 hours."},
 {"t": "A month has 30 days and its 1st is a Sunday. How many Sundays are in that month?", "n": 5, "k": "len(range(1,31,7))", "e": "The Sundays fall on the 1st, 8th, 15th, 22nd and 29th."},
 {"t": "1 January 2025 was a Wednesday. January has 31 days. Which day was 1 February 2025?", "o": ["Saturday", "Wednesday", "Friday", "Sunday"], "e": "31 days = 4 weeks + 3 days, so count 3 days on from Wednesday: Thursday, Friday, Saturday."},
 {"t": "Mini reads for 15 minutes every day for 4 weeks. How many hours does she read in all?", "n": 7, "u": "hours", "k": "15*28//60", "e": "4 weeks = 28 days; 28 × 15 minutes = 420 minutes, and every 60 minutes make an hour: 7 hours."},

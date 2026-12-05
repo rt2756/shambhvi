@@ -463,16 +463,40 @@ manifest would show a blank page. `check_notes.py` already picks up `content/cla
   The class 4 notes page, its manifest (starts empty), the Maths tab and the `index.html` card were added first.
 - [ ] Ch 1 Shapes around us
 - [ ] Ch 2 Hide and seek
-- [ ] Ch 3 Pattern around us
+- [x] Ch 3 Patterns around us (session C)
+  - 2026-12-05: `content/class4/math/3.pattern-around-us.md` (26 Check yourself + 12 exercises, ~5,300 words,
+    22 figures from `class4_math_3.py`). Book pp 34-38 (book title *Patterns Around Us*; file name kept), no answer key.
+    Play-money patterns, pairing buttons and colouring the 1-100 chart became Try this; the last page gives 7 end
+    questions, plus 5 of our own (odd/even, pairs, rows, trays, fewest coins). 0 problems. Test clarity pass: title
+    matches the book; two stems no longer give Gundappa a different tree count from the notes. Commit `bee31ac`.
 - [ ] Ch 4 Thousands around us
 - [ ] Ch 5 Sharing and measuring
-- [ ] Ch 6 Measuring length
+- [x] Ch 6 Measuring length (session C)
+  - 2026-12-05: `content/class4/math/6.measuring-length.md` (47 Check yourself + 10 exercises, ~5,900 words,
+    18 figures from `class4_math_6.py`). Book pp 80-94, no answer key. **Book slip:** the wells question's "800 m"
+    should be 800 cm. Objects on a ruler, the hand estimate, the heights table, the treasure map and the gardens are
+    our own; the 1/5/10 m lines, long jump, toy-car ramp, plant growth and perimeter estimates became Try this.
+    3 end questions from the last Let Us Do + 7 of our own. 0 problems. Test clarity pass: the Ramu/Shamu height
+    question renamed (Arjun/Bela) so it can't contradict the notes' 120 cm. Commit `9bc63f5`.
 - [ ] Ch 7 The cleanest village
 - [ ] Ch 8 Weigh it, pour it
-- [ ] Ch 9 Equal groups
+- [x] Ch 9 Equal groups (session C)
+  - 2026-12-05: `content/class4/math/9.equal-groups.md` (85 Check yourself + 21 exercises, ~8,400 words,
+    23 figures from `class4_math_9.py`). Book pp 128-148, no answer key. Read from renders: food on stones 45, 52,
+    84, 104 (cat and rat meet at 24); marigolds 11×3, strawberries 16×6; cupcake trays 6×3 and 6×6; bead patchwork
+    16×10; 58 wheels into tempos, 108 people in 9 boats. The hidden-sentence chart is our own 6×6 grid. The 15/150/300
+    and 4/20/100 division patterns are deliberate ×2 and ×5 steps, not slips. No book slip found. 0 problems. Test
+    clarity pass: 4 stems reworded (tempos "get all their wheels from", cow legs, "a fish", "hill train"); no wrong
+    keys. Commit `f3968c7`.
 - [ ] Ch 10 Elephants, tigers and leopards
 - [ ] Ch 11 Fun with symmetry
-- [ ] Ch 12 Ticking clocks and turning calendar
+- [x] Ch 12 Ticking clocks and turning calendar (session C)
+  - 2026-12-05: `content/class4/math/12.ticking-clocks-and-turning-calendar.md` (35 Check yourself + 10 exercises,
+    ~6,200 words, 15 figures from `class4_math_12.py`). Book pp 175-183, no answer key. The biscuit wrapper became
+    worked examples on our own packet; other calendars, boiling milk and filling a bucket became Try this; the AM/PM
+    table is a worked example. Let Us Check gives 3 end questions + 7 of our own. 0 problems. Test clarity pass: the
+    29 February question now says "after the day he was born"; the doctor's sleep made 10 PM to 6 AM (8 hours) to
+    match the notes. Commit `eaecd36`.
 - [ ] Ch 13 The transport museum
 - [ ] Ch 14 Data handling
 

@@ -26,7 +26,7 @@
 {"t": "6 m = how many centimetres?", "n": 600, "u": "cm", "k": "6*100", "e": "6 groups of 100 cm."}
 ]},
 {"q": [
-{"t": "Ramu is 1 m 25 cm tall and Shamu is 118 cm tall. How much taller is Ramu (in cm)?", "n": 7, "u": "cm", "k": "125-118", "e": "Change Ramu’s height to cm first: 125 cm − 118 cm = 7 cm."},
+{"t": "Arjun is 1 m 25 cm tall and Bela is 118 cm tall. How much taller is Arjun (in cm)?", "n": 7, "u": "cm", "k": "125-118", "e": "Change Arjun’s height to cm first: 125 cm − 118 cm = 7 cm."},
 {"t": "A square garden has sides of 5 m. How much fencing goes all the way round it (in m)?", "n": 20, "u": "m", "k": "4*5", "e": "The fence follows the boundary: 4 sides of 5 m."},
 {"t": "A square has a perimeter of 20 cm. How long is each side (in cm)?", "n": 5, "u": "cm", "k": "20//4", "e": "A square has 4 equal sides sharing the 20 cm: 20 ÷ 4."},
 {"t": "Your hand is 15 cm long. A desk is 6 hand-lengths long. How long is the desk (in cm)?", "n": 90, "u": "cm", "k": "6*15", "e": "6 lots of 15 cm: 15 + 15 + 15 + 15 + 15 + 15 = 90."},
