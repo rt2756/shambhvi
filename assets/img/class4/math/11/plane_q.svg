@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 905 216" width="905" height="216" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<polygon points="51.2,174.0 171.2,174.0 171.2,14.0 51.2,14.0" fill="#b2ebf2" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<line x1="111.2" y1="174.0" x2="111.2" y2="14.0" stroke="#cfd8dc" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="3 3"/>
+<text x="111.2" y="200.2" font-size="12" fill="#263238" text-anchor="middle" font-weight="bold">1. sheet, folded and opened</text>
+<polygon points="281.2,174.0 401.2,174.0 401.2,74.0 341.2,14.0 281.2,74.0" fill="#b2ebf2" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="341.2" y="200.2" font-size="12" fill="#263238" text-anchor="middle" font-weight="bold">2. top corners folded in</text>
+<polygon points="511.2,174.0 631.2,174.0 631.2,134.0 571.2,14.0 511.2,134.0" fill="#b2ebf2" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="571.2" y="200.2" font-size="12" fill="#263238" text-anchor="middle" font-weight="bold">3. folded in again</text>
+<polygon points="801.2,14.0 711.2,164.0 711.2,174.0 791.2,144.0 801.2,174.0 811.2,144.0 891.2,174.0 891.2,164.0" fill="#b2ebf2" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="801.2" y="200.2" font-size="12" fill="#263238" text-anchor="middle" font-weight="bold">4. the finished plane</text>
+</svg>

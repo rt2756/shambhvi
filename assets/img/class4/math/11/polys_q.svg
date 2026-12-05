@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 736 344" width="736" height="344" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<polygon points="86.0,14.0 41.0,92.0 131.0,92.0" fill="#ffd54f" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="86.0" y="158.6" font-size="12" fill="#263238" text-anchor="middle" font-weight="bold">equal-sided triangle</text>
+<polygon points="197.0,105.0 275.0,105.0 275.0,27.0 197.0,27.0" fill="#64b5f6" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="236.0" y="158.6" font-size="12" fill="#263238" text-anchor="middle" font-weight="bold">square</text>
+<polygon points="328.8,97.2 443.2,97.2 443.2,34.8 328.8,34.8" fill="#81c784" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="386.0" y="158.6" font-size="12" fill="#263238" text-anchor="middle" font-weight="bold">rectangle</text>
+<polygon points="536.0,14.0 569.8,66.0 536.0,118.0 502.2,66.0" fill="#ffcc80" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="536.0" y="158.6" font-size="12" fill="#263238" text-anchor="middle" font-weight="bold">rhombus</text>
+<polygon points="686.0,23.1 722.4,54.3 686.0,132.3 649.6,54.3" fill="#f06292" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="686.0" y="158.6" font-size="12" fill="#263238" text-anchor="middle" font-weight="bold">kite</text>
+<polygon points="28.8,262.0 143.2,262.0 117.2,210.0 54.8,210.0" fill="#ce93d8" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="86.0" y="328.6" font-size="12" fill="#263238" text-anchor="middle" font-weight="bold">trapezium</text>
+<polygon points="178.8,262.0 267.2,262.0 293.2,210.0 204.8,210.0" fill="#80cbc4" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="236.0" y="328.6" font-size="12" fill="#263238" text-anchor="middle" font-weight="bold">parallelogram</text>
+<polygon points="357.4,259.4 443.2,259.4 357.4,189.2" fill="#ffab91" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="386.0" y="328.6" font-size="12" fill="#263238" text-anchor="middle" font-weight="bold">right triangle</text>
+<polygon points="588.0,236.0 562.0,191.0 510.0,191.0 484.0,236.0 510.0,281.0 562.0,281.0" fill="#b0bec5" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="536.0" y="328.6" font-size="12" fill="#263238" text-anchor="middle" font-weight="bold">regular hexagon</text>
+</svg>

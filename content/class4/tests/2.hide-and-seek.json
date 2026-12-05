@@ -27,7 +27,7 @@
 ]},
 {"q": [
 {"t": "A flower is 4 steps right and 3 steps up from the start. What is the fewest number of steps to reach it?", "n": 7, "k": "4+3", "e": "No step can go right and up at once, so you need at least 4 + 3 steps."},
-{"t": "The mango is 2 steps right and 3 steps up from the start. The orange is 4 steps right and 0 steps up. Which can you reach in fewer steps?", "o": ["Orange", "Mango", "Both take the same", "Neither can be reached"], "e": "Mango needs 2 + 3 = 5 steps, orange needs only 4."},
+{"t": "The mango is 3 steps right and 2 steps up from the start. The orange is 4 steps right and 0 steps up. Which can you reach in fewer steps?", "o": ["Orange", "Mango", "Both take the same", "Neither can be reached"], "e": "Mango needs 3 + 2 = 5 steps, orange needs only 4."},
 {"t": "Mini goes 4 steps right from the start, then 2 steps left and 1 step up. Where is she compared to the start?", "o": ["2 steps right and 1 step up", "6 steps right and 1 step up", "4 steps right and 1 step up", "2 steps left and 1 step up"], "e": "4 right then 2 left leaves her 2 to the right, and she went 1 up."},
 {"t": "From the start, Jagat goes 3 up, 2 right, 1 down and 4 right. How many steps would the shortest path from the start to the same spot take?", "n": 8, "k": "(2+4)+(3-1)", "e": "He ends 2 + 4 = 6 steps right and 3 − 1 = 2 steps up, so the shortest path is 6 + 2."},
 {"t": "3 matchboxes stand in a row on the ground and 1 more sits exactly on top of the middle one. How many matchbox tops do you see in the top view?", "n": 3, "k": "3", "e": "The top box covers the middle box completely, so from above you still see only 3."},
