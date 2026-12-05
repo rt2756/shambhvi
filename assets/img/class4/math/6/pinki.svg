@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 486 114" width="486" height="114" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<polygon points="14.0,46.0 314.0,46.0 314.0,34.0 14.0,34.0" fill="#90caf9" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="314.0,46.0 374.0,46.0 374.0,34.0 314.0,34.0" fill="#ef9a9a" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="164.0" y="30.6" font-size="13" fill="#263238" text-anchor="middle" font-weight="bold">100 cm</text>
+<text x="344.0" y="30.6" font-size="13" fill="#263238" text-anchor="middle" font-weight="bold">20 cm</text>
+<polygon points="14.0,76.0 314.0,76.0 314.0,64.0 14.0,64.0" fill="#a5d6a7" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="314.0,76.0 374.0,76.0 374.0,64.0 314.0,64.0" fill="#ef9a9a" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="164.0" y="98.5" font-size="13" fill="#263238" text-anchor="middle" font-weight="bold">1 m</text>
+<text x="344.0" y="98.5" font-size="13" fill="#263238" text-anchor="middle" font-weight="bold">20 cm</text>
+<text x="386.0" y="50.5" font-size="13" fill="#2e7d32" text-anchor="start" font-weight="bold">= 120 cm</text>
+<text x="386.0" y="80.5" font-size="13" fill="#2e7d32" text-anchor="start" font-weight="bold">= 1 m 20 cm</text>
+</svg>

@@ -1,10 +1,10 @@
 {
-"title": "3. Pattern Around Us",
+"title": "3. Patterns Around Us",
 "tests": [
 {"q": [
 {"t": "Is 14 even or odd?", "o": ["Even", "Odd"], "e": "14 things can be put into 7 pairs with none left over, so 14 is even."},
 {"t": "Is 27 even or odd?", "o": ["Odd", "Even"], "e": "Pairing 27 things leaves 1 left over, so 27 is odd."},
-{"t": "Gundappa has 4 rows of coconut trees with 5 trees in each row. How many trees are there?", "n": 20, "k": "4*5", "e": "4 equal rows of 5: 5 + 5 + 5 + 5 = 20."},
+{"t": "A farmer has 4 rows of coconut trees with 5 trees in each row. How many trees are there?", "n": 20, "k": "4*5", "e": "4 equal rows of 5: 5 + 5 + 5 + 5 = 20."},
 {"t": "How much money is 3 notes of ₹10 and 2 coins of ₹5 (in ₹)?", "n": 40, "u": "₹", "k": "3*10+2*5", "e": "₹30 from the notes and ₹10 from the coins."},
 {"t": "Which of these numbers is even?", "o": ["36", "41", "53", "19"], "e": "A number is even when its ones digit is 0, 2, 4, 6 or 8 — 36 ends in 6."},
 {"t": "The number just after an odd number is always:", "o": ["Even", "Odd", "Zero", "A hundred"], "e": "Odd means one left over without a partner; adding 1 gives that one a partner, so the next number is even."},
@@ -38,7 +38,7 @@
 {"t": "Using only ₹10, ₹5, ₹2 and ₹1 coins, what is the fewest number of coins that make ₹36?", "n": 5, "k": "3+1+1", "e": "Use the biggest coins first: three ₹10 (₹30), one ₹5 (₹35), one ₹1 (₹36) — 5 coins."}
 ]},
 {"q": [
-{"t": "Gundappa has 6 rows of 8 coconut trees. He plucks 5 coconuts from each tree. How many coconuts does he pluck?", "n": 240, "k": "6*8*5", "e": "There are 6 × 8 = 48 trees, and 48 groups of 5 coconuts make 240."},
+{"t": "A farmer has 6 rows of 8 coconut trees. She plucks 5 coconuts from each tree. How many coconuts does he pluck?", "n": 240, "k": "6*8*5", "e": "There are 6 × 8 = 48 trees, and 48 groups of 5 coconuts make 240."},
 {"t": "4 trays are stacked. Each tray has 3 rows of 4 laddoos and 2 rows of 4 pedas. How many sweets in all?", "n": 80, "k": "4*(3*4+2*4)", "e": "One tray has 12 laddoos + 8 pedas = 20 sweets, and 4 trays have 80."},
 {"t": "Using two different digits from 3, 4 and 7, how many even 2-digit numbers can you make?", "n": 2, "k": "len([a*10+b for a in (3,4,7) for b in (3,4,7) if a!=b and b%2==0])", "e": "An even number must end in 4, so the numbers are 34 and 74."},
 {"t": "Using the digits 2, 5 and 8 once each, how many 3-digit odd numbers can you make?", "n": 2, "k": "2", "e": "An odd number must end in 5; the other two digits can go 2-8 or 8-2: 285 and 825."},
