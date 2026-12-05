@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 908 278" width="908" height="278" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<polygon points="54.0,194.0 174.0,194.0 174.0,34.0 54.0,34.0" fill="#b2ebf2" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<line x1="114.0" y1="194.0" x2="114.0" y2="34.0" stroke="#cfd8dc" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="3 3"/>
+<line x1="14.0" y1="114.0" x2="214.0" y2="114.0" stroke="#d32f2f" stroke-width="2" stroke-linecap="round" stroke-dasharray="7 5"/>
+<line x1="114.0" y1="214.0" x2="114.0" y2="14.0" stroke="#d32f2f" stroke-width="2" stroke-linecap="round" stroke-dasharray="7 5"/>
+<text x="114.0" y="220.2" font-size="12" fill="#263238" text-anchor="middle" font-weight="bold">1. sheet, folded and opened</text>
+<polygon points="284.0,194.0 404.0,194.0 404.0,94.0 344.0,34.0 284.0,94.0" fill="#b2ebf2" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<line x1="344.0" y1="222.0" x2="344.0" y2="22.0" stroke="#d32f2f" stroke-width="2" stroke-linecap="round" stroke-dasharray="7 5"/>
+<text x="344.0" y="220.2" font-size="12" fill="#263238" text-anchor="middle" font-weight="bold">2. top corners folded in</text>
+<polygon points="514.0,194.0 634.0,194.0 634.0,154.0 574.0,34.0 514.0,154.0" fill="#b2ebf2" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<line x1="574.0" y1="246.0" x2="574.0" y2="46.0" stroke="#d32f2f" stroke-width="2" stroke-linecap="round" stroke-dasharray="7 5"/>
+<text x="574.0" y="220.2" font-size="12" fill="#263238" text-anchor="middle" font-weight="bold">3. folded in again</text>
+<polygon points="804.0,34.0 714.0,184.0 714.0,194.0 794.0,164.0 804.0,194.0 814.0,164.0 894.0,194.0 894.0,184.0" fill="#b2ebf2" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<line x1="804.0" y1="264.0" x2="804.0" y2="64.0" stroke="#d32f2f" stroke-width="2" stroke-linecap="round" stroke-dasharray="7 5"/>
+<text x="804.0" y="220.2" font-size="12" fill="#263238" text-anchor="middle" font-weight="bold">4. the finished plane</text>
+</svg>

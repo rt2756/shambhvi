@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 888 361" width="888" height="361" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<polygon points="20.0,282.8 116.0,282.8 116.0,186.8 20.0,186.8" fill="#d1c4e9" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<line x1="20.0" y1="206.0" x2="39.2" y2="218.8" stroke="#d32f2f" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="39.2" y1="218.8" x2="96.8" y2="218.8" stroke="#d32f2f" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="96.8" y1="218.8" x2="116.0" y2="206.0" stroke="#d32f2f" stroke-width="2.6" stroke-linecap="round"/>
+<text x="68.0" y="305.0" font-size="12" fill="#263238" text-anchor="middle" font-weight="bold">1. mark the cut</text>
+<polygon points="170.0,282.8 266.0,282.8 266.0,206.0 246.8,218.8 189.2,218.8 170.0,206.0" fill="#d1c4e9" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="170.0,326.0 189.2,338.8 246.8,338.8 266.0,326.0 266.0,306.8 170.0,306.8" fill="#b39ddb" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="218.0" y="345.0" font-size="12" fill="#263238" text-anchor="middle" font-weight="bold">2. cut, slide the top piece down</text>
+<polygon points="350.0,206.0 369.2,218.8 426.8,218.8 446.0,206.0 446.0,110.0 426.8,122.8 369.2,122.8 350.0,110.0" fill="#d1c4e9" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="382.0" cy="148.4" r="3.6" fill="#263238"/>
+<circle cx="414.0" cy="148.4" r="3.6" fill="#263238"/>
+<text x="398.0" y="305.0" font-size="12" fill="#263238" text-anchor="middle" font-weight="bold">3. the cat tile</text>
+<polygon points="490.0,206.0 509.2,218.8 566.8,218.8 586.0,206.0 586.0,110.0 566.8,122.8 509.2,122.8 490.0,110.0" fill="#d1c4e9" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="522.0" cy="148.4" r="3.6" fill="#263238"/>
+<circle cx="554.0" cy="148.4" r="3.6" fill="#263238"/>
+<polygon points="490.0,110.0 509.2,122.8 566.8,122.8 586.0,110.0 586.0,14.0 566.8,26.8 509.2,26.8 490.0,14.0" fill="#ffe082" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="522.0" cy="52.4" r="3.6" fill="#263238"/>
+<circle cx="554.0" cy="52.4" r="3.6" fill="#263238"/>
+<polygon points="586.0,206.0 605.2,218.8 662.8,218.8 682.0,206.0 682.0,110.0 662.8,122.8 605.2,122.8 586.0,110.0" fill="#ffe082" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="618.0" cy="148.4" r="3.6" fill="#263238"/>
+<circle cx="650.0" cy="148.4" r="3.6" fill="#263238"/>
+<polygon points="586.0,110.0 605.2,122.8 662.8,122.8 682.0,110.0 682.0,14.0 662.8,26.8 605.2,26.8 586.0,14.0" fill="#a5d6a7" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="618.0" cy="52.4" r="3.6" fill="#263238"/>
+<circle cx="650.0" cy="52.4" r="3.6" fill="#263238"/>
+<polygon points="682.0,206.0 701.2,218.8 758.8,218.8 778.0,206.0 778.0,110.0 758.8,122.8 701.2,122.8 682.0,110.0" fill="#a5d6a7" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="714.0" cy="148.4" r="3.6" fill="#263238"/>
+<circle cx="746.0" cy="148.4" r="3.6" fill="#263238"/>
+<polygon points="682.0,110.0 701.2,122.8 758.8,122.8 778.0,110.0 778.0,14.0 758.8,26.8 701.2,26.8 682.0,14.0" fill="#90caf9" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="714.0" cy="52.4" r="3.6" fill="#263238"/>
+<circle cx="746.0" cy="52.4" r="3.6" fill="#263238"/>
+<polygon points="778.0,206.0 797.2,218.8 854.8,218.8 874.0,206.0 874.0,110.0 854.8,122.8 797.2,122.8 778.0,110.0" fill="#90caf9" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="810.0" cy="148.4" r="3.6" fill="#263238"/>
+<circle cx="842.0" cy="148.4" r="3.6" fill="#263238"/>
+<polygon points="778.0,110.0 797.2,122.8 854.8,122.8 874.0,110.0 874.0,14.0 854.8,26.8 797.2,26.8 778.0,14.0" fill="#d1c4e9" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="810.0" cy="52.4" r="3.6" fill="#263238"/>
+<circle cx="842.0" cy="52.4" r="3.6" fill="#263238"/>
+<text x="682.0" y="305.0" font-size="12" fill="#263238" text-anchor="middle" font-weight="bold">4. the tiles fit: no gaps, no overlaps</text>
+</svg>
