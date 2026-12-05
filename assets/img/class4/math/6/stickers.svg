@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 528 100" width="528" height="100" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<polygon points="15.0,52.0 63.0,52.0 63.0,38.0 15.0,38.0" fill="#f8bbd0" stroke="#7b1fa2" stroke-width="2" stroke-linejoin="round"/>
+<text x="39.0" y="52.5" font-size="10" fill="#263238" text-anchor="middle" font-weight="bold">1</text>
+<polygon points="65.0,52.0 113.0,52.0 113.0,38.0 65.0,38.0" fill="#b39ddb" stroke="#7b1fa2" stroke-width="2" stroke-linejoin="round"/>
+<text x="89.0" y="52.5" font-size="10" fill="#263238" text-anchor="middle" font-weight="bold">2</text>
+<polygon points="115.0,52.0 163.0,52.0 163.0,38.0 115.0,38.0" fill="#f8bbd0" stroke="#7b1fa2" stroke-width="2" stroke-linejoin="round"/>
+<text x="139.0" y="52.5" font-size="10" fill="#263238" text-anchor="middle" font-weight="bold">3</text>
+<polygon points="165.0,52.0 213.0,52.0 213.0,38.0 165.0,38.0" fill="#b39ddb" stroke="#7b1fa2" stroke-width="2" stroke-linejoin="round"/>
+<text x="189.0" y="52.5" font-size="10" fill="#263238" text-anchor="middle" font-weight="bold">4</text>
+<polygon points="215.0,52.0 263.0,52.0 263.0,38.0 215.0,38.0" fill="#f8bbd0" stroke="#7b1fa2" stroke-width="2" stroke-linejoin="round"/>
+<text x="239.0" y="52.5" font-size="10" fill="#263238" text-anchor="middle" font-weight="bold">5</text>
+<polygon points="265.0,52.0 313.0,52.0 313.0,38.0 265.0,38.0" fill="#b39ddb" stroke="#7b1fa2" stroke-width="2" stroke-linejoin="round"/>
+<text x="289.0" y="52.5" font-size="10" fill="#263238" text-anchor="middle" font-weight="bold">6</text>
+<polygon points="315.0,52.0 363.0,52.0 363.0,38.0 315.0,38.0" fill="#f8bbd0" stroke="#7b1fa2" stroke-width="2" stroke-linejoin="round"/>
+<text x="339.0" y="52.5" font-size="10" fill="#263238" text-anchor="middle" font-weight="bold">7</text>
+<polygon points="365.0,52.0 413.0,52.0 413.0,38.0 365.0,38.0" fill="#b39ddb" stroke="#7b1fa2" stroke-width="2" stroke-linejoin="round"/>
+<text x="389.0" y="52.5" font-size="10" fill="#263238" text-anchor="middle" font-weight="bold">8</text>
+<polygon points="415.0,52.0 463.0,52.0 463.0,38.0 415.0,38.0" fill="#f8bbd0" stroke="#7b1fa2" stroke-width="2" stroke-linejoin="round"/>
+<text x="439.0" y="52.5" font-size="10" fill="#263238" text-anchor="middle" font-weight="bold">9</text>
+<polygon points="465.0,52.0 513.0,52.0 513.0,38.0 465.0,38.0" fill="#b39ddb" stroke="#7b1fa2" stroke-width="2" stroke-linejoin="round"/>
+<text x="489.0" y="52.5" font-size="10" fill="#263238" text-anchor="middle" font-weight="bold">10</text>
+<line x1="14.0" y1="56.0" x2="514.0" y2="56.0" stroke="#263238" stroke-width="2" stroke-linecap="round"/>
+<line x1="14.0" y1="64.0" x2="14.0" y2="56.0" stroke="#263238" stroke-width="2" stroke-linecap="round"/>
+<text x="14.0" y="84.5" font-size="13" fill="#263238" text-anchor="middle" font-weight="bold">0 m</text>
+<line x1="264.0" y1="64.0" x2="264.0" y2="56.0" stroke="#263238" stroke-width="2" stroke-linecap="round"/>
+<text x="264.0" y="84.5" font-size="13" fill="#263238" text-anchor="middle" font-weight="bold">1 m</text>
+<line x1="514.0" y1="64.0" x2="514.0" y2="56.0" stroke="#263238" stroke-width="2" stroke-linecap="round"/>
+<text x="514.0" y="84.5" font-size="13" fill="#263238" text-anchor="middle" font-weight="bold">2 m</text>
+<text x="264.0" y="30.6" font-size="13" fill="#2e7d32" text-anchor="middle" font-weight="bold">10 stickers of 20 cm = 200 cm = 2 m</text>
+</svg>
