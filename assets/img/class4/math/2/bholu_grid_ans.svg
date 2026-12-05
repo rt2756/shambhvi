@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 284 260" width="284" height="260" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<polygon points="60.0,224.0 130.0,224.0 130.0,154.0 60.0,154.0" fill="#ffffff" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="60.0,154.0 130.0,154.0 130.0,84.0 60.0,84.0" fill="#ffffff" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="60.0,84.0 130.0,84.0 130.0,14.0 60.0,14.0" fill="#ffffff" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="130.0,224.0 200.0,224.0 200.0,154.0 130.0,154.0" fill="#ffffff" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="130.0,154.0 200.0,154.0 200.0,84.0 130.0,84.0" fill="#ffffff" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="130.0,84.0 200.0,84.0 200.0,14.0 130.0,14.0" fill="#ffffff" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="200.0,224.0 270.0,224.0 270.0,154.0 200.0,154.0" fill="#ffffff" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="200.0,154.0 270.0,154.0 270.0,84.0 200.0,84.0" fill="#ffffff" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="200.0,84.0 270.0,84.0 270.0,14.0 200.0,14.0" fill="#ffffff" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="95.0" y="244.2" font-size="12" fill="#263238" text-anchor="middle" font-weight="bold">Column 1</text>
+<text x="165.0" y="244.2" font-size="12" fill="#263238" text-anchor="middle" font-weight="bold">Column 2</text>
+<text x="235.0" y="244.2" font-size="12" fill="#263238" text-anchor="middle" font-weight="bold">Column 3</text>
+<text x="50.0" y="193.2" font-size="12" fill="#263238" text-anchor="end" font-weight="bold">Row 1</text>
+<text x="50.0" y="123.2" font-size="12" fill="#263238" text-anchor="end" font-weight="bold">Row 2</text>
+<text x="50.0" y="53.2" font-size="12" fill="#263238" text-anchor="end" font-weight="bold">Row 3</text>
+<polygon points="109.0,183.0 108.8,180.6 108.2,178.2 107.1,176.0 105.7,174.0 104.0,172.3 102.0,170.9 99.8,169.8 97.4,169.2 95.0,169.0 92.6,169.2 90.2,169.8 88.0,170.9 86.0,172.3 84.3,174.0 82.9,176.0 81.8,178.2 81.2,180.6 81.0,183.0 81.2,185.4 81.8,187.8 82.9,190.0 84.3,192.0 86.0,193.7 88.0,195.1 90.2,196.2 92.6,196.8 95.0,197.0 97.4,196.8 99.8,196.2 102.0,195.1 104.0,193.7 105.7,192.0 107.1,190.0 108.2,187.8 108.8,185.4" fill="#ffffff" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="95.0,176.7 89.0,181.1 91.3,188.1 98.7,188.1 101.0,181.1" fill="#263238" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="95.0" y="216.8" font-size="11" fill="#8a969c" text-anchor="middle">ball</text>
+<polygon points="221.0,50.0 249.0,50.0 249.0,36.0 221.0,36.0" fill="#f8bbd0" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="237.0,50.0 249.0,50.0 249.0,36.0 237.0,36.0" fill="#4fc3f7" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="235.0" y="76.8" font-size="11" fill="#8a969c" text-anchor="middle">eraser</text>
+<polygon points="75.0,47.0 107.0,47.0 115.0,43.0 107.0,39.0 75.0,39.0" fill="#fbc02d" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="95.0" y="76.8" font-size="11" fill="#8a969c" text-anchor="middle">pencil</text>
+<polygon points="177.0,113.0 176.8,110.9 176.3,108.9 175.4,107.0 174.2,105.3 172.7,103.8 171.0,102.6 169.1,101.7 167.1,101.2 165.0,101.0 162.9,101.2 160.9,101.7 159.0,102.6 157.3,103.8 155.8,105.3 154.6,107.0 153.7,108.9 153.2,110.9 153.0,113.0 153.2,115.1 153.7,117.1 154.6,119.0 155.8,120.7 157.3,122.2 159.0,123.4 160.9,124.3 162.9,124.8 165.0,125.0 167.1,124.8 169.1,124.3 171.0,123.4 172.7,122.2 174.2,120.7 175.4,119.0 176.3,117.1 176.8,115.1" fill="#e53935" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<line x1="165.0" y1="101.0" x2="168.0" y2="94.0" stroke="#388e3c" stroke-width="2.4" stroke-linecap="round"/>
+<text x="165.0" y="146.8" font-size="11" fill="#8a969c" text-anchor="middle">apple</text>
+<polygon points="158.0,59.0 172.0,59.0 172.0,35.0 158.0,35.0" fill="#4fc3f7" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="161.0,35.0 169.0,35.0 169.0,28.0 161.0,28.0" fill="#1565c0" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="165.0" y="76.8" font-size="11" fill="#8a969c" text-anchor="middle">water bottle</text>
+</svg>

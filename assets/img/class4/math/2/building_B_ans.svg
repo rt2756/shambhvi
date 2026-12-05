@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 408 102" width="408" height="102" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<polygon points="27.0,66.0 53.0,66.0 53.0,40.0 27.0,40.0" fill="#ffffff" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="27.0,40.0 53.0,40.0 53.0,14.0 27.0,14.0" fill="#ffffff" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="53.0,66.0 79.0,66.0 79.0,40.0 53.0,40.0" fill="#ffffff" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="53.0" y="86.5" font-size="13" fill="#263238" text-anchor="middle" font-weight="bold">front view</text>
+<polygon points="147.0,66.0 173.0,66.0 173.0,40.0 147.0,40.0" fill="#ffffff" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="147.0,40.0 173.0,40.0 173.0,14.0 147.0,14.0" fill="#ffffff" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="173.0,66.0 199.0,66.0 199.0,40.0 173.0,40.0" fill="#ffffff" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="173.0" y="86.5" font-size="13" fill="#263238" text-anchor="middle" font-weight="bold">top view</text>
+<polygon points="267.0,66.0 293.0,66.0 293.0,40.0 267.0,40.0" fill="#ffffff" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="293.0,66.0 319.0,66.0 319.0,40.0 293.0,40.0" fill="#ffffff" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="293.0,40.0 319.0,40.0 319.0,14.0 293.0,14.0" fill="#ffffff" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="293.0" y="86.5" font-size="13" fill="#263238" text-anchor="middle" font-weight="bold">side view (from the right)</text>
+</svg>
