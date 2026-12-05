@@ -40,7 +40,7 @@
 {"q": [
 {"t": "A bus leaves with 46 people. At the first stop 18 get off and 25 get on. At the second stop 30 get off. How many are on the bus now?", "n": 23, "k": "46-18+25-30", "e": "46 − 18 = 28; 28 + 25 = 53; 53 − 30 = 23."},
 {"t": "Books have 145, 210, 64 and 88 pages. Asha has finished the 145-page and 64-page books and 30 pages of the 210-page book. How many pages are left to read?", "n": 268, "k": "(145+210+64+88)-(145+64+30)", "e": "All books have 507 pages; she has read 145 + 64 + 30 = 239; 507 − 239 = 268."},
-{"t": "Beans cost ₹40 a kg and potatoes ₹37 a kg. Mother buys 2 kg of beans and 1 kg of potatoes and pays ₹200. What balance does she get (in ₹)?", "n": 83, "u": "₹", "k": "200-(40+40+37)", "e": "Cost = 40 + 40 + 37 = ₹117, and 200 − 117 = 83."},
+{"t": "At another shop, beans cost ₹40 a kg and potatoes ₹37 a kg. Mother buys 2 kg of beans and 1 kg of potatoes and pays ₹200. What balance does she get (in ₹)?", "n": 83, "u": "₹", "k": "200-(40+40+37)", "e": "Cost = 40 + 40 + 37 = ₹117, and 200 − 117 = 83."},
 {"t": "A dance school has 86 boys and 79 girls. 27 more girls join and 12 boys leave. How many children are there now?", "n": 180, "k": "(86-12)+(79+27)", "e": "Boys: 86 − 12 = 74. Girls: 79 + 27 = 106. Total: 74 + 106 = 180."},
 {"t": "Two numbers add up to 856. One of them is 479. What is the other?", "n": 377, "k": "856-479", "e": "If 479 + ? = 856, then ? = 856 − 479."},
 {"t": "Lou has ₹245 in his piggy bank. He gets ₹180 more and then spends ₹268. How much is left (in ₹)?", "n": 157, "u": "₹", "k": "245+180-268", "e": "245 + 180 = 425, and 425 − 268 = 157."},
