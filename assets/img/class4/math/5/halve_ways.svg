@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 662 130" width="662" height="130" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<polygon points="14.0,94.0 74.0,94.0 74.0,14.0 14.0,14.0" fill="#a5d6a7" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="74.0,94.0 134.0,94.0 134.0,14.0 74.0,14.0" fill="#ffffff" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="74.0" y="114.2" font-size="12" fill="#263238" text-anchor="middle">down the middle</text>
+<polygon points="294.0,54.0 294.0,14.0 174.0,14.0 174.0,54.0" fill="#a5d6a7" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="174.0,94.0 294.0,94.0 294.0,54.0 174.0,54.0" fill="#ffffff" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="234.0" y="114.2" font-size="12" fill="#263238" text-anchor="middle">across the middle</text>
+<polygon points="334.0,94.0 334.0,94.0 454.0,14.0 454.0,14.0 334.0,14.0" fill="#a5d6a7" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="334.0,94.0 454.0,94.0 454.0,14.0 454.0,14.0 334.0,94.0" fill="#ffffff" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="394.0" y="114.2" font-size="12" fill="#263238" text-anchor="middle">corner to corner</text>
+<polygon points="494.0,94.0 524.0,94.0 584.0,14.0 494.0,14.0" fill="#a5d6a7" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="524.0,94.0 614.0,94.0 614.0,14.0 584.0,14.0" fill="#ffffff" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="554.0" y="114.2" font-size="12" fill="#263238" text-anchor="middle">any slant through the centre</text>
+</svg>

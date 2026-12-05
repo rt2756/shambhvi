@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 495 260" width="495" height="260" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<polygon points="21.2,94.0 51.2,94.0 51.2,14.0 21.2,14.0" fill="#a5d6a7" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="51.2,94.0 81.2,94.0 81.2,14.0 51.2,14.0" fill="#ffffff" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="81.2,94.0 111.2,94.0 111.2,14.0 81.2,14.0" fill="#ffffff" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="111.2,94.0 141.2,94.0 141.2,14.0 111.2,14.0" fill="#ffffff" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="81.2" y="114.2" font-size="12" fill="#263238" text-anchor="middle">4 strips standing up</text>
+<polygon points="191.2,94.0 311.2,94.0 311.2,74.0 191.2,74.0" fill="#a5d6a7" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="191.2,74.0 311.2,74.0 311.2,54.0 191.2,54.0" fill="#ffffff" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="191.2,54.0 311.2,54.0 311.2,34.0 191.2,34.0" fill="#ffffff" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="191.2,34.0 311.2,34.0 311.2,14.0 191.2,14.0" fill="#ffffff" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="251.2" y="114.2" font-size="12" fill="#263238" text-anchor="middle">4 strips lying down</text>
+<polygon points="361.2,94.0 421.2,94.0 421.2,54.0 361.2,54.0" fill="#a5d6a7" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="361.2,54.0 421.2,54.0 421.2,14.0 361.2,14.0" fill="#ffffff" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="421.2,94.0 481.2,94.0 481.2,54.0 421.2,54.0" fill="#ffffff" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="421.2,54.0 481.2,54.0 481.2,14.0 421.2,14.0" fill="#ffffff" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="421.2" y="114.2" font-size="12" fill="#263238" text-anchor="middle">2 by 2</text>
+<polygon points="21.2,224.0 141.2,224.0 81.2,184.0" fill="#a5d6a7" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="141.2,224.0 141.2,144.0 81.2,184.0" fill="#ffffff" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="141.2,144.0 21.2,144.0 81.2,184.0" fill="#ffffff" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="21.2,144.0 21.2,224.0 81.2,184.0" fill="#ffffff" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="81.2" y="244.2" font-size="12" fill="#263238" text-anchor="middle">both diagonals</text>
+<polygon points="191.2,224.0 251.2,224.0 251.2,144.0" fill="#a5d6a7" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="191.2,224.0 251.2,144.0 191.2,144.0" fill="#ffffff" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="251.2,224.0 311.2,224.0 311.2,144.0" fill="#ffffff" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="251.2,224.0 311.2,144.0 251.2,144.0" fill="#ffffff" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="251.2" y="244.2" font-size="12" fill="#263238" text-anchor="middle">halves, then corner to corner</text>
+</svg>
