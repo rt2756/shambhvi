@@ -456,21 +456,46 @@ manifest would show a blank page. `check_notes.py` already picks up `content/cla
     the picture — the first draft of the maze answer named a "dead end" that actually reaches the exit.
 
 **Class 4 maths** (*Maths Mela*)
+- **Learning (parallel sessions):** each chapter session edits `content/class4/math/manifest.json` and
+  `tools/notes_coverage.json`, so whoever merges second gets conflicts in both; resolve by taking the union (manifest
+  sorted by chapter number). Have only the orchestrator push to `main`. (2026-12-05: all three sessions ended up pushing to `main` themselves; it worked, but A's first push was refused and needed a merge.)
 - 2026-12-05: **run as three parallel sessions, by the user's choice** (an exception to "one session at a time").
   Session A does Ch 1, 4, 7, 10, 13; B does Ch 2, 5, 8, 11, 14; C does Ch 3, 6, 9, 12 — one chapter, then a commit
   on its own branch (user approves), then the orchestrating session merges it and sends the next chapter. Chapter
   sessions do not edit `PLAN.md`; they report their Done note and learnings, and the orchestrator writes them here.
   The class 4 notes page, its manifest (starts empty), the Maths tab and the `index.html` card were added first.
-- [ ] Ch 1 Shapes around us
-- [ ] Ch 2 Hide and seek
+- [x] Ch 1 Shapes around us (session A)
+  - 2026-12-05: `content/class4/math/1.shapes-around-us.md` (97 Check yourself + 21 exercises, ~12,500 words,
+    56 figures from `class4_math_1.py`: 3D solids with computed hidden edges and F + V − E asserted, cube nets tested
+    by rolling, the painted cube solved over all colourings, web walks and matchstick moves found by search). Book
+    pp 1-23, no answer key. The model and street-model questions became Try this; towers, nets, carpet, wheels,
+    hidden shapes and the angle-mixture shapes are our own. **Book slip:** the Wiggly-rectangles walk from A to B is
+    impossible as drawn (the answer says so). 0 problems. Commit `0177ca2`.
+- [x] Ch 2 Hide and seek (session B)
+  - 2026-12-05: `content/class4/math/2.hide-and-seek.md` (42 Check yourself + 10 exercises, ~9,000 words, 24 figures
+    from `class4_math_2.py`: lines of sight, views of solids from 3D corners, block-building views from heights,
+    grid walks, map routes found by a shortest-way search). Book pp 24-33, no answer key; almost every question is a
+    picture, redrawn as our own with the same kind of question (yard, plan, block buildings, drone photo, sight map).
+    End: the school-map project + 9 of our own. 0 problems. Test clarity pass: Hard Q2's mango moved to 3 right,
+    2 up so it matches the grid. Commit `e51b937`.
 - [x] Ch 3 Patterns around us (session C)
   - 2026-12-05: `content/class4/math/3.pattern-around-us.md` (26 Check yourself + 12 exercises, ~5,300 words,
     22 figures from `class4_math_3.py`). Book pp 34-38 (book title *Patterns Around Us*; file name kept), no answer key.
     Play-money patterns, pairing buttons and colouring the 1-100 chart became Try this; the last page gives 7 end
     questions, plus 5 of our own (odd/even, pairs, rows, trays, fewest coins). 0 problems. Test clarity pass: title
     matches the book; two stems no longer give Gundappa a different tree count from the notes. Commit `bee31ac`.
-- [ ] Ch 4 Thousands around us
-- [ ] Ch 5 Sharing and measuring
+- [x] Ch 4 Thousands around us (session A)
+  - 2026-12-05: `content/class4/math/4.thousands-around-us.md` (119 Check yourself + 19 exercises, ~8,400 words,
+    57 figures from `class4_math_4.py`: blocks, tokens, patterns, number lines, arrow cards, our own Find Me grid).
+    Book pp 39-61, no answer key. The "1000s around us" facts got our own questions; the Find Me grid and numbers
+    are our own with the same kinds of clue. 0 problems. Test clarity pass: three stems/explanations made clearer
+    (Ones said first but written second; "3102 or 3012" put in the stem); no wrong keys. Commit `e03a082`.
+- [x] Ch 5 Sharing and measuring (session B)
+  - 2026-12-05: `content/class4/math/5.sharing-and-measuring.md` (57 Check yourself + 10 exercises, ~9,500 words,
+    30 figures from `class4_math_5.py`). Book pp 62-79, no answer key. Halves, quarters, many ways to halve, dhokla
+    shares, the fraction kit (our own chart), gardens, dosas, cookies, folding thirds; diyas became a worked example,
+    the ribbon is our own 7 cm. End: 5 from the book + 5 of our own. 0 problems. Test clarity pass: no changes.
+    Commit `bfbadf4`.
 - [x] Ch 6 Measuring length (session C)
   - 2026-12-05: `content/class4/math/6.measuring-length.md` (47 Check yourself + 10 exercises, ~5,900 words,
     18 figures from `class4_math_6.py`). Book pp 80-94, no answer key. **Book slip:** the wells question's "800 m"
@@ -478,8 +503,18 @@ manifest would show a blank page. `check_notes.py` already picks up `content/cla
     our own; the 1/5/10 m lines, long jump, toy-car ramp, plant growth and perimeter estimates became Try this.
     3 end questions from the last Let Us Do + 7 of our own. 0 problems. Test clarity pass: the Ramu/Shamu height
     question renamed (Arjun/Bela) so it can't contradict the notes' 120 cm. Commit `9bc63f5`.
-- [ ] Ch 7 The cleanest village
-- [ ] Ch 8 Weigh it, pour it
+- [x] Ch 7 The cleanest village (session A)
+  - 2026-12-05: `content/class4/math/7.the-cleanest-village.md` (52 Check yourself + 52 exercises, ~7,100 words,
+    25 figures from `class4_math_7.py`: column sums with regrouping, tokens, the magic triangle, the train route, the
+    number pair hunt, missing digits). Book pp 95-114, no answer key. The banana money amounts are our own; the
+    all-blank balance box became "make your own". 0 problems. Test clarity pass: the beans-and-potatoes question now
+    says "at another shop" so its prices can't contradict the notes. Commit `a95ca57`.
+- [x] Ch 8 Weigh it, pour it (session B)
+  - 2026-12-05: `content/class4/math/8.weigh-it-pour-it.md` (35 Check yourself + 10 exercises, ~5,800 words,
+    13 figures from `class4_math_8.py`). Book pp 115-127, no answer key. Animals in order, half pumpkin, 250 g daal,
+    the 500 g kaju katli box, monthly use and the leaking tap became worked examples; the estimate table, filling a
+    litre and catching a drip became Try this. End: 10 of our own (the chapter has no end set). 0 problems. Test
+    clarity pass: no changes. Commit `53a61c9`.
 - [x] Ch 9 Equal groups (session C)
   - 2026-12-05: `content/class4/math/9.equal-groups.md` (85 Check yourself + 21 exercises, ~8,400 words,
     23 figures from `class4_math_9.py`). Book pp 128-148, no answer key. Read from renders: food on stones 45, 52,
@@ -488,8 +523,20 @@ manifest would show a blank page. `check_notes.py` already picks up `content/cla
     and 4/20/100 division patterns are deliberate ×2 and ×5 steps, not slips. No book slip found. 0 problems. Test
     clarity pass: 4 stems reworded (tempos "get all their wheels from", cow legs, "a fish", "hill train"); no wrong
     keys. Commit `f3968c7`.
-- [ ] Ch 10 Elephants, tigers and leopards
-- [ ] Ch 11 Fun with symmetry
+- [x] Ch 10 Elephants, tigers and leopards (session A)
+  - 2026-12-05: `content/class4/math/10.elephants-tigers-and-leopards.md` (30 Check yourself + 74 exercises,
+    ~6,700 words, 26 figures from `class4_math_10.py`: NIM, the addition chart, reverse-and-add, 4-digit columns with
+    regrouping, bar pictures for more/less problems). Book pp 149-163, no answer key. Read from renders: the addition
+    chart windows, the patterns (2540 step 50, 354 step 1000, 7645 step 25), Raju's deposit slip (= ₹2045); the
+    animal-numbers map became a table. No book slip found. 0 problems. Test clarity pass: regrouping steps spelled
+    out in two explanations; Rani's ₹3578 question now lists ₹100 notes and asks for the fewest notes and coins (key
+    13 unchanged). Commit `f5cb655`.
+- [x] Ch 11 Fun with symmetry (session B)
+  - 2026-12-05: `content/class4/math/11.fun-with-symmetry.md` (24 Check yourself + 10 exercises, ~6,100 words,
+    23 figures from `class4_math_11.py`). Book pp 164-174, no answer key; almost all picture questions, redrawn as our
+    own. Ink design, Mini's fold-and-cut design and 181/686 became worked examples; tile shop Q3, the floor pattern and
+    the nature walk became Try this or a note. End: 10 of our own. 0 problems. Test clarity pass: no changes.
+    Commit `c51521c`.
 - [x] Ch 12 Ticking clocks and turning calendar (session C)
   - 2026-12-05: `content/class4/math/12.ticking-clocks-and-turning-calendar.md` (35 Check yourself + 10 exercises,
     ~6,200 words, 15 figures from `class4_math_12.py`). Book pp 175-183, no answer key. The biscuit wrapper became
@@ -497,8 +544,19 @@ manifest would show a blank page. `check_notes.py` already picks up `content/cla
     table is a worked example. Let Us Check gives 3 end questions + 7 of our own. 0 problems. Test clarity pass: the
     29 February question now says "after the day he was born"; the doctor's sleep made 10 PM to 6 AM (8 hours) to
     match the notes. Commit `eaecd36`.
-- [ ] Ch 13 The transport museum
-- [ ] Ch 14 Data handling
+- [x] Ch 13 The transport museum (session A) — **class 4 maths complete.**
+  - 2026-12-05: `content/class4/math/13.the-transport-museum.md` (52 Check yourself + 33 exercises, ~6,600 words,
+    19 figures from `class4_math_13.py`: the mystery matrix, ×10 and ×100, tables by splitting and doubling, grid
+    multiplication, division by taking away groups with remainders). Book pp 184-202, no answer key. Read from
+    renders: matrix clues 32, 42, 45, 21 (the 4th column header has no clue, so any digit works); the second 2×2
+    puzzle needs a 10. **Book slip:** the vehicle match pairs 15 sleeper coaches with 864, but 864 ÷ 15 is not whole
+    (864 = 12 × 72), so ours says 12 coaches. 0 problems. Test clarity pass: no changes. Commit `206a0b3`.
+- [x] Ch 14 Data handling (session B)
+  - 2026-12-05: `content/class4/math/14.data-handling.md` (21 Check yourself + 10 exercises, ~3,900 words, 5 figures
+    from `class4_math_14.py`). Book pp 204-208 (later pages are the cut-out kit and a teachers' note), no answer key.
+    Our own pictograph-with-key questions were added because the tests use keys; the chess/cricket survey uses our
+    own sample class (the survey itself became Try this). End: 10 of our own, matching the test bank's kinds of
+    question. 0 problems. Test clarity pass: no changes. Commit `a8b208c`.
 
 **Class 2 maths** (*Joyful Mathematics*)
 - [ ] Ch 1 A day at the beach · Ch 2 Shapes around us · Ch 3 Fun with numbers · Ch 4 Shadow story
