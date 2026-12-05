@@ -456,10 +456,25 @@ manifest would show a blank page. `check_notes.py` already picks up `content/cla
     the picture — the first draft of the maze answer named a "dead end" that actually reaches the exit.
 
 **Class 4 maths** (*Maths Mela*)
-- [ ] Ch 1 Shapes around us · Ch 2 Hide and seek · Ch 3 Pattern around us · Ch 4 Thousands around us
-- [ ] Ch 5 Sharing and measuring · Ch 6 Measuring length · Ch 7 The cleanest village
-- [ ] Ch 8 Weigh it, pour it · Ch 9 Equal groups · Ch 10 Elephants, tigers and leopards
-- [ ] Ch 11 Fun with symmetry · Ch 12 Ticking clocks and turning calendar · Ch 13 The transport museum · Ch 14 Data handling
+- 2026-12-05: **run as three parallel sessions, by the user's choice** (an exception to "one session at a time").
+  Session A does Ch 1, 4, 7, 10, 13; B does Ch 2, 5, 8, 11, 14; C does Ch 3, 6, 9, 12 — one chapter, then a commit
+  on its own branch (user approves), then the orchestrating session merges it and sends the next chapter. Chapter
+  sessions do not edit `PLAN.md`; they report their Done note and learnings, and the orchestrator writes them here.
+  The class 4 notes page, its manifest (starts empty), the Maths tab and the `index.html` card were added first.
+- [ ] Ch 1 Shapes around us
+- [ ] Ch 2 Hide and seek
+- [ ] Ch 3 Pattern around us
+- [ ] Ch 4 Thousands around us
+- [ ] Ch 5 Sharing and measuring
+- [ ] Ch 6 Measuring length
+- [ ] Ch 7 The cleanest village
+- [ ] Ch 8 Weigh it, pour it
+- [ ] Ch 9 Equal groups
+- [ ] Ch 10 Elephants, tigers and leopards
+- [ ] Ch 11 Fun with symmetry
+- [ ] Ch 12 Ticking clocks and turning calendar
+- [ ] Ch 13 The transport museum
+- [ ] Ch 14 Data handling
 
 **Class 2 maths** (*Joyful Mathematics*)
 - [ ] Ch 1 A day at the beach · Ch 2 Shapes around us · Ch 3 Fun with numbers · Ch 4 Shadow story
