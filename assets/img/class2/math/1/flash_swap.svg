@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 324 110" width="324" height="110" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<polygon points="14.0,96.0 64.0,96.0 64.0,40.0 14.0,40.0" fill="#ffffff" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="39.0" y="77.8" font-size="28" fill="#263238" text-anchor="middle" font-weight="bold">3</text>
+<text x="39.0" y="30.6" font-size="13" fill="#8a969c" text-anchor="middle">Tens</text>
+<polygon points="70.0,96.0 120.0,96.0 120.0,40.0 70.0,40.0" fill="#ffffff" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="95.0" y="77.8" font-size="28" fill="#263238" text-anchor="middle" font-weight="bold">5</text>
+<text x="95.0" y="30.6" font-size="13" fill="#8a969c" text-anchor="middle">Ones</text>
+<text x="164.0" y="73.2" font-size="15" fill="#c62828" text-anchor="middle" font-weight="bold">swap</text>
+<polygon points="204.0,96.0 254.0,96.0 254.0,40.0 204.0,40.0" fill="#ffffff" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="229.0" y="77.8" font-size="28" fill="#263238" text-anchor="middle" font-weight="bold">5</text>
+<text x="229.0" y="30.6" font-size="13" fill="#8a969c" text-anchor="middle">Tens</text>
+<polygon points="260.0,96.0 310.0,96.0 310.0,40.0 260.0,40.0" fill="#ffffff" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="285.0" y="77.8" font-size="28" fill="#263238" text-anchor="middle" font-weight="bold">3</text>
+<text x="285.0" y="30.6" font-size="13" fill="#8a969c" text-anchor="middle">Ones</text>
+</svg>

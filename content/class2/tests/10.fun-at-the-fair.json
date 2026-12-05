@@ -27,7 +27,7 @@
 ]},
 {"q": [
 {"t": "Matru pays ₹10 for 3 chances at ‘pop the balloon’. How much does he pay for 9 chances?", "n": 30, "u": "₹", "k": "(9//3)*10", "e": "9 chances is 3 lots of 3 chances, and 3 × ₹10 = ₹30."},
-{"t": "A red balloon wins ₹5, a blue one ₹10 and a green one ₹2. Matru pops one of each. How much does he win?", "n": 17, "u": "₹", "k": "5+10+2", "e": "5 + 10 + 2 = 17."},
+{"t": "A blue balloon wins ₹5, a yellow one ₹10 and a red one ₹2. Matru pops one of each. How much does he win?", "n": 17, "u": "₹", "k": "5+10+2", "e": "5 + 10 + 2 = 17."},
 {"t": "You want to make ₹85. You have one ₹50 note and one ₹20 note. How many more rupees do you need?", "n": 15, "u": "₹", "k": "85-50-20", "e": "50 + 20 = 70, and 85 − 70 = 15."},
 {"t": "You have ₹50. You buy a toy for ₹28 and a ball for ₹15. How much is left?", "n": 7, "u": "₹", "k": "50-28-15", "e": "Spent 28 + 15 = 43, and 50 − 43 = 7."},
 {"t": "Which is a correct way to make ₹54?", "o": ["₹50 + ₹2 + ₹2", "₹50 + ₹5", "₹20 + ₹20 + ₹5", "₹50 + ₹2"], "e": "50 + 2 + 2 = 54. The others make 55, 45 and 52."},
@@ -41,7 +41,7 @@
 {"t": "You have ₹100. You buy a book for ₹45 and a pen for ₹30. How much is left?", "n": 25, "u": "₹", "k": "100-45-30", "e": "Spent 45 + 30 = 75, and 100 − 75 = 25."},
 {"t": "Meera has ₹43. Kanika has ₹14 more than Meera. How much do they have together?", "n": 100, "u": "₹", "k": "43+(43+14)", "e": "Kanika has 43 + 14 = 57. Together 43 + 57 = 100."},
 {"t": "You have two ₹20 notes and three ₹5 coins. You spend ₹27. How much is left?", "n": 28, "u": "₹", "k": "2*20+3*5-27", "e": "You have 40 + 15 = 55. Then 55 − 27 = 28."},
-{"t": "Matru pays ₹10 for 3 chances. He pops a blue (₹10), another blue (₹10) and a red (₹5) balloon. How much more did he win than he paid?", "n": 15, "u": "₹", "k": "10+10+5-10", "e": "He wins 10 + 10 + 5 = 25 and paid 10, so 25 − 10 = 15 more."},
+{"t": "Matru pays ₹10 for 3 chances. He pops a yellow (₹10), another yellow (₹10) and a blue (₹5) balloon. How much more did he win than he paid?", "n": 15, "u": "₹", "k": "10+10+5-10", "e": "He wins 10 + 10 + 5 = 25 and paid 10, so 25 − 10 = 15 more."},
 {"t": "Ajay had ₹58. He spent ₹48 at the market. Then his mother gave him ₹25. How much does he have now?", "n": 35, "u": "₹", "k": "58-48+25", "e": "58 − 48 = 10 left, then 10 + 25 = 35."},
 {"t": "Rita buys 5 pencils at ₹4 each and pays with a ₹50 note. How much change does she get?", "n": 30, "u": "₹", "k": "50-5*4", "e": "Pencils cost 4 + 4 + 4 + 4 + 4 = 20. Change = 50 − 20 = 30."},
 {"t": "Two 50 paise coins and four 25 paise coins make how many rupees?", "n": 2, "u": "₹", "k": "(2*50+4*25)//100", "e": "Two 50 paise = ₹1 and four 25 paise = ₹1, so ₹2 in all."},

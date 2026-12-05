@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 596 146" width="596" height="146" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<path d="M58.0,74.0 A22.0,22.0 0 0 0 14.0,74.0" fill="none" stroke="#263238" stroke-width="2.4"/>
+<text x="36.0" y="30.6" font-size="13" fill="#1565c0" text-anchor="middle" font-weight="bold">Jan</text>
+<text x="36.0" y="47.9" font-size="11" fill="#1565c0" text-anchor="middle">31</text>
+<path d="M58.0,52.0 A22.0,22.0 0 0 0 102.0,52.0" fill="none" stroke="#263238" stroke-width="2.4"/>
+<text x="80.0" y="104.5" font-size="13" fill="#c62828" text-anchor="middle" font-weight="bold">Feb</text>
+<text x="80.0" y="85.8" font-size="11" fill="#c62828" text-anchor="middle">28</text>
+<path d="M146.0,74.0 A22.0,22.0 0 0 0 102.0,74.0" fill="none" stroke="#263238" stroke-width="2.4"/>
+<text x="124.0" y="30.6" font-size="13" fill="#1565c0" text-anchor="middle" font-weight="bold">Mar</text>
+<text x="124.0" y="47.9" font-size="11" fill="#1565c0" text-anchor="middle">31</text>
+<path d="M146.0,52.0 A22.0,22.0 0 0 0 190.0,52.0" fill="none" stroke="#263238" stroke-width="2.4"/>
+<text x="168.0" y="104.5" font-size="13" fill="#c62828" text-anchor="middle" font-weight="bold">Apr</text>
+<text x="168.0" y="85.8" font-size="11" fill="#c62828" text-anchor="middle">30</text>
+<path d="M234.0,74.0 A22.0,22.0 0 0 0 190.0,74.0" fill="none" stroke="#263238" stroke-width="2.4"/>
+<text x="212.0" y="30.6" font-size="13" fill="#1565c0" text-anchor="middle" font-weight="bold">May</text>
+<text x="212.0" y="47.9" font-size="11" fill="#1565c0" text-anchor="middle">31</text>
+<path d="M234.0,52.0 A22.0,22.0 0 0 0 278.0,52.0" fill="none" stroke="#263238" stroke-width="2.4"/>
+<text x="256.0" y="104.5" font-size="13" fill="#c62828" text-anchor="middle" font-weight="bold">Jun</text>
+<text x="256.0" y="85.8" font-size="11" fill="#c62828" text-anchor="middle">30</text>
+<path d="M322.0,74.0 A22.0,22.0 0 0 0 278.0,74.0" fill="none" stroke="#263238" stroke-width="2.4"/>
+<text x="300.0" y="30.6" font-size="13" fill="#1565c0" text-anchor="middle" font-weight="bold">Jul</text>
+<text x="300.0" y="47.9" font-size="11" fill="#1565c0" text-anchor="middle">31</text>
+<path d="M406.0,74.0 A22.0,22.0 0 0 0 362.0,74.0" fill="none" stroke="#263238" stroke-width="2.4"/>
+<text x="384.0" y="30.6" font-size="13" fill="#1565c0" text-anchor="middle" font-weight="bold">Aug</text>
+<text x="384.0" y="47.9" font-size="11" fill="#1565c0" text-anchor="middle">31</text>
+<path d="M406.0,52.0 A22.0,22.0 0 0 0 450.0,52.0" fill="none" stroke="#263238" stroke-width="2.4"/>
+<text x="428.0" y="104.5" font-size="13" fill="#c62828" text-anchor="middle" font-weight="bold">Sep</text>
+<text x="428.0" y="85.8" font-size="11" fill="#c62828" text-anchor="middle">30</text>
+<path d="M494.0,74.0 A22.0,22.0 0 0 0 450.0,74.0" fill="none" stroke="#263238" stroke-width="2.4"/>
+<text x="472.0" y="30.6" font-size="13" fill="#1565c0" text-anchor="middle" font-weight="bold">Oct</text>
+<text x="472.0" y="47.9" font-size="11" fill="#1565c0" text-anchor="middle">31</text>
+<path d="M494.0,52.0 A22.0,22.0 0 0 0 538.0,52.0" fill="none" stroke="#263238" stroke-width="2.4"/>
+<text x="516.0" y="104.5" font-size="13" fill="#c62828" text-anchor="middle" font-weight="bold">Nov</text>
+<text x="516.0" y="85.8" font-size="11" fill="#c62828" text-anchor="middle">30</text>
+<path d="M582.0,74.0 A22.0,22.0 0 0 0 538.0,74.0" fill="none" stroke="#263238" stroke-width="2.4"/>
+<text x="560.0" y="30.6" font-size="13" fill="#1565c0" text-anchor="middle" font-weight="bold">Dec</text>
+<text x="560.0" y="47.9" font-size="11" fill="#1565c0" text-anchor="middle">31</text>
+<text x="36.0" y="130.2" font-size="12" fill="#263238" text-anchor="start">bump (knuckle) = 31 days  ·  dip = 30 days (February: 28)</text>
+</svg>

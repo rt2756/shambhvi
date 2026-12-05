@@ -11,7 +11,7 @@
 {"t": "Count back in tens: 100, 90, 80, ___", "n": 70, "k": "80-10", "e": "Each step takes away 1 ten: 80 − 10 = 70."},
 {"t": "A frog sits on 12 on a number line and jumps 5 steps forward. Where does it land?", "n": 17, "k": "12+5", "e": "Forward means adding: 12 + 5 = 17."},
 {"t": "Which number is between 64 and 66?", "n": 65, "k": "64+1", "e": "1 more than 64 is 65, and 65 is 1 less than 66."},
-{"t": "A ginladi (bead frame) has 10 rows with 10 beads in each row. How many beads in all?", "n": 100, "u": "beads", "k": "10*10", "e": "10 rows of ten: 10, 20, 30 … 100."}
+{"t": "A ginladi (a string of beads) has 10 colour groups with 10 beads in each group. How many beads in all?", "n": 100, "u": "beads", "k": "10*10", "e": "Count the groups in tens: 10, 20, 30 … 100."}
 ]},
 {"q": [
 {"t": "Count back in threes: 40, 37, 34, ___", "n": 31, "k": "34-3", "e": "Each step takes away 3: 34 − 3 = 31."},

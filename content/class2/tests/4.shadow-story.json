@@ -38,7 +38,7 @@
 {"t": "Which is true about a square and a rectangle?", "o": ["Both have 4 corners and 4 straight sides", "A square has 3 corners", "A rectangle has curved edges", "A square has 5 sides"], "e": "Both have 4 straight sides meeting at 4 corners; in a square all 4 sides are equal."}
 ]},
 {"q": [
-{"t": "A carpet design has 4 triangles, 3 squares and 2 circles. How many corners in all?", "n": 24, "u": "corners", "k": "4*3+3*4+2*0", "e": "Triangles: 3+3+3+3 = 12. Squares: 4+4+4 = 12. Circles: 0. Total 12 + 12 = 24."},
+{"t": "Another carpet design (not the one in the notes) has 4 triangles, 3 squares and 2 circles. How many corners in all?", "n": 24, "u": "corners", "k": "4*3+3*4+2*0", "e": "Triangles: 3+3+3+3 = 12. Squares: 4+4+4 = 12. Circles: 0. Total 12 + 12 = 24."},
 {"t": "How many straight sides do 2 rectangles and 3 triangles have in all?", "n": 17, "u": "sides", "k": "2*4+3*3", "e": "Rectangles: 4 + 4 = 8. Triangles: 3 + 3 + 3 = 9. Total 8 + 9 = 17."},
 {"t": "Continue the pattern: circle, triangle, triangle, circle, triangle, triangle, ___", "o": ["Circle", "Triangle", "Square", "Rectangle"], "e": "The repeating part is circle, triangle, triangle; after two triangles comes a circle."},
 {"t": "A pattern goes square, triangle, circle, square, triangle, circle … What is the 8th shape?", "o": ["Triangle", "Square", "Circle", "Rectangle"], "e": "The 7th shape starts the group again (square), so the 8th is the 2nd in the group: triangle."},

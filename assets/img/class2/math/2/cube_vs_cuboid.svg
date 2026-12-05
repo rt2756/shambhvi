@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 412 228" width="412" height="228" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<line x1="77.3" y1="98.6" x2="155.3" y2="114.0" stroke="#8a969c" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="5,4"/>
+<line x1="77.3" y1="98.6" x2="32.3" y2="125.2" stroke="#8a969c" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="5,4"/>
+<line x1="77.3" y1="98.6" x2="77.3" y2="14.0" stroke="#8a969c" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="5,4"/>
+<polygon points="32.3,40.7 110.3,56.0 155.3,29.4 77.3,14.0" fill="#d7b82d" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="155.3,29.4 110.3,56.0 110.3,140.6 155.3,114.0" fill="#e1c02f" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="110.3,56.0 32.3,40.7 32.3,125.2 110.3,140.6" fill="#fbd634" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="93.8" y="194.5" font-size="14" fill="#263238" text-anchor="middle" font-weight="bold">cube: every face is</text>
+<text x="93.8" y="212.5" font-size="14" fill="#263238" text-anchor="middle" font-weight="bold">the same square</text>
+<line x1="269.4" y1="96.6" x2="394.2" y2="121.2" stroke="#8a969c" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="5,4"/>
+<line x1="269.4" y1="96.6" x2="233.4" y2="117.9" stroke="#8a969c" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="5,4"/>
+<line x1="269.4" y1="96.6" x2="269.4" y2="37.4" stroke="#8a969c" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="5,4"/>
+<polygon points="233.4,58.7 358.2,83.4 394.2,62.0 269.4,37.4" fill="#9fbdd6" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="394.2,62.0 358.2,83.4 358.2,142.6 394.2,121.2" fill="#a6c5df" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="358.2,83.4 233.4,58.7 233.4,117.9 358.2,142.6" fill="#b9dcf9" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="313.8" y="194.5" font-size="14" fill="#263238" text-anchor="middle" font-weight="bold">cuboid: faces can be</text>
+<text x="313.8" y="212.5" font-size="14" fill="#263238" text-anchor="middle" font-weight="bold">longer rectangles</text>
+</svg>

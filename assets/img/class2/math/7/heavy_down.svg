@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 659 220" width="659" height="220" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<line x1="158.8" y1="179.6" x2="158.8" y2="29.6" stroke="#e65100" stroke-width="5" stroke-linecap="round"/>
+<line x1="118.8" y1="179.6" x2="198.8" y2="179.6" stroke="#e65100" stroke-width="5" stroke-linecap="round"/>
+<line x1="60.0" y1="45.3" x2="257.5" y2="14.0" stroke="#90a4ae" stroke-width="4" stroke-linecap="round"/>
+<circle cx="158.8" cy="29.6" r="3.6" fill="#e65100"/>
+<line x1="60.0" y1="45.3" x2="20.0" y2="135.3" stroke="#263238" stroke-width="1" stroke-linecap="round"/>
+<line x1="60.0" y1="45.3" x2="100.0" y2="135.3" stroke="#263238" stroke-width="1" stroke-linecap="round"/>
+<polygon points="14.0,135.3 106.0,135.3 96.0,145.3 24.0,145.3" fill="#cfd8dc" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="29.8,135.3 88.2,135.3 88.2,109.3 29.8,109.3" fill="#ffcc80" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="59.0" y="127.5" font-size="12" fill="#263238" text-anchor="middle" font-weight="bold">pumpkin</text>
+<line x1="257.5" y1="14.0" x2="217.5" y2="104.0" stroke="#263238" stroke-width="1" stroke-linecap="round"/>
+<line x1="257.5" y1="14.0" x2="297.5" y2="104.0" stroke="#263238" stroke-width="1" stroke-linecap="round"/>
+<polygon points="211.5,104.0 303.5,104.0 293.5,114.0 221.5,114.0" fill="#cfd8dc" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="230.9,104.0 282.1,104.0 282.1,78.0 230.9,78.0" fill="#d7ccc8" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="256.5" y="96.2" font-size="12" fill="#263238" text-anchor="middle" font-weight="bold">potato</text>
+<text x="158.8" y="204.2" font-size="13" fill="#263238" text-anchor="middle" font-weight="bold">the heavier pan goes down</text>
+<line x1="498.8" y1="179.6" x2="498.8" y2="29.6" stroke="#e65100" stroke-width="5" stroke-linecap="round"/>
+<line x1="458.8" y1="179.6" x2="538.8" y2="179.6" stroke="#e65100" stroke-width="5" stroke-linecap="round"/>
+<line x1="398.8" y1="29.6" x2="598.8" y2="29.6" stroke="#90a4ae" stroke-width="4" stroke-linecap="round"/>
+<circle cx="498.8" cy="29.6" r="3.6" fill="#e65100"/>
+<line x1="398.8" y1="29.6" x2="358.8" y2="119.6" stroke="#263238" stroke-width="1" stroke-linecap="round"/>
+<line x1="398.8" y1="29.6" x2="438.8" y2="119.6" stroke="#263238" stroke-width="1" stroke-linecap="round"/>
+<polygon points="352.8,119.6 444.8,119.6 434.8,129.6 362.8,129.6" fill="#cfd8dc" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="379.4,119.6 416.2,119.6 416.2,93.6 379.4,93.6" fill="#bbdefb" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="397.8" y="111.8" font-size="12" fill="#263238" text-anchor="middle" font-weight="bold">ball</text>
+<line x1="598.8" y1="29.6" x2="558.8" y2="119.6" stroke="#263238" stroke-width="1" stroke-linecap="round"/>
+<line x1="598.8" y1="29.6" x2="638.8" y2="119.6" stroke="#263238" stroke-width="1" stroke-linecap="round"/>
+<polygon points="552.8,119.6 644.8,119.6 634.8,129.6 562.8,129.6" fill="#cfd8dc" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="579.4,119.6 616.2,119.6 616.2,93.6 579.4,93.6" fill="#bbdefb" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="597.8" y="111.8" font-size="12" fill="#263238" text-anchor="middle" font-weight="bold">ball</text>
+<text x="498.8" y="204.2" font-size="13" fill="#263238" text-anchor="middle" font-weight="bold">same weight: the beam stays level</text>
+</svg>

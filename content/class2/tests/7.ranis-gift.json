@@ -17,7 +17,7 @@
 {"t": "One glass of nimbu pani needs 2 spoons of lemon juice. How many spoons for 3 glasses?", "n": 6, "u": "spoons", "k": "3*2", "e": "2 + 2 + 2 = 6 spoons."},
 {"t": "One bottle fills 4 glasses. How many glasses do 2 such bottles fill?", "n": 8, "u": "glasses", "k": "2*4", "e": "4 + 4 = 8 glasses."},
 {"t": "A desk is 6 books long. A table is 9 books long (same book). How much longer is the table?", "n": 3, "u": "books", "k": "9-6", "e": "9 − 6 = 3 books longer."},
-{"t": "A toy elephant is 8 blocks tall, a toy giraffe 9 blocks and a toy monkey 4 blocks. Which is the tallest?", "o": ["Giraffe", "Elephant", "Monkey"], "e": "9 blocks is the most, so the giraffe is the tallest."},
+{"t": "A toy camel is 7 blocks tall, a toy giraffe 9 blocks and a toy monkey 4 blocks. Which is the tallest?", "o": ["Giraffe", "Camel", "Monkey"], "e": "9 blocks is the most, so the giraffe is the tallest."},
 {"t": "A muskmelon is heavier than a carrot. A pumpkin is heavier than the muskmelon. Which is the heaviest?", "o": ["Pumpkin", "Muskmelon", "Carrot"], "e": "The pumpkin beats the muskmelon, which already beats the carrot."},
 {"t": "Why is it better for everyone to measure with the same ruler?", "o": ["So everyone gets the same answer", "Because rulers are colourful", "So it takes longer", "It makes no difference at all"], "e": "Handspans and steps are different for different people; one fixed ruler gives one answer."},
 {"t": "Kavita can walk to school by a path of 12 steps or a path of 20 steps. Which path is faster?", "o": ["The 12-step path", "The 20-step path", "Both take the same time"], "e": "Fewer steps means a shorter path, so she gets there sooner."},
@@ -40,7 +40,7 @@
 {"q": [
 {"t": "1 glass of nimbu pani needs 1 spoon of sugar and 2 spoons of lemon juice. For 4 glasses, how many spoons of sugar and lemon juice together?", "n": 12, "u": "spoons", "k": "4*1+4*2", "e": "Sugar: 4 spoons. Lemon: 2 + 2 + 2 + 2 = 8 spoons. Together 4 + 8 = 12."},
 {"t": "A watermelon balances 8 mangoes. A coconut balances 2 mangoes. How many coconuts balance 2 watermelons?", "n": 8, "u": "coconuts", "k": "2*8//2", "e": "2 watermelons = 16 mangoes = 8 pairs, and each pair is 1 coconut."},
-{"t": "A toy giraffe is 9 blocks tall and a toy monkey 4 blocks. The monkey stands on the giraffe’s head. How much taller are they together than a 7-block elephant?", "n": 6, "u": "blocks", "k": "9+4-7", "e": "Together: 9 + 4 = 13 blocks. 13 − 7 = 6 blocks taller."},
+{"t": "A toy giraffe is 9 blocks tall and a toy monkey 4 blocks. The monkey stands on the giraffe’s head. How much taller are they together than a 7-block camel?", "n": 6, "u": "blocks", "k": "9+4-7", "e": "Together: 9 + 4 = 13 blocks. 13 − 7 = 6 blocks taller."},
 {"t": "A table is 12 of Raju’s handspans long. One of Papa’s handspans is as long as 2 of Raju’s. How many of Papa’s handspans long is the table?", "n": 6, "u": "handspans", "k": "12//2", "e": "Every 2 of Raju’s spans make 1 of Papa’s: 12 spans make 6 pairs."},
 {"t": "A pot has 15 glasses of water. You fill your bottle (4 glasses) and your friend fills theirs (6 glasses). How many glasses of water are left in the pot?", "n": 5, "u": "glasses", "k": "15-4-6", "e": "Used: 4 + 6 = 10. Left: 15 − 10 = 5."},
 {"t": "A brick balances 4 apples. One apple balances 3 lemons. How many lemons balance the brick?", "n": 12, "u": "lemons", "k": "4*3", "e": "Swap each apple for 3 lemons: 3 + 3 + 3 + 3 = 12."},

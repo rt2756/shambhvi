@@ -22,7 +22,7 @@
 {"t": "Which of these lasts for months, not hours?", "o": ["Summer vacation", "Cooking lunch", "Doing yoga", "Filling a water tank"], "e": "Summer vacation goes on for weeks and weeks; the others are done in a few hours or less."},
 {"t": "Which of these is done in hours, not months?", "o": ["Cooking a meal", "A change of season", "Summer vacation", "A seed growing into a tall tree"], "e": "A meal is ready in an hour or so; the others take months or longer."},
 {"t": "A train leaves at 8 o’clock in the morning and arrives at 1 o’clock in the afternoon. How many hours is the journey?", "n": 5, "u": "hours", "k": "(12-8)+1", "e": "8 to 12 is 4 hours, and 12 to 1 is 1 more: 4 + 1 = 5."},
-{"t": "Gargi wakes up at 6 o’clock and goes to school at 7 o’clock. How many hours later does she go to school?", "n": 1, "u": "hour", "k": "7-6", "e": "From 6 to 7 the hour hand moves one number: 1 hour."},
+{"t": "Gargi wakes up at 6 o’clock and goes to school at 8 o’clock. How many hours later does she go to school?", "n": 2, "u": "hours", "k": "8-6", "e": "From 6 to 8 the hour hand moves two numbers (6 → 7 → 8): 2 hours."},
 {"t": "What does a calendar tell us?", "o": ["The day and the date", "How heavy things are", "How long a pencil is", "Only the time of a train"], "e": "A calendar shows the days, dates and months of the year."}
 ]},
 {"q": [

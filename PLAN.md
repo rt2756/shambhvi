@@ -565,19 +565,202 @@ manifest would show a blank page. `check_notes.py` already picks up `content/cla
   to `tmp/class2-progress/<A-D>.md` (gitignored); the orchestrator copies them here and commits after review.
   Book: one PDF `ncert_books/class_2/maths.pdf`, chapters at PDF pages 1: 15-29 · 2: 30-36 · 3: 37-45 · 4: 46-57 ·
   5: 58-63 · 6: 64-84 · 7: 85-96 · 8: 97-111 · 9: 112-126 · 10: 127-136 · 11: 137-146. Split by size:
-  A = Ch 2, 5, 6 · B = Ch 1, 8 · C = Ch 3, 4, 9 · D = Ch 7, 10, 11. The notes page, empty manifest, Maths tab and
-  `index.html` card were added and committed first (`da9e790`).
-- [ ] Ch 1 A day at the beach
-- [ ] Ch 2 Shapes around us
-- [ ] Ch 3 Fun with numbers
-- [ ] Ch 4 Shadow story
-- [ ] Ch 5 Playing with lines
-- [ ] Ch 6 Decoration for festival
-- [ ] Ch 7 Rani's gift
-- [ ] Ch 8 Grouping and sharing
-- [ ] Ch 9 Which season is it?
-- [ ] Ch 10 Fun at the fair
-- [ ] Ch 11 Data handling
+  A = Ch 2, 5, 6 · B = Ch 1, 8 · C = Ch 3, 4, 9 · D = Ch 7, 10, 11.
+  - 2026-12-05: all four finished in one run (~53,000 words, 256 figures, 590 answers). None could use the browser
+    pane (it needs an approval click in the app, and the user was on Remote Control), so they checked figures as
+    Quick Look renders (`qlmanage -t -s 700 -o DIR *.svg`); the orchestrator then did the pane check: all 11
+    chapters listed, all 255 images load, all 590 Show answer blocks open and none is empty. Whole-class checks:
+    `check_notes.py class2/math` 0 problems, 0 soft warnings; `check_tests.py 2` 0 problems.
+  - **Learnings:** start the preview server once in the orchestrator before starting sessions that need the pane;
+    any H3 heading other than "Check yourself" ends a question section for `check_notes.py`, so sub-headed groups
+    must be "### Check yourself: …"; a full-circle `carc` draws nothing (use `f.circle`); "for example 1, 9, 8, 4"
+    trips the numbered-example ban (write "such as"). PDF pp 144-150 of the class 2 book are a separate *Puzzles*
+    section, not used by any chapter. The notes page, empty manifest, Maths tab and
+  `index.html` card were added and committed first (`bf16564`).
+- [x] Ch 1 A day at the beach (session B)
+  - 2026-12-05: `content/class2/math/1.a-day-at-the-beach.md` (73 Check yourself + 10 exercises, ~5,200 words,
+    41 figures from `class2_math_1.py`, which counts every group of ten and loose one it draws and asserts the total;
+    the 100-grids count their coloured squares; the boat race orders boats by drawn distance from the finish line;
+    the August 2023 calendar comes from Python's `calendar` module). Book PDF pp 15-29, no answer key. Read from
+    renders: chikoo stall 8 trays of 10 = 80; match pictures 56, 28, 80, 72; blocks 34 (solved), 53, 44; ten strips
+    46, 68, 68; 100-grids yellow/red 70/30 (solved), 50/50, 40/60, 20/80; cards 31 (solved), 32, 53, 28. The beach
+    scene, shop groups, bracelets (book: about 9 bracelets; ours 6 of 5), block/strip/card pictures (our own numbers),
+    number-path grids and the boat race are our own drawings with the same kind of question; trays, match numbers,
+    grids and the calendar keep the book's numbers. Make-100 dice game, make-numbers game, birthdays, jersey numbers
+    and own riddles became Try this. No end set: 10 of our own. No book slip found. 0 problems, 0 soft warnings
+    (soft table: answers 24 words avg vs pilot 33, % with steps 17 vs 32 — fine for a 6-year-old, above half).
+    Test clarity pass: no wrong keys, no changes (the tests' own boat race states its own positions, so it can't
+    contradict the notes' race). Figures were also checked as local renders.
+- [x] Ch 2 Shapes around us (session A)
+  - 2026-12-05: `content/class2/math/2.shapes-around-us.md` (34 Check yourself + 13 exercises, ~4,100 words,
+    14 figures from `class2_math_2.py`, which imports the 3D `Solid`/`draw_solid`/cylinder/cone/sphere helpers from
+    `class4_math_1.py`: the box's faces, edges and corners are counted from the model; numbered corners (the hidden
+    back one drawn white), edge groups 4 + 4 + 4 and the opened-out box are asserted to make 8, 12 and 6; the
+    curved shapes draw exactly the edges/corners in the script's table; each odd-one-out row is checked to have
+    exactly one odd shape). Book PDF pp 30-36, no answer key. Counts follow the tests: cylinder 3 faces (2 flat +
+    1 curved), 2 edges, 0 corners; cone 2/1/1 (tip = corner); sphere 1/0/0. Picture readings: odd ones out are the
+    orange, the house and the tube; the matching page = drum/harmonium/bell/box drum/matka/shehnai and
+    stick/dice/paper cone cup/marigold/trunk/party horn (kept as words). Redrawn as our own: the music-show
+    instruments, the odd-one-out rows, the decorate shapes (the book's paper cone is open at the top, so ours is a
+    solid clay cone). Share-your-experience, Touch and Tell and clay models became Try this; the last "Name the
+    objects which have…" set + the Project Work are the exercises, with 6 of our own. "Three corners" is answered
+    with thin flat triangles, with a note that a thick wedge has 3 + 3 = 6. No book slip. 0 problems, 0 soft
+    warnings. Test clarity pass: no wrong keys, no changes (the "roll and stand" question has no cone option, so
+    it doesn't clash with the notes saying a cone can do both).
+  - Learning: `Quick Look` (`qlmanage -t -s 700 -o DIR *.svg`) renders our SVGs to PNG for a look when the browser
+    pane is unavailable; "the book" also catches a real book in an answer ("the brick, the book and…") — reword.
+- [x] Ch 3 Fun with numbers (session C)
+  - 2026-12-05: `content/class2/math/3.fun-with-numbers.md` (43 Check yourself + 10 exercises, ~4756 words, 28 figures
+    from `class2_math_3.py`: our own 40-bead ginladi with cards computed from the bead count, the 50-100 number strip with
+    every move walked step by step, the ants line, Jumpy's hop lines, skip-count charts (twos/fives, fives/sevens) whose
+    common numbers are asserted, the 1-100 chart with the "just before a ten" column and the 11-step slide, number windows
+    and our own chart pieces computed from row/column with no wrapping, block patterns that count what they draw
+    (stairs 1-3-6-10-15, squares 1-4-9-16-25, houses 5-8-11-14-17), the 36-box dice-total table). Book PDF pp 37-45
+    (book pp 23-31), no answer key. Read from renders: strip butterfly 52, pink flower 58, frog 68, bee 78, red flower 83,
+    yellow flower 88, squirrel 95 (answers 6; 5 and 10; 95; 60); Jumpy hops 2s from 2 and 3s from 3; houses = 2 rows + roof.
+    The book's bead-count and ant positions can't be read exactly, so the ginladi (40 beads) and the ants (30, 50, 60) are
+    our own; the chart pieces in F are our own shapes. Guess my Number and Bingo became Try this with questions; the
+    chapter has no end set, so the 10 exercises are our own (matching the tests). No book slips found. 0 problems,
+    0 soft warnings. Test clarity pass: no wrong keys; the ginladi stem said "bead frame with 10 rows", now "a string of
+    beads with 10 colour groups" to match the notes. Figures checked as PNG renders (qlmanage), not yet in the browser pane
+    (the pane needed approval on the user's computer).
+- [x] Ch 4 Shadow story (session C)
+  - 2026-12-05: `content/class2/math/4.shadow-story.md` (42 Check yourself + 10 exercises, ~3923 words, 26 figures from
+    `class2_math_4.py`: sun shadows whose length is height / tan(sun height), checked by a ray from the sun past the
+    stick top; torch-near/torch-far shadows from rays to the wall (3x and 1.5x the toy); shadow shapes of cube, cone,
+    cylinder, ball from side and top; traces; hide-and-seek objects; our own carpet that counts its shapes (6 triangles,
+    5 circles, 6 rectangles, 4 squares = 58 corners); a top view of the catch-the-corner table; straight/curved edges
+    with corners dotted; origami stages; the paper dog made by reflecting the ear corners across the fold lines (outline
+    has 9 corners, counted by the script); the book's 8 extend-the-pattern rows drawn from their rules; our own 40-tile
+    Kikku path). Book PDF pp 46-57 (book pp 32-43), no answer key. Read from renders: patterns = arrows up/down;
+    flowers 1/3/5 petals; half circle turning a quarter turn clockwise; blue triangle top, left, bottom, right; chevrons
+    1u 1d 2d 2u 3u 3d (ours is the clearer 1u 1d 2u 2d 3u 3d); AB BC CD; AA BB … with mirrored second letters (written as
+    plain letters); a brick wall with the middle row offset half a brick. Kikku's book path stops at 30, so ours has 40
+    tiles for the mother's 5-jumps. The book's room pictures, carpet and table photo are our own drawings with the same
+    questions; the arch border (F) is a Try this. The book's "How many corners now?" after the ears is unclear, so it is
+    asked on our exact picture. No book slips. 0 problems; one soft warning (answers with steps 7.7% vs 32%) fixed by
+    setting 11 answers out in steps, now 0 soft warnings. Test clarity pass: no wrong keys; the carpet corner question now
+    says "another carpet design (not the one in the notes)" so its 4/3/2 shapes can't contradict our carpet.
+- [x] Ch 5 Playing with lines (session A)
+  - 2026-12-05: `content/class2/math/5.playing-with-lines.md` (25 Check yourself + 10 exercises, ~2,800 words,
+    16 figures from `class2_math_5.py`: a `Strokes` picture class whose straight strokes are named standing /
+    sleeping / slanting from their own angle, so every "which kind of line" answer is computed — yoga poses,
+    park parts, letters E A V N D O, the dot boat (1 standing, 3 sleeping, 3 slanting), four borders; the
+    paper-folding creases come from folding a model strip, 1 → 3 → 7). Book PDF pp 58-63, no answer key; the
+    book's names kept (standing/vertical, sleeping/horizontal, slanting, curved). The yoga field became 7 stick
+    poses with the same A-D questions (answers 1,3,4,5,7 / 3,5,7 / 4,6 / 2,4,7, asserted); the park ("trace
+    the missing lines") became our own park with 7 named parts; the thread activity is taught, its fill-in is a
+    question; dot-paper pages became the boat example/question and Try this. End: the three design tasks +
+    Project Work A (most creases: 1, 3, 7, 15) and B (one fold can't be curved; many short folds look curved)
+    + 5 of our own. No book slip. 0 problems, 0 soft warnings. Test clarity pass: no wrong keys, no changes.
+  - Learning: a full-circle `carc` (0→360) draws nothing (sweep 360 % 360 = 0) — use `f.circle` for an O.
+- [x] Ch 6 Decoration for festival (session A)
+  - 2026-12-05: `content/class2/math/6.decoration-for-festival.md` (71 Check yourself + 10 exercises, ~6,000 words,
+    59 figures from `class2_math_6.py`: garlands as rings of exactly 10 flowers with every child's total counted;
+    bead strings (ginladi) and number lines that draw each jump from its size and assert the landing number;
+    tens-and-ones blocks (class 3 `blocks`); column sums via the class 4 `column` helper (carries / opened tens
+    asserted); Jyoti opening a garland; pyramids solved by the script with every box checked to be the sum of
+    the two under it; square puzzles solved by brute force). Book PDF pp 64-84, no answer key.
+    Read from renders: Javed 43, Zoha 20, Suwali 3 loose; number lines 22 + 16 = 38, 18 + 13 = 31, 11 + 23 = 34;
+    take-away lines 26 − 15 = 11, 39 − 28 = 11, 40 − 31 = 9, 38 − 11 = 27; blocks 36+47, 45+49, 58+32, 80+14,
+    26+48; pyramids 40 / 35 (add) and 37: 16,21 / 5,11,10 / 1,4,7,3 and 50: 26,24 / 15,11,13 / 9,6,5,8 (each
+    "subtraction pyramid" is an addition pyramid filled downwards).
+    **Book slips / notes:** Rahim's 43 + 58 = 101 goes past 99 (kept, explained as 10 tens = 100); the second
+    square puzzle (sides 10, 9, 13, 12, no corner given) has 10 whole-number answers — one shown, the rule for the
+    rest explained; Daljeet's 57 − 78 can't be done (78 > 57) — his 21 is 78 − 57, said so. All "Let us Do" sets,
+    skip the rope, fact families, pyramids and squares are Check yourself; Hania and Mansi's gift (₹61 spent,
+    ₹17 left) + Daljeet's 5 sums + 3 of our own are the exercises. First draft had no Try this (soft warning) —
+    added 5 (garlands of 10, own ginladi, bundling straws, cross-out lines, ₹10-note shop). 0 problems,
+    0 soft warnings. Test clarity pass: no wrong keys; Rahim's 43 + 48 renamed Ravi and the ₹85 gift question
+    renamed Tara and Meena so they can't contradict the notes' numbers (43 + 58, ₹78); two Daljeet explanations
+    corrected (35 − 17: "took 5 from 7"; 37 + 58: dropped a wrong claim about how 131 came about).
+  - Learning: "for example 1, 9, 8, 4" trips the numbered-example ban — write "such as".
+- [x] Ch 7 Rani's gift (session D)
+  - 2026-12-05: `content/class2/math/7.ranis-gift.md` (33 Check yourself + 10 exercises, ~4,200 words, 13 figures
+    from `tools/figures/class2_math_7.py`: the bed split into 10/8/14 spans of one length, Kavita's street map and
+    grid paths as step lists whose lengths the script counts (and checks they really end at B / school), the block
+    tower with toys drawn at their heights, a `balance()` that tilts only by comparing weights (with `hold=True`
+    to draw it level for "which side goes down?" questions), the see-saw 1 watermelon = 6 mangoes = 3 coconuts,
+    nimbu pani for 3, bottles counted in glasses). Book PDF pp 85-96 (book pp 71-82), title *Rani's Gift* matches,
+    no answer key. Read from renders: the block tower is 10 blocks, camel 7 and giraffe 9; the see-saw basket has
+    6 mangoes; the book's longest-path grids are 6, 8 and 10 sides (ours: 6/8/6 and 6/10/6). Kavita's map, the
+    vegetable chaupal (speech bubbles with blanks), the heaviest/lightest pictures and the friends' bottles are
+    our own with the same kind of question; measuring with a book (the word "textbook" is banned by the checker,
+    so "notebook"), tracing a hand, the hanger balance, sand/leaves bags, weighing family, favourite drink, kinds
+    of balance and the jal tarang became Try this or a note. The book has no end set: 10 of our own, from the
+    test bank's kinds of question. No book slip found. 0 problems, 0 soft warnings.
+    Test clarity pass: no wrong keys; two stems changed so toy heights can't contradict the notes or each other
+    (the test had an 8-block elephant in one question and a 7-block elephant in another; both are now the
+    7-block camel, as in the notes and the book).
+- [x] Ch 8 Grouping and sharing (session B)
+  - 2026-12-05: `content/class2/math/8.grouping-and-sharing.md` (42 Check yourself + 10 exercises, ~4,900 words,
+    23 figures from `class2_math_8.py`: vehicles seen from above that count their wheels, group pictures asserting
+    groups × size, arrays asserting rows × columns, sharing pictures asserting equal shares that add back to the
+    total — gulab jamuns round by round, bindis on cones, laddoo plates, candle boxes, Garima's beads). Book PDF
+    pp 97-111 (book pp 83-97), no answer key. Read from renders: traffic 4 bicycles, 2 autos, 7 cars; table pictures
+    4 plates of 3 stars (solved), 3 hands of 5, 6 bunches of 3 bananas, 4 crates of 4 oranges, 2 rows of 5 pencils,
+    3 rows of 5 balls; bouquets 4×3 and 3×4; gulab jamuns 4×5 / 5×4; flowers 6×4 / 4×6; Pooja's plates 7 and 5
+    laddoos (→ 4 on each of 3 plates). **Book slip:** the "Let us Do" gives each butterfly 2 wings; real butterflies
+    have 4, so our picture uses 3 birds (still 3 twos = 6). The 24-object array project is a question with all
+    8 facts listed. Bicycles/autos, the stars row, the bouquets, the tables of 4 and 7, and Garima's bracelets are
+    worked examples. No end set: 10 of our own. 0 problems, 0 soft warnings (after adding 4 Try this — the first
+    draft had 1). Note on × order: the chapter reads a × b as "a groups of b" (4 × 2 = 2+2+2+2) but its tables
+    read "2 × 3 = 2 threes"; the notes follow both and explain why each next table line adds 2.
+    Test clarity pass: one explanation used ÷ (not taught in class 2) — the 30-sweets answer now shares round by
+    round; no wrong keys. Figures were also checked as local renders.
+- [x] Ch 9 Which season is it? (session C)
+  - 2026-12-05: `content/class2/math/9.which-season-is-it.md` (44 Check yourself + 10 exercises, ~4083 words, 13 figures
+    from `class2_math_9.py`: the 2023 calendar built with Python's `calendar` module (Sunday-first, as in the book), April
+    2023 with its 5 Sundays, the knuckle trick asserted against the real month lengths, an o'clock `clock()` helper (hour
+    hand at 30° per hour, long hand on 12), Gargi's 8 clocks, the read/draw clocks, hour lines for the two day trips
+    (6 and 8 hops, wrapping after 12), facing-east directions, our own classroom and town grid map whose directions and
+    routes are computed, a season wheel giving each month one season). Book PDF pp 112-126 (book pp 98-112), no answer key.
+    Read from renders: calendar is 2023 (5 Sundays in Jan, Apr, Jul, Oct, Dec; 15 Aug a Tuesday, 1 Mar a Wednesday);
+    Gargi wakes 6, water 7, school 8, studies 10, home 1, lunch 2, plays 4, sleeps 9; read-time clocks 6, 3, 9, 12; draw
+    3, 11, 4, 9, 12, 6; trip times as in the comic (going ≈ 8:25 to 2:15, "about 6 hours"; back 7:00 to 11:30 = 4½ h;
+    Manglagiri 6 h; Kondapalli 8 h, back at 5). The season poem is described in our own words (not copied). The season
+    wheel (book gives no months) uses winter Nov-Jan, spring Feb-Mar, summer Apr-Jun, rainy Jul-Aug, autumn Sep-Oct so that
+    the book's festival groups fit (e.g. Guru Nanak Jayanti in November = winter), with a note that seasons differ by place.
+    **Book slip:** the festival match lists Guru Purnima under summer; it falls in July, so the notes put it in the rainy
+    season. The classroom (same names and layout: blackboard N, almirah W, window E) and Sarah's map are our own; with our
+    window beside the middle row, D's answer is "south then east". Blindfold game, birthday calendar, family ages wheel and
+    when-do-you clocks are Try this. 0 problems, 0 soft warnings. Test clarity pass: no wrong keys; one stem said Gargi goes
+    to school at 7 (that is when she draws water) — now 8 o'clock, answer 2 hours.
+  - Learning: any H3 heading that is not "Check yourself" ends the question section for check_notes, so sub-headed
+    question groups (a classroom, a map) must be "### Check yourself: …" or their questions go uncounted.
+- [x] Ch 10 Fun at the fair (session D)
+  - 2026-12-05: `content/class2/math/10.fun-at-the-fair.md` (30 Check yourself + 10 exercises, ~3,500 words,
+    14 figures from `tools/figures/class2_math_10.py`: our own plain notes and coins (`money()` sums every set),
+    the rides, count-up number lines (8 → 50 by +20 +20 +2; 3 → 40), paise rows that must make 100, our own
+    balloon board with the book's prizes, balloon rows summed from the prize list (best 3 and 4 colours found by
+    trying every choice: ₹35, ₹37), four ways to make ₹66, price tags, money in hand, and ₹18 + ₹32 with 10 ones
+    swapped for a new ten). Book PDF pp 127-136 (book pp 113-122), title matches, no answer key. Read from renders:
+    rides ₹10 note / ₹20 note / ₹10 coin + ₹5 coin (= ₹45, ₹5 left, and the ticket table's ₹15 big wheel agrees);
+    prizes pink 1, red 2, blue 5, yellow 10, green 20; the ₹54 table's filled row is 2×₹2 + 3×₹10 + 1×₹20 (checks);
+    the 13 shop prices; money in hand per Let us Buy row ₹10 coin + ₹20 note (43 needed → ₹13 more), ₹50 + ₹5 coin
+    (40 → ₹15 left), ₹20 note + two ₹10 coins (95 → ₹55 more; the coins are round bimetallic, read as ₹10).
+    The ₹500-note counting became Try this (counts depend on the real note); the monument question kept (Red Fort).
+    No end set: 10 of our own from the test bank. No book slip found. 0 problems; one soft warning (Try this 2 vs 5)
+    fixed by adding 3 (plan ₹50 at a fair, a paper balloon game, play shop) → 0 soft warnings.
+    Test clarity pass: no wrong keys; two stems gave balloon colours other prizes than the notes (red ₹5, blue ₹10,
+    green ₹2) — now blue ₹5, yellow ₹10, red ₹2, matching the notes and the book; keys unchanged.
+- [x] Ch 11 Data handling (session D) — **class 2 maths complete.**
+  - 2026-12-05: `content/class2/math/11.data-handling.md` (40 Check yourself + 10 exercises, ~3,300 words,
+    9 figures from `tools/figures/class2_math_11.py`: every picture is drawn from its table and the script counts
+    what it drew — children in coloured clothes in a mixed-up line, picnic children each with a fruit (with a key),
+    coming to school (6 walking, 4 faces in an autorickshaw, 9 in a bus, 2 on a bike, 5 bicycles), five game
+    patches, and picture charts with one face per child). Book PDF pp 137-143 (book pp 123-129), title matches,
+    no answer key. **PDF pp 144-150 are a separate "Puzzles" section** (matchsticks, mazes, a word search, number
+    tricks…), not part of Ch 11 — not used; the orchestrator may want to decide whether they belong anywhere.
+    All four book pictures are redrawn as our own with the same kind of question, **using the test bank's counts**
+    so notes and tests agree (the book's picture has colours 1/3/4/2 and its school table gives on foot 8; ours
+    are red 5, green 3, blue 6, yellow 4 and on foot 6). The vegetable survey, family sizes and the grandparents
+    project use our own sample class (real surveys became Try this). No end set: 10 of our own from the test
+    bank. No book slip found. First draft had 3 soft warnings (worked examples, answers with reasons, answers with
+    steps): fixed by 3 more worked examples and two-step "find the biggest → read its name" answers → 0 problems,
+    0 soft warnings. Test clarity pass: no wrong keys, no changes (every stem carries its own data, matching the notes).
+  - **Learning:** for a data chapter, draw the pictures from the test bank's numbers — the tests already state
+    their data in each stem, so matching them removes any chance of the notes and tests disagreeing.
 
 **Class 3 World Around Us** (*Our Wondrous World*) — first rewrite one EVS chapter as a second pilot, user reviews.
 - [ ] Ch 1 Family and friends (EVS pilot) · Ch 2 Going to the mela · Ch 3 Celebrating festivals

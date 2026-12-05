@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 387 170" width="387" height="170" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<polygon points="154.0,86.0 153.1,75.0 150.6,64.4 146.4,54.2 140.6,44.9 133.5,36.5 125.1,29.4 115.8,23.6 105.6,19.4 95.0,16.9 84.0,16.0 73.0,16.9 62.4,19.4 52.2,23.6 42.9,29.4 34.5,36.5 27.4,44.9 21.6,54.2 17.4,64.4 14.9,75.0 14.0,86.0 14.9,97.0 17.4,107.6 21.6,117.8 27.4,127.1 34.5,135.5 42.9,142.6 52.2,148.4 62.4,152.6 73.0,155.1 84.0,156.0 95.0,155.1 105.6,152.6 115.8,148.4 125.1,142.6 133.5,135.5 140.6,127.1 146.4,117.8 150.6,107.6 153.1,97.0" fill="#ffffff" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="113.5" y="38.8" font-size="11" fill="#263238" text-anchor="middle" font-weight="bold">1</text>
+<text x="135.1" y="60.4" font-size="11" fill="#263238" text-anchor="middle" font-weight="bold">2</text>
+<text x="143.0" y="89.8" font-size="11" fill="#263238" text-anchor="middle" font-weight="bold">3</text>
+<text x="135.1" y="119.3" font-size="11" fill="#263238" text-anchor="middle" font-weight="bold">4</text>
+<text x="113.5" y="140.9" font-size="11" fill="#263238" text-anchor="middle" font-weight="bold">5</text>
+<text x="84.0" y="148.8" font-size="11" fill="#263238" text-anchor="middle" font-weight="bold">6</text>
+<text x="54.5" y="140.9" font-size="11" fill="#263238" text-anchor="middle" font-weight="bold">7</text>
+<text x="32.9" y="119.3" font-size="11" fill="#263238" text-anchor="middle" font-weight="bold">8</text>
+<text x="25.0" y="89.8" font-size="11" fill="#263238" text-anchor="middle" font-weight="bold">9</text>
+<text x="32.9" y="60.4" font-size="11" fill="#263238" text-anchor="middle" font-weight="bold">10</text>
+<text x="54.5" y="38.8" font-size="11" fill="#263238" text-anchor="middle" font-weight="bold">11</text>
+<text x="84.0" y="30.9" font-size="11" fill="#263238" text-anchor="middle" font-weight="bold">12</text>
+<line x1="84.0" y1="86.0" x2="119.0" y2="86.0" stroke="#263238" stroke-width="4" stroke-linecap="round"/>
+<line x1="84.0" y1="86.0" x2="84.0" y2="42.6" stroke="#c62828" stroke-width="2.2" stroke-linecap="round"/>
+<circle cx="84.0" cy="86.0" r="3.6" fill="#263238"/>
+<text x="194.0" y="70.5" font-size="13" fill="#263238" text-anchor="start" font-weight="bold">short hand = hour hand</text>
+<text x="194.0" y="90.5" font-size="13" fill="#263238" text-anchor="start">points at 3</text>
+<text x="194.0" y="30.6" font-size="13" fill="#c62828" text-anchor="start" font-weight="bold">long hand = minute hand</text>
+<text x="194.0" y="50.5" font-size="13" fill="#c62828" text-anchor="start">on 12 means "o'clock"</text>
+</svg>

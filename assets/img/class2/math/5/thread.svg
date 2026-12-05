@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 180" width="640" height="180" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<line x1="14.0" y1="74.0" x2="124.0" y2="74.0" stroke="#1e88e5" stroke-width="3" stroke-linecap="round"/>
+<circle cx="14.0" cy="74.0" r="3.6" fill="#263238"/>
+<circle cx="124.0" cy="74.0" r="3.6" fill="#263238"/>
+<text x="69.0" y="146.6" font-size="13" fill="#263238" text-anchor="middle">pulled tight:</text>
+<text x="69.0" y="165.2" font-size="15" fill="#1e88e5" text-anchor="middle" font-weight="bold">sleeping</text>
+<line x1="239.0" y1="114.0" x2="239.0" y2="14.0" stroke="#e53935" stroke-width="3" stroke-linecap="round"/>
+<circle cx="239.0" cy="114.0" r="3.6" fill="#263238"/>
+<circle cx="239.0" cy="14.0" r="3.6" fill="#263238"/>
+<text x="239.0" y="146.6" font-size="13" fill="#263238" text-anchor="middle">pulled tight:</text>
+<text x="239.0" y="165.2" font-size="15" fill="#e53935" text-anchor="middle" font-weight="bold">standing</text>
+<line x1="364.0" y1="109.0" x2="454.0" y2="24.0" stroke="#43a047" stroke-width="3" stroke-linecap="round"/>
+<circle cx="364.0" cy="109.0" r="3.6" fill="#263238"/>
+<circle cx="454.0" cy="24.0" r="3.6" fill="#263238"/>
+<text x="409.0" y="146.6" font-size="13" fill="#263238" text-anchor="middle">pulled tight:</text>
+<text x="409.0" y="165.2" font-size="15" fill="#43a047" text-anchor="middle" font-weight="bold">slanting</text>
+<path d="M533.7,40.1 A50.0,50.0 0 0 0 624.3,40.1" fill="none" stroke="#8e24aa" stroke-width="3"/>
+<circle cx="533.7" cy="40.1" r="3.6" fill="#263238"/>
+<circle cx="624.3" cy="40.1" r="3.6" fill="#263238"/>
+<text x="579.0" y="146.6" font-size="13" fill="#263238" text-anchor="middle">hands closer:</text>
+<text x="579.0" y="165.2" font-size="15" fill="#8e24aa" text-anchor="middle" font-weight="bold">curved</text>
+</svg>

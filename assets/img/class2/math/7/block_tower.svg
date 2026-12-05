@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 438 310" width="438" height="310" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<polygon points="44.0,274.0 70.0,274.0 70.0,248.0 44.0,248.0" fill="#ef5350" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="30.0" y="265.2" font-size="12" fill="#8a969c" text-anchor="middle">1</text>
+<polygon points="44.0,248.0 70.0,248.0 70.0,222.0 44.0,222.0" fill="#66bb6a" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="30.0" y="239.2" font-size="12" fill="#8a969c" text-anchor="middle">2</text>
+<polygon points="44.0,222.0 70.0,222.0 70.0,196.0 44.0,196.0" fill="#5c6bc0" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="30.0" y="213.2" font-size="12" fill="#8a969c" text-anchor="middle">3</text>
+<polygon points="44.0,196.0 70.0,196.0 70.0,170.0 44.0,170.0" fill="#ffee58" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="30.0" y="187.2" font-size="12" fill="#8a969c" text-anchor="middle">4</text>
+<polygon points="44.0,170.0 70.0,170.0 70.0,144.0 44.0,144.0" fill="#ec407a" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="30.0" y="161.2" font-size="12" fill="#8a969c" text-anchor="middle">5</text>
+<polygon points="44.0,144.0 70.0,144.0 70.0,118.0 44.0,118.0" fill="#29b6f6" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="30.0" y="135.2" font-size="12" fill="#8a969c" text-anchor="middle">6</text>
+<polygon points="44.0,118.0 70.0,118.0 70.0,92.0 44.0,92.0" fill="#ffee58" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="30.0" y="109.2" font-size="12" fill="#8a969c" text-anchor="middle">7</text>
+<polygon points="44.0,92.0 70.0,92.0 70.0,66.0 44.0,66.0" fill="#42a5f5" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="30.0" y="83.2" font-size="12" fill="#8a969c" text-anchor="middle">8</text>
+<polygon points="44.0,66.0 70.0,66.0 70.0,40.0 44.0,40.0" fill="#ef5350" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="30.0" y="57.2" font-size="12" fill="#8a969c" text-anchor="middle">9</text>
+<polygon points="44.0,40.0 70.0,40.0 70.0,14.0 44.0,14.0" fill="#66bb6a" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="30.0" y="31.2" font-size="12" fill="#8a969c" text-anchor="middle">10</text>
+<polygon points="104.0,274.0 150.0,274.0 150.0,40.0 104.0,40.0" fill="#ffe082" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="127.0" cy="52.0" r="6.0" fill="none" stroke="#263238" stroke-width="1.4"/>
+<line x1="70.0" y1="40.0" x2="104.0" y2="40.0" stroke="#8a969c" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="4 3"/>
+<text x="127.0" y="294.6" font-size="13" fill="#263238" text-anchor="middle" font-weight="bold">giraffe</text>
+<polygon points="184.0,274.0 230.0,274.0 230.0,92.0 184.0,92.0" fill="#d7ccc8" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="207.0" cy="104.0" r="6.0" fill="none" stroke="#263238" stroke-width="1.4"/>
+<line x1="70.0" y1="92.0" x2="184.0" y2="92.0" stroke="#8a969c" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="4 3"/>
+<text x="207.0" y="294.6" font-size="13" fill="#263238" text-anchor="middle" font-weight="bold">camel</text>
+<polygon points="264.0,274.0 310.0,274.0 310.0,144.0 264.0,144.0" fill="#cfd8dc" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="287.0" cy="156.0" r="6.0" fill="none" stroke="#263238" stroke-width="1.4"/>
+<line x1="70.0" y1="144.0" x2="264.0" y2="144.0" stroke="#8a969c" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="4 3"/>
+<text x="287.0" y="294.6" font-size="13" fill="#263238" text-anchor="middle" font-weight="bold">elephant</text>
+<polygon points="344.0,274.0 390.0,274.0 390.0,170.0 344.0,170.0" fill="#bcaaa4" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="367.0" cy="182.0" r="6.0" fill="none" stroke="#263238" stroke-width="1.4"/>
+<line x1="70.0" y1="170.0" x2="344.0" y2="170.0" stroke="#8a969c" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="4 3"/>
+<text x="367.0" y="294.6" font-size="13" fill="#263238" text-anchor="middle" font-weight="bold">monkey</text>
+<line x1="14.0" y1="274.0" x2="424.0" y2="274.0" stroke="#263238" stroke-width="2" stroke-linecap="round"/>
+</svg>

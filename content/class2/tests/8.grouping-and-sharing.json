@@ -42,7 +42,7 @@
 {"t": "There are 4 cars and 3 bicycles. How many wheels in all?", "n": 22, "u": "wheels", "k": "4*4+3*2", "e": "Cars: 4 × 4 = 16. Bicycles: 3 × 2 = 6. Total 16 + 6 = 22."},
 {"t": "Rita buys 5 pencils at ₹4 each and 2 erasers at ₹3 each. How much does she pay?", "n": 26, "u": "₹", "k": "5*4+2*3", "e": "Pencils: 5 × 4 = 20. Erasers: 2 × 3 = 6. Total 20 + 6 = 26 rupees."},
 {"t": "Pooja has 2 plates with 12 laddoos in all. She shares them equally into 3 plates. How many laddoos on each plate?", "n": 4, "u": "laddoos", "k": "12//3", "e": "It is the total that is shared: 12 shared into 3 plates gives 4 each (4 + 4 + 4 = 12)."},
-{"t": "30 sweets are shared equally among 5 children. Each child then eats 2. How many sweets does each child have left?", "n": 4, "u": "sweets", "k": "30//5-2", "e": "Each gets 30 ÷ 5 = 6 (since 5 × 6 = 30), then 6 − 2 = 4."},
+{"t": "30 sweets are shared equally among 5 children. Each child then eats 2. How many sweets does each child have left?", "n": 4, "u": "sweets", "k": "30//5-2", "e": "Share one each, round by round: each round uses 5, and 5, 10, 15, 20, 25, 30 is 6 rounds, so each child gets 6 (5 × 6 = 30). Then 6 − 2 = 4."},
 {"t": "3 boxes have 6 crayons each. All the crayons are shared equally between 2 children. How many does each child get?", "n": 9, "u": "crayons", "k": "3*6//2", "e": "Total 3 × 6 = 18 crayons. Shared by 2: 9 + 9 = 18, so 9 each."},
 {"t": "4 vases have 5 roses each. 3 roses wilt. How many fresh roses are left?", "n": 17, "u": "roses", "k": "4*5-3", "e": "4 × 5 = 20 roses, and 20 − 3 = 17."},
 {"t": "A tailor has 40 buttons. He sews 6 buttons on each of 5 shirts. How many buttons are left?", "n": 10, "u": "buttons", "k": "40-5*6", "e": "He uses 5 × 6 = 30 buttons, so 40 − 30 = 10 are left."},

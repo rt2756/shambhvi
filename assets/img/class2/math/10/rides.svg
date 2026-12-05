@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 578 128" width="578" height="128" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<polygon points="14.0,114.0 184.0,114.0 184.0,14.0 14.0,14.0" fill="#fffde7" stroke="#fbc02d" stroke-width="2" stroke-linejoin="round"/>
+<text x="99.0" y="39.2" font-size="15" fill="#263238" text-anchor="middle" font-weight="bold">merry-go-round</text>
+<polygon points="28.0,94.0 102.0,94.0 102.0,58.0 28.0,58.0" fill="#d7a86e" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="33.0,89.0 97.0,89.0 97.0,63.0 33.0,63.0" fill="#d7a86e" stroke="#78909c" stroke-width="2" stroke-linejoin="round"/>
+<text x="65.0" y="80.9" font-size="14" fill="#263238" text-anchor="middle" font-weight="bold">₹10</text>
+<polygon points="204.0,114.0 374.0,114.0 374.0,14.0 204.0,14.0" fill="#fffde7" stroke="#fbc02d" stroke-width="2" stroke-linejoin="round"/>
+<text x="289.0" y="39.2" font-size="15" fill="#263238" text-anchor="middle" font-weight="bold">toy train</text>
+<polygon points="218.0,94.0 292.0,94.0 292.0,58.0 218.0,58.0" fill="#d4e157" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="223.0,89.0 287.0,89.0 287.0,63.0 223.0,63.0" fill="#d4e157" stroke="#78909c" stroke-width="2" stroke-linejoin="round"/>
+<text x="255.0" y="80.9" font-size="14" fill="#263238" text-anchor="middle" font-weight="bold">₹20</text>
+<polygon points="394.0,114.0 564.0,114.0 564.0,14.0 394.0,14.0" fill="#fffde7" stroke="#fbc02d" stroke-width="2" stroke-linejoin="round"/>
+<text x="479.0" y="39.2" font-size="15" fill="#263238" text-anchor="middle" font-weight="bold">big wheel</text>
+<circle cx="425.0" cy="77.0" r="17.0" fill="none" stroke="#8d6e63" stroke-width="2.2"/>
+<circle cx="425.0" cy="77.0" r="13.0" fill="none" stroke="#bcaaa4" stroke-width="1"/>
+<text x="425.0" y="80.8" font-size="11" fill="#263238" text-anchor="middle" font-weight="bold">₹10</text>
+<circle cx="467.0" cy="77.0" r="17.0" fill="none" stroke="#8d6e63" stroke-width="2.2"/>
+<circle cx="467.0" cy="77.0" r="13.0" fill="none" stroke="#bcaaa4" stroke-width="1"/>
+<text x="467.0" y="81.5" font-size="13" fill="#263238" text-anchor="middle" font-weight="bold">₹5</text>
+</svg>
