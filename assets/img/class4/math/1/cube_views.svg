@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 491 218" width="491" height="218" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<polygon points="14.0,43.2 91.9,60.1 136.9,30.9 59.0,14.0" fill="#fb8c00" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="136.9,30.9 91.9,60.1 91.9,143.5 136.9,114.3" fill="#66bb6a" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="91.9,60.1 14.0,43.2 14.0,126.6 91.9,143.5" fill="#e53935" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="75.5" y="203.4" font-size="14" fill="#263238" text-anchor="middle" font-weight="bold">view 1</text>
+<polygon points="184.0,43.2 261.9,60.1 306.9,30.9 229.0,14.0" fill="#8e24aa" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="306.9,30.9 261.9,60.1 261.9,143.5 306.9,114.3" fill="#66bb6a" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="261.9,60.1 184.0,43.2 184.0,126.6 261.9,143.5" fill="#fb8c00" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="245.5" y="203.4" font-size="14" fill="#263238" text-anchor="middle" font-weight="bold">view 2</text>
+<polygon points="354.0,43.2 431.9,60.1 476.9,30.9 399.0,14.0" fill="#e53935" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="476.9,30.9 431.9,60.1 431.9,143.5 476.9,114.3" fill="#fdd835" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="431.9,60.1 354.0,43.2 354.0,126.6 431.9,143.5" fill="#283593" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="415.5" y="203.4" font-size="14" fill="#263238" text-anchor="middle" font-weight="bold">view 3</text>
+</svg>

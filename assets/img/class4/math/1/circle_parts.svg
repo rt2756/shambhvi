@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 228 228" width="228" height="228" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<circle cx="114.0" cy="114.0" r="100.0" fill="none" stroke="#263238" stroke-width="2.6"/>
+<line x1="14.0" y1="114.0" x2="214.0" y2="114.0" stroke="#1565c0" stroke-width="3" stroke-linecap="round"/>
+<line x1="114.0" y1="114.0" x2="164.0" y2="27.4" stroke="#c62828" stroke-width="3" stroke-linecap="round"/>
+<circle cx="114.0" cy="114.0" r="3.6" fill="#263238"/>
+<text x="114.0" y="137.2" font-size="15" fill="#263238" text-anchor="middle" font-weight="bold">centre</text>
+<text x="64.0" y="102.9" font-size="14" fill="#1565c0" text-anchor="middle" font-weight="bold">diameter</text>
+<text x="173.0" y="75.6" font-size="14" fill="#c62828" text-anchor="middle" font-weight="bold">radius</text>
+</svg>

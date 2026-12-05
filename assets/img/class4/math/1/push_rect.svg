@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 118" width="440" height="118" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<line x1="14.0" y1="104.0" x2="158.0" y2="104.0" stroke="#42a5f5" stroke-width="6" stroke-linecap="round"/>
+<line x1="158.0" y1="104.0" x2="158.0" y2="14.0" stroke="#42a5f5" stroke-width="6" stroke-linecap="round"/>
+<line x1="158.0" y1="14.0" x2="14.0" y2="14.0" stroke="#42a5f5" stroke-width="6" stroke-linecap="round"/>
+<line x1="14.0" y1="14.0" x2="14.0" y2="104.0" stroke="#42a5f5" stroke-width="6" stroke-linecap="round"/>
+<circle cx="14.0" cy="104.0" r="3.6" fill="#f48fb1"/>
+<circle cx="158.0" cy="104.0" r="3.6" fill="#f48fb1"/>
+<circle cx="158.0" cy="14.0" r="3.6" fill="#f48fb1"/>
+<circle cx="14.0" cy="14.0" r="3.6" fill="#f48fb1"/>
+<line x1="230.0" y1="104.0" x2="374.0" y2="104.0" stroke="#42a5f5" stroke-width="6" stroke-linecap="round"/>
+<line x1="374.0" y1="104.0" x2="426.0" y2="14.0" stroke="#42a5f5" stroke-width="6" stroke-linecap="round"/>
+<line x1="426.0" y1="14.0" x2="282.0" y2="14.0" stroke="#42a5f5" stroke-width="6" stroke-linecap="round"/>
+<line x1="282.0" y1="14.0" x2="230.0" y2="104.0" stroke="#42a5f5" stroke-width="6" stroke-linecap="round"/>
+<circle cx="230.0" cy="104.0" r="3.6" fill="#f48fb1"/>
+<circle cx="374.0" cy="104.0" r="3.6" fill="#f48fb1"/>
+<circle cx="426.0" cy="14.0" r="3.6" fill="#f48fb1"/>
+<circle cx="282.0" cy="14.0" r="3.6" fill="#f48fb1"/>
+<polyline points="24.0,104.0 24.0,94.0 14.0,94.0" fill="none" stroke="#2e7d32" stroke-width="1.6"/>
+<polyline points="158.0,94.0 148.0,94.0 148.0,104.0" fill="none" stroke="#2e7d32" stroke-width="1.6"/>
+<polyline points="148.0,14.0 148.0,24.0 158.0,24.0" fill="none" stroke="#2e7d32" stroke-width="1.6"/>
+<polyline points="14.0,24.0 24.0,24.0 24.0,14.0" fill="none" stroke="#2e7d32" stroke-width="1.6"/>
+<path d="M254.0,104.0 A24,24 0 0 0 242.0,83.2" fill="none" stroke="#c62828" stroke-width="1.8"/>
+<text x="263.8" y="89.8" font-size="15" fill="#c62828" text-anchor="middle" font-weight="bold">60°</text>
+<path d="M384.0,86.7 A20,20 0 0 0 354.0,104.0" fill="none" stroke="#1565c0" stroke-width="1.8"/>
+<text x="356.5" y="79.0" font-size="15" fill="#1565c0" text-anchor="middle">120°</text>
+<text x="194.0" y="64.2" font-size="15" fill="#c62828" text-anchor="middle" font-weight="bold">push →</text>
+</svg>

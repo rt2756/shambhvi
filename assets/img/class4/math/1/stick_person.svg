@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 143 284" width="143" height="284" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<circle cx="71.3" cy="36.0" r="22.0" fill="none" stroke="#263238" stroke-width="2.4"/>
+<line x1="71.3" y1="58.0" x2="71.3" y2="201.0" stroke="#263238" stroke-width="3" stroke-linecap="round"/>
+<line x1="71.3" y1="111.0" x2="14.0" y2="70.8" stroke="#263238" stroke-width="3" stroke-linecap="round"/>
+<line x1="71.3" y1="111.0" x2="128.7" y2="70.8" stroke="#263238" stroke-width="3" stroke-linecap="round"/>
+<line x1="71.3" y1="201.0" x2="31.3" y2="270.3" stroke="#263238" stroke-width="3" stroke-linecap="round"/>
+<line x1="71.3" y1="201.0" x2="111.3" y2="270.3" stroke="#263238" stroke-width="3" stroke-linecap="round"/>
+<path d="M71.3,85.0 A26,26 0 0 0 50.0,96.1" fill="none" stroke="#c62828" stroke-width="1.8"/>
+<text x="52.4" y="79.8" font-size="15" fill="#c62828" text-anchor="middle" font-weight="bold">1</text>
+<path d="M100.8,90.4 A36,36 0 0 0 71.3,75.0" fill="none" stroke="#1565c0" stroke-width="1.8"/>
+<text x="94.9" y="71.0" font-size="15" fill="#1565c0" text-anchor="middle">2</text>
+<path d="M58.3,223.5 A26,26 0 0 0 84.3,223.5" fill="none" stroke="#c62828" stroke-width="1.8"/>
+<text x="71.3" y="247.2" font-size="15" fill="#c62828" text-anchor="middle" font-weight="bold">3</text>
+<path d="M53.3,98.4 A22,22 0 0 0 71.3,133.0" fill="none" stroke="#2e7d32" stroke-width="1.8"/>
+<text x="38.5" y="133.3" font-size="15" fill="#2e7d32" text-anchor="middle">4</text>
+<path d="M71.3,179.0 A22,22 0 0 0 60.3,220.1" fill="none" stroke="#1565c0" stroke-width="1.8"/>
+<text x="35.6" y="196.7" font-size="15" fill="#1565c0" text-anchor="middle">5</text>
+</svg>

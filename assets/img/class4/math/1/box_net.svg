@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 244 284" width="244" height="284" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<polygon points="62.0,270.0 182.0,270.0 182.0,190.0 62.0,190.0" fill="#bbdefb" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="62.0,190.0 182.0,190.0 182.0,142.0 62.0,142.0" fill="#ffe0b2" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="62.0,142.0 182.0,142.0 182.0,62.0 62.0,62.0" fill="#bbdefb" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="62.0,62.0 182.0,62.0 182.0,14.0 62.0,14.0" fill="#ffe0b2" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="14.0,190.0 62.0,190.0 62.0,142.0 14.0,142.0" fill="#c8e6c9" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="182.0,190.0 230.0,190.0 230.0,142.0 182.0,142.0" fill="#c8e6c9" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<line x1="62.0" y1="190.0" x2="182.0" y2="190.0" stroke="#c62828" stroke-width="2" stroke-linecap="round" stroke-dasharray="6,4"/>
+<line x1="62.0" y1="142.0" x2="182.0" y2="142.0" stroke="#c62828" stroke-width="2" stroke-linecap="round" stroke-dasharray="6,4"/>
+<line x1="62.0" y1="62.0" x2="182.0" y2="62.0" stroke="#c62828" stroke-width="2" stroke-linecap="round" stroke-dasharray="6,4"/>
+<line x1="62.0" y1="190.0" x2="62.0" y2="142.0" stroke="#c62828" stroke-width="2" stroke-linecap="round" stroke-dasharray="6,4"/>
+<line x1="182.0" y1="190.0" x2="182.0" y2="142.0" stroke="#c62828" stroke-width="2" stroke-linecap="round" stroke-dasharray="6,4"/>
+</svg>
