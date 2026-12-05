@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 628 238" width="628" height="238" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<polygon points="14.0,139.0 164.0,139.0 164.0,105.0 14.0,105.0" fill="#ffe082" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="89.0" y="126.9" font-size="14" fill="#263238" text-anchor="middle" font-weight="bold">Jeeps: 6304</text>
+<polygon points="164.0,139.0 314.0,139.0 314.0,105.0 164.0,105.0" fill="#ffe082" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="239.0" y="126.9" font-size="14" fill="#263238" text-anchor="middle" font-weight="bold">Buses</text>
+<polygon points="314.0,139.0 464.0,139.0 464.0,105.0 314.0,105.0" fill="#ffe082" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="389.0" y="126.9" font-size="14" fill="#263238" text-anchor="middle" font-weight="bold">Tractors</text>
+<polygon points="464.0,139.0 614.0,139.0 614.0,105.0 464.0,105.0" fill="#ffe082" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="539.0" y="126.9" font-size="14" fill="#263238" text-anchor="middle" font-weight="bold">Taxis</text>
+<path d="M99.0,139.0 A65.0,65.0 0 0 0 229.0,139.0" fill="none" stroke="#1565c0" stroke-width="2"/>
+<text x="164.0" y="223.2" font-size="15" fill="#1565c0" text-anchor="middle" font-weight="bold">+253</text>
+<path d="M379.0,105.0 A65.0,65.0 0 0 0 249.0,105.0" fill="none" stroke="#1565c0" stroke-width="2"/>
+<text x="314.0" y="31.2" font-size="15" fill="#1565c0" text-anchor="middle" font-weight="bold">−5247</text>
+<path d="M399.0,139.0 A65.0,65.0 0 0 0 529.0,139.0" fill="none" stroke="#1565c0" stroke-width="2"/>
+<text x="464.0" y="223.2" font-size="15" fill="#1565c0" text-anchor="middle" font-weight="bold">+1579</text>
+</svg>
