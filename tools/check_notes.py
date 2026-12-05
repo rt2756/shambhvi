@@ -191,7 +191,8 @@ def check_file(rel, coverage, problems):
 PILOTS = {"math": "class7/math/5.parallel-and-intersecting-lines.md",
           "science": "class7/science/11.light-shadows-reflections.md",     # approved 2026-11-30
           "grammar": "grammar/notes/9.subject-verb-agreement.md",           # approved 2026-11-30
-          "math-early": "class3/math/6.house-of-hundreds-1.md"}             # classes 2-4, approved 2026-12-04
+          "math-early": "class3/math/6.house-of-hundreds-1.md",             # classes 2-4, approved 2026-12-04
+          "science-early": "class3/science/1.family-and-friends.md"}        # classes 3-4 EVS, approved 2026-12-05
 SOFT_RATIO = 0.5          # warn below half the pilot's value
 
 

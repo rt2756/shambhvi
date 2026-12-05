@@ -23,7 +23,7 @@
 {"t": "Where does a used plastic milk packet go?", "o": ["Blue bin", "Green bin", "On the road", "In the river"], "e": "It can be recycled."},
 {"t": "Where do eggshells go?", "o": ["Green bin", "Blue bin", "Drain", "Nowhere"], "e": "They rot and mix with soil."},
 {"t": "Broken glass should be…", "o": ["Wrapped in paper or cloth before throwing", "Thrown loose", "Left on the floor", "Hidden"], "e": "Protects sanitation workers."},
-{"t": "Which villages separate waste into many bins?", "o": ["Waste-managing villages like Silluk", "None", "Only cities", "Only forests"], "e": "Easier to send for recycling."}
+{"t": "Why do some villages keep a separate bin for each material (metal, glass, plastic, paper)?", "o": ["It is easier to send each one for recycling", "To make more waste", "Because bins look nice", "To burn the waste"], "e": "Sorted material can go straight to the right recycling place."}
 ]},
 {"q": [
 {"t": "Why are there two coloured dustbins?", "o": ["Rotting and recyclable waste need different handling", "For decoration", "One is spare", "No reason"], "e": "Green: compost; blue: recycle."},

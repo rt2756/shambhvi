@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 897 594" width="897" height="594" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<line x1="83.5" y1="203.5" x2="303.5" y2="113.5" stroke="#e8d9b0" stroke-width="22" stroke-linecap="round"/>
+<line x1="303.5" y1="113.5" x2="553.5" y2="113.5" stroke="#e8d9b0" stroke-width="22" stroke-linecap="round"/>
+<line x1="553.5" y1="113.5" x2="783.5" y2="113.5" stroke="#e8d9b0" stroke-width="22" stroke-linecap="round"/>
+<line x1="83.5" y1="203.5" x2="303.5" y2="303.5" stroke="#e8d9b0" stroke-width="22" stroke-linecap="round"/>
+<line x1="303.5" y1="113.5" x2="303.5" y2="303.5" stroke="#e8d9b0" stroke-width="22" stroke-linecap="round"/>
+<line x1="303.5" y1="303.5" x2="303.5" y2="493.5" stroke="#e8d9b0" stroke-width="22" stroke-linecap="round"/>
+<line x1="303.5" y1="493.5" x2="553.5" y2="493.5" stroke="#e8d9b0" stroke-width="22" stroke-linecap="round"/>
+<line x1="553.5" y1="493.5" x2="783.5" y2="323.5" stroke="#e8d9b0" stroke-width="22" stroke-linecap="round"/>
+<line x1="783.5" y1="323.5" x2="783.5" y2="113.5" stroke="#e8d9b0" stroke-width="22" stroke-linecap="round"/>
+<line x1="553.5" y1="493.5" x2="303.5" y2="493.5" stroke="#c62828" stroke-width="4" stroke-linecap="round" stroke-dasharray="10 7"/>
+<line x1="303.5" y1="493.5" x2="303.5" y2="303.5" stroke="#c62828" stroke-width="4" stroke-linecap="round" stroke-dasharray="10 7"/>
+<line x1="303.5" y1="303.5" x2="83.5" y2="203.5" stroke="#c62828" stroke-width="4" stroke-linecap="round" stroke-dasharray="10 7"/>
+<polygon points="14.0,225.5 153.0,225.5 153.0,181.5 14.0,181.5" fill="#c8e6c9" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="83.5" y="213.4" font-size="14" fill="#263238" text-anchor="middle" font-weight="bold">Parade ground</text>
+<polygon points="261.0,135.5 346.0,135.5 346.0,91.5 261.0,91.5" fill="#ffe0b2" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="303.5" y="123.4" font-size="14" fill="#263238" text-anchor="middle" font-weight="bold">Library</text>
+<polygon points="470.5,144.5 636.5,144.5 636.5,82.5 470.5,82.5" fill="#f8bbd0" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="553.5" y="114.4" font-size="14" fill="#263238" text-anchor="middle" font-weight="bold">Nita and Radha's</text>
+<text x="553.5" y="132.4" font-size="14" fill="#263238" text-anchor="middle" font-weight="bold">house</text>
+<circle cx="553.5" cy="113.5" r="95.0" fill="none" stroke="#2e7d32" stroke-width="3"/>
+<polygon points="696.0,144.5 871.0,144.5 871.0,82.5 696.0,82.5" fill="#f8bbd0" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="783.5" y="114.4" font-size="14" fill="#263238" text-anchor="middle" font-weight="bold">Sneha and Rohit's</text>
+<text x="783.5" y="132.4" font-size="14" fill="#263238" text-anchor="middle" font-weight="bold">house</text>
+<circle cx="783.5" cy="113.5" r="99.5" fill="none" stroke="#2e7d32" stroke-width="3"/>
+<polygon points="274.5,325.5 332.5,325.5 332.5,281.5 274.5,281.5" fill="#bbdefb" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="303.5" y="313.4" font-size="14" fill="#263238" text-anchor="middle" font-weight="bold">Bank</text>
+<polygon points="745.5,345.5 821.5,345.5 821.5,301.5 745.5,301.5" fill="#fff59d" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="783.5" y="333.4" font-size="14" fill="#263238" text-anchor="middle" font-weight="bold">School</text>
+<polygon points="243.0,515.5 364.0,515.5 364.0,471.5 243.0,471.5" fill="#ffe0b2" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="303.5" y="503.4" font-size="14" fill="#263238" text-anchor="middle" font-weight="bold">Post office</text>
+<polygon points="479.5,515.5 627.5,515.5 627.5,471.5 479.5,471.5" fill="#bbdefb" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="553.5" y="503.4" font-size="14" fill="#263238" text-anchor="middle" font-weight="bold">Police station</text>
+<text x="83.5" y="578.4" font-size="14" fill="#c62828" text-anchor="start">red dashes: police station → post office → bank → parade ground</text>
+</svg>

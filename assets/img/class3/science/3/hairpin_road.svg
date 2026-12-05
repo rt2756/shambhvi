@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 748 328" width="748" height="328" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<polygon points="14.0,254.0 314.0,254.0 164.0,14.0" fill="#c8e6c9" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="164.0" y="289.2" font-size="15" fill="#263238" text-anchor="middle" font-weight="bold">Straight up: too steep</text>
+<line x1="164.0" y1="254.0" x2="164.0" y2="24.0" stroke="#8d6e63" stroke-width="7" stroke-linecap="round"/>
+<text x="164.0" y="312.6" font-size="13" fill="#1565c0" text-anchor="middle">short road, but very steep</text>
+<polygon points="434.0,254.0 734.0,254.0 584.0,14.0" fill="#c8e6c9" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="584.0" y="289.2" font-size="15" fill="#263238" text-anchor="middle" font-weight="bold">Hairpin bends: gentle</text>
+<line x1="452.0" y1="254.0" x2="692.0" y2="215.7" stroke="#8d6e63" stroke-width="7" stroke-linecap="round"/>
+<line x1="692.0" y1="215.7" x2="499.9" y2="177.3" stroke="#8d6e63" stroke-width="7" stroke-linecap="round"/>
+<line x1="499.9" y1="177.3" x2="644.1" y2="139.0" stroke="#8d6e63" stroke-width="7" stroke-linecap="round"/>
+<line x1="644.1" y1="139.0" x2="547.8" y2="100.7" stroke="#8d6e63" stroke-width="7" stroke-linecap="round"/>
+<line x1="547.8" y1="100.7" x2="596.2" y2="62.3" stroke="#8d6e63" stroke-width="7" stroke-linecap="round"/>
+<line x1="596.2" y1="62.3" x2="595.8" y2="24.0" stroke="#8d6e63" stroke-width="7" stroke-linecap="round"/>
+<text x="584.0" y="312.6" font-size="13" fill="#1565c0" text-anchor="middle">road 3.4 times as long, but gentle</text>
+</svg>

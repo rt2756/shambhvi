@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 744 544" width="744" height="544" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<polygon points="430.0,72.0 429.1,61.9 426.5,52.2 422.2,43.0 416.4,34.7 409.3,27.6 401.0,21.8 391.8,17.5 382.1,14.9 372.0,14.0 361.9,14.9 352.2,17.5 343.0,21.8 334.7,27.6 327.6,34.7 321.8,43.0 317.5,52.2 314.9,61.9 314.0,72.0 314.9,82.1 317.5,91.8 321.8,101.0 327.6,109.3 334.7,116.4 343.0,122.2 352.2,126.5 361.9,129.1 372.0,130.0 382.1,129.1 391.8,126.5 401.0,122.2 409.3,116.4 416.4,109.3 422.2,101.0 426.5,91.8 429.1,82.1" fill="#c8e6c9" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="372.0" y="83.0" font-size="17" fill="#263238" text-anchor="middle" font-weight="bold">Plants</text>
+<polygon points="130.0,472.0 129.1,461.9 126.5,452.2 122.2,443.0 116.4,434.7 109.3,427.6 101.0,421.8 91.8,417.5 82.1,414.9 72.0,414.0 61.9,414.9 52.2,417.5 43.0,421.8 34.7,427.6 27.6,434.7 21.8,443.0 17.5,452.2 14.9,461.9 14.0,472.0 14.9,482.1 17.5,491.8 21.8,501.0 27.6,509.3 34.7,516.4 43.0,522.2 52.2,526.5 61.9,529.1 72.0,530.0 82.1,529.1 91.8,526.5 101.0,522.2 109.3,516.4 116.4,509.3 122.2,501.0 126.5,491.8 129.1,482.1" fill="#ffe0b2" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="72.0" y="482.9" font-size="17" fill="#263238" text-anchor="middle" font-weight="bold">Animals</text>
+<polygon points="730.0,472.0 729.1,461.9 726.5,452.2 722.2,443.0 716.4,434.7 709.3,427.6 701.0,421.8 691.8,417.5 682.1,414.9 672.0,414.0 661.9,414.9 652.2,417.5 643.0,421.8 634.7,427.6 627.6,434.7 621.8,443.0 617.5,452.2 614.9,461.9 614.0,472.0 614.9,482.1 617.5,491.8 621.8,501.0 627.6,509.3 634.7,516.4 643.0,522.2 652.2,526.5 661.9,529.1 672.0,530.0 682.1,529.1 691.8,526.5 701.0,522.2 709.3,516.4 716.4,509.3 722.2,501.0 726.5,491.8 729.1,482.1" fill="#f8bbd0" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="672.0" y="482.9" font-size="17" fill="#263238" text-anchor="middle" font-weight="bold">People</text>
+<line x1="319.6" y1="115.2" x2="98.8" y2="409.6" stroke="#2e7d32" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="100.8" y1="396.8" x2="98.8" y2="409.6" stroke="#2e7d32" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="110.6" y1="404.1" x2="98.8" y2="409.6" stroke="#2e7d32" stroke-width="2.4" stroke-linecap="round"/>
+<text x="160.0" y="230.1" font-size="13" fill="#1565c0" text-anchor="middle">food, shelter</text>
+<line x1="124.4" y1="428.8" x2="345.2" y2="134.4" stroke="#2e7d32" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="343.2" y1="147.2" x2="345.2" y2="134.4" stroke="#2e7d32" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="333.4" y1="139.9" x2="345.2" y2="134.4" stroke="#2e7d32" stroke-width="2.4" stroke-linecap="round"/>
+<text x="301.0" y="335.9" font-size="13" fill="#1565c0" text-anchor="middle">spread seeds, manure</text>
+<line x1="398.8" y1="134.4" x2="619.6" y2="428.8" stroke="#2e7d32" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="607.8" y1="423.3" x2="619.6" y2="428.8" stroke="#2e7d32" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="617.6" y1="416.0" x2="619.6" y2="428.8" stroke="#2e7d32" stroke-width="2.4" stroke-linecap="round"/>
+<text x="455.1" y="326.8" font-size="13" fill="#1565c0" text-anchor="middle">food, wood, air</text>
+<line x1="645.2" y1="409.6" x2="424.4" y2="115.2" stroke="#2e7d32" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="436.2" y1="120.7" x2="424.4" y2="115.2" stroke="#2e7d32" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="426.4" y1="128.0" x2="424.4" y2="115.2" stroke="#2e7d32" stroke-width="2.4" stroke-linecap="round"/>
+<text x="579.2" y="233.7" font-size="13" fill="#1565c0" text-anchor="middle">water, care</text>
+<line x1="138.0" y1="488.0" x2="606.0" y2="488.0" stroke="#2e7d32" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="594.5" y1="494.1" x2="606.0" y2="488.0" stroke="#2e7d32" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="594.5" y1="481.9" x2="606.0" y2="488.0" stroke="#2e7d32" stroke-width="2.4" stroke-linecap="round"/>
+<text x="372.0" y="514.5" font-size="13" fill="#1565c0" text-anchor="middle">milk, company</text>
+<line x1="606.0" y1="456.0" x2="138.0" y2="456.0" stroke="#2e7d32" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="149.5" y1="449.9" x2="138.0" y2="456.0" stroke="#2e7d32" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="149.5" y1="462.1" x2="138.0" y2="456.0" stroke="#2e7d32" stroke-width="2.4" stroke-linecap="round"/>
+<text x="372.0" y="438.6" font-size="13" fill="#1565c0" text-anchor="middle">food, shelter, care</text>
+</svg>

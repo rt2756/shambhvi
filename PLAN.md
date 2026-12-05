@@ -770,12 +770,23 @@ on for each), in two rounds of four, all working in the orchestrator's worktree 
 and pushes everything at the end.
 
 *Step 1 — pilot (one session, before anything else; the user reviews it):*
-- [ ] **Setup + EVS pilot: class 3 Ch 1 *Family and friends*** (`ceev101.pdf`, 18 pages). Add `class3-science.html`
+- [x] **Setup + EVS pilot: class 3 Ch 1 *Family and friends*** (`ceev101.pdf`, 18 pages). Add `class3-science.html`
   (copy `class3-math.html`; keep the tab name "World", content dir `content/class3/science/`), its manifest, the World
   notes tab on all class 3 pages and the `index.html` card text. Write the chapter in the young-child voice (the maths
   pilot's style, but EVS: observing, talking, drawing, "Try this" outings; still every question answered step by step
   behind Show answer). The user reviews it; once approved, add it to `PILOTS` in `tools/check_notes.py` as
   `science-early` (`subject_of` already gives `<subject>-early` for classes 2-4 when such a pilot exists).
+  - 2026-12-05: **approved by the user 2026-12-05 and set in `PILOTS` as `science-early`.** `class3-science.html` + manifest, 🌍 World tab on all
+    four class 3 pages, `index.html` card says "World notes · World tests". `content/class3/science/1.family-and-friends.md`
+    (39 Check yourself — 32 from the chapter + 7 of our own on family sizes and relative names — + 6 end questions,
+    ~6,000 words, 6 Try this, 6 figures from `tools/figures/class3_science_1.py`: family-size rows, father's/mother's
+    side tree, Bela's family web (quiz + filled), our own find-the-games grid). EVS choices for the reviewer: questions
+    about the child's own family answer with "how to think about it" + a sample answer from an imaginary child + why;
+    the book's rain song and family poem replaced by our own rhymes; the book's word grid replaced by our own. The 8th
+    face in the family web is unlabelled in the book; taken to be Kusum Mausi. `check_notes.py class3/science`:
+    0 problems, 0 soft warnings (measured against the class 7 science pilot before it became `science-early`).
+    Round 1 setup: `tmp/evs-progress/add_entry.py CLASS science FILE CHECK EXERCISES NOTE` (round-trips the
+    coverage file unchanged); `static2` preview server (port 8002, `.claude/launch.json`) started by the orchestrator.
 
 *Step 2 — class 3 Ch 2-12 as four sessions (round 1), then class 4 Ch 1-10 as four sessions (round 2).* Only after
 the pilot is approved; round 2 starts when round 1 is reviewed, committed and pushed. Four sessions run at a time.
@@ -805,7 +816,7 @@ Books: class 3 `ncert_books/class_3/raw/ceev1/ceev1NN.pdf`, class 4 `ncert_books
 unit is *Our Community*) — keep the file names, use the book's title in the notes.
 
 **Class 3 World Around Us**
-- [ ] Ch 1 Family and friends — **EVS pilot (step 1)**
+- [x] Ch 1 Family and friends — **EVS pilot (step 1)**, approved 2026-12-05
 - [ ] Ch 2 Going to the mela (1A)
 - [ ] Ch 3 Celebrating festivals (1A)
 - [ ] Ch 4 Getting to know plants (1B)

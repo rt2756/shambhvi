@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 757 269" width="757" height="269" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<polygon points="14.0,177.1 74.0,177.1 74.0,137.2 14.0,137.2" fill="#fff59d" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="44.0" y="204.0" font-size="14" fill="#263238" text-anchor="middle" font-weight="bold">ant</text>
+<text x="44.0" y="223.3" font-size="12" fill="#1565c0" text-anchor="middle">0.5 cm</text>
+<polygon points="109.0,177.1 169.0,177.1 169.0,94.0 109.0,94.0" fill="#f8bbd0" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="139.0" y="204.0" font-size="14" fill="#263238" text-anchor="middle" font-weight="bold">butterfly</text>
+<text x="139.0" y="223.3" font-size="12" fill="#1565c0" text-anchor="middle">6 cm</text>
+<polygon points="204.0,177.1 264.0,177.1 264.0,78.1 204.0,78.1" fill="#ffe0b2" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="234.0" y="204.0" font-size="14" fill="#263238" text-anchor="middle" font-weight="bold">sparrow</text>
+<text x="234.0" y="223.3" font-size="12" fill="#1565c0" text-anchor="middle">15 cm</text>
+<polygon points="299.0,177.1 359.0,177.1 359.0,59.0 299.0,59.0" fill="#d7ccc8" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="329.0" y="204.0" font-size="14" fill="#263238" text-anchor="middle" font-weight="bold">crow</text>
+<text x="329.0" y="223.3" font-size="12" fill="#1565c0" text-anchor="middle">45 cm</text>
+<polygon points="394.0,177.1 454.0,177.1 454.0,51.3 394.0,51.3" fill="#bbdefb" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="424.0" y="204.0" font-size="14" fill="#263238" text-anchor="middle" font-weight="bold">cat</text>
+<text x="424.0" y="223.3" font-size="12" fill="#1565c0" text-anchor="middle">70 cm</text>
+<polygon points="489.0,177.1 549.0,177.1 549.0,42.0 489.0,42.0" fill="#c8e6c9" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="519.0" y="204.0" font-size="14" fill="#263238" text-anchor="middle" font-weight="bold">goat</text>
+<text x="519.0" y="223.3" font-size="12" fill="#1565c0" text-anchor="middle">1.2 m</text>
+<polygon points="584.0,177.1 644.0,177.1 644.0,31.4 584.0,31.4" fill="#ffe0b2" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="614.0" y="204.0" font-size="14" fill="#263238" text-anchor="middle" font-weight="bold">cow</text>
+<text x="614.0" y="223.3" font-size="12" fill="#1565c0" text-anchor="middle">2.2 m</text>
+<polygon points="679.0,177.1 739.0,177.1 739.0,14.0 679.0,14.0" fill="#cfd8dc" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="709.0" y="204.0" font-size="14" fill="#263238" text-anchor="middle" font-weight="bold">elephant</text>
+<text x="709.0" y="223.3" font-size="12" fill="#1565c0" text-anchor="middle">6 m</text>
+<text x="14.0" y="253.7" font-size="13" fill="#263238" text-anchor="start">smallest  →  largest   (bars are not to scale: each step up is many times bigger)</text>
+</svg>
