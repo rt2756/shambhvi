@@ -762,16 +762,71 @@ manifest would show a blank page. `check_notes.py` already picks up `content/cla
   - **Learning:** for a data chapter, draw the pictures from the test bank's numbers — the tests already state
     their data in each stem, so matching them removes any chance of the notes and tests disagreeing.
 
-**Class 3 World Around Us** (*Our Wondrous World*) — first rewrite one EVS chapter as a second pilot, user reviews.
-- [ ] Ch 1 Family and friends (EVS pilot) · Ch 2 Going to the mela · Ch 3 Celebrating festivals
-- [ ] Ch 4 Getting to know plants · Ch 5 Plants and animals live together · Ch 6 Living in harmony
-- [ ] Ch 7 Water — a precious gift · Ch 8 Food we eat · Ch 9 Staying healthy and happy
-- [ ] Ch 10 This world of things · Ch 11 Making things · Ch 12 Taking charge of waste
+**World Around Us / EVS, classes 3 and 4** (*Our Wondrous World*) — planned 2026-12-05 the same way as class 2 maths:
+one pilot first, then **four parallel child sessions** started by the orchestrating session (Remote Control switched
+on for each), in two rounds of four, all working in the orchestrator's worktree with **no commits** until the orchestrator reviews, commits
+and pushes everything at the end.
 
-**Class 4 World Around Us** (*Our Wondrous World*)
-- [ ] Ch 1 Living together · Ch 2 Exploring our neighbourhood · Ch 3 Nature trail
-- [ ] Ch 4 Growing up with nature · Ch 5 Food for health · Ch 6 Happy and healthy living
-- [ ] Ch 7 How things work · Ch 8 How things are made · Ch 9 Different lands, different lives · Ch 10 Our sky
+*Step 1 — pilot (one session, before anything else; the user reviews it):*
+- [ ] **Setup + EVS pilot: class 3 Ch 1 *Family and friends*** (`ceev101.pdf`, 18 pages). Add `class3-science.html`
+  (copy `class3-math.html`; keep the tab name "World", content dir `content/class3/science/`), its manifest, the World
+  notes tab on all class 3 pages and the `index.html` card text. Write the chapter in the young-child voice (the maths
+  pilot's style, but EVS: observing, talking, drawing, "Try this" outings; still every question answered step by step
+  behind Show answer). The user reviews it; once approved, add it to `PILOTS` in `tools/check_notes.py` as
+  `science-early` (`subject_of` already gives `<subject>-early` for classes 2-4 when such a pilot exists).
+
+*Step 2 — class 3 Ch 2-12 as four sessions (round 1), then class 4 Ch 1-10 as four sessions (round 2).* Only after
+the pilot is approved; round 2 starts when round 1 is reviewed, committed and pushed. Four sessions run at a time.
+
+Before each round the orchestrator must: (1) for round 2, add the class 4 World notes page `class4-science.html`, its
+empty manifest, tabs and `index.html` card, and commit that; (2) recreate the locking helper
+`tmp/class2-progress/add_entry.py` as `tmp/evs-progress/add_entry.py` taking the class and subject (it writes
+`content/class<N>/science/manifest.json` and `tools/notes_coverage.json`) — all four sessions of a round share one
+manifest, so they must register chapters only through it; (3) **start the `static2` preview server itself** so the
+sessions can use the browser pane without an approval click (class 2's sessions couldn't). Each session writes its
+Done notes to `tmp/evs-progress/<round><A-D>.md` (e.g. `1A.md`); the orchestrator copies them here. Split by book
+pages so each session gets about the same amount:
+
+| Round | Session | Chapters | Book pages |
+|---|---|---|---|
+| 1 (class 3) | A | Ch 2 Going to the mela, 3 Celebrating festivals, 6 Living in harmony | 38 |
+| 1 (class 3) | B | Ch 4 Getting to know plants, 7 Water — a precious gift | 33 |
+| 1 (class 3) | C | Ch 5 Plants and animals live together, 9 Staying healthy and happy, 12 Taking charge of waste | 38 |
+| 1 (class 3) | D | Ch 8 Food we eat, 10 This world of things, 11 Making things | 37 |
+| 2 (class 4) | A | Ch 1 Living together, 3 Nature trail | 40 |
+| 2 (class 4) | B | Ch 2 Exploring our neighbourhood, 4 Growing up with nature, 10 Our sky | 41 |
+| 2 (class 4) | C | Ch 5 Food for health, 7 How things work, 8 How things are made | 42 |
+| 2 (class 4) | D | Ch 6 Happy and healthy living, 9 Different lands, different lives | 41 |
+
+Books: class 3 `ncert_books/class_3/raw/ceev1/ceev1NN.pdf`, class 4 `ncert_books/class_4/raw/deev1/deev1NN.pdf`
+(one PDF per chapter; NN = chapter number). Several book titles differ from the test file names (e.g. class 4 Ch 1's
+unit is *Our Community*) — keep the file names, use the book's title in the notes.
+
+**Class 3 World Around Us**
+- [ ] Ch 1 Family and friends — **EVS pilot (step 1)**
+- [ ] Ch 2 Going to the mela (1A)
+- [ ] Ch 3 Celebrating festivals (1A)
+- [ ] Ch 4 Getting to know plants (1B)
+- [ ] Ch 5 Plants and animals live together (1C)
+- [ ] Ch 6 Living in harmony (1A)
+- [ ] Ch 7 Water — a precious gift (1B)
+- [ ] Ch 8 Food we eat (1D)
+- [ ] Ch 9 Staying healthy and happy (1C)
+- [ ] Ch 10 This world of things (1D)
+- [ ] Ch 11 Making things (1D)
+- [ ] Ch 12 Taking charge of waste (1C)
+
+**Class 4 World Around Us**
+- [ ] Ch 1 Living together (2A)
+- [ ] Ch 2 Exploring our neighbourhood (2B)
+- [ ] Ch 3 Nature trail (2A)
+- [ ] Ch 4 Growing up with nature (2B)
+- [ ] Ch 5 Food for health (2C)
+- [ ] Ch 6 Happy and healthy living (2D)
+- [ ] Ch 7 How things work (2C)
+- [ ] Ch 8 How things are made (2C)
+- [ ] Ch 9 Different lands, different lives (2D)
+- [ ] Ch 10 Our sky (2B)
 
 **Each session:** check the chapter names against the book PDF first (the plan's names come from the test
 file names), and run a Phase 3-style clarity pass on that chapter's test file while you are in it.
