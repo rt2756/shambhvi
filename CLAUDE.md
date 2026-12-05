@@ -6,7 +6,14 @@ Guidance for AI assistants working in this repository.
 
 **Read `PLAN.md` first.** It holds the agreed plan, what's done, what's next, and learnings.
 Do the next item, then update `PLAN.md` (tick it, add learnings). Work **one session at a time** —
-don't start parallel or child sessions.
+don't start parallel or child sessions — **unless `PLAN.md` gives the item an orchestrated split** (a table of
+sessions, e.g. the EVS rounds). Then this session is the **orchestrator**: do any pilot/setup step first and wait
+for the user's approval where the plan says so; start the listed sessions as child sessions sharing this
+session's worktree, each with a self-contained brief; switch Remote Control on for each and confirm it shows "on";
+children never commit, edit `PLAN.md`, or hand-edit shared lists (they use the locking helper and write Done notes
+to `tmp/…`); start the preview server before starting them; when they finish, run the checks and the browser check
+over everything, tick `PLAN.md` from their notes, ask the user, then commit and push once and archive the
+children (switch their Remote Control off first).
 
 ## What this repo is
 

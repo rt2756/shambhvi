@@ -6,8 +6,10 @@ must know to *Learnings* (short — only what isn't obvious from the code).
 
 ## How we work
 
-- **One session, one item, one at a time.** Don't start parallel or child sessions — running several
-  at once burns the usage limit fast and they all stop half-way.
+- **One session, one item, one at a time** by default. Don't start parallel or child sessions — running several
+  at once burns the usage limit fast and they all stop half-way. **Exception (user's choice, 2026-12-05):** where a
+  section below gives an orchestrated split (a table of sessions), run it as the orchestrator, as `CLAUDE.md`
+  describes — class 4 and class 2 maths were done this way.
 - Keep the session small: read this file, `CLAUDE.md`, and only the files for your item.
 - Commit only when the user says so (see the global rule). Never touch another class's files.
 
