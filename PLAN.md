@@ -816,18 +816,172 @@ Books: class 3 `ncert_books/class_3/raw/ceev1/ceev1NN.pdf`, class 4 `ncert_books
 unit is *Our Community*) — keep the file names, use the book's title in the notes.
 
 **Class 3 World Around Us**
+- Round 1 summary (orchestrator):
+  - **Round 1 (2026-12-06):** the four sessions finished all 11 chapters; the user ran `/commit` in them and it was
+    committed and pushed as `9835e96` "Class 3 EVS: notes for all 12 chapters". Orchestrator check: `check_notes.py`
+    221 chapters 0 problems (class 3 science 0 soft warnings), `check_tests.py 3-science` 480 questions 0 problems;
+    browser: all 12 chapters render, 60 figures load, 425 Show-answer blocks (= the coverage counts), no console errors.
+  - **Learnings from round 1:** a `###` heading for a new topic inside a Check yourself run ends the section, so later
+    questions drop out of the count — start each run with its own `### Check yourself: …`; a question with parts needs
+    the `**Question N.**` form (a bare `**N.**` before `**(a)**` counts as unanswered); `box()` in `class3_science_1.py`
+    takes width and height, not two corners; the `static2` server went down mid-run once (a session restarted it) —
+    for round 2, check it is up before starting the sessions; file:// previews each open a new tab and the pane caps at ~8.
 - [x] Ch 1 Family and friends — **EVS pilot (step 1)**, approved 2026-12-05
-- [ ] Ch 2 Going to the mela (1A)
-- [ ] Ch 3 Celebrating festivals (1A)
-- [ ] Ch 4 Getting to know plants (1B)
-- [ ] Ch 5 Plants and animals live together (1C)
-- [ ] Ch 6 Living in harmony (1A)
-- [ ] Ch 7 Water — a precious gift (1B)
-- [ ] Ch 8 Food we eat (1D)
-- [ ] Ch 9 Staying healthy and happy (1C)
-- [ ] Ch 10 This world of things (1D)
-- [ ] Ch 11 Making things (1D)
-- [ ] Ch 12 Taking charge of waste (1C)
+- [x] Ch 2 Going to the mela (1A)
+  - 2026-12-06: `content/class3/science/2.going-to-the-mela.md` (5 Check yourself sections, 15 check + 13 exercises,
+    ~6100 words, 4 figures from `class3_science_2.py`: town sketch + answer copy (route/closer house computed by shortest
+    path over the drawn roads), bus tickets (5 full + 4 half = 9, counted), sample home-to-school route (turns asserted)).
+    Book PDF pp 19-33, no answer key. Picture readings: entrance signs (Parking, First-aid, Lost & Found, Mela
+    information), stalls, police dog on a lead, the 9 match-the-words pictures. Became Try this: pack a trip bag, walk to
+    the bus stop safely, meeting-point plan, make a phirki, vehicle tally. Our own: Q4 (who got the half tickets), the
+    town sketch (replaces the book's drawn map; same four questions), Examples 1-4. Who the 9 travellers are is our
+    reading (5 adults: Dadiji, both sets of parents; 4 children) — the text never lists them, but it fits "five full and
+    four half". check_notes: 0 problems, 0 soft warnings. Test clarity pass: 3 stems reworded (wheelchair fetched by
+    Mohan Chacha *and Rohit*; hand-washing question; sketch-map distance stem); check_tests 0 problems. Browser check: see below.
+- [x] Ch 3 Celebrating festivals (1A)
+  - 2026-12-06: `content/class3/science/3.celebrating-festivals.md` (3 Check yourself sections, 22 check + 13 exercises,
+    5 figures from `class3_science_3.py`: road signs quiz + answer (shape rule asserted: every "No …" is a slashed circle,
+    every other sign a warning triangle/diamond), hairpin vs straight road (steepness computed, zig-zag 3.4× longer),
+    seasons wheel of festivals, sample school signboards). Book PDF pp 34-44, no answer key. Picture readings: bus window
+    sign, conifers on the hills, the six signboards, tulip field, Vishu Kani basket, the seven foods, Sarhul drums.
+    Book slip: the book's "No Parking" picture is a crossed-out car (which on Indian roads means "cars prohibited"); we
+    draw the usual crossed-out P and mention the car version in the answer. Our additions: Phool Dei named in a NOTE
+    (the book only describes the doorstep-flowers custom), Diwali/Eid moon-calendar note, Examples 1-2. Became Try this:
+    zig-zag climb, signboard spotting, spring flower diary, our own spring rhyme (book's song not reproduced),
+    festival-food interview. check_notes: 0 problems, 0 soft. Test clarity pass: all 40 read, keys agree with the notes,
+    no changes needed.
+- [x] Ch 4 Getting to know plants (1B)
+  - 2026-12-06: `content/class3/science/4.getting-to-know-plants.md` (9 Check yourself sections with 30 answered questions
+    (Q11 and Q19 in parts) + 8 exercises, ~7,500 words, 5 figures from `class3_science_4.py`: plant_kinds (six kinds
+    drawn to scale, tree > shrub > herb asserted, climber on its pole, creeper on the ground), plant_sorter (yes/no
+    decision tree; every example plant is run through it and must land on its kind), tomato_parts_quiz/tomato_parts
+    (A–F pointers end on the part they name), leaf_shapes (peepal, mango, lotus, khejri; shapes measured)). Book PDF
+    pp 45–61, no answer key. Picture readings: the 8 trees, 4 shrubs, dal plants, herbs, grains, climbers and creepers,
+    snake gourd hanging from a frame (so a climber), marigold/neem/ber naming table, 5 weather icons, the 4 leaves, the
+    labelled tomato plant, the bark rubbing, Rafflesia. Became Try this: Activity 1 (spotting walk), 2–3 (plant-friend
+    diary), 4 (leaf hunt), 5 (smell test), 6 (bark rubbing), plus our own hollow-straw test (6 in all). Our own:
+    Check yourself 24–26 (use the sorter). Let us reflect D (rangoli) became Exercise 8 so nothing was skipped.
+    Book slips: (1) "Rafflesia seen in Mizoram": Rafflesia grows wild in South-East Asia; India's relative (Sapria)
+    is in Arunachal and nearby, so we say "a smaller cousin grows in north-east India". (2) The pulses box calls toor,
+    masoor, moong and urad all shrubs: only toor (pigeon pea) is a real shrub, so we say "bean-family plants; toor is a shrub".
+    Also: sugarcane's stem is solid (juicy), not hollow like most grasses — said so. check_notes: 0 problems,
+    0 soft warnings. Test clarity pass: fixed L1 Q10 (dropped "seen in Mizoram") and L2 Q2 (now "Toor dal grows on a… Shrub");
+    check_tests 3-science: 0 problems. Browser check: page loads, all figures load, answers open, no console errors;
+    each SVG checked by eye.
+- [x] Ch 5 Plants and animals live together (1C)
+  - 2026-12-06: `content/class3/science/5.plants-and-animals-live-together.md` (26 Check yourself + 8 exercises, ~7,000 words,
+    5 figures from `class3_science_5.py`: tree homes, which tree part each animal uses; soil layers; count the legs;
+    butterfly life cycle; plant-friend dot map as a sample answer). Book PDF pp 62-71, no answer key. Picture readings:
+    the 12 animal pictures, the 5 plant-friend pictures (red bugs on rotting fruit, blue flying insect, ants on leaves,
+    butterfly on Lantana, garden lizard on a rock), and the boy cupping his ears. Became Try this: soil feel-and-smell,
+    soil after rain, plant-friend watch, listening with cupped ears; our own: waiting-seeds pot, be-a-bird, gentle caterpillar
+    watch (7 in all). Our own questions: sort food/shelter/rest, tree parts (i)-(iv), legs of ant, spider and bird.
+    Book slips: the sample table says "Jumping aound"; the book says the caterpillar "formed a cocoon" (kept, with a note
+    that a butterfly's case is properly a chrysalis or pupa). The egg stage is added to the life cycle.
+    check_notes: 0 problems, 0 soft warnings. Test clarity pass: all 40 keys agree with the notes, no edits.
+    Browser check: 5 figures load, 34 Show-answer buttons, answers open, no console errors.
+- [x] Ch 6 Living in harmony (1A)
+  - 2026-12-06: `content/class3/science/6.living-in-harmony.md` (7 Check yourself sections, 28 check + 14 exercises,
+    5 figures from `class3_science_6.py`: uses-of-plants web (7 uses), plants–animals–people "need each other" arrows
+    (every help asserted to go both ways), ant food test (one foot apart, asserted), size ladder ant→elephant (order
+    asserted), legs chart (each creature drawn with its group's leg count, checked against a LEGS table)).
+    Book PDF pp 72-83, no answer key. Picture readings: the opening picture (myna, hibiscus, dragonfly, cat, snail,
+    goat, grasshopper, potted jasmine, potted rose) — the book's "not in the picture on page 72" question is restated
+    with that list; the seven uses of plants; ants in a line; grey wagtail poster. The animal-description prompts are
+    one question (15); the ant "Make a guess" prompts are Q16 (a)-(h); Gopa/frog and Sukhiya/peepal are Q18-19.
+    Became Try this: sock walk for seeds, bird water bowl, ant food test, plant friend, Guess Who game. Our own:
+    Examples 1-3, ant scent-trail note, migratory-bird explanation. check_notes: 0 problems, 0 soft. Test clarity
+    pass: one stem fixed ("Animals waste making soil fertile helps…" → "Animal waste makes the soil fertile. This
+    helps…"); keys agree with the notes (sweet food first in the ant test; spider 8 legs); check_tests 0 problems.
+- [x] Ch 7 Water — a precious gift (1B)
+  - 2026-12-06: `content/class3/science/7.water-a-precious-gift.md` (6 Check yourself sections with 30 answered questions
+    (Q4 in parts a–f) + 6 exercises, ~7,800 words, 5 figures from `class3_science_7.py`: where_rain_goes (cut-away:
+    slope run-off to a stream, soaking into soil, a puddle drying; a well asserted to reach the underground water),
+    river_to_tap (pump pushes water up; the tank is asserted to be higher than every tap), water_use (bars to scale:
+    1 / 12 / 15 / 60 litres; tap at ~6 L a minute), birdbath (cut in half, in cm, asserted under 10 cm deep with a stone
+    above the water), water_story (the 6-step chain)). Book PDF pp 84–99, no answer key. Picture readings: rain on three
+    surfaces (plants, a sloping trunk/rock, flat ground), Surya at a tap fed from a roof tank, the "No water today!" /
+    "stored two buckets" / "society pipeline burst" scene, the 9 vessels, the exhibition picture, the stop-and-think
+    pictures, the drinking-water stall, the animal tank, the birdbath steps. Became Try this: rain detective, bottle rain
+    gauge (our own), soak-or-run-off test (our own), follow the pipes, count your mugs (our own), vessel exhibition,
+    birdbath (7 in all). Our own: Exercises 5–6 (mugs-per-week sum, order the water story) and worked Examples 1–4.
+    Book slips: none. Our own rain song and river poem replace the book's. The riddle answer "rain" gets a gentle note
+    that water does go up again as invisible vapour. check_notes: 0 problems, 0 soft warnings (worked examples were thin;
+    added Examples 2–4). Test clarity pass: all 40 questions agree with the notes, no edits; check_tests 3-science:
+    0 problems. Browser check: as for Ch 4.
+  - Learning: a question with parts needs the pilot's `**Question N.**` form for its parent line; a bare `**N.**` before
+    `**(a)**` counts as an unanswered question.
+- [x] Ch 8 Food we eat (1D)
+  - 2026-12-06: `content/class3/science/8.food-we-eat.md` (18 Check yourself + 11 exercises, ~5,500 words, 4 figures
+    from `class3_science_8.py`: thali (5 food groups), seasons (summer/winter lists), plant_parts (plant drawing with
+    the foods eaten from each part, from one PART_OF table), food_sources (plants / animals / neither)). Book PDF
+    pp 100-108, no answer key. Picture readings: tick-the-food pictures, the five drinks to name, the plant-part
+    pictures (leaves, fruits, roots, stems incl. onion, seeds). Became Try this: taste test, water diary, market walk,
+    sprouting moong, kitchen sort, class fruit chaat (Ex 10). Our own: Check 7 (why Shirin fell sick), 12 (what Ravi
+    should drink), 16 (which plant part: carrot, potato, methi, peanut, mango, onion). The thali's food groups and
+    their jobs are ours (the book only says "balanced diet"). Book slips: none; the book files onion under stems —
+    kept and explained (a short stem with fleshy leaves). check_notes: 0 problems, 0 soft warnings. Test clarity pass:
+    one distractor "Orange only in winter" → "Carrot" (it read like a half-answer); otherwise keys agree with the
+    notes. check_tests 3-science: 0 problems. Browser check: 4 figures load, answers open, no console errors.
+- [x] Ch 9 Staying healthy and happy (1C)
+  - 2026-12-06: `content/class3/science/9.staying-healthy-and-happy.md` (29 Check yourself + 3 exercises, ~6,500 words,
+    5 figures from `class3_science_9.py`: healthy-day timeline (asserts brushing twice, at least 8 hours of sleep,
+    6-8 glasses of water); Moyna's 24-slice day circle (asserts 24 hours); how to cut a circle into 4, then 12, then 24;
+    our own games word grid with its answer). Book PDF pp 109-120; the only answer key is the I Spy word list (our grid
+    is different: KABADDI, HOCKEY, TENNIS, CHESS, CARROM, CRICKET, KHOKHO, LUDO). Picture readings: Name the game = top,
+    ludo, snakes and ladders, carrom; Harpreet's grandmother plays chess; the three stranger pictures and the children's
+    replies; Moyna's circle. Became Try this: peel cleaner, hop-skip-jump, skipping count (with our own rhyme instead of
+    the book's), animal cleaning watch; our own: soap-and-pepper test, datun with an elder. Our own questions: family
+    password, and 4 on Moyna's day (total 24, most = sleep, 22 hours not playing, one-third asleep). Q14 "name the four
+    games" and the stranger and safe-place sets are answered part by part. check_notes: 0 problems, 0 soft warnings
+    (2 more worked examples added to clear a warning about too few examples). Test clarity pass: all keys agree, no edits.
+    Browser check: 5 figures load, 32 Show-answer buttons, no console errors.
+- [x] Ch 10 This world of things (1D)
+  - 2026-12-06: `content/class3/science/10.this-world-of-things.md` (26 Check yourself + 6 exercises, ~5,500 words,
+    5 figures from `class3_science_10.py`: classroom_quiz / classroom_answer (10 lettered things; each leader is
+    asserted to end inside its object), see_through (transparent / translucent / opaque, candle behind each sheet),
+    material_sources (source → material), states (tray / bottle / balloon sort of the 10 listed objects, checked
+    complete and unique)). Book PDF pp 121-134 (unit opener + chapter), no answer key. Picture readings: Khushi's
+    classroom (11 boxes: bulb, blackboard, door, switch, window, tree, bird, mangoes, chair, table, mats — our
+    figure merges tree and mango into one letter), wooden and metal things, the mango-tree picture (ripe mangoes →
+    June). Teacher notes taught simply because the tests ask: alloys, mercury, beeswax/petroleum, rubber trees.
+    Became Try this: spot the metals, see-through sort, coloured windows, eyes-closed feel test, spoon orchestra.
+    Our own: Check 26 (sort 8 things by transparency), Exercises 5 (why plastic switches) and 6 (ice: solid or
+    liquid). Book slips: the blackboard in the book's classroom picture reads "3+2=6 → 3+3=6" (probably a joke or
+    slip; not copied — ours says 2 + 3 = 5). check_notes: 0 problems, 0 soft warnings. Test clarity pass: no
+    changes needed. Browser check: 5 figures load, answers (incl. the answer figure) open, no console errors.
+- [x] Ch 11 Making things (1D)
+  - 2026-12-06: `content/class3/science/11.making-things.md` (27 Check yourself + 11 exercises, ~5,600 words,
+    5 figures from `class3_science_11.py`: pot_steps (6-step flow), walls (stacked vs staggered; asserts stacked
+    joints line up and staggered joints never do, half-bricks at the ends), pots (6 pots, 4 patterned — replaces
+    the book's pottery photos), houses (tent, tall building, stone house, houseboat), safety (worker with
+    helmet+strap, vest, gloves, shoes)). Book PDF pp 135-148, no answer key. Picture readings: the six pot-making
+    pictures (as printed: sieve, soak, sun-dry, wheel, kiln, tread → order 1, 2, 5, 4, 6, 3; our question lists
+    the steps in our own shuffle), brick moulds and idli/kulfi/cake moulds, Rohan's wall stages, mud house with
+    thatch, the four house pictures, Make-a-Wall arrangements, safety gear (also goggles and mask, mentioned in
+    text). Became Try this: visit a potter, make your own clay, pattern walk, vegetable printing, make a wall.
+    Our own: worked Examples 1-4 (bricks count 10 × 8 = 80, dried vs baked brick in rain, mud house, tent) added
+    after the soft check flagged 0 worked examples; no extra questions. Book slips: none. check_notes: 0 problems,
+    0 soft warnings. Test clarity pass: no changes needed ("Order the pot-making steps" key omits sieving, but it
+    is a correct subsequence of the notes' order). Browser check: 5 figures load, answers open, no console errors.
+- [x] Ch 12 Taking charge of waste (1C)
+  - 2026-12-06: `content/class3/science/12.taking-charge-of-waste.md` (28 Check yourself + 8 exercises, ~6,300 words,
+    6 figures from `class3_science_12.py`: where waste goes (green bin / blue bin / thrown anywhere); the 3 Rs, best first;
+    no-glue newspaper bag in 4 steps; sort-the-waste quiz and answer bins; forest cycle "nothing is wasted"). Book PDF
+    pp 149-162, no answer key. Picture readings: the National Cleanliness Day park clean-up (Swachh Bharat banner,
+    30 January, blue and green bins); old tyres reused as a seat, a swing and a planter; the paper-bag steps. Became Try
+    this: waste diary, newspaper bag, thank-you gift from waste; our own: clean-up walk, compost pot. Our own questions:
+    why wrap broken glass (from the note to the teacher), reduce/reuse/recycle (a)-(d). Judgement call: the sorting list
+    includes "cloth", which the text gives no bin for; we put it in blue (dry: doesn't rot quickly, can be reused or recycled)
+    and say why. Added facts not in the book: Swachh Bharat began in 2014, its sign is Gandhi's spectacles, and Indore's
+    waste vans play a song. check_notes: 0 problems, 0 soft warnings (2 worked examples added). Test clarity pass: L2 Q10
+    "Which villages separate waste into many bins? → Waste-managing villages like Silluk" named Silluk, but the book doesn't
+    say Silluk does this. Rewritten as "Why do some villages keep a separate bin for each material? → easier to send each
+    for recycling". `check_tests.py 3-science`: 480 questions, 0 problems. Browser check: 6 figures load, 36 Show-answer
+    buttons, answers open, no console errors.
+  - Learning: the preview server on :8002 was down for a while mid-run. SVGs can be checked meanwhile by opening them as
+    file:// in the browser pane, but each file:// navigation opens a new tab, and the pane hits a tab cap after about 8,
+    so close old tabs.
 
 **Class 4 World Around Us**
 - [ ] Ch 1 Living together (2A)
