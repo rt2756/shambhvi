@@ -984,6 +984,11 @@ unit is *Our Community*) — keep the file names, use the book's title in the no
     so close old tabs.
 
 **Class 4 World Around Us**
+- Round 2 setup (2026-12-06, orchestrator): `class4-science.html` (copied from `class3-science.html`), empty
+  `content/class4/science/manifest.json`, 🌍 World tab on all four class 4 pages, `index.html` card "World notes · World
+  tests". The page shows only the header until the first chapter is registered. Still to do before starting the four
+  sessions: write their brief (copy `tmp/evs-progress/BRIEF.md`, class 4 paths, `deev1NN.pdf`, Done notes `2<A-D>.md`)
+  and check the `static2` server is up.
 - [ ] Ch 1 Living together (2A)
 - [ ] Ch 2 Exploring our neighbourhood (2B)
 - [ ] Ch 3 Nature trail (2A)
