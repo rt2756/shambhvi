@@ -94,14 +94,14 @@
      "e": "A fish swims — swimming is what it does. Fish, pond and water are naming words."
     },
     {
-     "t": "Which word is an action word?",
+     "t": "How does a horse move? <em>The horse ___.</em>",
      "o": [
-      "clap",
-      "hand",
-      "finger",
-      "nose"
+      "trots",
+      "crawls",
+      "swims",
+      "flies"
      ],
-     "e": "You can clap with your hands. ‘I can clap’ ✓."
+     "e": "A horse runs on four legs with quick, bouncy steps — it <strong>trots</strong>. It has no fins to swim and no wings to fly."
     }
    ]
   },
@@ -138,14 +138,14 @@
      "e": "A dog says ‘woof’ — it barks."
     },
     {
-     "t": "What does a bee do?",
+     "t": "Which animal <strong>crawls</strong>?",
      "o": [
-      "buzzes",
-      "barks",
-      "gallops",
-      "moos"
+      "a snake",
+      "a horse",
+      "a parrot",
+      "a lamb"
      ],
-     "e": "A bee’s wings go bzzz — it buzzes."
+     "e": "A snake has no legs, so it slides along on its belly — it <strong>crawls</strong>. A horse trots, a parrot flies, a lamb leaps."
     },
     {
      "t": "What does a fish do?",
@@ -178,14 +178,14 @@
      "e": "Things do actions too! What does the bell do? It rings."
     },
     {
-     "t": "Which is a quiet action word?",
+     "t": "Fill in: <em>Monkeys ___ trees.</em>",
      "o": [
-      "listen",
-      "shout",
-      "jump",
-      "run"
+      "climb",
+      "swim",
+      "crawl",
+      "fly"
      ],
-     "e": "Listening is quiet, but it is still something you do — ‘I can listen’ ✓."
+     "e": "Monkeys use their long arms and strong hands to go up trees — they <strong>climb</strong>."
     },
     {
      "t": "Find the action word: <em>The children are playing.</em>",

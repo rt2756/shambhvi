@@ -1655,8 +1655,30 @@ English book actually teaches.
   Registered with `add_entry.py`: 7 (39, 18), 8 (34, 18), 11 (27, 18). Test questions follow the pilot: no ⭐
   marker inside test questions. Untouched: PLAN.md, geo.py, lesson 3, other sessions' files; no git commands that
   change files.
-- [ ] **Class 2 English** — only after class 4 is done; lessons 1, 2, 12, 13, with **Class 2** sections where class 2
+- [x] **Class 2 English** — only after class 4 is done; lessons 1, 2, 12, 13, with **Class 2** sections where class 2
   needs a gentler start; adds `class2-english(.html|-tests.html)` and its tabs.
+  - 2026-12-09 (one session, no split): **class 2 gets lessons 1, 2, 5, 6, 12, 13**, not only 1, 2, 12, 13 — reading all
+    13 Mridang chapters showed a/an before a, e, i, o, u words in Ch 1–5 (lesson 5) and animal action words in Ch 3
+    (lesson 6). Added `class2-english(.html|-tests.html)`, English tabs on `class2-math.html` and `class2-tests.html`,
+    `manifest-class2.json` in notes + tests, home card "Maths · English — Notes + Tests".
+    The lessons were already simple enough for class 2, so instead of separate "Class 2" sections we added the
+    class 2 skills that were missing, as ordinary sections everyone can use:
+    - Lesson 1: **ck** in 1.4 (Mridang Ch 8), **br/fr** blends in 1.5 (Ch 13), new **1.7 The sound in the middle:
+      a, e, i, o, u** (Ch 1–5 vowel words, Ch 7 fan/fin listening pairs; figures `short_vowels`, `change_middle`
+      — b_g → bag, beg, big, bog, bug, each asserted) and **1.8 Clap the beats: syllables** (Ch 10–11; figure
+      `syllables`, beats asserted to join back to the word and to hold a vowel); "I is a letter and a word" NOTE
+      (Ch 3); 3 new exercises 13–15 (class 4 ones now 16–20); class 4 sections renumbered 1.9–1.11. Now 59 Check
+      yourself + 20 exercises. Test: 3 Simple + 3 Hard questions swapped for vowel, syllable, ck, br/fr ones.
+    - Lesson 2: a TIP "answer in a full sentence" (Ch 8); everything else in the class 2 book was already in 2.1–2.5.
+    - Lesson 5: class 2 sources in the header, a NOTE with the five vowel families (an ant / a rat …).
+    - Lesson 6: "How animals move" in 6.4 (Ch 3: trots, leaps, crawls, climbs, swings; "I can ___ like a ___"),
+      +4 Check yourself (now 38). Test: 1 Simple + 2 Hard questions swapped.
+    - Lessons 12, 13: nothing to add (and, but, opposites were written from Mridang already).
+    Not taught as grammar (tasks in the book that are not a language skill): picture talk, drawing, address, sorting
+    vehicles by land/air/water, "drops of / grains of" (one-off phrase match).
+    check_notes: 244 chapters, 0 problems, 0 grammar-early soft warnings; check_tests: 10,360 questions, 0 problems.
+    Browser: class 2 English lists 6 lessons, 41 figures load, 356 Show-answer blocks (= coverage), no console
+    errors; class 2 English Tests lists 24 tests; a Simple test shows the new questions.
 
 **One class at a time (user's choice, 2026-12-08)** — never start two classes' writing together, to stay inside the
 usage limit. A class's own lessons may run as an orchestrated split *within that class* if its list is long; if so,

@@ -142,6 +142,73 @@ def rhyme_family():
     f.label(P(0, -185), "Only the first sound changes — the ending stays the same", color=GIVEN, bold=True, size=15)
     return f
 
+# ---------------------------------------------------------------- the short vowel sound in the middle
+# each word has exactly one vowel letter, and it is the row's vowel
+SHORT = [("a", ["cat", "pan", "bag"]), ("e", ["pen", "hen", "bed"]), ("i", ["pin", "fish", "ship"]),
+         ("o", ["top", "fox", "pot"]), ("u", ["bus", "cup", "duck"])]
+
+@fig
+def short_vowels():
+    f = Fig("short_vowels")
+    assert [v for v, _ in SHORT] == list(VOWELS)
+    W, H = 96, 40
+    for r, (v, words) in enumerate(SHORT):
+        y = -r * (H + 8)
+        box(f, 0, y, 60, H, fill=PINK)
+        f.text(P(30, y + 12), v, bold=True, size=24)
+        for c, w in enumerate(words):
+            vs = [ch for ch in w if ch in VOWELS]
+            assert vs == [v], (v, w)
+            i = w.index(v)
+            x = 76 + c * (W + 10)
+            box(f, x, y, W, H, fill="#ffffff", color=HELP)
+            f.text(P(x + W / 2, y + 12), f"{w[:i]} {w[i]} {w[i+1:]}".strip(), size=20)
+    f.label(P(200, -5 * (H + 8) + 14), "One vowel in the middle gives each word its sound", color=GIVEN, bold=True, size=15)
+    return f
+
+# change only the middle letter: every row is a real word made of the same first and last letter
+MIDDLE = ("b", "g", ["bag", "beg", "big", "bog", "bug"],
+          ["a cloth bag", "to ask again and again", "not small", "wet, muddy land", "a tiny insect"])
+
+@fig
+def change_middle():
+    f = Fig("change_middle")
+    first, last, words, means = MIDDLE
+    assert len(words) == len(means) == 5
+    for k, (w, m) in enumerate(zip(words, means)):
+        assert w[0] == first and w[-1] == last and len(w) == 3 and w[1] == VOWELS[k], w
+        y = -k * 50
+        tile_row(f, 0, y, w, W=40)
+        box(f, 40, y, 40, 40, fill=PINK)
+        f.text(P(60, y + 13), w[1], size=22, bold=True)
+        f.label(P(140, y + 13), m, anchor="start", size=16)
+    f.label(P(170, 60), f"{first} _ {last}: change the middle sound, get a new word", color=GIVEN, bold=True, size=15)
+    return f
+
+# ---------------------------------------------------------------- clapping the beats (syllables)
+# each word split into its beats; the beats must join back into the word, each beat must hold a vowel
+# letter (or y), and the clap count is the number of beats
+BEATS = [["cat"], ["pea", "cock"], ["mon", "key"], ["dust", "bin"], ["but", "ter", "fly"], ["Fa", "ri", "da"],
+         ["ba", "na", "na"]]
+
+@fig
+def syllables():
+    f = Fig("syllables")
+    W, H = 70, 38
+    for r, beats in enumerate(BEATS):
+        y = -r * (H + 12)
+        word = "".join(beats)
+        assert all(any(ch in "aeiouyAEIOU" for ch in b) for b in beats), beats
+        f.label(P(0, y + 11), word, anchor="start", bold=True, size=18)
+        for c, b in enumerate(beats):
+            x = 130 + c * (W + 8)
+            box(f, x, y, W, H, fill=[YELLOW, GREEN, BLUE][c])
+            f.text(P(x + W / 2, y + 11), b, size=19)
+        n = len(beats)
+        f.label(P(130 + 3 * (W + 8) + 14, y + 11), "👏" * n + f"  {n} clap" + ("s" if n > 1 else ""), anchor="start", size=16)
+    f.label(P(230, 66), "One clap for each beat", color=GIVEN, bold=True, size=16)
+    return f
+
 # ---------------------------------------------------------------- ⭐ class 4: silent letters
 # word, indices of the silent letters, the spelling pattern that hides them
 SILENT = [("knife", [0], "kn at the start"), ("write", [0], "wr at the start"), ("lamb", [3], "mb at the end"),
