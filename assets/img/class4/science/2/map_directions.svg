@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 488 428" width="488" height="428" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<polygon points="14.0,414.0 474.0,414.0 474.0,14.0 14.0,14.0" fill="#fffde7" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="254.0,214.0 253.8,212.3 253.4,210.6 252.7,209.0 251.7,207.6 250.4,206.3 249.0,205.3 247.4,204.6 245.7,204.2 244.0,204.0 242.3,204.2 240.6,204.6 239.0,205.3 237.6,206.3 236.3,207.6 235.3,209.0 234.6,210.6 234.2,212.3 234.0,214.0 234.2,215.7 234.6,217.4 235.3,219.0 236.3,220.4 237.6,221.7 239.0,222.7 240.6,223.4 242.3,223.8 244.0,224.0 245.7,223.8 247.4,223.4 249.0,222.7 250.4,221.7 251.7,220.4 252.7,219.0 253.4,217.4 253.8,215.7" fill="#ffffff" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<line x1="244.0" y1="200.0" x2="244.0" y2="94.0" stroke="#1565c0" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="244.0" y1="94.0" x2="249.6" y2="104.6" stroke="#1565c0" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="244.0" y1="94.0" x2="238.4" y2="104.6" stroke="#1565c0" stroke-width="2.4" stroke-linecap="round"/>
+<text x="244.0" y="70.3" font-size="18" fill="#263238" text-anchor="middle" font-weight="bold">North</text>
+<text x="244.0" y="88.5" font-size="13" fill="#8a969c" text-anchor="middle">top</text>
+<line x1="258.0" y1="214.0" x2="364.0" y2="214.0" stroke="#1565c0" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="364.0" y1="214.0" x2="353.4" y2="219.6" stroke="#1565c0" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="364.0" y1="214.0" x2="353.4" y2="208.4" stroke="#1565c0" stroke-width="2.4" stroke-linecap="round"/>
+<text x="394.0" y="220.3" font-size="18" fill="#263238" text-anchor="middle" font-weight="bold">East</text>
+<text x="394.0" y="238.6" font-size="13" fill="#8a969c" text-anchor="middle">right</text>
+<line x1="244.0" y1="228.0" x2="244.0" y2="334.0" stroke="#1565c0" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="244.0" y1="334.0" x2="238.4" y2="323.4" stroke="#1565c0" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="244.0" y1="334.0" x2="249.6" y2="323.4" stroke="#1565c0" stroke-width="2.4" stroke-linecap="round"/>
+<text x="244.0" y="370.3" font-size="18" fill="#263238" text-anchor="middle" font-weight="bold">South</text>
+<text x="244.0" y="388.6" font-size="13" fill="#8a969c" text-anchor="middle">bottom</text>
+<line x1="230.0" y1="214.0" x2="124.0" y2="214.0" stroke="#1565c0" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="124.0" y1="214.0" x2="134.6" y2="208.4" stroke="#1565c0" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="124.0" y1="214.0" x2="134.6" y2="219.6" stroke="#1565c0" stroke-width="2.4" stroke-linecap="round"/>
+<text x="94.0" y="220.3" font-size="18" fill="#263238" text-anchor="middle" font-weight="bold">West</text>
+<text x="94.0" y="238.6" font-size="13" fill="#8a969c" text-anchor="middle">left</text>
+<line x1="453.0" y1="94.0" x2="462.0" y2="94.0" stroke="#f9a825" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="449.8" y1="82.0" x2="457.6" y2="77.5" stroke="#f9a825" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="441.0" y1="73.2" x2="445.5" y2="65.4" stroke="#f9a825" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="429.0" y1="70.0" x2="429.0" y2="61.0" stroke="#f9a825" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="417.0" y1="73.2" x2="412.5" y2="65.4" stroke="#f9a825" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="408.2" y1="82.0" x2="400.4" y2="77.5" stroke="#f9a825" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="405.0" y1="94.0" x2="396.0" y2="94.0" stroke="#f9a825" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="408.2" y1="106.0" x2="400.4" y2="110.5" stroke="#f9a825" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="417.0" y1="114.8" x2="412.5" y2="122.6" stroke="#f9a825" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="429.0" y1="118.0" x2="429.0" y2="127.0" stroke="#f9a825" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="441.0" y1="114.8" x2="445.5" y2="122.6" stroke="#f9a825" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="449.8" y1="106.0" x2="457.6" y2="110.5" stroke="#f9a825" stroke-width="2.2" stroke-linecap="round"/>
+<polygon points="449.0,94.0 448.7,90.5 447.8,87.2 446.3,84.0 444.3,81.1 441.9,78.7 439.0,76.7 435.8,75.2 432.5,74.3 429.0,74.0 425.5,74.3 422.2,75.2 419.0,76.7 416.1,78.7 413.7,81.1 411.7,84.0 410.2,87.2 409.3,90.5 409.0,94.0 409.3,97.5 410.2,100.8 411.7,104.0 413.7,106.9 416.1,109.3 419.0,111.3 422.2,112.8 425.5,113.7 429.0,114.0 432.5,113.7 435.8,112.8 439.0,111.3 441.9,109.3 444.3,106.9 446.3,104.0 447.8,100.8 448.7,97.5" fill="#ffd54f" stroke="#f9a825" stroke-width="2" stroke-linejoin="round"/>
+<text x="429.0" y="144.6" font-size="13" fill="#263238" text-anchor="middle">rising Sun</text>
+</svg>

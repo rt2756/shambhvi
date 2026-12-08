@@ -31,7 +31,7 @@
 {"t": "Sara gives her old books to younger students. Which R?", "o": ["Reuse", "Recycle", "Refuse", "Repurpose"], "e": "The books get used again."},
 {"t": "Kabir paints an old bottle as a flower vase. Which R?", "o": ["Repurpose", "Refuse", "Reduce", "Recycle"], "e": "A new use for an old thing."},
 {"t": "Priya makes a bag from old clothes. Which R?", "o": ["Repurpose", "Refuse", "Reduce", "Recycle"], "e": "Creative new use."},
-{"t": "A shopkeeper makes envelopes from old newspapers. Which R?", "o": ["Repurpose", "Refuse", "Reduce", "Recycle by factory"], "e": "New use without processing."},
+{"t": "A shopkeeper makes envelopes from old newspapers. Which R?", "o": ["Repurpose", "Refuse", "Reduce", "Recycle"], "e": "Folded into envelopes, not mashed into pulp — a new use."},
 {"t": "Why must each paper piece get the same quantity of dye in the experiment?", "o": ["To compare colours fairly", "To save dye", "For fun", "No reason"], "e": "A fair test changes one thing."},
 {"t": "Which natural ingredient gives a green colour?", "o": ["Spinach", "Turmeric", "Beetroot", "Rice"], "e": "Beetroot gives pinkish-red."},
 {"t": "Why is the 5Rs plan helpful?", "o": ["It reduces waste and pollution and saves resources", "It makes more waste", "It's only for factories", "It costs more"], "e": "Small changes help."},
@@ -45,7 +45,7 @@
 {"t": "Henna on paper gives a…", "o": ["Brownish-orange colour", "Blue", "White", "Black always"], "e": "Try the experiment."},
 {"t": "Which paper type is best for a school project chart?", "o": ["Chart or art paper", "Tissue paper", "Newspaper", "Braille paper"], "e": "Thick and smooth."},
 {"t": "Why does a paper pot feel rough?", "o": ["It's made from recycled paper pulp", "It's sand", "It's plastic", "It's metal"], "e": "Recycled fibres are coarse."},
-{"t": "Using a cloth bag at the grocery store is…", "o": ["Reuse", "Recycle", "Refuse", "Repurpose"], "e": "The textbook calls it reuse."},
+{"t": "Using a cloth bag at the grocery store is…", "o": ["Reuse", "Recycle", "Refuse", "Repurpose"], "e": "The same bags are used again and again for the same job."},
 {"t": "How can we reduce paper waste at school?", "o": ["Write on both sides and use rough books", "Tear pages", "Throw half-used notebooks", "Print everything"], "e": "Use responsibly."},
 {"t": "How does recycling paper help the environment?", "o": ["Fewer trees cut, less water and energy used", "More trees cut", "More pollution", "No effect"], "e": "Save trees."}
 ]}

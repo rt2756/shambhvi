@@ -984,21 +984,176 @@ unit is *Our Community*) — keep the file names, use the book's title in the no
     so close old tabs.
 
 **Class 4 World Around Us**
-- Round 2 setup (2026-12-06, orchestrator): `class4-science.html` (copied from `class3-science.html`), empty
-  `content/class4/science/manifest.json`, 🌍 World tab on all four class 4 pages, `index.html` card "World notes · World
-  tests". The page shows only the header until the first chapter is registered. Still to do before starting the four
-  sessions: write their brief (copy `tmp/evs-progress/BRIEF.md`, class 4 paths, `deev1NN.pdf`, Done notes `2<A-D>.md`)
-  and check the `static2` server is up.
-- [ ] Ch 1 Living together (2A)
-- [ ] Ch 2 Exploring our neighbourhood (2B)
-- [ ] Ch 3 Nature trail (2A)
-- [ ] Ch 4 Growing up with nature (2B)
-- [ ] Ch 5 Food for health (2C)
-- [ ] Ch 6 Happy and healthy living (2D)
-- [ ] Ch 7 How things work (2C)
-- [ ] Ch 8 How things are made (2C)
-- [ ] Ch 9 Different lands, different lives (2D)
-- [ ] Ch 10 Our sky (2B)
+- Round 2 summary (orchestrator):
+  - **Setup (2026-12-06/08):** `class4-science.html`, empty manifest, 🌍 World tabs and `index.html` card committed as
+    `65a407f`. 2026-12-08: brief `tmp/evs-progress/BRIEF.md` rebuilt from round 1's (class 4 paths, unit-opener warning,
+    round 1 traps), helper `add_entry.py` copied (it already took class 4), `static2` added to `.claude/launch.json` and started.
+  - **Round 2 (2026-12-08):** the four sessions finished all 10 chapters. Orchestrator check: `check_notes.py` 231 chapters
+    0 problems (class 4 science 0 soft warnings), `check_tests.py 4-science` 400 questions 0 problems; browser: all 10
+    chapters render, 57 figures load, 415 Show-answer blocks (= the coverage counts), no console errors.
+  - **Learnings from round 2:** the `static2` server stops when the app pauses — restart it before checking; the notes page
+    reloads itself while other sessions write files, so check single figures at their own SVG URL; a poem inside
+    `> [!ANSWER]` collapses into one line unless each line ends with `\`; putting 3-4 worked examples and 5-7 Try this
+    in from the start gave 0 soft warnings first time; for picture-only situations with ambiguous faces (safe/unsafe touch),
+    write clear situations of our own rather than guess a key from a drawing.
+- [x] Ch 1 Living Together (2A)
+  - 2026-12-08: `content/class4/science/1.living-together.md` (25 Check yourself + 13 exercises, ~6,900 words, 5 figures
+    from `class4_science_1.py`: village map with every place joined to the road, workers-and-tools match + answer,
+    school-team web, ant-colony jobs vs village jobs). Book PDF deev101.pdf, unit opener + Note to the Teacher + book
+    pp 3-16, no answer key. Picture readings: village scene (banyan with hanging roots, monkey, pond with cow and crow,
+    well with pulley, post office, water tank, cyclist with sacks, children playing football); workers table (mason +
+    trowel given; carpenter + saw, gardener + watering can, sweeper + broom, electrician + pliers); bamboo bridge on
+    stone crates; feast on banana leaves. Became Try this: street map, invitation poster, interview a worker, class
+    clean-up, leaf plate, pit for leaves (6). Our own: Q7 (12 families × 3 saplings), Q13 (why bamboo and stones), Q14
+    (which ants are like police); riddles in Exercise 3 are our own four rhymes for the same places (bus stop, post
+    office, market, park). Book slips: none found. check_notes: 0 problems, 0 soft warnings. Test clarity pass: read all
+    40; no changes needed (every fact tested is taught, incl. caretaker role, 1-7 July = 7 days, Khetala, Uruka 14 Jan).
+    Browser check: chapter renders, all figures load, answers open, no console errors; village-map paths darkened to
+    match the text ("brown paths").
+- [x] Ch 2 Exploring our neighbourhood (2B)
+  - 2026-12-08: `content/class4/science/2.exploring-our-neighbourhood.md` (40 Check yourself + 9 exercises, ~6600 words, 5 figures
+    from `class4_science_2.py`: communication timeline, map directions with the rising Sun in the east, Navya's map, a pretend
+    passbook page, a school-to-library route walked on a street grid). Book PDF pp 17-32, no answer key. Picture readings: Navya's
+    map (hospital N, chemist E, bakery W, post office S); the six transport pictures (flyover, footbridge, metro, aeroplane on
+    runway, high-speed train, ropeway); the passbook's four pointers; the "Do you know?" history of messages. Became Try this:
+    write and post a letter, visit a post office, know the metro, visit a bank, draw a route map. Our own: directions Q21-23,
+    exercises 5 (barter sum) and 6 (good landmark); the passbook is our own "Sunshine Bank" page. Taught facts the tests need
+    (ATM = Automated Teller Machine, PIN safety, 17 languages on a note, loans, barter). Book slips: none that matter (the
+    book's sample IFSC "ABCDE0007" has 9 characters; real ones have 11 — our page uses 11 and doesn't state the length).
+    check_notes: 0 problems, 0 soft warnings. Test clarity pass: one stem reworded (the hospital banner) and its explanation
+    fixed ("Dada ji's wife" → "Navya's grandmother"). Browser check: figures load, answers open, no console errors.
+- [x] Ch 3 Nature Trail (2A)
+  - 2026-12-08: `content/class4/science/3.nature-trail.md` (39 Check yourself + 8 exercises, ~7,400 words, 10 figures
+    from `class4_science_3.py`: footprints A-C (paw/hoof/bird, toe counts asserted), beak-feet-food chart for six birds,
+    insect vs spider (legs, parts, feelers, wings counted), parallel vs net veins, our own four-leaf quiz + answer
+    (peepal, mango, neem, banana), web of life + the same web with the deer removed (asserts the tiger is left with no
+    food), our own 10×10 forest word grid + answer (11 words, read back and checked for stray animal words)). Book PDF
+    deev103.pdf, unit opener + Note to the Teacher + book pp 35-56, no answer key. Picture readings: forest scene
+    (sambar, spotted deer, gaur, wild boar, monkeys; sparrows, parrots, a blue bird); pond footprints (paw, hoof,
+    three-toed bird); birds to name = parrot, sparrow, duck, eagle; beak rows (parrot-fruit, duck-grain/worms,
+    eagle-snake/fish, sparrow-seeds); seven insects = butterfly, cockroach (b: reddish, long feelers — best reading),
+    beetle, dragonfly, ant, praying mantis, grasshopper (given as word clues); web-of-life cards; origami turtle.
+    Replaced: the book's seven leaf pictures (several not clearly identifiable) → our own four drawn leaves; the book's
+    word search → our own grid; the paper-turtle diagram → our own written steps. Teacher's note on look-alikes taught
+    (pigeon/dove, crocodile/alligator) + Q19. Became Try this: pretend nature trail, footprint print, beak tools, bird-
+    sound minute, insect watch, leaf autograph, web of life game (7). Our own: Q10 (heron), Q15 (spider), Q18 (veins),
+    Q19 (look-alikes). Book slip: says flies have two pairs of wings — a housefly has one pair (second pair = balancing
+    knobs); taught correctly with a NOTE. check_notes: 0 problems, 0 soft warnings (% answers giving reasons 34 vs pilot
+    58 — above the half-pilot line; many answers here are naming answers). Test clarity pass: T2 Q9 stem was "Flies and
+    grasshoppers can have how many pairs of wings?" (wrong for flies) → "A grasshopper has how many pairs of wings?"
+    with a housefly note; T2 Q7 and T4 Q7 explanations made child-readable ("Amphibians." / "Prop roots." → full
+    sentences). Kept the file's one-question-per-line layout (3-line diff). check_tests 4-science: 0 problems. Browser
+    check: as Ch 1 (all 15 of my figures load, no raw callout markers, no console errors).
+  - Learning: the class4-science page reloads itself while other sessions write files, so check single figures at
+    their own SVG URL. `qlmanage -t -s 900 -o <dir> file.svg` renders SVGs to PNG for a quick look (it crops very
+    wide figures, so confirm those in the browser).
+- [x] Ch 4 Growing up with nature (2B)
+  - 2026-12-08: `content/class4/science/4.growing-up-with-nature.md` (11 Check yourself + 15 exercises, ~5100 words, 4 figures
+    from `class4_science_4.py`: solar village chain, natural-dye steps, grain store (neem leaves asserted inside the pot,
+    cow-dung coat outside the basket, tumri), a sample herbal garden plan). Book PDF pp 57-68 plus the Unit 2 opener in
+    deev103.pdf, no answer key. Picture readings: Palash in bloom, solar panels by the fields, painted mud houses, Gond-style
+    borders, cane and earthen storage, drummers and dancers, children feeding birds / planting / cleaning up. Became Try this:
+    model house, natural dye, first-aid box, a regional dance, a bird water bowl. Our own: Q3 (why neem), exercises 5 (dye
+    colours) and 6 (why clay houses are cool). Section 4.8 teaches 'Vasudhaiva Kutumbakam' from the unit opener, because test
+    3/9 asks about it (session A's Ch 3 may teach it too). Book slips: none. check_notes: 0 problems, 0 soft warnings (the
+    steps-or-lists measure was low at first; the exercise answers became short lists). Test clarity pass: no changes needed.
+    Browser check: as above.
+- [x] Ch 5 Food for Health (2C)
+  - 2026-12-08: `content/class4/science/5.food-for-health.md` (31 Check yourself + 8 exercises, ~7,500 words, 7 figures
+    from `class4_science_5.py`: six tastes wheel, three food groups, balanced plate (slices asserted in order and summing
+    to 1), six cooking methods, our own chikki label (dates asserted in order), our own find-the-food grid + answer).
+    Book PDF `deev105.pdf` = unit opener + Note to the Teacher + pp 71-84, no answer key. Picture readings: festival
+    banner "Eat Right, Stay Healthy"; Super Food stall menu; junk-food picture; balanced plate (fruit and vegetables
+    biggest); six cooking pictures; honey label. Became Try this: plan a food festival, six-taste test, food collage,
+    one-week food diary, water check, label hunt. Our own: Q7 (sort five foods), Q15 (honey label dates — restated),
+    Q17 (thali count), Ex 5-7. Replaced: book's word grid (ours hides MANGO, RICE, WATER, AMLA, CURD, ROTI, MILK,
+    DAL); book's honey label redrawn as our own chikki label. Book slips: none found; the cooking table lists
+    "peda" and "papad" — answered as boiling milk down / roasting or frying. The balanced plate's exact shares are
+    not given in the book ("protective most, then body-building, some energy"); the figure uses about 1/2, 3/10, 1/5
+    and the text only says "about half". check_notes: 0 problems, 0 soft warnings. Test clarity pass: one explanation
+    made more useful (1.4). Browser check: done (figures load, 39 answers open, no console errors).
+- [x] Ch 6 Happy and healthy living (2D)
+  - 2026-12-08: `content/class4/science/6.happy-and-healthy-living.md` (52 Check yourself + 12 exercises, ~7,300 words,
+    5 figures from `class4_science_6.py`: 12-step grain journey snake, our own dish↔ingredient match + answer, sleep bars
+    (9/8/7 h worked out from clock times), balanced plate). Book PDF deev106.pdf pp 85-101, no answer key.
+    Picture readings: the 12 journey pictures; the tick table (soil ticked as example; we answer stone/tiger/hills = no,
+    wood/fire/insect/bat = "in some ways" with reasons); park scene; the four games (gilli-danda, pitthoo, an arch game,
+    hopscotch); yoga poses (vajrasana, vrikshasana, sukhasana); the four touch scenes — the drawn faces are ambiguous
+    (the hugged girl looks uneasy), so we wrote four clear situations of our own and taught "your feelings decide" +
+    Say No, Go, Tell (+ Childline 1098). Became Try this: grow grains in a pot, thank-you circle, one-raisin mindful
+    eating (allergy warning), one-week food diary, yoga for a week, sleep diary. Our own: favourite-dish question,
+    harvest-festivals question, 10 pm–6 am sleep sum, wasted-roti examples, thank-you rhyme, dish pairs.
+    Book slips: none found. check_notes: 0 problems, 0 soft warnings. Test clarity pass: T4 Q5 listed
+    "Tiger, hills, fire" and "Stone, wood, bat" as wrong groups, which clashed with the notes (fire cooks the grain, bats
+    eat pests) — changed those two distractors to "Tiger, hills, stone" and "Plastic, tiger, rocks"; all other keys
+    match the notes (sleep 9 pm–6 am = 9 is taught by splitting at midnight). check_tests 4-science: 0 problems.
+    Browser check: chapter renders at :8002, all 5 figures load, answer buttons open (answer image inside Q2 shows),
+    no console errors.
+- [x] Ch 7 How Things Work (2C)
+  - 2026-12-08: `content/class4/science/7.how-things-work.md` (29 Check yourself + 6 exercises, ~6,300 words, 7 figures
+    from `class4_science_7.py`: four spinners (only centred holes may say "spins"), square spinner tracing a circle
+    (corners asserted on the circle), colour spinners (the "seen" colour is computed as the average of the slices),
+    foil in three shapes (floating shapes asserted on the water line), float/sink sort of the 14 objects (each
+    placed once), hanging mobile puzzle + answer (weight x distance asserted to tip towards A / to balance)).
+    Book PDF `deev107.pdf` = unit opener + Note to the Teacher + pp 104-116, no answer key. Picture readings: the four
+    spinners; four colour patterns; charkha; clay and wooden tops; paper boats Picture 1 (upright) / Picture 2
+    (flipped); ice-cream-stick, coconut-shell and walnut-shell boats; the mobile (elephant, snake and bird near the A
+    side, empty strings on B). Became Try this: spinning race, make four spinners, colour spinners, paper boat test,
+    float-or-sink test, foil test, boat exhibition. Our own: Q14 (pebble vs steel bowl), Ex 4-5. The Note to the
+    Teacher says children aren't expected to give full scientific reasons; we give simple, true ones (balance,
+    rubbing and air slow a spinner; eyes blend fast colours; water pushes up more on things that push more water
+    aside). Ex 3 classification: wax, thermocol, candle, cork, leaf, ice, tomato, pumpkin, lemon float; marble, coin,
+    eraser, (steel) spoon, potato sink — notes say a plastic spoon may float. check_notes: 0 problems, 0 soft
+    warnings. Test clarity pass: reworded 3.2 (unpressed foil ball) and 4.6 (how many spin well), replaced 3.10's
+    "Remember Class 3!" with a real explanation. Browser check: done (35 answers, all figures load).
+- [x] Ch 8 How Things are Made (2C)
+  - 2026-12-08: `content/class4/science/8.how-things-are-made.md` (20 Check yourself + 14 exercises, ~4,800 words,
+    5 figures from `class4_science_8.py`: five steps of recycled paper (each step asserted to follow the one it
+    needs), the paper cycle with a recycling loop, natural dye swatches (each asserted to be a plant part), types of
+    paper (each use asserted to match a property), the 5Rs staircase (asserted Refuse → Recycle)). Book PDF
+    `deev108.pdf` pp 117-127 (unit opener in `deev107.pdf`), no answer key. Picture readings: Pihu and the newspaper;
+    the rough recycled pot; the five step pictures; the Braille book; the tyre seat (repurposing); newspaper doll,
+    butterflies and owl. Became Try this: make recycled paper, natural colour experiment, greeting card/mask, paper
+    collection, 5Rs week. Our own: Q1-2 (Pihu's questions), Ex 4-6 (step order, 6 x 10 sheets, why recycle).
+    Choices where the book gives no key: Rohan's old-notebook pages = Reduce (also Reuse, both accepted, matching the
+    test); shopkeeper's newspaper envelopes = Repurpose (not mashed into pulp). The book's own turmeric example says
+    "yellow, dull" — kept, explained by grey newspaper pulp. Turmeric is described as an underground stem, not a
+    root. check_notes: 0 problems, 0 soft warnings. Test clarity pass: removed the "The textbook calls it reuse"
+    explanation (4.8, a book pointer), cleaned the odd "Recycle by factory" option in 3.6. Browser check: done
+    (34 answers, all figures load).
+  - Learning: putting 3-4 `**Example N.**` blocks and 5-7 Try this blocks in from the start, and splitting every
+    book table into `**Question N.**` + `**(a)**…` parts, gave 0 soft warnings first time on all three chapters.
+- [x] Ch 9 Different lands, different lives (2D)
+  - 2026-12-08: `content/class4/science/9.different-lands-different-lives.md` (43 Check yourself + 10 exercises, ~7,100
+    words, 4 figures from `class4_science_9.py`: four landform cards (child/place/state from one table), yearly-rainfall
+    bars Jaisalmer 200 / Amritsar 700 / Puri 1400 / Gangtok 3500 mm (rounded, "about"), higher-is-colder mountain
+    (6 °C per km: 30 → 20 → 0 → −21 °C), flat vs 40° sloping roof). Book PDF deev109.pdf: Unit 5 opener + Note to the
+    Teacher, then pp 131-151, no answer key. Unit-opener big idea taught ("the land shapes how people live").
+    Picture readings: plains, desert, seashore and mountain scenes (listed in the file's top comment), the six sea
+    creatures (turned into clue questions a-f), pine cones/walnuts/chestnuts, the landslide. Chandni's scrapbook and
+    Nayan's diary retold in our words. Became Try this: class trip table, flat-vs-rolled wet towel (why cactus has spines),
+    shell/pebble decor (the "Let us Create"), slope-in-a-tray landslide test, wool-wrapped cup (yak fur), my-landform map,
+    food map of India. Our own: snow-line temperature question (Q37), rainfall and temperature examples, roof figure.
+    Book slip: the last "Let us reflect" Q1 says "compare life in the mountains and plains" but its table has four columns
+    (plains, desert, coastal, mountains) — we compare all four, one part per row (a-g). Also "inhabitated" in the
+    Jaisalmer box (we write "people still live inside it"). Kangchenjunga written as "one of the highest mountains in the
+    world" (not "India's highest", which is disputed against K2). check_notes: 0 problems, 0 soft warnings (callouts 1.1
+    vs pilot 2.0 per 1000 words — above the half line). Test clarity pass: all 40 questions match the notes; no change.
+    Browser check: all 4 figures load, tables render, no console errors.
+  - Learning: for picture-only situations whose drawn expressions are ambiguous (safe/unsafe touch), write your own
+    clear situations and teach the rule — don't guess a key from a face.
+- [x] Ch 10 Our sky (2B)
+  - 2026-12-08: `content/class4/science/10.our-sky.md` (20 Check yourself + 10 exercises, ~5600 words, 5 figures from
+    `class4_science_10.py`: the Sun's path, shadows drawn by ray geometry (morning/evening long and opposite, noon short),
+    torch near/far with shadow heights from the rays, Moon shapes from the phase angle (lit fraction asserted), Saptarshi with
+    the Pole Star on the pointers' line). Book PDF pp 152-163, no answer key. Picture readings: the early-morning/noon/evening
+    shadow girl, the torch-and-stick picture, morning/noon/evening tree shadows, Samrat Yantra, hand shadows, shadow puppets,
+    the Moon strip, the five festival pictures. Became Try this: draw the sky 3 times, torch and stick, shadow-stick clock,
+    hand-shadow show, star-watching, Moon diary. Our own: exercises 5 (shadow lengths) and 6 (days to full Moon); the book's
+    riddle is not reproduced (we describe it and add our own two lines); our own poem. Book slips: none. check_notes: 0
+    problems, 0 soft warnings. Test clarity pass: one explanation changed ("New Moon of Kartika", not taught →
+    "Amavasya — the darkest night…"). Browser check: as above; the poem needed `\` line breaks inside the answer.
+  - Learning: a poem inside a `> [!ANSWER]` collapses into one line unless each line ends with `\`.
 
 **Each session:** check the chapter names against the book PDF first (the plan's names come from the test
 file names), and run a Phase 3-style clarity pass on that chapter's test file while you are in it.

@@ -42,7 +42,7 @@
 {"t": "You slept at 10 pm and woke at 6 am. Hours of sleep?", "n": 8, "u": "hours", "k": "12-10+6", "e": "2 + 6 = 8 hours."},
 {"t": "If you waste 2 rotis a day, how many in a week?", "n": 14, "k": "2*7", "e": "Small waste adds up."},
 {"t": "Which is NOT part of the grain's journey?", "o": ["Tiger", "Soil", "Farmer", "Water"], "e": "Tigers don't help grow grain."},
-{"t": "Which are helpers in the grain journey?", "o": ["Farmer, earthworm, water, cook", "Tiger, hills, fire", "Stone, wood, bat", "None"], "e": "People, animals and nature."},
+{"t": "Which are helpers in the grain journey?", "o": ["Farmer, earthworm, water, cook", "Tiger, hills, stone", "Plastic, tiger, rocks", "None"], "e": "People, animals and nature."},
 {"t": "Why do we say 'every grain is precious'?", "o": ["It took soil, water, sun and many people to make", "It's made of gold", "It's rare", "It's expensive only"], "e": "Respect for effort."},
 {"t": "A good daily plan includes…", "o": ["Waking early, yoga, balanced meals, play, reading, good sleep", "Only TV", "Skipping meals", "No sleep"], "e": "Make your own plan."},
 {"t": "Which situation would make a child feel comfortable?", "o": ["Grandparent reading a story", "A stranger offering a ride", "Someone touching in a way that feels wrong", "Being pushed"], "e": "Trust your feelings."},

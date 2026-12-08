@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 731 276" width="731" height="276" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<line x1="73.0" y1="62.0" x2="73.0" y2="262.0" stroke="#8a969c" stroke-width="1" stroke-linecap="round" stroke-dasharray="3,4"/>
+<text x="73.0" y="56.2" font-size="12" fill="#263238" text-anchor="middle">7 pm</text>
+<line x1="119.0" y1="62.0" x2="119.0" y2="262.0" stroke="#8a969c" stroke-width="1" stroke-linecap="round" stroke-dasharray="3,4"/>
+<line x1="165.0" y1="62.0" x2="165.0" y2="262.0" stroke="#8a969c" stroke-width="1.6" stroke-linecap="round"/>
+<text x="165.0" y="56.2" font-size="12" fill="#263238" text-anchor="middle">9 pm</text>
+<line x1="211.0" y1="62.0" x2="211.0" y2="262.0" stroke="#8a969c" stroke-width="1" stroke-linecap="round" stroke-dasharray="3,4"/>
+<line x1="257.0" y1="62.0" x2="257.0" y2="262.0" stroke="#8a969c" stroke-width="1" stroke-linecap="round" stroke-dasharray="3,4"/>
+<text x="257.0" y="56.2" font-size="12" fill="#263238" text-anchor="middle">11 pm</text>
+<line x1="303.0" y1="62.0" x2="303.0" y2="262.0" stroke="#8a969c" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="349.0" y1="62.0" x2="349.0" y2="262.0" stroke="#8a969c" stroke-width="1" stroke-linecap="round" stroke-dasharray="3,4"/>
+<text x="349.0" y="56.2" font-size="12" fill="#263238" text-anchor="middle">1 am</text>
+<line x1="395.0" y1="62.0" x2="395.0" y2="262.0" stroke="#8a969c" stroke-width="1" stroke-linecap="round" stroke-dasharray="3,4"/>
+<line x1="441.0" y1="62.0" x2="441.0" y2="262.0" stroke="#8a969c" stroke-width="1.6" stroke-linecap="round"/>
+<text x="441.0" y="56.2" font-size="12" fill="#263238" text-anchor="middle">3 am</text>
+<line x1="487.0" y1="62.0" x2="487.0" y2="262.0" stroke="#8a969c" stroke-width="1" stroke-linecap="round" stroke-dasharray="3,4"/>
+<line x1="533.0" y1="62.0" x2="533.0" y2="262.0" stroke="#8a969c" stroke-width="1" stroke-linecap="round" stroke-dasharray="3,4"/>
+<text x="533.0" y="56.2" font-size="12" fill="#263238" text-anchor="middle">5 am</text>
+<line x1="579.0" y1="62.0" x2="579.0" y2="262.0" stroke="#8a969c" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="625.0" y1="62.0" x2="625.0" y2="262.0" stroke="#8a969c" stroke-width="1" stroke-linecap="round" stroke-dasharray="3,4"/>
+<text x="625.0" y="56.2" font-size="12" fill="#263238" text-anchor="middle">7 am</text>
+<line x1="671.0" y1="62.0" x2="671.0" y2="262.0" stroke="#8a969c" stroke-width="1" stroke-linecap="round" stroke-dasharray="3,4"/>
+<line x1="717.0" y1="62.0" x2="717.0" y2="262.0" stroke="#8a969c" stroke-width="1.6" stroke-linecap="round"/>
+<text x="717.0" y="56.2" font-size="12" fill="#263238" text-anchor="middle">9 am</text>
+<text x="303.0" y="30.2" font-size="12" fill="#1565c0" text-anchor="middle">midnight</text>
+<polygon points="165.0,138.0 579.0,138.0 579.0,106.0 165.0,106.0" fill="#bbdefb" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="372.0" y="131.6" font-size="13" fill="#263238" text-anchor="middle" font-weight="bold">9 hours (9 pm to 6 am)</text>
+<text x="59.0" y="132.2" font-size="15" fill="#263238" text-anchor="end" font-weight="bold">Asha</text>
+<polygon points="211.0,198.0 579.0,198.0 579.0,166.0 211.0,166.0" fill="#ffe0b2" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="395.0" y="191.6" font-size="13" fill="#263238" text-anchor="middle" font-weight="bold">8 hours (10 pm to 6 am)</text>
+<text x="59.0" y="192.2" font-size="15" fill="#263238" text-anchor="end" font-weight="bold">Ravi</text>
+<polygon points="280.0,258.0 602.0,258.0 602.0,226.0 280.0,226.0" fill="#ffe0b2" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="441.0" y="251.6" font-size="13" fill="#263238" text-anchor="middle" font-weight="bold">7 hours (11:30 pm to 6:30 am)</text>
+<text x="59.0" y="252.2" font-size="15" fill="#263238" text-anchor="end" font-weight="bold">Meena</text>
+</svg>

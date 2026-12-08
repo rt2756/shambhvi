@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 718 212" width="718" height="212" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<polygon points="14.0,198.0 224.0,198.0 224.0,78.0 14.0,78.0" fill="#e3f2fd" stroke="#8a969c" stroke-width="2" stroke-linejoin="round"/>
+<line x1="14.0" y1="78.0" x2="224.0" y2="78.0" stroke="#1e88e5" stroke-width="2.4" stroke-linecap="round"/>
+<polygon points="54.0,78.0 184.0,78.0 184.0,73.0 54.0,73.0" fill="#eceff1" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="119.0" y="30.9" font-size="14" fill="#263238" text-anchor="middle" font-weight="bold">spread out flat</text>
+<text x="119.0" y="50.9" font-size="14" fill="#1565c0" text-anchor="middle">→ floats</text>
+<polygon points="254.0,198.0 464.0,198.0 464.0,78.0 254.0,78.0" fill="#e3f2fd" stroke="#8a969c" stroke-width="2" stroke-linejoin="round"/>
+<line x1="254.0" y1="78.0" x2="464.0" y2="78.0" stroke="#1e88e5" stroke-width="2.4" stroke-linecap="round"/>
+<polygon points="373.0,184.0 372.8,181.6 372.2,179.2 371.1,177.0 369.7,175.0 368.0,173.3 366.0,171.9 363.8,170.8 361.4,170.2 359.0,170.0 356.6,170.2 354.2,170.8 352.0,171.9 350.0,173.3 348.3,175.0 346.9,177.0 345.8,179.2 345.2,181.6 345.0,184.0 345.2,186.4 345.8,188.8 346.9,191.0 348.3,193.0 350.0,194.7 352.0,196.1 354.2,197.2 356.6,197.8 359.0,198.0 361.4,197.8 363.8,197.2 366.0,196.1 368.0,194.7 369.7,193.0 371.1,191.0 372.2,188.8 372.8,186.4" fill="#eceff1" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="359.0" y="30.9" font-size="14" fill="#263238" text-anchor="middle" font-weight="bold">pressed into a tight ball</text>
+<text x="359.0" y="50.9" font-size="14" fill="#d32f2f" text-anchor="middle">→ sinks</text>
+<polygon points="494.0,198.0 704.0,198.0 704.0,78.0 494.0,78.0" fill="#e3f2fd" stroke="#8a969c" stroke-width="2" stroke-linejoin="round"/>
+<line x1="494.0" y1="78.0" x2="704.0" y2="78.0" stroke="#1e88e5" stroke-width="2.4" stroke-linecap="round"/>
+<polygon points="554.0,56.0 569.0,96.0 629.0,96.0 644.0,56.0" fill="#eceff1" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="599.0" y="30.9" font-size="14" fill="#263238" text-anchor="middle" font-weight="bold">shaped like a cup</text>
+<text x="599.0" y="50.9" font-size="14" fill="#1565c0" text-anchor="middle">→ floats</text>
+</svg>

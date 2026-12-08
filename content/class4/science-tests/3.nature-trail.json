@@ -20,9 +20,9 @@
 {"t": "Fish move using…", "o": ["Fins", "Legs", "Wings", "Trunks"], "e": "They swim."},
 {"t": "The gharial has a long, narrow snout to…", "o": ["Catch fish", "Dig soil", "Eat grass", "Climb trees"], "e": "A type of crocodile."},
 {"t": "Turtles have strong shells for safety and webbed feet to…", "o": ["Swim easily", "Climb trees", "Fly", "Dig deep"], "e": "Water adaptations."},
-{"t": "Frogs can live…", "o": ["On land and in water", "Only in water", "Only in trees", "Only underground"], "e": "Amphibians."},
+{"t": "Frogs can live…", "o": ["On land and in water", "Only in water", "Only in trees", "Only underground"], "e": "Frogs live both on land and in water (such animals are called amphibians)."},
 {"t": "An insect has how many pairs of antennae?", "n": 1, "e": "To sense its surroundings."},
-{"t": "Flies and grasshoppers can have how many pairs of wings?", "n": 2, "e": "Not all insects have wings."},
+{"t": "A grasshopper has how many pairs of wings?", "n": 2, "e": "Two pairs. (Careful: a housefly has only one pair — its second pair became tiny balancing knobs.)"},
 {"t": "The Indian Giant Squirrel found in Pachmarhi is…", "o": ["Big and red-coloured", "Tiny and grey", "Striped and blue", "White"], "e": "Compare with squirrels near you."}
 ]},
 {"q": [
@@ -44,7 +44,7 @@
 {"t": "How do plants and animals depend on each other?", "o": ["Plants give food and shelter; animals spread seeds and pollen", "They don't", "Only animals need plants", "Only plants need animals"], "e": "The web of life."},
 {"t": "Which pair looks similar but is different?", "o": ["Pigeon and dove", "Tiger and fish", "Elephant and ant", "Crow and cow"], "e": "Also crocodile and alligator."},
 {"t": "Which is NOT an insect?", "o": ["Spider", "Ant", "Butterfly", "Praying mantis"], "e": "Spiders have eight legs."},
-{"t": "A banyan tree has roots that…", "o": ["Hang down and touch the ground", "Grow only upward", "Float", "Are hidden in leaves"], "e": "Prop roots."},
+{"t": "A banyan tree has roots that…", "o": ["Hang down and touch the ground", "Grow only upward", "Float", "Are hidden in leaves"], "e": "They grow down from the branches and, once in the soil, hold the heavy branches up."},
 {"t": "Which tells a bird's eating habits best?", "o": ["Its beak and claws", "Its colour", "Its song", "Its size only"], "e": "Observe beaks!"},
 {"t": "As a nature guide, you should…", "o": ["Learn plant and animal features to explain them", "Scare animals", "Pick flowers", "Throw waste"], "e": "Plan a nature walk."},
 {"t": "Why are there no pets allowed in forests?", "o": ["They can disturb or harm wild animals", "Pets get lost only", "No reason", "Forests are for pets"], "e": "Keep wildlife safe."}

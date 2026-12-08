@@ -27,7 +27,7 @@
 ]},
 {"q": [
 {"t": "Why does a pencil not spin well on its tip?", "o": ["It's hard to balance", "It's too light", "It's wooden", "It's round"], "e": "Spinning needs balance around a point."},
-{"t": "Why did a piece of foil ball not pressed tightly float?", "o": ["It still trapped air", "It became lighter", "Water pushed it", "It's magic"], "e": "Press tightly to remove air."},
+{"t": "A foil ball that was NOT pressed tightly still floated. Why?", "o": ["It still trapped air", "It became lighter", "Water pushed it", "It's magic"], "e": "Press tightly to remove air."},
 {"t": "A heavy steel bowl floats but a light pebble sinks. This shows…", "o": ["Shape and trapped air matter, not just weight", "Steel is lighter", "Pebbles are heavy", "Water is magic"], "e": "Floating depends on several factors."},
 {"t": "To make a boat from clay float, you should shape it…", "o": ["Into a hollow boat or bowl shape", "Into a ball", "Into a cube", "Into a stick"], "e": "Hollow shapes trap air."},
 {"t": "Which change can make a spinner spin better?", "o": ["Putting the toothpick exactly at the centre", "Bending the card", "Using a heavy stone", "Removing the toothpick"], "e": "Balance improves spinning."},
@@ -35,7 +35,7 @@
 {"t": "A wooden spinner (top) spins because…", "o": ["It's balanced around its pointed tip", "It's heavy", "It's painted", "It's long"], "e": "Symmetry helps balance."},
 {"t": "Paper boats get soggy after a while because…", "o": ["Paper absorbs water", "Paper is metal", "Water is hot", "Wind blows"], "e": "Try other materials for longer-lasting boats."},
 {"t": "Which material would make a longer-lasting toy boat?", "o": ["Plastic bottle or ice-cream sticks", "Tissue paper", "Sugar", "Bread"], "e": "Materials that don't soak up water."},
-{"t": "Potter's wheels work by…", "o": ["Spinning to shape clay evenly", "Floating", "Sinking", "Melting clay"], "e": "Remember Class 3!"}
+{"t": "Potter's wheels work by…", "o": ["Spinning to shape clay evenly", "Floating", "Sinking", "Melting clay"], "e": "The wheel spins so the potter can shape the clay evenly all round."}
 ]},
 {"q": [
 {"t": "Of these, how many float: leaf, iron nail, empty bottle with lid, stone?", "n": 2, "e": "Leaf and empty bottle."},
@@ -43,7 +43,7 @@
 {"t": "You want foil to sink. What do you do?", "o": ["Press it tightly into a ball", "Spread it flat", "Make a cup", "Fold a boat"], "e": "Remove trapped air."},
 {"t": "Why test boats made of different materials?", "o": ["To find which design floats and carries more", "To waste paper", "For colour", "No reason"], "e": "Design and test."},
 {"t": "A spinner coloured half red, half yellow looks…", "o": ["Orange-ish when spinning fast", "Blue", "Black", "Green always"], "e": "Colours blend."},
-{"t": "Which can spin: coin, bangle, pencil, eraser, wooden top. How many spin well?", "n": 3, "e": "Coin, bangle and top."},
+{"t": "Coin, bangle, pencil, eraser, wooden top — how many of these spin well?", "n": 3, "e": "Coin, bangle and top."},
 {"t": "If a spinner wobbles, which is the best fix to try first?", "o": ["Move the toothpick to the exact centre", "Paint it", "Make it wet", "Throw it"], "e": "Change one thing at a time."},
 {"t": "Huge ships float because…", "o": ["Their hollow shape holds lots of air", "They are made of wood only", "They're light", "Water is thick"], "e": "Same idea as the cup-shaped foil."},
 {"t": "Which would sink: coin or plastic bottle cap?", "o": ["Coin", "Cap", "Both float", "Neither"], "e": "Small dense metal sinks."},

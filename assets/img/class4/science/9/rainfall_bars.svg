@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 731 401" width="731" height="401" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<line x1="67.0" y1="341.0" x2="717.0" y2="341.0" stroke="#263238" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="67.0" y1="341.0" x2="717.0" y2="341.0" stroke="#8a969c" stroke-width="1" stroke-linecap="round" stroke-dasharray="4,4"/>
+<text x="61.0" y="350.2" font-size="12" fill="#263238" text-anchor="end">0 mm</text>
+<line x1="67.0" y1="261.0" x2="717.0" y2="261.0" stroke="#8a969c" stroke-width="1" stroke-linecap="round" stroke-dasharray="4,4"/>
+<text x="61.0" y="270.2" font-size="12" fill="#263238" text-anchor="end">1000 mm</text>
+<line x1="67.0" y1="181.0" x2="717.0" y2="181.0" stroke="#8a969c" stroke-width="1" stroke-linecap="round" stroke-dasharray="4,4"/>
+<text x="61.0" y="190.2" font-size="12" fill="#263238" text-anchor="end">2000 mm</text>
+<line x1="67.0" y1="101.0" x2="717.0" y2="101.0" stroke="#8a969c" stroke-width="1" stroke-linecap="round" stroke-dasharray="4,4"/>
+<text x="61.0" y="110.2" font-size="12" fill="#263238" text-anchor="end">3000 mm</text>
+<line x1="67.0" y1="21.0" x2="717.0" y2="21.0" stroke="#8a969c" stroke-width="1" stroke-linecap="round" stroke-dasharray="4,4"/>
+<text x="61.0" y="30.2" font-size="12" fill="#263238" text-anchor="end">4000 mm</text>
+<polygon points="97.0,341.0 207.0,341.0 207.0,325.0 97.0,325.0" fill="#64b5f6" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="152.0" y="319.6" font-size="13" fill="#263238" text-anchor="middle" font-weight="bold">about 200 mm</text>
+<text x="152.0" y="368.2" font-size="15" fill="#263238" text-anchor="middle" font-weight="bold">Jaisalmer</text>
+<text x="152.0" y="385.6" font-size="13" fill="#263238" text-anchor="middle">(desert)</text>
+<polygon points="257.0,341.0 367.0,341.0 367.0,285.0 257.0,285.0" fill="#64b5f6" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="312.0" y="279.6" font-size="13" fill="#263238" text-anchor="middle" font-weight="bold">about 700 mm</text>
+<text x="312.0" y="368.2" font-size="15" fill="#263238" text-anchor="middle" font-weight="bold">Amritsar</text>
+<text x="312.0" y="385.6" font-size="13" fill="#263238" text-anchor="middle">(plains)</text>
+<polygon points="417.0,341.0 527.0,341.0 527.0,229.0 417.0,229.0" fill="#64b5f6" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="472.0" y="223.6" font-size="13" fill="#263238" text-anchor="middle" font-weight="bold">about 1400 mm</text>
+<text x="472.0" y="368.2" font-size="15" fill="#263238" text-anchor="middle" font-weight="bold">Puri</text>
+<text x="472.0" y="385.6" font-size="13" fill="#263238" text-anchor="middle">(coast)</text>
+<polygon points="577.0,341.0 687.0,341.0 687.0,61.0 577.0,61.0" fill="#64b5f6" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="632.0" y="55.5" font-size="13" fill="#263238" text-anchor="middle" font-weight="bold">about 3500 mm</text>
+<text x="632.0" y="368.2" font-size="15" fill="#263238" text-anchor="middle" font-weight="bold">Gangtok</text>
+<text x="632.0" y="385.6" font-size="13" fill="#263238" text-anchor="middle">(mountains)</text>
+</svg>
