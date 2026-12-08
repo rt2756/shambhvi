@@ -1173,7 +1173,7 @@ English book actually teaches.
   young-child sections added to the existing lessons. Separate early lessons are the likely choice — the class 5+
   lessons are far too long for a 7-year-old, and the tests must match the notes.
 
-- [ ] **Setup + pilot:** download the three books (after the user says yes); list the grammar and word work each one
+- [x] **Setup + pilot:** download the three books (after the user says yes); list the grammar and word work each one
   teaches (naming words, action words, describing words, a/an, capital letters and full stops, singular/plural,
   is/are, opposites, rhyming words…) and turn it into a short lesson list per class; settle the layout with the user;
   add the English pages, tabs and manifests for classes 2–4; write **one pilot lesson** (likely *naming words*)
@@ -1181,15 +1181,54 @@ English book actually teaches.
   The outline covers **all three classes together** (it is only reading, and the classes share lessons: one
   *naming words* lesson can serve classes 2, 3 and 4 through their manifests, so the shared lesson list must be
   settled before any class is written). Writing the lessons is then done **one class at a time**.
-- [ ] **Class 3 English** — the lessons on its list (split into more boxes once the list exists).
-- [ ] **Class 4 English** — only after class 3 is done; reuses class 3's shared lessons, writes only the new ones.
-- [ ] **Class 2 English** — only after class 4 is done; as above.
+  - 2026-12-08: **books downloaded** (user said yes): `class_2/raw/bemr1/` *Mridang* (13 chapter PDFs + prelims),
+    `class_3/raw/cesa1/` *Santoor* (12), `class_4/raw/desa1/desa1dd/` *Santoor* (12); the zips stay beside them.
+    Titles checked on the prelims; listed in `ncert_books/INDEX.md`. (Three junk folders `ncert_books/"class_2 bemr1"` etc. from a failed first try
+    hold only an HTML error page — delete them.)
+  - **Layout agreed with the user:** a separate early set, `content/grammar-early/notes/` + `tests/`, one lesson
+    file each, shown per class through `manifest-class<N>.json`. Tests set name `grammar-early` (`tests.js` shows it
+    as "English"; `check_tests.py grammar-early`). `check_notes.py` reads `grammar-early/notes` (subject
+    `grammar-early`), figures from `tools/figures/grammar_early_<N>.py` into `assets/img/grammar-early/<N>/`; the
+    pre-commit hook covers both folders. Sections only for an older class are headed **⭐ Class 4** in the lesson.
+  - **Lesson list agreed with the user (13 lessons, numbers fixed — file `<N>.<name>.md/.json`):**
+
+    | # | Lesson | Classes | What the books teach (book · chapter) |
+    |---|---|---|---|
+    | 1 | `letters-and-sounds` | 2, 3, 4 | ABC and capital/small letters, ABC order (3·1; 2·8 dots), ch/sh (2·6, 2·7), blends sk/sw/st/sp (3·10, 3·12), silent letters (4·12), rhyming words (2·10, 4·4, 4·7, 4·10) |
+    | 2 | `sentences` | 2, 3, 4 | capital letter + full stop, jumbled words → sentence (2·12, 4·8), statement `.` vs question `?` (3·2), a sentence makes complete sense (4·8), growing a sentence, subject–verb–object (4·10) |
+    | 3 | `naming-words` | 3, 4 | naming words (3·5), person/place/thing/idea, countable/uncountable (4·3), group words (4·1), *cousin* for boy or girl (4·8) — **pilot, written** |
+    | 4 | `one-and-many` | 3, 4 | plurals with -s and -es (3·5, 3·8) |
+    | 5 | `a-and-an` | 3, 4 | *a* before consonant sounds, *an* before vowel sounds (3·3, 3·12) |
+    | 6 | `action-words` | 3, 4 | action words (3·1, 3·3), one word as both noun and verb — *swing* (4·10), how-words / adverbs of manner (4·5) |
+    | 7 | `describing-words` | 3, 4 | words that tell more about a naming word (3·5, 3·7, 3·9), adjectives (4·5, 4·7), -er / -est with *than* (4·2) |
+    | 8 | `he-she-words` | 3, 4 | *he/she* instead of a name (3·6), personal pronouns (4·5) |
+    | 9 | `is-are-was-were` | 3, 4 | *is/are* for one/many (3·8), *is/are* + -ing (3·9, 4·4), *was/were* + -ing (4·6) |
+    | 10 | `yesterday-words` | 3, 4 | past with -ed (3·2, 4·9), irregular past (4·9) |
+    | 11 | `where-words` | 3, 4 | in/on/under etc. (3·6, 4·1, 4·10), *here/there* (3·11) |
+    | 12 | `joining-words` | 2, 3, 4 | *and* (2·2, 3·4), *but* (2·13), joining sentences with conjunctions (4·11) |
+    | 13 | `word-friends` | 2, 3, 4 | opposites (2·2, 3·8, 4·2), similar words (4·8, 4·12), compound words — *rainbow, sunlight* (3·1, 3·10) |
+
+    (Book·chapter = class · chapter-file number, e.g. 3·5 = `cesa105.pdf`. Re-check each against the PDF when writing.)
+  - **Pilot approved by the user 2026-12-08 and set in `PILOTS` as `grammar-early`:** `content/grammar-early/notes/3.naming-words.md` (36 Check yourself
+    in 7 sets + 12 exercises, ~5,100 words, 4 figures from `grammar_early_3.py`) and its 4-level test (40 questions).
+    `class3-english(.html|-tests.html)` and `class4-…` added with manifests listing lesson 3; English tabs on every
+    class 3 and 4 page; class 3 and 4 home cards now say "Maths · World · English". `check_notes.py`: 0 problems
+    (no soft check yet — `grammar-early` has no pilot until this one is approved); `check_tests.py grammar-early`:
+    0 problems. Browser: both pages render, 4 figures load (the milk labels were clipped once — fixed with
+    `label()`), a test opens and lists 10 questions, no console errors. Class 2's English page waits for its first
+    lesson (it doesn't use lesson 3). Later lessons are soft-checked against this pilot.
+- [ ] **Class 3 English** — lessons 1, 2, 4–13 (lesson 3 is the pilot). Write the class 3 parts; put any class 4-only
+  part under a **⭐ Class 4** heading so class 4 only has to add, not rewrite. Split into smaller boxes first (12 lessons).
+- [ ] **Class 4 English** — only after class 3 is done; adds the ⭐ Class 4 parts to lessons 1, 2, 4–13 (lesson 6's
+  adverbs, lesson 7's -er/-est, lesson 9's *was/were*, lesson 10's irregular past…) and lists them in its manifest.
+- [ ] **Class 2 English** — only after class 4 is done; lessons 1, 2, 12, 13, with **Class 2** sections where class 2
+  needs a gentler start; adds `class2-english(.html|-tests.html)` and its tabs.
 
 **One class at a time (user's choice, 2026-12-08)** — never start two classes' writing together, to stay inside the
 usage limit. A class's own lessons may run as an orchestrated split *within that class* if its list is long; if so,
 the setup session adds the split table under that class's box.
 
-Run `python3 tools/check_notes.py` and `python3 tools/check_tests.py grammar` (or the early set's name) after each
+Run `python3 tools/check_notes.py` and `python3 tools/check_tests.py grammar-early` after each
 session, and look at every page in the browser pane.
 
 ## Later (not agreed yet — ask the user before starting)

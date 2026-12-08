@@ -4,6 +4,7 @@
     python3 tools/check_tests.py            # every class
     python3 tools/check_tests.py 7          # one class
     python3 tools/check_tests.py grammar    # the class-free grammar set
+    python3 tools/check_tests.py grammar-early  # the class 2-4 English set
     python3 tools/check_tests.py 7-science  # one class's science tests
 
 Structure: every file in the manifest exists, has 4 tests of 10 questions, each question is

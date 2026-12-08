@@ -1,0 +1,421 @@
+{
+ "title": "3. Naming words",
+ "tests": [
+  {
+   "q": [
+    {
+     "t": "Which word is a naming word?",
+     "o": [
+      "ball",
+      "run",
+      "red",
+      "happy"
+     ],
+     "e": "A ball is a thing — you can say ‘the ball’. ‘run’ is an action, ‘red’ and ‘happy’ describe."
+    },
+    {
+     "t": "A naming word names a person, an animal, a place or a …",
+     "o": [
+      "thing",
+      "colour",
+      "action",
+      "number"
+     ],
+     "e": "The four kinds are person, animal, place and thing."
+    },
+    {
+     "t": "<em>dog</em> is a naming word for …",
+     "o": [
+      "an animal",
+      "a person",
+      "a place",
+      "a thing"
+     ],
+     "e": "A dog is an animal."
+    },
+    {
+     "t": "<em>school</em> is a naming word for …",
+     "o": [
+      "a place",
+      "an animal",
+      "a person",
+      "a thing"
+     ],
+     "e": "You go <em>to</em> school, so it is a place."
+    },
+    {
+     "t": "<em>teacher</em> is a naming word for …",
+     "o": [
+      "a person",
+      "a place",
+      "an animal",
+      "a thing"
+     ],
+     "e": "A teacher is a person who teaches."
+    },
+    {
+     "t": "<em>kite</em> is a naming word for …",
+     "o": [
+      "a thing",
+      "a person",
+      "a place",
+      "an animal"
+     ],
+     "e": "You can hold a kite and fly it — it is a thing."
+    },
+    {
+     "t": "Which word is NOT a naming word?",
+     "o": [
+      "jump",
+      "cat",
+      "park",
+      "book"
+     ],
+     "e": "‘jump’ is something you do — an action word. Cat, park and book all name something."
+    },
+    {
+     "t": "Which word names a place?",
+     "o": [
+      "market",
+      "mango",
+      "monkey",
+      "mother"
+     ],
+     "e": "You go to the market. A mango is a thing, a monkey an animal, a mother a person."
+    },
+    {
+     "t": "Which word names an animal?",
+     "o": [
+      "parrot",
+      "pencil",
+      "Delhi",
+      "doctor"
+     ],
+     "e": "A parrot is a bird, and birds are animals."
+    },
+    {
+     "t": "Another name for a naming word is a …",
+     "o": [
+      "noun",
+      "verb",
+      "letter",
+      "sentence"
+     ],
+     "e": "Big children and teachers call naming words nouns."
+    }
+   ]
+  },
+  {
+   "q": [
+    {
+     "t": "Find the naming word: <em>The cat sleeps.</em>",
+     "o": [
+      "cat",
+      "sleeps",
+      "The",
+      "none"
+     ],
+     "e": "‘the cat’ makes sense — cat is an animal. ‘sleeps’ is what it does."
+    },
+    {
+     "t": "Find the naming word: <em>Raju runs fast.</em>",
+     "o": [
+      "Raju",
+      "runs",
+      "fast",
+      "none"
+     ],
+     "e": "Raju is a boy’s special name, so he is a person. ‘runs’ is an action, ‘fast’ tells how."
+    },
+    {
+     "t": "How many naming words? <em>Riya took her dog to the park.</em>",
+     "o": [
+      "3",
+      "2",
+      "4",
+      "5"
+     ],
+     "e": "Riya (person), dog (animal), park (place) — three. ‘took’, ‘her’, ‘to’, ‘the’ are not naming words."
+    },
+    {
+     "t": "Which word in <em>The happy boy sang.</em> is a naming word?",
+     "o": [
+      "boy",
+      "happy",
+      "sang",
+      "The"
+     ],
+     "e": "‘the happy’ — the happy what? ‘happy’ only describes. The boy is a person."
+    },
+    {
+     "t": "Which needs a capital letter?",
+     "o": [
+      "delhi",
+      "city",
+      "river",
+      "school"
+     ],
+     "e": "Delhi is one particular city, so it is a special name: Delhi."
+    },
+    {
+     "t": "Which is written correctly?",
+     "o": [
+      "My dog Moti is black.",
+      "My Dog moti is black.",
+      "my dog Moti is black.",
+      "My dog moti is Black."
+     ],
+     "e": "Sentences start with a capital (My); Moti is the dog’s own name (capital); ‘dog’ and ‘black’ stay small."
+    },
+    {
+     "t": "Which is a special name?",
+     "o": [
+      "Monday",
+      "day",
+      "week",
+      "morning"
+     ],
+     "e": "Monday is the name of one particular day, so it is special and starts with a capital M."
+    },
+    {
+     "t": "Find the place word: <em>Dadi cooks in the kitchen.</em>",
+     "o": [
+      "kitchen",
+      "Dadi",
+      "cooks",
+      "in"
+     ],
+     "e": "You can go into the kitchen — it is a place. Dadi is a person."
+    },
+    {
+     "t": "Which test helps find a naming word?",
+     "o": [
+      "Can I put ‘the’ before it?",
+      "Does it end in -ing?",
+      "Is it a long word?",
+      "Does it rhyme?"
+     ],
+     "e": "‘the’ points at something — the ball, the park. You can’t say ‘the took’."
+    },
+    {
+     "t": "Which word should be small (no capital)? <em>I ate Mangoes in Goa.</em>",
+     "o": [
+      "Mangoes",
+      "I",
+      "Goa",
+      "none"
+     ],
+     "e": "Mangoes are any mangoes, not one with its own name, so: mangoes. ‘I’ is always a capital; Goa is a special name."
+    }
+   ]
+  },
+  {
+   "q": [
+    {
+     "t": "How many naming words? <em>The farmer gave grass to the cow.</em>",
+     "o": [
+      "3",
+      "2",
+      "4",
+      "1"
+     ],
+     "e": "farmer (person), grass (thing), cow (animal) — three. ‘gave’ is an action."
+    },
+    {
+     "t": "a ___ of bees",
+     "o": [
+      "swarm",
+      "herd",
+      "pack",
+      "bouquet"
+     ],
+     "e": "Bees fly together in a swarm."
+    },
+    {
+     "t": "a ___ of wolves",
+     "o": [
+      "pack",
+      "flock",
+      "bunch",
+      "choir"
+     ],
+     "e": "Wolves live and hunt in a pack."
+    },
+    {
+     "t": "a ___ of grapes",
+     "o": [
+      "bunch",
+      "bouquet",
+      "herd",
+      "swarm"
+     ],
+     "e": "Grapes hang together on one stem — a bunch. A bouquet is for flowers."
+    },
+    {
+     "t": "a ___ of singers",
+     "o": [
+      "choir",
+      "team",
+      "grove",
+      "bundle"
+     ],
+     "e": "A choir is a group of people who sing together."
+    },
+    {
+     "t": "Which can you count one by one?",
+     "o": [
+      "apples",
+      "milk",
+      "rice",
+      "water"
+     ],
+     "e": "One apple, two apples… Milk and water pour; rice is tiny grains."
+    },
+    {
+     "t": "Which can you NOT count one by one?",
+     "o": [
+      "sugar",
+      "buses",
+      "chairs",
+      "pencils"
+     ],
+     "e": "Sugar is tiny grains — we say a spoon of sugar."
+    },
+    {
+     "t": "How do we count milk?",
+     "o": [
+      "two glasses of milk",
+      "two milks",
+      "two milk",
+      "two milkes"
+     ],
+     "e": "Milk is uncountable; we count the glasses it is in."
+    },
+    {
+     "t": "Which word in <em>Sita and Gopal went to kolkata.</em> needs a capital?",
+     "o": [
+      "kolkata",
+      "went",
+      "and",
+      "to"
+     ],
+     "e": "Kolkata is one particular city — a special name."
+    },
+    {
+     "t": "Which is NOT a naming word: <em>chair, mother, quickly, river</em>?",
+     "o": [
+      "quickly",
+      "chair",
+      "mother",
+      "river"
+     ],
+     "e": "‘the quickly’ ✗ — quickly tells how something is done. The others pass the ‘the’ test."
+    }
+   ]
+  },
+  {
+   "q": [
+    {
+     "t": "Which is a naming word for a feeling?",
+     "o": [
+      "happiness",
+      "happy",
+      "happily",
+      "cheerful"
+     ],
+     "e": "‘the happiness’ ✓. ‘happy’ and ‘cheerful’ describe, ‘happily’ tells how."
+    },
+    {
+     "t": "Which is a naming word?",
+     "o": [
+      "bravery",
+      "brave",
+      "bravely",
+      "braver"
+     ],
+     "e": "‘the bravery of the soldier’ ✓. The others describe or tell how."
+    },
+    {
+     "t": "Find the idea word: <em>Road safety keeps children safe.</em>",
+     "o": [
+      "safety",
+      "safe",
+      "keeps",
+      "road"
+     ],
+     "e": "‘the safety’ ✓ — it names an idea. ‘safe’ only describes the children. (‘road’ is a naming word too, but a thing, not an idea.)"
+    },
+    {
+     "t": "Countable or uncountable: <em>tomato ketchup</em>?",
+     "o": [
+      "uncountable",
+      "countable",
+      "both at once",
+      "neither — it’s not a naming word"
+     ],
+     "e": "Ketchup pours — we say a bottle of ketchup. (Tomatoes can be counted; ketchup can’t.)"
+    },
+    {
+     "t": "Countable or uncountable: <em>coffee jars</em>?",
+     "o": [
+      "countable",
+      "uncountable",
+      "neither — it’s not a naming word",
+      "only coffee is"
+     ],
+     "e": "Coffee is uncountable, but jars are separate things: one jar, two jars."
+    },
+    {
+     "t": "Countable or uncountable: <em>traffic</em>?",
+     "o": [
+      "uncountable",
+      "countable",
+      "neither — it’s not a naming word",
+      "both at once"
+     ],
+     "e": "We say ‘a lot of traffic’, never ‘three traffics’. The cars in it can be counted, though."
+    },
+    {
+     "t": "Choose: <em>How ___ rice do we need?</em>",
+     "o": [
+      "much",
+      "many",
+      "lot",
+      "more of"
+     ],
+     "e": "Rice is uncountable, so we ask ‘how much’. ‘How many’ is for things you can count."
+    },
+    {
+     "t": "Which word works for a boy OR a girl?",
+     "o": [
+      "cousin",
+      "uncle",
+      "queen",
+      "brother"
+     ],
+     "e": "A cousin can be a boy or a girl. Uncle and brother are boys; queen is a girl."
+    },
+    {
+     "t": "Which sentence is best?",
+     "o": [
+      "Rahul is my cousin.",
+      "Rahul is my cousin brother.",
+      "Rahul is my brother cousin.",
+      "Rahul is my cousin boy."
+     ],
+     "e": "‘cousin’ already works for a boy or girl, and ‘Rahul’ tells us he is a boy."
+    },
+    {
+     "t": "Find ALL the naming words: <em>Squeeze two lemons into a glass of water.</em>",
+     "o": [
+      "lemons, glass, water",
+      "two, lemons, glass",
+      "squeeze, lemons, water",
+      "lemons, water"
+     ],
+     "e": "lemons and glass can be counted; water can’t — but all three name things. ‘squeeze’ is an action, ‘two’ tells how many."
+    }
+   ]
+  }
+ ]
+}

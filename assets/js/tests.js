@@ -31,7 +31,7 @@
 
   // A set is a class number ("7" -> content/class7/tests/, hub class7-tests.html) or a
   // class-free name ("grammar" -> content/grammar/tests/, hub grammar-tests.html).
-  var SET_NAMES = { grammar: "English Grammar", music: "Music Theory" };
+  var SET_NAMES = { grammar: "English Grammar", "grammar-early": "English", music: "Music Theory" };
   // A science set is "<N>-science" -> content/class<N>/science-tests/, hub class<N>-science-tests.html.
   function isClass(set) { return /^\d+$/.test(set); }
   function sciClass(set) { var m = /^(\d+)-science$/.exec(set); return m ? m[1] : null; }

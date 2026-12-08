@@ -4,6 +4,7 @@
     python3 tools/check_notes.py               # strict check of every rewritten chapter
     python3 tools/check_notes.py class7/math   # only chapters under content/class7/math
     python3 tools/check_notes.py grammar       # only the grammar lessons (content/grammar/notes)
+    python3 tools/check_notes.py grammar-early # only the class 2-4 English lessons (content/grammar-early/notes)
     python3 tools/check_notes.py --survey      # count book pointers in EVERY notes file (no failure)
     python3 tools/check_notes.py --compare class8/math/4.quadrilaterals.md   # measure a chapter against its pilot
 
@@ -35,7 +36,7 @@ import glob, json, os, re, subprocess, sys, tempfile, filecmp
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CONTENT = os.path.join(ROOT, "content")
 COVERAGE = os.path.join(ROOT, "tools", "notes_coverage.json")
-NOTES_DIRS = ["class*/math", "class*/science", "grammar/notes"]
+NOTES_DIRS = ["class*/math", "class*/science", "grammar/notes", "grammar-early/notes"]
 MIN_WORDS = 2000
 
 BANNED = [
@@ -129,6 +130,10 @@ def count_questions(lines, start, end, problems, where):
 
 
 def figure_script_for(rel):
+    m = re.match(r"grammar-early/notes/(\d+)\.", rel)    # class 2-4 English: tools/figures/grammar_early_<N>.py
+    if m:
+        return (os.path.join(ROOT, "tools", "figures", f"grammar_early_{m.group(1)}.py"),
+                os.path.join(ROOT, "assets", "img", "grammar-early", m.group(1)))
     m = re.match(r"class(\d+)/(math|science)/(\d+)\.", rel)
     return (m and os.path.join(ROOT, "tools", "figures", f"class{m.group(1)}_{m.group(2)}_{m.group(3)}.py"),
             m and os.path.join(ROOT, "assets", "img", f"class{m.group(1)}", m.group(2), m.group(3)))
@@ -192,7 +197,8 @@ PILOTS = {"math": "class7/math/5.parallel-and-intersecting-lines.md",
           "science": "class7/science/11.light-shadows-reflections.md",     # approved 2026-11-30
           "grammar": "grammar/notes/9.subject-verb-agreement.md",           # approved 2026-11-30
           "math-early": "class3/math/6.house-of-hundreds-1.md",             # classes 2-4, approved 2026-12-04
-          "science-early": "class3/science/1.family-and-friends.md"}        # classes 3-4 EVS, approved 2026-12-05
+          "science-early": "class3/science/1.family-and-friends.md",        # classes 3-4 EVS, approved 2026-12-05
+          "grammar-early": "grammar-early/notes/3.naming-words.md"}         # classes 2-4 English, approved 2026-12-08
 SOFT_RATIO = 0.5          # warn below half the pilot's value
 
 
@@ -222,6 +228,7 @@ def profile(text):
 
 def subject_of(rel):
     if rel.startswith("grammar/"): return "grammar"
+    if rel.startswith("grammar-early/"): return "grammar-early"   # classes 2-4 English (own pilot once approved)
     m = re.match(r"class(\d+)/(math|science)/", rel)
     if not m: return None
     # classes 2-4 are measured against their own, shorter pilot (once one exists for the subject)
