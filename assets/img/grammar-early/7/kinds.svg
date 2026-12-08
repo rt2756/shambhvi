@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 676 290" width="676" height="290" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<polygon points="14.0,96.0 164.0,96.0 164.0,52.0 14.0,52.0" fill="#f8bbd0" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="89.0" y="86.7" font-size="19" fill="#263238" text-anchor="middle" font-weight="bold">Colour</text>
+<polygon points="26.0,150.0 152.0,150.0 152.0,116.0 26.0,116.0" fill="#ffffff" stroke="#8a969c" stroke-width="2" stroke-linejoin="round"/>
+<text x="89.0" y="143.9" font-size="17" fill="#263238" text-anchor="middle">red</text>
+<polygon points="26.0,192.0 152.0,192.0 152.0,158.0 26.0,158.0" fill="#ffffff" stroke="#8a969c" stroke-width="2" stroke-linejoin="round"/>
+<text x="89.0" y="185.9" font-size="17" fill="#263238" text-anchor="middle">yellow</text>
+<polygon points="26.0,234.0 152.0,234.0 152.0,200.0 26.0,200.0" fill="#ffffff" stroke="#8a969c" stroke-width="2" stroke-linejoin="round"/>
+<text x="89.0" y="227.9" font-size="17" fill="#263238" text-anchor="middle">green</text>
+<polygon points="26.0,276.0 152.0,276.0 152.0,242.0 26.0,242.0" fill="#ffffff" stroke="#8a969c" stroke-width="2" stroke-linejoin="round"/>
+<text x="89.0" y="269.9" font-size="17" fill="#263238" text-anchor="middle">white</text>
+<polygon points="180.0,96.0 330.0,96.0 330.0,52.0 180.0,52.0" fill="#ffe0b2" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="255.0" y="86.7" font-size="19" fill="#263238" text-anchor="middle" font-weight="bold">Size</text>
+<polygon points="192.0,150.0 318.0,150.0 318.0,116.0 192.0,116.0" fill="#ffffff" stroke="#8a969c" stroke-width="2" stroke-linejoin="round"/>
+<text x="255.0" y="143.9" font-size="17" fill="#263238" text-anchor="middle">big</text>
+<polygon points="192.0,192.0 318.0,192.0 318.0,158.0 192.0,158.0" fill="#ffffff" stroke="#8a969c" stroke-width="2" stroke-linejoin="round"/>
+<text x="255.0" y="185.9" font-size="17" fill="#263238" text-anchor="middle">small</text>
+<polygon points="192.0,234.0 318.0,234.0 318.0,200.0 192.0,200.0" fill="#ffffff" stroke="#8a969c" stroke-width="2" stroke-linejoin="round"/>
+<text x="255.0" y="227.9" font-size="17" fill="#263238" text-anchor="middle">tall</text>
+<polygon points="192.0,276.0 318.0,276.0 318.0,242.0 192.0,242.0" fill="#ffffff" stroke="#8a969c" stroke-width="2" stroke-linejoin="round"/>
+<text x="255.0" y="269.9" font-size="17" fill="#263238" text-anchor="middle">long</text>
+<polygon points="346.0,96.0 496.0,96.0 496.0,52.0 346.0,52.0" fill="#c8e6c9" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="421.0" y="86.7" font-size="19" fill="#263238" text-anchor="middle" font-weight="bold">Taste</text>
+<polygon points="358.0,150.0 484.0,150.0 484.0,116.0 358.0,116.0" fill="#ffffff" stroke="#8a969c" stroke-width="2" stroke-linejoin="round"/>
+<text x="421.0" y="143.9" font-size="17" fill="#263238" text-anchor="middle">sweet</text>
+<polygon points="358.0,192.0 484.0,192.0 484.0,158.0 358.0,158.0" fill="#ffffff" stroke="#8a969c" stroke-width="2" stroke-linejoin="round"/>
+<text x="421.0" y="185.9" font-size="17" fill="#263238" text-anchor="middle">sour</text>
+<polygon points="358.0,234.0 484.0,234.0 484.0,200.0 358.0,200.0" fill="#ffffff" stroke="#8a969c" stroke-width="2" stroke-linejoin="round"/>
+<text x="421.0" y="227.9" font-size="17" fill="#263238" text-anchor="middle">salty</text>
+<polygon points="358.0,276.0 484.0,276.0 484.0,242.0 358.0,242.0" fill="#ffffff" stroke="#8a969c" stroke-width="2" stroke-linejoin="round"/>
+<text x="421.0" y="269.9" font-size="17" fill="#263238" text-anchor="middle">bitter</text>
+<polygon points="512.0,96.0 662.0,96.0 662.0,52.0 512.0,52.0" fill="#bbdefb" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="587.0" y="86.7" font-size="19" fill="#263238" text-anchor="middle" font-weight="bold">Feel</text>
+<polygon points="524.0,150.0 650.0,150.0 650.0,116.0 524.0,116.0" fill="#ffffff" stroke="#8a969c" stroke-width="2" stroke-linejoin="round"/>
+<text x="587.0" y="143.9" font-size="17" fill="#263238" text-anchor="middle">soft</text>
+<polygon points="524.0,192.0 650.0,192.0 650.0,158.0 524.0,158.0" fill="#ffffff" stroke="#8a969c" stroke-width="2" stroke-linejoin="round"/>
+<text x="587.0" y="185.9" font-size="17" fill="#263238" text-anchor="middle">hard</text>
+<polygon points="524.0,234.0 650.0,234.0 650.0,200.0 524.0,200.0" fill="#ffffff" stroke="#8a969c" stroke-width="2" stroke-linejoin="round"/>
+<text x="587.0" y="227.9" font-size="17" fill="#263238" text-anchor="middle">hot</text>
+<polygon points="524.0,276.0 650.0,276.0 650.0,242.0 524.0,242.0" fill="#ffffff" stroke="#8a969c" stroke-width="2" stroke-linejoin="round"/>
+<text x="587.0" y="269.9" font-size="17" fill="#263238" text-anchor="middle">cold</text>
+<text x="338.0" y="31.2" font-size="15" fill="#1565c0" text-anchor="middle" font-weight="bold">Describing words tell what a thing is like</text>
+</svg>

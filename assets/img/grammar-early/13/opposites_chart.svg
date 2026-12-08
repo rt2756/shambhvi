@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 642 276" width="642" height="276" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<polygon points="14.0,86.0 134.0,86.0 134.0,52.0 14.0,52.0" fill="#fff59d" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="74.0" y="82.3" font-size="18" fill="#263238" text-anchor="middle">hot</text>
+<text x="156.0" y="83.0" font-size="20" fill="#1565c0" text-anchor="middle" font-weight="bold">↔</text>
+<polygon points="178.0,86.0 298.0,86.0 298.0,52.0 178.0,52.0" fill="#bbdefb" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="238.0" y="82.3" font-size="18" fill="#263238" text-anchor="middle">cold</text>
+<polygon points="14.0,130.0 134.0,130.0 134.0,96.0 14.0,96.0" fill="#fff59d" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="74.0" y="126.3" font-size="18" fill="#263238" text-anchor="middle">up</text>
+<text x="156.0" y="127.0" font-size="20" fill="#1565c0" text-anchor="middle" font-weight="bold">↔</text>
+<polygon points="178.0,130.0 298.0,130.0 298.0,96.0 178.0,96.0" fill="#bbdefb" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="238.0" y="126.3" font-size="18" fill="#263238" text-anchor="middle">down</text>
+<polygon points="14.0,174.0 134.0,174.0 134.0,140.0 14.0,140.0" fill="#fff59d" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="74.0" y="170.3" font-size="18" fill="#263238" text-anchor="middle">in</text>
+<text x="156.0" y="171.0" font-size="20" fill="#1565c0" text-anchor="middle" font-weight="bold">↔</text>
+<polygon points="178.0,174.0 298.0,174.0 298.0,140.0 178.0,140.0" fill="#bbdefb" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="238.0" y="170.3" font-size="18" fill="#263238" text-anchor="middle">out</text>
+<polygon points="14.0,218.0 134.0,218.0 134.0,184.0 14.0,184.0" fill="#fff59d" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="74.0" y="214.3" font-size="18" fill="#263238" text-anchor="middle">open</text>
+<text x="156.0" y="215.0" font-size="20" fill="#1565c0" text-anchor="middle" font-weight="bold">↔</text>
+<polygon points="178.0,218.0 298.0,218.0 298.0,184.0 178.0,184.0" fill="#bbdefb" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="238.0" y="214.3" font-size="18" fill="#263238" text-anchor="middle">shut</text>
+<polygon points="14.0,262.0 134.0,262.0 134.0,228.0 14.0,228.0" fill="#fff59d" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="74.0" y="258.3" font-size="18" fill="#263238" text-anchor="middle">fat</text>
+<text x="156.0" y="259.0" font-size="20" fill="#1565c0" text-anchor="middle" font-weight="bold">↔</text>
+<polygon points="178.0,262.0 298.0,262.0 298.0,228.0 178.0,228.0" fill="#bbdefb" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="238.0" y="258.3" font-size="18" fill="#263238" text-anchor="middle">thin</text>
+<polygon points="344.0,86.0 464.0,86.0 464.0,52.0 344.0,52.0" fill="#fff59d" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="404.0" y="82.3" font-size="18" fill="#263238" text-anchor="middle">fast</text>
+<text x="486.0" y="83.0" font-size="20" fill="#1565c0" text-anchor="middle" font-weight="bold">↔</text>
+<polygon points="508.0,86.0 628.0,86.0 628.0,52.0 508.0,52.0" fill="#bbdefb" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="568.0" y="82.3" font-size="18" fill="#263238" text-anchor="middle">slow</text>
+<polygon points="344.0,130.0 464.0,130.0 464.0,96.0 344.0,96.0" fill="#fff59d" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="404.0" y="126.3" font-size="18" fill="#263238" text-anchor="middle">day</text>
+<text x="486.0" y="127.0" font-size="20" fill="#1565c0" text-anchor="middle" font-weight="bold">↔</text>
+<polygon points="508.0,130.0 628.0,130.0 628.0,96.0 508.0,96.0" fill="#bbdefb" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="568.0" y="126.3" font-size="18" fill="#263238" text-anchor="middle">night</text>
+<polygon points="344.0,174.0 464.0,174.0 464.0,140.0 344.0,140.0" fill="#fff59d" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="404.0" y="170.3" font-size="18" fill="#263238" text-anchor="middle">happy</text>
+<text x="486.0" y="171.0" font-size="20" fill="#1565c0" text-anchor="middle" font-weight="bold">↔</text>
+<polygon points="508.0,174.0 628.0,174.0 628.0,140.0 508.0,140.0" fill="#bbdefb" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="568.0" y="170.3" font-size="18" fill="#263238" text-anchor="middle">sad</text>
+<polygon points="344.0,218.0 464.0,218.0 464.0,184.0 344.0,184.0" fill="#fff59d" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="404.0" y="214.3" font-size="18" fill="#263238" text-anchor="middle">thick</text>
+<text x="486.0" y="215.0" font-size="20" fill="#1565c0" text-anchor="middle" font-weight="bold">↔</text>
+<polygon points="508.0,218.0 628.0,218.0 628.0,184.0 508.0,184.0" fill="#bbdefb" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="568.0" y="214.3" font-size="18" fill="#263238" text-anchor="middle">thin</text>
+<polygon points="344.0,262.0 464.0,262.0 464.0,228.0 344.0,228.0" fill="#fff59d" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="404.0" y="258.3" font-size="18" fill="#263238" text-anchor="middle">long</text>
+<text x="486.0" y="259.0" font-size="20" fill="#1565c0" text-anchor="middle" font-weight="bold">↔</text>
+<polygon points="508.0,262.0 628.0,262.0 628.0,228.0 508.0,228.0" fill="#bbdefb" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="568.0" y="258.3" font-size="18" fill="#263238" text-anchor="middle">short</text>
+<text x="326.0" y="31.6" font-size="16" fill="#1565c0" text-anchor="middle" font-weight="bold">Each word and its opposite — they mean the other end</text>
+</svg>

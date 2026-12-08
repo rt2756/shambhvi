@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 468 312" width="468" height="312" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<polygon points="14.0,82.0 134.0,82.0 134.0,42.0 14.0,42.0" fill="#ffe0b2" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="74.0" y="74.3" font-size="18" fill="#263238" text-anchor="middle" font-weight="bold">frog</text>
+<polygon points="14.0,136.0 134.0,136.0 134.0,96.0 14.0,96.0" fill="#ffe0b2" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="74.0" y="128.3" font-size="18" fill="#263238" text-anchor="middle" font-weight="bold">fish</text>
+<polygon points="14.0,190.0 134.0,190.0 134.0,150.0 14.0,150.0" fill="#ffe0b2" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="74.0" y="182.3" font-size="18" fill="#263238" text-anchor="middle" font-weight="bold">cow</text>
+<polygon points="14.0,244.0 134.0,244.0 134.0,204.0 14.0,204.0" fill="#ffe0b2" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="74.0" y="236.3" font-size="18" fill="#263238" text-anchor="middle" font-weight="bold">bee</text>
+<polygon points="14.0,298.0 134.0,298.0 134.0,258.0 14.0,258.0" fill="#ffe0b2" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="74.0" y="290.3" font-size="18" fill="#263238" text-anchor="middle" font-weight="bold">horse</text>
+<polygon points="314.0,82.0 454.0,82.0 454.0,42.0 314.0,42.0" fill="#c8e6c9" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="384.0" y="74.3" font-size="18" fill="#263238" text-anchor="middle" font-weight="bold">moos</text>
+<polygon points="314.0,136.0 454.0,136.0 454.0,96.0 314.0,96.0" fill="#c8e6c9" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="384.0" y="128.3" font-size="18" fill="#263238" text-anchor="middle" font-weight="bold">gallops</text>
+<polygon points="314.0,190.0 454.0,190.0 454.0,150.0 314.0,150.0" fill="#c8e6c9" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="384.0" y="182.3" font-size="18" fill="#263238" text-anchor="middle" font-weight="bold">hops</text>
+<polygon points="314.0,244.0 454.0,244.0 454.0,204.0 314.0,204.0" fill="#c8e6c9" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="384.0" y="236.3" font-size="18" fill="#263238" text-anchor="middle" font-weight="bold">buzzes</text>
+<polygon points="314.0,298.0 454.0,298.0 454.0,258.0 314.0,258.0" fill="#c8e6c9" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="384.0" y="290.3" font-size="18" fill="#263238" text-anchor="middle" font-weight="bold">swims</text>
+<line x1="136.0" y1="62.0" x2="312.0" y2="170.0" stroke="#1565c0" stroke-width="2" stroke-linecap="round"/>
+<line x1="136.0" y1="116.0" x2="312.0" y2="278.0" stroke="#1565c0" stroke-width="2" stroke-linecap="round"/>
+<line x1="136.0" y1="170.0" x2="312.0" y2="62.0" stroke="#1565c0" stroke-width="2" stroke-linecap="round"/>
+<line x1="136.0" y1="224.0" x2="312.0" y2="224.0" stroke="#1565c0" stroke-width="2" stroke-linecap="round"/>
+<line x1="136.0" y1="278.0" x2="312.0" y2="116.0" stroke="#1565c0" stroke-width="2" stroke-linecap="round"/>
+<text x="74.0" y="31.9" font-size="17" fill="#1565c0" text-anchor="middle" font-weight="bold">Who?</text>
+<text x="384.0" y="31.9" font-size="17" fill="#2e7d32" text-anchor="middle" font-weight="bold">Does what?</text>
+</svg>

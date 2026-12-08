@@ -1,0 +1,421 @@
+{
+ "title": "4. One and many",
+ "tests": [
+  {
+   "q": [
+    {
+     "t": "Which word means <em>more than one</em>?",
+     "o": [
+      "cats",
+      "cat",
+      "dog",
+      "cup"
+     ],
+     "e": "‘cats’ has an s added — more than one cat."
+    },
+    {
+     "t": "Which word means just <em>one</em>?",
+     "o": [
+      "doll",
+      "dolls",
+      "toys",
+      "shops"
+     ],
+     "e": "‘doll’ has no s added, so it is one doll."
+    },
+    {
+     "t": "The many word for <em>cup</em> is …",
+     "o": [
+      "cups",
+      "cupes",
+      "cup",
+      "cupies"
+     ],
+     "e": "Most words just add s: cup → cups."
+    },
+    {
+     "t": "The many word for <em>train</em> is …",
+     "o": [
+      "trains",
+      "traines",
+      "train",
+      "trainies"
+     ],
+     "e": "train ends in n, an ordinary sound, so just add s."
+    },
+    {
+     "t": "The many word for <em>box</em> is …",
+     "o": [
+      "boxes",
+      "boxs",
+      "box",
+      "boxies"
+     ],
+     "e": "box ends in x, so we add es: boxes."
+    },
+    {
+     "t": "<em>two ___</em> (boy)",
+     "o": [
+      "boys",
+      "boy",
+      "boyes",
+      "boies"
+     ],
+     "e": "Two means many. boy has a vowel (o) before y, so just add s."
+    },
+    {
+     "t": "Is <em>bus</em> a one word or a many word?",
+     "o": [
+      "one",
+      "many",
+      "both",
+      "neither"
+     ],
+     "e": "The s is part of the word bus. Many buses would be ‘buses’."
+    },
+    {
+     "t": "Another name for a ‘many’ word is a …",
+     "o": [
+      "plural",
+      "singular",
+      "vowel",
+      "sentence"
+     ],
+     "e": "Plural means more than one; singular means one."
+    },
+    {
+     "t": "<em>I have one ___.</em> (shop / shops)",
+     "o": [
+      "shop",
+      "shops",
+      "shopes",
+      "shopies"
+     ],
+     "e": "One means just one, so no s."
+    },
+    {
+     "t": "Which is a many word?",
+     "o": [
+      "toys",
+      "toy",
+      "box",
+      "bus"
+     ],
+     "e": "toy + s = toys, more than one toy."
+    }
+   ]
+  },
+  {
+   "q": [
+    {
+     "t": "The many word for <em>brush</em> is …",
+     "o": [
+      "brushes",
+      "brushs",
+      "brushies",
+      "brush"
+     ],
+     "e": "brush ends in sh, a rushing sound, so add es."
+    },
+    {
+     "t": "The many word for <em>class</em> is …",
+     "o": [
+      "classes",
+      "classs",
+      "class",
+      "classies"
+     ],
+     "e": "class ends in ss, so add es."
+    },
+    {
+     "t": "The many word for <em>pouch</em> is …",
+     "o": [
+      "pouches",
+      "pouchs",
+      "pouch",
+      "pouchies"
+     ],
+     "e": "pouch ends in ch, so add es."
+    },
+    {
+     "t": "The many word for <em>bus</em> is …",
+     "o": [
+      "buses",
+      "buss",
+      "bus",
+      "busies"
+     ],
+     "e": "bus ends in s, so add es — bus-es, and you can hear it."
+    },
+    {
+     "t": "The many word for <em>mango</em> is …",
+     "o": [
+      "mangoes",
+      "mangos",
+      "mangies",
+      "mango"
+     ],
+     "e": "mango is one of the o words that take es: mangoes."
+    },
+    {
+     "t": "Which word takes <em>-es</em> for many?",
+     "o": [
+      "dish",
+      "cat",
+      "pen",
+      "book"
+     ],
+     "e": "dish ends in sh → dishes. The others just add s."
+    },
+    {
+     "t": "Which word just takes <em>-s</em> for many?",
+     "o": [
+      "kite",
+      "fox",
+      "glass",
+      "bench"
+     ],
+     "e": "kite ends in a plain sound → kites. fox, glass, bench take es."
+    },
+    {
+     "t": "<em>Maa bought five ___.</em> (tomato)",
+     "o": [
+      "tomatoes",
+      "tomatos",
+      "tomato",
+      "tomaties"
+     ],
+     "e": "Five is many, and tomato is an o word that takes es."
+    },
+    {
+     "t": "Why do we add <em>-es</em> to <em>box</em>?",
+     "o": [
+      "so you can hear the extra s",
+      "because box is a long word",
+      "because box is a thing",
+      "because box starts with b"
+     ],
+     "e": "‘boxs’ sounds just like ‘box’. The e gives the s room: box-es."
+    },
+    {
+     "t": "<em>These ___ are heavy.</em> (box)",
+     "o": [
+      "boxes",
+      "box",
+      "boxs",
+      "boxies"
+     ],
+     "e": "These means many, and box ends in x → boxes."
+    }
+   ]
+  },
+  {
+   "q": [
+    {
+     "t": "The many word for <em>baby</em> is …",
+     "o": [
+      "babies",
+      "babys",
+      "babyes",
+      "baby"
+     ],
+     "e": "b comes before y — a consonant — so change y to i and add es."
+    },
+    {
+     "t": "The many word for <em>key</em> is …",
+     "o": [
+      "keys",
+      "kies",
+      "keyes",
+      "key"
+     ],
+     "e": "e comes before y — a vowel — so just add s."
+    },
+    {
+     "t": "The many word for <em>story</em> is …",
+     "o": [
+      "stories",
+      "storys",
+      "storyes",
+      "story"
+     ],
+     "e": "r (a consonant) comes before y → stories."
+    },
+    {
+     "t": "The many word for <em>child</em> is …",
+     "o": [
+      "children",
+      "childs",
+      "childes",
+      "childrens"
+     ],
+     "e": "child is a special word: one child, many children."
+    },
+    {
+     "t": "The many word for <em>foot</em> is …",
+     "o": [
+      "feet",
+      "foots",
+      "feets",
+      "footes"
+     ],
+     "e": "foot is a special word: the oo changes to ee."
+    },
+    {
+     "t": "The many word for <em>tooth</em> is …",
+     "o": [
+      "teeth",
+      "tooths",
+      "teeths",
+      "toothes"
+     ],
+     "e": "tooth is a special word: one tooth, many teeth."
+    },
+    {
+     "t": "The many word for <em>man</em> is …",
+     "o": [
+      "men",
+      "mans",
+      "mens",
+      "manes"
+     ],
+     "e": "man is a special word: the a changes to e."
+    },
+    {
+     "t": "Which clue word tells you to use a many word?",
+     "o": [
+      "these",
+      "a",
+      "this",
+      "one"
+     ],
+     "e": "These points to more than one. a, this and one mean one."
+    },
+    {
+     "t": "<em>I saw a ___ in the garden.</em>",
+     "o": [
+      "snake",
+      "snakes",
+      "snakies",
+      "snakeses"
+     ],
+     "e": "a means one, so use the one word."
+    },
+    {
+     "t": "The one word for <em>ladies</em> is …",
+     "o": [
+      "lady",
+      "ladie",
+      "ladies",
+      "lad"
+     ],
+     "e": "The ies was a y: ladies → lady."
+    }
+   ]
+  },
+  {
+   "q": [
+    {
+     "t": "Which sentence is right?",
+     "o": [
+      "Three mice ran away.",
+      "Three mouses ran away.",
+      "Three mouse ran away.",
+      "Three mices ran away."
+     ],
+     "e": "mouse is a special word: one mouse, many mice."
+    },
+    {
+     "t": "Which sentence is right?",
+     "o": [
+      "Ravi bought a book and two pencils.",
+      "Ravi bought a books and two pencil.",
+      "Ravi bought a book and two pencil.",
+      "Ravi bought a books and two pencils."
+     ],
+     "e": "a goes with one (a book); two goes with many (two pencils)."
+    },
+    {
+     "t": "Which is the odd one out?",
+     "o": [
+      "dolls",
+      "glasses",
+      "foxes",
+      "tomatoes"
+     ],
+     "e": "dolls takes plain s; the others all take es."
+    },
+    {
+     "t": "Which many word is spelt right?",
+     "o": [
+      "cherries",
+      "cherrys",
+      "toies",
+      "babys"
+     ],
+     "e": "r is before y in cherry → cherries. toy → toys, baby → babies."
+    },
+    {
+     "t": "Which many word is spelt WRONG?",
+     "o": [
+      "brushs",
+      "dishes",
+      "buses",
+      "days"
+     ],
+     "e": "brush ends in sh, so it needs es: brushes."
+    },
+    {
+     "t": "Change to many: <em>The man carried a box.</em>",
+     "o": [
+      "The men carried boxes.",
+      "The mans carried boxs.",
+      "The men carried a boxes.",
+      "The man carried boxes."
+     ],
+     "e": "man → men (special); box → boxes; a goes away with many."
+    },
+    {
+     "t": "<em>Grandpa has two ___ in his garden.</em> (bench)",
+     "o": [
+      "benches",
+      "benchs",
+      "bench",
+      "benchies"
+     ],
+     "e": "bench ends in ch → benches."
+    },
+    {
+     "t": "Which sentence is right?",
+     "o": [
+      "I have two brothers and three sisters.",
+      "I have two brother and three sister.",
+      "I have two brothers and three sister.",
+      "I have two brother and three sisters."
+     ],
+     "e": "two and three both mean many, so both words need s."
+    },
+    {
+     "t": "Which one is <em>wrong</em>?",
+     "o": [
+      "Many childrens came.",
+      "Many children came.",
+      "One child came.",
+      "A child came."
+     ],
+     "e": "children is already many — don’t add another s."
+    },
+    {
+     "t": "In <em>five red balls</em>, which word got the many ending?",
+     "o": [
+      "balls",
+      "red",
+      "five",
+      "all of them"
+     ],
+     "e": "Only the naming word changes. red only tells the colour."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,421 @@
+{
+ "title": "1. Letters and sounds",
+ "tests": [
+  {
+   "q": [
+    {
+     "t": "How many letters are there in English?",
+     "o": [
+      "26",
+      "24",
+      "20",
+      "30"
+     ],
+     "e": "From A to Z there are 26 letters."
+    },
+    {
+     "t": "What is the small letter for <em>G</em>?",
+     "o": [
+      "g",
+      "q",
+      "j",
+      "y"
+     ],
+     "e": "Capital G and small g are the same letter."
+    },
+    {
+     "t": "Which letter comes just after <em>M</em>?",
+     "o": [
+      "N",
+      "L",
+      "O",
+      "P"
+     ],
+     "e": "… L, M, N, O … — N comes just after M."
+    },
+    {
+     "t": "Which of these is a vowel?",
+     "o": [
+      "e",
+      "b",
+      "t",
+      "m"
+     ],
+     "e": "The five vowels are a, e, i, o, u."
+    },
+    {
+     "t": "Which word comes first in ABC order?",
+     "o": [
+      "apple",
+      "mango",
+      "banana",
+      "kiwi"
+     ],
+     "e": "a comes before b, k and m in the alphabet."
+    },
+    {
+     "t": "Which word rhymes with <em>cat</em>?",
+     "o": [
+      "hat",
+      "cup",
+      "car",
+      "dog"
+     ],
+     "e": "cat and hat both end with -at."
+    },
+    {
+     "t": "Fill in <em>ch</em> or <em>sh</em>: I sit on a __air.",
+     "o": [
+      "ch",
+      "sh",
+      "st",
+      "sk"
+     ],
+     "e": "chair — the tapping ch sound."
+    },
+    {
+     "t": "Fill in <em>ch</em> or <em>sh</em>: The __ip sails on the sea.",
+     "o": [
+      "sh",
+      "ch",
+      "sw",
+      "sp"
+     ],
+     "e": "ship — the quiet shhh sound."
+    },
+    {
+     "t": "Fill in the blend: I eat soup with a __oon.",
+     "o": [
+      "sp",
+      "st",
+      "sk",
+      "sw"
+     ],
+     "e": "spoon — sp."
+    },
+    {
+     "t": "Which letter do all these words start with? <em>Babli buys big balloons.</em>",
+     "o": [
+      "b",
+      "a",
+      "l",
+      "s"
+     ],
+     "e": "Babli, buys, big, balloons — all start with b."
+    }
+   ]
+  },
+  {
+   "q": [
+    {
+     "t": "Which letter comes between <em>G</em> and <em>I</em>?",
+     "o": [
+      "H",
+      "J",
+      "F",
+      "K"
+     ],
+     "e": "… F, G, H, I, J … — H is in between."
+    },
+    {
+     "t": "Put in ABC order: <em>dog, cat, ant</em>.",
+     "o": [
+      "ant, cat, dog",
+      "cat, ant, dog",
+      "dog, cat, ant",
+      "ant, dog, cat"
+     ],
+     "e": "First letters a, c, d — in alphabet order."
+    },
+    {
+     "t": "Which are the vowels in <em>orange</em>?",
+     "o": [
+      "o, a, e",
+      "r, n, g",
+      "o, r, a",
+      "a, n, e"
+     ],
+     "e": "o, a and e are vowels; r, n and g are consonants."
+    },
+    {
+     "t": "Fill in the blend: Fish __im in the river.",
+     "o": [
+      "sw",
+      "sk",
+      "st",
+      "sp"
+     ],
+     "e": "swim — sw."
+    },
+    {
+     "t": "Fill in the blend: Birds fly high in the __y.",
+     "o": [
+      "sk",
+      "sw",
+      "sp",
+      "st"
+     ],
+     "e": "sky — sk."
+    },
+    {
+     "t": "Fill in <em>ch</em> or <em>sh</em>: I eat my lun__ at school.",
+     "o": [
+      "ch",
+      "sh",
+      "sk",
+      "st"
+     ],
+     "e": "lunch — it ends with the ch sound."
+    },
+    {
+     "t": "Which word does NOT rhyme with the others?",
+     "o": [
+      "sit",
+      "sun",
+      "fun",
+      "run"
+     ],
+     "e": "sun, fun, run end in -un; sit ends in -it."
+    },
+    {
+     "t": "Which bird's name rhymes with <em>grow</em>?",
+     "o": [
+      "crow",
+      "hen",
+      "duck",
+      "parrot"
+     ],
+     "e": "grow and crow both end with the -ow sound."
+    },
+    {
+     "t": "Which word does NOT start with the same letter as the others?",
+     "o": [
+      "big",
+      "Tara",
+      "takes",
+      "tomatoes"
+     ],
+     "e": "Tara, takes, tomatoes start with t; big starts with b."
+    },
+    {
+     "t": "Which is the capital letter for <em>q</em>?",
+     "o": [
+      "Q",
+      "O",
+      "G",
+      "P"
+     ],
+     "e": "Small q and capital Q are the same letter."
+    }
+   ]
+  },
+  {
+   "q": [
+    {
+     "t": "Put in ABC order: <em>tiger, lion, fox, zebra</em>.",
+     "o": [
+      "fox, lion, tiger, zebra",
+      "lion, fox, tiger, zebra",
+      "fox, tiger, lion, zebra",
+      "zebra, tiger, lion, fox"
+     ],
+     "e": "First letters f, l, t, z."
+    },
+    {
+     "t": "Which name comes LAST in ABC order: <em>Ravi, Anu, Neha, Esha</em>?",
+     "o": [
+      "Ravi",
+      "Neha",
+      "Esha",
+      "Anu"
+     ],
+     "e": "A, E, N, R — R is last."
+    },
+    {
+     "t": "Which pair of words rhyme?",
+     "o": [
+      "coat, boat",
+      "cat, cup",
+      "pen, pin",
+      "ball, bell"
+     ],
+     "e": "coat and boat both end with -oat. Rhymes match the end, not the start."
+    },
+    {
+     "t": "In which word is <em>sh</em> at the END?",
+     "o": [
+      "fish",
+      "ship",
+      "shoe",
+      "shirt"
+     ],
+     "e": "fi-sh — sh comes last."
+    },
+    {
+     "t": "In which word is <em>ch</em> in the MIDDLE?",
+     "o": [
+      "teacher",
+      "chair",
+      "lunch",
+      "peach"
+     ],
+     "e": "tea-ch-er — ch is in the middle."
+    },
+    {
+     "t": "Which word starts with a blend (two letters you can still both hear)?",
+     "o": [
+      "star",
+      "ship",
+      "chair",
+      "shop"
+     ],
+     "e": "st in star: you hear s and t. ch and sh make one new sound."
+    },
+    {
+     "t": "Fill in the blend: The children throw __ones into the pond.",
+     "o": [
+      "st",
+      "sw",
+      "sk",
+      "sp"
+     ],
+     "e": "stones — st."
+    },
+    {
+     "t": "Fill in <em>bl, pl, cl</em> or <em>fl</em>: The __ock on the wall shows the time.",
+     "o": [
+      "cl",
+      "bl",
+      "pl",
+      "fl"
+     ],
+     "e": "clock — cl."
+    },
+    {
+     "t": "Which word rhymes with <em>day</em>?",
+     "o": [
+      "play",
+      "dog",
+      "dry",
+      "den"
+     ],
+     "e": "day and play both end with the -ay sound."
+    },
+    {
+     "t": "Which word comes first in ABC order: <em>pencil, eraser, sharpener</em>?",
+     "o": [
+      "eraser",
+      "pencil",
+      "sharpener",
+      "they are equal"
+     ],
+     "e": "e comes before p and s."
+    }
+   ]
+  },
+  {
+   "q": [
+    {
+     "t": "Why is <em>sh</em> in <em>shop</em> NOT a blend?",
+     "o": [
+      "It makes one new sound, not two sounds said together",
+      "It is at the start of the word",
+      "It has two letters",
+      "It is a vowel"
+     ],
+     "e": "Say it slowly: 'shhh-op', not 's-h-op'. In a blend like st you can still hear both letters."
+    },
+    {
+     "t": "<em>Chetan cuts cake.</em> Which is true?",
+     "o": [
+      "All start with the letter c, but Chetan starts with a different sound",
+      "All start with the same sound",
+      "None start with the same letter",
+      "Only cuts and Chetan match"
+     ],
+     "e": "Chetan starts with ch; cuts and cake start with the k sound."
+    },
+    {
+     "t": "Which pair does NOT rhyme, even though the endings look alike?",
+     "o": [
+      "cow, snow",
+      "go, snow",
+      "now, cow",
+      "coat, boat"
+     ],
+     "e": "cow rhymes with now; snow rhymes with go. Listen, don't just look."
+    },
+    {
+     "t": "<em>bat</em> and <em>bus</em> both start with b. Which comes first in ABC order?",
+     "o": [
+      "bat",
+      "bus",
+      "they are the same",
+      "you can't tell"
+     ],
+     "e": "Look at the second letter: a comes before u."
+    },
+    {
+     "t": "Put in ABC order: <em>white, orange, black, purple, grey</em>.",
+     "o": [
+      "black, grey, orange, purple, white",
+      "black, orange, grey, purple, white",
+      "grey, black, orange, purple, white",
+      "white, purple, orange, grey, black"
+     ],
+     "e": "First letters b, g, o, p, w."
+    },
+    {
+     "t": "Why do we have capital letters?",
+     "o": [
+      "To show where a sentence or a special name starts",
+      "To make writing look bigger",
+      "For vowels only",
+      "To show a word rhymes"
+     ],
+     "e": "A capital is a signal: 'something starts here'."
+    },
+    {
+     "t": "Which word has NO vowel letter a, e, i, o or u?",
+     "o": [
+      "sky",
+      "sun",
+      "star",
+      "swim"
+     ],
+     "e": "s-k-y: no a, e, i, o or u. (Here y does the vowel's job.)"
+    },
+    {
+     "t": "Which word fits? <em>Deepa draws a ___ dog</em> (so that every word starts with d).",
+     "o": [
+      "dotted",
+      "brown",
+      "small",
+      "fat"
+     ],
+     "e": "Deepa, draws, dotted, dog — all d."
+    },
+    {
+     "t": "Which group are ALL rhyming words?",
+     "o": [
+      "book, look, cook",
+      "book, back, cook",
+      "rain, ring, pain",
+      "sun, sit, run"
+     ],
+     "e": "book, look and cook all end with -ook."
+    },
+    {
+     "t": "How many vowels are in <em>umbrella</em>?",
+     "o": [
+      "3",
+      "2",
+      "4",
+      "1"
+     ],
+     "e": "u, e, a — three vowels."
+    }
+   ]
+  }
+ ]
+}

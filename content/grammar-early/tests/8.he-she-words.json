@@ -1,0 +1,421 @@
+{
+ "title": "8. He, she and it",
+ "tests": [
+  {
+   "q": [
+    {
+     "t": "We use <em>he</em> for …",
+     "o": [
+      "a boy or a man",
+      "a girl or a woman",
+      "a thing",
+      "a place"
+     ],
+     "e": "He is for a boy or a man — Raju, Papa."
+    },
+    {
+     "t": "We use <em>she</em> for …",
+     "o": [
+      "a girl or a woman",
+      "a boy or a man",
+      "a thing",
+      "an action"
+     ],
+     "e": "She is for a girl or a woman — Riya, Maa."
+    },
+    {
+     "t": "We use <em>it</em> for …",
+     "o": [
+      "a thing or an animal",
+      "a boy",
+      "a girl",
+      "a teacher"
+     ],
+     "e": "It is for a thing or an animal — a kite, a crow."
+    },
+    {
+     "t": "Fill in: <em>Papa came home. ___ brought jalebis.</em>",
+     "o": [
+      "He",
+      "She",
+      "It",
+      "They"
+     ],
+     "e": "Papa is a man, so He."
+    },
+    {
+     "t": "Fill in: <em>Maa is in the kitchen. ___ is cooking dal.</em>",
+     "o": [
+      "She",
+      "He",
+      "It",
+      "We"
+     ],
+     "e": "Maa is a woman, so She."
+    },
+    {
+     "t": "Fill in: <em>I have a ball. ___ is red.</em>",
+     "o": [
+      "It",
+      "He",
+      "She",
+      "Ball"
+     ],
+     "e": "A ball is a thing, so It."
+    },
+    {
+     "t": "Fill in: <em>Rani likes kites. ___ flies one every day.</em>",
+     "o": [
+      "She",
+      "He",
+      "It",
+      "Kite"
+     ],
+     "e": "Rani is a girl, so She."
+    },
+    {
+     "t": "Fill in: <em>Sahil has a top. ___ spins it every day.</em>",
+     "o": [
+      "He",
+      "She",
+      "It",
+      "Top"
+     ],
+     "e": "Sahil is a boy, so He."
+    },
+    {
+     "t": "Why do we use he, she and it?",
+     "o": [
+      "so we don't repeat the same name again and again",
+      "to make sentences longer",
+      "because names are wrong",
+      "to ask a question"
+     ],
+     "e": "They take the place of a name we have already said."
+    },
+    {
+     "t": "Another name for he, she and it is …",
+     "o": [
+      "pronouns",
+      "nouns",
+      "adjectives",
+      "verbs"
+     ],
+     "e": "Big children call them pronouns."
+    }
+   ]
+  },
+  {
+   "q": [
+    {
+     "t": "In <em>Meena walked to the stream. She sailed a boat.</em>, <em>she</em> means …",
+     "o": [
+      "Meena",
+      "the stream",
+      "the boat",
+      "nobody"
+     ],
+     "e": "Look back for a girl: Meena."
+    },
+    {
+     "t": "In <em>The boy jumped in. He pulled out the boat.</em>, <em>he</em> means …",
+     "o": [
+      "the boy",
+      "the boat",
+      "the water",
+      "Meena"
+     ],
+     "e": "Look back for a boy or a man: the boy."
+    },
+    {
+     "t": "In <em>Riya has a kite. She flies it.</em>, <em>it</em> means …",
+     "o": [
+      "the kite",
+      "Riya",
+      "the sky",
+      "the wind"
+     ],
+     "e": "It is for a thing: the kite."
+    },
+    {
+     "t": "Fill in: <em>My grandfather is old. ___ walks with a stick.</em>",
+     "o": [
+      "He",
+      "She",
+      "It",
+      "Him"
+     ],
+     "e": "A grandfather is a man."
+    },
+    {
+     "t": "Fill in: <em>Look at that tree. ___ is very tall.</em>",
+     "o": [
+      "It",
+      "He",
+      "She",
+      "Tree"
+     ],
+     "e": "A tree is a thing (a plant), not a boy or a girl."
+    },
+    {
+     "t": "Fill in: <em>The queen wore a crown. ___ looked grand.</em>",
+     "o": [
+      "She",
+      "He",
+      "It",
+      "Her"
+     ],
+     "e": "A queen is a woman."
+    },
+    {
+     "t": "Fill in: <em>My sister is in class 1. ___ can read.</em>",
+     "o": [
+      "She",
+      "He",
+      "It",
+      "His"
+     ],
+     "e": "A sister is a girl."
+    },
+    {
+     "t": "Fill in: <em>The phone rang. ___ was loud.</em>",
+     "o": [
+      "It",
+      "He",
+      "She",
+      "Phone"
+     ],
+     "e": "A phone is a thing."
+    },
+    {
+     "t": "When <em>He</em> or <em>She</em> starts a sentence, it takes …",
+     "o": [
+      "a capital letter",
+      "a small letter",
+      "a full stop",
+      "a question mark"
+     ],
+     "e": "Every sentence starts with a capital letter."
+    },
+    {
+     "t": "To find who <em>she</em> means, you should …",
+     "o": [
+      "look back at the words before it",
+      "look at the last word",
+      "guess any name",
+      "look at the full stop"
+     ],
+     "e": "He, she and it point back to a word already said."
+    }
+   ]
+  },
+  {
+   "q": [
+    {
+     "t": "Rewrite with <em>he</em>: <em>Ravi is my friend. Ravi lives near me.</em>",
+     "o": [
+      "Ravi is my friend. He lives near me.",
+      "He is my friend. Ravi lives near me.",
+      "Ravi is my friend. She lives near me.",
+      "Ravi is my friend. It lives near me."
+     ],
+     "e": "Say the name first, then he for a boy."
+    },
+    {
+     "t": "Fill in both: <em>Rohan lost his ball. ___ looked for ___.</em>",
+     "o": [
+      "He, it",
+      "It, he",
+      "She, it",
+      "He, him"
+     ],
+     "e": "Rohan is a boy (he); the ball is a thing (it)."
+    },
+    {
+     "t": "Fill in both: <em>Sita found a purse. ___ gave ___ to the police.</em>",
+     "o": [
+      "She, it",
+      "He, it",
+      "It, she",
+      "She, he"
+     ],
+     "e": "Sita is a girl (she); the purse is a thing (it)."
+    },
+    {
+     "t": "Find the mistake: <em>My brother is tall. She plays basketball.</em>",
+     "o": [
+      "She should be He",
+      "tall should be short",
+      "My should be Your",
+      "no mistake"
+     ],
+     "e": "A brother is a boy, so he."
+    },
+    {
+     "t": "Find the mistake: <em>I have a new bag. He is green.</em>",
+     "o": [
+      "He should be It",
+      "bag should be bags",
+      "new should be old",
+      "no mistake"
+     ],
+     "e": "A bag is a thing, so it."
+    },
+    {
+     "t": "In <em>Mohan's aunt lives in Goa. She sells coconuts.</em>, <em>she</em> means …",
+     "o": [
+      "Mohan's aunt",
+      "Mohan",
+      "Goa",
+      "the coconuts"
+     ],
+     "e": "Mohan is a boy; the woman is his aunt."
+    },
+    {
+     "t": "In <em>Anu planted a seed. Soon it grew.</em>, <em>it</em> means …",
+     "o": [
+      "the seed",
+      "Anu",
+      "soon",
+      "the garden"
+     ],
+     "e": "The thing that grew is the seed."
+    },
+    {
+     "t": "In <em>Amit and Pooja went out. She bought a pen.</em>, who bought the pen?",
+     "o": [
+      "Pooja",
+      "Amit",
+      "both",
+      "nobody"
+     ],
+     "e": "She is for a girl, and only Pooja is a girl."
+    },
+    {
+     "t": "For an animal you don’t know, like a crow on the wall, we usually say …",
+     "o": [
+      "it",
+      "he",
+      "she",
+      "they"
+     ],
+     "e": "Use it for an animal you don’t know well."
+    },
+    {
+     "t": "In <em>The baby dropped her rattle. It rolled away.</em>, what rolled away?",
+     "o": [
+      "the rattle",
+      "the baby",
+      "the floor",
+      "nothing"
+     ],
+     "e": "It is for a thing: the rattle."
+    }
+   ]
+  },
+  {
+   "q": [
+    {
+     "t": "What is wrong with <em>He scored a goal. Arjun was happy.</em>?",
+     "o": [
+      "he comes before we know who he is",
+      "Arjun should be she",
+      "goal should be goals",
+      "nothing is wrong"
+     ],
+     "e": "Say the name first: Arjun scored a goal. He was happy."
+    },
+    {
+     "t": "Is this clear? <em>Rahul and Sunil played. He hit a six.</em>",
+     "o": [
+      "No — both are boys, so he could be either",
+      "Yes — he means Rahul",
+      "Yes — he means Sunil",
+      "Yes — he means the ball"
+     ],
+     "e": "With two boys, use the name instead of he."
+    },
+    {
+     "t": "Is this clear? <em>Maa and Papa came home. She made tea.</em>",
+     "o": [
+      "Yes — she can only mean Maa",
+      "No — she could be Papa",
+      "No — she means the tea",
+      "Yes — she means Papa"
+     ],
+     "e": "Only one of them is a woman: Maa."
+    },
+    {
+     "t": "Which is the best way to write it?",
+     "o": [
+      "Kabir has a bicycle. He rides it to school.",
+      "Kabir has a bicycle. Kabir rides the bicycle to school.",
+      "He has a bicycle. Kabir rides it to school.",
+      "Kabir has a bicycle. It rides he to school."
+     ],
+     "e": "Name first, then he for Kabir and it for the bicycle."
+    },
+    {
+     "t": "Fix it: <em>Tara and Leela ate ice cream. She got some on her nose.</em>",
+     "o": [
+      "Use the name: Leela got some on her nose.",
+      "Change she to he.",
+      "Change she to it.",
+      "It is already clear."
+     ],
+     "e": "Both are girls, so she could be either. Use the name."
+    },
+    {
+     "t": "Which story is written well?",
+     "o": [
+      "Dadaji has a garden. He waters it every day.",
+      "He has a garden. Dadaji waters it every day.",
+      "Dadaji has a garden. She waters it every day.",
+      "Dadaji has a garden. It waters he every day."
+     ],
+     "e": "Name first; he for Dadaji, it for the garden."
+    },
+    {
+     "t": "Which word could take the place of <em>my uncle</em>?",
+     "o": [
+      "he",
+      "it",
+      "she",
+      "they"
+     ],
+     "e": "An uncle is a man, so he."
+    },
+    {
+     "t": "Which sentence is wrong?",
+     "o": [
+      "My aunt is a pilot. He flies planes.",
+      "My aunt is a pilot. She flies planes.",
+      "The plane is big. It flies high.",
+      "My uncle is a driver. He drives a bus."
+     ],
+     "e": "An aunt is a woman, so she — not he."
+    },
+    {
+     "t": "Fill in: <em>Our dog Moti is old. ___ sleeps all day.</em>",
+     "o": [
+      "He",
+      "She",
+      "They",
+      "We"
+     ],
+     "e": "For a pet we love, with a boy's name like Moti, we may say he. (It is also fine.)"
+    },
+    {
+     "t": "Which word could take the place of <em>the mango</em>?",
+     "o": [
+      "it",
+      "he",
+      "she",
+      "him"
+     ],
+     "e": "A mango is a thing, so it."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,411 @@
+{
+ "title": "2. Sentences",
+ "tests": [
+  {
+   "q": [
+    {
+     "t": "Which of these is a sentence?",
+     "o": [
+      "The cat drinks milk.",
+      "the big red",
+      "in the garden",
+      "a glass of"
+     ],
+     "e": "It tells who (the cat) and what happens (drinks milk)."
+    },
+    {
+     "t": "A sentence starts with a …",
+     "o": [
+      "capital letter",
+      "full stop",
+      "question mark",
+      "small letter"
+     ],
+     "e": "The capital letter says 'a new idea starts here'."
+    },
+    {
+     "t": "A telling sentence ends with a …",
+     "o": [
+      "full stop ( . )",
+      "question mark ( ? )",
+      "capital letter",
+      "comma"
+     ],
+     "e": "A telling sentence ends with a full stop."
+    },
+    {
+     "t": "An asking sentence ends with a …",
+     "o": [
+      "question mark ( ? )",
+      "full stop ( . )",
+      "capital letter",
+      "dash"
+     ],
+     "e": "A question ends with a question mark."
+    },
+    {
+     "t": "Add the end mark: <em>What is your name</em>",
+     "o": [
+      "?",
+      "."
+     ],
+     "e": "It asks something, so it needs a question mark."
+    },
+    {
+     "t": "Add the end mark: <em>The sun is hot</em>",
+     "o": [
+      ".",
+      "?"
+     ],
+     "e": "It tells something, so it needs a full stop."
+    },
+    {
+     "t": "Which is written correctly?",
+     "o": [
+      "My cat is black.",
+      "my cat is black.",
+      "My cat is black",
+      "my cat is black"
+     ],
+     "e": "Capital at the start, full stop at the end."
+    },
+    {
+     "t": "Which word is always a capital letter?",
+     "o": [
+      "I",
+      "the",
+      "my",
+      "a"
+     ],
+     "e": "The word I is always a capital."
+    },
+    {
+     "t": "<em>Can you swim?</em> is …",
+     "o": [
+      "an asking sentence",
+      "a telling sentence",
+      "not a sentence",
+      "a name"
+     ],
+     "e": "It asks and ends with ?."
+    },
+    {
+     "t": "<em>Birds fly.</em> Is this a sentence?",
+     "o": [
+      "Yes — it tells who and what happens",
+      "No — it is too short",
+      "No — it has no question mark",
+      "No — birds is not a name"
+     ],
+     "e": "Short is fine. Birds (who) + fly (what happens)."
+    }
+   ]
+  },
+  {
+   "q": [
+    {
+     "t": "Which is NOT a sentence?",
+     "o": [
+      "went to the market",
+      "Papa went to the market.",
+      "The bus is late.",
+      "I like idli."
+     ],
+     "e": "We don't know WHO went — the 'who' is missing."
+    },
+    {
+     "t": "Fix the jumble: <em>milk drinks cat the</em>",
+     "o": [
+      "The cat drinks milk.",
+      "Milk drinks the cat.",
+      "The milk drinks cat.",
+      "Cat the drinks milk."
+     ],
+     "e": "Who (the cat) → does what (drinks) → what (milk)."
+    },
+    {
+     "t": "Fix the jumble: <em>kite flies a Raju</em>",
+     "o": [
+      "Raju flies a kite.",
+      "A kite flies Raju.",
+      "Flies a kite Raju.",
+      "Raju a kite flies."
+     ],
+     "e": "Who first, then what he does, then the rest."
+    },
+    {
+     "t": "Which word could start an asking sentence?",
+     "o": [
+      "Where",
+      "The",
+      "My",
+      "Dadi"
+     ],
+     "e": "Question words: what, where, who, when, why, how …"
+    },
+    {
+     "t": "Add the end mark: <em>Do you like mangoes</em>",
+     "o": [
+      "?",
+      "."
+     ],
+     "e": "It starts with Do and wants an answer."
+    },
+    {
+     "t": "Add the end mark: <em>I live near the temple</em>",
+     "o": [
+      ".",
+      "?"
+     ],
+     "e": "It tells where someone lives."
+    },
+    {
+     "t": "Which is written correctly?",
+     "o": [
+      "Sonu and I play together.",
+      "sonu and i play together.",
+      "Sonu and i play together.",
+      "sonu and I play together"
+     ],
+     "e": "Capital at the start, capital I, full stop."
+    },
+    {
+     "t": "Which word makes this a sentence? <em>___ went to school.</em>",
+     "o": [
+      "Ramona",
+      "Happy",
+      "Under",
+      "Very"
+     ],
+     "e": "A sentence needs a 'who' — Ramona went to school."
+    },
+    {
+     "t": "What is missing? <em>my new red shoes</em>",
+     "o": [
+      "what happens or what they are like",
+      "a 'who'",
+      "nothing — it is a sentence",
+      "a question word"
+     ],
+     "e": "Finish it: My new red shoes are shiny."
+    },
+    {
+     "t": "<em>I am ready.</em> is …",
+     "o": [
+      "a telling sentence",
+      "an asking sentence",
+      "not a sentence",
+      "a question"
+     ],
+     "e": "It tells something and ends with a full stop."
+    }
+   ]
+  },
+  {
+   "q": [
+    {
+     "t": "Fix the jumble: <em>took his Raghav book</em>",
+     "o": [
+      "Raghav took his book.",
+      "His book took Raghav.",
+      "Raghav his book took.",
+      "Took Raghav his book."
+     ],
+     "e": "Who (Raghav) → did what (took) → what (his book)."
+    },
+    {
+     "t": "Fix the jumble: <em>your is what name</em>",
+     "o": [
+      "What is your name?",
+      "Your name is what.",
+      "What your name is?",
+      "Is what your name?"
+     ],
+     "e": "A question word comes first, and an asking sentence ends with ?."
+    },
+    {
+     "t": "How many sentences are here? <em>the bus is late it is raining</em>",
+     "o": [
+      "2",
+      "1",
+      "3",
+      "4"
+     ],
+     "e": "You pause after 'late': The bus is late. It is raining."
+    },
+    {
+     "t": "Which is written correctly?",
+     "o": [
+      "We went to the mela. We ate jalebis.",
+      "We went to the mela we ate jalebis.",
+      "we went to the mela. we ate jalebis.",
+      "We went to the mela, We ate jalebis."
+     ],
+     "e": "Two ideas → two sentences, each with a capital and a full stop."
+    },
+    {
+     "t": "Which sentence uses the word <em>cloud</em> correctly?",
+     "o": [
+      "A big grey cloud covered the sun.",
+      "A cloud.",
+      "Cloud is grey",
+      "the cloud covered the sun."
+     ],
+     "e": "It is complete, starts with a capital and ends with a full stop."
+    },
+    {
+     "t": "Which is the best answer to <em>Where do you live?</em>",
+     "o": [
+      "I live in Pune.",
+      "Pune",
+      "in Pune",
+      "Do you live in Pune?"
+     ],
+     "e": "An answer in a whole telling sentence, ending with a full stop."
+    },
+    {
+     "t": "Fix the jumble: <em>walk for a Moti likes go to</em>",
+     "o": [
+      "Moti likes to go for a walk.",
+      "Moti go to likes for a walk.",
+      "A walk likes Moti to go for.",
+      "Moti likes a walk to go for."
+     ],
+     "e": "Who (Moti) → likes to go → for a walk. All 7 words used."
+    },
+    {
+     "t": "Which sentence has a mistake?",
+     "o": [
+      "my sister and I went to the zoo.",
+      "My sister and I went to the zoo.",
+      "Can I go to the zoo?",
+      "I went to the zoo."
+     ],
+     "e": "The first word 'my' needs a capital: My."
+    },
+    {
+     "t": "Add the end mark: <em>Who broke the cup</em>",
+     "o": [
+      "?",
+      "."
+     ],
+     "e": "It starts with Who and asks."
+    },
+    {
+     "t": "In <em>The frog jumps into the pond.</em>, which part tells 'does what'?",
+     "o": [
+      "jumps into the pond",
+      "The frog",
+      "the pond",
+      "The"
+     ],
+     "e": "The frog is the 'who'; jumps into the pond is what it does."
+    }
+   ]
+  },
+  {
+   "q": [
+    {
+     "t": "Fix the jumble: <em>the naughty took banana monkey the</em>",
+     "o": [
+      "The naughty monkey took the banana.",
+      "The banana took the naughty monkey.",
+      "The naughty banana took the monkey.",
+      "The monkey took the naughty banana."
+     ],
+     "e": "Who (the naughty monkey) → took → the banana. 'naughty' sits next to monkey."
+    },
+    {
+     "t": "Fix the jumble: <em>beautiful these are butterflies very</em>",
+     "o": [
+      "These butterflies are very beautiful.",
+      "Very butterflies are these beautiful.",
+      "These are very butterflies beautiful.",
+      "Butterflies these are very beautiful."
+     ],
+     "e": "What it is about (these butterflies) → what they are like (very beautiful)."
+    },
+    {
+     "t": "Fix the jumble: <em>you can me help</em>",
+     "o": [
+      "Can you help me?",
+      "You can me help.",
+      "Can me help you?",
+      "Help me you can."
+     ],
+     "e": "It asks for help, so it starts with Can and ends with ?."
+    },
+    {
+     "t": "Why do we put a full stop at the end of a telling sentence?",
+     "o": [
+      "It shows where the idea ends, like a pause when we speak",
+      "It makes the sentence longer",
+      "It shows a question",
+      "It shows a name"
+     ],
+     "e": "A full stop is the written pause between sentences."
+    },
+    {
+     "t": "Why does an asking sentence end with a question mark?",
+     "o": [
+      "It shows the voice going up — we want an answer",
+      "It shows the sentence is short",
+      "It shows the sentence is true",
+      "It replaces the capital letter"
+     ],
+     "e": "The ? tells the reader you are asking."
+    },
+    {
+     "t": "A jumble has 6 word cards. How many words must your sentence have?",
+     "o": [
+      "6",
+      "5",
+      "7",
+      "any number"
+     ],
+     "e": "Use every word, and only those words."
+    },
+    {
+     "t": "Mixed-up steps: (a) Then she stirs it. (b) First, Sara fills a glass with water. (c) Finally, she drinks it. (d) Next, she squeezes in a lemon. The right order is …",
+     "o": [
+      "b, d, a, c",
+      "a, b, c, d",
+      "b, a, d, c",
+      "d, b, a, c"
+     ],
+     "e": "First → Next → Then → Finally."
+    },
+    {
+     "t": "Which is an asking sentence made with the word <em>blue</em>?",
+     "o": [
+      "Is your bag blue?",
+      "My bag is blue.",
+      "blue bag",
+      "The sky is blue."
+     ],
+     "e": "It asks and ends with ?."
+    },
+    {
+     "t": "Which is a complete sentence?",
+     "o": [
+      "The bell rang.",
+      "on the table",
+      "a big black",
+      "after the rain"
+     ],
+     "e": "The bell (what) + rang (what happened)."
+    },
+    {
+     "t": "Fix the jumble: <em>wearing they are both shoes black</em>",
+     "o": [
+      "They are both wearing black shoes.",
+      "They are black wearing both shoes.",
+      "Both shoes are wearing they black.",
+      "They both are shoes wearing black."
+     ],
+     "e": "Who (They) → are both wearing → black shoes."
+    }
+   ]
+  }
+ ]
+}

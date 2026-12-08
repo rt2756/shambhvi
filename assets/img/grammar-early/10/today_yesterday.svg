@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 451 224" width="451" height="224" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<polygon points="14.0,84.0 94.5,84.0 94.5,46.0 14.0,46.0" fill="#bbdefb" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="54.2" y="77.3" font-size="21" fill="#263238" text-anchor="middle" font-weight="bold">Today</text>
+<text x="117.8" y="77.3" font-size="21" fill="#263238" text-anchor="middle">I</text>
+<polygon points="141.0,84.0 209.0,84.0 209.0,46.0 141.0,46.0" fill="#bbdefb" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="175.0" y="77.3" font-size="21" fill="#263238" text-anchor="middle" font-weight="bold">walk</text>
+<text x="238.5" y="77.3" font-size="21" fill="#263238" text-anchor="middle">to</text>
+<text x="320.8" y="77.3" font-size="21" fill="#263238" text-anchor="middle">school.</text>
+<polygon points="14.0,164.0 144.5,164.0 144.5,126.0 14.0,126.0" fill="#ffe0b2" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="79.2" y="157.3" font-size="21" fill="#263238" text-anchor="middle" font-weight="bold">Yesterday</text>
+<text x="167.8" y="157.3" font-size="21" fill="#263238" text-anchor="middle">I</text>
+<polygon points="191.0,164.0 284.0,164.0 284.0,126.0 191.0,126.0" fill="#ffe0b2" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="237.5" y="157.3" font-size="21" fill="#263238" text-anchor="middle" font-weight="bold">walked</text>
+<text x="313.5" y="157.3" font-size="21" fill="#263238" text-anchor="middle">to</text>
+<text x="395.8" y="157.3" font-size="21" fill="#263238" text-anchor="middle">school.</text>
+<text x="14.0" y="31.2" font-size="15" fill="#1565c0" text-anchor="start" font-weight="bold">happening now (today)</text>
+<text x="14.0" y="111.2" font-size="15" fill="#c62828" text-anchor="start" font-weight="bold">already happened (yesterday)</text>
+<text x="324.0" y="210.7" font-size="19" fill="#2e7d32" text-anchor="middle" font-weight="bold">walk + ed = walked</text>
+</svg>

@@ -1,0 +1,421 @@
+{
+ "title": "6. Action words",
+ "tests": [
+  {
+   "q": [
+    {
+     "t": "Which word is an action word?",
+     "o": [
+      "jump",
+      "chair",
+      "mango",
+      "bag"
+     ],
+     "e": "You can <em>do</em> jump — ‘I can jump’ makes sense. The others are things."
+    },
+    {
+     "t": "An action word tells us what someone …",
+     "o": [
+      "does",
+      "is called",
+      "looks like",
+      "eats only"
+     ],
+     "e": "Action words tell what someone or something does."
+    },
+    {
+     "t": "Which word is NOT an action word?",
+     "o": [
+      "sun",
+      "run",
+      "sing",
+      "eat"
+     ],
+     "e": "‘I can sun’ makes no sense. The sun is a thing — a naming word."
+    },
+    {
+     "t": "Which test helps you find an action word?",
+     "o": [
+      "Put ‘I can’ before it",
+      "Put ‘a’ after it",
+      "Write it in capitals",
+      "Count its letters"
+     ],
+     "e": "‘I can clap’ ✓ — if it fits after ‘I can’, it is an action word."
+    },
+    {
+     "t": "Find the action word: <em>The baby cries.</em>",
+     "o": [
+      "cries",
+      "baby",
+      "The",
+      "none"
+     ],
+     "e": "What does the baby do? It cries."
+    },
+    {
+     "t": "Find the action word: <em>Amit reads.</em>",
+     "o": [
+      "reads",
+      "Amit",
+      "none",
+      "both"
+     ],
+     "e": "What does Amit do? He reads."
+    },
+    {
+     "t": "Which of these is an action word?",
+     "o": [
+      "sleep",
+      "bed",
+      "pillow",
+      "night"
+     ],
+     "e": "Sleeping is something you do. Bed, pillow and night are naming words."
+    },
+    {
+     "t": "Another name for an action word is a …",
+     "o": [
+      "verb",
+      "noun",
+      "letter",
+      "rhyme"
+     ],
+     "e": "Big children and teachers call action words verbs."
+    },
+    {
+     "t": "Which word is an action word?",
+     "o": [
+      "swim",
+      "fish",
+      "pond",
+      "water"
+     ],
+     "e": "A fish swims — swimming is what it does. Fish, pond and water are naming words."
+    },
+    {
+     "t": "Which word is an action word?",
+     "o": [
+      "clap",
+      "hand",
+      "finger",
+      "nose"
+     ],
+     "e": "You can clap with your hands. ‘I can clap’ ✓."
+    }
+   ]
+  },
+  {
+   "q": [
+    {
+     "t": "Find the action word: <em>The cat drinks milk.</em>",
+     "o": [
+      "drinks",
+      "cat",
+      "milk",
+      "The"
+     ],
+     "e": "What does the cat do? It drinks."
+    },
+    {
+     "t": "Find the action word: <em>Gopal kicks the ball.</em>",
+     "o": [
+      "kicks",
+      "Gopal",
+      "ball",
+      "the"
+     ],
+     "e": "The ball is a thing. What does Gopal do? He kicks."
+    },
+    {
+     "t": "What does a dog do?",
+     "o": [
+      "barks",
+      "moos",
+      "quacks",
+      "buzzes"
+     ],
+     "e": "A dog says ‘woof’ — it barks."
+    },
+    {
+     "t": "What does a bee do?",
+     "o": [
+      "buzzes",
+      "barks",
+      "gallops",
+      "moos"
+     ],
+     "e": "A bee’s wings go bzzz — it buzzes."
+    },
+    {
+     "t": "What does a fish do?",
+     "o": [
+      "swims",
+      "flies",
+      "climbs",
+      "roars"
+     ],
+     "e": "A fish has fins and lives in water — it swims."
+    },
+    {
+     "t": "A frog …",
+     "o": [
+      "hops",
+      "moos",
+      "chirps",
+      "barks"
+     ],
+     "e": "A frog has strong back legs and hops."
+    },
+    {
+     "t": "Find the action word: <em>The bell rings.</em>",
+     "o": [
+      "rings",
+      "bell",
+      "The",
+      "none"
+     ],
+     "e": "Things do actions too! What does the bell do? It rings."
+    },
+    {
+     "t": "Which is a quiet action word?",
+     "o": [
+      "listen",
+      "shout",
+      "jump",
+      "run"
+     ],
+     "e": "Listening is quiet, but it is still something you do — ‘I can listen’ ✓."
+    },
+    {
+     "t": "Find the action word: <em>The children are playing.</em>",
+     "o": [
+      "playing",
+      "children",
+      "are",
+      "The"
+     ],
+     "e": "What are the children doing? Playing — ‘play’ with ‘-ing’."
+    },
+    {
+     "t": "Which word is NOT an action word?",
+     "o": [
+      "leg",
+      "walk",
+      "kick",
+      "hop"
+     ],
+     "e": "A leg is a part of your body — a thing. Walk, kick and hop are what you do with it."
+    }
+   ]
+  },
+  {
+   "q": [
+    {
+     "t": "Fill in: <em>A kite ___ high in the sky.</em>",
+     "o": [
+      "flies",
+      "swims",
+      "crawls",
+      "barks"
+     ],
+     "e": "A kite is in the sky, so it flies. It can’t swim or crawl there."
+    },
+    {
+     "t": "Fill in: <em>I ___ my teeth every morning.</em>",
+     "o": [
+      "brush",
+      "throw",
+      "eat",
+      "sing"
+     ],
+     "e": "You brush your teeth with a toothbrush."
+    },
+    {
+     "t": "Fill in: <em>The river ___ down the hill.</em>",
+     "o": [
+      "flows",
+      "flies",
+      "jumps",
+      "eats"
+     ],
+     "e": "Water moves smoothly along — it flows."
+    },
+    {
+     "t": "Fill in: <em>The farmer ___ rice in his field.</em>",
+     "o": [
+      "grows",
+      "reads",
+      "flies",
+      "barks"
+     ],
+     "e": "A farmer plants and looks after rice — he grows it."
+    },
+    {
+     "t": "Fill in: <em>We ___ water when we are thirsty.</em>",
+     "o": [
+      "drink",
+      "wear",
+      "read",
+      "write"
+     ],
+     "e": "Water goes in your mouth — you drink it."
+    },
+    {
+     "t": "How many action words? <em>Gopal climbs the tree and picks a mango.</em>",
+     "o": [
+      "2",
+      "1",
+      "3",
+      "4"
+     ],
+     "e": "Gopal climbs and picks — two actions. Tree and mango are things."
+    },
+    {
+     "t": "How many action words? <em>Dadi cooks dal and Raju eats it.</em>",
+     "o": [
+      "2",
+      "1",
+      "3",
+      "4"
+     ],
+     "e": "Dadi cooks, Raju eats — two actions. Dal is a thing."
+    },
+    {
+     "t": "Which word is the odd one out?",
+     "o": [
+      "table",
+      "run",
+      "eat",
+      "write"
+     ],
+     "e": "‘I can table’ makes no sense — table is a naming word."
+    },
+    {
+     "t": "A monkey …",
+     "o": [
+      "swings",
+      "quacks",
+      "moos",
+      "hisses"
+     ],
+     "e": "A monkey swings from branch to branch."
+    },
+    {
+     "t": "Fill in: <em>The dog ___ at the postman.</em>",
+     "o": [
+      "barks",
+      "sings",
+      "flows",
+      "rings"
+     ],
+     "e": "A dog barks — ‘woof woof’."
+    }
+   ]
+  },
+  {
+   "q": [
+    {
+     "t": "In <em>Tina catches the ball</em>, which is the action word?",
+     "o": [
+      "catches",
+      "ball",
+      "Tina",
+      "the"
+     ],
+     "e": "The ball is a thing Tina uses. What she does is catch it."
+    },
+    {
+     "t": "Which sentence uses <em>jump</em> as an action word correctly?",
+     "o": [
+      "The frog jumps into the pond.",
+      "The jump is red.",
+      "I have a jump.",
+      "Jump is my friend."
+     ],
+     "e": "In ‘The frog jumps into the pond’, jumping is what the frog does."
+    },
+    {
+     "t": "Find all the action words: <em>Maa waters the plants and Papa sweeps the floor.</em>",
+     "o": [
+      "waters, sweeps",
+      "plants, floor",
+      "Maa, Papa",
+      "waters, plants"
+     ],
+     "e": "Maa waters, Papa sweeps. Plants and floor are things."
+    },
+    {
+     "t": "<em>eats</em> and <em>eating</em> are …",
+     "o": [
+      "the same action word with a different ending",
+      "two naming words",
+      "not action words",
+      "describing words"
+     ],
+     "e": "Eat, eats, eating — all tell about eating, so all are action words."
+    },
+    {
+     "t": "Which list has ONLY action words?",
+     "o": [
+      "sit, think, smile",
+      "sit, chair, smile",
+      "cup, think, smile",
+      "bed, pillow, sleep"
+     ],
+     "e": "Sit, think and smile are all things you do — even quiet ones."
+    },
+    {
+     "t": "Which is NOT something a bird does?",
+     "o": [
+      "moo",
+      "fly",
+      "sing",
+      "peck"
+     ],
+     "e": "A cow moos. A bird flies, sings and pecks."
+    },
+    {
+     "t": "In <em>I feed the cat and it purrs</em>, the action words are …",
+     "o": [
+      "feed, purrs",
+      "cat, purrs",
+      "I, cat",
+      "feed, cat"
+     ],
+     "e": "I feed; the cat purrs. Cat is a naming word."
+    },
+    {
+     "t": "Which word fits? <em>The school bell ___ at nine o’clock.</em>",
+     "o": [
+      "rings",
+      "opens",
+      "runs",
+      "eats"
+     ],
+     "e": "A bell makes a ding-dong sound — it rings."
+    },
+    {
+     "t": "Why is <em>mango</em> NOT an action word?",
+     "o": [
+      "‘I can mango’ makes no sense",
+      "It has five letters",
+      "It is a fruit word ending in o",
+      "It starts with m"
+     ],
+     "e": "You can’t ‘do’ a mango. It is a thing — a naming word."
+    },
+    {
+     "t": "A snake has no legs and says ‘ssss’. Which action word fits it?",
+     "o": [
+      "hisses",
+      "gallops",
+      "barks",
+      "hops"
+     ],
+     "e": "The ‘ssss’ sound is hissing."
+    }
+   ]
+  }
+ ]
+}

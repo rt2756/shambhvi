@@ -1,0 +1,421 @@
+{
+ "title": "9. Is, are, was, were",
+ "tests": [
+  {
+   "q": [
+    {
+     "t": "The ball ___ round.",
+     "o": [
+      "is",
+      "are",
+      "am",
+      "be"
+     ],
+     "e": "One ball → is."
+    },
+    {
+     "t": "The tables ___ brown.",
+     "o": [
+      "are",
+      "is",
+      "am",
+      "be"
+     ],
+     "e": "tables is many → are."
+    },
+    {
+     "t": "We use <em>is</em> when we talk about …",
+     "o": [
+      "one",
+      "many",
+      "nobody",
+      "yesterday"
+     ],
+     "e": "is is the ‘one’ helping word."
+    },
+    {
+     "t": "We use <em>are</em> when we talk about …",
+     "o": [
+      "more than one",
+      "just one",
+      "only I",
+      "yesterday"
+     ],
+     "e": "are is the ‘many’ helping word."
+    },
+    {
+     "t": "The car ___ on the road.",
+     "o": [
+      "is",
+      "are",
+      "am",
+      "be"
+     ],
+     "e": "One car → is."
+    },
+    {
+     "t": "The toys ___ on the shelf.",
+     "o": [
+      "are",
+      "is",
+      "am",
+      "be"
+     ],
+     "e": "toys is many → are."
+    },
+    {
+     "t": "The bag ___ on the table.",
+     "o": [
+      "is",
+      "are",
+      "am",
+      "be"
+     ],
+     "e": "One bag → is."
+    },
+    {
+     "t": "The girls ___ at the shop.",
+     "o": [
+      "are",
+      "is",
+      "am",
+      "be"
+     ],
+     "e": "girls is many → are."
+    },
+    {
+     "t": "I ___ seven years old.",
+     "o": [
+      "am",
+      "is",
+      "are",
+      "be"
+     ],
+     "e": "I always takes am."
+    },
+    {
+     "t": "Raghu ___ a tall boy.",
+     "o": [
+      "is",
+      "are",
+      "am",
+      "be"
+     ],
+     "e": "Raghu is one boy → is."
+    }
+   ]
+  },
+  {
+   "q": [
+    {
+     "t": "These mangoes ___ sweet.",
+     "o": [
+      "are",
+      "is",
+      "am",
+      "be"
+     ],
+     "e": "mangoes is many (and ‘these’ means many) → are."
+    },
+    {
+     "t": "The table ___ made of wood.",
+     "o": [
+      "is",
+      "are",
+      "am",
+      "be"
+     ],
+     "e": "One table → is."
+    },
+    {
+     "t": "These children ___ happy.",
+     "o": [
+      "are",
+      "is",
+      "am",
+      "be"
+     ],
+     "e": "children is a many word, even without an s → are."
+    },
+    {
+     "t": "The bus ___ late today.",
+     "o": [
+      "is",
+      "are",
+      "am",
+      "be"
+     ],
+     "e": "bus ends in s but is one bus → is."
+    },
+    {
+     "t": "My feet ___ cold.",
+     "o": [
+      "are",
+      "is",
+      "am",
+      "be"
+     ],
+     "e": "feet is the many word for foot → are."
+    },
+    {
+     "t": "Meena and Ravi ___ in the garden.",
+     "o": [
+      "are",
+      "is",
+      "am",
+      "be"
+     ],
+     "e": "Meena + Ravi = two people → are."
+    },
+    {
+     "t": "Sam and Pratham ___ watching TV.",
+     "o": [
+      "are",
+      "is",
+      "am",
+      "be"
+     ],
+     "e": "Two names joined with and make many → are."
+    },
+    {
+     "t": "She ___ my sister.",
+     "o": [
+      "is",
+      "are",
+      "am",
+      "be"
+     ],
+     "e": "she means one → is."
+    },
+    {
+     "t": "They ___ my cousins.",
+     "o": [
+      "are",
+      "is",
+      "am",
+      "be"
+     ],
+     "e": "they means many → are."
+    },
+    {
+     "t": "You ___ my best friend.",
+     "o": [
+      "are",
+      "is",
+      "am",
+      "be"
+     ],
+     "e": "you always takes are."
+    }
+   ]
+  },
+  {
+   "q": [
+    {
+     "t": "There ___ animals in the jungle.",
+     "o": [
+      "are",
+      "is",
+      "am",
+      "be"
+     ],
+     "e": "After there, look at the naming word: animals — many → are."
+    },
+    {
+     "t": "There ___ a mango on the tree.",
+     "o": [
+      "is",
+      "are",
+      "am",
+      "be"
+     ],
+     "e": "a mango — one → is."
+    },
+    {
+     "t": "There ___ seven days in a week.",
+     "o": [
+      "are",
+      "is",
+      "am",
+      "be"
+     ],
+     "e": "seven days — many → are."
+    },
+    {
+     "t": "The baby ___ sleeping.",
+     "o": [
+      "is",
+      "are",
+      "am",
+      "be"
+     ],
+     "e": "One baby → is."
+    },
+    {
+     "t": "The ducks ___ swimming in the pond.",
+     "o": [
+      "are",
+      "is",
+      "am",
+      "be"
+     ],
+     "e": "ducks is many → are."
+    },
+    {
+     "t": "Which tells what is happening <em>now</em>?",
+     "o": [
+      "Riya is dancing.",
+      "Riya dance.",
+      "Riya dancing.",
+      "Riya is dance."
+     ],
+     "e": "is + an -ing word tells what is going on right now."
+    },
+    {
+     "t": "<em>make</em> + ing = …",
+     "o": [
+      "making",
+      "makeing",
+      "makking",
+      "makes"
+     ],
+     "e": "make ends in a quiet e, so drop the e: making."
+    },
+    {
+     "t": "<em>sit</em> + ing = …",
+     "o": [
+      "sitting",
+      "siting",
+      "siteing",
+      "sits"
+     ],
+     "e": "sit is short with one vowel and one last consonant, so double the t."
+    },
+    {
+     "t": "<em>play</em> + ing = …",
+     "o": [
+      "playing",
+      "plaing",
+      "playying",
+      "plays"
+     ],
+     "e": "Most words just add -ing."
+    },
+    {
+     "t": "Grandpa ___ reading a story.",
+     "o": [
+      "is",
+      "are",
+      "am",
+      "be"
+     ],
+     "e": "Grandpa is one person → is."
+    }
+   ]
+  },
+  {
+   "q": [
+    {
+     "t": "Join with <em>and</em>: <em>Rohan is singing. Gita is singing.</em>",
+     "o": [
+      "Rohan and Gita are singing.",
+      "Rohan and Gita is singing.",
+      "Rohan and Gita are sing.",
+      "Rohan and Gita singing."
+     ],
+     "e": "Two people → are, and the action keeps its -ing."
+    },
+    {
+     "t": "Which sentence is right?",
+     "o": [
+      "There are two birds.",
+      "There is two birds.",
+      "There are two bird.",
+      "There am two birds."
+     ],
+     "e": "two birds is many → there are."
+    },
+    {
+     "t": "Fix it: <em>The girls is running.</em>",
+     "o": [
+      "The girls are running.",
+      "The girls is run.",
+      "The girl are running.",
+      "The girls are run."
+     ],
+     "e": "girls is many → are."
+    },
+    {
+     "t": "Fix it: <em>My brother and I is play.</em>",
+     "o": [
+      "My brother and I are playing.",
+      "My brother and I is playing.",
+      "My brother and I am play.",
+      "My brother and I are play."
+     ],
+     "e": "Two people joined by and → are; ‘now’ needs -ing."
+    },
+    {
+     "t": "Change to many: <em>The cat is drinking milk.</em>",
+     "o": [
+      "The cats are drinking milk.",
+      "The cats is drinking milk.",
+      "The cat are drinking milk.",
+      "The cats are drink milk."
+     ],
+     "e": "cat → cats, and is → are. The -ing word stays."
+    },
+    {
+     "t": "<em>The children ___ ___.</em> (swim)",
+     "o": [
+      "are swimming",
+      "is swimming",
+      "are swiming",
+      "is swim"
+     ],
+     "e": "children is many → are; swim doubles the m → swimming."
+    },
+    {
+     "t": "Which is right?",
+     "o": [
+      "The men are working in the field.",
+      "The men is working in the field.",
+      "The mans are working in the field.",
+      "The men are work in the field."
+     ],
+     "e": "men is many → are, + working."
+    },
+    {
+     "t": "I ___ happy because my friends ___ here.",
+     "o": [
+      "am … are",
+      "is … is",
+      "are … is",
+      "am … is"
+     ],
+     "e": "I → am; friends (many) → are."
+    },
+    {
+     "t": "What is missing? <em>Sam watching TV.</em>",
+     "o": [
+      "the helping word is",
+      "an -ing ending",
+      "a naming word",
+      "a full stop"
+     ],
+     "e": "We need is: Sam is watching TV."
+    },
+    {
+     "t": "Which word is the right ‘now’ form of <em>write</em>?",
+     "o": [
+      "is writing",
+      "is writeing",
+      "is writting",
+      "is write"
+     ],
+     "e": "write ends in a quiet e: drop it → writing."
+    }
+   ]
+  }
+ ]
+}

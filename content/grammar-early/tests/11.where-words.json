@@ -1,0 +1,421 @@
+{
+ "title": "11. Where words",
+ "tests": [
+  {
+   "q": [
+    {
+     "t": "Which word means <em>inside</em>?",
+     "o": [
+      "in",
+      "on",
+      "under",
+      "there"
+     ],
+     "e": "In means inside, with sides all round."
+    },
+    {
+     "t": "Which word means <em>below</em>?",
+     "o": [
+      "under",
+      "in",
+      "on",
+      "here"
+     ],
+     "e": "Under means below — the other thing is over it."
+    },
+    {
+     "t": "Which word means <em>resting on top</em>?",
+     "o": [
+      "on",
+      "in",
+      "under",
+      "there"
+     ],
+     "e": "On means resting on top, held up by it."
+    },
+    {
+     "t": "Fill in: <em>The milk is ___ the fridge.</em>",
+     "o": [
+      "in",
+      "on",
+      "under",
+      "here"
+     ],
+     "e": "Milk is kept inside the fridge."
+    },
+    {
+     "t": "Fill in: <em>The plate is ___ the table.</em>",
+     "o": [
+      "on",
+      "in",
+      "under",
+      "there"
+     ],
+     "e": "A plate rests on the flat top of the table."
+    },
+    {
+     "t": "Fill in: <em>The shoes are ___ the bed.</em> (on the floor, below it)",
+     "o": [
+      "under",
+      "on",
+      "in",
+      "here"
+     ],
+     "e": "The bed is over the shoes, so under."
+    },
+    {
+     "t": "Fill in: <em>The fish swims ___ the pond.</em>",
+     "o": [
+      "in",
+      "on",
+      "under",
+      "there"
+     ],
+     "e": "The water is all round the fish — in."
+    },
+    {
+     "t": "Which word means <em>near me</em>?",
+     "o": [
+      "here",
+      "there",
+      "under",
+      "on"
+     ],
+     "e": "Here is the place near the speaker."
+    },
+    {
+     "t": "Which word means <em>far from me</em>?",
+     "o": [
+      "there",
+      "here",
+      "in",
+      "on"
+     ],
+     "e": "There is a place away from the speaker."
+    },
+    {
+     "t": "Words like in, on, under, here and there tell us …",
+     "o": [
+      "where a thing is",
+      "what colour it is",
+      "what it is doing",
+      "how many there are"
+     ],
+     "e": "They are where words — they tell the place."
+    }
+   ]
+  },
+  {
+   "q": [
+    {
+     "t": "Fill in: <em>The bag is ___ the chair.</em>",
+     "o": [
+      "on",
+      "in",
+      "under",
+      "here"
+     ],
+     "e": "A chair has no inside; the bag rests on the seat."
+    },
+    {
+     "t": "Fill in: <em>The pencils are ___ the pencil box.</em>",
+     "o": [
+      "in",
+      "on",
+      "under",
+      "there"
+     ],
+     "e": "A pencil box has sides all round."
+    },
+    {
+     "t": "Fill in: <em>The clock hangs ___ the wall.</em>",
+     "o": [
+      "on",
+      "in",
+      "under",
+      "here"
+     ],
+     "e": "The clock is fixed to the wall's flat face."
+    },
+    {
+     "t": "Fill in: <em>We sat ___ the tree for shade.</em>",
+     "o": [
+      "under",
+      "in",
+      "on",
+      "here"
+     ],
+     "e": "The leaves are over us like a roof."
+    },
+    {
+     "t": "Fill in: <em>Put the clothes ___ the cupboard.</em>",
+     "o": [
+      "in",
+      "on",
+      "under",
+      "there"
+     ],
+     "e": "A cupboard has doors and walls all round."
+    },
+    {
+     "t": "Fill in: <em>“___ is your water bottle,” said Maa, handing it to me.</em>",
+     "o": [
+      "Here",
+      "There",
+      "Under",
+      "On"
+     ],
+     "e": "It is near — in my hand — so here."
+    },
+    {
+     "t": "Fill in: <em>Look up! The Moon is ___ in the sky.</em>",
+     "o": [
+      "there",
+      "here",
+      "under",
+      "in the"
+     ],
+     "e": "The Moon is very far from us."
+    },
+    {
+     "t": "Fill in: <em>This is my desk. I sit ___ every day.</em>",
+     "o": [
+      "here",
+      "there",
+      "under",
+      "on"
+     ],
+     "e": "The speaker is right next to the desk."
+    },
+    {
+     "t": "Fill in: <em>The bird is sitting ___ the wire.</em>",
+     "o": [
+      "on",
+      "in",
+      "under",
+      "here"
+     ],
+     "e": "A wire has no inside — the bird rests on top."
+    },
+    {
+     "t": "Fill in: <em>“Come ___, Moti!” Raju called his dog.</em>",
+     "o": [
+      "here",
+      "there",
+      "on",
+      "under"
+     ],
+     "e": "Raju wants Moti to come near him."
+    }
+   ]
+  },
+  {
+   "q": [
+    {
+     "t": "Correct the mistake: <em>The bag is in the chair.</em>",
+     "o": [
+      "The bag is on the chair.",
+      "The bag is under the chair.",
+      "The bag in is the chair.",
+      "It is already right."
+     ],
+     "e": "A chair has no inside; the bag rests on it."
+    },
+    {
+     "t": "Answer in a full sentence: <em>Where is the cat?</em> (It is below the table.)",
+     "o": [
+      "The cat is under the table.",
+      "Under the table is.",
+      "The table is under the cat.",
+      "The cat is on the table."
+     ],
+     "e": "The thing + is + where word + the place."
+    },
+    {
+     "t": "Which is right?",
+     "o": [
+      "The books are on the shelf.",
+      "The books are in the shelf.",
+      "The books is on the shelf.",
+      "On the books are the shelf."
+     ],
+     "e": "A shelf is a flat plank; many books, so are."
+    },
+    {
+     "t": "Which is right?",
+     "o": [
+      "The books are in the cupboard.",
+      "The books are on the cupboard.",
+      "The books are under the cupboard.",
+      "The books is in the cupboard."
+     ],
+     "e": "A cupboard has doors and walls all round."
+    },
+    {
+     "t": "Fill in: <em>I went to Shimla last year. My uncle lives ___.</em>",
+     "o": [
+      "there",
+      "here",
+      "under",
+      "on"
+     ],
+     "e": "Shimla is far from the speaker now."
+    },
+    {
+     "t": "Fill in: <em>The dog is hiding ___ the table.</em>",
+     "o": [
+      "under",
+      "on",
+      "in",
+      "there"
+     ],
+     "e": "To hide, it goes below the table."
+    },
+    {
+     "t": "Fill in: <em>The baby is sleeping ___ the cradle.</em>",
+     "o": [
+      "in",
+      "on",
+      "under",
+      "there"
+     ],
+     "e": "A cradle has sides all round."
+    },
+    {
+     "t": "Fill in: <em>Write your name ___ the first page.</em>",
+     "o": [
+      "on",
+      "in",
+      "under",
+      "here"
+     ],
+     "e": "You write on the page's flat surface."
+    },
+    {
+     "t": "Which question is answered by <em>The ball is in the box.</em>?",
+     "o": [
+      "Where is the ball?",
+      "What colour is the ball?",
+      "Who has the ball?",
+      "How many balls are there?"
+     ],
+     "e": "A where word answers a ‘Where’ question."
+    },
+    {
+     "t": "Which thing can have something IN it?",
+     "o": [
+      "a bag",
+      "a table",
+      "a shelf",
+      "a wall"
+     ],
+     "e": "A bag has an inside; the others only have a top or a face."
+    }
+   ]
+  },
+  {
+   "q": [
+    {
+     "t": "Riya is holding a kite. Mohan is far away. Who should say “The kite is here”?",
+     "o": [
+      "Riya",
+      "Mohan",
+      "both",
+      "neither"
+     ],
+     "e": "The kite is near Riya, so for her it is here."
+    },
+    {
+     "t": "In the same story, what would Mohan say?",
+     "o": [
+      "The kite is there.",
+      "The kite is here.",
+      "The kite is under.",
+      "The kite is in."
+     ],
+     "e": "For Mohan the kite is far away."
+    },
+    {
+     "t": "Which sentence is NOT true for a cat sleeping on top of the blanket on a bed?",
+     "o": [
+      "The cat is under the bed.",
+      "The cat is on the bed.",
+      "The cat is on the blanket.",
+      "The cat is sleeping on the bed."
+     ],
+     "e": "The cat is on top, not below."
+    },
+    {
+     "t": "Pencils are in a cup. The cup is on a table. Which is right?",
+     "o": [
+      "The pencils are in the cup, and the cup is on the table.",
+      "The pencils are on the cup, and the cup is in the table.",
+      "The pencils are under the cup.",
+      "The cup is in the pencils."
+     ],
+     "e": "Inside the cup = in; resting on the table = on."
+    },
+    {
+     "t": "Choose the right pair: <em>My toothbrush is ___ a glass ___ the bathroom.</em>",
+     "o": [
+      "in, in",
+      "on, on",
+      "under, on",
+      "on, under"
+     ],
+     "e": "Inside the glass, and inside the room."
+    },
+    {
+     "t": "Which is the best answer to <em>Where are your slippers?</em>?",
+     "o": [
+      "My slippers are under the bed.",
+      "Under.",
+      "Slippers bed under.",
+      "My slippers is under the bed."
+     ],
+     "e": "A full sentence; many slippers, so are."
+    },
+    {
+     "t": "Why can the bag NOT be <em>in</em> the chair?",
+     "o": [
+      "a chair has no inside, only a seat",
+      "bags are too big",
+      "chairs are made of wood",
+      "in is only for animals"
+     ],
+     "e": "In needs walls or sides all round."
+    },
+    {
+     "t": "You walk across the room to the window. Now the window is …",
+     "o": [
+      "here",
+      "there",
+      "under",
+      "in"
+     ],
+     "e": "Here means near me — and I am now near the window."
+    },
+    {
+     "t": "Fill in: <em>The fan is ___ the ceiling.</em>",
+     "o": [
+      "on",
+      "in",
+      "under",
+      "here"
+     ],
+     "e": "The fan is fixed to the ceiling's flat surface."
+    },
+    {
+     "t": "Which sentence uses the where word correctly?",
+     "o": [
+      "The fish is in the water.",
+      "The fish is on the water bowl inside.",
+      "The fish is under in the water.",
+      "In the fish is water."
+     ],
+     "e": "The water is all round the fish."
+    }
+   ]
+  }
+ ]
+}

@@ -1217,8 +1217,198 @@ English book actually teaches.
     0 problems. Browser: both pages render, 4 figures load (the milk labels were clipped once — fixed with
     `label()`), a test opens and lists 10 questions, no console errors. Class 2's English page waits for its first
     lesson (it doesn't use lesson 3). Later lessons are soft-checked against this pilot.
-- [ ] **Class 3 English** — lessons 1, 2, 4–13 (lesson 3 is the pilot). Write the class 3 parts; put any class 4-only
+- [x] **Class 3 English** — lessons 1, 2, 4–13 (lesson 3 is the pilot). Write the class 3 parts; put any class 4-only
   part under a **⭐ Class 4** heading so class 4 only has to add, not rewrite. Split into smaller boxes first (12 lessons).
+  - **Orchestrated split (planned 2026-12-08, the user asked to parallelise within a class):** four child sessions of the
+    orchestrating session, Remote Control on, all in the orchestrator's worktree, **no commits** — the orchestrator checks,
+    commits and pushes once at the end. Brief: `tmp/english3-progress/BRIEF.md`; shared lists (`content/grammar-early/notes/`
+    and `tests/` `manifest.json` + `manifest-class3.json`, `tools/notes_coverage.json`) only through the locking helper
+    `tmp/english3-progress/add_entry.py`; Done notes to `tmp/english3-progress/<A-D>.md`; preview server `static`
+    (port 8000) started by the orchestrator. Each lesson: notes (class 3 parts only, pilot voice) + a new 4-level test
+    (40 questions) on what the notes teach.
+
+    | Session | Lessons | Book sources (class 3 chapter files) |
+    |---|---|---|
+    | A | 1 `letters-and-sounds`, 2 `sentences`, 13 `word-friends` | 3·1, 3·2, 3·8, 3·10, 3·12 (+ class 2 `bemr1` for the same skills) |
+    | B | 4 `one-and-many`, 5 `a-and-an`, 9 `is-are-was-were` | 3·3, 3·5, 3·8, 3·9, 3·12 |
+    | C | 6 `action-words`, 10 `yesterday-words`, 12 `joining-words` | 3·1, 3·2, 3·3, 3·4 |
+    | D | 7 `describing-words`, 8 `he-she-words`, 11 `where-words` | 3·5, 3·6, 3·7, 3·9, 3·11 |
+
+  - **Orchestrator check (2026-12-08):** all four sessions finished. `check_notes.py`: 244 chapters, 0 problems
+    (all 13 `grammar-early` lessons 0 soft warnings); `check_tests.py grammar-early`: 520 questions, 0 problems (whole
+    site 10,360, 0 problems). Browser: class 3 English lists 13 lessons, 47 figures load, 458 Show-answer blocks
+    (= the coverage counts), no console errors; the tests page lists 52 tests. Every drawn SVG is embedded in its notes.
+    `manifest-class4.json` still lists only lesson 3 (class 4's box adds the rest); class 2's manifests don't exist yet.
+  - **Learnings:** `check_notes` bans "the book" even in a grammar example ("The book is on the table") — use
+    *notebook*/*storybook*; in sentence figures use `f.label()` (or B's `hl()` tspans in `grammar_early_4.py`) so end
+    words aren't clipped; the checker doesn't notice a figure that is drawn but never embedded — grep for each SVG;
+    don't use mid-word capitals to highlight letters in a lesson that teaches capitals. The lessons came out
+    ~3,000–4,800 words (pilot ~5,100) with every soft measure at or above half the pilot's.
+  - [x] Lesson 1 letters-and-sounds (A)
+    - 2026-12-08: `content/grammar-early/notes/1.letters-and-sounds.md` (6 sections, 30 Check yourself + 12 exercises,
+      ~4,800 words, 5 figures from `grammar_early_1.py`: alphabet chart with vowels marked, ABC-order sort, ch/sh lists,
+      sp/st/sk/sw blends, an -at rhyme family) and its test (40 questions). Book: Santoor 3 Ch 1 (26 letters, a
+      same-letter sentence per letter, ABC order of fruits/colours), Ch 7 (bl, pl, cl), Ch 9 (same first letter, make
+      your own with a name), Ch 10/12 (sp, st, sk, sw); Mridang 2 Ch 1/4/5 (vowel sounds a, o, u), Ch 6 (ch), Ch 7 (sh),
+      Ch 8/11 (bl, pl, fl, cl), Ch 10 (rhyming bird names). Added beyond the books: the words vowel/consonant (needed
+      by lesson 5), a short note on comparing the second letter when first letters match, why ch/sh differ from blends,
+      a b/d tip. Left for class 4: silent letters. Book slip: Santoor 3 Ch 9's same-first-letter task starts with a
+      ch-name whose first sound differs from the k-sound words after it — we teach "same letter" vs "same sound"
+      apart (a WARNING). check_notes: 0 problems, 0 soft warnings (an early "answers with steps" warning was fixed by
+      writing more answers as steps). check_tests: 0 problems.
+  - [x] Lesson 2 sentences (A)
+    - 2026-12-08: `content/grammar-early/notes/2.sentences.md` (5 sections, 26 Check yourself + 12 exercises,
+      ~4,800 words, 5 figures from `grammar_early_2.py`: sentence-or-not chart, capital + full stop arrows, telling vs
+      asking, jumbled word cards → sentence, a who / does what / what-where sentence-builder table) and its test
+      (40 questions; three are two-option "." / "?" questions). Book: Santoor 3 Ch 2 (add . or ?, statement/question,
+      complete a conversation, order story pictures), Ch 7 (frame sentences with play, plum, cloud, clock, blue,
+      blanket), Ch 8 (order recipe steps with First/Next/Then/Finally); Mridang 2 Ch 6, 8, 10, 11 (make sentences;
+      word-box table), Ch 12 D (rearrange jumbled words, capital + full stop). Added: the "who + what happens" check,
+      capital I, splitting run-on text into two sentences. Left for class 4: parts of a sentence (subject/verb/object),
+      growing sentences. check_notes: 0 problems, 0 soft warnings. check_tests: 0 problems.
+  - [x] Lesson 13 word-friends (A)
+    - 2026-12-08: `content/grammar-early/notes/13.word-friends.md` (4 sections, 22 Check yourself + 12 exercises,
+      ~4,000 words, 4 figures from `grammar_early_13.py`: four drawn opposite pairs — big/small, tall/short,
+      full/empty, a heavy/light see-saw (asserted to dip on the heavy side) — an opposites chart, word + word = new
+      word sums, a sun-word web) and its test (40 questions). Book: Santoor 3 Ch 1 (word friends: rain+bow,
+      news+paper, basket+ball, earth+worm, blue+berry), Ch 8 "Thank God!" (heavy/light; write the opposite: thick
+      book, long journey, soft cotton → rock, slow tortoise → rabbit), Ch 10 (Sun + light, flower, rays, set, rise,
+      glasses, day); Mridang 2 Ch 2 (opposites of up, in, open, fat, hot, small). Added: one word with two opposites
+      depending on meaning (light → heavy/dark, short → long/tall, old → young/new), "second word says what kind,
+      first says which" for joined words. Left for class 4: similar-meaning words. Book slips: Santoor 3 Ch 10
+      writes "Sun" with a capital in the joined-word task — we write sunlight/sunset small and explain why Sunday
+      keeps its capital; we left out "sun + rays" (usually two words). check_notes: 0 problems, 0 soft warnings.
+      check_tests: 0 problems.
+    - Browser check (all three): class3-english.html lists lessons 1, 2, 13; all 14 figures load (none broken), Show
+      answer opens, no console errors; class3-english-tests.html lists them and test.html?c=grammar-early&f=13.word-friends&t=3
+      renders. After lesson 13 was registered, `check_notes.py grammar-early` showed all 13 lessons, 0 problems, and
+      `check_tests.py grammar-early` 520 questions, 0 problems.
+    - Learning: the figure asserts earn their keep — the see-saw's first draft tilted the wrong way and the
+      "heavy end is lower" assert caught it. Don't write mid-word capitals to highlight letters (e.g. "CHair") in a
+      lesson that teaches capital letters; show a split instead ("ch | air").
+
+  - [x] Lesson 4 one-and-many (B)
+    - 2026-12-08: `content/grammar-early/notes/4.one-and-many.md` (27 Check yourself in 6 sets + 12 exercises, ~3,500 words,
+      3 figures from `tools/figures/grammar_early_4.py`: one_and_many, s_or_es, y_words) and its test (40 questions).
+      Book: Santoor 3 Ch 5 "Talking Toys" (cesa105, Let us learn B: -s for cat/cup/doll/shop/train, -es for
+      box/class/bus/pouch/brush/mango) and Ch 8 "Thank God!" (cesa108, singular/plural recap, linked to is/are → lesson 9).
+      Added, each explained simply: why -es (the s must be heard: box-es), only three -o words take es (mangoes, potatoes,
+      tomatoes; zoos/photos), vowel+y vs consonant+y (toys / babies), six old special plurals (men, women, children, feet,
+      teeth, mice), clue words (a/this vs two/these). Class 4 has no separate plural chapter (countable/uncountable lives
+      in lesson 3). Book slips: none. check_notes: 0 problems, 0 soft warnings. check_tests: 0 problems.
+      Browser check: all 3 figures load on class3-english.html, answers open, no console errors.
+  - [x] Lesson 5 a-and-an (B)
+    - 2026-12-08: `content/grammar-early/notes/5.a-and-an.md` (20 Check yourself in 5 sets + 12 exercises, ~3,150 words,
+      3 figures from `grammar_early_5.py`: vowels (26 letters, 5 vowels), a_or_an, next_word) and its test (40 questions).
+      Book: Santoor 3 Ch 3 "Best Friends" (cesa103) and Ch 12 "Chandrayaan" (cesa112) teach the same rule with the same
+      three fill-in tasks (a only / an only / a or an: an eagle, an umbrella, an ice-cream man, a brown hen … an egg,
+      an apricot, a chikoo, an orange); Ch 12's teacher note says focus on SOUND not letter → short section 5.5
+      (an hour, a uniform). Also taught: a/an mean one so only with one words; the very next word decides (an egg /
+      a big egg, a man / an old man). "the" only mentioned. Book slips: none (the two chapters repeat the identical
+      exercise). check_notes: 0 problems, 0 soft warnings. check_tests: 0 problems. Browser: figures load, answers open.
+  - [x] Lesson 9 is-are-was-were (B) — class 3 part only
+    - 2026-12-08: `content/grammar-early/notes/9.is-are-was-were.md` (19 Check yourself in 4 sets + 12 exercises,
+      ~3,200 words, 3 figures from `grammar_early_9.py`: is_or_are, and_makes_are, happening_now) and its test
+      (40 questions). Book: Santoor 3 Ch 8 B–C (cesa108: the ball is round / the tables are brown; 8 is/are fill-ins)
+      and Ch 9 D (cesa109: Sam is watching TV + Pratham is watching TV → Sam and Pratham are watching TV). Sections:
+      is for one, are for many (children/feet are many, bus is one), names joined with and → are, there is / there are,
+      is/are + -ing for now (with the drop-e and double-consonant spelling tips, each with a why), a tip for
+      I am / you are / he-she-it is / we-they are. Left for class 4: was / were and was / were + -ing — a NOTE box at
+      the end of 9.5 and the subtitle say so; the title keeps "was, were" for the later ⭐ Class 4 part.
+      check_notes: 0 problems, 0 soft warnings. check_tests: 0 problems. Browser: figures load, Hardest test opens.
+    - Learning: the book-pointer check flags any "The book …" sentence, even "The book is on the table" — use another
+      object in grammar examples. Coloured parts of a word in a figure: `grammar_early_4.py` has a `Fig` subclass and
+      `hl()` that turn `[[#colour|text]]` into a `<tspan>`, so a word stays one piece of text (separate f.text() pieces
+      leave gaps, since text widths are only estimated); `say()` in `grammar_early_9.py` also keeps such a line's width
+      inside the frame.
+
+  - [x] Lesson 6 action-words (C)
+    - 2026-12-08: `content/grammar-early/notes/6.action-words.md` (22 Check yourself in 4 sets + 12 exercises, ~3,360 words,
+      4 figures from `grammar_early_6.py`: sort_words (action / not-action boxes, asserted against an "I can ___" list),
+      spot_action (sentence with the two action words boxed), word_search (7×7 grid built from a placement table; asserts
+      each hidden word reads right and appears exactly once), who_does_what (animal → action matching lines)) and its test
+      (40 questions). Book: Santoor 3 Ch 1 Let us learn A–B (circle action words in a mixed list; word-search grid) and the
+      Ch 3 "Fun with Words" rhyme (animals and what they do; teacher note: spot the action words). We added: the "I can ___"
+      test with its why, "What does someone do?" to find the action word in a sentence, a note that *eats/eating* are still
+      action words, quiet actions (sit, listen), choosing the action word that fits a gap, our own rhyme and grid.
+      Left for class 4: adverbs (how an action is done), naming/action word pairs. Book slips: none found.
+      check_notes: 0 problems, 0 soft warnings. check_tests: 0 problems. Browser: 4 figures load, 34 answers render, no
+      console errors.
+  - [x] Lesson 10 yesterday-words (C)
+    - 2026-12-08: `content/grammar-early/notes/10.yesterday-words.md` (21 Check yourself in 4 sets + 12 exercises, ~3,120 words,
+      3 figures from `grammar_early_10.py`: today_yesterday (two sentences differing only in Today/Yesterday and walk/walked),
+      ed_rules (three spelling columns, every past form made by one `past()` function and asserted to sit under the rule it
+      used), clue_words (time line: past clue words vs now clue words)) and its test (40 questions). Book: Santoor 3 Ch 2
+      Let us learn A (lived, loved, played, gathered, thanked end in -ed and already happened; add -ed to walk, play, talk,
+      ask, touch; teacher note: recall what you did the day before). We added: clue words (yesterday, last night, ago vs
+      today, every day), the three -ed sounds (t/d/id) all spelt -ed, two simple spelling rules with reasons — ends in e →
+      add only -d (the book's own lived/loved) and short one-vowel words double the last letter (the story's slipped/hugged;
+      "hopped vs hoped" as the why) — and a "yesterday diary". Left for class 4: irregular past (go/went, eat/ate — we only
+      warn there is no "goed"), consonant + y → -ied (cry/cried; kept out of all examples), was/were + -ing.
+      Book slips: none found. check_notes: 0 problems, 0 soft warnings. check_tests: 0 problems. Browser: 3 figures load,
+      33 answers render, Harder test opens with 10 questions.
+  - [x] Lesson 12 joining-words (C)
+    - 2026-12-08: `content/grammar-early/notes/12.joining-words.md` (21 Check yourself in 4 sets + 12 exercises, ~2,970 words,
+      3 figures from `grammar_early_12.py`: and_pairs (matching pairs, asserted to be a shuffle of the same partners),
+      join_sentences (two sentences → one; the joined sentence is built by a `join()` rule and asserted to equal the text),
+      and_or_but (four rows; asserts the joining word is *and* when both parts point the same way and *but* when opposite))
+      and its test (40 questions). Book: Santoor 3 Ch 4 Let us learn (and links two words: run and skip; combine give/take,
+      sing/dance, eat/drink, catch/throw), Ch 2 Let us learn B (things that go together as *and* pairs); Mridang 2 Ch 2
+      Let us write C (join two sentences with *and*, one part the same) and Ch 13 Let us write C (join with *but*).
+      We added: "say the same part only once" with its why, commas + *and* for three things (the class 2 story's
+      "rags, paper and wool"), the *is → are* trap when two people are joined (points to lesson 9), "same way → and,
+      opposite way → but". Marked "For classes 2 and 3"; `add_entry.py` registers class 3 only, so the class 2 manifest
+      entry is still to do when class 2 is set up. Left for class 4: because, so, or, when. Book slips: none found.
+      check_notes: 0 problems, 0 soft warnings. check_tests: 0 problems (440 questions over the whole set at the time).
+      Browser: 3 figures load, 33 answers render.
+    - Learning: in sentence figures, draw each word with `f.label()`, not `f.text()` — `text()` only tracks the word's
+      centre, so the first and last words of a sentence get clipped at the frame edge (lesson 3's spot_the_names gets away
+      with it because its end words sit in boxes). The lessons are ~3,000–3,400 words (pilot ~4,900) — the topics are
+      smaller and there are no ⭐ class 4 sections yet; every soft measure is at or above half the pilot's.
+
+  - [x] Lesson 7 describing-words (D)
+    - 2026-12-08: `content/grammar-early/notes/7.describing-words.md` (24 Check yourself + 12 exercises, ~4,100 words,
+      4 figures from `grammar_early_7.py`: word_pairs (describing → naming word arrows), kinds (colour/size/taste/feel
+      chart), big_and_small (big/small ball, tall/short tree — sizes asserted), laddoo (six describing words round a
+      laddoo)) and its test (40 questions). Sections: words that tell more; where the word sits (before the naming word,
+      or after is/are); colour, size, shape, taste, feel (+ what it's made of); words for what a person is like, worked
+      out from what they do (kind, generous, greedy, selfish, brave, polite, lazy, honest); making sentences better.
+      Book: Santoor 3 Ch 5 (cesa105 Let us learn A — happy boy, pretty doll; add a word to a naming word), Ch 7 (cesa107
+      — words about a laddoo), Ch 9 (cesa109 B–C — kind, greedy, generous; brave, polite, selfish, lazy). Added: the
+      "What kind of ___?" test, the two positions, the senses idea. Left for class 4: -er / -est.
+      Book slips: Ch 5 says "red, talking and blue" tell about the naming words, but its example row is "happy boy,
+      pretty doll, blue frock, red cap" (no "talking"; "talking" is only in the picture/story). Ch 9 C: "Advait is
+      always lying in bed… She is ___" — Advait is usually a boy's name (lesson 8 turns this into a warning that a
+      name alone doesn't always tell boy or girl).
+      check_notes: 0 problems, 0 soft warnings. check_tests: 0 problems. Browser: all 4 figures load, answers open.
+  - [x] Lesson 8 he-she-words (D) — title "8. He, she and it"
+    - 2026-12-08: `content/grammar-early/notes/8.he-she-words.md` (19 Check yourself + 12 exercises, ~3,200 words,
+      3 figures from `grammar_early_8.py`: point_back (arrows from She/He/it back to the word each stands for),
+      family (Dadaji, Dadi, Raju, Riya, cat, ball tagged he/she/it), he_she_it (three-column chart); every pronoun in
+      the pictures is computed from one boy/girl/thing table) and its test (40 questions). Sections: why we need
+      he/she/it; he for a boy or man, she for a girl or woman; it for a thing or an animal (pets/story characters
+      may be he/she — Chanda Mama tip); say the name first, and use the name again when two people could fit.
+      Book: Santoor 3 Ch 6 (cesa106 Let us learn A — she for Meena, he for the boy; fill in he/she). "It" is taught
+      because the same book lines use it for the boat. Left for class 4: they, I/we/you, him/her/them.
+      check_notes: 0 problems, 0 soft warnings. check_tests: 0 problems. Browser: 3 figures load, answers open.
+  - [x] Lesson 11 where-words (D)
+    - 2026-12-08: `content/grammar-early/notes/11.where-words.md` (15 Check yourself + 12 exercises, ~3,000 words,
+      3 figures from `grammar_early_11.py`: in_on_under (one ball, one box, three places), room (notebook and cup on
+      a table, pencils in the cup, cat under the table, ball in a box, books on a shelf), here_there (near bag vs far
+      ball); every in/on/under label is computed from the drawn geometry by `where()` and asserted, and "here" is
+      asserted nearer than "there") and its test (40 questions). Sections: in, on, under (with the "does it have an
+      inside?" test; on/in the shelf vs cupboard); answering "Where is …?" in a full sentence (thing + is/are + where
+      word + place); here and there (depend on who is speaking).
+      Book: Santoor 3 Ch 6 (cesa106 Let us learn B — in/on/under in a room picture: bat/bed, bag/chair, ball/box,
+      car/table, books/shelves), Ch 11 (cesa111 "Here and There" — near vs far from the speaker; fill in). Only
+      in/on/under are taught as position words; near/behind (from the stories) get one NOTE line. Left for class 4:
+      between, beside, behind, in front of, over, above, below…
+      check_notes: 0 problems, 0 soft warnings (an early "% answers with steps" warning was fixed by giving 9
+      answers numbered steps). check_tests: 0 problems. Browser: 3 figures load, a test page (11, Hardest) loads,
+      no console errors.
+    - Learning: `check_notes` bans "the book" even for a real book in a figure or sentence ("Where is the book?") —
+      use *notebook* / *storybook* or another object. Also: the checker doesn't notice a figure that is generated but
+      never embedded — grep the notes for every SVG the script writes.
 - [ ] **Class 4 English** — only after class 3 is done; adds the ⭐ Class 4 parts to lessons 1, 2, 4–13 (lesson 6's
   adverbs, lesson 7's -er/-est, lesson 9's *was/were*, lesson 10's irregular past…) and lists them in its manifest.
 - [ ] **Class 2 English** — only after class 4 is done; lessons 1, 2, 12, 13, with **Class 2** sections where class 2

@@ -1,0 +1,421 @@
+{
+ "title": "13. Word friends",
+ "tests": [
+  {
+   "q": [
+    {
+     "t": "What is the opposite of <em>hot</em>?",
+     "o": [
+      "cold",
+      "warm",
+      "big",
+      "wet"
+     ],
+     "e": "hot and cold are the two ends of how warm something is."
+    },
+    {
+     "t": "What is the opposite of <em>up</em>?",
+     "o": [
+      "down",
+      "in",
+      "on",
+      "over"
+     ],
+     "e": "up is towards the sky; down is towards the ground."
+    },
+    {
+     "t": "What is the opposite of <em>big</em>?",
+     "o": [
+      "small",
+      "fat",
+      "tall",
+      "red"
+     ],
+     "e": "big and small are both about size."
+    },
+    {
+     "t": "What is the opposite of <em>happy</em>?",
+     "o": [
+      "sad",
+      "glad",
+      "kind",
+      "good"
+     ],
+     "e": "happy and sad are both about feelings."
+    },
+    {
+     "t": "What is the opposite of <em>open</em>?",
+     "o": [
+      "shut",
+      "big",
+      "out",
+      "full"
+     ],
+     "e": "open ↔ shut (closed)."
+    },
+    {
+     "t": "<em>rain</em> + <em>bow</em> = ?",
+     "o": [
+      "rainbow",
+      "rain bow",
+      "bowrain",
+      "rainbowl"
+     ],
+     "e": "Two words join with no space."
+    },
+    {
+     "t": "<em>news</em> + <em>paper</em> = ?",
+     "o": [
+      "newspaper",
+      "news paper",
+      "papernews",
+      "newpaper"
+     ],
+     "e": "newspaper — a paper that brings news."
+    },
+    {
+     "t": "<em>sun</em> + <em>flower</em> = ?",
+     "o": [
+      "sunflower",
+      "sun flower",
+      "flowersun",
+      "sunflour"
+     ],
+     "e": "A big yellow flower that faces the sun."
+    },
+    {
+     "t": "A see-saw has a watermelon on one side and grapes on the other. The watermelon is heavy. The grapes are …",
+     "o": [
+      "light",
+      "heavy",
+      "dark",
+      "big"
+     ],
+     "e": "heavy ↔ light."
+    },
+    {
+     "t": "What is the opposite of <em>in</em>?",
+     "o": [
+      "out",
+      "on",
+      "under",
+      "up"
+     ],
+     "e": "in (inside) ↔ out (outside)."
+    }
+   ]
+  },
+  {
+   "q": [
+    {
+     "t": "a <em>thick</em> book → a ___ book",
+     "o": [
+      "thin",
+      "fat",
+      "small",
+      "short"
+     ],
+     "e": "thick ↔ thin for a book."
+    },
+    {
+     "t": "a <em>slow</em> tortoise → a ___ rabbit",
+     "o": [
+      "fast",
+      "slow",
+      "big",
+      "white"
+     ],
+     "e": "slow ↔ fast — both about speed."
+    },
+    {
+     "t": "soft cotton → ___ rock",
+     "o": [
+      "hard",
+      "soft",
+      "heavy",
+      "big"
+     ],
+     "e": "soft ↔ hard — how it feels when you press it."
+    },
+    {
+     "t": "a <em>long</em> journey → a ___ journey",
+     "o": [
+      "short",
+      "tall",
+      "small",
+      "slow"
+     ],
+     "e": "long ↔ short."
+    },
+    {
+     "t": "a <em>clean</em> floor → a ___ floor",
+     "o": [
+      "dirty",
+      "new",
+      "wet",
+      "dark"
+     ],
+     "e": "clean ↔ dirty."
+    },
+    {
+     "t": "<em>basket</em> + <em>ball</em> = ?",
+     "o": [
+      "basketball",
+      "basket ball",
+      "ballbasket",
+      "basketbal"
+     ],
+     "e": "A ball you throw into a basket."
+    },
+    {
+     "t": "<em>earth</em> + <em>worm</em> = ?",
+     "o": [
+      "earthworm",
+      "earth worm",
+      "wormearth",
+      "earthwarm"
+     ],
+     "e": "A worm that lives in the earth (soil)."
+    },
+    {
+     "t": "Which word joins with <em>rain</em> to make something you wear?",
+     "o": [
+      "coat",
+      "bow",
+      "drop",
+      "fall"
+     ],
+     "e": "raincoat — a coat for the rain."
+    },
+    {
+     "t": "Split <em>classroom</em> into two words.",
+     "o": [
+      "class + room",
+      "clas + sroom",
+      "classr + oom",
+      "cla + ssroom"
+     ],
+     "e": "A room where a class sits."
+    },
+    {
+     "t": "Match: <em>day</em> ↔ ?",
+     "o": [
+      "night",
+      "morning",
+      "sun",
+      "week"
+     ],
+     "e": "day and night are the two ends of the time of day."
+    }
+   ]
+  },
+  {
+   "q": [
+    {
+     "t": "Which pair is NOT a pair of opposites?",
+     "o": [
+      "red – tall",
+      "big – small",
+      "hot – cold",
+      "early – late"
+     ],
+     "e": "red is about colour and tall is about height — two different ideas."
+    },
+    {
+     "t": "Opposite of <em>light</em> in <em>a light bag</em>?",
+     "o": [
+      "heavy",
+      "dark",
+      "small",
+      "full"
+     ],
+     "e": "Here light is about weight, so the other end is heavy."
+    },
+    {
+     "t": "Opposite of <em>light</em> in <em>a light room</em>?",
+     "o": [
+      "dark",
+      "heavy",
+      "small",
+      "empty"
+     ],
+     "e": "Here light is about brightness, so the other end is dark."
+    },
+    {
+     "t": "Opposite of <em>short</em> in <em>a short boy</em>?",
+     "o": [
+      "tall",
+      "long",
+      "big",
+      "fat"
+     ],
+     "e": "For a person, short is about height: short ↔ tall."
+    },
+    {
+     "t": "Opposite of <em>short</em> in <em>a short pencil</em>?",
+     "o": [
+      "long",
+      "tall",
+      "thick",
+      "big"
+     ],
+     "e": "For a pencil, short ↔ long."
+    },
+    {
+     "t": "Which is written correctly?",
+     "o": [
+      "I read the newspaper.",
+      "I read the news paper.",
+      "I read the News Paper.",
+      "I read the newspapper."
+     ],
+     "e": "A joined word has no space."
+    },
+    {
+     "t": "Which does NOT make a real word with <em>sun</em>?",
+     "o": [
+      "chair",
+      "set",
+      "rise",
+      "light"
+     ],
+     "e": "sunset, sunrise, sunlight — but not 'sunchair'."
+    },
+    {
+     "t": "What does <em>sunrise</em> mean?",
+     "o": [
+      "the time the sun comes up",
+      "the time the sun goes down",
+      "light from the sun",
+      "glasses for the sun"
+     ],
+     "e": "The sun rises (comes up) in the morning."
+    },
+    {
+     "t": "In <em>football</em>, which word tells WHAT KIND of thing it is?",
+     "o": [
+      "ball",
+      "foot",
+      "both",
+      "neither"
+     ],
+     "e": "It is a ball — one you kick with your foot."
+    },
+    {
+     "t": "<em>tooth</em> + ___ = what you clean your teeth with",
+     "o": [
+      "brush",
+      "ball",
+      "paper",
+      "fly"
+     ],
+     "e": "toothbrush — a brush for your teeth."
+    }
+   ]
+  },
+  {
+   "q": [
+    {
+     "t": "Opposite of <em>old</em> in <em>an old man</em>?",
+     "o": [
+      "young",
+      "new",
+      "small",
+      "short"
+     ],
+     "e": "For age, old ↔ young."
+    },
+    {
+     "t": "Opposite of <em>old</em> in <em>an old shirt</em>?",
+     "o": [
+      "new",
+      "young",
+      "clean",
+      "big"
+     ],
+     "e": "For things, old ↔ new."
+    },
+    {
+     "t": "Why are <em>big</em> and <em>red</em> not opposites?",
+     "o": [
+      "They are about different ideas — size and colour",
+      "They are both short words",
+      "Red is not a word",
+      "Big has no opposite"
+     ],
+     "e": "Opposites are two ends of the SAME idea."
+    },
+    {
+     "t": "Which word should have a capital letter?",
+     "o": [
+      "Sunday",
+      "sunset",
+      "sunlight",
+      "sunflower"
+     ],
+     "e": "Sunday is the name of a day — a special name."
+    },
+    {
+     "t": "Which sentence uses opposites to compare two things?",
+     "o": [
+      "The tortoise is slow, but the rabbit is fast.",
+      "The rabbit is fast and white.",
+      "The tortoise eats grass.",
+      "The rabbit is very fast."
+     ],
+     "e": "slow and fast are opposites, used side by side."
+    },
+    {
+     "t": "Split <em>playground</em> and say what it means.",
+     "o": [
+      "play + ground — a ground where you play",
+      "pla + yground — a yard",
+      "play + round — a round game",
+      "playg + round — a park"
+     ],
+     "e": "The second word (ground) says what kind of place; the first (play) says which."
+    },
+    {
+     "t": "Which is a real joined word?",
+     "o": [
+      "homework",
+      "workhome",
+      "home work",
+      "homwork"
+     ],
+     "e": "home + work = homework — work you do at home."
+    },
+    {
+     "t": "Which group are ALL real words made with <em>snow</em>?",
+     "o": [
+      "snowman, snowball, snowflake",
+      "snowman, snowchair, snowball",
+      "snowpen, snowflake, snowball",
+      "snowcat, snowman, snowdog"
+     ],
+     "e": "snowman, snowball and snowflake are all real words."
+    },
+    {
+     "t": "Opposite of <em>dark</em> in <em>a dark night</em>?",
+     "o": [
+      "bright",
+      "heavy",
+      "short",
+      "old"
+     ],
+     "e": "Here dark is about brightness, so the other end is bright."
+    },
+    {
+     "t": "Which pair are BOTH correct opposites of <em>thin</em>?",
+     "o": [
+      "fat (for a dog) and thick (for a book)",
+      "fat and tall",
+      "thick and long",
+      "big and heavy"
+     ],
+     "e": "A thin dog ↔ fat dog; a thin book ↔ thick book."
+    }
+   ]
+  }
+ ]
+}

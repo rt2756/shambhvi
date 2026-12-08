@@ -1,0 +1,421 @@
+{
+ "title": "10. Yesterday words",
+ "tests": [
+  {
+   "q": [
+    {
+     "t": "walk + ed = ?",
+     "o": [
+      "walked",
+      "walkd",
+      "walkked",
+      "walks"
+     ],
+     "e": "Most action words just add -ed: walked."
+    },
+    {
+     "t": "play + ed = ?",
+     "o": [
+      "played",
+      "playd",
+      "playyed",
+      "plaied"
+     ],
+     "e": "Just add -ed: played. Never double a y."
+    },
+    {
+     "t": "A yesterday word tells about something that …",
+     "o": [
+      "already happened",
+      "is happening now",
+      "will happen tomorrow",
+      "never happens"
+     ],
+     "e": "-ed means the action is over."
+    },
+    {
+     "t": "Which is a yesterday word?",
+     "o": [
+      "jumped",
+      "jump",
+      "jumps",
+      "jumping"
+     ],
+     "e": "jumped has the -ed tail — it already happened."
+    },
+    {
+     "t": "Which clue word points to the past?",
+     "o": [
+      "yesterday",
+      "today",
+      "now",
+      "every day"
+     ],
+     "e": "Yesterday is before now."
+    },
+    {
+     "t": "ask + ed = ?",
+     "o": [
+      "asked",
+      "askd",
+      "askked",
+      "askes"
+     ],
+     "e": "Just add -ed: asked."
+    },
+    {
+     "t": "help + ed = ?",
+     "o": [
+      "helped",
+      "helpd",
+      "helpped",
+      "helps"
+     ],
+     "e": "Just add -ed: helped."
+    },
+    {
+     "t": "Most yesterday words end in …",
+     "o": [
+      "-ed",
+      "-ing",
+      "-s",
+      "-ly"
+     ],
+     "e": "walk → walked, play → played: the ending is -ed."
+    },
+    {
+     "t": "Choose: <em>Yesterday I ___ cricket.</em>",
+     "o": [
+      "played",
+      "play",
+      "plays",
+      "playing"
+     ],
+     "e": "‘Yesterday’ points to the past, so use the -ed word."
+    },
+    {
+     "t": "Which tells about something already over?",
+     "o": [
+      "Riya painted a flower.",
+      "Riya paints a flower.",
+      "Riya is painting a flower.",
+      "Riya can paint a flower."
+     ],
+     "e": "painted has -ed, so the painting is finished."
+    }
+   ]
+  },
+  {
+   "q": [
+    {
+     "t": "dance → ?",
+     "o": [
+      "danced",
+      "danceed",
+      "dancced",
+      "dancing"
+     ],
+     "e": "dance already ends in e, so add only -d."
+    },
+    {
+     "t": "smile → ?",
+     "o": [
+      "smiled",
+      "smileed",
+      "smilled",
+      "smiles"
+     ],
+     "e": "Ends in e — add only -d."
+    },
+    {
+     "t": "Choose: <em>Last night we ___ a film.</em>",
+     "o": [
+      "watched",
+      "watch",
+      "watches",
+      "watching"
+     ],
+     "e": "‘Last night’ is the past — use the -ed word."
+    },
+    {
+     "t": "Choose: <em>Every day Dadi ___ the plants.</em>",
+     "o": [
+      "waters",
+      "watered",
+      "waterred",
+      "watering"
+     ],
+     "e": "‘Every day’ is a habit, not over — no -ed."
+    },
+    {
+     "t": "like → ?",
+     "o": [
+      "liked",
+      "likeed",
+      "likked",
+      "likes"
+     ],
+     "e": "Ends in e — add only -d."
+    },
+    {
+     "t": "Which clue word does NOT point to the past?",
+     "o": [
+      "every day",
+      "last week",
+      "two days ago",
+      "yesterday"
+     ],
+     "e": "Every day means again and again, now too."
+    },
+    {
+     "t": "touch + ed = ?",
+     "o": [
+      "touched",
+      "touchd",
+      "touchhed",
+      "touchs"
+     ],
+     "e": "Just add -ed: touched."
+    },
+    {
+     "t": "Find the yesterday word: <em>The puppy barked at the cat.</em>",
+     "o": [
+      "barked",
+      "puppy",
+      "cat",
+      "the"
+     ],
+     "e": "barked = bark + ed. It already happened."
+    },
+    {
+     "t": "Choose: <em>Two days ago it ___ a lot.</em>",
+     "o": [
+      "rained",
+      "rain",
+      "rains",
+      "raining"
+     ],
+     "e": "‘Two days ago’ is before now — use rained."
+    },
+    {
+     "t": "love → ?",
+     "o": [
+      "loved",
+      "loveed",
+      "lovved",
+      "loves"
+     ],
+     "e": "Ends in e — add only -d."
+    }
+   ]
+  },
+  {
+   "q": [
+    {
+     "t": "hop → ?",
+     "o": [
+      "hopped",
+      "hoped",
+      "hopeed",
+      "hops"
+     ],
+     "e": "hop is short with one vowel — double the p. ‘hoped’ is a different word!"
+    },
+    {
+     "t": "clap → ?",
+     "o": [
+      "clapped",
+      "claped",
+      "clapd",
+      "claps"
+     ],
+     "e": "Short word, one vowel, one last letter — double it: clapped."
+    },
+    {
+     "t": "hug → ?",
+     "o": [
+      "hugged",
+      "huged",
+      "hugd",
+      "hugs"
+     ],
+     "e": "Double the g to keep the short u: hugged."
+    },
+    {
+     "t": "Which is spelt right?",
+     "o": [
+      "stopped",
+      "stoped",
+      "stopd",
+      "stopeed"
+     ],
+     "e": "stop is short — double the p: stopped."
+    },
+    {
+     "t": "Which is spelt right?",
+     "o": [
+      "jumped",
+      "jumpped",
+      "jumpd",
+      "jumpeed"
+     ],
+     "e": "jump ends in two letters after the vowel (m, p), so it doesn’t double."
+    },
+    {
+     "t": "Find the mistake: <em>Last Sunday we paint the wall.</em>",
+     "o": [
+      "paint should be painted",
+      "Sunday should be small",
+      "wall should be walls",
+      "nothing is wrong"
+     ],
+     "e": "‘Last Sunday’ is the past, so paint needs -ed."
+    },
+    {
+     "t": "Which word follows the ‘add only -d’ rule?",
+     "o": [
+      "bake",
+      "cook",
+      "clap",
+      "kick"
+     ],
+     "e": "bake ends in e, so bake → baked."
+    },
+    {
+     "t": "Which word doubles its last letter?",
+     "o": [
+      "skip",
+      "cook",
+      "play",
+      "help"
+     ],
+     "e": "skip is short: s-k-i-p, one vowel, one last letter → skipped."
+    },
+    {
+     "t": "Why does <em>hop</em> become <em>hopped</em>, not <em>hoped</em>?",
+     "o": [
+      "The double p keeps the short ‘o’ sound",
+      "Because p is a vowel",
+      "Because hop ends in e",
+      "There is no reason"
+     ],
+     "e": "‘hoped’ says the long o of hope — a different word."
+    },
+    {
+     "t": "How many yesterday words? <em>Moti followed Badal and barked loudly.</em>",
+     "o": [
+      "2",
+      "1",
+      "3",
+      "0"
+     ],
+     "e": "followed and barked — both end in -ed."
+    }
+   ]
+  },
+  {
+   "q": [
+    {
+     "t": "Change to yesterday: <em>I cook rice.</em>",
+     "o": [
+      "I cooked rice.",
+      "I cookked rice.",
+      "I cookd rice.",
+      "I cooks rice."
+     ],
+     "e": "cook just adds -ed."
+    },
+    {
+     "t": "Change to yesterday: <em>Papa cleans the kitchen.</em>",
+     "o": [
+      "Papa cleaned the kitchen.",
+      "Papa cleanned the kitchen.",
+      "Papa cleaneds the kitchen.",
+      "Papa clean the kitchen."
+     ],
+     "e": "Drop the -s and add -ed: cleaned."
+    },
+    {
+     "t": "Which word should NOT get -ed?",
+     "o": [
+      "go",
+      "walk",
+      "play",
+      "jump"
+     ],
+     "e": "go changes in its own way (you’ll learn it in class 4). There is no ‘goed’."
+    },
+    {
+     "t": "Which sentence is correct?",
+     "o": [
+      "Yesterday I played with my friends.",
+      "Yesterday I play with my friends.",
+      "Yesterday I playd with my friends.",
+      "Yesterday I playyed with my friends."
+     ],
+     "e": "‘Yesterday’ needs the -ed word, spelt played."
+    },
+    {
+     "t": "Which list follows ‘add only -d’?",
+     "o": [
+      "bake, like, live",
+      "jump, kick, help",
+      "hop, clap, hug",
+      "play, walk, ask"
+     ],
+     "e": "bake, like and live all end in e."
+    },
+    {
+     "t": "Which list doubles the last letter?",
+     "o": [
+      "stop, skip, hug",
+      "jump, kick, help",
+      "bake, smile, like",
+      "play, ask, talk"
+     ],
+     "e": "Short words with one vowel and one last letter double it."
+    },
+    {
+     "t": "Fill in: <em>On Sunday we ___ (visit) the zoo.</em>",
+     "o": [
+      "visited",
+      "visit",
+      "visitted",
+      "visitd"
+     ],
+     "e": "visit + ed = visited. Sunday is over."
+    },
+    {
+     "t": "In a story about yesterday, the action words should …",
+     "o": [
+      "all be yesterday words",
+      "all be ‘now’ words",
+      "be mixed",
+      "have -ing"
+     ],
+     "e": "Keep the whole story in the past so it doesn’t get mixed up."
+    },
+    {
+     "t": "Which is wrong?",
+     "o": [
+      "danceed",
+      "danced",
+      "smiled",
+      "liked"
+     ],
+     "e": "dance ends in e — add only -d, so ‘danceed’ has one e too many."
+    },
+    {
+     "t": "Change to yesterday: <em>We smile.</em>",
+     "o": [
+      "We smiled.",
+      "We smileed.",
+      "We smilled.",
+      "We smiles."
+     ],
+     "e": "smile ends in e — add only -d."
+    }
+   ]
+  }
+ ]
+}

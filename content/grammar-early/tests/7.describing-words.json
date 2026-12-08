@@ -1,0 +1,421 @@
+{
+ "title": "7. Describing words",
+ "tests": [
+  {
+   "q": [
+    {
+     "t": "Which word is a describing word?",
+     "o": [
+      "red",
+      "cap",
+      "run",
+      "Riya"
+     ],
+     "e": "‘red’ tells us more about a thing — its colour. Cap and Riya are naming words; run is an action."
+    },
+    {
+     "t": "A describing word tells more about a …",
+     "o": [
+      "naming word",
+      "full stop",
+      "number",
+      "capital letter"
+     ],
+     "e": "A describing word tells what a naming word is like — <em>a red cap</em>."
+    },
+    {
+     "t": "Find the describing word: <em>a happy boy</em>",
+     "o": [
+      "happy",
+      "boy",
+      "a",
+      "none"
+     ],
+     "e": "What kind of boy? Happy. ‘boy’ is the naming word."
+    },
+    {
+     "t": "Find the describing word: <em>a blue frock</em>",
+     "o": [
+      "blue",
+      "frock",
+      "a",
+      "none"
+     ],
+     "e": "What kind of frock? Blue — it tells the colour."
+    },
+    {
+     "t": "Which is a colour word?",
+     "o": [
+      "green",
+      "sweet",
+      "soft",
+      "tall"
+     ],
+     "e": "Green is a colour you see with your eyes."
+    },
+    {
+     "t": "Which is a taste word?",
+     "o": [
+      "sour",
+      "round",
+      "white",
+      "long"
+     ],
+     "e": "You find out that a lemon is sour with your tongue."
+    },
+    {
+     "t": "Which is a size word?",
+     "o": [
+      "big",
+      "salty",
+      "yellow",
+      "cold"
+     ],
+     "e": "Big tells us how large a thing is."
+    },
+    {
+     "t": "Which is a feel word?",
+     "o": [
+      "soft",
+      "red",
+      "bitter",
+      "tall"
+     ],
+     "e": "You feel that a pillow is soft with your hands."
+    },
+    {
+     "t": "Another name for a describing word is …",
+     "o": [
+      "adjective",
+      "noun",
+      "verb",
+      "letter"
+     ],
+     "e": "Big children call describing words adjectives."
+    },
+    {
+     "t": "Which word does NOT describe?",
+     "o": [
+      "jump",
+      "tall",
+      "hot",
+      "pretty"
+     ],
+     "e": "‘jump’ is something you do — an action word."
+    }
+   ]
+  },
+  {
+   "q": [
+    {
+     "t": "Find the describing word: <em>Maa cooked hot rice.</em>",
+     "o": [
+      "hot",
+      "Maa",
+      "cooked",
+      "rice"
+     ],
+     "e": "What kind of rice? Hot."
+    },
+    {
+     "t": "Find the describing word: <em>The cat sat on a soft cushion.</em>",
+     "o": [
+      "soft",
+      "cat",
+      "sat",
+      "cushion"
+     ],
+     "e": "What kind of cushion? Soft — it tells how it feels."
+    },
+    {
+     "t": "In <em>a tall tree</em>, which word does ‘tall’ tell about?",
+     "o": [
+      "tree",
+      "a",
+      "tall",
+      "none"
+     ],
+     "e": "Tall tells what the tree is like."
+    },
+    {
+     "t": "Which is correct?",
+     "o": [
+      "a black dog",
+      "a dog black",
+      "black a dog",
+      "dog a black"
+     ],
+     "e": "In English the describing word comes before the naming word."
+    },
+    {
+     "t": "Choose the true word: <em>A lemon is ___.</em>",
+     "o": [
+      "sour",
+      "sweet",
+      "blue",
+      "soft as a pillow"
+     ],
+     "e": "A lemon tastes sour."
+    },
+    {
+     "t": "Choose the true word: <em>Ice is ___.</em>",
+     "o": [
+      "cold",
+      "hot",
+      "spicy",
+      "salty"
+     ],
+     "e": "Ice is always cold — hot ice would melt!"
+    },
+    {
+     "t": "A person who says ‘please’ and ‘thank you’ is …",
+     "o": [
+      "polite",
+      "lazy",
+      "greedy",
+      "selfish"
+     ],
+     "e": "Good manners make a person polite."
+    },
+    {
+     "t": "A person who is not afraid to help in danger is …",
+     "o": [
+      "brave",
+      "lazy",
+      "greedy",
+      "selfish"
+     ],
+     "e": "Doing something hard and dangerous to help shows bravery."
+    },
+    {
+     "t": "Which word tells the shape of a laddoo?",
+     "o": [
+      "round",
+      "sweet",
+      "soft",
+      "tasty"
+     ],
+     "e": "Round is a shape — like a ball."
+    },
+    {
+     "t": "Ask “What kind of ___?” to find a …",
+     "o": [
+      "describing word",
+      "action word",
+      "full stop",
+      "special name"
+     ],
+     "e": "The answer to “What kind of cap?” (red) is the describing word."
+    }
+   ]
+  },
+  {
+   "q": [
+    {
+     "t": "Find BOTH describing words: <em>The little girl is sleepy.</em>",
+     "o": [
+      "little, sleepy",
+      "girl, sleepy",
+      "little, girl",
+      "The, is"
+     ],
+     "e": "Little sits before girl; sleepy sits after is. Both tell about the girl."
+    },
+    {
+     "t": "Rewrite <em>The road is long.</em> with the describing word first.",
+     "o": [
+      "a long road",
+      "a road long",
+      "long is road",
+      "the is long road"
+     ],
+     "e": "Put ‘long’ just before ‘road’."
+    },
+    {
+     "t": "Rewrite <em>a clean room</em> with the describing word after ‘is’.",
+     "o": [
+      "The room is clean.",
+      "The clean is room.",
+      "Is the room clean room.",
+      "Room clean is."
+     ],
+     "e": "Name the thing, then is, then the describing word."
+    },
+    {
+     "t": "Arjun never shares his toys. He is …",
+     "o": [
+      "selfish",
+      "generous",
+      "polite",
+      "brave"
+     ],
+     "e": "Keeping everything for yourself and never sharing is selfish."
+    },
+    {
+     "t": "Bunty ate ten samosas and wanted more. He is …",
+     "o": [
+      "greedy",
+      "kind",
+      "brave",
+      "polite"
+     ],
+     "e": "Wanting more and more for yourself is greedy."
+    },
+    {
+     "t": "Uncle gave new books to every child in the school. He is …",
+     "o": [
+      "generous",
+      "greedy",
+      "lazy",
+      "selfish"
+     ],
+     "e": "Giving a lot to others is generous."
+    },
+    {
+     "t": "Neha stayed in bed all day and did no work. She is …",
+     "o": [
+      "lazy",
+      "brave",
+      "generous",
+      "polite"
+     ],
+     "e": "Doing nothing when there is work to do is lazy."
+    },
+    {
+     "t": "Which describing word is NOT true?",
+     "o": [
+      "a sour laddoo",
+      "a sweet laddoo",
+      "a round laddoo",
+      "a tasty laddoo"
+     ],
+     "e": "Laddoos are sweet, so ‘sour’ is not true."
+    },
+    {
+     "t": "Which word can tell what a kurta is made of?",
+     "o": [
+      "cotton",
+      "tall",
+      "sour",
+      "lazy"
+     ],
+     "e": "A kurta can be made of cotton cloth."
+    },
+    {
+     "t": "Is ‘red’ a naming word or a describing word in <em>Riya likes her red bag.</em>?",
+     "o": [
+      "describing word",
+      "naming word",
+      "action word",
+      "special name"
+     ],
+     "e": "What kind of bag? Red — it tells the bag’s colour."
+    }
+   ]
+  },
+  {
+   "q": [
+    {
+     "t": "Correct the mistake: <em>I have a pencil sharp.</em>",
+     "o": [
+      "I have a sharp pencil.",
+      "I have a pencil sharp.",
+      "I sharp have a pencil.",
+      "A sharp I have pencil."
+     ],
+     "e": "The describing word comes before the naming word."
+    },
+    {
+     "t": "Which describing word tells how a stone FEELS?",
+     "o": [
+      "rough",
+      "grey",
+      "big",
+      "round"
+     ],
+     "e": "You feel roughness with your hands. Grey is seen; big is size; round is shape."
+    },
+    {
+     "t": "Which pair are opposites?",
+     "o": [
+      "greedy – generous",
+      "kind – generous",
+      "brave – polite",
+      "big – large"
+     ],
+     "e": "A greedy person wants more for himself; a generous person gives more to others."
+    },
+    {
+     "t": "Which word does NOT tell how something feels?",
+     "o": [
+      "yellow",
+      "soft",
+      "rough",
+      "wet"
+     ],
+     "e": "You can’t feel a colour — you see it."
+    },
+    {
+     "t": "Find the describing word that tells about ‘beard’: <em>My old grandfather has a white beard.</em>",
+     "o": [
+      "white",
+      "old",
+      "grandfather",
+      "has"
+     ],
+     "e": "What kind of beard? White. (‘old’ tells about grandfather.)"
+    },
+    {
+     "t": "Gopal gave two of his bananas to a friend with no lunch. Which word fits him best?",
+     "o": [
+      "kind",
+      "lazy",
+      "greedy",
+      "selfish"
+     ],
+     "e": "Sharing with a friend in need shows he is kind."
+    },
+    {
+     "t": "Which sentence uses two describing words for ONE naming word?",
+     "o": [
+      "I saw a small brown dog.",
+      "I saw a dog and a cat.",
+      "The dog ran fast.",
+      "The dog barked at Riya."
+     ],
+     "e": "‘small’ and ‘brown’ both tell about the dog."
+    },
+    {
+     "t": "Which is the best sentence about a giraffe?",
+     "o": [
+      "A giraffe has a long neck.",
+      "A giraffe has a short neck.",
+      "A giraffe has a neck long.",
+      "A long has giraffe neck."
+     ],
+     "e": "True word (long), and it sits before the naming word (neck)."
+    },
+    {
+     "t": "Which word is the odd one out?",
+     "o": [
+      "sing",
+      "tall",
+      "soft",
+      "yellow"
+     ],
+     "e": "Tall, soft and yellow describe; sing is an action."
+    },
+    {
+     "t": "Which sentence does NOT make sense?",
+     "o": [
+      "I want a red.",
+      "I want a red kite.",
+      "The kite is red.",
+      "My red kite flies high."
+     ],
+     "e": "A red what? A describing word needs its naming word."
+    }
+   ]
+  }
+ ]
+}

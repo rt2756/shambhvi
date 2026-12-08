@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 658 220" width="658" height="220" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<line x1="14.0" y1="176.0" x2="644.0" y2="176.0" stroke="#8a969c" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="58.0,70.0 57.5,66.4 56.1,63.0 53.9,60.1 51.0,57.9 47.6,56.5 44.0,56.0 40.4,56.5 37.0,57.9 34.1,60.1 31.9,63.0 30.5,66.4 30.0,70.0 30.5,73.6 31.9,77.0 34.1,79.9 37.0,82.1 40.4,83.5 44.0,84.0 47.6,83.5 51.0,82.1 53.9,79.9 56.1,77.0 57.5,73.6" fill="#ffccbc" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="30.0,86.0 58.0,86.0 58.0,142.0 30.0,142.0" fill="#c8e6c9" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<line x1="37.0" y1="142.0" x2="37.0" y2="176.0" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="51.0" y1="142.0" x2="51.0" y2="176.0" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<text x="44.0" y="31.2" font-size="15" fill="#263238" text-anchor="start" font-weight="bold">“My bag is here.</text>
+<text x="44.0" y="51.2" font-size="15" fill="#263238" text-anchor="start" font-weight="bold">The ball is there.”</text>
+<polygon points="88.0,176.0 122.0,176.0 122.0,138.0 88.0,138.0" fill="#bbdefb" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="580.0,160.0 579.5,155.9 577.9,152.0 575.3,148.7 572.0,146.1 568.1,144.5 564.0,144.0 559.9,144.5 556.0,146.1 552.7,148.7 550.1,152.0 548.5,155.9 548.0,160.0 548.5,164.1 550.1,168.0 552.7,171.3 556.0,173.9 559.9,175.5 564.0,176.0 568.1,175.5 572.0,173.9 575.3,171.3 577.9,168.0 579.5,164.1" fill="#ef9a9a" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="105.0" y="205.6" font-size="16" fill="#2e7d32" text-anchor="middle" font-weight="bold">here = near me</text>
+<text x="564.0" y="205.6" font-size="16" fill="#c62828" text-anchor="middle" font-weight="bold">there = far from me</text>
+<line x1="144.0" y1="116.0" x2="534.0" y2="116.0" stroke="#8a969c" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="7 6"/>
+<line x1="533.6" y1="121.2" x2="541.0" y2="116.0" stroke="#8a969c" stroke-width="2" stroke-linecap="round"/>
+<line x1="533.6" y1="110.8" x2="541.0" y2="116.0" stroke="#8a969c" stroke-width="2" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 628 180" width="628" height="180" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<polygon points="14.0,134.0 294.0,134.0 294.0,14.0 14.0,14.0" fill="#c8e6c9" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="154.0" y="50.6" font-size="19" fill="#263238" text-anchor="middle" font-weight="bold">Telling sentence</text>
+<text x="154.0" y="93.0" font-size="20" fill="#263238" text-anchor="middle">The mango is sweet.</text>
+<text x="154.0" y="125.6" font-size="16" fill="#1565c0" text-anchor="middle" font-weight="bold">ends with a full stop  .</text>
+<polygon points="334.0,134.0 614.0,134.0 614.0,14.0 334.0,14.0" fill="#bbdefb" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="474.0" y="50.6" font-size="19" fill="#263238" text-anchor="middle" font-weight="bold">Asking sentence</text>
+<text x="474.0" y="93.0" font-size="20" fill="#263238" text-anchor="middle">Is the mango sweet?</text>
+<text x="474.0" y="125.6" font-size="16" fill="#1565c0" text-anchor="middle" font-weight="bold">ends with a question mark  ?</text>
+<text x="314.0" y="165.2" font-size="15" fill="#263238" text-anchor="middle">Same words — different order, different end mark</text>
+</svg>

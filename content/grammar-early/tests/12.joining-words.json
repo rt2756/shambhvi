@@ -1,0 +1,421 @@
+{
+ "title": "12. Joining words",
+ "tests": [
+  {
+   "q": [
+    {
+     "t": "Which word goes with <em>cup</em>?",
+     "o": [
+      "saucer",
+      "shoe",
+      "key",
+      "pen"
+     ],
+     "e": "A cup sits on a saucer: cup and saucer."
+    },
+    {
+     "t": "Which word goes with <em>bread</em>?",
+     "o": [
+      "butter",
+      "socks",
+      "lock",
+      "chair"
+     ],
+     "e": "We spread butter on bread: bread and butter."
+    },
+    {
+     "t": "Fill in: <em>needle ___ thread</em>",
+     "o": [
+      "and",
+      "but",
+      "the",
+      "is"
+     ],
+     "e": "‘and’ joins two things that go together."
+    },
+    {
+     "t": "Which word goes with <em>lock</em>?",
+     "o": [
+      "key",
+      "saucer",
+      "rice",
+      "paste"
+     ],
+     "e": "A key opens a lock: lock and key."
+    },
+    {
+     "t": "<em>and</em> and <em>but</em> are …",
+     "o": [
+      "joining words",
+      "naming words",
+      "action words",
+      "describing words"
+     ],
+     "e": "They join two words or two sentences."
+    },
+    {
+     "t": "Fill in: <em>sing ___ dance</em>",
+     "o": [
+      "and",
+      "but",
+      "on",
+      "a"
+     ],
+     "e": "Both are things you do at a party — join them with and."
+    },
+    {
+     "t": "Which word goes with <em>shoes</em>?",
+     "o": [
+      "socks",
+      "butter",
+      "thread",
+      "saucer"
+     ],
+     "e": "We wear socks inside our shoes."
+    },
+    {
+     "t": "Join: <em>eat, drink</em>",
+     "o": [
+      "eat and drink",
+      "eat but drink",
+      "eat drink",
+      "and eat drink"
+     ],
+     "e": "Put ‘and’ between the two words."
+    },
+    {
+     "t": "Which word goes with <em>dal</em>?",
+     "o": [
+      "rice",
+      "shoes",
+      "key",
+      "needle"
+     ],
+     "e": "We eat dal with rice."
+    },
+    {
+     "t": "Which word goes with <em>salt</em>?",
+     "o": [
+      "pepper",
+      "socks",
+      "lock",
+      "bat"
+     ],
+     "e": "Salt and pepper are both put on food."
+    }
+   ]
+  },
+  {
+   "q": [
+    {
+     "t": "Join: <em>Suresh went to the market. Gopal went to the market.</em>",
+     "o": [
+      "Suresh and Gopal went to the market.",
+      "Suresh went and Gopal to the market.",
+      "Suresh but Gopal went to the market.",
+      "Suresh went to the market and."
+     ],
+     "e": "Keep the different parts, put ‘and’ between them, say the same part once."
+    },
+    {
+     "t": "Join: <em>The cat sat on the mat. The dog sat on the mat.</em>",
+     "o": [
+      "The cat and the dog sat on the mat.",
+      "The cat sat and the dog on the mat.",
+      "The cat but the dog sat on the mat.",
+      "The cat and dog and sat on the mat."
+     ],
+     "e": "Say ‘sat on the mat’ only once."
+    },
+    {
+     "t": "Join: <em>I like to eat mangoes. I like to eat grapes.</em>",
+     "o": [
+      "I like to eat mangoes and grapes.",
+      "I like and to eat mangoes grapes.",
+      "I like to eat mangoes but grapes.",
+      "And I like to eat mangoes grapes."
+     ],
+     "e": "The different parts are at the end: mangoes, grapes."
+    },
+    {
+     "t": "Fill in: <em>Riya and Aman ___ happy.</em>",
+     "o": [
+      "are",
+      "is",
+      "am",
+      "was"
+     ],
+     "e": "Two people joined by ‘and’ — more than one, so ‘are’."
+    },
+    {
+     "t": "Write with commas: apples, bananas, grapes",
+     "o": [
+      "apples, bananas and grapes",
+      "apples and bananas and and grapes",
+      "apples, and bananas, grapes",
+      "and apples bananas grapes"
+     ],
+     "e": "Commas between, and ‘and’ before the last one."
+    },
+    {
+     "t": "Join: <em>There are tables in my class. There are chairs in my class.</em>",
+     "o": [
+      "There are tables and chairs in my class.",
+      "There are tables in my class and.",
+      "There are tables but chairs in my class.",
+      "There and are tables chairs in my class."
+     ],
+     "e": "Different: tables, chairs. Say the rest once."
+    },
+    {
+     "t": "When we join two sentences with <em>and</em>, the same part is said …",
+     "o": [
+      "only once",
+      "two times",
+      "three times",
+      "never"
+     ],
+     "e": "Saying it twice is slow — once is enough."
+    },
+    {
+     "t": "Join: <em>The monkey climbed the tree. The monkey ate a banana.</em>",
+     "o": [
+      "The monkey climbed the tree and ate a banana.",
+      "The monkey and the monkey climbed the tree ate a banana.",
+      "The monkey climbed but ate a banana.",
+      "The tree and the banana ate the monkey."
+     ],
+     "e": "Same: the monkey. Different: the two actions."
+    },
+    {
+     "t": "Join: <em>This ball has red dots. This ball has blue dots.</em>",
+     "o": [
+      "This ball has red and blue dots.",
+      "This ball and has red blue dots.",
+      "This ball has red but blue dots.",
+      "This ball has red dots and."
+     ],
+     "e": "Different: red, blue."
+    },
+    {
+     "t": "Find the mistake: <em>Meena and Tina is sisters.</em>",
+     "o": [
+      "is should be are",
+      "and should be but",
+      "sisters should be sister",
+      "Meena should be small"
+     ],
+     "e": "Two girls joined by ‘and’ need ‘are’."
+    }
+   ]
+  },
+  {
+   "q": [
+    {
+     "t": "Join: <em>I like milk. I don’t like tea.</em>",
+     "o": [
+      "I like milk, but I don’t like tea.",
+      "I like milk and I don’t like tea.",
+      "I like milk tea.",
+      "But I like milk I don’t like tea."
+     ],
+     "e": "A yes and a no go opposite ways — use but."
+    },
+    {
+     "t": "We use <em>but</em> when the second part …",
+     "o": [
+      "goes the other way",
+      "is the same",
+      "is a naming word",
+      "has a capital letter"
+     ],
+     "e": "but turns the sentence round."
+    },
+    {
+     "t": "Join: <em>My grandfather is old. He is strong.</em>",
+     "o": [
+      "My grandfather is old, but he is strong.",
+      "My grandfather is old and strong but.",
+      "My grandfather but old is strong.",
+      "My grandfather is old he is strong."
+     ],
+     "e": "Old — you expect weak. Strong is a surprise — but."
+    },
+    {
+     "t": "Join: <em>I wanted to go out. It was raining.</em>",
+     "o": [
+      "I wanted to go out, but it was raining.",
+      "I wanted to go out and it was raining but.",
+      "I wanted but to go out it was raining.",
+      "But I wanted it was raining."
+     ],
+     "e": "The rain went against what I wanted."
+    },
+    {
+     "t": "Choose: <em>The box is big ___ it is light.</em>",
+     "o": [
+      "but",
+      "and",
+      "the",
+      "a"
+     ],
+     "e": "Big boxes are usually heavy — light is a surprise."
+    },
+    {
+     "t": "Choose: <em>Raju ran fast ___ he missed the bus.</em>",
+     "o": [
+      "but",
+      "and",
+      "on",
+      "is"
+     ],
+     "e": "Running fast should catch the bus — missing it is a surprise."
+    },
+    {
+     "t": "Choose: <em>I can swim ___ my brother can’t.</em>",
+     "o": [
+      "but",
+      "and",
+      "so",
+      "is"
+     ],
+     "e": "can and can’t go opposite ways."
+    },
+    {
+     "t": "Which word often tells you to use <em>but</em>?",
+     "o": [
+      "don’t",
+      "and",
+      "the",
+      "very"
+     ],
+     "e": "A ‘don’t’ or ‘not’ part often goes against the other part."
+    },
+    {
+     "t": "Choose: <em>The mango looks green ___ it is sweet.</em>",
+     "o": [
+      "but",
+      "and",
+      "an",
+      "on"
+     ],
+     "e": "Green mangoes are usually sour — sweet is a surprise."
+    },
+    {
+     "t": "Choose: <em>I looked for my pencil ___ I could not find it.</em>",
+     "o": [
+      "but",
+      "and",
+      "a",
+      "the"
+     ],
+     "e": "I could not find it — that goes against what I wanted."
+    }
+   ]
+  },
+  {
+   "q": [
+    {
+     "t": "Choose: <em>The cake was soft ___ tasty.</em>",
+     "o": [
+      "and",
+      "but",
+      "or not",
+      "is"
+     ],
+     "e": "Both are good — same way, so and."
+    },
+    {
+     "t": "Choose: <em>The cake looked nice ___ it tasted bad.</em>",
+     "o": [
+      "but",
+      "and",
+      "a",
+      "so and"
+     ],
+     "e": "Nice and bad go opposite ways."
+    },
+    {
+     "t": "Choose: <em>It was hot ___ we were very thirsty.</em>",
+     "o": [
+      "and",
+      "but",
+      "a",
+      "the"
+     ],
+     "e": "Hot weather makes you thirsty — what you expect, same way."
+    },
+    {
+     "t": "Choose: <em>The puppy is small ___ it barks loudly.</em>",
+     "o": [
+      "but",
+      "and",
+      "is",
+      "an"
+     ],
+     "e": "A small puppy with a loud bark is a surprise."
+    },
+    {
+     "t": "Choose: <em>I washed my hands ___ ate my lunch.</em>",
+     "o": [
+      "and",
+      "but",
+      "is",
+      "on"
+     ],
+     "e": "Two things done one after another — nothing goes against anything."
+    },
+    {
+     "t": "Which sentence is right?",
+     "o": [
+      "The flower is pretty and it smells sweet.",
+      "The flower is pretty but it smells sweet.",
+      "The flower and is pretty smells sweet.",
+      "The flower is pretty, sweet but."
+     ],
+     "e": "Pretty and smelling sweet are both good — same way."
+    },
+    {
+     "t": "Which sentence is right?",
+     "o": [
+      "The bag is old, but it is still strong.",
+      "The bag is old and it is still strong but.",
+      "The bag but is old strong.",
+      "The bag is old and but strong."
+     ],
+     "e": "Old — you expect weak. Strong is a surprise — but."
+    },
+    {
+     "t": "Same way → ___. Opposite way → ___.",
+     "o": [
+      "and, but",
+      "but, and",
+      "and, and",
+      "but, but"
+     ],
+     "e": "and adds on the same side; but turns round."
+    },
+    {
+     "t": "Which is better?",
+     "o": [
+      "Dadi made laddoos and jalebis.",
+      "Dadi made laddoos and Dadi made jalebis.",
+      "Dadi made laddoos but jalebis.",
+      "Dadi and made laddoos jalebis."
+     ],
+     "e": "Say the same part (Dadi made) only once."
+    },
+    {
+     "t": "Which sentence uses <em>but</em> correctly?",
+     "o": [
+      "I like rice, but I don’t like roti.",
+      "I like rice but I like roti.",
+      "But rice I like roti.",
+      "I like but rice and roti."
+     ],
+     "e": "A yes and a no — opposite ways."
+    }
+   ]
+  }
+ ]
+}
