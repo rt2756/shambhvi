@@ -232,16 +232,6 @@
      "e": "Put ‘long’ just before ‘road’."
     },
     {
-     "t": "Rewrite <em>a clean room</em> with the describing word after ‘is’.",
-     "o": [
-      "The room is clean.",
-      "The clean is room.",
-      "Is the room clean room.",
-      "Room clean is."
-     ],
-     "e": "Name the thing, then is, then the describing word."
-    },
-    {
      "t": "Arjun never shares his toys. He is …",
      "o": [
       "selfish",
@@ -250,36 +240,6 @@
       "brave"
      ],
      "e": "Keeping everything for yourself and never sharing is selfish."
-    },
-    {
-     "t": "Bunty ate ten samosas and wanted more. He is …",
-     "o": [
-      "greedy",
-      "kind",
-      "brave",
-      "polite"
-     ],
-     "e": "Wanting more and more for yourself is greedy."
-    },
-    {
-     "t": "Uncle gave new books to every child in the school. He is …",
-     "o": [
-      "generous",
-      "greedy",
-      "lazy",
-      "selfish"
-     ],
-     "e": "Giving a lot to others is generous."
-    },
-    {
-     "t": "Neha stayed in bed all day and did no work. She is …",
-     "o": [
-      "lazy",
-      "brave",
-      "generous",
-      "polite"
-     ],
-     "e": "Doing nothing when there is work to do is lazy."
     },
     {
      "t": "Which describing word is NOT true?",
@@ -292,24 +252,64 @@
      "e": "Laddoos are sweet, so ‘sour’ is not true."
     },
     {
-     "t": "Which word can tell what a kurta is made of?",
+     "t": "Fill in: <em>An ant is small___ than an elephant.</em>",
      "o": [
-      "cotton",
-      "tall",
-      "sour",
-      "lazy"
+      "smaller",
+      "smallest",
+      "small",
+      "more small"
      ],
-     "e": "A kurta can be made of cotton cloth."
+     "e": "Two animals and the clue word ‘than’ → add -er."
     },
     {
-     "t": "Is ‘red’ a naming word or a describing word in <em>Riya likes her red bag.</em>?",
+     "t": "Fill in: <em>January is the cold___ month of the year.</em>",
      "o": [
-      "describing word",
-      "naming word",
-      "action word",
-      "special name"
+      "coldest",
+      "colder",
+      "cold",
+      "more cold"
      ],
-     "e": "What kind of bag? Red — it tells the bag’s colour."
+     "e": "All twelve months are compared and ‘the’ is before it → add -est."
+    },
+    {
+     "t": "Fill in: <em>My sister is ___ than me.</em>",
+     "o": [
+      "smarter",
+      "smartest",
+      "the smartest",
+      "smart"
+     ],
+     "e": "Two people and ‘than’ → -er: smarter."
+    },
+    {
+     "t": "Which word goes with -er when you compare two things?",
+     "o": [
+      "than",
+      "the",
+      "of",
+      "and"
+     ],
+     "e": "‘than’ brings in the second thing: taller THAN Asha."
+    },
+    {
+     "t": "What does <em>lush</em> mean in <em>a lush forest</em>?",
+     "o": [
+      "thick, green and full of plants",
+      "dry and empty",
+      "very small",
+      "on fire"
+     ],
+     "e": "A lush forest is so full of plants that it looks deep green."
+    },
+    {
+     "t": "Seema found money and gave it to the teacher. She is …",
+     "o": [
+      "honest",
+      "fierce",
+      "lazy",
+      "greedy"
+     ],
+     "e": "She did what is true and right — that is being honest."
     }
    ]
   },
@@ -326,16 +326,6 @@
      "e": "The describing word comes before the naming word."
     },
     {
-     "t": "Which describing word tells how a stone FEELS?",
-     "o": [
-      "rough",
-      "grey",
-      "big",
-      "round"
-     ],
-     "e": "You feel roughness with your hands. Grey is seen; big is size; round is shape."
-    },
-    {
      "t": "Which pair are opposites?",
      "o": [
       "greedy – generous",
@@ -344,36 +334,6 @@
       "big – large"
      ],
      "e": "A greedy person wants more for himself; a generous person gives more to others."
-    },
-    {
-     "t": "Which word does NOT tell how something feels?",
-     "o": [
-      "yellow",
-      "soft",
-      "rough",
-      "wet"
-     ],
-     "e": "You can’t feel a colour — you see it."
-    },
-    {
-     "t": "Find the describing word that tells about ‘beard’: <em>My old grandfather has a white beard.</em>",
-     "o": [
-      "white",
-      "old",
-      "grandfather",
-      "has"
-     ],
-     "e": "What kind of beard? White. (‘old’ tells about grandfather.)"
-    },
-    {
-     "t": "Gopal gave two of his bananas to a friend with no lunch. Which word fits him best?",
-     "o": [
-      "kind",
-      "lazy",
-      "greedy",
-      "selfish"
-     ],
-     "e": "Sharing with a friend in need shows he is kind."
     },
     {
      "t": "Which sentence uses two describing words for ONE naming word?",
@@ -386,26 +346,6 @@
      "e": "‘small’ and ‘brown’ both tell about the dog."
     },
     {
-     "t": "Which is the best sentence about a giraffe?",
-     "o": [
-      "A giraffe has a long neck.",
-      "A giraffe has a short neck.",
-      "A giraffe has a neck long.",
-      "A long has giraffe neck."
-     ],
-     "e": "True word (long), and it sits before the naming word (neck)."
-    },
-    {
-     "t": "Which word is the odd one out?",
-     "o": [
-      "sing",
-      "tall",
-      "soft",
-      "yellow"
-     ],
-     "e": "Tall, soft and yellow describe; sing is an action."
-    },
-    {
      "t": "Which sentence does NOT make sense?",
      "o": [
       "I want a red.",
@@ -414,6 +354,66 @@
       "My red kite flies high."
      ],
      "e": "A red what? A describing word needs its naming word."
+    },
+    {
+     "t": "The -er and -est forms of <em>big</em> are …",
+     "o": [
+      "bigger, biggest",
+      "biger, bigest",
+      "more big, most big",
+      "bigger, bigerest"
+     ],
+     "e": "A short word with one vowel and one consonant at the end doubles the last letter."
+    },
+    {
+     "t": "The -er and -est forms of <em>happy</em> are …",
+     "o": [
+      "happier, happiest",
+      "happyer, happyest",
+      "more happy, happyest",
+      "happer, happest"
+     ],
+     "e": "The word ends in a consonant + y, so y becomes i before -er and -est."
+    },
+    {
+     "t": "Which is correct?",
+     "o": [
+      "Mount Everest is the highest mountain in the world.",
+      "Mount Everest is the more higher mountain in the world.",
+      "Mount Everest is higher mountain in the world.",
+      "Mount Everest is the higher mountain in the world."
+     ],
+     "e": "All the mountains in the world are a group, so -est with ‘the’. Never ‘more higher’."
+    },
+    {
+     "t": "Fill in: <em>Riya's drawing is ___ than mine.</em>",
+     "o": [
+      "better",
+      "gooder",
+      "best",
+      "more good"
+     ],
+     "e": "‘good’ changes completely: good → better → best. Two drawings and ‘than’ → better."
+    },
+    {
+     "t": "Fill in: <em>A ship is the ___ of the three.</em> (large)",
+     "o": [
+      "largest",
+      "larger",
+      "largeest",
+      "most large"
+     ],
+     "e": "A group of three and ‘the’ → -est. ‘large’ ends in e, so add only -st."
+    },
+    {
+     "t": "Which picture word fits a tiger?",
+     "o": [
+      "fierce",
+      "tender",
+      "pebbled",
+      "shaded"
+     ],
+     "e": "‘fierce’ means wild and frightening — just right for a tiger."
     }
    ]
   }

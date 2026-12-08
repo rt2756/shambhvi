@@ -22,11 +22,18 @@ VOWELS = "aeiou"
 ES_ENDINGS = ("ss", "sh", "ch", "s", "x")
 O_ES = {"mango", "potato", "tomato"}
 SPECIAL = {"man": "men", "woman": "women", "child": "children", "foot": "feet", "tooth": "teeth", "mouse": "mice"}
+# class 4: f / fe words that change to ves (roof, chief, cliff are NOT here: they just add s), and same-for-both words
+F_VES = {"leaf", "knife", "wolf", "half", "shelf", "calf", "wife", "thief", "loaf", "life"}
+SAME = {"sheep", "deer", "fish"}
 
 def plural(w):
     """The many word, by the lesson's rules, in the lesson's order."""
     if w in SPECIAL:
         return SPECIAL[w]
+    if w in SAME:
+        return w
+    if w in F_VES:
+        return w[:-2] + "ves" if w.endswith("fe") else w[:-1] + "ves"
     if w.endswith(ES_ENDINGS) or w in O_ES:
         return w + "es"
     if w.endswith("y") and w[-2] not in VOWELS:
@@ -36,7 +43,10 @@ def plural(w):
 # spot-check the rules against words the notes use
 for one, many in [("cat", "cats"), ("box", "boxes"), ("class", "classes"), ("bus", "buses"), ("pouch", "pouches"),
                   ("brush", "brushes"), ("mango", "mangoes"), ("toy", "toys"), ("baby", "babies"), ("key", "keys"),
-                  ("lady", "ladies"), ("child", "children"), ("zoo", "zoos"), ("bench", "benches")]:
+                  ("lady", "ladies"), ("child", "children"), ("zoo", "zoos"), ("bench", "benches"),
+                  ("leaf", "leaves"), ("knife", "knives"), ("wife", "wives"), ("wolf", "wolves"), ("calf", "calves"),
+                  ("roof", "roofs"), ("chief", "chiefs"), ("cliff", "cliffs"), ("sheep", "sheep"), ("deer", "deer"),
+                  ("thief", "thieves"), ("half", "halves"), ("shelf", "shelves")]:
     assert plural(one) == many, (one, plural(one))
 
 def word_w(s, size):
@@ -150,6 +160,75 @@ def y_words():
             f.text(P(x + 118, y - 2), "→", size=17, color=HELP)
             f.text(P(x + 142, y - 2), keep + hl(added, ANS), size=17, anchor="start")
     f.label(P(275, -230), "Look at the letter just before the y", color=GIVEN, bold=True, size=15)
+    return f
+
+PINKD, GREEN_D, BLUE_D, ORANGE_D = "#ad1457", "#2e7d32", "#1565c0", "#e65100"
+# ---------------------------------------------------------------- ⭐ class 4: f / fe → ves
+FV_WORDS = ["leaf", "knife", "wolf", "half", "shelf", "calf"]
+
+@fig
+def f_to_ves():
+    f = Fig("f_to_ves")
+    W = 250
+    box(f, 0, 0, 2 * W + 30, 44, fill=ORANGE)
+    f.text(P(W + 15, 16), "f or fe  →  ves", bold=True, size=18)
+    for j, w in enumerate(FV_WORDS):
+        col, row = divmod(j, 3)
+        x, y = col * (W + 30), -44 - row * 50
+        many = plural(w)
+        tail = "fe" if w.endswith("fe") else "f"
+        stem = w[:-len(tail)]
+        assert many == stem + "ves" and many[:len(stem)] == stem, w     # only the f / fe end changes
+        box(f, x + 10, y - 16, W - 20, 40, fill="#ffffff", color=HELP)
+        f.text(P(x + 24, y - 2), stem + hl(tail, ASK), size=18, anchor="start")
+        f.text(P(x + 110, y - 2), "→", size=18, color=HELP)
+        f.text(P(x + 134, y - 2), stem + hl("ves", ANS), size=18, anchor="start")
+    f.label(P(W + 15, -205), "say it: the f sound turns into v (lea-ves, wol-ves)", color=GIVEN, size=15)
+    f.label(P(W + 15, -232), "but roof → roofs, cliff → cliffs: you still hear the f", color=HELP, size=15)
+    assert plural("roof") == "roofs" and plural("cliff") == "cliffs"
+    return f
+
+# ---------------------------------------------------------------- ⭐ class 4: the whole sentence agrees
+ONE_WORDS = {"is": "are", "was": "were", "his": "their", "her": "their", "this": "these", "that": "those"}
+
+def to_many(sentence, nouns):
+    """Turn a one-sentence into a many-sentence by the lesson's rules: nouns -> plural(), team-mates by ONE_WORDS."""
+    out = []
+    for w in sentence.split():
+        bare = w.rstrip(".")
+        new = plural(bare) if bare in nouns else ONE_WORDS.get(bare, bare)
+        out.append(new + w[len(bare):])
+    return out
+
+@fig
+def whole_sentence():
+    f = Fig("whole_sentence")
+    one = "The girl was writing in her notebook."
+    words1 = one.split()
+    words2 = to_many(one, {"girl", "notebook"})
+    assert " ".join(words2) == "The girls were writing in their notebooks."
+    COLS = [PINKD, GREEN_D, BLUE_D, ORANGE_D]
+    changed = [i for i, (a, b) in enumerate(zip(words1, words2)) if a != b]
+    assert len(changed) == 4                                     # girl, was, her, notebook all changed
+    colour = {i: COLS[k] for k, i in enumerate(changed)}
+    y0, y1 = 70, 0
+    f.text(P(-10, y0), "one:", size=16, bold=True, anchor="end", color=GIVEN)
+    f.text(P(-10, y1), "many:", size=16, bold=True, anchor="end", color=GIVEN)
+    x = 0
+    for i, (a, b) in enumerate(zip(words1, words2)):
+        wa, wb = a.rstrip("."), b.rstrip(".")
+        w = max(len(a), len(b)) * 18 * 0.56 + 14
+        c = colour.get(i)
+        f.text(P(x, y0), hl(wa, c) if c else wa, size=18, anchor="start")
+        f.text(P(x, y1), hl(wb, c) if c else wb, size=18, anchor="start")
+        if c:
+            f.seg(P(x + 10, y0 - 12), P(x + 10, y1 + 22), color=HELP, w=1.2, dash="3 3")
+        if a.endswith("."):
+            f.text(P(x + len(wa) * 18 * 0.56 + 2, y0), ".", size=18, anchor="start")
+            f.text(P(x + len(wb) * 18 * 0.56 + 2, y1), ".", size=18, anchor="start")
+        x += w
+    f._track(P(x, y0))
+    f.label(P(x / 2, -40), "girl and notebook became many, so was and her changed to match", color=GIVEN, size=15, bold=True)
     return f
 
 if __name__ == "__main__":

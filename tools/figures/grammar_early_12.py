@@ -99,6 +99,65 @@ def and_or_but():
     f.label(P(290, -272), "green = a happy part, pink = a not-so-happy part", color=HELP, size=15)
     return f
 
+# ---------------------------------------------------------------- ⭐ class 4: because gives the reason
+BECAUSE = ("The baby is crying", "he is hungry")   # (what happened, the reason)
+WHY = {"The baby is crying": "he is hungry"}         # the answer to "Why is the baby crying?"
+
+@fig
+def because_reason():
+    f = Fig("because_reason")
+    happened, reason = BECAUSE
+    assert WHY[happened] == reason, "because must go before the reason"
+    sentence = f"{happened} because {reason}."
+    assert sentence == "The baby is crying because he is hungry."
+    CW = 11.5
+    parts = [(happened, BLUE, "what happened"), ("because", YELLOW, None), (reason + ".", GREEN, "why? — the reason")]
+    x, mids = 0, []
+    for text, col, cap in parts:
+        w = len(text) * CW + 26
+        box(f, x, -14, w, 42, fill=col)
+        f.label(P(x + w / 2, 0), text, bold=text == "because", size=19, color=ASK if text == "because" else INK)
+        if cap:
+            f.label(P(x + w / 2, 44), cap, bold=True, size=15, color=GIVEN if col == BLUE else ANS)
+        mids.append(x + w / 2)
+        x += w + 10
+    a, b = P(mids[2], -16), P(mids[0], -16)
+    f.seg(a, P(a[0], -50), color=ANS, w=1.8)
+    f.seg(P(a[0], -50), P(b[0], -50), color=ANS, w=1.8)
+    f.seg(P(b[0], -50), b, color=ANS, w=1.8)
+    f.poly([b, add(b, (-6, -11)), add(b, (6, -11))], fill=ANS, color=ANS)
+    f.label(P((a[0] + b[0]) / 2, -68), "Why is the baby crying?  Because he is hungry.", color=ANS, size=15)
+    return f
+
+# ---------------------------------------------------------------- ⭐ class 4: four joining words
+JOB = {"both": "and", "choice": "or", "other way": "but", "reason": "because"}
+JOINERS = [  # how the parts are linked, job shown, part 1, part 2
+    ("both", "adds one more", "Riya sings", "dances."),
+    ("choice", "gives a choice", "Tea", "coffee?"),
+    ("other way", "goes the other way", "The bag is old,", "it is strong."),
+    ("reason", "gives the reason", "I took an umbrella", "it was raining."),
+]
+FOUR_SENTENCES = ["Riya sings and dances.", "Tea or coffee?", "The bag is old, but it is strong.",
+                  "I took an umbrella because it was raining."]
+
+@fig
+def four_joiners():
+    f = Fig("four_joiners")
+    assert sorted(JOB) == sorted(j[0] for j in JOINERS)
+    for i, (link, job, a, b) in enumerate(JOINERS):
+        word = JOB[link]
+        assert f"{a} {word} {b}" == FOUR_SENTENCES[i], (a, word, b)
+        y = -i * 62
+        box(f, 0, y, 110, 42, fill=YELLOW)
+        f.text(P(55, y + 14), word, bold=True, size=19, color=ASK)
+        f.text(P(200, y + 14), job, size=16, color=HELP)
+        box(f, 290, y, 420, 42, fill="#ffffff", color=HELP)
+        f.label(P(500, y + 14), FOUR_SENTENCES[i], size=17)
+    f.text(P(55, 60), "joining word", bold=True, size=16, color=HELP)
+    f.text(P(200, 60), "its job", bold=True, size=16, color=HELP)
+    f.text(P(500, 60), "example", bold=True, size=16, color=HELP)
+    return f
+
 if __name__ == "__main__":
     for fn in FIGS:
         f = fn()

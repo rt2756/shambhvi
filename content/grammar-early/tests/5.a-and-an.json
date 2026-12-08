@@ -212,6 +212,66 @@
   {
    "q": [
     {
+     "t": "___ honest girl",
+     "o": [
+      "an",
+      "a",
+      "these",
+      "many"
+     ],
+     "e": "The h in honest is silent (on-est), so the first sound is a vowel sound → an."
+    },
+    {
+     "t": "___ useful book",
+     "o": [
+      "a",
+      "an",
+      "these",
+      "many"
+     ],
+     "e": "useful starts with a ‘yoo’ sound — a consonant sound → a."
+    },
+    {
+     "t": "___ one-rupee coin",
+     "o": [
+      "a",
+      "an",
+      "these",
+      "many"
+     ],
+     "e": "one sounds like ‘wun’ — a w sound, a consonant sound → a."
+    },
+    {
+     "t": "___ umpire",
+     "o": [
+      "an",
+      "a",
+      "these",
+      "many"
+     ],
+     "e": "umpire starts with an open ‘uh’ sound, not ‘yoo’ → an."
+    },
+    {
+     "t": "___ sun rises in the east.",
+     "o": [
+      "The",
+      "A",
+      "An",
+      "Many"
+     ],
+     "e": "There is only one sun, so everyone knows which one → the."
+    },
+    {
+     "t": "Papa bought an umbrella. ___ umbrella is blue.",
+     "o": [
+      "The",
+      "A",
+      "An",
+      "These"
+     ],
+     "e": "We already talked about the umbrella, so now we know which one → the."
+    },
+    {
      "t": "___ brown hen laid ___ egg.",
      "o": [
       "A … an",
@@ -220,16 +280,6 @@
       "An … an"
      ],
      "e": "brown starts with b → A; egg starts with e → an."
-    },
-    {
-     "t": "___ eagle sat on ___ building.",
-     "o": [
-      "An … a",
-      "A … an",
-      "A … a",
-      "An … an"
-     ],
-     "e": "eagle → an (vowel); building → a (consonant)."
     },
     {
      "t": "___ old man",
@@ -252,46 +302,6 @@
      "e": "The very next word is big — b, a consonant → a big egg."
     },
     {
-     "t": "___ ice-cream man brings his cart.",
-     "o": [
-      "An",
-      "A",
-      "Two",
-      "These"
-     ],
-     "e": "ice starts with i, a vowel → An ice-cream man."
-    },
-    {
-     "t": "I want ___ new pencil.",
-     "o": [
-      "a",
-      "an",
-      "two",
-      "these"
-     ],
-     "e": "new starts with n → a new pencil."
-    },
-    {
-     "t": "My uncle has ___ orange car.",
-     "o": [
-      "an",
-      "a",
-      "two",
-      "these"
-     ],
-     "e": "The very next word is orange — o, a vowel → an orange car."
-    },
-    {
-     "t": "Mary ate ___ apricot and ___ chikoo.",
-     "o": [
-      "an … a",
-      "a … an",
-      "a … a",
-      "an … an"
-     ],
-     "e": "apricot → an; chikoo → a."
-    },
-    {
      "t": "To choose <em>a</em> or <em>an</em>, look at …",
      "o": [
       "the very next word",
@@ -300,21 +310,71 @@
       "the first word of the sentence"
      ],
      "e": "Only the word straight after a/an decides."
-    },
-    {
-     "t": "Which is right?",
-     "o": [
-      "a tall tree",
-      "an tall tree",
-      "a apple",
-      "an big apple"
-     ],
-     "e": "tall starts with t → a tall tree. (an apple, a big apple.)"
     }
    ]
   },
   {
    "q": [
+    {
+     "t": "We use <em>the</em> when …",
+     "o": [
+      "we both know which one we mean",
+      "we talk about any one thing",
+      "the next word starts with a vowel",
+      "there are exactly two"
+     ],
+     "e": "the points at a particular thing — one we both know."
+    },
+    {
+     "t": "Which little word can go with a many word, like <em>___ books</em>?",
+     "o": [
+      "the",
+      "a",
+      "an",
+      "one"
+     ],
+     "e": "a and an mean one; the only points, so it works with many words too."
+    },
+    {
+     "t": "Which is right?",
+     "o": [
+      "I saw a snake. The snake was long.",
+      "I saw the snake. A snake was long.",
+      "I saw an snake. The snake was long.",
+      "I saw a snake. A snake was long."
+     ],
+     "e": "A new thing comes in with a / an; after that it is the."
+    },
+    {
+     "t": "Which one is <em>wrong</em>?",
+     "o": [
+      "an useful book",
+      "an honest man",
+      "a unicorn",
+      "an olive"
+     ],
+     "e": "useful starts with a ‘yoo’ sound, so it is a useful book."
+    },
+    {
+     "t": "Once ___ old woman had ___ goat.",
+     "o": [
+      "an … a",
+      "a … an",
+      "a … a",
+      "the … an"
+     ],
+     "e": "old starts with a vowel sound → an; goat starts with a consonant sound → a."
+    },
+    {
+     "t": "Fix it: <em>Maa bought a orange. A orange was sweet.</em>",
+     "o": [
+      "Maa bought an orange. The orange was sweet.",
+      "Maa bought an orange. An orange was sweet.",
+      "Maa bought the orange. A orange was sweet.",
+      "Maa bought a orange. The orange was sweet."
+     ],
+     "e": "orange starts with a vowel sound → an; the second time we know which orange → the."
+    },
     {
      "t": "___ hour",
      "o": [
@@ -336,16 +396,6 @@
      "e": "uniform starts with a ‘you’ sound, a consonant sound → a uniform."
     },
     {
-     "t": "___ horse",
-     "o": [
-      "a",
-      "an",
-      "two",
-      "these"
-     ],
-     "e": "In horse you hear the h → a horse."
-    },
-    {
      "t": "Which one is wrong?",
      "o": [
       "an uniform",
@@ -356,36 +406,6 @@
      "e": "uniform starts with a ‘you’ sound → a uniform."
     },
     {
-     "t": "It takes ___ hour to reach Nani’s house.",
-     "o": [
-      "an",
-      "a",
-      "two",
-      "many"
-     ],
-     "e": "hour starts with a vowel sound (silent h) → an hour."
-    },
-    {
-     "t": "Fix it: <em>Dadi gave me a apples.</em>",
-     "o": [
-      "Dadi gave me an apple.",
-      "Dadi gave me a apple.",
-      "Dadi gave me an apples.",
-      "Dadi gave me a apples."
-     ],
-     "e": "apple needs an, and an goes with one apple, not apples."
-    },
-    {
-     "t": "Add <em>big</em>: <em>an elephant</em> becomes …",
-     "o": [
-      "a big elephant",
-      "an big elephant",
-      "a big an elephant",
-      "big an elephant"
-     ],
-     "e": "The new next word is big — b, a consonant → a."
-    },
-    {
      "t": "Add <em>old</em>: <em>a man</em> becomes …",
      "o": [
       "an old man",
@@ -394,26 +414,6 @@
       "old a man"
      ],
      "e": "The new next word is old — o, a vowel → an."
-    },
-    {
-     "t": "The <em>a / an</em> rule really listens to …",
-     "o": [
-      "the first sound",
-      "the last letter",
-      "the length of the word",
-      "the naming word only"
-     ],
-     "e": "It is about how words sound together — the first sound of the next word."
-    },
-    {
-     "t": "Which sentence is right?",
-     "o": [
-      "An eagle and a parrot sat on an old tree.",
-      "A eagle and a parrot sat on a old tree.",
-      "An eagle and an parrot sat on an old tree.",
-      "A eagle and an parrot sat on a old tree."
-     ],
-     "e": "eagle → an, parrot → a, old → an."
     }
    ]
   }

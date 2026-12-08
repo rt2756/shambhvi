@@ -222,44 +222,24 @@
      "e": "A kite is in the sky, so it flies. It can’t swim or crawl there."
     },
     {
-     "t": "Fill in: <em>I ___ my teeth every morning.</em>",
+     "t": "In <em>I swing on a swing</em>, the second <em>swing</em> is …",
      "o": [
-      "brush",
-      "throw",
-      "eat",
-      "sing"
+      "a naming word — a thing in the park",
+      "an action word",
+      "a how-word",
+      "a joining word"
      ],
-     "e": "You brush your teeth with a toothbrush."
+     "e": "‘a swing’ — ‘a’ comes before it, and it is a thing you sit on. The first ‘swing’ is what I do."
     },
     {
-     "t": "Fill in: <em>The river ___ down the hill.</em>",
+     "t": "Find the how-word: <em>The tortoise walks slowly.</em>",
      "o": [
-      "flows",
-      "flies",
-      "jumps",
-      "eats"
+      "slowly",
+      "walks",
+      "tortoise",
+      "The"
      ],
-     "e": "Water moves smoothly along — it flows."
-    },
-    {
-     "t": "Fill in: <em>The farmer ___ rice in his field.</em>",
-     "o": [
-      "grows",
-      "reads",
-      "flies",
-      "barks"
-     ],
-     "e": "A farmer plants and looks after rice — he grows it."
-    },
-    {
-     "t": "Fill in: <em>We ___ water when we are thirsty.</em>",
-     "o": [
-      "drink",
-      "wear",
-      "read",
-      "write"
-     ],
-     "e": "Water goes in your mouth — you drink it."
+     "e": "How does the tortoise walk? Slowly. ‘walks’ is the action word."
     },
     {
      "t": "How many action words? <em>Gopal climbs the tree and picks a mango.</em>",
@@ -272,14 +252,24 @@
      "e": "Gopal climbs and picks — two actions. Tree and mango are things."
     },
     {
-     "t": "How many action words? <em>Dadi cooks dal and Raju eats it.</em>",
+     "t": "A how-word tells …",
      "o": [
-      "2",
-      "1",
-      "3",
-      "4"
+      "how an action is done",
+      "who does the action",
+      "the name of a thing",
+      "how many things there are"
      ],
-     "e": "Dadi cooks, Raju eats — two actions. Dal is a thing."
+     "e": "Ask ‘How?’ — slowly, quickly, loudly tell how the action is done."
+    },
+    {
+     "t": "Make the how-word from <em>loud</em>.",
+     "o": [
+      "loudly",
+      "louder",
+      "loudy",
+      "louding"
+     ],
+     "e": "Describing word + ly = how-word: loud + ly = loudly."
     },
     {
      "t": "Which word is the odd one out?",
@@ -292,14 +282,24 @@
      "e": "‘I can table’ makes no sense — table is a naming word."
     },
     {
-     "t": "A monkey …",
+     "t": "Make the how-word from <em>happy</em>.",
      "o": [
-      "swings",
-      "quacks",
-      "moos",
-      "hisses"
+      "happily",
+      "happyly",
+      "happly",
+      "happier"
      ],
-     "e": "A monkey swings from branch to branch."
+     "e": "happy ends in a letter + y, so the y changes to i before -ly: happily."
+    },
+    {
+     "t": "In <em>Birds fly south in winter</em>, the word <em>fly</em> is …",
+     "o": [
+      "an action word",
+      "a naming word",
+      "a how-word",
+      "a describing word"
+     ],
+     "e": "Who? Birds. What do they do? They fly — an action."
     },
     {
      "t": "Fill in: <em>The dog ___ at the postman.</em>",
@@ -326,34 +326,24 @@
      "e": "The ball is a thing Tina uses. What she does is catch it."
     },
     {
-     "t": "Which sentence uses <em>jump</em> as an action word correctly?",
+     "t": "In which sentence is <em>play</em> a naming word?",
      "o": [
-      "The frog jumps into the pond.",
-      "The jump is red.",
-      "I have a jump.",
-      "Jump is my friend."
+      "We watched a play about Diwali.",
+      "The children play kabaddi.",
+      "I play the drum.",
+      "They play after school."
      ],
-     "e": "In ‘The frog jumps into the pond’, jumping is what the frog does."
+     "e": "‘a play’ — ‘a’ comes before it, and it names a show. In the others, someone does the playing."
     },
     {
-     "t": "Find all the action words: <em>Maa waters the plants and Papa sweeps the floor.</em>",
+     "t": "In which sentence is <em>answer</em> an action word?",
      "o": [
-      "waters, sweeps",
-      "plants, floor",
-      "Maa, Papa",
-      "waters, plants"
+      "Please answer the phone.",
+      "My answer was right.",
+      "The answer is ten.",
+      "Write your answer here."
      ],
-     "e": "Maa waters, Papa sweeps. Plants and floor are things."
-    },
-    {
-     "t": "<em>eats</em> and <em>eating</em> are …",
-     "o": [
-      "the same action word with a different ending",
-      "two naming words",
-      "not action words",
-      "describing words"
-     ],
-     "e": "Eat, eats, eating — all tell about eating, so all are action words."
+     "e": "‘answer the phone’ tells what to do. In the others, ‘my / the / your’ comes before it — it names a thing."
     },
     {
      "t": "Which list has ONLY action words?",
@@ -366,14 +356,34 @@
      "e": "Sit, think and smile are all things you do — even quiet ones."
     },
     {
-     "t": "Which is NOT something a bird does?",
+     "t": "Which word is NOT a how-word?",
      "o": [
-      "moo",
-      "fly",
-      "sing",
-      "peck"
+      "soon",
+      "quietly",
+      "carefully",
+      "loudly"
      ],
-     "e": "A cow moos. A bird flies, sings and pecks."
+     "e": "‘soon’ tells WHEN, not how. The others answer ‘How?’."
+    },
+    {
+     "t": "Which sentence is correct?",
+     "o": [
+      "The cheetah runs quickly.",
+      "The cheetah runs quick.",
+      "The cheetah runs fastly.",
+      "The cheetah quick runs."
+     ],
+     "e": "To tell how it runs we need the -ly how-word: quickly. (‘fast’ is right too, but never ‘fastly’.)"
+    },
+    {
+     "t": "<em>Meena waves to her friend.</em> Why does <em>waves</em> end in -s here?",
+     "o": [
+      "Meena is one person doing the action",
+      "There are many waves",
+      "It is a naming word",
+      "It is a how-word"
+     ],
+     "e": "Who? Meena. What does she do? She waves — an action. The -s is there because Meena is one person."
     },
     {
      "t": "In <em>I feed the cat and it purrs</em>, the action words are …",
@@ -386,34 +396,24 @@
      "e": "I feed; the cat purrs. Cat is a naming word."
     },
     {
-     "t": "Which word fits? <em>The school bell ___ at nine o’clock.</em>",
+     "t": "Find the action word and the how-word: <em>Meena shut the door gently.</em>",
      "o": [
-      "rings",
-      "opens",
-      "runs",
-      "eats"
+      "shut, gently",
+      "door, gently",
+      "Meena, shut",
+      "shut, door"
      ],
-     "e": "A bell makes a ding-dong sound — it rings."
+     "e": "What did she do? Shut. How? Gently."
     },
     {
-     "t": "Why is <em>mango</em> NOT an action word?",
+     "t": "Which animal trumpets?",
      "o": [
-      "‘I can mango’ makes no sense",
-      "It has five letters",
-      "It is a fruit word ending in o",
-      "It starts with m"
+      "an elephant",
+      "a horse",
+      "a dove",
+      "a goat"
      ],
-     "e": "You can’t ‘do’ a mango. It is a thing — a naming word."
-    },
-    {
-     "t": "A snake has no legs and says ‘ssss’. Which action word fits it?",
-     "o": [
-      "hisses",
-      "gallops",
-      "barks",
-      "hops"
-     ],
-     "e": "The ‘ssss’ sound is hissing."
+     "e": "An elephant trumpets through its trunk. A horse neighs, a dove coos, a goat bleats."
     }
    ]
   }

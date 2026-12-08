@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 648 264" width="648" height="264" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<line x1="14.0" y1="134.0" x2="634.0" y2="134.0" stroke="#8a969c" stroke-width="2" stroke-linecap="round"/>
+<line x1="324.0" y1="244.0" x2="324.0" y2="14.0" stroke="#c62828" stroke-width="2" stroke-linecap="round" stroke-dasharray="6 5"/>
+<polygon points="86.0,116.0 85.6,112.9 84.4,110.0 82.5,107.5 80.0,105.6 77.1,104.4 74.0,104.0 70.9,104.4 68.0,105.6 65.5,107.5 63.6,110.0 62.4,112.9 62.0,116.0 62.4,119.1 63.6,122.0 65.5,124.5 68.0,126.4 70.9,127.6 74.0,128.0 77.1,127.6 80.0,126.4 82.5,124.5 84.4,122.0 85.6,119.1" fill="#bbdefb" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="74.0" y="168.3" font-size="18" fill="#263238" text-anchor="middle" font-weight="bold">tiny</text>
+<polygon points="192.0,110.0 191.4,105.3 189.6,101.0 186.7,97.3 183.0,94.4 178.7,92.6 174.0,92.0 169.3,92.6 165.0,94.4 161.3,97.3 158.4,101.0 156.6,105.3 156.0,110.0 156.6,114.7 158.4,119.0 161.3,122.7 165.0,125.6 169.3,127.4 174.0,128.0 178.7,127.4 183.0,125.6 186.7,122.7 189.6,119.0 191.4,114.7" fill="#bbdefb" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="174.0" y="168.3" font-size="18" fill="#263238" text-anchor="middle" font-weight="bold">little</text>
+<polygon points="298.0,104.0 297.2,97.8 294.8,92.0 291.0,87.0 286.0,83.2 280.2,80.8 274.0,80.0 267.8,80.8 262.0,83.2 257.0,87.0 253.2,92.0 250.8,97.8 250.0,104.0 250.8,110.2 253.2,116.0 257.0,121.0 262.0,124.8 267.8,127.2 274.0,128.0 280.2,127.2 286.0,124.8 291.0,121.0 294.8,116.0 297.2,110.2" fill="#bbdefb" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="274.0" y="168.3" font-size="18" fill="#263238" text-anchor="middle" font-weight="bold">small</text>
+<polygon points="404.0,98.0 403.0,90.2 400.0,83.0 395.2,76.8 389.0,72.0 381.8,69.0 374.0,68.0 366.2,69.0 359.0,72.0 352.8,76.8 348.0,83.0 345.0,90.2 344.0,98.0 345.0,105.8 348.0,113.0 352.8,119.2 359.0,124.0 366.2,127.0 374.0,128.0 381.8,127.0 389.0,124.0 395.2,119.2 400.0,113.0 403.0,105.8" fill="#ffe0b2" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="374.0" y="168.3" font-size="18" fill="#263238" text-anchor="middle" font-weight="bold">big</text>
+<polygon points="510.0,92.0 508.8,82.7 505.2,74.0 499.5,66.5 492.0,60.8 483.3,57.2 474.0,56.0 464.7,57.2 456.0,60.8 448.5,66.5 442.8,74.0 439.2,82.7 438.0,92.0 439.2,101.3 442.8,110.0 448.5,117.5 456.0,123.2 464.7,126.8 474.0,128.0 483.3,126.8 492.0,123.2 499.5,117.5 505.2,110.0 508.8,101.3" fill="#ffe0b2" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="474.0" y="168.3" font-size="18" fill="#263238" text-anchor="middle" font-weight="bold">large</text>
+<polygon points="616.0,86.0 614.6,75.1 610.4,65.0 603.7,56.3 595.0,49.6 584.9,45.4 574.0,44.0 563.1,45.4 553.0,49.6 544.3,56.3 537.6,65.0 533.4,75.1 532.0,86.0 533.4,96.9 537.6,107.0 544.3,115.7 553.0,122.4 563.1,126.6 574.0,128.0 584.9,126.6 595.0,122.4 603.7,115.7 610.4,107.0 614.6,96.9" fill="#ffe0b2" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="574.0" y="168.3" font-size="18" fill="#263238" text-anchor="middle" font-weight="bold">huge</text>
+<text x="149.0" y="215.2" font-size="15" fill="#1565c0" text-anchor="middle" font-weight="bold">small end: similar words</text>
+<text x="474.0" y="215.2" font-size="15" fill="#1565c0" text-anchor="middle" font-weight="bold">big end: similar words</text>
+<text x="324.0" y="249.2" font-size="15" fill="#c62828" text-anchor="middle" font-weight="bold">across the line: opposites (tiny ↔ huge)</text>
+</svg>

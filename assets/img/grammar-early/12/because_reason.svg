@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 563 158" width="563" height="158" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<polygon points="14.0,84.0 247.0,84.0 247.0,42.0 14.0,42.0" fill="#bbdefb" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="130.5" y="76.7" font-size="19" fill="#263238" text-anchor="middle">The baby is crying</text>
+<text x="130.5" y="31.2" font-size="15" fill="#1565c0" text-anchor="middle" font-weight="bold">what happened</text>
+<polygon points="257.0,84.0 363.5,84.0 363.5,42.0 257.0,42.0" fill="#fff59d" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="310.2" y="76.7" font-size="19" fill="#c62828" text-anchor="middle" font-weight="bold">because</text>
+<polygon points="373.5,84.0 549.0,84.0 549.0,42.0 373.5,42.0" fill="#c8e6c9" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="461.2" y="76.7" font-size="19" fill="#263238" text-anchor="middle">he is hungry.</text>
+<text x="461.2" y="31.2" font-size="15" fill="#2e7d32" text-anchor="middle" font-weight="bold">why? — the reason</text>
+<line x1="461.2" y1="86.0" x2="461.2" y2="120.0" stroke="#2e7d32" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="461.2" y1="120.0" x2="130.5" y2="120.0" stroke="#2e7d32" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="130.5" y1="120.0" x2="130.5" y2="86.0" stroke="#2e7d32" stroke-width="1.8" stroke-linecap="round"/>
+<polygon points="130.5,86.0 124.5,97.0 136.5,97.0" fill="#2e7d32" stroke="#2e7d32" stroke-width="2" stroke-linejoin="round"/>
+<text x="295.9" y="143.2" font-size="15" fill="#2e7d32" text-anchor="middle">Why is the baby crying?  Because he is hungry.</text>
+</svg>

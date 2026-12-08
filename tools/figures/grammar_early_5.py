@@ -18,7 +18,10 @@ def fig(fn):
 
 BLUE, ORANGE, GREEN = "#bbdefb", "#ffe0b2", "#c8e6c9"
 VOWELS = "aeiou"
-SOUND_EXCEPTIONS = {"hour": True, "uniform": False}       # word -> starts with a vowel SOUND?
+SOUND_EXCEPTIONS = {"hour": True, "uniform": False,       # word -> starts with a vowel SOUND?
+                    # class 4 sound tricks: silent h, u that says "you", one = "wun"
+                    "honest": True, "honour": True, "useful": False, "unicorn": False, "one": False,
+                    "one-rupee": False, "one-day": False, "one-way": False}
 
 def vowel_sound(word):
     w = word.lower()
@@ -28,7 +31,8 @@ def article(next_word):
     return "an" if vowel_sound(next_word) else "a"
 
 for phrase in ["a dog", "an eagle", "an umbrella", "a uniform", "an hour", "a hen", "a big egg", "an old man",
-               "an ice-cream man", "a chikoo", "an apricot"]:
+               "an ice-cream man", "a chikoo", "an apricot", "an honest boy", "a useful book", "a unicorn",
+               "a one-rupee coin", "an umpire", "an ugly duckling", "an olive", "an old house", "a house"]:
     art, nxt = phrase.split(" ", 1)
     assert article(nxt.split()[0]) == art, phrase
 
@@ -105,6 +109,63 @@ def next_word():
     # both sides of the point: same naming word, different article
     assert article("egg") == "an" and article("big") == "a"
     assert article("man") == "a" and article("old") == "an"
+    return f
+
+# ---------------------------------------------------------------- ⭐ class 4: sound tricks
+TRICK_ROWS = [("the letter looks like a vowel, but the sound is a consonant → a", ["useful book", "unicorn", "one-rupee coin"], "a"),
+              ("the letter is a consonant, but the h is silent → an", ["honest boy", "hour"], "an")]
+
+@fig
+def sound_tricks():
+    f = Fig("sound_tricks")
+    W = 230
+    for r, (title, phrases, want) in enumerate(TRICK_ROWS):
+        y = -r * 120
+        f.label(P(345, y + 40), title, size=15, bold=True, color="#c62828" if want == "an" else GIVEN)
+        for k, ph in enumerate(phrases):
+            first = ph.split()[0]
+            letter_vowel = first[0] in VOWELS
+            assert letter_vowel == (want == "a"), ph          # the letter "says" the opposite of the sound
+            assert article(first) == want, ph                  # ...and the sound wins
+            x = k * (W + 0)
+            box(f, x + 5, y - 22, W - 10, 44, fill=BLUE if want == "a" else ORANGE)
+            f.text(P(x + W / 2, y - 6), hl(want, ANS) + " " + hl(ph[0], "#c62828") + ph[1:], size=18)
+    f.label(P(345, -190), "say the word out loud: the first SOUND decides, not the first letter", size=15, color=HELP)
+    return f
+
+# ---------------------------------------------------------------- ⭐ class 4: a the first time, then the
+def article_in_story(word, seen):
+    """a / an the first time a thing comes into a story; the once we both know it."""
+    if word in seen:
+        return "the"
+    seen.add(word)
+    return article(word)
+
+@fig
+def a_then_the():
+    from grammar_early_4 import draw_cat
+    f = Fig("a_then_the")
+    seen = set()
+    W = 300
+    # panel 1: Didi found a kitten under the car
+    box(f, 0, -40, W, 170, fill="#ffffff", color=HELP)
+    box(f, 70, 40, 160, 40, fill="#90caf9")                                 # car body
+    disc(f, P(100, 40), 14, "#455a64"); disc(f, P(200, 40), 14, "#455a64")
+    draw_cat(f, P(150, 2), ORANGE)
+    a1 = article_in_story("kitten", seen)
+    assert a1 == "a"
+    f.text(P(W / 2, -27), "Didi found " + hl(a1, ANS) + " kitten.", size=18)
+    f.label(P(W / 2, 108), "new — we don't know it yet", size=14, color=GIVEN)
+    # panel 2: the kitten drank the milk
+    x = W + 30
+    box(f, x, -40, W, 170, fill="#ffffff", color=HELP)
+    draw_cat(f, P(x + 120, 30), ORANGE)
+    f.poly([P(x + 160, 10), P(x + 200, 10), P(x + 196, 24), P(x + 164, 24)], fill="#ffffff")   # bowl of milk
+    a2 = article_in_story("kitten", seen)
+    assert a2 == "the"
+    f.text(P(x + W / 2, -27), hl(a2.capitalize(), ANS) + " kitten drank some milk.", size=18)
+    f.label(P(x + W / 2, 108), "the same kitten — now we both know it", size=14, color=GIVEN)
+    f.text(P(W + 15, 50), "→", size=26, color=HELP)
     return f
 
 if __name__ == "__main__":

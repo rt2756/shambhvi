@@ -232,66 +232,6 @@
      "e": "Here light is about weight, so the other end is heavy."
     },
     {
-     "t": "Opposite of <em>light</em> in <em>a light room</em>?",
-     "o": [
-      "dark",
-      "heavy",
-      "small",
-      "empty"
-     ],
-     "e": "Here light is about brightness, so the other end is dark."
-    },
-    {
-     "t": "Opposite of <em>short</em> in <em>a short boy</em>?",
-     "o": [
-      "tall",
-      "long",
-      "big",
-      "fat"
-     ],
-     "e": "For a person, short is about height: short ↔ tall."
-    },
-    {
-     "t": "Opposite of <em>short</em> in <em>a short pencil</em>?",
-     "o": [
-      "long",
-      "tall",
-      "thick",
-      "big"
-     ],
-     "e": "For a pencil, short ↔ long."
-    },
-    {
-     "t": "Which is written correctly?",
-     "o": [
-      "I read the newspaper.",
-      "I read the news paper.",
-      "I read the News Paper.",
-      "I read the newspapper."
-     ],
-     "e": "A joined word has no space."
-    },
-    {
-     "t": "Which does NOT make a real word with <em>sun</em>?",
-     "o": [
-      "chair",
-      "set",
-      "rise",
-      "light"
-     ],
-     "e": "sunset, sunrise, sunlight — but not 'sunchair'."
-    },
-    {
-     "t": "What does <em>sunrise</em> mean?",
-     "o": [
-      "the time the sun comes up",
-      "the time the sun goes down",
-      "light from the sun",
-      "glasses for the sun"
-     ],
-     "e": "The sun rises (comes up) in the morning."
-    },
-    {
      "t": "In <em>football</em>, which word tells WHAT KIND of thing it is?",
      "o": [
       "ball",
@@ -302,29 +242,79 @@
      "e": "It is a ball — one you kick with your foot."
     },
     {
-     "t": "<em>tooth</em> + ___ = what you clean your teeth with",
+     "t": "Opposite of <em>buy</em>?",
      "o": [
-      "brush",
-      "ball",
-      "paper",
-      "fly"
+      "sell",
+      "pay",
+      "shop",
+      "get"
      ],
-     "e": "toothbrush — a brush for your teeth."
+     "e": "buy is an action — you give money and get something. The other end: sell."
+    },
+    {
+     "t": "Opposite of <em>beautiful</em>?",
+     "o": [
+      "ugly",
+      "pretty",
+      "lovely",
+      "attractive"
+     ],
+     "e": "pretty, lovely and attractive mean almost the same as beautiful. ugly is the other end."
+    },
+    {
+     "t": "Opposite of the naming word <em>friend</em>?",
+     "o": [
+      "enemy",
+      "pal",
+      "buddy",
+      "neighbour"
+     ],
+     "e": "A friend is on your side; an enemy is against you. pal and buddy mean the same as friend."
+    },
+    {
+     "t": "Which word means almost the same as <em>large</em>?",
+     "o": [
+      "big",
+      "tiny",
+      "long",
+      "light"
+     ],
+     "e": "large and big are both at the big end of size — similar words."
+    },
+    {
+     "t": "Which word means almost the same as <em>happy</em>?",
+     "o": [
+      "glad",
+      "angry",
+      "sleepy",
+      "sad"
+     ],
+     "e": "Swap it in: ‘I am glad’ means the same as ‘I am happy’."
+    },
+    {
+     "t": "Add <em>un-</em> or <em>dis-</em>: the opposite of <em>kind</em> is …",
+     "o": [
+      "unkind",
+      "diskind",
+      "kindless",
+      "notkind"
+     ],
+     "e": "un- means ‘not’. Not kind → unkind."
+    },
+    {
+     "t": "Find the odd one out: <em>glad, cheerful, joyful, gloomy</em>",
+     "o": [
+      "gloomy",
+      "glad",
+      "cheerful",
+      "joyful"
+     ],
+     "e": "glad, cheerful and joyful all mean happy. gloomy means sad — the opposite."
     }
    ]
   },
   {
    "q": [
-    {
-     "t": "Opposite of <em>old</em> in <em>an old man</em>?",
-     "o": [
-      "young",
-      "new",
-      "small",
-      "short"
-     ],
-     "e": "For age, old ↔ young."
-    },
     {
      "t": "Opposite of <em>old</em> in <em>an old shirt</em>?",
      "o": [
@@ -346,66 +336,6 @@
      "e": "Opposites are two ends of the SAME idea."
     },
     {
-     "t": "Which word should have a capital letter?",
-     "o": [
-      "Sunday",
-      "sunset",
-      "sunlight",
-      "sunflower"
-     ],
-     "e": "Sunday is the name of a day — a special name."
-    },
-    {
-     "t": "Which sentence uses opposites to compare two things?",
-     "o": [
-      "The tortoise is slow, but the rabbit is fast.",
-      "The rabbit is fast and white.",
-      "The tortoise eats grass.",
-      "The rabbit is very fast."
-     ],
-     "e": "slow and fast are opposites, used side by side."
-    },
-    {
-     "t": "Split <em>playground</em> and say what it means.",
-     "o": [
-      "play + ground — a ground where you play",
-      "pla + yground — a yard",
-      "play + round — a round game",
-      "playg + round — a park"
-     ],
-     "e": "The second word (ground) says what kind of place; the first (play) says which."
-    },
-    {
-     "t": "Which is a real joined word?",
-     "o": [
-      "homework",
-      "workhome",
-      "home work",
-      "homwork"
-     ],
-     "e": "home + work = homework — work you do at home."
-    },
-    {
-     "t": "Which group are ALL real words made with <em>snow</em>?",
-     "o": [
-      "snowman, snowball, snowflake",
-      "snowman, snowchair, snowball",
-      "snowpen, snowflake, snowball",
-      "snowcat, snowman, snowdog"
-     ],
-     "e": "snowman, snowball and snowflake are all real words."
-    },
-    {
-     "t": "Opposite of <em>dark</em> in <em>a dark night</em>?",
-     "o": [
-      "bright",
-      "heavy",
-      "short",
-      "old"
-     ],
-     "e": "Here dark is about brightness, so the other end is bright."
-    },
-    {
      "t": "Which pair are BOTH correct opposites of <em>thin</em>?",
      "o": [
       "fat (for a dog) and thick (for a book)",
@@ -414,6 +344,76 @@
       "big and heavy"
      ],
      "e": "A thin dog ↔ fat dog; a thin book ↔ thick book."
+    },
+    {
+     "t": "Choose the opposite of <em>whispered</em>: <em>‘Can I come too?’ whispered Anu.</em>",
+     "o": [
+      "shouted",
+      "murmured",
+      "talked",
+      "said"
+     ],
+     "e": "whisper is very soft. murmured is soft too — same end. The other end of loudness is shouted."
+    },
+    {
+     "t": "Choose the opposite of <em>reward</em>.",
+     "o": [
+      "punishment",
+      "prize",
+      "gift",
+      "medal"
+     ],
+     "e": "prize, gift and medal are all good things you get — close to reward. The other end is punishment."
+    },
+    {
+     "t": "Why can’t <em>ugly</em> be the opposite of <em>buy</em>?",
+     "o": [
+      "An opposite must be the same kind of word — buy is an action, ugly is a describing word",
+      "ugly is too short",
+      "buy has no opposite",
+      "ugly is a naming word"
+     ],
+     "e": "An opposite fits in the same place in the sentence. Raju bought a kite → Raju sold a kite, not ‘Raju ugly a kite’."
+    },
+    {
+     "t": "Which is the opposite of <em>honest</em>?",
+     "o": [
+      "dishonest",
+      "unhonest",
+      "honestly",
+      "nonhonest"
+     ],
+     "e": "dis- means ‘not’. We say dishonest — say both aloud and your ear knows it."
+    },
+    {
+     "t": "<em>big</em> and <em>huge</em> are similar words. Which is true?",
+     "o": [
+      "huge means very big",
+      "they mean exactly the same",
+      "big is bigger than huge",
+      "they are opposites"
+     ],
+     "e": "Similar words have shades. huge is further along the size line than big."
+    },
+    {
+     "t": "Find the odd one out: <em>eat, drink, green, cook</em>",
+     "o": [
+      "green",
+      "eat",
+      "drink",
+      "cook"
+     ],
+     "e": "eat, drink and cook are action words. green is a colour — a describing word."
+    },
+    {
+     "t": "Hint: ‘the opposite of <em>pull</em>’. Unscramble: <em>S H U P</em>",
+     "o": [
+      "push",
+      "shut",
+      "hush",
+      "pushy"
+     ],
+     "e": "The opposite of pull is push, and p-u-s-h uses exactly the letters S, H, U, P."
     }
    ]
   }

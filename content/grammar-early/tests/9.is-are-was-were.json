@@ -212,6 +212,66 @@
   {
    "q": [
     {
+     "t": "Yesterday the shop ___ closed.",
+     "o": [
+      "was",
+      "were",
+      "is",
+      "are"
+     ],
+     "e": "Yesterday is the past, and shop is one → was."
+    },
+    {
+     "t": "The stars ___ very bright last night.",
+     "o": [
+      "were",
+      "was",
+      "are",
+      "is"
+     ],
+     "e": "Last night is the past, and stars is many → were."
+    },
+    {
+     "t": "I ___ ill last week.",
+     "o": [
+      "was",
+      "were",
+      "am",
+      "is"
+     ],
+     "e": "I am becomes I was in the past."
+    },
+    {
+     "t": "Yesterday you ___ right about the rain.",
+     "o": [
+      "were",
+      "was",
+      "are",
+      "is"
+     ],
+     "e": "you always takes the many word: you are now, you were in the past."
+    },
+    {
+     "t": "Change to the past: <em>I am sleeping.</em>",
+     "o": [
+      "I was sleeping.",
+      "I were sleeping.",
+      "I am slept.",
+      "I is sleeping."
+     ],
+     "e": "am → was; the -ing word stays the same."
+    },
+    {
+     "t": "Long ago, there ___ many forests here.",
+     "o": [
+      "were",
+      "was",
+      "are",
+      "is"
+     ],
+     "e": "Long ago is the past; after there, look at many forests — many → were."
+    },
+    {
      "t": "There ___ animals in the jungle.",
      "o": [
       "are",
@@ -220,36 +280,6 @@
       "be"
      ],
      "e": "After there, look at the naming word: animals — many → are."
-    },
-    {
-     "t": "There ___ a mango on the tree.",
-     "o": [
-      "is",
-      "are",
-      "am",
-      "be"
-     ],
-     "e": "a mango — one → is."
-    },
-    {
-     "t": "There ___ seven days in a week.",
-     "o": [
-      "are",
-      "is",
-      "am",
-      "be"
-     ],
-     "e": "seven days — many → are."
-    },
-    {
-     "t": "The baby ___ sleeping.",
-     "o": [
-      "is",
-      "are",
-      "am",
-      "be"
-     ],
-     "e": "One baby → is."
     },
     {
      "t": "The ducks ___ swimming in the pond.",
@@ -272,16 +302,6 @@
      "e": "is + an -ing word tells what is going on right now."
     },
     {
-     "t": "<em>make</em> + ing = …",
-     "o": [
-      "making",
-      "makeing",
-      "makking",
-      "makes"
-     ],
-     "e": "make ends in a quiet e, so drop the e: making."
-    },
-    {
      "t": "<em>sit</em> + ing = …",
      "o": [
       "sitting",
@@ -290,31 +310,71 @@
       "sits"
      ],
      "e": "sit is short with one vowel and one last consonant, so double the t."
-    },
-    {
-     "t": "<em>play</em> + ing = …",
-     "o": [
-      "playing",
-      "plaing",
-      "playying",
-      "plays"
-     ],
-     "e": "Most words just add -ing."
-    },
-    {
-     "t": "Grandpa ___ reading a story.",
-     "o": [
-      "is",
-      "are",
-      "am",
-      "be"
-     ],
-     "e": "Grandpa is one person → is."
     }
    ]
   },
   {
    "q": [
+    {
+     "t": "Change to the past: <em>The dogs are barking at the cat.</em>",
+     "o": [
+      "The dogs were barking at the cat.",
+      "The dogs was barking at the cat.",
+      "The dogs were bark at the cat.",
+      "The dogs is barking at the cat."
+     ],
+     "e": "dogs is many: are → were, and barking stays."
+    },
+    {
+     "t": "When the guests came, Maa ___ frying pakoras.",
+     "o": [
+      "was",
+      "were",
+      "is",
+      "are"
+     ],
+     "e": "It was going on in the past, and Maa is one → was + -ing."
+    },
+    {
+     "t": "Fix it: <em>Last evening, Ravi and Gita was flying kites.</em>",
+     "o": [
+      "Last evening, Ravi and Gita were flying kites.",
+      "Last evening, Ravi and Gita are flying kites.",
+      "Last evening, Ravi and Gita was fly kites.",
+      "Last evening, Ravi and Gita is flying kites."
+     ],
+     "e": "Two names joined by and make many; last evening is the past → were."
+    },
+    {
+     "t": "Look! The monkeys ___ jumping on the roof.",
+     "o": [
+      "are",
+      "were",
+      "is",
+      "was"
+     ],
+     "e": "Look! means it is happening now, and monkeys is many → are."
+    },
+    {
+     "t": "Today the flowers ___ fresh, but yesterday they ___ dry.",
+     "o": [
+      "are … were",
+      "were … are",
+      "is … was",
+      "are … are"
+     ],
+     "e": "Many + now → are; many + past → were."
+    },
+    {
+     "t": "Which helping word means <em>one</em> and <em>in the past</em>?",
+     "o": [
+      "was",
+      "were",
+      "is",
+      "are"
+     ],
+     "e": "was = one + then. is = one + now, are = many + now, were = many + then."
+    },
     {
      "t": "Join with <em>and</em>: <em>Rohan is singing. Gita is singing.</em>",
      "o": [
@@ -336,16 +396,6 @@
      "e": "two birds is many → there are."
     },
     {
-     "t": "Fix it: <em>The girls is running.</em>",
-     "o": [
-      "The girls are running.",
-      "The girls is run.",
-      "The girl are running.",
-      "The girls are run."
-     ],
-     "e": "girls is many → are."
-    },
-    {
      "t": "Fix it: <em>My brother and I is play.</em>",
      "o": [
       "My brother and I are playing.",
@@ -356,36 +406,6 @@
      "e": "Two people joined by and → are; ‘now’ needs -ing."
     },
     {
-     "t": "Change to many: <em>The cat is drinking milk.</em>",
-     "o": [
-      "The cats are drinking milk.",
-      "The cats is drinking milk.",
-      "The cat are drinking milk.",
-      "The cats are drink milk."
-     ],
-     "e": "cat → cats, and is → are. The -ing word stays."
-    },
-    {
-     "t": "<em>The children ___ ___.</em> (swim)",
-     "o": [
-      "are swimming",
-      "is swimming",
-      "are swiming",
-      "is swim"
-     ],
-     "e": "children is many → are; swim doubles the m → swimming."
-    },
-    {
-     "t": "Which is right?",
-     "o": [
-      "The men are working in the field.",
-      "The men is working in the field.",
-      "The mans are working in the field.",
-      "The men are work in the field."
-     ],
-     "e": "men is many → are, + working."
-    },
-    {
      "t": "I ___ happy because my friends ___ here.",
      "o": [
       "am … are",
@@ -394,26 +414,6 @@
       "am … is"
      ],
      "e": "I → am; friends (many) → are."
-    },
-    {
-     "t": "What is missing? <em>Sam watching TV.</em>",
-     "o": [
-      "the helping word is",
-      "an -ing ending",
-      "a naming word",
-      "a full stop"
-     ],
-     "e": "We need is: Sam is watching TV."
-    },
-    {
-     "t": "Which word is the right ‘now’ form of <em>write</em>?",
-     "o": [
-      "is writing",
-      "is writeing",
-      "is writting",
-      "is write"
-     ],
-     "e": "write ends in a quiet e: drop it → writing."
     }
    ]
   }

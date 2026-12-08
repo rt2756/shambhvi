@@ -212,16 +212,6 @@
   {
    "q": [
     {
-     "t": "Rewrite with <em>he</em>: <em>Ravi is my friend. Ravi lives near me.</em>",
-     "o": [
-      "Ravi is my friend. He lives near me.",
-      "He is my friend. Ravi lives near me.",
-      "Ravi is my friend. She lives near me.",
-      "Ravi is my friend. It lives near me."
-     ],
-     "e": "Say the name first, then he for a boy."
-    },
-    {
      "t": "Fill in both: <em>Rohan lost his ball. ___ looked for ___.</em>",
      "o": [
       "He, it",
@@ -230,16 +220,6 @@
       "He, him"
      ],
      "e": "Rohan is a boy (he); the ball is a thing (it)."
-    },
-    {
-     "t": "Fill in both: <em>Sita found a purse. ___ gave ___ to the police.</em>",
-     "o": [
-      "She, it",
-      "He, it",
-      "It, she",
-      "She, he"
-     ],
-     "e": "Sita is a girl (she); the purse is a thing (it)."
     },
     {
      "t": "Find the mistake: <em>My brother is tall. She plays basketball.</em>",
@@ -252,36 +232,6 @@
      "e": "A brother is a boy, so he."
     },
     {
-     "t": "Find the mistake: <em>I have a new bag. He is green.</em>",
-     "o": [
-      "He should be It",
-      "bag should be bags",
-      "new should be old",
-      "no mistake"
-     ],
-     "e": "A bag is a thing, so it."
-    },
-    {
-     "t": "In <em>Mohan's aunt lives in Goa. She sells coconuts.</em>, <em>she</em> means …",
-     "o": [
-      "Mohan's aunt",
-      "Mohan",
-      "Goa",
-      "the coconuts"
-     ],
-     "e": "Mohan is a boy; the woman is his aunt."
-    },
-    {
-     "t": "In <em>Anu planted a seed. Soon it grew.</em>, <em>it</em> means …",
-     "o": [
-      "the seed",
-      "Anu",
-      "soon",
-      "the garden"
-     ],
-     "e": "The thing that grew is the seed."
-    },
-    {
      "t": "In <em>Amit and Pooja went out. She bought a pen.</em>, who bought the pen?",
      "o": [
       "Pooja",
@@ -292,16 +242,6 @@
      "e": "She is for a girl, and only Pooja is a girl."
     },
     {
-     "t": "For an animal you don’t know, like a crow on the wall, we usually say …",
-     "o": [
-      "it",
-      "he",
-      "she",
-      "they"
-     ],
-     "e": "Use it for an animal you don’t know well."
-    },
-    {
      "t": "In <em>The baby dropped her rattle. It rolled away.</em>, what rolled away?",
      "o": [
       "the rattle",
@@ -310,6 +250,66 @@
       "nothing"
      ],
      "e": "It is for a thing: the rattle."
+    },
+    {
+     "t": "Fill in: <em>Raju and Sahil are brothers. ___ go to the same school.</em>",
+     "o": [
+      "They",
+      "He",
+      "We",
+      "It"
+     ],
+     "e": "Two people we are talking about → they."
+    },
+    {
+     "t": "Fill in: <em>My brother and I planted a tree. ___ water it every day.</em>",
+     "o": [
+      "We",
+      "They",
+      "I",
+      "He"
+     ],
+     "e": "Me and someone else together → we."
+    },
+    {
+     "t": "Papa says to me, “___ are a good helper.” Which word fits?",
+     "o": [
+      "You",
+      "I",
+      "They",
+      "He"
+     ],
+     "e": "Papa is talking TO me, so he calls me ‘you’."
+    },
+    {
+     "t": "Fill in: <em>Dadi is ill. Let us visit ___.</em>",
+     "o": [
+      "her",
+      "she",
+      "him",
+      "them"
+     ],
+     "e": "Dadi gets the visit, and she is a woman → her."
+    },
+    {
+     "t": "Fill in: <em>Arjun dropped his pencils. I picked ___ up.</em>",
+     "o": [
+      "them",
+      "they",
+      "it",
+      "him"
+     ],
+     "e": "Many pencils get picked up → them."
+    },
+    {
+     "t": "Fill in: <em>Kabir washed ___ hands.</em>",
+     "o": [
+      "his",
+      "her",
+      "their",
+      "its"
+     ],
+     "e": "The hands are Kabir's, a boy's → his."
     }
    ]
   },
@@ -346,46 +346,6 @@
      "e": "Only one of them is a woman: Maa."
     },
     {
-     "t": "Which is the best way to write it?",
-     "o": [
-      "Kabir has a bicycle. He rides it to school.",
-      "Kabir has a bicycle. Kabir rides the bicycle to school.",
-      "He has a bicycle. Kabir rides it to school.",
-      "Kabir has a bicycle. It rides he to school."
-     ],
-     "e": "Name first, then he for Kabir and it for the bicycle."
-    },
-    {
-     "t": "Fix it: <em>Tara and Leela ate ice cream. She got some on her nose.</em>",
-     "o": [
-      "Use the name: Leela got some on her nose.",
-      "Change she to he.",
-      "Change she to it.",
-      "It is already clear."
-     ],
-     "e": "Both are girls, so she could be either. Use the name."
-    },
-    {
-     "t": "Which story is written well?",
-     "o": [
-      "Dadaji has a garden. He waters it every day.",
-      "He has a garden. Dadaji waters it every day.",
-      "Dadaji has a garden. She waters it every day.",
-      "Dadaji has a garden. It waters he every day."
-     ],
-     "e": "Name first; he for Dadaji, it for the garden."
-    },
-    {
-     "t": "Which word could take the place of <em>my uncle</em>?",
-     "o": [
-      "he",
-      "it",
-      "she",
-      "they"
-     ],
-     "e": "An uncle is a man, so he."
-    },
-    {
      "t": "Which sentence is wrong?",
      "o": [
       "My aunt is a pilot. He flies planes.",
@@ -396,24 +356,64 @@
      "e": "An aunt is a woman, so she — not he."
     },
     {
-     "t": "Fill in: <em>Our dog Moti is old. ___ sleeps all day.</em>",
+     "t": "Which is right?",
      "o": [
-      "He",
-      "She",
-      "They",
-      "We"
+      "Riya and I went to the park.",
+      "Riya and me went to the park.",
+      "Me and Riya went to the park.",
+      "I and Riya went to the park."
      ],
-     "e": "For a pet we love, with a boy's name like Moti, we may say he. (It is also fine.)"
+     "e": "Cover ‘Riya and’: ‘I went’ ✓, ‘me went’ ✗. Say the other person first."
     },
     {
-     "t": "Which word could take the place of <em>the mango</em>?",
+     "t": "Which is right?",
      "o": [
-      "it",
-      "he",
-      "she",
-      "him"
+      "Papa took Riya and me to the zoo.",
+      "Papa took Riya and I to the zoo.",
+      "Papa took I and Riya to the zoo.",
+      "Papa took Riya and we to the zoo."
      ],
-     "e": "A mango is a thing, so it."
+     "e": "Cover ‘Riya and’: ‘Papa took me’ ✓ — the speaker gets taken."
+    },
+    {
+     "t": "Change the names: <em>Raju helped Meena.</em>",
+     "o": [
+      "He helped her.",
+      "Him helped she.",
+      "He helped she.",
+      "She helped him."
+     ],
+     "e": "Raju does the helping → He; Meena gets it → her."
+    },
+    {
+     "t": "Which is right?",
+     "o": [
+      "The dog wagged its tail.",
+      "The dog wagged it's tail.",
+      "The dog wagged it tail.",
+      "The dog wagged his tails it."
+     ],
+     "e": "‘its’ is the owner word for a thing or animal, with no apostrophe."
+    },
+    {
+     "t": "Fill in: <em>The birds are building ___ nests.</em>",
+     "o": [
+      "their",
+      "there",
+      "they",
+      "them"
+     ],
+     "e": "The nests belong to many birds → their."
+    },
+    {
+     "t": "Which word is ALWAYS a capital letter?",
+     "o": [
+      "I",
+      "we",
+      "you",
+      "they"
+     ],
+     "e": "‘I’ is always a capital, even in the middle of a sentence."
     }
    ]
   }

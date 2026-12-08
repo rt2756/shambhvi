@@ -142,6 +142,92 @@ def rhyme_family():
     f.label(P(0, -185), "Only the first sound changes — the ending stays the same", color=GIVEN, bold=True, size=15)
     return f
 
+# ---------------------------------------------------------------- ⭐ class 4: silent letters
+# word, indices of the silent letters, the spelling pattern that hides them
+SILENT = [("knife", [0], "kn at the start"), ("write", [0], "wr at the start"), ("lamb", [3], "mb at the end"),
+          ("calm", [2], "alm"), ("light", [2, 3], "igh"), ("hour", [0], "silent h")]
+GREY = "#eceff1"
+
+def tile_row(f, x, y, word, grey=(), W=34, H=40, fill=YELLOW):
+    """Draw a word as letter tiles; tiles whose index is in grey are drawn grey and crossed out."""
+    for i, ch in enumerate(word):
+        g = i in grey
+        box(f, x + i * W, y, W, H, fill=GREY if g else fill, color=HELP if g else INK)
+        f.text(P(x + i * W + W / 2, y + 13), ch, color=HELP if g else INK, size=22, bold=not g)
+        if g:
+            f.seg(P(x + i * W + 5, y + 5), P(x + i * W + W - 5, y + H - 5), color=ASK, w=2.4)
+
+@fig
+def silent_letters():
+    f = Fig("silent_letters")
+    pats = {"kn at the start": lambda w, s: w.startswith("kn") and s == [0],
+            "wr at the start": lambda w, s: w.startswith("wr") and s == [0],
+            "mb at the end": lambda w, s: w.endswith("mb") and s == [len(w) - 1],
+            "alm": lambda w, s: "alm" in w and w[s[0]] == "l",
+            "igh": lambda w, s: "igh" in w and "".join(w[i] for i in s) == "gh",
+            "silent h": lambda w, s: w[0] == "h" and s == [0]}
+    for k, (w, s, pat) in enumerate(SILENT):
+        assert pats[pat](w, s), w
+        assert all(0 <= i < len(w) for i in s)
+        col, row = k % 2, k // 2
+        x, y = col * 360, -row * 64
+        tile_row(f, x, y, w, grey=s)
+        silent = "".join(w[i] for i in s)
+        f.label(P(x + len(w) * 34 + 12, y + 13), f"silent {silent}", anchor="start", color=ASK, bold=True, size=16)
+    f.label(P(345, -150), "The grey letters are written but not said", color=GIVEN, bold=True, size=16)
+    return f
+
+# ---------------------------------------------------------------- ⭐ class 4: double letters
+DOUBLE = [("hoping", "HOPE-ing", "wishing", "hopping", "HOP-ing", "jumping on one leg"),
+          ("taping", "TAPE-ing", "sticking with tape", "tapping", "TAP-ing", "knocking lightly"),
+          ("diner", "DIE-ner", "a person eating", "dinner", "DIN-ner", "the night meal")]
+
+@fig
+def double_letters():
+    f = Fig("double_letters")
+    for k, (one, say1, mean1, two, say2, mean2) in enumerate(DOUBLE):
+        # the second word is the first with exactly one consonant doubled
+        idx = [i for i in range(len(two) - 1) if two[i] == two[i + 1]]
+        assert len(idx) == 1 and two[:idx[0]] + two[idx[0] + 1:] == one, (one, two)
+        assert two[idx[0]] not in VOWELS and two[idx[0] - 1] in VOWELS
+        y = -k * 96
+        tile_row(f, 0, y, one, fill=BLUE, W=30)
+        f.label(P(0, y - 22), f"{say1} — {mean1}", anchor="start", color=GIVEN, bold=True, size=14)
+        x2 = 300
+        for i, ch in enumerate(two):
+            dbl = i in (idx[0], idx[0] + 1)
+            box(f, x2 + i * 30, y, 30, 40, fill=PINK if dbl else GREEN)
+            f.text(P(x2 + i * 30 + 15, y + 13), ch, size=22, bold=True)
+        f.label(P(x2, y - 22), f"{say2} — {mean2}", anchor="start", color=ANS, bold=True, size=14)
+    f.label(P(260, -250), "A double letter keeps the vowel before it short", color=GIVEN, bold=True, size=16)
+    return f
+
+# ---------------------------------------------------------------- ⭐ class 4: rhymes by sound
+# each word with how it sounds (a simple sound-spelling); all words in a family must end in the family's
+# sound, and the family must use at least three different spellings for it
+RHYME_SOUNDS = [("-ite", [("kite", "kite"), ("night", "nite"), ("bite", "bite"), ("white", "wite")]),
+                ("-ay", [("play", "play"), ("grey", "gray"), ("they", "thay"), ("weigh", "way")]),
+                ("-air", [("chair", "chair"), ("bear", "bair"), ("share", "shair"), ("where", "wair")])]
+
+@fig
+def rhyme_sounds():
+    f = Fig("rhyme_sounds")
+    W = 200
+    for k, (snd, words) in enumerate(RHYME_SOUNDS):
+        end = snd[1:]
+        assert all(say.endswith(end) for _, say in words), snd
+        spellings = {w[-len(end) - 1:] for w, _ in words}
+        assert len(spellings) >= 3, (snd, spellings)
+        x = k * (W + 24)
+        box(f, x, 0, W, 44, fill=YELLOW)
+        f.text(P(x + W / 2, 13), "sound " + snd, bold=True, size=19)
+        for j, (w, _) in enumerate(words):
+            y = -44 - j * 40
+            box(f, x, y, W, 40, fill="#ffffff", color=HELP)
+            f.text(P(x + W / 2, y + 13), w, size=19)
+    f.label(P((3 * W + 48) / 2, -230), "Same ending sound — different spellings", color=GIVEN, bold=True, size=16)
+    return f
+
 if __name__ == "__main__":
     for fn in FIGS:
         f = fn()

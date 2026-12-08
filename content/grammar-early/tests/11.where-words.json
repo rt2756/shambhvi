@@ -222,16 +222,6 @@
      "e": "A chair has no inside; the bag rests on it."
     },
     {
-     "t": "Answer in a full sentence: <em>Where is the cat?</em> (It is below the table.)",
-     "o": [
-      "The cat is under the table.",
-      "Under the table is.",
-      "The table is under the cat.",
-      "The cat is on the table."
-     ],
-     "e": "The thing + is + where word + the place."
-    },
-    {
      "t": "Which is right?",
      "o": [
       "The books are on the shelf.",
@@ -252,46 +242,6 @@
      "e": "A cupboard has doors and walls all round."
     },
     {
-     "t": "Fill in: <em>I went to Shimla last year. My uncle lives ___.</em>",
-     "o": [
-      "there",
-      "here",
-      "under",
-      "on"
-     ],
-     "e": "Shimla is far from the speaker now."
-    },
-    {
-     "t": "Fill in: <em>The dog is hiding ___ the table.</em>",
-     "o": [
-      "under",
-      "on",
-      "in",
-      "there"
-     ],
-     "e": "To hide, it goes below the table."
-    },
-    {
-     "t": "Fill in: <em>The baby is sleeping ___ the cradle.</em>",
-     "o": [
-      "in",
-      "on",
-      "under",
-      "there"
-     ],
-     "e": "A cradle has sides all round."
-    },
-    {
-     "t": "Fill in: <em>Write your name ___ the first page.</em>",
-     "o": [
-      "on",
-      "in",
-      "under",
-      "here"
-     ],
-     "e": "You write on the page's flat surface."
-    },
-    {
      "t": "Which question is answered by <em>The ball is in the box.</em>?",
      "o": [
       "Where is the ball?",
@@ -302,39 +252,69 @@
      "e": "A where word answers a ‘Where’ question."
     },
     {
-     "t": "Which thing can have something IN it?",
+     "t": "Fill in: <em>The letter B comes ___ A and C.</em>",
      "o": [
-      "a bag",
-      "a table",
-      "a shelf",
-      "a wall"
+      "between",
+      "beside",
+      "behind",
+      "above"
      ],
-     "e": "A bag has an inside; the others only have a top or a face."
+     "e": "B has A on one side and C on the other — one thing on each side is ‘between’."
+    },
+    {
+     "t": "Fill in: <em>I sit ___ my best friend; our desks touch.</em>",
+     "o": [
+      "beside",
+      "between",
+      "behind",
+      "above"
+     ],
+     "e": "Right next to, side by side → beside."
+    },
+    {
+     "t": "Fill in: <em>The sun went ___ a cloud.</em>",
+     "o": [
+      "behind",
+      "in front of",
+      "on",
+      "between"
+     ],
+     "e": "The cloud hides the sun, so the sun is at the back → behind."
+    },
+    {
+     "t": "Fill in: <em>The fan is ___ our heads.</em>",
+     "o": [
+      "above",
+      "on",
+      "in",
+      "between"
+     ],
+     "e": "Higher up and not touching → above. ‘On’ would mean touching!"
+    },
+    {
+     "t": "Fill in: <em>The kite flew ___ the wall.</em>",
+     "o": [
+      "over",
+      "under",
+      "between",
+      "in"
+     ],
+     "e": "It went across the top of the wall, from one side to the other → over."
+    },
+    {
+     "t": "Fill in: <em>We live ___ a park, so we walk there every day.</em>",
+     "o": [
+      "near",
+      "between",
+      "above",
+      "under"
+     ],
+     "e": "Close by, not far → near. ‘Between’ would need two places."
     }
    ]
   },
   {
    "q": [
-    {
-     "t": "Riya is holding a kite. Mohan is far away. Who should say “The kite is here”?",
-     "o": [
-      "Riya",
-      "Mohan",
-      "both",
-      "neither"
-     ],
-     "e": "The kite is near Riya, so for her it is here."
-    },
-    {
-     "t": "In the same story, what would Mohan say?",
-     "o": [
-      "The kite is there.",
-      "The kite is here.",
-      "The kite is under.",
-      "The kite is in."
-     ],
-     "e": "For Mohan the kite is far away."
-    },
     {
      "t": "Which sentence is NOT true for a cat sleeping on top of the blanket on a bed?",
      "o": [
@@ -354,16 +334,6 @@
       "The cup is in the pencils."
      ],
      "e": "Inside the cup = in; resting on the table = on."
-    },
-    {
-     "t": "Choose the right pair: <em>My toothbrush is ___ a glass ___ the bathroom.</em>",
-     "o": [
-      "in, in",
-      "on, on",
-      "under, on",
-      "on, under"
-     ],
-     "e": "Inside the glass, and inside the room."
     },
     {
      "t": "Which is the best answer to <em>Where are your slippers?</em>?",
@@ -386,34 +356,64 @@
      "e": "In needs walls or sides all round."
     },
     {
-     "t": "You walk across the room to the window. Now the window is …",
+     "t": "What is wrong with <em>The cat is sitting between the chair.</em>?",
      "o": [
-      "here",
-      "there",
-      "under",
-      "in"
+      "between needs two things",
+      "cat should be cats",
+      "sitting should be sit",
+      "nothing is wrong"
      ],
-     "e": "Here means near me — and I am now near the window."
+     "e": "‘Between’ means in the gap, with one thing on each side — so name two things."
     },
     {
-     "t": "Fill in: <em>The fan is ___ the ceiling.</em>",
+     "t": "Which is written correctly?",
      "o": [
-      "on",
-      "in",
-      "under",
-      "here"
+      "The car is in front of the gate.",
+      "The car is infront the gate.",
+      "The car is infront of the gate.",
+      "The car is in front the gate."
      ],
-     "e": "The fan is fixed to the ceiling's flat surface."
+     "e": "‘in front of’ is three separate words, and it needs ‘of’."
     },
     {
-     "t": "Which sentence uses the where word correctly?",
+     "t": "In a picture, the ambulance hides part of the post office. The ambulance is …",
      "o": [
-      "The fish is in the water.",
-      "The fish is on the water bowl inside.",
-      "The fish is under in the water.",
-      "In the fish is water."
+      "in front of the post office",
+      "behind the post office",
+      "above the post office",
+      "between the post office"
      ],
-     "e": "The water is all round the fish."
+     "e": "A thing that blocks your view of another is in front of it."
+    },
+    {
+     "t": "Only the top of a tree shows over the school roof. The tree is …",
+     "o": [
+      "behind the school",
+      "in front of the school",
+      "on the school",
+      "beside the roof"
+     ],
+     "e": "The school hides most of the tree, so the tree is at the back → behind."
+    },
+    {
+     "t": "A lamp hangs from the ceiling, not touching the table. Which is right?",
+     "o": [
+      "The lamp is above the table.",
+      "The lamp is on the table.",
+      "The lamp is under the table.",
+      "The lamp is in the table."
+     ],
+     "e": "On touches; above does not. The lamp is higher and not touching → above."
+    },
+    {
+     "t": "If the picture is above the sofa, then the sofa is …",
+     "o": [
+      "below the picture",
+      "above the picture",
+      "on the picture",
+      "between the picture"
+     ],
+     "e": "Above and below are opposites: if one is higher, the other is lower."
     }
    ]
   }

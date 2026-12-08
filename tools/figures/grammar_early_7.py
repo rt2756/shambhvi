@@ -113,6 +113,78 @@ def laddoo():
         f.text(P(p[0], p[1] - 1), w, color=ANS, bold=True, size=17)
     return f
 
+# ---------------------------------------------------------------- ⭐ class 4: tall, taller, tallest
+SKIN = "#ffccbc"
+KIDS = [("Asha", 100, PINK), ("Bilal", 122, BLUE), ("Kavya", 144, GREEN)]   # name, height, shirt colour
+
+def kid(f, x, h, col):
+    disc(f, P(x, h - 13), 13, SKIN)
+    f.poly([P(x - 14, h - 27), P(x + 14, h - 27), P(x + 14, h * 0.4), P(x - 14, h * 0.4)], fill=col)
+    f.seg(P(x - 7, h * 0.4), P(x - 7, 0)); f.seg(P(x + 7, h * 0.4), P(x + 7, 0))
+
+def compare_words(word, kids):
+    """The sentence for each child, worked out from the heights: the shortest is just 'tall', the
+    tallest of the whole group gets 'the -est', any other is '-er than' the one just shorter."""
+    order = sorted(kids, key=lambda k: k[1])
+    out = {}
+    for i, (name, h, _) in enumerate(order):
+        if i == 0:
+            out[name] = f"{name} is {word}."
+        elif i == len(order) - 1:
+            out[name] = f"{name} is the {word}est."
+        else:
+            out[name] = f"{name} is {word}er than {order[i - 1][0]}."
+    return out
+
+@fig
+def tallest():
+    f = Fig("tallest")
+    words = compare_words("tall", KIDS)
+    assert words == {"Asha": "Asha is tall.", "Bilal": "Bilal is taller than Asha.", "Kavya": "Kavya is the tallest."}
+    for i, (name, h, col) in enumerate(KIDS):
+        x = i * 200
+        kid(f, x, h, col)
+        f.seg(P(x - 40, h), P(x + 40, h), color=HELP, w=1.4, dash="5 4")
+        f.text(P(x, -22), words[name], bold=True, size=16)
+    f.seg(P(-90, 0), P(490, 0), color=HELP, w=1.6)
+    return f
+
+# ---------------------------------------------------------------- ⭐ class 4: -er / -est spelling
+VOWELS = "aeiou"
+def er_est(w):
+    """-er and -est by the four spelling rules taught in 7.6."""
+    if w.endswith("e"):
+        return w + "r", w + "st", "ends in e: add -r, -st"
+    if w.endswith("y") and w[-2] not in VOWELS:
+        return w[:-1] + "ier", w[:-1] + "iest", "y becomes i"
+    if len(w) <= 4 and w[-1] not in VOWELS + "wxy" and w[-2] in VOWELS and w[-3] not in VOWELS:
+        return w + w[-1] + "er", w + w[-1] + "est", "short word: double the last letter"
+    return w + "er", w + "est", "just add -er, -est"
+
+SPELL = ["tall", "large", "big", "happy"]
+assert [er_est(w)[:2] for w in SPELL] == [("taller", "tallest"), ("larger", "largest"),
+                                          ("bigger", "biggest"), ("happier", "happiest")]
+assert [er_est(w)[:2] for w in ("hot", "thin", "heavy", "nice", "long", "busy")] == [
+    ("hotter", "hottest"), ("thinner", "thinnest"), ("heavier", "heaviest"), ("nicer", "nicest"),
+    ("longer", "longest"), ("busier", "busiest")]
+
+@fig
+def er_est_spelling():
+    f = Fig("er_est_spelling")
+    W = 130
+    for j, head in enumerate(["word", "-er (two)", "-est (group)"]):
+        box(f, j * (W + 10), 0, W, 36, fill=YELLOW)
+        f.text(P(j * (W + 10) + W / 2, 12), head, bold=True, size=16)
+    f.label(P(3 * (W + 10) + 4, 12), "the rule", bold=True, size=16, anchor="start")
+    for i, w in enumerate(SPELL):
+        er, est, rule = er_est(w)
+        y = -48 - i * 46
+        for j, s in enumerate([w, er, est]):
+            box(f, j * (W + 10), y, W, 36, fill="#ffffff", color=HELP)
+            f.text(P(j * (W + 10) + W / 2, y + 12), s, bold=j > 0, size=17, color=ANS if j else INK)
+        f.label(P(3 * (W + 10) + 4, y + 12), rule, size=15, anchor="start", color=GIVEN)
+    return f
+
 if __name__ == "__main__":
     for fn in FIGS:
         f = fn()

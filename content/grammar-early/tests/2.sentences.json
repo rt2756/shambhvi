@@ -214,56 +214,6 @@
      "e": "Who (Raghav) → did what (took) → what (his book)."
     },
     {
-     "t": "Fix the jumble: <em>your is what name</em>",
-     "o": [
-      "What is your name?",
-      "Your name is what.",
-      "What your name is?",
-      "Is what your name?"
-     ],
-     "e": "A question word comes first, and an asking sentence ends with ?."
-    },
-    {
-     "t": "How many sentences are here? <em>the bus is late it is raining</em>",
-     "o": [
-      "2",
-      "1",
-      "3",
-      "4"
-     ],
-     "e": "You pause after 'late': The bus is late. It is raining."
-    },
-    {
-     "t": "Which is written correctly?",
-     "o": [
-      "We went to the mela. We ate jalebis.",
-      "We went to the mela we ate jalebis.",
-      "we went to the mela. we ate jalebis.",
-      "We went to the mela, We ate jalebis."
-     ],
-     "e": "Two ideas → two sentences, each with a capital and a full stop."
-    },
-    {
-     "t": "Which sentence uses the word <em>cloud</em> correctly?",
-     "o": [
-      "A big grey cloud covered the sun.",
-      "A cloud.",
-      "Cloud is grey",
-      "the cloud covered the sun."
-     ],
-     "e": "It is complete, starts with a capital and ends with a full stop."
-    },
-    {
-     "t": "Which is the best answer to <em>Where do you live?</em>",
-     "o": [
-      "I live in Pune.",
-      "Pune",
-      "in Pune",
-      "Do you live in Pune?"
-     ],
-     "e": "An answer in a whole telling sentence, ending with a full stop."
-    },
-    {
      "t": "Fix the jumble: <em>walk for a Moti likes go to</em>",
      "o": [
       "Moti likes to go for a walk.",
@@ -274,24 +224,6 @@
      "e": "Who (Moti) → likes to go → for a walk. All 7 words used."
     },
     {
-     "t": "Which sentence has a mistake?",
-     "o": [
-      "my sister and I went to the zoo.",
-      "My sister and I went to the zoo.",
-      "Can I go to the zoo?",
-      "I went to the zoo."
-     ],
-     "e": "The first word 'my' needs a capital: My."
-    },
-    {
-     "t": "Add the end mark: <em>Who broke the cup</em>",
-     "o": [
-      "?",
-      "."
-     ],
-     "e": "It starts with Who and asks."
-    },
-    {
      "t": "In <em>The frog jumps into the pond.</em>, which part tells 'does what'?",
      "o": [
       "jumps into the pond",
@@ -300,51 +232,81 @@
       "The"
      ],
      "e": "The frog is the 'who'; jumps into the pond is what it does."
+    },
+    {
+     "t": "Is this a sentence? <em>When the school bell rang at three o’clock</em>",
+     "o": [
+      "No — it doesn’t say what happened",
+      "Yes — it is long",
+      "Yes — it has a capital letter",
+      "No — it has no capital letter"
+     ],
+     "e": "‘When…’ promises more: when the bell rang, what happened? Long is not the same as complete."
+    },
+    {
+     "t": "Which one is a complete sentence?",
+     "o": [
+      "We sat under the tree.",
+      "under the big neem tree near our school",
+      "because it was raining",
+      "the tall girl in the blue frock"
+     ],
+     "e": "Only ‘We sat under the tree.’ has a who and what happened. The others leave you waiting."
+    },
+    {
+     "t": "Fix the jumble: <em>park / the / played / in / we / cricket</em>",
+     "o": [
+      "We played cricket in the park.",
+      "We played in the cricket park.",
+      "The park played cricket in we.",
+      "In the park we cricket played."
+     ],
+     "e": "who (We) → does what (played) → what (cricket) → where (in the park). Six cards, six words."
+    },
+    {
+     "t": "Fix the jumble: <em>every / brushes / Arjun / teeth / his / night</em>",
+     "o": [
+      "Arjun brushes his teeth every night.",
+      "Every night his teeth brushes Arjun.",
+      "Arjun brushes every his night teeth.",
+      "His teeth brushes Arjun every night."
+     ],
+     "e": "who (Arjun) → does (brushes) → what (his teeth) → when (every night)."
+    },
+    {
+     "t": "In <em>Riya reads a storybook.</em>, which part is the ‘who’ (the doer)?",
+     "o": [
+      "Riya",
+      "reads",
+      "a storybook",
+      "a"
+     ],
+     "e": "Find the action first — reads. The word before it, Riya, is the doer."
+    },
+    {
+     "t": "In <em>The monkey ate the banana.</em>, which part is the ‘what’ (what the action is done to)?",
+     "o": [
+      "the banana",
+      "The monkey",
+      "ate",
+      "monkey ate"
+     ],
+     "e": "The action is ate. Ate what? The banana — it comes after the action."
+    },
+    {
+     "t": "<em>Meera sang a song on the stage.</em> Which question does <em>on the stage</em> answer?",
+     "o": [
+      "where?",
+      "when?",
+      "why?",
+      "who?"
+     ],
+     "e": "on the stage tells the place — where Meera sang."
     }
    ]
   },
   {
    "q": [
-    {
-     "t": "Fix the jumble: <em>the naughty took banana monkey the</em>",
-     "o": [
-      "The naughty monkey took the banana.",
-      "The banana took the naughty monkey.",
-      "The naughty banana took the monkey.",
-      "The monkey took the naughty banana."
-     ],
-     "e": "Who (the naughty monkey) → took → the banana. 'naughty' sits next to monkey."
-    },
-    {
-     "t": "Fix the jumble: <em>beautiful these are butterflies very</em>",
-     "o": [
-      "These butterflies are very beautiful.",
-      "Very butterflies are these beautiful.",
-      "These are very butterflies beautiful.",
-      "Butterflies these are very beautiful."
-     ],
-     "e": "What it is about (these butterflies) → what they are like (very beautiful)."
-    },
-    {
-     "t": "Fix the jumble: <em>you can me help</em>",
-     "o": [
-      "Can you help me?",
-      "You can me help.",
-      "Can me help you?",
-      "Help me you can."
-     ],
-     "e": "It asks for help, so it starts with Can and ends with ?."
-    },
-    {
-     "t": "Why do we put a full stop at the end of a telling sentence?",
-     "o": [
-      "It shows where the idea ends, like a pause when we speak",
-      "It makes the sentence longer",
-      "It shows a question",
-      "It shows a name"
-     ],
-     "e": "A full stop is the written pause between sentences."
-    },
     {
      "t": "Why does an asking sentence end with a question mark?",
      "o": [
@@ -354,26 +316,6 @@
       "It replaces the capital letter"
      ],
      "e": "The ? tells the reader you are asking."
-    },
-    {
-     "t": "A jumble has 6 word cards. How many words must your sentence have?",
-     "o": [
-      "6",
-      "5",
-      "7",
-      "any number"
-     ],
-     "e": "Use every word, and only those words."
-    },
-    {
-     "t": "Mixed-up steps: (a) Then she stirs it. (b) First, Sara fills a glass with water. (c) Finally, she drinks it. (d) Next, she squeezes in a lemon. The right order is …",
-     "o": [
-      "b, d, a, c",
-      "a, b, c, d",
-      "b, a, d, c",
-      "d, b, a, c"
-     ],
-     "e": "First → Next → Then → Finally."
     },
     {
      "t": "Which is an asking sentence made with the word <em>blue</em>?",
@@ -386,16 +328,6 @@
      "e": "It asks and ends with ?."
     },
     {
-     "t": "Which is a complete sentence?",
-     "o": [
-      "The bell rang.",
-      "on the table",
-      "a big black",
-      "after the rain"
-     ],
-     "e": "The bell (what) + rang (what happened)."
-    },
-    {
      "t": "Fix the jumble: <em>wearing they are both shoes black</em>",
      "o": [
       "They are both wearing black shoes.",
@@ -404,6 +336,76 @@
       "They both are shoes wearing black."
      ],
      "e": "Who (They) → are both wearing → black shoes."
+    },
+    {
+     "t": "Fix the jumble: <em>garden / in / the / Dadi / flowers / waters / the / morning / every</em>",
+     "o": [
+      "Dadi waters the flowers in the garden every morning.",
+      "Dadi waters the garden in the flowers every morning.",
+      "The flowers waters Dadi in the garden every morning.",
+      "Every morning the garden waters Dadi the flowers."
+     ],
+     "e": "Make chunks — the flowers, in the garden, every morning — then order: who → does → what → where → when."
+    },
+    {
+     "t": "Fix the jumble: <em>you / will / with / come / me / market / the / to</em>",
+     "o": [
+      "Will you come with me to the market?",
+      "You will come with me to the market?",
+      "Will you come to me with the market?",
+      "Will me come with you to the market."
+     ],
+     "e": "will is an asking word, so it goes first and the sentence ends with ?. Then who (you) → come → with me → to the market."
+    },
+    {
+     "t": "Why do <em>The dog chased the cat.</em> and <em>The cat chased the dog.</em> mean different things?",
+     "o": [
+      "In English the word before the action is the doer, so swapping changes who chases",
+      "One has more words",
+      "One is a question",
+      "They mean the same thing"
+     ],
+     "e": "English shows the doer by its place: the word before chased does the chasing. Swap the places, swap the story."
+    },
+    {
+     "t": "Which sentence has NO ‘what’ part?",
+     "o": [
+      "The baby laughed.",
+      "The baby threw the toy.",
+      "Nani knits a sweater.",
+      "Maa cooks dal."
+     ],
+     "e": "Laughed what? Nothing — and it is still complete. The others have a ‘what’ after the action."
+    },
+    {
+     "t": "In <em>Every morning, Papa reads the newspaper.</em>, who is the doer?",
+     "o": [
+      "Papa",
+      "Every morning",
+      "the newspaper",
+      "reads"
+     ],
+     "e": "The action is reads. The word just before it, Papa, is the doer. Every morning only tells when."
+    },
+    {
+     "t": "Which line grows <em>Papa cooked dinner.</em> by adding a ‘where’?",
+     "o": [
+      "Papa cooked dinner in the kitchen.",
+      "Papa cooked dinner last night.",
+      "Papa cooked dinner because we were hungry.",
+      "Papa cooked."
+     ],
+     "e": "in the kitchen tells the place. last night is when; because … is why; ‘Papa cooked.’ took words away."
+    },
+    {
+     "t": "Which is the best way to grow a sentence?",
+     "o": [
+      "Keep the who and the action, and add chunks that answer what, where, when or why",
+      "Add ‘and’ again and again",
+      "Change the who in every step",
+      "Take words out"
+     ],
+     "e": "Each new chunk answers one more question. Lots of ‘and … and …’ squashes many sentences into one."
     }
    ]
   }

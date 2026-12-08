@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 272" width="500" height="272" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="190.6" y="32.3" font-size="18" fill="#1565c0" text-anchor="middle" font-weight="bold">now</text>
+<text x="390.6" y="32.3" font-size="18" fill="#1565c0" text-anchor="middle" font-weight="bold">then (past)</text>
+<text x="35.6" y="103.3" font-size="18" fill="#1565c0" text-anchor="middle" font-weight="bold">one</text>
+<polygon points="95.6,132.0 285.6,132.0 285.6,50.0 95.6,50.0" fill="#bbdefb" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="190.6" y="96.1" font-size="26" fill="#1565c0" text-anchor="middle" font-weight="bold">is</text>
+<text x="190.6" y="122.5" font-size="13" fill="#263238" text-anchor="middle">The mango is sweet.</text>
+<polygon points="295.6,132.0 485.6,132.0 485.6,50.0 295.6,50.0" fill="#fff59d" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="390.6" y="96.1" font-size="26" fill="#1565c0" text-anchor="middle" font-weight="bold">was</text>
+<text x="390.6" y="122.5" font-size="13" fill="#263238" text-anchor="middle">The mango was sweet.</text>
+<text x="35.6" y="193.3" font-size="18" fill="#c62828" text-anchor="middle" font-weight="bold">many</text>
+<polygon points="95.6,222.0 285.6,222.0 285.6,140.0 95.6,140.0" fill="#bbdefb" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="190.6" y="186.1" font-size="26" fill="#c62828" text-anchor="middle" font-weight="bold">are</text>
+<text x="190.6" y="212.6" font-size="13" fill="#263238" text-anchor="middle">The mangoes are sweet.</text>
+<polygon points="295.6,222.0 485.6,222.0 485.6,140.0 295.6,140.0" fill="#fff59d" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="390.6" y="186.1" font-size="26" fill="#c62828" text-anchor="middle" font-weight="bold">were</text>
+<text x="390.6" y="212.6" font-size="13" fill="#263238" text-anchor="middle">The mangoes were sweet.</text>
+<text x="295.6" y="257.2" font-size="15" fill="#1565c0" text-anchor="middle" font-weight="bold">ask two questions: how many? and when?</text>
+</svg>

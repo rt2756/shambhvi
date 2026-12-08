@@ -145,6 +145,68 @@ def who_does_what():
     f.text(P(370, 56), "Does what?", bold=True, size=17, color=ANS)
     return f
 
+# ---------------------------------------------------------------- ⭐ class 4: one word, two jobs
+TWO_JOBS = [("I", None), ("swing", "action"), ("on", None), ("a", None), ("swing.", "naming")]
+NAMING_MARKERS = {"a", "an", "the", "my"}   # a word right after one of these is naming a thing
+
+@fig
+def swing_two_ways():
+    f = Fig("swing_two_ways")
+    x, CW = 0, 13
+    jobs = []
+    for i, (word, job) in enumerate(TWO_JOBS):
+        w = max(len(word) * CW + 22, 44)
+        if job:
+            prev = TWO_JOBS[i - 1][0].lower()
+            assert (job == "naming") == (prev in NAMING_MARKERS), word
+            col, cap1, cap2 = (GREEN, "action word", "what I do") if job == "action" else (ORANGE, "naming word", "a thing")
+            box(f, x, -14, w, 40, fill=col)
+            f.seg(P(x + w / 2, -16), P(x + w / 2, -46), color=HELP, w=1.6)
+            f.label(P(x + w / 2, -64), cap1, color=ANS if job == "action" else GIVEN, bold=True, size=15)
+            f.label(P(x + w / 2, -84), cap2, color=HELP, size=14)
+            jobs.append(job)
+        f.label(P(x + w / 2, 0), word, bold=bool(job), size=22)
+        x += w + 10
+    assert jobs == ["action", "naming"]
+    assert TWO_JOBS[1][0].strip(".") == TWO_JOBS[4][0].strip(".")   # the very same word
+    f.label(P(x / 2, 50), "Same word, two jobs: look at what it does in the sentence.", color=GIVEN, size=15)
+    return f
+
+# ---------------------------------------------------------------- ⭐ class 4: how-words
+HOW_SENTENCES = [
+    [("The", None), ("tortoise", None), ("walks", "action"), ("slowly.", "how")],
+    [("The", None), ("rabbit", None), ("runs", "action"), ("quickly.", "how")],
+]
+HOW_FROM = {"slowly": "slow", "quickly": "quick"}   # describing word + ly
+
+@fig
+def how_words():
+    f = Fig("how_words")
+    CW = 13
+    for r, sent in enumerate(HOW_SENTENCES):
+        y = -r * 120
+        x, pos = 0, {}
+        for word, job in sent:
+            w = len(word) * CW + 22
+            if job:
+                box(f, x, y - 14, w, 40, fill=GREEN if job == "action" else BLUE)
+                pos[job] = (x, w)
+            f.label(P(x + w / 2, y), word, bold=bool(job), size=21)
+            if job == "how":
+                bare = word.strip(".")
+                assert bare == HOW_FROM[bare] + "ly", bare
+            x += w + 10
+        (ax, aw), (hx, hw) = pos["action"], pos["how"]
+        assert hx > ax, "the how-word comes after its action here"
+        a, b = P(hx + hw / 2, y - 16), P(ax + aw / 2, y - 16)
+        f.seg(a, P(a[0], y - 44), color=ANS, w=1.8)
+        f.seg(P(a[0], y - 44), P(b[0], y - 44), color=ANS, w=1.8)
+        f.seg(P(b[0], y - 44), b, color=ANS, w=1.8)
+        f.poly([b, add(b, (-6, -11)), add(b, (6, -11))], fill=ANS, color=ANS)
+        f.label(P((a[0] + b[0]) / 2, y - 62), "how?", color=ANS, bold=True, size=15)
+    f.label(P(170, 46), "A how-word tells HOW the action is done.", color=GIVEN, bold=True, size=15)
+    return f
+
 if __name__ == "__main__":
     for fn in FIGS:
         f = fn()

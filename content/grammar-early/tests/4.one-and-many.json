@@ -212,6 +212,66 @@
   {
    "q": [
     {
+     "t": "The many word for <em>leaf</em> is …",
+     "o": [
+      "leaves",
+      "leafs",
+      "leafes",
+      "leaf"
+     ],
+     "e": "leaf ends in f: change f to v and add es → leaves. You can hear the v."
+    },
+    {
+     "t": "The many word for <em>knife</em> is …",
+     "o": [
+      "knives",
+      "knifes",
+      "knifs",
+      "knive"
+     ],
+     "e": "knife ends in fe: change f to v, the e is already there, add s → knives."
+    },
+    {
+     "t": "The many word for <em>sheep</em> is …",
+     "o": [
+      "sheep",
+      "sheeps",
+      "sheepes",
+      "shoop"
+     ],
+     "e": "sheep is the same for one and many: one sheep, ten sheep."
+    },
+    {
+     "t": "Which many word is spelt right?",
+     "o": [
+      "roofs",
+      "roofes",
+      "roovs",
+      "rooff"
+     ],
+     "e": "roof just adds s — you still hear the f in roofs."
+    },
+    {
+     "t": "<em>There are five ___ in the forest.</em>",
+     "o": [
+      "deer",
+      "deers",
+      "deeres",
+      "dears"
+     ],
+     "e": "deer is the same for one and many, so five deer."
+    },
+    {
+     "t": "<em>A pack of ___ was howling.</em>",
+     "o": [
+      "wolves",
+      "wolfs",
+      "wolfes",
+      "wolvs"
+     ],
+     "e": "wolf → change f to v and add es → wolves."
+    },
+    {
      "t": "The many word for <em>baby</em> is …",
      "o": [
       "babies",
@@ -220,26 +280,6 @@
       "baby"
      ],
      "e": "b comes before y — a consonant — so change y to i and add es."
-    },
-    {
-     "t": "The many word for <em>key</em> is …",
-     "o": [
-      "keys",
-      "kies",
-      "keyes",
-      "key"
-     ],
-     "e": "e comes before y — a vowel — so just add s."
-    },
-    {
-     "t": "The many word for <em>story</em> is …",
-     "o": [
-      "stories",
-      "storys",
-      "storyes",
-      "story"
-     ],
-     "e": "r (a consonant) comes before y → stories."
     },
     {
      "t": "The many word for <em>child</em> is …",
@@ -252,16 +292,6 @@
      "e": "child is a special word: one child, many children."
     },
     {
-     "t": "The many word for <em>foot</em> is …",
-     "o": [
-      "feet",
-      "foots",
-      "feets",
-      "footes"
-     ],
-     "e": "foot is a special word: the oo changes to ee."
-    },
-    {
      "t": "The many word for <em>tooth</em> is …",
      "o": [
       "teeth",
@@ -272,16 +302,6 @@
      "e": "tooth is a special word: one tooth, many teeth."
     },
     {
-     "t": "The many word for <em>man</em> is …",
-     "o": [
-      "men",
-      "mans",
-      "mens",
-      "manes"
-     ],
-     "e": "man is a special word: the a changes to e."
-    },
-    {
      "t": "Which clue word tells you to use a many word?",
      "o": [
       "these",
@@ -290,31 +310,71 @@
       "one"
      ],
      "e": "These points to more than one. a, this and one mean one."
-    },
-    {
-     "t": "<em>I saw a ___ in the garden.</em>",
-     "o": [
-      "snake",
-      "snakes",
-      "snakies",
-      "snakeses"
-     ],
-     "e": "a means one, so use the one word."
-    },
-    {
-     "t": "The one word for <em>ladies</em> is …",
-     "o": [
-      "lady",
-      "ladie",
-      "ladies",
-      "lad"
-     ],
-     "e": "The ies was a y: ladies → lady."
     }
    ]
   },
   {
    "q": [
+    {
+     "t": "Change to many: <em>The girl was writing in her notebook.</em>",
+     "o": [
+      "The girls were writing in their notebooks.",
+      "The girls was writing in her notebooks.",
+      "The girls were writing in her notebook.",
+      "The girl were writing in their notebooks."
+     ],
+     "e": "girl → girls, was → were, her → their, notebook → notebooks: the whole sentence agrees."
+    },
+    {
+     "t": "Which sentence is right?",
+     "o": [
+      "The dogs bark.",
+      "The dogs barks.",
+      "The dog bark.",
+      "The dogs is bark."
+     ],
+     "e": "The s sits on one side only: dogs (many) bark, or the dog (one) barks."
+    },
+    {
+     "t": "Change to many: <em>That calf is drinking water.</em>",
+     "o": [
+      "Those calves are drinking water.",
+      "Those calfs are drinking water.",
+      "That calves is drinking water.",
+      "Those calves is drinking water."
+     ],
+     "e": "That → Those, calf → calves, is → are. Water can’t be counted, so it stays."
+    },
+    {
+     "t": "Which sentence is <em>wrong</em>?",
+     "o": [
+      "The farmer has ten sheeps.",
+      "I saw three deer.",
+      "The leaves are green.",
+      "Those buses were late."
+     ],
+     "e": "sheep never takes an s: ten sheep."
+    },
+    {
+     "t": "When <em>this box</em> becomes many, it is …",
+     "o": [
+      "these boxes",
+      "this boxes",
+      "these box",
+      "those boxs"
+     ],
+     "e": "this → these, and box ends in x so it takes es → these boxes."
+    },
+    {
+     "t": "Change to many: <em>A boy is flying a kite.</em>",
+     "o": [
+      "Boys are flying kites.",
+      "A boys are flying kites.",
+      "Boys is flying kites.",
+      "Boys are flying kite."
+     ],
+     "e": "a goes away, boy → boys, is → are, and each boy has a kite → kites."
+    },
     {
      "t": "Which sentence is right?",
      "o": [
@@ -336,26 +396,6 @@
      "e": "a goes with one (a book); two goes with many (two pencils)."
     },
     {
-     "t": "Which is the odd one out?",
-     "o": [
-      "dolls",
-      "glasses",
-      "foxes",
-      "tomatoes"
-     ],
-     "e": "dolls takes plain s; the others all take es."
-    },
-    {
-     "t": "Which many word is spelt right?",
-     "o": [
-      "cherries",
-      "cherrys",
-      "toies",
-      "babys"
-     ],
-     "e": "r is before y in cherry → cherries. toy → toys, baby → babies."
-    },
-    {
      "t": "Which many word is spelt WRONG?",
      "o": [
       "brushs",
@@ -366,36 +406,6 @@
      "e": "brush ends in sh, so it needs es: brushes."
     },
     {
-     "t": "Change to many: <em>The man carried a box.</em>",
-     "o": [
-      "The men carried boxes.",
-      "The mans carried boxs.",
-      "The men carried a boxes.",
-      "The man carried boxes."
-     ],
-     "e": "man → men (special); box → boxes; a goes away with many."
-    },
-    {
-     "t": "<em>Grandpa has two ___ in his garden.</em> (bench)",
-     "o": [
-      "benches",
-      "benchs",
-      "bench",
-      "benchies"
-     ],
-     "e": "bench ends in ch → benches."
-    },
-    {
-     "t": "Which sentence is right?",
-     "o": [
-      "I have two brothers and three sisters.",
-      "I have two brother and three sister.",
-      "I have two brothers and three sister.",
-      "I have two brother and three sisters."
-     ],
-     "e": "two and three both mean many, so both words need s."
-    },
-    {
      "t": "Which one is <em>wrong</em>?",
      "o": [
       "Many childrens came.",
@@ -404,16 +414,6 @@
       "A child came."
      ],
      "e": "children is already many — don’t add another s."
-    },
-    {
-     "t": "In <em>five red balls</em>, which word got the many ending?",
-     "o": [
-      "balls",
-      "red",
-      "five",
-      "all of them"
-     ],
-     "e": "Only the naming word changes. red only tells the colour."
     }
    ]
   }

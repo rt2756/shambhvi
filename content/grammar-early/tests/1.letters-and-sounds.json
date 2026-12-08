@@ -222,26 +222,6 @@
      "e": "First letters f, l, t, z."
     },
     {
-     "t": "Which name comes LAST in ABC order: <em>Ravi, Anu, Neha, Esha</em>?",
-     "o": [
-      "Ravi",
-      "Neha",
-      "Esha",
-      "Anu"
-     ],
-     "e": "A, E, N, R — R is last."
-    },
-    {
-     "t": "Which pair of words rhyme?",
-     "o": [
-      "coat, boat",
-      "cat, cup",
-      "pen, pin",
-      "ball, bell"
-     ],
-     "e": "coat and boat both end with -oat. Rhymes match the end, not the start."
-    },
-    {
      "t": "In which word is <em>sh</em> at the END?",
      "o": [
       "fish",
@@ -250,16 +230,6 @@
       "shirt"
      ],
      "e": "fi-sh — sh comes last."
-    },
-    {
-     "t": "In which word is <em>ch</em> in the MIDDLE?",
-     "o": [
-      "teacher",
-      "chair",
-      "lunch",
-      "peach"
-     ],
-     "e": "tea-ch-er — ch is in the middle."
     },
     {
      "t": "Which word starts with a blend (two letters you can still both hear)?",
@@ -272,44 +242,74 @@
      "e": "st in star: you hear s and t. ch and sh make one new sound."
     },
     {
-     "t": "Fill in the blend: The children throw __ones into the pond.",
+     "t": "Which letter is silent in <em>knife</em>?",
      "o": [
-      "st",
-      "sw",
-      "sk",
-      "sp"
+      "k",
+      "n",
+      "f",
+      "e"
      ],
-     "e": "stones — st."
+     "e": "Say it: ‘nife’. You don’t hear the k — kn at the start hides a silent k."
     },
     {
-     "t": "Fill in <em>bl, pl, cl</em> or <em>fl</em>: The __ock on the wall shows the time.",
+     "t": "Which letter is silent in <em>lamb</em>?",
      "o": [
-      "cl",
-      "bl",
-      "pl",
-      "fl"
+      "b",
+      "l",
+      "m",
+      "a"
      ],
-     "e": "clock — cl."
+     "e": "Say it: ‘lam’. The word ends with the m sound — mb at the end hides a silent b."
     },
     {
-     "t": "Which word rhymes with <em>day</em>?",
+     "t": "Which word has a silent <em>l</em>?",
      "o": [
-      "play",
-      "dog",
-      "dry",
-      "den"
+      "calm",
+      "leaf",
+      "plum",
+      "milk"
      ],
-     "e": "day and play both end with the -ay sound."
+     "e": "Say ‘calm’: ‘kaam’ — no l sound. In leaf, plum and milk you hear the l."
     },
     {
-     "t": "Which word comes first in ABC order: <em>pencil, eraser, sharpener</em>?",
+     "t": "Which word has a silent <em>g</em>?",
      "o": [
-      "eraser",
-      "pencil",
-      "sharpener",
-      "they are equal"
+      "sign",
+      "goat",
+      "sugar",
+      "magnet"
      ],
-     "e": "e comes before p and s."
+     "e": "Say ‘sign’: ‘sine’ — no g sound. You hear the g in goat, sugar and magnet."
+    },
+    {
+     "t": "Which word has a double letter?",
+     "o": [
+      "kettle",
+      "table",
+      "tomato",
+      "onion"
+     ],
+     "e": "kettle has tt — two t’s side by side."
+    },
+    {
+     "t": "Which word rhymes with <em>night</em>?",
+     "o": [
+      "kite",
+      "knit",
+      "nine",
+      "nest"
+     ],
+     "e": "Say them: night and kite both end with the sound -ite, even though they are spelt differently."
+    },
+    {
+     "t": "Which word rhymes with <em>bear</em>?",
+     "o": [
+      "chair",
+      "beer",
+      "bean",
+      "bread"
+     ],
+     "e": "bear ends with the sound -air, just like chair. Rhyme goes by sound, not spelling."
     }
    ]
   },
@@ -346,74 +346,74 @@
      "e": "cow rhymes with now; snow rhymes with go. Listen, don't just look."
     },
     {
-     "t": "<em>bat</em> and <em>bus</em> both start with b. Which comes first in ABC order?",
+     "t": "Why do words like <em>knife</em> and <em>light</em> have silent letters?",
      "o": [
-      "bat",
-      "bus",
-      "they are the same",
-      "you can't tell"
+      "People said those letters long ago; the sound was dropped but the spelling stayed",
+      "So the word looks longer",
+      "Because k and g are always silent",
+      "To make the word rhyme"
      ],
-     "e": "Look at the second letter: a comes before u."
+     "e": "Hundreds of years ago people said the k in knife and the gh in light. The way people spoke changed, but the spelling did not."
     },
     {
-     "t": "Put in ABC order: <em>white, orange, black, purple, grey</em>.",
+     "t": "Which is right?",
      "o": [
-      "black, grey, orange, purple, white",
-      "black, orange, grey, purple, white",
-      "grey, black, orange, purple, white",
-      "white, purple, orange, grey, black"
+      "an hour",
+      "a hour",
+      "an horse",
+      "a honest girl"
      ],
-     "e": "First letters b, g, o, p, w."
+     "e": "In hour the h is silent, so the first sound is ‘ow’ — a vowel sound — and we say an hour. In horse you hear the h, so it is a horse."
     },
     {
-     "t": "Why do we have capital letters?",
+     "t": "Which word does NOT have a silent letter?",
      "o": [
-      "To show where a sentence or a special name starts",
-      "To make writing look bigger",
-      "For vowels only",
-      "To show a word rhymes"
+      "shelf",
+      "walk",
+      "write",
+      "thumb"
      ],
-     "e": "A capital is a signal: 'something starts here'."
+     "e": "In shelf you hear the l. walk (silent l), write (silent w) and thumb (silent b) all hide a letter."
     },
     {
-     "t": "Which word has NO vowel letter a, e, i, o or u?",
+     "t": "<em>The frog was ___ from stone to stone.</em>",
      "o": [
-      "sky",
-      "sun",
-      "star",
-      "swim"
+      "hopping",
+      "hoping",
+      "hopeing",
+      "hoppying"
      ],
-     "e": "s-k-y: no a, e, i, o or u. (Here y does the vowel's job.)"
+     "e": "The frog is jumping — hop with a short o. The double p keeps the o short: hopping. (hoping means wishing.)"
     },
     {
-     "t": "Which word fits? <em>Deepa draws a ___ dog</em> (so that every word starts with d).",
+     "t": "How many sounds does <em>tt</em> make in <em>butter</em>?",
      "o": [
-      "dotted",
-      "brown",
-      "small",
-      "fat"
+      "one",
+      "two",
+      "three",
+      "none"
      ],
-     "e": "Deepa, draws, dotted, dog — all d."
+     "e": "A double consonant is written twice but said once — one t sound."
     },
     {
-     "t": "Which group are ALL rhyming words?",
+     "t": "Which word rhymes with <em>pocket</em>?",
      "o": [
-      "book, look, cook",
-      "book, back, cook",
-      "rain, ring, pain",
-      "sun, sit, run"
+      "rocket",
+      "packet",
+      "pick",
+      "pot"
      ],
-     "e": "book, look and cook all end with -ook."
+     "e": "Clap it: POCK-et. Rhyme from the loud beat to the end: -ocket. rocket ends in -ocket; packet ends in -acket."
     },
     {
-     "t": "How many vowels are in <em>umbrella</em>?",
+     "t": "Why don’t <em>good</em> and <em>food</em> rhyme?",
      "o": [
-      "3",
-      "2",
-      "4",
-      "1"
+      "They are spelt alike but end with different sounds",
+      "They start with different letters",
+      "food is longer",
+      "good has a silent letter"
      ],
-     "e": "u, e, a — three vowels."
+     "e": "Say them: good has a short sound, food has a long ‘oo’. Rhyme goes by the sound you hear, not the spelling."
     }
    ]
   }

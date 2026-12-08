@@ -222,6 +222,16 @@
      "e": "A yes and a no go opposite ways — use but."
     },
     {
+     "t": "Join: <em>Shall we play carrom? Shall we play ludo?</em>",
+     "o": [
+      "Shall we play carrom or ludo?",
+      "Shall we play carrom because ludo?",
+      "Shall we play carrom but ludo?",
+      "Shall we play carrom ludo?"
+     ],
+     "e": "It is a choice — one game — so we use or, and say ‘Shall we play’ only once."
+    },
+    {
      "t": "We use <em>but</em> when the second part …",
      "o": [
       "goes the other way",
@@ -232,24 +242,24 @@
      "e": "but turns the sentence round."
     },
     {
-     "t": "Join: <em>My grandfather is old. He is strong.</em>",
+     "t": "We use <em>or</em> when …",
      "o": [
-      "My grandfather is old, but he is strong.",
-      "My grandfather is old and strong but.",
-      "My grandfather but old is strong.",
-      "My grandfather is old he is strong."
+      "there is a choice — one or the other",
+      "we want both things",
+      "the second part is a surprise",
+      "we give a reason"
      ],
-     "e": "Old — you expect weak. Strong is a surprise — but."
+     "e": "or gives a choice: tea or coffee — you get one, not both."
     },
     {
-     "t": "Join: <em>I wanted to go out. It was raining.</em>",
+     "t": "We use <em>because</em> to give …",
      "o": [
-      "I wanted to go out, but it was raining.",
-      "I wanted to go out and it was raining but.",
-      "I wanted but to go out it was raining.",
-      "But I wanted it was raining."
+      "the reason — it answers ‘Why?’",
+      "a choice",
+      "a surprise",
+      "one more thing"
      ],
-     "e": "The rain went against what I wanted."
+     "e": "The part after because says why something happened."
     },
     {
      "t": "Choose: <em>The box is big ___ it is light.</em>",
@@ -262,24 +272,24 @@
      "e": "Big boxes are usually heavy — light is a surprise."
     },
     {
-     "t": "Choose: <em>Raju ran fast ___ he missed the bus.</em>",
+     "t": "Join: <em>I wore a sweater. It was cold.</em>",
      "o": [
-      "but",
-      "and",
-      "on",
-      "is"
+      "I wore a sweater because it was cold.",
+      "I wore a sweater or it was cold.",
+      "It was cold because I wore a sweater.",
+      "I wore a sweater and cold."
      ],
-     "e": "Running fast should catch the bus — missing it is a surprise."
+     "e": "Why did I wear a sweater? It was cold — the reason goes after because."
     },
     {
-     "t": "Choose: <em>I can swim ___ my brother can’t.</em>",
+     "t": "Choose the best word: <em>Is the baby a boy ___ a girl?</em>",
      "o": [
-      "but",
+      "or",
       "and",
-      "so",
-      "is"
+      "because",
+      "but"
      ],
-     "e": "can and can’t go opposite ways."
+     "e": "We are asking which one — a choice — so or."
     },
     {
      "t": "Which word often tells you to use <em>but</em>?",
@@ -292,39 +302,19 @@
      "e": "A ‘don’t’ or ‘not’ part often goes against the other part."
     },
     {
-     "t": "Choose: <em>The mango looks green ___ it is sweet.</em>",
+     "t": "Choose the best word: <em>The shop was closed ___ it was Sunday.</em>",
      "o": [
-      "but",
+      "because",
+      "or",
       "and",
-      "an",
-      "on"
+      "but"
      ],
-     "e": "Green mangoes are usually sour — sweet is a surprise."
-    },
-    {
-     "t": "Choose: <em>I looked for my pencil ___ I could not find it.</em>",
-     "o": [
-      "but",
-      "and",
-      "a",
-      "the"
-     ],
-     "e": "I could not find it — that goes against what I wanted."
+     "e": "Why was the shop closed? It was Sunday — the reason, so because."
     }
    ]
   },
   {
    "q": [
-    {
-     "t": "Choose: <em>The cake was soft ___ tasty.</em>",
-     "o": [
-      "and",
-      "but",
-      "or not",
-      "is"
-     ],
-     "e": "Both are good — same way, so and."
-    },
     {
      "t": "Choose: <em>The cake looked nice ___ it tasted bad.</em>",
      "o": [
@@ -336,54 +326,34 @@
      "e": "Nice and bad go opposite ways."
     },
     {
-     "t": "Choose: <em>It was hot ___ we were very thirsty.</em>",
-     "o": [
-      "and",
-      "but",
-      "a",
-      "the"
-     ],
-     "e": "Hot weather makes you thirsty — what you expect, same way."
-    },
-    {
-     "t": "Choose: <em>The puppy is small ___ it barks loudly.</em>",
-     "o": [
-      "but",
-      "and",
-      "is",
-      "an"
-     ],
-     "e": "A small puppy with a loud bark is a surprise."
-    },
-    {
-     "t": "Choose: <em>I washed my hands ___ ate my lunch.</em>",
-     "o": [
-      "and",
-      "but",
-      "is",
-      "on"
-     ],
-     "e": "Two things done one after another — nothing goes against anything."
-    },
-    {
      "t": "Which sentence is right?",
      "o": [
-      "The flower is pretty and it smells sweet.",
-      "The flower is pretty but it smells sweet.",
-      "The flower and is pretty smells sweet.",
-      "The flower is pretty, sweet but."
+      "I drank water because I was thirsty.",
+      "I was thirsty because I drank water.",
+      "I drank water or I was thirsty.",
+      "I drank water because thirsty."
      ],
-     "e": "Pretty and smelling sweet are both good — same way."
+     "e": "Being thirsty is the reason I drank water, so because goes before ‘I was thirsty’."
     },
     {
-     "t": "Which sentence is right?",
+     "t": "Choose the best word: <em>At the party I ate a samosa ___ a jalebi, and now I’m full!</em>",
      "o": [
-      "The bag is old, but it is still strong.",
-      "The bag is old and it is still strong but.",
-      "The bag but is old strong.",
-      "The bag is old and but strong."
+      "and",
+      "or",
+      "because",
+      "but"
      ],
-     "e": "Old — you expect weak. Strong is a surprise — but."
+     "e": "I ate both — that is why I’m full. or would mean only one."
+    },
+    {
+     "t": "Choose the best word: <em>I wanted to buy a kite ___ I had no money.</em>",
+     "o": [
+      "but",
+      "because",
+      "or",
+      "and"
+     ],
+     "e": "Having no money goes against what I wanted — the other way, so but."
     },
     {
      "t": "Same way → ___. Opposite way → ___.",
@@ -396,6 +366,36 @@
      "e": "and adds on the same side; but turns round."
     },
     {
+     "t": "Choose the best word: <em>Dadu wears glasses ___ he can’t read small letters without them.</em>",
+     "o": [
+      "because",
+      "but",
+      "or",
+      "and"
+     ],
+     "e": "The second part says why Dadu wears glasses — the reason, so because."
+    },
+    {
+     "t": "Which joining word answers the question ‘Why?’",
+     "o": [
+      "because",
+      "or",
+      "and",
+      "but"
+     ],
+     "e": "because gives the reason — it answers ‘Why?’."
+    },
+    {
+     "t": "Choose the best word: <em>You can sit on the chair ___ on the mat.</em>",
+     "o": [
+      "or",
+      "because",
+      "but",
+      "and"
+     ],
+     "e": "You can’t sit on both at once — you pick one, so or."
+    },
+    {
      "t": "Which is better?",
      "o": [
       "Dadi made laddoos and jalebis.",
@@ -406,14 +406,14 @@
      "e": "Say the same part (Dadi made) only once."
     },
     {
-     "t": "Which sentence uses <em>but</em> correctly?",
+     "t": "Choose the best word: <em>The kitten was scared ___ the dog was barking.</em>",
      "o": [
-      "I like rice, but I don’t like roti.",
-      "I like rice but I like roti.",
-      "But rice I like roti.",
-      "I like but rice and roti."
+      "because",
+      "or",
+      "but",
+      "and"
      ],
-     "e": "A yes and a no — opposite ways."
+     "e": "Why was the kitten scared? The dog was barking — that is the reason, so because."
     }
    ]
   }

@@ -125,6 +125,60 @@ def family():
         f.text(P(x, -48), pr, bold=True, size=17)
     return f
 
+# ---------------------------------------------------------------- ⭐ class 4: the pronoun chart
+# One table, three forms per row: doing the action, getting the action, whose.
+FORMS = [("I", "me", "my"), ("we", "us", "our"), ("you", "you", "your"), ("he", "him", "his"),
+         ("she", "her", "her"), ("it", "it", "its"), ("they", "them", "their")]
+GETS = {d: g for d, g, _ in FORMS}
+OWNS = {d: o for d, _, o in FORMS}
+assert PRONOUN["boy"] in GETS and PRONOUN["girl"] in GETS and PRONOUN["thing"] in GETS
+assert GETS["he"] == "him" and GETS["she"] == "her" and GETS["they"] == "them" and OWNS["it"] == "its"
+
+@fig
+def pronoun_chart():
+    f = Fig("pronoun_chart")
+    W = 170
+    heads = [("doing the action", BLUE), ("getting the action", PINK), ("whose?", YELLOW)]
+    for j, (h, col) in enumerate(heads):
+        box(f, j * (W + 12), 0, W, 36, fill=col)
+        f.text(P(j * (W + 12) + W / 2, 12), h, bold=True, size=16)
+    for i, row in enumerate(FORMS):
+        y = -44 - i * 40
+        for j, w in enumerate(row):
+            box(f, j * (W + 12) + 20, y, W - 40, 32, fill="#ffffff", color=HELP)
+            f.text(P(j * (W + 12) + W / 2, y + 10), w, bold=True, size=17)
+    return f
+
+# ---------------------------------------------------------------- ⭐ class 4: doer and done-to
+JOBS = [("Raju", "called", "Meena"), ("Meena", "called", "Raju")]
+
+@fig
+def doer_done_to():
+    f = Fig("doer_done_to")
+    centres = {}
+    for row, (doer, verb, gets) in enumerate(JOBS):
+        y = -row * 150
+        x = 0
+        words = [(doer, BLUE), (verb, None), (gets + ".", PINK)]
+        pd, pg = PRONOUN[KIND[doer]], GETS[PRONOUN[KIND[gets]]]
+        assert (pd, pg) == (("he", "her") if doer == "Raju" else ("she", "him"))
+        short = [(pd.capitalize(), BLUE), (verb, None), (pg + ".", PINK)]
+        for k in range(3):
+            w1, col = words[k]; w2, _ = short[k]
+            wd = max(len(w1), len(w2)) * 12.5 + 24
+            for yy, w in ((y, w1), (y - 64, w2)):
+                if col:
+                    box(f, x, yy - 16, wd, 38, fill=col)
+                f.text(P(x + wd / 2, yy - 2), w, bold=col is not None, size=20)
+            if col:
+                f.seg(P(x + wd / 2, y - 22), P(x + wd / 2, y - 40), color=GIVEN, w=2)
+                f.arrows(P(x + wd / 2, y - 40), 270, color=GIVEN)
+                centres.setdefault(k, x + wd / 2)
+            x += wd + 10
+    f.label(P(centres[0], 40), "does the action", color="#1565c0", bold=True, size=15)
+    f.label(P(centres[2], 40), "gets the action", color="#ad1457", bold=True, size=15)
+    return f
+
 if __name__ == "__main__":
     for fn in FIGS:
         f = fn()

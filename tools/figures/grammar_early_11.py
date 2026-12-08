@@ -140,6 +140,129 @@ def here_there():
     f.arrows(P(490, 60), 0, color=HELP)
     return f
 
+# ================================================================ ⭐ class 4: more where words
+# A rectangle is (left, bottom, right, top). Each class 4 word is worked out from the drawing:
+#   between a and b — the thing sits in the gap between a and b, at the same height as them;
+#   beside — right next to it, side by side, with only a small gap;
+#   above — higher up, over it, NOT touching (on = touching);
+#   below / under — lower down, under it, not touching;
+#   in front of / behind — in a flat picture the thing in front is drawn later and hides part of
+#   the thing behind it (FRONT records what was drawn over what).
+NEXT_GAP = 14
+
+def vert_overlap(a, b): return a[1] < b[3] and b[1] < a[3]
+def across(a, b): return a[0] < b[2] and b[0] < a[2]
+
+def between(x, a, b):
+    a, b = sorted([a, b])
+    return a[2] <= x[0] and x[2] <= b[0] and vert_overlap(x, a) and vert_overlap(x, b)
+
+def beside(x, a):
+    gap = max(a[0] - x[2], x[0] - a[2])
+    return 0 <= gap <= NEXT_GAP and vert_overlap(x, a)
+
+def above(x, a): return across(x, a) and x[1] > a[3] + 1e-6
+def below(x, a): return across(x, a) and x[3] < a[1] - 1e-6
+def resting_on(x, a): return across(x, a) and abs(x[1] - a[3]) < 1e-6
+
+FRONT = set()          # (front thing, back thing) pairs, filled in as the pictures are drawn
+def in_front(x, a): return (x, a) in FRONT
+def behind(x, a): return (a, x) in FRONT
+
+def flower(f, x, base, h=70, col=PINK):
+    f.seg(P(x, base), P(x, base + h), color="#2e7d32", w=3)
+    for k in range(5):
+        disc(f, along(P(x, base + h), 90 + k * 72, 11), 8, col, n=12)
+    disc(f, P(x, base + h), 7, YELLOW, n=12)
+    return (x - 19, base + h - 19, x + 19, base + h + 19)
+
+def pot(f, x, w=60, h=46):
+    f.poly([P(x - w / 2, h), P(x + w / 2, h), P(x + w / 2 - 9, 0), P(x - w / 2 + 9, 0)], fill="#ffab91")
+    return (x - w / 2, 0, x + w / 2, h)
+
+def bug(f, c, r, col):
+    disc(f, c, r, col, n=16)
+    return (c[0] - r, c[1] - r, c[0] + r, c[1] + r)
+
+@fig
+def garden():
+    f = Fig("garden")
+    f.seg(P(-60, 0), P(560, 0), color=HELP, w=1.6)
+    p1, p2 = pot(f, 60), pot(f, 260)
+    fl1, fl2 = flower(f, 60, 46), flower(f, 260, 46, col=BLUE)
+    lady = bug(f, P(160, 12), 12, RED)                       # on the ground between the pots
+    f.dot(P(156, 14)); f.dot(P(164, 9))
+    can = (304, 0, 374, 44)                                  # watering can beside the second pot
+    box(f, 304, 0, 70, 44, fill=GREY); f.seg(P(374, 34), P(404, 60), w=4)
+    bfly_c = P(60, 196)                                      # butterfly above the first flower
+    f.poly([bfly_c, add(bfly_c, (-24, 16)), add(bfly_c, (-24, -14))], fill=ORANGE)
+    f.poly([bfly_c, add(bfly_c, (24, 16)), add(bfly_c, (24, -14))], fill=ORANGE)
+    bfly = (36, 182, 84, 212)
+    bee = bug(f, P(260, fl2[3] + 9), 9, YELLOW)              # bee resting on top of the second flower
+    f.seg(P(254, fl2[3] + 9), P(266, fl2[3] + 9), w=2)
+    things = {"ladybird": lady, "watering can": can, "butterfly": bfly, "bee": bee}
+    assert between(lady, p1, p2)
+    assert beside(can, p2) and not beside(can, p1)
+    assert above(bfly, fl1) and not resting_on(bfly, fl1)
+    assert resting_on(bee, fl2)
+    f.label(P(160, -24), "ladybird between the pots", color=GIVEN, bold=True, size=14)
+    f.label(P(400, -24), "can beside the pot", color=GIVEN, bold=True, size=14)
+    f.label(P(60, 232), "butterfly above the flower", color=GIVEN, bold=True, size=14)
+    f.label(P(300, fl2[3] + 44), "bee on the flower", color=GIVEN, bold=True, size=14)
+    return f
+
+@fig
+def above_on_below():
+    f = Fig("above_on_below")
+    f.seg(P(-40, 0), P(330, 0), color=HELP, w=1.6)
+    f.seg(P(-40, 260), P(330, 260), color=HELP, w=1.6)                      # the ceiling
+    table = (40, 100, 260, 112)
+    box(f, 40, 100, 220, 12, fill=BROWN)
+    f.seg(P(52, 100), P(52, 0), w=4); f.seg(P(248, 100), P(248, 0), w=4)
+    f.seg(P(150, 260), P(150, 214), w=2)                                    # a lamp hanging from the ceiling
+    f.poly([P(122, 190), P(178, 190), P(162, 214), P(138, 214)], fill=YELLOW)
+    lamp = (122, 190, 178, 214)
+    cup = (90, 112, 122, 146); box(f, 90, 112, 32, 34, fill=PINK)
+    ball_t = ball(f, 170, 0, r=18)
+    assert above(lamp, table) and not resting_on(lamp, table)
+    assert resting_on(cup, table)
+    assert below(ball_t, table) and where(ball_t, (40, 100, 260, 112, False)) == "under"
+    f.label(P(240, 202), "lamp above the table", color=GIVEN, bold=True, size=14, anchor="start")
+    f.label(P(-30, 130), "cup on the table", color=GIVEN, bold=True, size=14, anchor="end")
+    f.label(P(170, -24), "ball below (under) the table", color=GIVEN, bold=True, size=14)
+    return f
+
+def building(f, x, w, h, name, col):
+    box(f, x, 0, w, h, fill=col)
+    for k in range(int(w // 40)):
+        box(f, x + 12 + k * 40, h - 34, 20, 20, fill="#e3f2fd")
+    f.text(P(x + w / 2, h + 14), name, bold=True, size=15)
+    return (x, 0, x + w, h)
+
+@fig
+def street():
+    f = Fig("street")
+    tree_r = (366, 0, 446, 196)                       # the tree is drawn first, so the school can hide it
+    f.poly([P(400, 0), P(412, 0), P(412, 130), P(400, 130)], fill=BROWN)
+    disc(f, P(406, 156), 40, GREEN)
+    hosp = building(f, 0, 120, 110, "Hospital", "#ffffff")
+    post = building(f, 132, 110, 90, "Post office", YELLOW)
+    school = building(f, 254, 170, 120, "School", ORANGE)
+    FRONT.add((school, tree_r))
+    bank = building(f, 436, 110, 100, "Bank", BLUE)
+    amb = (150, -14, 226, 28)                         # the ambulance is drawn last, over the post office
+    box(f, 150, -14, 76, 42, fill="#ffffff"); f.text(P(188, 4), "+", color="#c62828", bold=True, size=22)
+    disc(f, P(166, -14), 9, GREY, n=12); disc(f, P(210, -14), 9, GREY, n=12)
+    FRONT.add((amb, post))
+    f.seg(P(-20, -24), P(570, -24), color=HELP, w=1.6)
+    assert between(post, hosp, school)
+    assert beside(bank, school) and not beside(bank, hosp)
+    assert in_front(amb, post) and behind(tree_r, school)
+    assert across(tree_r, school) and tree_r[3] > school[3]           # the tree peeps out over the roof
+    f.label(P(188, -50), "ambulance in front of the post office", color=GIVEN, bold=True, size=14)
+    f.label(P(500, 200), "tree behind the school", color=GIVEN, bold=True, size=14)
+    return f
+
 if __name__ == "__main__":
     for fn in FIGS:
         f = fn()

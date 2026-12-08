@@ -117,6 +117,44 @@ def clue_words():
     f.label(P(465, -180), "use the action word as it is", color=GIVEN, size=15)
     return f
 
+# ---------------------------------------------------------------- ⭐ class 4: yesterday words that change
+CHANGING = {"sing": "sang", "drink": "drank", "swim": "swam", "sit": "sat", "drive": "drove", "write": "wrote",
+            "ride": "rode", "go": "went", "eat": "ate", "see": "saw", "take": "took"}
+FAMILIES = [  # title, colour, how the family changes (None = a brand-new word), words
+    ("i changes to a", GREEN, lambda w: w.replace("i", "a", 1), ["sing", "drink", "swim", "sit"]),
+    ("i_e changes to o_e", ORANGE, lambda w: w.replace("i", "o", 1), ["drive", "write", "ride"]),
+    ("a brand-new word", PINK, None, ["go", "eat", "see", "take"]),
+]
+
+@fig
+def changing_words():
+    f = Fig("changing_words")
+    W, gap = 230, 18
+    shown = []
+    for i, (title, col, change, words) in enumerate(FAMILIES):
+        x = i * (W + gap)
+        box(f, x, 0, W, 44, fill=col)
+        f.text(P(x + W / 2, 16), title, bold=True, size=16)
+        for j, w in enumerate(words):
+            p = CHANGING[w]
+            assert p != past(w), w                       # it really does not take -ed
+            if change:
+                assert change(w) == p and w.count("i") == 1, (w, p)
+                if "o_e" in title:
+                    assert w.endswith("e") and w[-3] == "i", w
+            else:                                        # no family rule fits it
+                assert all(fam[2] is None or fam[2](w) != p for fam in FAMILIES), w
+            y = -40 - j * 42
+            box(f, x + 10, y - 14, W - 20, 34, fill="#ffffff", color=HELP)
+            f.text(P(x + 62, y - 2), w, size=17)
+            f.text(P(x + 115, y - 2), "→", size=17, color=HELP)
+            f.text(P(x + 170, y - 2), p, size=17, bold=True, color=ANS)
+            shown.append(w)
+    assert sorted(shown) == sorted(CHANGING)
+    f.label(P((3 * W + 2 * gap) / 2, -40 - 4 * 42 + 8), "No -ed: we never say goed, eated or drived.",
+            color=GIVEN, bold=True, size=15)
+    return f
+
 if __name__ == "__main__":
     for fn in FIGS:
         f = fn()

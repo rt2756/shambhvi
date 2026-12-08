@@ -1,4 +1,5 @@
-"""Figures for class 2-4 English lesson 9, Is, are, was, were (class 3 part: is / are, is / are + -ing).
+"""Figures for class 2-4 English lesson 9, Is, are, was, were (class 3: is / are, is / are + -ing;
+⭐ class 4: was / were, was / were + -ing — helper_when(n, past) picks the word from how many AND when).
 One function, helper(n), gives "is" for one and "are" for more than one; each figure counts the people
 or things it actually draws and asserts the sentence under it uses helper(that count). The and-picture
 asserts one + one = two, so is becomes are. -ing words come from ing(), which follows the lesson's
@@ -31,6 +32,14 @@ def say(f, p, s, size=16, color=INK, bold=False):
 def helper(n):
     assert n >= 1
     return "is" if n == 1 else "are"
+
+PAST = {"is": "was", "are": "were", "am": "was"}
+def helper_when(n, past):
+    """Class 4: the helping word carries how many (n) AND when (past or now)."""
+    h = helper(n)
+    return PAST[h] if past else h
+
+assert [helper_when(1, False), helper_when(1, True), helper_when(3, False), helper_when(3, True)] == ["is", "was", "are", "were"]
 
 DOUBLE = {"sit", "run", "swim"}
 def ing(w):
@@ -125,6 +134,68 @@ def happening_now():
     f.poly([P(x + 92, 66), P(x + 110, 60), P(x + 128, 66), P(x + 128, 86), P(x + 110, 80), P(x + 92, 86)], fill="#ffffff")
     say(f, P(x + W / 2, 0), f"A girl {hl(helper(girls), ONE_C)} {ing('read')}.")
     f.label(P(337, -64), "is / are + an -ing word = happening right now", size=15, color=GIVEN, bold=True)
+    return f
+
+# ---------------------------------------------------------------- ⭐ class 4: the four helping words
+@fig
+def four_helpers():
+    f = Fig("four_helpers")
+    W, H = 190, 90
+    f.text(P(W / 2 + 110, 2 * H + 20), "now", size=18, bold=True, color=GIVEN)
+    f.text(P(W * 1.5 + 120, 2 * H + 20), "then (past)", size=18, bold=True, color=GIVEN)
+    for r, (who, n, col) in enumerate([("one", 1, ONE_C), ("many", 4, MANY_C)]):
+        y = (1 - r) * H
+        f.label(P(50, y + H / 2 - 6), who, size=18, bold=True, color=col)
+        for c, past in enumerate([False, True]):
+            x = 110 + c * (W + 10)
+            h = helper_when(n, past)
+            box(f, x, y + 4, W, H - 8, fill=YELLOW if past else BLUE)
+            f.text(P(x + W / 2, y + H / 2 + 4), h, size=26, bold=True, color=col)
+            ex = ("The mango " if n == 1 else "The mangoes ") + h + " sweet."
+            f.text(P(x + W / 2, y + 18), ex, size=13)
+    assert helper_when(1, True) == "was" and helper_when(4, True) == "were"
+    f.label(P(310, -26), "ask two questions: how many? and when?", size=15, bold=True, color=GIVEN)
+    return f
+
+# ---------------------------------------------------------------- ⭐ class 4: then (was / were + -ing) and now
+def pot(f, x, y):
+    f.poly([P(x - 18, y), P(x + 18, y), P(x + 14, y - 20), P(x - 14, y - 20)], fill="#90a4ae")
+    f.seg(P(x - 24, y - 4), P(x + 24, y - 4), w=2.4)
+
+def bed(f, x, y):
+    box(f, x - 50, y, 100, 16, fill=BROWN)
+    box(f, x - 50, y + 16, 22, 14, fill="#ffffff")
+
+@fig
+def then_and_now():
+    f = Fig("then_and_now")
+    W = 330
+    # time line
+    f.seg(P(0, -70), P(2 * W + 30, -70), color=HELP, w=2)
+    f.seg(P(2 * W + 30, -70), P(2 * W + 20, -64), color=HELP, w=2)
+    f.seg(P(2 * W + 30, -70), P(2 * W + 20, -76), color=HELP, w=2)
+    f.dot(P(W / 2, -70)); f.dot(P(W + 30 + W / 2, -70))
+    f.text(P(W / 2, -92), "last night, 7 o'clock", size=15, bold=True, color=GIVEN)
+    f.text(P(W + 30 + W / 2, -92), "now", size=15, bold=True, color=GIVEN)
+    # then
+    box(f, 0, -50, W, 190, fill="#fffde7", color=HELP)
+    papa = person(f, P(70, 40), BLUE, 1.1)
+    pot(f, 120, 70)
+    boys = person(f, P(220, 40), GREEN) + person(f, P(270, 40), ORANGE)
+    f.poly([P(230, 70), P(245, 66), P(260, 70), P(260, 84), P(245, 80), P(230, 84)], fill="#ffffff")
+    assert papa == 1 and boys == 2
+    say(f, P(W / 2, 12), f"Papa {hl(helper_when(papa, True), ONE_C)} {ing('cook')}.", size=16)
+    say(f, P(W / 2, -16), f"The boys {hl(helper_when(boys, True), MANY_C)} {ing('read')}.", size=16)
+    # now
+    x = W + 30
+    box(f, x, -50, W, 190, fill="#ffffff", color=HELP)
+    bed(f, x + W / 2, 50)
+    disc(f, P(x + W / 2 - 34, 76), 10, SKIN)
+    f.text(P(x + W / 2 + 30, 100), "z z z", size=16, color=HELP)
+    papa_now = 1
+    say(f, P(x + W / 2, 12), f"Papa {hl(helper_when(papa_now, False), ONE_C)} {ing('sleep')}.", size=16)
+    f.label(P(W / 2, 152), "was / were + -ing: going on then", size=14, color=GIVEN)
+    f.label(P(x + W / 2, 152), "is / are + -ing: going on now", size=14, color=GIVEN)
     return f
 
 if __name__ == "__main__":

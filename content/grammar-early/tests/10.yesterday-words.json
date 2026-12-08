@@ -222,24 +222,14 @@
      "e": "hop is short with one vowel — double the p. ‘hoped’ is a different word!"
     },
     {
-     "t": "clap → ?",
+     "t": "go → ?",
      "o": [
-      "clapped",
-      "claped",
-      "clapd",
-      "claps"
+      "went",
+      "goed",
+      "wented",
+      "going"
      ],
-     "e": "Short word, one vowel, one last letter — double it: clapped."
-    },
-    {
-     "t": "hug → ?",
-     "o": [
-      "hugged",
-      "huged",
-      "hugd",
-      "hugs"
-     ],
-     "e": "Double the g to keep the short u: hugged."
+     "e": "go is a changing word — it never takes -ed. Yesterday I went."
     },
     {
      "t": "Which is spelt right?",
@@ -252,14 +242,14 @@
      "e": "stop is short — double the p: stopped."
     },
     {
-     "t": "Which is spelt right?",
+     "t": "cry → ?",
      "o": [
-      "jumped",
-      "jumpped",
-      "jumpd",
-      "jumpeed"
+      "cried",
+      "cryed",
+      "cryd",
+      "criyed"
      ],
-     "e": "jump ends in two letters after the vowel (m, p), so it doesn’t double."
+     "e": "Before the y is r, not a vowel — so y changes to i, then add -ed: cried."
     },
     {
      "t": "Find the mistake: <em>Last Sunday we paint the wall.</em>",
@@ -272,24 +262,24 @@
      "e": "‘Last Sunday’ is the past, so paint needs -ed."
     },
     {
-     "t": "Which word follows the ‘add only -d’ rule?",
+     "t": "enjoy → ?",
      "o": [
-      "bake",
-      "cook",
-      "clap",
-      "kick"
+      "enjoyed",
+      "enjoied",
+      "enjoyd",
+      "enjoyyed"
      ],
-     "e": "bake ends in e, so bake → baked."
+     "e": "Before the y is o, a vowel — so keep the y and just add -ed: enjoyed."
     },
     {
-     "t": "Which word doubles its last letter?",
+     "t": "eat → ?",
      "o": [
-      "skip",
-      "cook",
-      "play",
-      "help"
+      "ate",
+      "eated",
+      "eatted",
+      "eating"
      ],
-     "e": "skip is short: s-k-i-p, one vowel, one last letter → skipped."
+     "e": "eat is a changing word: yesterday we ate. Never ‘eated’."
     },
     {
      "t": "Why does <em>hop</em> become <em>hopped</em>, not <em>hoped</em>?",
@@ -302,49 +292,29 @@
      "e": "‘hoped’ says the long o of hope — a different word."
     },
     {
-     "t": "How many yesterday words? <em>Moti followed Badal and barked loudly.</em>",
+     "t": "Which word does NOT take -ed?",
      "o": [
-      "2",
-      "1",
-      "3",
-      "0"
+      "see",
+      "walk",
+      "play",
+      "jump"
      ],
-     "e": "followed and barked — both end in -ed."
+     "e": "see changes to saw. walked, played and jumped all take -ed."
+    },
+    {
+     "t": "drink → ?",
+     "o": [
+      "drank",
+      "drinked",
+      "drunked",
+      "drinkd"
+     ],
+     "e": "drink is in the i → a family, like sing → sang: drank."
     }
    ]
   },
   {
    "q": [
-    {
-     "t": "Change to yesterday: <em>I cook rice.</em>",
-     "o": [
-      "I cooked rice.",
-      "I cookked rice.",
-      "I cookd rice.",
-      "I cooks rice."
-     ],
-     "e": "cook just adds -ed."
-    },
-    {
-     "t": "Change to yesterday: <em>Papa cleans the kitchen.</em>",
-     "o": [
-      "Papa cleaned the kitchen.",
-      "Papa cleanned the kitchen.",
-      "Papa cleaneds the kitchen.",
-      "Papa clean the kitchen."
-     ],
-     "e": "Drop the -s and add -ed: cleaned."
-    },
-    {
-     "t": "Which word should NOT get -ed?",
-     "o": [
-      "go",
-      "walk",
-      "play",
-      "jump"
-     ],
-     "e": "go changes in its own way (you’ll learn it in class 4). There is no ‘goed’."
-    },
     {
      "t": "Which sentence is correct?",
      "o": [
@@ -354,6 +324,26 @@
       "Yesterday I playyed with my friends."
      ],
      "e": "‘Yesterday’ needs the -ed word, spelt played."
+    },
+    {
+     "t": "Find the mistake: <em>Yesterday Papa drived us to school.</em>",
+     "o": [
+      "drived should be drove",
+      "Yesterday should be Today",
+      "us should be we",
+      "school should be schools"
+     ],
+     "e": "drive is a changing word, like write → wrote: the i changes to o. drove."
+    },
+    {
+     "t": "Which sentence is correct?",
+     "o": [
+      "Last night we ate pulao.",
+      "Last night we eated pulao.",
+      "Last night we eat pulao.",
+      "Last night we eats pulao."
+     ],
+     "e": "‘Last night’ points to the past, and eat changes to ate."
     },
     {
      "t": "Which list follows ‘add only -d’?",
@@ -366,34 +356,44 @@
      "e": "bake, like and live all end in e."
     },
     {
-     "t": "Which list doubles the last letter?",
+     "t": "Use the family <em>drive → drove</em>. What is the yesterday word for <em>ride</em>?",
      "o": [
-      "stop, skip, hug",
-      "jump, kick, help",
-      "bake, smile, like",
-      "play, ask, talk"
+      "rode",
+      "rided",
+      "rade",
+      "rod"
      ],
-     "e": "Short words with one vowel and one last letter double it."
+     "e": "ride, like drive, has i, a letter, then e — the i changes to o: rode."
     },
     {
-     "t": "Fill in: <em>On Sunday we ___ (visit) the zoo.</em>",
+     "t": "Use the family <em>sing → sang</em>. What is the yesterday word for <em>swim</em>?",
      "o": [
-      "visited",
-      "visit",
-      "visitted",
-      "visitd"
+      "swam",
+      "swimmed",
+      "swom",
+      "swimed"
      ],
-     "e": "visit + ed = visited. Sunday is over."
+     "e": "swim, like sing, has an i that changes to a: swam."
     },
     {
-     "t": "In a story about yesterday, the action words should …",
+     "t": "Why does <em>carry</em> become <em>carried</em>, but <em>play</em> becomes <em>played</em>?",
      "o": [
-      "all be yesterday words",
-      "all be ‘now’ words",
-      "be mixed",
-      "have -ing"
+      "Before the y in carry is r, not a vowel; in play it is a, a vowel",
+      "carry is a longer word",
+      "play is a naming word",
+      "carry is a changing word"
      ],
-     "e": "Keep the whole story in the past so it doesn’t get mixed up."
+     "e": "After a vowel the y stays (played); after any other letter it changes to i (carried)."
+    },
+    {
+     "t": "Fill in: <em>My brother ___ (spot) a goldfish in the pond.</em>",
+     "o": [
+      "spotted",
+      "spoted",
+      "spot",
+      "spotet"
+     ],
+     "e": "spot is a short word with one vowel + one last letter, so double the t: spotted."
     },
     {
      "t": "Which is wrong?",
@@ -406,14 +406,14 @@
      "e": "dance ends in e — add only -d, so ‘danceed’ has one e too many."
     },
     {
-     "t": "Change to yesterday: <em>We smile.</em>",
+     "t": "How many changing words? <em>Aman came home, drank some water and slept.</em>",
      "o": [
-      "We smiled.",
-      "We smileed.",
-      "We smilled.",
-      "We smiles."
+      "3",
+      "1",
+      "2",
+      "0"
      ],
-     "e": "smile ends in e — add only -d."
+     "e": "came, drank and slept — all three change instead of taking -ed."
     }
    ]
   }

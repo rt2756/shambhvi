@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 658 198" width="658" height="198" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<polygon points="14.0,184.0 314.0,184.0 314.0,14.0 14.0,14.0" fill="#ffffff" stroke="#8a969c" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="84.0,104.0 244.0,104.0 244.0,64.0 84.0,64.0" fill="#90caf9" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="128.0,104.0 127.5,100.4 126.1,97.0 123.9,94.1 121.0,91.9 117.6,90.5 114.0,90.0 110.4,90.5 107.0,91.9 104.1,94.1 101.9,97.0 100.5,100.4 100.0,104.0 100.5,107.6 101.9,111.0 104.1,113.9 107.0,116.1 110.4,117.5 114.0,118.0 117.6,117.5 121.0,116.1 123.9,113.9 126.1,111.0 127.5,107.6" fill="#455a64" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="228.0,104.0 227.5,100.4 226.1,97.0 223.9,94.1 221.0,91.9 217.6,90.5 214.0,90.0 210.4,90.5 207.0,91.9 204.1,94.1 201.9,97.0 200.5,100.4 200.0,104.0 200.5,107.6 201.9,111.0 204.1,113.9 207.0,116.1 210.4,117.5 214.0,118.0 217.6,117.5 221.0,116.1 223.9,113.9 226.1,111.0 227.5,107.6" fill="#455a64" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="180.0,142.0 179.5,137.9 177.9,134.0 175.3,130.7 172.0,128.1 168.1,126.5 164.0,126.0 159.9,126.5 156.0,128.1 152.7,130.7 150.1,134.0 148.5,137.9 148.0,142.0 148.5,146.1 150.1,150.0 152.7,153.3 156.0,155.9 159.9,157.5 164.0,158.0 168.1,157.5 172.0,155.9 175.3,153.3 177.9,150.0 179.5,146.1" fill="#ffe0b2" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="150.0,134.0 160.0,128.0 151.0,116.0" fill="#ffe0b2" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="178.0,134.0 168.0,128.0 177.0,116.0" fill="#ffe0b2" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="158.0" cy="139.0" r="3.6" fill="#263238"/>
+<circle cx="170.0" cy="139.0" r="3.6" fill="#263238"/>
+<text x="164.0" y="177.3" font-size="18" fill="#263238" text-anchor="middle">Didi found <tspan fill="#2e7d32" font-weight="bold">a</tspan> kitten.</text>
+<text x="164.0" y="40.9" font-size="14" fill="#1565c0" text-anchor="middle">new — we don't know it yet</text>
+<polygon points="344.0,184.0 644.0,184.0 644.0,14.0 344.0,14.0" fill="#ffffff" stroke="#8a969c" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="480.0,114.0 479.5,109.9 477.9,106.0 475.3,102.7 472.0,100.1 468.1,98.5 464.0,98.0 459.9,98.5 456.0,100.1 452.7,102.7 450.1,106.0 448.5,109.9 448.0,114.0 448.5,118.1 450.1,122.0 452.7,125.3 456.0,127.9 459.9,129.5 464.0,130.0 468.1,129.5 472.0,127.9 475.3,125.3 477.9,122.0 479.5,118.1" fill="#ffe0b2" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="450.0,106.0 460.0,100.0 451.0,88.0" fill="#ffe0b2" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="478.0,106.0 468.0,100.0 477.0,88.0" fill="#ffe0b2" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="458.0" cy="111.0" r="3.6" fill="#263238"/>
+<circle cx="470.0" cy="111.0" r="3.6" fill="#263238"/>
+<polygon points="504.0,134.0 544.0,134.0 540.0,120.0 508.0,120.0" fill="#ffffff" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="494.0" y="177.3" font-size="18" fill="#263238" text-anchor="middle"><tspan fill="#2e7d32" font-weight="bold">The</tspan> kitten drank some milk.</text>
+<text x="494.0" y="40.9" font-size="14" fill="#1565c0" text-anchor="middle">the same kitten — now we both know it</text>
+<text x="329.0" y="103.1" font-size="26" fill="#8a969c" text-anchor="middle">→</text>
+</svg>

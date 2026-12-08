@@ -140,6 +140,56 @@ def sun_words():
     f.label(P(0, -230), "One word can join with many others", color=GIVEN, bold=True, size=16)
     return f
 
+# ---------------------------------------------------------------- ⭐ class 4: similar words on a size line
+# each word with a size from 1 (smallest) to 6 (biggest); words on one side of the middle are similar words,
+# a word on one side and a word on the other are opposites
+SIZE_WORDS = [("tiny", 1), ("little", 2), ("small", 3), ("big", 4), ("large", 5), ("huge", 6)]
+
+@fig
+def similar_line():
+    f = Fig("similar_line")
+    sizes = [s for _, s in SIZE_WORDS]
+    assert sizes == sorted(sizes) and len(set(sizes)) == len(sizes), "words must go from smallest to biggest"
+    mid = 3.5
+    step = 100
+    f.seg(P(-10, 0), P(len(SIZE_WORDS) * step + 10, 0), color=HELP, w=2)
+    f.seg(P(mid * step - 50, -110), P(mid * step - 50, 120), color=ASK, w=2, dash="6 5")
+    prev = 0
+    for k, (w, s) in enumerate(SIZE_WORDS):
+        cx = k * step + step / 2
+        r = 6 + 6 * s                       # the circle grows with the word's size
+        assert r > prev; prev = r
+        disc(f, P(cx, r + 6), r, ORANGE if s > mid else BLUE)
+        f.text(P(cx, -28), w, bold=True, size=18)
+    f.label(P(mid * step / 2 - 50, -76), "small end: similar words", color=GIVEN, bold=True, size=15)
+    f.label(P(mid * step - 50 + 150, -76), "big end: similar words", color=GIVEN, bold=True, size=15)
+    f.label(P(mid * step - 50, -110), "across the line: opposites (tiny ↔ huge)", color=ASK, bold=True, size=15)
+    return f
+
+# ---------------------------------------------------------------- ⭐ class 4: odd one out
+ODD_SETS = [("happy words", ["glad", "cheerful", "joyful"], "gloomy", {"glad", "cheerful", "joyful", "happy"}),
+            ("action words", ["walk", "run", "jump"], "blue", {"walk", "run", "jump", "eat", "cook"}),
+            ("things we travel in", ["car", "bus", "train"], "chair", {"car", "bus", "train", "boat"})]
+
+@fig
+def odd_one_out():
+    f = Fig("odd_one_out")
+    W = 210
+    for k, (group, members, odd, belongs) in enumerate(ODD_SETS):
+        assert all(m in belongs for m in members) and odd not in belongs, group
+        x = k * (W + 20)
+        box(f, x, 0, W, 40, fill=YELLOW)
+        f.text(P(x + W / 2, 12), group, bold=True, size=17)
+        for j, w in enumerate(members + [odd]):
+            y = -44 - j * 40
+            is_odd = w == odd
+            box(f, x + 20, y, W - 40, 36, fill=PINK if is_odd else GREEN)
+            f.text(P(x + W / 2, y + 11), w, size=18, bold=is_odd)
+            if is_odd:
+                f.seg(P(x + 30, y + 4), P(x + W - 30, y + 32), color=ASK, w=2.4)
+    f.label(P((3 * W + 40) / 2, -230), "Name the group first — then the odd word jumps out", color=GIVEN, bold=True, size=16)
+    return f
+
 if __name__ == "__main__":
     for fn in FIGS:
         f = fn()

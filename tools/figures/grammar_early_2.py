@@ -133,6 +133,89 @@ def sentence_builder():
     f.label(P(x / 2, -200), "Read any row across: it makes a sentence", color=GIVEN, bold=True, size=16)
     return f
 
+# ---------------------------------------------------------------- ⭐ class 4: word chunks
+CARDS = ["garden", "in", "the", "Dadi", "flowers", "waters", "the", "morning", "every"]
+CHUNKS = [("Dadi", "who?", PINK), ("waters", "does what?", ORANGE), ("the flowers", "what?", BLUE),
+          ("in the garden", "where?", GREEN), ("every morning", "when?", YELLOW)]
+
+@fig
+def chunks():
+    f = Fig("chunks")
+    words = " ".join(c for c, _, _ in CHUNKS).split()
+    assert sorted(words) == sorted(CARDS), "the chunks must use exactly the cards"
+    sent = " ".join(words) + "."
+    assert is_sentence(sent) and len(words) == len(CARDS)
+    W = 76
+    f.label(P(0, 132), f"{len(CARDS)} mixed-up word cards:", anchor="start", bold=True, size=16)
+    for i, w in enumerate(CARDS):
+        box(f, i * (W + 6), 80, W, 38, fill="#ffffff", color=HELP)
+        f.text(P(i * (W + 6) + W / 2, 93), w, size=16)
+    f.label(P(0, 52), f"glued into {len(CHUNKS)} chunks:", anchor="start", bold=True, size=16)
+    x = 0
+    for c, q, col in CHUNKS:
+        cw = 26 + len(c) * 10.5
+        box(f, x, -4, cw, 40, fill=col)
+        f.text(P(x + cw / 2, 9), c, size=17, bold=True)
+        f.text(P(x + cw / 2, -24), q, color=GIVEN, bold=True, size=14)
+        x += cw + 8
+    f.label(P(x / 2, -62), sent, color=ANS, bold=True, size=18)
+    return f
+
+# ---------------------------------------------------------------- ⭐ class 4: who - does - what
+SVO = ("The dog", "chased", "the cat")
+
+@fig
+def who_does_what():
+    f = Fig("who_does_what")
+    who, does, what = SVO
+    swapped = (what[0].upper() + what[1:], does, who[0].lower() + who[1:])
+    rows = [SVO, swapped]
+    # same words, only who and what change places
+    assert sorted(" ".join(rows[0]).lower().split()) == sorted(" ".join(rows[1]).lower().split())
+    assert rows[1][0].lower() == rows[0][2].lower() and rows[1][2].lower() == rows[0][0].lower()
+    cols = [("Who? (doer)", PINK, 150), ("Does?", ORANGE, 120), ("What?", BLUE, 150)]
+    x = 0
+    for head, col, W in cols:
+        box(f, x, 0, W, 38, fill=col)
+        f.text(P(x + W / 2, 12), head, bold=True, size=16)
+        x += W
+    for j, row in enumerate(rows):
+        y = -58 - j * 92
+        x = 0
+        for k, (part, (_, col, W)) in enumerate(zip(row, cols)):
+            box(f, x, y, W, 40, fill="#ffffff", color=INK)
+            f.text(P(x + W / 2, y + 13), part + ("." if k == 2 else ""), size=18)
+            x += W
+        # arrow from the doer, over the action, down to the thing it is done to
+        f.seg(P(75, y - 4), P(75, y - 24), color=ASK, w=2)
+        f.seg(P(75, y - 24), P(345, y - 24), color=ASK, w=2)
+        f.seg(P(345, y - 24), P(345, y - 4), color=ASK, w=2)
+        f.seg(P(339, y - 12), P(345, y - 4), color=ASK, w=2); f.seg(P(351, y - 12), P(345, y - 4), color=ASK, w=2)
+        doer = row[0].split()[-1]
+        f.label(P(440, y + 13), f"the {doer} does the chasing", anchor="start", color=ASK, bold=True, size=15)
+    return f
+
+# ---------------------------------------------------------------- ⭐ class 4: growing a sentence
+GROW = ["Meera sang", "a song", "on the stage", "on Friday", "because her teacher asked her"]
+GROW_Q = ["who + does", "what?", "where?", "when?", "why?"]
+
+@fig
+def grow_sentence():
+    f = Fig("grow_sentence")
+    lines = [" ".join(GROW[:k + 1]) + "." for k in range(len(GROW))]
+    for a, b in zip(lines, lines[1:]):
+        assert b.startswith(a[:-1] + " ") and len(b) > len(a), (a, b)   # each step keeps the last one
+    assert all(is_sentence(s) for s in lines)
+    for k, s in enumerate(lines):
+        y = -k * 46
+        w = 24 + len(s) * 9.2
+        box(f, k * 14, y, w, 38, fill=[PINK, ORANGE, BLUE, GREEN, YELLOW][k])
+        f.text(P(k * 14 + 12, y + 12), s, anchor="start", size=16)
+        f.label(P(-14, y + 12), GROW_Q[k], anchor="end", color=GIVEN, bold=True, size=15)
+    f.label(P(-90, -k * 46 - 34), "Each line keeps the one above and adds one chunk", anchor="start",
+            color=GIVEN, bold=True, size=16)
+    return f
+
 if __name__ == "__main__":
     for fn in FIGS:
         f = fn()

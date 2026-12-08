@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 318" width="600" height="318" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<line x1="138.4" y1="274.0" x2="508.4" y2="274.0" stroke="#8a969c" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="138.4" y1="14.0" x2="508.4" y2="14.0" stroke="#8a969c" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="218.4,174.0 438.4,174.0 438.4,162.0 218.4,162.0" fill="#d7ccc8" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<line x1="230.4" y1="174.0" x2="230.4" y2="274.0" stroke="#263238" stroke-width="4" stroke-linecap="round"/>
+<line x1="426.4" y1="174.0" x2="426.4" y2="274.0" stroke="#263238" stroke-width="4" stroke-linecap="round"/>
+<line x1="328.4" y1="14.0" x2="328.4" y2="60.0" stroke="#263238" stroke-width="2" stroke-linecap="round"/>
+<polygon points="300.4,84.0 356.4,84.0 340.4,60.0 316.4,60.0" fill="#fff59d" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="268.4,162.0 300.4,162.0 300.4,128.0 268.4,128.0" fill="#f8bbd0" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="366.4,256.0 365.8,251.3 364.0,247.0 361.1,243.3 357.4,240.4 353.1,238.6 348.4,238.0 343.7,238.6 339.4,240.4 335.7,243.3 332.8,247.0 331.0,251.3 330.4,256.0 331.0,260.7 332.8,265.0 335.7,268.7 339.4,271.6 343.7,273.4 348.4,274.0 353.1,273.4 357.4,271.6 361.1,268.7 364.0,265.0 365.8,260.7" fill="#ef9a9a" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="418.4" y="76.9" font-size="14" fill="#1565c0" text-anchor="start" font-weight="bold">lamp above the table</text>
+<text x="148.4" y="148.9" font-size="14" fill="#1565c0" text-anchor="end" font-weight="bold">cup on the table</text>
+<text x="348.4" y="302.9" font-size="14" fill="#1565c0" text-anchor="middle" font-weight="bold">ball below (under) the table</text>
+</svg>
