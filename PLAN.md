@@ -1158,9 +1158,36 @@ unit is *Our Community*) — keep the file names, use the book's title in the no
 **Each session:** check the chapter names against the book PDF first (the plan's names come from the test
 file names), and run a Phase 3-style clarity pass on that chapter's test file while you are in it.
 
+### Phase 5 — English for classes 2–4 (agreed 2026-12-08)
+
+Classes 2–4 have no English tab yet: none of the 21 grammar lessons is tagged for them, and the lessons are
+written for class 5 and up. Give each class an English tab (notes + 4-level tests) in the **young-child voice of
+Phase 4** — short sentences, everyday examples, pictures, the *why* said simply — on the grammar its NCERT
+English book actually teaches.
+
+- **Books are not in the local library yet.** The 2024–26 English books for these classes (class 2 *Mridang*,
+  classes 3–4 *Santoor*) need downloading from the NCERT portal into `ncert_books/class_<N>/` and listing in
+  `INDEX.md`. **Ask the user before downloading.** Check every book name, chapter list and grammar point against the PDF.
+- **Layout to decide in the setup session (ask the user):** separate short early lessons (e.g.
+  `content/grammar/notes-early/` + `tests-early/`, shared by classes 2–4 through `manifest-class<N>.json`) or
+  young-child sections added to the existing lessons. Separate early lessons are the likely choice — the class 5+
+  lessons are far too long for a 7-year-old, and the tests must match the notes.
+
+- [ ] **Setup + pilot:** download the three books (after the user says yes); list the grammar and word work each one
+  teaches (naming words, action words, describing words, a/an, capital letters and full stops, singular/plural,
+  is/are, opposites, rhyming words…) and turn it into a short lesson list per class; settle the layout with the user;
+  add the English pages, tabs and manifests for classes 2–4; write **one pilot lesson** (likely *naming words*)
+  with its 4-level test; the user reviews it; set it in `PILOTS` as `grammar-early`.
+- [ ] **Class 3 English** — the lessons on its list (split into more boxes once the list exists).
+- [ ] **Class 4 English** — as above.
+- [ ] **Class 2 English** — as above.
+
+Run `python3 tools/check_notes.py` and `python3 tools/check_tests.py grammar` (or the early set's name) after each
+session, and look at every page in the browser pane.
+
 ## Later (not agreed yet — ask the user before starting)
 
-- English for classes 2–4 (no grammar lessons are tagged for these classes yet).
+- Nothing waiting.
 
 ## Done
 
