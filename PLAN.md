@@ -1178,9 +1178,16 @@ English book actually teaches.
   is/are, opposites, rhyming words…) and turn it into a short lesson list per class; settle the layout with the user;
   add the English pages, tabs and manifests for classes 2–4; write **one pilot lesson** (likely *naming words*)
   with its 4-level test; the user reviews it; set it in `PILOTS` as `grammar-early`.
+  The outline covers **all three classes together** (it is only reading, and the classes share lessons: one
+  *naming words* lesson can serve classes 2, 3 and 4 through their manifests, so the shared lesson list must be
+  settled before any class is written). Writing the lessons is then done **one class at a time**.
 - [ ] **Class 3 English** — the lessons on its list (split into more boxes once the list exists).
-- [ ] **Class 4 English** — as above.
-- [ ] **Class 2 English** — as above.
+- [ ] **Class 4 English** — only after class 3 is done; reuses class 3's shared lessons, writes only the new ones.
+- [ ] **Class 2 English** — only after class 4 is done; as above.
+
+**One class at a time (user's choice, 2026-12-08)** — never start two classes' writing together, to stay inside the
+usage limit. A class's own lessons may run as an orchestrated split *within that class* if its list is long; if so,
+the setup session adds the split table under that class's box.
 
 Run `python3 tools/check_notes.py` and `python3 tools/check_tests.py grammar` (or the early set's name) after each
 session, and look at every page in the browser pane.
