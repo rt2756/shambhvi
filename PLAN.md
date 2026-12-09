@@ -1977,6 +1977,129 @@ nothing but the question in front of them. Fix in place; keep every answer still
   notes sets an instruction line. Left as judgement calls (W3): Ch 7 Q21 says Surya's mother stored two buckets (the
   book says "we"); Ch 12 puts cloth in the dry-waste bin.
 
+### Phase 7 — soft-warning fixes, class 5 (agreed 2026-12-09)
+
+`check_notes.py` gives 72 soft warnings over 52 class 5–10 chapters (written before the pilots were agreed); 37 are in
+class 5 (16 maths, 21 science). Class 5 first; classes 6–10 (35 warnings, 1–6 per subject) after, if the user agrees.
+- Maths: answers too short (avg 20–37 words vs the pilot's 79) — give each answer its steps and the reason for each.
+- Science: few "Try this" activities (0–4 vs 10), few worked examples, few stepped answers — turn every book activity
+  into a Try this, add worked examples for reasoning steps, number the steps in process answers.
+- No questions added or removed; tests untouched.
+
+**Orchestrated split, four at once:** child sessions in the orchestrator's worktree, Remote Control on, **no commits**.
+Brief: `tmp/soft5/BRIEF.md`; Done notes to `tmp/soft5/<session>.md`. One commit and push at the end.
+
+| Session | Batch |
+|---|---|
+| M5a | Class 5 maths Ch 2–6 |
+| M5b | Class 5 maths Ch 7–15 |
+| S5a | Class 5 World Ch 1–5 |
+| S5b | Class 5 World Ch 6, 8, 9, 10 |
+
+- [x] **Class 5 maths Ch 2–6** (M5a)
+  - 2026-12-09: answers rewritten as numbered steps, each with its reason and the result stated (no questions added or removed):
+    - Ch 2 Fractions: 55/88 answers expanded, avg words per answer 30.9 → 54.4.
+    - Ch 3 Angles as turns: 45/84 expanded, 31.9 → 46.5.
+    - Ch 4 We the Travellers II: 80/123 expanded, 27.5 → 47.7.
+    - Ch 5 Far and Near: 46/65 expanded, 28.3 → 47.9.
+    - Ch 6 The Dairy Farm: 97/167 expanded, 31.3 → 47.5. The longer answers pushed its worked-example and callout
+      *densities* under half the pilot, so I added 3 worked examples (25 × 28 by double-and-halve, 6 × 49 by nearest
+      multiple, "change one number by 1" from 25 × 12) and 4 callouts (how to spot a mistake, change-by-one rule, choosing
+      a way, missing-digit puzzles start from the ones place).
+    - Try this +0 (maths already had them). Worked examples +3 (Ch 6 only).
+    - Fixed wrong answers: none found. I re-checked every number in the answers I touched.
+    - Warnings left: none for Ch 2–6. `check_notes.py class5/math` shows 1 problem, but it isn't in my batch:
+      `9.coconut-farm.md:1231` contains the phrase "example 4", which trips the book-pointer check (Ch 9 belongs to M5b).
+      Ch 4 and Ch 6 had the same kind of trip from "for example 5,205…" and "for example 25 − 5…" in my new text; I reworded both.
+    - Browser check: **not done**. The static server on http://localhost:8000 was down (curl could not connect), and the
+      brief says not to start one. Structure was checked by script instead: every answer block is still a `>` block with
+      one `[!ANSWER]` per question, and the answers that had images still include them.
+  - Learning: the soft check measures *per 1000 words*, so making answers longer can create new density warnings
+    (worked examples, callouts) in big chapters. Re-run `--compare` after expanding. The book-pointer regex also
+    catches the everyday phrase "for example <number>"; write "such as" instead.
+- [x] **Class 5 maths Ch 7–15** (M5b)
+  - 2026-12-09: answers rewritten as numbered steps, each with its reason and the result in words. No questions added or removed.
+    Average words per answer, before → after (answers expanded / total):
+    - Ch 7: 35.9 → 54.0 (31/67). Added Example 4 (pentagons and squares at a point), Example 5 (square vs rhombus) and a TIP.
+    - Ch 8: 17.6 → 42.0 (96/100). Added Example 5 (subtraction with borrowing) and Example 6 (5 l 45 ml, 7,009 ml).
+    - Ch 9: 34.5 → 53.7 (93/133). Added Example 6 (remainder means round down) + TIP, and Example 7 (816 ÷ 8, the 0 in the quotient) + WARNING.
+    - Ch 10: 37.3 → 61.3 (18/27). Added a **Why** on how a half turn reverses digit order.
+    - Ch 11: 33.1 → 51.1 (28/36).
+    - Ch 12: 20.4 → 42.3 (all 48).
+    - Ch 13: 25.5 → 47.1 (58/64).
+    - Ch 14: 24.4 → 42.9 (31/45).
+    - Ch 15: 20.4 → 42.6 (31/33). Sections 8 → 11: new 15.6 Reading the question carefully (more than, at least, at most; Examples 4–5),
+      15.7 Comparing rows of a pictograph (Example 6, half icons), 15.8 Is it true or false? (all, some, none; Examples 7–8).
+      Try this 5 → 7. Answers with steps 24% → 97%.
+    Fixed wording: Ch 13 Q4(c) and (g) said "the arrays are Only 1 × 13", Ex 1(e) said "the common factors are common factor 1",
+    and Ex 1(b) listed only the factors of 8. All four are rewritten. Ch 7 Q19(b) and Q20(d) now describe the piece positions
+    the way tools/figures/class5_math_7.py draws them. Ch 9 Ex 5(c) now gives its own reason (the rectangle of dots) and no longer says "see Chapter 6".
+    No wrong answers found: every number was worked out again. Ch 7, 13, 14 and 15 picture answers were checked against the
+    figure scripts' data (Ch 15's children list, Ch 14's place coordinates).
+    Soft warnings left: none. `check_notes.py class5/math`: 0 problems, 0 soft warnings (this covers M5a's chapters as well).
+    Ch 15's `--compare` still shows figures per 1000 words at 1.8 against the pilot's 7.6, but the summary does not count it as a warning.
+    The extra words come from the new teaching sections. No figure was added.
+    Browser check NOT done: the static server at http://localhost:8000 was down (navigation failed). I did not start one
+    (the brief says not to). Images are unchanged apart from moved embeds, and check_notes checks image paths.
+  - Learning: longer answers lower the per-1000-word measures (worked examples, callouts, why). After the answer
+    rewrite, Ch 7, 8, 9 and 10 started to warn on those. A few real worked examples or callouts in the teaching cleared it.
+    Run the full check after the answer pass, not only the answer-length measure.
+- [x] **Class 5 World Ch 1–5** (S5a)
+  - 2026-12-09: book activities checked against world-around-us.pdf (Our Wondrous World, pdftotext). No questions added
+    or removed; worked examples renumbered in page order where new ones came before old ones (Ch 2, 4, 5).
+    - Ch 1 Water: Try this 5 → 9 (watch three changes; follow the flow on a map; pond visit; food-chain string game);
+      worked examples 1 → 3 (why clothes dry faster in heat; why rain is fresh). Steps 24% (already fine).
+    - Ch 2 River: Try this 2 → 10 (read a river map; sand-tray dam; clear but not clean (salt); sand filter, with "don't
+      drink it"; what is in our bin; grow a green blanket (fertiliser jar, adult); pack an emergency bag; running-tap
+      bucket); worked examples 1 → 4 (why the river widens downstream; forest cut → floods; tap-waste sum 77 L/week);
+      answers with steps 9.5% → 14.3% (Q11 plastic's path, Q17(c) green blanket as numbered steps).
+    - Ch 3 Food: Try this 2 → 9 (bread mould in sealed bags, never opened; salt on cucumber; butter → ghee with adult;
+      ask the elders; watch batter rise; set curd; market walk); worked examples 1 → 3 (how each pickle step stops
+      microbes; why a matka cools).
+    - Ch 4 School: Try this 4 → 12 (explorer walk; segregation game; what rots and what doesn't (burial test); hottest
+      and coolest rooms; tree and bird watch; traffic count at the gate; practise a fire drill; think-share-act it out);
+      worked examples 1 → 3 (unsorted bin, following the newspaper; black vs white roof); +2 TIP callouts (report a drip
+      / washer; plant native trees) because the added text had pushed callouts/1000 words under half the pilot.
+    - Ch 5 Country: Try this 0 → 9 (class rule book; shoebox tableau; currency-note detective incl. watermark and raised
+      marks; school emblem; one word many languages; tie a headgear; balloon drum + jal tarang; dance map; paper strip
+      vs woven mat); worked examples 1 → 4 (Aug 1947 → Jan 1950 = 2 y 5 m 11 d, and why; why notes differ in colour and
+      size; why the nagara booms and the tabla rings). Why-explanations 1.4 → 2.6 /1000 words.
+    Fixed wrong answers: none found. Warnings left: none for Ch 1–5 (`check_notes.py class5/science`: 0 problems, 3 soft
+    warnings, all in other sessions' chapters). Figures/1000 words is marked ⚠ in `--compare` for all five but is not
+    raised as a soft warning for science; no figures added.
+    Browser check (localhost:8000/class5-science.html, Expand all): 59 images, none broken; no console errors; Try this
+    paragraphs render with bold title and italic labels; Show answer buttons present. Pane was hidden, so no screenshot.
+  - Learning: adding long Try this paragraphs dilutes the per-1000-word measures (callouts in Ch 4 dropped under half);
+    re-run `--compare` after adding text. Insert new worked examples and renumber them in page order afterwards.
+- [x] **Class 5 World Ch 6, 8, 9, 10** (S5b)
+  - 2026-12-09: checked against world-around-us.pdf (pdftotext). No questions added or removed.
+    - Ch 6 Some Unique Places: Try this 1 → 11 (map/southernmost point, air-bottle float, hide-and-seek reef,
+      air in soil, roots vs waves tray, special-feature hunt, nest, root bridge challenge, variety survey, listening
+      minute + existing paper tube); worked examples 1 → 5 (endemic pigeon, tsunami signs, Hargila numbers, east-flowing
+      rivers); callouts +3. Fixed: "Narcondam hornbill" now given under the book's name "Andaman hornbill".
+    - Ch 8 Clothes: Try this 4 → 11 (cloth under lens, unravel cloth, water-drop test, label survey, running stitch on
+      card, turmeric tie-dye, no-sew T-shirt bag); worked examples 0 → 3 (no over-under, cotton vs polyester, reuse
+      order); callouts +2 (fibre→thread→cloth, needle safety); "Join two pieces" Try this now has its *Why*.
+    - Ch 9 Rhythms of Nature: Try this 3 → 12 (growth mark, ice timing, spin-and-watch, shadow clock, globe day/night
+      stickers, straight vs slanting torch, land vs water heating, nature's signs, market survey); worked examples 2 → 3
+      (monsoon wind); answers with steps 3 → 8 of 34 (Q6, 7, 9, 16, 17).
+    - Ch 10 Earth Our Shared Home: Try this 2 → 9 (boxes inside boxes, string distance, winter bird watch, tree pose,
+      grow a chilli/marigold, sugar crystals, label hunt; "one ocean" *Why* rewritten); worked examples 1 → 4 (bottle on
+      connected ocean, string-scale distance 80 cm = 40,000 km → 8 cm = 4,000 km, Gir cows in Canada); answers with
+      steps 2 → 6 of 30 (Q7, 9, 10, 14).
+    Wrong answers found: none. Note for orchestrator: Ch 8 "Exercise 7" (cloth-scrap table) is not in the book's
+    "Let us reflect" (book has Q1–Q6); left as is since question counts are shared — header comment says Q1–Q7.
+    Warnings left: none (check_notes class5/science: 0 problems, 0 soft warnings; "figures/1000" shows ⚠ only in
+    --compare, not in the main run). Browser check: NOT done — http://localhost:8000 was down (curl exit 7); did not
+    start a server per the brief. Orchestrator should open class5-science.html Ch 6, 8, 9, 10.
+- **Orchestrator check (2026-12-09) — class 5 done:** the usage limit stopped all four once; resumed by message.
+  `check_notes`: 244 chapters, 0 problems; class 5 maths and science 0 soft warnings (site-wide 72 → 35, all in
+  classes 6–10). `check_tests` 5 / 5-science: 600 / 400, 0 problems (tests untouched). Browser (server restarted):
+  class 5 maths 1,156 and science 352 Show-answer blocks (= coverage), 99 Try this on the science page, no broken
+  images, no console errors. No wrong answers found. Open: class 5 science Ch 8 Exercise 7 (cloth-scrap table) is
+  our own extra, not in the book's end questions — kept, since it is a fair question. Classes 6–10 (35 warnings)
+  not started — ask the user.
+
 ## Later (not agreed yet — ask the user before starting)
 
 - (nothing waiting)
