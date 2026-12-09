@@ -1979,11 +1979,19 @@ nothing but the question in front of them. Fix in place; keep every answer still
 
 ## Later (not agreed yet — ask the user before starting)
 
-- Class 4 English gaps from the book sweep (2026-12-09): *will* for the future (Santoor 4 Ch 1 — fits lesson 10 or 9),
-  sound-alike words *their/there, two/too, right/write* (Ch 9 — lesson 13), body-part words for things *legs of a
-  table, mouth of a river* (Ch 11 — lesson 13). Small ⭐ Class 4 sections; could ride along with Class 2 English.
+- (nothing waiting)
 
 ## Done
+
+- [x] **Class 4 English gaps** (2026-12-09, from the class 4 book sweep, checked against Santoor 4):
+  lesson 9 gets **9.9 ⭐ Will — for later** (Ch 1 "Together We Can": what will they do next; will + plain
+  action word, same for one and many, then/now/later table; +5 Check yourself, exercises 19–20); lesson 13 gets
+  **13.8 ⭐ Sound-alike words** (Ch 9: their/there, two/too, threw/through, right/write, caught/cot; +5 Check
+  yourself) and **13.9 ⭐ Body-part words for things** (Ch 11: legs of a table … eye of a needle; +4 Check
+  yourself), exercises 18–20. Coverage: lesson 9 41/20, lesson 13 48/20. Tests: lesson 9 T3 Q10, T4 Q8;
+  lesson 13 T3 Q2–3, T4 Q1, Q3, Q10 swapped for the new parts (the replaced ones repeated other questions'
+  ideas). Checks: grammar-early 520 questions 0 problems; notes 0 problems, 0 soft warnings; class 4 English
+  page 743 Show-answer blocks (= coverage), no broken images or console errors.
 
 - 2026-12-04 — English grammar: rewrote lessons 1–8 and 10–21 to the notes standard and did the grammar clarity
   pass on all 21 test sets and notes (see the two grammar boxes above).
