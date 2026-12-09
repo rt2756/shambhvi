@@ -2100,6 +2100,120 @@ Brief: `tmp/soft5/BRIEF.md`; Done notes to `tmp/soft5/<session>.md`. One commit 
   our own extra, not in the book's end questions — kept, since it is a fair question. Classes 6–10 (35 warnings)
   not started — ask the user.
 
+**Round 2 — classes 6–10 (agreed 2026-12-09):** 35 warnings over 26 chapters. Three child sessions at once, same rules;
+brief `tmp/soft610/BRIEF.md`, Done notes to `tmp/soft610/<session>.md`.
+
+| Session | Batch | Warnings |
+|---|---|---|
+| A | Maths classes 6–7 (7 chapters) | 10 |
+| B | Maths classes 8–10 (10 chapters) | 12 |
+| C | Science classes 6–9 (12 chapters) | 13 |
+
+- [x] **Maths classes 6–7** (A)
+  - 2026-12-09: short `[!ANSWER]` blocks rewritten as numbered steps, each with its reason and the result stated at the
+    end. No questions added or removed (answer counts unchanged in all 7 files). Per chapter — answers expanded / total,
+    avg words per answer before → after, % answers with steps before → after:
+    - class6 Ch 7 Fractions: 69/122, 29.9 → 44.2, 35% → 89%.
+    - class6 Ch 9 Symmetry: 76/115, 36.5 → 53.7, 19% → 83%. Added Example 5 (eight radial arms → 45°),
+      Example 6 (rectangle: 180° and 360°), a TIP (360° ÷ number of arms), a NOTE (test a turn by following one
+      feature) and a WARNING (lines vs angles of symmetry are counted separately).
+    - class6 Ch 10 The other side of zero: 130/162, 23.2 → 46.4, 15% → 93%. Added Example 8 (a bank balance going
+      below 0 and back), Example 9 (−12°C to 5°C is a 17° rise), a "Why the signs fit" for credits/debits, and
+      callouts: WARNING (−12 < −10), TIP (check a subtraction by adding back), TIP (split a trip at 0), NOTE
+      (unmarked lines only need order), TIP (missing cell of a border grid), WARNING (temperature gaps across 0).
+    - class7 Ch 2 Arithmetic expressions: 31/115, 40.1 → 45.8, 19% → 46%. Added a WARNING (−15 is more than −16)
+      and a NOTE (change one number in a product → product changes by change × other number).
+    - class7 Ch 3 A peek beyond the point: 92/137, 28.6 → 44.1, 15% → 82%.
+    - class7 Ch 8 Working with fractions: 35/53, 32.7 → 48.2, 42% → 98%.
+    - class7 Ch 12 Another peek beyond the point: 56/100, 36.4 → 48.9, 33% → 84%.
+    - Try this +0. Worked examples +4 (class6 Ch 9 ×2, Ch 10 ×2). Callouts +13 (only where the longer answers diluted
+      a chapter's per-1000-word density below half the pilot).
+    - Fixed wrong answers: none found; every number in the answers I touched was re-worked.
+    - Not re-checked against the PDFs: figure-reading answers (chikki pieces, symmetry figures, cross-section heights)
+      keep the facts the old answers stated; I only added the method and reasons, no new figure claims.
+    - Warnings left: none. `check_notes.py class6/math` and `class7/math`: 0 problems, 0 soft warnings.
+    - Browser check (http://localhost:8000): class6-math.html and class7-math.html load with no console errors and
+      0 broken images (312 and 310 images); the new answers render as `<ol>` lists inside "Show answer"; the
+      new callouts render.
+  - Learning: a small dump/apply script (answer index → new body) made the edits fast and kept every non-answer line
+    untouched; a nested "- (a) 1. …" list inside a `>` answer renders badly, so use bold sub-headings with their own
+    numbered lists instead.
+- [x] **Maths classes 8–10** (B)
+  - 2026-12-09: short `> [!ANSWER]` blocks rewritten as numbered steps, each step with its reason and the result stated
+    at the end. One-step questions got a one-line answer with its why. No questions added or removed.
+    Per chapter: answers expanded / total, avg words per answer before → after, % answers with steps after:
+    - class 8 Ch 2 Power Play: 87/135, 33.3 → 48.0, steps 18.5% → 77.8%.
+    - class 8 Ch 3 A Story of Numbers: 42/81, 49.5 → 61.8, steps 25.9% → 70.4%. +2 callouts (why "largest landmark
+      first" works; Egyptian numerals need no zero but grow long).
+    - class 9 Ch 2 Linear Polynomials: 63/95, 32.1 → 48.5, steps 32.6% → 76.8%. +3 callouts (sign travels with its term;
+      from a pattern to its rule; reading a word problem as y = ax + b).
+    - class 9 Ch 3 The World of Numbers: 54/82, 32.8 → 49.7, steps 31.7% → 81.7%. +3 callouts (signs when multiplying,
+      with why debt × debt is a fortune; no "next" rational number; lowest terms before the terminating test).
+    - class 9 Ch 4 Algebraic Identities: 93/119, 27.7 → 54.6, steps 31.1% → 87.4%. The longer answers pushed its "why"
+      and callout densities under half, so +3 **Why** paragraphs (only the middle sign of (a − b)² changes; each product
+      in (a + b + c)² is doubled; the 3s in (a + b)³) and +5 callouts ((a − b)² ≠ a² − b² warning; keep each sign with
+      its letter; spotting a cube; numbers ending in 5 with its proof; common factor first).
+    - class 9 Ch 7 Probability: 42/74, 36.5 → 49.5, steps 44.6% → 71.6%. Sections (##) 7 → 11: the old 7.1 and 7.2
+      split where they naturally divide — 7.1 What is probability?, 7.2 The probability scale, 7.3 Measuring probability
+      objectively (experimental), 7.4 Theoretical probability, 7.5 Using data: samples and populations, 7.6 The law of
+      large numbers (+ gambler's fallacy), 7.7 Sample spaces and events, 7.8 Tree diagrams. No text moved.
+    - class 10 Ch 5 Arithmetic Progressions: 73/98, 32.4 → 54.9, steps 37.8% → 89.8%. +2 callouts (two terms given?
+      subtract to cancel a; simple interest makes an AP, compound does not) to keep the callout density above half.
+    - class 10 Ch 8 Introduction to Trigonometry: 29/51, 37.2 → 58.4, steps 54.9% → 92.2%.
+    - class 10 Ch 11 Areas Related to Circles: 17/23, 31.3 → 61.0, steps 56.5% → 95.7%.
+    - class 10 Ch 14 Probability: 61/62, 15.5 → 42.8, steps 32.3% → 71.0%.
+    Try this +0, worked examples +0 (not needed: no density warnings on those).
+    Fixed wrong answers: class 10 Ch 11 Ex 5(iii) gave the segment as "about 40.06 cm²"; 231 − 441√3/4 = 40.04 (√3 ≈ 1.732),
+    now "about 40.04 cm²". Every other number in the answers I touched was re-worked and agreed.
+    Warnings left: none from `check_notes.py` for class8/math, class9/math, class10/math (0 problems, 0 soft warnings).
+    `--compare` still shows ⚠ on **figures per 1000 words** for all ten chapters; that measure is not in the summary
+    warnings and was not part of this brief (would need new figure scripts), so left alone.
+    Browser check (http://localhost:8000): class8/9/10-math.html, all details opened — 950/655/529 answers render, my new
+    answers show as numbered lists, no raw `[!ANSWER]`/`[!TIP]` text, 0 broken images, no console errors; class 9 Ch 7
+    shows the eight new numbered sections.
+  - Learning: a small extract/apply script (answers indexed by order, replaced by index) made bulk rewriting safe —
+    questions and coverage counts are untouched by construction. As round 1 found, longer answers lower the per-1000-word
+    densities; re-run `--compare` after expanding and add a few real callouts/why notes where it dips under half.
+- [x] **Science classes 6–9** (C)
+  - 2026-12-09: 12 chapters. Try this before → after (all in the pilot's *You need / Do / You will see / Why* format,
+    old ones reformatted where touched); stepped answers before → after; worked examples added.
+    - class6 Ch 1 wonderful world: Try this 2 → 6 (pen detective, find the leak, "Why?" notebook, spot the scientist at home;
+      mystery box + paper planes reformatted).
+    - class7 Ch 1 ever-evolving: Try this 3 → 5 (Meera's haldi stain test, shadow clock).
+    - class7 Ch 5 physical/chemical: stepped answers 4 → 9 of 55 (CY 3, 8b, 11, 12; Ex 5); +1 worked example (dissolving sugar).
+    - class7 Ch 6 adolescence: Try this 1 → 5 (jar of changes reformatted; growth chart, feelings table = Activity 6.2,
+      local food table = Activity 6.3, safe-online poster = Activity 6.4); +1 worked example (Rohan's chips lunch).
+    - class7 Ch 8 time and motion: Try this 4 → 9 (sinking-bowl clock, swing as pendulum, smallest step of a clock =
+      Activity 8.3, local train speed = Activity 8.4, pulse as clock; water clock reformatted and now says why its marks are uneven).
+    - class7 Ch 9 animals: Try this 4 → 8 (watering mouth, feel your chest, count your breaths, misting a mirror).
+    - class7 Ch 12 Earth/Moon/Sun: Try this 4 → 9 (orbit circles 14.7/15.2 cm, straight vs slanting light, globe round a lamp,
+      noon-shadow diary, model both eclipses — all from the chapter's activities and projects); +2 worked examples (leap day, coin/plate apparent size).
+    - class8 Ch 1 investigative: Try this 2 → 6 (prick it and see, look inside a phulka, watch the Moon shrink, hot vs cold
+      sugar; oil-temperature test reformatted). Phulka "why" is stated as an open question with a guess to test, matching the
+      chapter's point that puri puffing isn't fully understood.
+    - class8 Ch 2 invisible world: stepped answers 3 → 8 of 34 (CY 9, 11b, 12b; Ex 3, 9ii).
+    - class8 Ch 3 health: Try this 1 → 7 (screen-and-mood diary, habit check = Activity 3.2, clean-surroundings survey =
+      Activity 3.3, thermometer as a sign, lifestyle-disease survey = Activity 3.5, local health campaign = Activity 3.6;
+      germ-spread reformatted); answers giving reasons 30.6% → 86.1% (added the real reason to 20 answers); +1 worked example (grandfather's blood pressure).
+    - class8 Ch 4 electricity: stepped answers 2 → 8 of 36 (CY heating coil, LED fix, rechargeable wear; Ex compass, cell run down, lemon vs water).
+    - class9 Ch 1 exploration: Try this 2 → 6 (paper/ball/coin drop reformatted, egg model of Earth's layers, hand-span vs
+      metre scale, test the forecast, classroom air estimate).
+    No questions added or removed. No wrong answers found in the answers I re-solved.
+    Warnings left: none in my 12 chapters. Try this counts stay at 5–6 in the intro chapters (6/1, 7/1, 8/1, 9/1) and
+    7/6 because the book has only 1–3 "think and write"/discussion activities there (7/1 has a single one); every addition
+    is built on something the chapter itself describes (pen, flat tyre, haldi stain, shadows telling time, puri/phulka,
+    waning Moon, forecasts, units, Earth as layered sphere) rather than invented. 7/5 and 8/4 already had 4–5 Try this, so
+    only stepped answers were needed there.
+    check_notes class6–9 science: 0 problems, 0 soft warnings. Browser (localhost:8000, class6–9-science.html, everything
+    expanded): 0 broken images, no raw `[!ANSWER]`/`**Try` markers, answers open as Show answer, no console errors.
+  - Learning: adding Try this / worked examples raises word count, which can push "worked examples /1000 words" under half
+    the pilot (happened on 7/5, 7/6, 7/12) — re-run the check after each chapter and add one real worked example if it trips.
+- **Round 2 orchestrator check (2026-12-09) — Phase 7 done:** `check_notes`: 244 chapters, 0 problems, **0 soft
+  warnings site-wide** (was 72). `check_tests` all sets: 10,360 questions, 0 problems (tests untouched). Browser: class
+  6–10 maths 970 / 1,233 / 950 / 655 / 529 and class 6–9 science 416 / 471 / 480 / 433 Show-answer blocks (= coverage),
+  no broken images, no console errors. Correction to B's fix: class 10 Ch 11 Ex 5(iii) segment is 40.04 cm² exactly
+  but 40.05 cm² with √3 ≈ 1.732 (B wrote 40.04 "with √3 ≈ 1.732"); the answer now shows the 1.732 working → 40.05.
+
 ## Later (not agreed yet — ask the user before starting)
 
 - (nothing waiting)
