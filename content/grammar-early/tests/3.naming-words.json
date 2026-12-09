@@ -14,7 +14,7 @@
      "e": "A ball is a thing — you can say ‘the ball’. ‘run’ is an action, ‘red’ and ‘happy’ describe."
     },
     {
-     "t": "A naming word names a person, an animal, a place or a …",
+     "t": "Which word fills the gap? A naming word names a person, an animal, a place or a ___.",
      "o": [
       "thing",
       "colour",
@@ -24,7 +24,7 @@
      "e": "The four kinds are person, animal, place and thing."
     },
     {
-     "t": "<em>dog</em> is a naming word for …",
+     "t": "What does the naming word <em>dog</em> name?",
      "o": [
       "an animal",
       "a person",
@@ -34,7 +34,7 @@
      "e": "A dog is an animal."
     },
     {
-     "t": "<em>school</em> is a naming word for …",
+     "t": "What does the naming word <em>school</em> name?",
      "o": [
       "a place",
       "an animal",
@@ -44,7 +44,7 @@
      "e": "You go <em>to</em> school, so it is a place."
     },
     {
-     "t": "<em>teacher</em> is a naming word for …",
+     "t": "What does the naming word <em>teacher</em> name?",
      "o": [
       "a person",
       "a place",
@@ -54,7 +54,7 @@
      "e": "A teacher is a person who teaches."
     },
     {
-     "t": "<em>kite</em> is a naming word for …",
+     "t": "What does the naming word <em>kite</em> name?",
      "o": [
       "a thing",
       "a person",
@@ -94,7 +94,7 @@
      "e": "A parrot is a bird, and birds are animals."
     },
     {
-     "t": "Another name for a naming word is a …",
+     "t": "What is another name for a naming word?",
      "o": [
       "noun",
       "verb",
@@ -108,7 +108,7 @@
   {
    "q": [
     {
-     "t": "Find the naming word: <em>The cat sleeps.</em>",
+     "t": "Which is the naming word in <em>The cat sleeps.</em>?",
      "o": [
       "cat",
       "sleeps",
@@ -118,7 +118,7 @@
      "e": "‘the cat’ makes sense — cat is an animal. ‘sleeps’ is what it does."
     },
     {
-     "t": "Find the naming word: <em>Raju runs fast.</em>",
+     "t": "Which is the naming word in <em>Raju runs fast.</em>?",
      "o": [
       "Raju",
       "runs",
@@ -128,7 +128,7 @@
      "e": "Raju is a boy’s special name, so he is a person. ‘runs’ is an action, ‘fast’ tells how."
     },
     {
-     "t": "How many naming words? <em>Riya took her dog to the park.</em>",
+     "t": "How many naming words are there in <em>Riya took her dog to the park.</em>?",
      "o": [
       "3",
       "2",
@@ -148,7 +148,7 @@
      "e": "‘the happy’ — the happy what? ‘happy’ only describes. The boy is a person."
     },
     {
-     "t": "Which needs a capital letter?",
+     "t": "Which of these words should start with a capital letter?",
      "o": [
       "delhi",
       "city",
@@ -178,7 +178,7 @@
      "e": "Monday is the name of one particular day, so it is special and starts with a capital M."
     },
     {
-     "t": "Find the place word: <em>Dadi cooks in the kitchen.</em>",
+     "t": "Which word names a place in <em>Dadi cooks in the kitchen.</em>?",
      "o": [
       "kitchen",
       "Dadi",
@@ -212,7 +212,7 @@
   {
    "q": [
     {
-     "t": "How many naming words? <em>The farmer gave grass to the cow.</em>",
+     "t": "How many naming words are there in <em>The farmer gave grass to the cow.</em>?",
      "o": [
       "3",
       "2",
@@ -222,7 +222,7 @@
      "e": "farmer (person), grass (thing), cow (animal) — three. ‘gave’ is an action."
     },
     {
-     "t": "a ___ of bees",
+     "t": "Which group word fills the gap? a ___ of bees",
      "o": [
       "swarm",
       "herd",
@@ -232,7 +232,7 @@
      "e": "Bees fly together in a swarm."
     },
     {
-     "t": "a ___ of wolves",
+     "t": "Which group word fills the gap? a ___ of wolves",
      "o": [
       "pack",
       "flock",
@@ -242,7 +242,7 @@
      "e": "Wolves live and hunt in a pack."
     },
     {
-     "t": "a ___ of grapes",
+     "t": "Which group word fills the gap? a ___ of grapes",
      "o": [
       "bunch",
       "bouquet",
@@ -252,10 +252,10 @@
      "e": "Grapes hang together on one stem — a bunch. A bouquet is for flowers."
     },
     {
-     "t": "a ___ of singers",
+     "t": "Which group word fills the gap? a ___ of singers",
      "o": [
       "choir",
-      "team",
+      "herd",
       "grove",
       "bundle"
      ],
@@ -282,7 +282,7 @@
      "e": "Sugar is tiny grains — we say a spoon of sugar."
     },
     {
-     "t": "How do we count milk?",
+     "t": "Which is the right way to talk about milk?",
      "o": [
       "two glasses of milk",
       "two milks",
@@ -336,7 +336,7 @@
      "e": "‘the bravery of the soldier’ ✓. The others describe or tell how."
     },
     {
-     "t": "Find the idea word: <em>Road safety keeps children safe.</em>",
+     "t": "Which word names an idea in <em>Road safety keeps children safe.</em>?",
      "o": [
       "safety",
       "safe",
@@ -346,7 +346,7 @@
      "e": "‘the safety’ ✓ — it names an idea. ‘safe’ only describes the children. (‘road’ is a naming word too, but a thing, not an idea.)"
     },
     {
-     "t": "Countable or uncountable: <em>tomato ketchup</em>?",
+     "t": "Is <em>tomato ketchup</em> countable or uncountable?",
      "o": [
       "uncountable",
       "countable",
@@ -356,7 +356,7 @@
      "e": "Ketchup pours — we say a bottle of ketchup. (Tomatoes can be counted; ketchup can’t.)"
     },
     {
-     "t": "Countable or uncountable: <em>coffee jars</em>?",
+     "t": "Are <em>coffee jars</em> countable or uncountable?",
      "o": [
       "countable",
       "uncountable",
@@ -366,7 +366,7 @@
      "e": "Coffee is uncountable, but jars are separate things: one jar, two jars."
     },
     {
-     "t": "Countable or uncountable: <em>traffic</em>?",
+     "t": "Is <em>traffic</em> countable or uncountable?",
      "o": [
       "uncountable",
       "countable",
@@ -376,7 +376,7 @@
      "e": "We say ‘a lot of traffic’, never ‘three traffics’. The cars in it can be counted, though."
     },
     {
-     "t": "Choose: <em>How ___ rice do we need?</em>",
+     "t": "Which word fills the gap? <em>How ___ rice do we need?</em>",
      "o": [
       "much",
       "many",

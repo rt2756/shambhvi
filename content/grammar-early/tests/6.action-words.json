@@ -14,7 +14,7 @@
      "e": "You can <em>do</em> jump — ‘I can jump’ makes sense. The others are things."
     },
     {
-     "t": "An action word tells us what someone …",
+     "t": "Which word fills the gap? An action word tells us what someone ___.",
      "o": [
       "does",
       "is called",
@@ -74,7 +74,7 @@
      "e": "Sleeping is something you do. Bed, pillow and night are naming words."
     },
     {
-     "t": "Another name for an action word is a …",
+     "t": "What is another name for an action word?",
      "o": [
       "verb",
       "noun",
@@ -87,21 +87,21 @@
      "t": "Which word is an action word?",
      "o": [
       "swim",
-      "fish",
+      "boat",
       "pond",
       "water"
      ],
-     "e": "A fish swims — swimming is what it does. Fish, pond and water are naming words."
+     "e": "A fish swims — swimming is what it does. Boat, pond and water are naming words."
     },
     {
      "t": "How does a horse move? <em>The horse ___.</em>",
      "o": [
       "trots",
       "crawls",
-      "swims",
-      "flies"
+      "flies",
+      "hops"
      ],
-     "e": "A horse runs on four legs with quick, bouncy steps — it <strong>trots</strong>. It has no fins to swim and no wings to fly."
+     "e": "A horse runs on four legs with quick, bouncy steps — it <strong>trots</strong>. It has no wings to fly, and it does not crawl like a snake or hop like a frog."
     }
    ]
   },
@@ -158,7 +158,7 @@
      "e": "A fish has fins and lives in water — it swims."
     },
     {
-     "t": "A frog …",
+     "t": "What does a frog do? <em>A frog ___.</em>",
      "o": [
       "hops",
       "moos",
@@ -178,7 +178,7 @@
      "e": "Things do actions too! What does the bell do? It rings."
     },
     {
-     "t": "Fill in: <em>Monkeys ___ trees.</em>",
+     "t": "Which word fills the gap? <em>Monkeys ___ trees.</em>",
      "o": [
       "climb",
       "swim",
@@ -212,7 +212,7 @@
   {
    "q": [
     {
-     "t": "Fill in: <em>A kite ___ high in the sky.</em>",
+     "t": "Which word fills the gap? <em>A kite ___ high in the sky.</em>",
      "o": [
       "flies",
       "swims",
@@ -222,7 +222,7 @@
      "e": "A kite is in the sky, so it flies. It can’t swim or crawl there."
     },
     {
-     "t": "In <em>I swing on a swing</em>, the second <em>swing</em> is …",
+     "t": "In <em>I swing on a swing</em>, what kind of word is the second <em>swing</em>?",
      "o": [
       "a naming word — a thing in the park",
       "an action word",
@@ -252,7 +252,7 @@
      "e": "Gopal climbs and picks — two actions. Tree and mango are things."
     },
     {
-     "t": "A how-word tells …",
+     "t": "What does a how-word tell us?",
      "o": [
       "how an action is done",
       "who does the action",
@@ -272,7 +272,7 @@
      "e": "Describing word + ly = how-word: loud + ly = loudly."
     },
     {
-     "t": "Which word is the odd one out?",
+     "t": "Three of these are action words. Which one is NOT?",
      "o": [
       "table",
       "run",
@@ -292,7 +292,7 @@
      "e": "happy ends in a letter + y, so the y changes to i before -ly: happily."
     },
     {
-     "t": "In <em>Birds fly south in winter</em>, the word <em>fly</em> is …",
+     "t": "In <em>Birds fly south in winter</em>, what kind of word is <em>fly</em>?",
      "o": [
       "an action word",
       "a naming word",
@@ -302,7 +302,7 @@
      "e": "Who? Birds. What do they do? They fly — an action."
     },
     {
-     "t": "Fill in: <em>The dog ___ at the postman.</em>",
+     "t": "Which word fills the gap? <em>The dog ___ at the postman.</em>",
      "o": [
       "barks",
       "sings",
@@ -386,7 +386,7 @@
      "e": "Who? Meena. What does she do? She waves — an action. The -s is there because Meena is one person."
     },
     {
-     "t": "In <em>I feed the cat and it purrs</em>, the action words are …",
+     "t": "Which are the action words in <em>I feed the cat and it purrs</em>?",
      "o": [
       "feed, purrs",
       "cat, purrs",

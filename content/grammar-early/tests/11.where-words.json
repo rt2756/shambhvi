@@ -34,7 +34,7 @@
      "e": "On means resting on top, held up by it."
     },
     {
-     "t": "Fill in: <em>The milk is ___ the fridge.</em>",
+     "t": "Which word fills the gap? <em>The milk is kept cold ___ the fridge.</em>",
      "o": [
       "in",
       "on",
@@ -44,17 +44,17 @@
      "e": "Milk is kept inside the fridge."
     },
     {
-     "t": "Fill in: <em>The plate is ___ the table.</em>",
+     "t": "Which word fills the gap? <em>The plate is ___ the table.</em>",
      "o": [
       "on",
       "in",
-      "under",
+      "here",
       "there"
      ],
      "e": "A plate rests on the flat top of the table."
     },
     {
-     "t": "Fill in: <em>The shoes are ___ the bed.</em> (on the floor, below it)",
+     "t": "Which word fills the gap? <em>The shoes are ___ the bed.</em> (They are on the floor, below the bed.)",
      "o": [
       "under",
       "on",
@@ -64,7 +64,7 @@
      "e": "The bed is over the shoes, so under."
     },
     {
-     "t": "Fill in: <em>The fish swims ___ the pond.</em>",
+     "t": "Which word fills the gap? <em>The fish swims ___ the pond.</em>",
      "o": [
       "in",
       "on",
@@ -94,7 +94,7 @@
      "e": "There is a place away from the speaker."
     },
     {
-     "t": "Words like in, on, under, here and there tell us …",
+     "t": "What do words like in, on, under, here and there tell us?",
      "o": [
       "where a thing is",
       "what colour it is",
@@ -108,17 +108,17 @@
   {
    "q": [
     {
-     "t": "Fill in: <em>The bag is ___ the chair.</em>",
+     "t": "Which word fills the gap? <em>The bag is ___ the chair.</em>",
      "o": [
       "on",
       "in",
-      "under",
-      "here"
+      "here",
+      "there"
      ],
      "e": "A chair has no inside; the bag rests on the seat."
     },
     {
-     "t": "Fill in: <em>The pencils are ___ the pencil box.</em>",
+     "t": "Which word fills the gap? <em>The pencils are kept ___ the pencil box, with the lid shut.</em>",
      "o": [
       "in",
       "on",
@@ -128,7 +128,7 @@
      "e": "A pencil box has sides all round."
     },
     {
-     "t": "Fill in: <em>The clock hangs ___ the wall.</em>",
+     "t": "Which word fills the gap? <em>The clock hangs ___ the wall.</em>",
      "o": [
       "on",
       "in",
@@ -138,7 +138,7 @@
      "e": "The clock is fixed to the wall's flat face."
     },
     {
-     "t": "Fill in: <em>We sat ___ the tree for shade.</em>",
+     "t": "Which word fills the gap? <em>We sat on the grass ___ the tree, in its shade.</em>",
      "o": [
       "under",
       "in",
@@ -148,7 +148,7 @@
      "e": "The leaves are over us like a roof."
     },
     {
-     "t": "Fill in: <em>Put the clothes ___ the cupboard.</em>",
+     "t": "Which word fills the gap? <em>Put the clothes ___ the cupboard and shut its doors.</em>",
      "o": [
       "in",
       "on",
@@ -158,7 +158,7 @@
      "e": "A cupboard has doors and walls all round."
     },
     {
-     "t": "Fill in: <em>“___ is your water bottle,” said Maa, handing it to me.</em>",
+     "t": "Which word fills the gap? <em>“___ is your water bottle,” said Maa, handing it to me.</em>",
      "o": [
       "Here",
       "There",
@@ -168,7 +168,7 @@
      "e": "It is near — in my hand — so here."
     },
     {
-     "t": "Fill in: <em>Look up! The Moon is ___ in the sky.</em>",
+     "t": "Which word fills the gap? <em>Look up! The Moon is ___ in the sky.</em>",
      "o": [
       "there",
       "here",
@@ -178,7 +178,7 @@
      "e": "The Moon is very far from us."
     },
     {
-     "t": "Fill in: <em>This is my desk. I sit ___ every day.</em>",
+     "t": "Which word fills the gap? <em>This is my desk. I sit ___ every day.</em>",
      "o": [
       "here",
       "there",
@@ -188,7 +188,7 @@
      "e": "The speaker is right next to the desk."
     },
     {
-     "t": "Fill in: <em>The bird is sitting ___ the wire.</em>",
+     "t": "Which word fills the gap? <em>The bird is sitting ___ the wire.</em>",
      "o": [
       "on",
       "in",
@@ -198,7 +198,7 @@
      "e": "A wire has no inside — the bird rests on top."
     },
     {
-     "t": "Fill in: <em>“Come ___, Moti!” Raju called his dog.</em>",
+     "t": "Which word fills the gap? <em>“Come ___, Moti!” Raju called his dog.</em>",
      "o": [
       "here",
       "there",
@@ -212,7 +212,7 @@
   {
    "q": [
     {
-     "t": "Correct the mistake: <em>The bag is in the chair.</em>",
+     "t": "A bag is resting on the seat of a chair. Someone wrote <em>The bag is in the chair.</em> Which is the right sentence?",
      "o": [
       "The bag is on the chair.",
       "The bag is under the chair.",
@@ -232,7 +232,7 @@
      "e": "A shelf is a flat plank; many books, so are."
     },
     {
-     "t": "Which is right?",
+     "t": "The books are kept behind the doors of the cupboard. Which sentence is right?",
      "o": [
       "The books are in the cupboard.",
       "The books are on the cupboard.",
@@ -252,7 +252,7 @@
      "e": "A where word answers a ‘Where’ question."
     },
     {
-     "t": "Fill in: <em>The letter B comes ___ A and C.</em>",
+     "t": "Which word fills the gap? <em>The letter B comes ___ A and C.</em>",
      "o": [
       "between",
       "beside",
@@ -262,7 +262,7 @@
      "e": "B has A on one side and C on the other — one thing on each side is ‘between’."
     },
     {
-     "t": "Fill in: <em>I sit ___ my best friend; our desks touch.</em>",
+     "t": "Which word fills the gap? <em>I sit ___ my best friend; our desks touch.</em>",
      "o": [
       "beside",
       "between",
@@ -272,7 +272,7 @@
      "e": "Right next to, side by side → beside."
     },
     {
-     "t": "Fill in: <em>The sun went ___ a cloud.</em>",
+     "t": "Which word fills the gap? <em>The sun went ___ a cloud.</em>",
      "o": [
       "behind",
       "in front of",
@@ -282,7 +282,7 @@
      "e": "The cloud hides the sun, so the sun is at the back → behind."
     },
     {
-     "t": "Fill in: <em>The fan is ___ our heads.</em>",
+     "t": "Which word fills the gap? <em>The fan is ___ our heads.</em>",
      "o": [
       "above",
       "on",
@@ -292,7 +292,7 @@
      "e": "Higher up and not touching → above. ‘On’ would mean touching!"
     },
     {
-     "t": "Fill in: <em>The kite flew ___ the wall.</em>",
+     "t": "Which word fills the gap? <em>The kite flew ___ the wall.</em>",
      "o": [
       "over",
       "under",
@@ -302,7 +302,7 @@
      "e": "It went across the top of the wall, from one side to the other → over."
     },
     {
-     "t": "Fill in: <em>We live ___ a park, so we walk there every day.</em>",
+     "t": "Which word fills the gap? <em>We live ___ a park, so we walk there every day.</em>",
      "o": [
       "near",
       "between",
@@ -376,7 +376,7 @@
      "e": "‘in front of’ is three separate words, and it needs ‘of’."
     },
     {
-     "t": "In a picture, the ambulance hides part of the post office. The ambulance is …",
+     "t": "In a picture, an ambulance hides part of the post office. Where is the ambulance?",
      "o": [
       "in front of the post office",
       "behind the post office",
@@ -386,7 +386,7 @@
      "e": "A thing that blocks your view of another is in front of it."
     },
     {
-     "t": "Only the top of a tree shows over the school roof. The tree is …",
+     "t": "Only the top of a tree shows over the school roof. Where is the tree?",
      "o": [
       "behind the school",
       "in front of the school",
@@ -406,7 +406,7 @@
      "e": "On touches; above does not. The lamp is higher and not touching → above."
     },
     {
-     "t": "If the picture is above the sofa, then the sofa is …",
+     "t": "A picture is above the sofa. Where is the sofa?",
      "o": [
       "below the picture",
       "above the picture",

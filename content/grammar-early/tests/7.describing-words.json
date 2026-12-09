@@ -14,7 +14,7 @@
      "e": "‘red’ tells us more about a thing — its colour. Cap and Riya are naming words; run is an action."
     },
     {
-     "t": "A describing word tells more about a …",
+     "t": "What does a describing word tell more about?",
      "o": [
       "naming word",
       "full stop",
@@ -84,7 +84,7 @@
      "e": "You feel that a pillow is soft with your hands."
     },
     {
-     "t": "Another name for a describing word is …",
+     "t": "What is another name for a describing word?",
      "o": [
       "adjective",
       "noun",
@@ -148,7 +148,7 @@
      "e": "In English the describing word comes before the naming word."
     },
     {
-     "t": "Choose the true word: <em>A lemon is ___.</em>",
+     "t": "Which word makes this sentence true? <em>A lemon is ___.</em>",
      "o": [
       "sour",
       "sweet",
@@ -158,7 +158,7 @@
      "e": "A lemon tastes sour."
     },
     {
-     "t": "Choose the true word: <em>Ice is ___.</em>",
+     "t": "Which word makes this sentence true? <em>Ice is ___.</em>",
      "o": [
       "cold",
       "hot",
@@ -168,7 +168,7 @@
      "e": "Ice is always cold — hot ice would melt!"
     },
     {
-     "t": "A person who says ‘please’ and ‘thank you’ is …",
+     "t": "Which word describes a person who says ‘please’ and ‘thank you’?",
      "o": [
       "polite",
       "lazy",
@@ -178,7 +178,7 @@
      "e": "Good manners make a person polite."
     },
     {
-     "t": "A person who is not afraid to help in danger is …",
+     "t": "Which word describes a person who is not afraid to help when there is danger?",
      "o": [
       "brave",
       "lazy",
@@ -198,7 +198,7 @@
      "e": "Round is a shape — like a ball."
     },
     {
-     "t": "Ask “What kind of ___?” to find a …",
+     "t": "You ask “What kind of ___?” to find which kind of word?",
      "o": [
       "describing word",
       "action word",
@@ -222,17 +222,17 @@
      "e": "Little sits before girl; sleepy sits after is. Both tell about the girl."
     },
     {
-     "t": "Rewrite <em>The road is long.</em> with the describing word first.",
+     "t": "In <em>The road is long.</em>, move the describing word so it comes just before <em>road</em>. Which is right?",
      "o": [
-      "a long road",
-      "a road long",
+      "the long road",
+      "the road long",
       "long is road",
       "the is long road"
      ],
      "e": "Put ‘long’ just before ‘road’."
     },
     {
-     "t": "Arjun never shares his toys. He is …",
+     "t": "Arjun never shares his toys. Which word describes him?",
      "o": [
       "selfish",
       "generous",
@@ -252,7 +252,7 @@
      "e": "Laddoos are sweet, so ‘sour’ is not true."
     },
     {
-     "t": "Fill in: <em>An ant is small___ than an elephant.</em>",
+     "t": "Which word fills the gap? <em>An ant is ___ than an elephant.</em>",
      "o": [
       "smaller",
       "smallest",
@@ -262,7 +262,7 @@
      "e": "Two animals and the clue word ‘than’ → add -er."
     },
     {
-     "t": "Fill in: <em>January is the cold___ month of the year.</em>",
+     "t": "Which word fills the gap? <em>In Delhi, January is the ___ month of the year.</em>",
      "o": [
       "coldest",
       "colder",
@@ -272,7 +272,7 @@
      "e": "All twelve months are compared and ‘the’ is before it → add -est."
     },
     {
-     "t": "Fill in: <em>My sister is ___ than me.</em>",
+     "t": "Which word fills the gap? <em>My sister is ___ than me.</em>",
      "o": [
       "smarter",
       "smartest",
@@ -302,7 +302,7 @@
      "e": "A lush forest is so full of plants that it looks deep green."
     },
     {
-     "t": "Seema found money and gave it to the teacher. She is …",
+     "t": "Seema found some money and gave it to the teacher. Which word describes Seema?",
      "o": [
       "honest",
       "fierce",
@@ -316,7 +316,7 @@
   {
    "q": [
     {
-     "t": "Correct the mistake: <em>I have a pencil sharp.</em>",
+     "t": "<em>I have a pencil sharp.</em> has a mistake. Which is the right way to write it?",
      "o": [
       "I have a sharp pencil.",
       "I have a pencil sharp.",
@@ -356,7 +356,7 @@
      "e": "A red what? A describing word needs its naming word."
     },
     {
-     "t": "The -er and -est forms of <em>big</em> are …",
+     "t": "What are the -er and -est forms of <em>big</em>?",
      "o": [
       "bigger, biggest",
       "biger, bigest",
@@ -366,7 +366,7 @@
      "e": "A short word with one vowel and one consonant at the end doubles the last letter."
     },
     {
-     "t": "The -er and -est forms of <em>happy</em> are …",
+     "t": "What are the -er and -est forms of <em>happy</em>?",
      "o": [
       "happier, happiest",
       "happyer, happyest",
@@ -386,7 +386,7 @@
      "e": "All the mountains in the world are a group, so -est with ‘the’. Never ‘more higher’."
     },
     {
-     "t": "Fill in: <em>Riya's drawing is ___ than mine.</em>",
+     "t": "Which word fills the gap? <em>Riya's drawing is ___ than mine.</em> (good)",
      "o": [
       "better",
       "gooder",
@@ -396,7 +396,7 @@
      "e": "‘good’ changes completely: good → better → best. Two drawings and ‘than’ → better."
     },
     {
-     "t": "Fill in: <em>A ship is the ___ of the three.</em> (large)",
+     "t": "Which word fills the gap? <em>A ship is the ___ of the three.</em> (large)",
      "o": [
       "largest",
       "larger",
@@ -406,7 +406,7 @@
      "e": "A group of three and ‘the’ → -est. ‘large’ ends in e, so add only -st."
     },
     {
-     "t": "Which picture word fits a tiger?",
+     "t": "Which describing word fits a tiger best?",
      "o": [
       "fierce",
       "tender",

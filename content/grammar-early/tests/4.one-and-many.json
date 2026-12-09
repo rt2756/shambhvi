@@ -24,7 +24,7 @@
      "e": "‘doll’ has no s added, so it is one doll."
     },
     {
-     "t": "The many word for <em>cup</em> is …",
+     "t": "What is the many word for <em>cup</em>?",
      "o": [
       "cups",
       "cupes",
@@ -34,7 +34,7 @@
      "e": "Most words just add s: cup → cups."
     },
     {
-     "t": "The many word for <em>train</em> is …",
+     "t": "What is the many word for <em>train</em>?",
      "o": [
       "trains",
       "traines",
@@ -44,7 +44,7 @@
      "e": "train ends in n, an ordinary sound, so just add s."
     },
     {
-     "t": "The many word for <em>box</em> is …",
+     "t": "What is the many word for <em>box</em>?",
      "o": [
       "boxes",
       "boxs",
@@ -54,7 +54,7 @@
      "e": "box ends in x, so we add es: boxes."
     },
     {
-     "t": "<em>two ___</em> (boy)",
+     "t": "Which word fills the gap? <em>two ___</em> (boy)",
      "o": [
       "boys",
       "boy",
@@ -74,7 +74,7 @@
      "e": "The s is part of the word bus. Many buses would be ‘buses’."
     },
     {
-     "t": "Another name for a ‘many’ word is a …",
+     "t": "What is another name for a ‘many’ word?",
      "o": [
       "plural",
       "singular",
@@ -84,7 +84,7 @@
      "e": "Plural means more than one; singular means one."
     },
     {
-     "t": "<em>I have one ___.</em> (shop / shops)",
+     "t": "Which word fills the gap? <em>I have one ___.</em> (shop)",
      "o": [
       "shop",
       "shops",
@@ -108,7 +108,7 @@
   {
    "q": [
     {
-     "t": "The many word for <em>brush</em> is …",
+     "t": "What is the many word for <em>brush</em>?",
      "o": [
       "brushes",
       "brushs",
@@ -118,7 +118,7 @@
      "e": "brush ends in sh, a rushing sound, so add es."
     },
     {
-     "t": "The many word for <em>class</em> is …",
+     "t": "What is the many word for <em>class</em>?",
      "o": [
       "classes",
       "classs",
@@ -128,7 +128,7 @@
      "e": "class ends in ss, so add es."
     },
     {
-     "t": "The many word for <em>pouch</em> is …",
+     "t": "What is the many word for <em>pouch</em>?",
      "o": [
       "pouches",
       "pouchs",
@@ -138,7 +138,7 @@
      "e": "pouch ends in ch, so add es."
     },
     {
-     "t": "The many word for <em>bus</em> is …",
+     "t": "What is the many word for <em>bus</em>?",
      "o": [
       "buses",
       "buss",
@@ -148,7 +148,7 @@
      "e": "bus ends in s, so add es — bus-es, and you can hear it."
     },
     {
-     "t": "The many word for <em>mango</em> is …",
+     "t": "What is the many word for <em>mango</em>?",
      "o": [
       "mangoes",
       "mangos",
@@ -178,7 +178,7 @@
      "e": "kite ends in a plain sound → kites. fox, glass, bench take es."
     },
     {
-     "t": "<em>Maa bought five ___.</em> (tomato)",
+     "t": "Which word fills the gap? <em>Maa bought five ___.</em> (tomato)",
      "o": [
       "tomatoes",
       "tomatos",
@@ -198,7 +198,7 @@
      "e": "‘boxs’ sounds just like ‘box’. The e gives the s room: box-es."
     },
     {
-     "t": "<em>These ___ are heavy.</em> (box)",
+     "t": "Which word fills the gap? <em>These ___ are heavy.</em> (box)",
      "o": [
       "boxes",
       "box",
@@ -212,7 +212,7 @@
   {
    "q": [
     {
-     "t": "The many word for <em>leaf</em> is …",
+     "t": "What is the many word for <em>leaf</em>?",
      "o": [
       "leaves",
       "leafs",
@@ -222,7 +222,7 @@
      "e": "leaf ends in f: change f to v and add es → leaves. You can hear the v."
     },
     {
-     "t": "The many word for <em>knife</em> is …",
+     "t": "What is the many word for <em>knife</em>?",
      "o": [
       "knives",
       "knifes",
@@ -232,7 +232,7 @@
      "e": "knife ends in fe: change f to v, the e is already there, add s → knives."
     },
     {
-     "t": "The many word for <em>sheep</em> is …",
+     "t": "What is the many word for <em>sheep</em>?",
      "o": [
       "sheep",
       "sheeps",
@@ -252,7 +252,7 @@
      "e": "roof just adds s — you still hear the f in roofs."
     },
     {
-     "t": "<em>There are five ___ in the forest.</em>",
+     "t": "Which word fills the gap? <em>There are five ___ in the forest.</em>",
      "o": [
       "deer",
       "deers",
@@ -262,7 +262,7 @@
      "e": "deer is the same for one and many, so five deer."
     },
     {
-     "t": "<em>A pack of ___ was howling.</em>",
+     "t": "Which word fills the gap? <em>A pack of ___ was howling.</em>",
      "o": [
       "wolves",
       "wolfs",
@@ -272,7 +272,7 @@
      "e": "wolf → change f to v and add es → wolves."
     },
     {
-     "t": "The many word for <em>baby</em> is …",
+     "t": "What is the many word for <em>baby</em>?",
      "o": [
       "babies",
       "babys",
@@ -282,7 +282,7 @@
      "e": "b comes before y — a consonant — so change y to i and add es."
     },
     {
-     "t": "The many word for <em>child</em> is …",
+     "t": "What is the many word for <em>child</em>?",
      "o": [
       "children",
       "childs",
@@ -292,7 +292,7 @@
      "e": "child is a special word: one child, many children."
     },
     {
-     "t": "The many word for <em>tooth</em> is …",
+     "t": "What is the many word for <em>tooth</em>?",
      "o": [
       "teeth",
       "tooths",
@@ -316,7 +316,7 @@
   {
    "q": [
     {
-     "t": "Change to many: <em>The girl was writing in her notebook.</em>",
+     "t": "Change this sentence so it is about many girls: <em>The girl was writing in her notebook.</em> Which is right?",
      "o": [
       "The girls were writing in their notebooks.",
       "The girls was writing in her notebooks.",
@@ -336,7 +336,7 @@
      "e": "The s sits on one side only: dogs (many) bark, or the dog (one) barks."
     },
     {
-     "t": "Change to many: <em>That calf is drinking water.</em>",
+     "t": "Change this sentence so it is about many calves: <em>That calf is drinking water.</em> Which is right?",
      "o": [
       "Those calves are drinking water.",
       "Those calfs are drinking water.",
@@ -356,7 +356,7 @@
      "e": "sheep never takes an s: ten sheep."
     },
     {
-     "t": "When <em>this box</em> becomes many, it is …",
+     "t": "What does <em>this box</em> become when we talk about more than one box?",
      "o": [
       "these boxes",
       "this boxes",
@@ -366,7 +366,7 @@
      "e": "this → these, and box ends in x so it takes es → these boxes."
     },
     {
-     "t": "Change to many: <em>A boy is flying a kite.</em>",
+     "t": "Change this sentence so it is about many boys: <em>A boy is flying a kite.</em> Which is right?",
      "o": [
       "Boys are flying kites.",
       "A boys are flying kites.",
@@ -406,7 +406,7 @@
      "e": "brush ends in sh, so it needs es: brushes."
     },
     {
-     "t": "Which one is <em>wrong</em>?",
+     "t": "Which sentence is <em>wrong</em>?",
      "o": [
       "Many childrens came.",
       "Many children came.",

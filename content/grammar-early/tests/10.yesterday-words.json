@@ -24,7 +24,7 @@
      "e": "Just add -ed: played. Never double a y."
     },
     {
-     "t": "A yesterday word tells about something that …",
+     "t": "What does a yesterday word tell about? Something that …",
      "o": [
       "already happened",
       "is happening now",
@@ -74,7 +74,7 @@
      "e": "Just add -ed: helped."
     },
     {
-     "t": "Most yesterday words end in …",
+     "t": "What do most yesterday words end in?",
      "o": [
       "-ed",
       "-ing",
@@ -84,7 +84,7 @@
      "e": "walk → walked, play → played: the ending is -ed."
     },
     {
-     "t": "Choose: <em>Yesterday I ___ cricket.</em>",
+     "t": "Which word fills the gap? <em>Yesterday I ___ cricket.</em>",
      "o": [
       "played",
       "play",
@@ -108,7 +108,7 @@
   {
    "q": [
     {
-     "t": "dance → ?",
+     "t": "What is the yesterday word for <em>dance</em>?",
      "o": [
       "danced",
       "danceed",
@@ -118,7 +118,7 @@
      "e": "dance already ends in e, so add only -d."
     },
     {
-     "t": "smile → ?",
+     "t": "What is the yesterday word for <em>smile</em>?",
      "o": [
       "smiled",
       "smileed",
@@ -128,7 +128,7 @@
      "e": "Ends in e — add only -d."
     },
     {
-     "t": "Choose: <em>Last night we ___ a film.</em>",
+     "t": "Which word fills the gap? <em>Last night we ___ a film.</em>",
      "o": [
       "watched",
       "watch",
@@ -138,17 +138,17 @@
      "e": "‘Last night’ is the past — use the -ed word."
     },
     {
-     "t": "Choose: <em>Every day Dadi ___ the plants.</em>",
+     "t": "Which word fills the gap? <em>Every day Dadi ___ the plants.</em>",
      "o": [
       "waters",
-      "watered",
+      "water",
       "waterred",
       "watering"
      ],
-     "e": "‘Every day’ is a habit, not over — no -ed."
+     "e": "‘Every day’ tells about a habit that still goes on, so no -ed. Dadi is one person, so the action word takes -s: waters."
     },
     {
-     "t": "like → ?",
+     "t": "What is the yesterday word for <em>like</em>?",
      "o": [
       "liked",
       "likeed",
@@ -188,7 +188,7 @@
      "e": "barked = bark + ed. It already happened."
     },
     {
-     "t": "Choose: <em>Two days ago it ___ a lot.</em>",
+     "t": "Which word fills the gap? <em>Two days ago it ___ a lot.</em>",
      "o": [
       "rained",
       "rain",
@@ -198,7 +198,7 @@
      "e": "‘Two days ago’ is before now — use rained."
     },
     {
-     "t": "love → ?",
+     "t": "What is the yesterday word for <em>love</em>?",
      "o": [
       "loved",
       "loveed",
@@ -212,7 +212,7 @@
   {
    "q": [
     {
-     "t": "hop → ?",
+     "t": "What is the yesterday word for <em>hop</em>?",
      "o": [
       "hopped",
       "hoped",
@@ -222,7 +222,7 @@
      "e": "hop is short with one vowel — double the p. ‘hoped’ is a different word!"
     },
     {
-     "t": "go → ?",
+     "t": "What is the yesterday word for <em>go</em>?",
      "o": [
       "went",
       "goed",
@@ -242,7 +242,7 @@
      "e": "stop is short — double the p: stopped."
     },
     {
-     "t": "cry → ?",
+     "t": "What is the yesterday word for <em>cry</em>?",
      "o": [
       "cried",
       "cryed",
@@ -262,7 +262,7 @@
      "e": "‘Last Sunday’ is the past, so paint needs -ed."
     },
     {
-     "t": "enjoy → ?",
+     "t": "What is the yesterday word for <em>enjoy</em>?",
      "o": [
       "enjoyed",
       "enjoied",
@@ -272,7 +272,7 @@
      "e": "Before the y is o, a vowel — so keep the y and just add -ed: enjoyed."
     },
     {
-     "t": "eat → ?",
+     "t": "What is the yesterday word for <em>eat</em>?",
      "o": [
       "ate",
       "eated",
@@ -302,7 +302,7 @@
      "e": "see changes to saw. walked, played and jumped all take -ed."
     },
     {
-     "t": "drink → ?",
+     "t": "What is the yesterday word for <em>drink</em>?",
      "o": [
       "drank",
       "drinked",
@@ -346,7 +346,7 @@
      "e": "‘Last night’ points to the past, and eat changes to ate."
     },
     {
-     "t": "Which list follows ‘add only -d’?",
+     "t": "In which list does every word take only -d to tell about the past?",
      "o": [
       "bake, like, live",
       "jump, kick, help",
@@ -386,7 +386,7 @@
      "e": "After a vowel the y stays (played); after any other letter it changes to i (carried)."
     },
     {
-     "t": "Fill in: <em>My brother ___ (spot) a goldfish in the pond.</em>",
+     "t": "Which word fills the gap? <em>My brother ___ a goldfish in the pond.</em> (spot)",
      "o": [
       "spotted",
       "spoted",
@@ -396,7 +396,7 @@
      "e": "spot is a short word with one vowel + one last letter, so double the t: spotted."
     },
     {
-     "t": "Which is wrong?",
+     "t": "Which yesterday word is spelt wrong?",
      "o": [
       "danceed",
       "danced",

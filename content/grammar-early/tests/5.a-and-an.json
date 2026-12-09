@@ -24,7 +24,7 @@
      "e": "d is not one of a, e, i, o, u, so it is a consonant."
     },
     {
-     "t": "How many vowels are there?",
+     "t": "How many vowels are there in the English alphabet?",
      "o": [
       "5",
       "21",
@@ -34,7 +34,7 @@
      "e": "a, e, i, o, u — five vowels. The other 21 letters are consonants."
     },
     {
-     "t": "___ dog",
+     "t": "Which word fills the gap? <em>___ dog</em>",
      "o": [
       "a",
       "an",
@@ -44,7 +44,7 @@
      "e": "dog starts with d, a consonant sound → a dog."
     },
     {
-     "t": "___ ant",
+     "t": "Which word fills the gap? <em>___ ant</em>",
      "o": [
       "an",
       "a",
@@ -54,7 +54,7 @@
      "e": "ant starts with a, a vowel sound → an ant."
     },
     {
-     "t": "___ cow",
+     "t": "Which word fills the gap? <em>___ cow</em>",
      "o": [
       "a",
       "an",
@@ -64,7 +64,7 @@
      "e": "cow starts with c, a consonant → a cow."
     },
     {
-     "t": "___ eagle",
+     "t": "Which word fills the gap? <em>___ eagle</em>",
      "o": [
       "an",
       "a",
@@ -74,7 +74,7 @@
      "e": "eagle starts with e, a vowel → an eagle."
     },
     {
-     "t": "___ umbrella",
+     "t": "Which word fills the gap? <em>___ umbrella</em>",
      "o": [
       "an",
       "a",
@@ -84,7 +84,7 @@
      "e": "umbrella starts with an open u sound → an umbrella."
     },
     {
-     "t": "<em>a</em> and <em>an</em> both mean …",
+     "t": "What do <em>a</em> and <em>an</em> both mean?",
      "o": [
       "one",
       "many",
@@ -108,7 +108,7 @@
   {
    "q": [
     {
-     "t": "___ orange",
+     "t": "Which word fills the gap? <em>___ orange</em>",
      "o": [
       "an",
       "a",
@@ -118,7 +118,7 @@
      "e": "orange starts with o, a vowel → an orange."
     },
     {
-     "t": "___ sparrow",
+     "t": "Which word fills the gap? <em>___ sparrow</em>",
      "o": [
       "a",
       "an",
@@ -128,7 +128,7 @@
      "e": "sparrow starts with s, a consonant → a sparrow."
     },
     {
-     "t": "___ owl",
+     "t": "Which word fills the gap? <em>___ owl</em>",
      "o": [
       "an",
       "a",
@@ -138,7 +138,7 @@
      "e": "owl starts with o → an owl."
     },
     {
-     "t": "___ pigeon",
+     "t": "Which word fills the gap? <em>___ pigeon</em>",
      "o": [
       "a",
       "an",
@@ -148,7 +148,7 @@
      "e": "pigeon starts with p → a pigeon."
     },
     {
-     "t": "___ ink pot",
+     "t": "Which word fills the gap? <em>___ ink pot</em>",
      "o": [
       "an",
       "a",
@@ -158,7 +158,7 @@
      "e": "ink starts with i, a vowel → an ink pot."
     },
     {
-     "t": "___ village",
+     "t": "Which word fills the gap? <em>___ village</em>",
      "o": [
       "a",
       "an",
@@ -168,7 +168,7 @@
      "e": "village starts with v, a consonant → a village."
     },
     {
-     "t": "I saw ___ elephant at the zoo.",
+     "t": "Which word fills the gap? <em>I saw ___ elephant at the zoo.</em>",
      "o": [
       "an",
       "a",
@@ -178,7 +178,7 @@
      "e": "elephant starts with e → an elephant."
     },
     {
-     "t": "Maa gave a roti to ___ cow.",
+     "t": "Which word fills the gap? <em>Maa gave a roti to ___ cow.</em>",
      "o": [
       "a",
       "an",
@@ -198,7 +198,7 @@
      "e": "‘a apple’ makes two vowel sounds bump. The n is a bridge: a-napple."
     },
     {
-     "t": "Which is wrong?",
+     "t": "Which one is wrong?",
      "o": [
       "a egg",
       "an egg",
@@ -212,7 +212,7 @@
   {
    "q": [
     {
-     "t": "___ honest girl",
+     "t": "Which word fills the gap? <em>___ honest girl</em>",
      "o": [
       "an",
       "a",
@@ -222,7 +222,7 @@
      "e": "The h in honest is silent (on-est), so the first sound is a vowel sound → an."
     },
     {
-     "t": "___ useful book",
+     "t": "Which word fills the gap? <em>___ useful book</em>",
      "o": [
       "a",
       "an",
@@ -232,7 +232,7 @@
      "e": "useful starts with a ‘yoo’ sound — a consonant sound → a."
     },
     {
-     "t": "___ one-rupee coin",
+     "t": "Which word fills the gap? <em>___ one-rupee coin</em>",
      "o": [
       "a",
       "an",
@@ -242,7 +242,7 @@
      "e": "one sounds like ‘wun’ — a w sound, a consonant sound → a."
     },
     {
-     "t": "___ umpire",
+     "t": "Which word fills the gap? <em>___ umpire</em>",
      "o": [
       "an",
       "a",
@@ -252,7 +252,7 @@
      "e": "umpire starts with an open ‘uh’ sound, not ‘yoo’ → an."
     },
     {
-     "t": "___ sun rises in the east.",
+     "t": "Which word fills the gap? <em>___ sun rises in the east.</em>",
      "o": [
       "The",
       "A",
@@ -262,7 +262,7 @@
      "e": "There is only one sun, so everyone knows which one → the."
     },
     {
-     "t": "Papa bought an umbrella. ___ umbrella is blue.",
+     "t": "Which word fills the gap? <em>Papa bought an umbrella. ___ umbrella is blue.</em>",
      "o": [
       "The",
       "A",
@@ -272,7 +272,7 @@
      "e": "We already talked about the umbrella, so now we know which one → the."
     },
     {
-     "t": "___ brown hen laid ___ egg.",
+     "t": "Which words fill the two gaps? <em>___ brown hen laid ___ egg.</em>",
      "o": [
       "A … an",
       "An … a",
@@ -282,7 +282,7 @@
      "e": "brown starts with b → A; egg starts with e → an."
     },
     {
-     "t": "___ old man",
+     "t": "Which word fills the gap? <em>___ old man</em>",
      "o": [
       "an",
       "a",
@@ -292,7 +292,7 @@
      "e": "The very next word is old — o, a vowel → an old man."
     },
     {
-     "t": "___ big egg",
+     "t": "Which word fills the gap? <em>___ big egg</em>",
      "o": [
       "a",
       "an",
@@ -302,7 +302,7 @@
      "e": "The very next word is big — b, a consonant → a big egg."
     },
     {
-     "t": "To choose <em>a</em> or <em>an</em>, look at …",
+     "t": "To choose between <em>a</em> and <em>an</em>, which word do you look at?",
      "o": [
       "the very next word",
       "the last word",
@@ -316,7 +316,7 @@
   {
    "q": [
     {
-     "t": "We use <em>the</em> when …",
+     "t": "When do we use <em>the</em>?",
      "o": [
       "we both know which one we mean",
       "we talk about any one thing",
@@ -356,7 +356,7 @@
      "e": "useful starts with a ‘yoo’ sound, so it is a useful book."
     },
     {
-     "t": "Once ___ old woman had ___ goat.",
+     "t": "Which words fill the two gaps? <em>Once ___ old woman had ___ goat.</em>",
      "o": [
       "an … a",
       "a … an",
@@ -366,7 +366,7 @@
      "e": "old starts with a vowel sound → an; goat starts with a consonant sound → a."
     },
     {
-     "t": "Fix it: <em>Maa bought a orange. A orange was sweet.</em>",
+     "t": "These sentences have mistakes: <em>Maa bought a orange. A orange was sweet.</em> Which is the right way to write them?",
      "o": [
       "Maa bought an orange. The orange was sweet.",
       "Maa bought an orange. An orange was sweet.",
@@ -376,7 +376,7 @@
      "e": "orange starts with a vowel sound → an; the second time we know which orange → the."
     },
     {
-     "t": "___ hour",
+     "t": "Which word fills the gap? <em>___ hour</em>",
      "o": [
       "an",
       "a",
@@ -386,7 +386,7 @@
      "e": "The h in hour is silent — you say ‘our’, a vowel sound → an hour."
     },
     {
-     "t": "___ uniform",
+     "t": "Which word fills the gap? <em>___ uniform</em>",
      "o": [
       "a",
       "an",
@@ -406,7 +406,7 @@
      "e": "uniform starts with a ‘you’ sound → a uniform."
     },
     {
-     "t": "Add <em>old</em>: <em>a man</em> becomes …",
+     "t": "We add the word <em>old</em> to <em>a man</em>. What do we get?",
      "o": [
       "an old man",
       "a old man",

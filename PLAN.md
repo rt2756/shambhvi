@@ -1817,9 +1817,165 @@ nothing but the question in front of them. Fix in place; keep every answer still
   - Learning: printing each notes question with its first answer line (a small extractor over `> [!ANSWER]` blocks)
     makes 1,000 notes questions readable in about 14 short files; most real gaps were note-style shorthand lists in
     Check yourself blocks, and end-of-chapter recap questions that said "from the … questions" instead of the numbers.
-- [ ] **Class 3 World (EVS)** — 12 chapters: 480 test questions, 425 notes questions.
-- [ ] **Class 4 World (EVS)** — 10 chapters: 400 test questions, 415 notes questions.
-- [ ] **English 2–4** (`grammar-early`) — 13 lessons: 520 test questions, 724 notes questions.
+- [x] **Class 3 World (EVS)** — 12 chapters: 480 test questions, 425 notes questions.
+  - 2026-12-09: read all 480 test questions and all 425 notes questions (Check yourself + Exercises, 12 chapters).
+    Checked each key against the notes and the book text (`ceev101–112.pdf`, `pdftotext -layout`).
+    - **Tests: 448 of the 480 questions changed** (Ch 1–12: 19, 36, 38, 40, 38, 40, 39, 40, 39, 40, 40, 39). Most
+      changes are to the question wording; many also have reworded options or explanations. The kinds of change:
+      - stems that stopped mid-sentence ("Mother's sister is called…", "Thekua is made during…", "Water is a…") are
+        now full questions;
+      - story questions now say who and where: "In the chapter 'Family and Friends'…", "In the story 'The Mango
+        Tree'…", "At the mela entrance…", "Rishi travels by bus from Jammu…";
+      - set-ups the child would otherwise have to remember are now in the question: Moyna's 24-hour day (Ch 9 3.1,
+        3.2, 4.2), the peel home-cleaner (Ch 9 4.7, 4.8), the three-food ant test (Ch 6 3.2, 3.3), the "Make a Wall"
+        brick test (Ch 11 3.3), the five-item bin sort (Ch 12 4.1 and 4.2 — 4.2 used to say "from the same list"),
+        the bus tickets (Ch 2 4.1), and the rainwater sources (Ch 7 3.1);
+      - numeric questions now give every fact they need: Ch 3 4.1 states 1 km = 1,000 m; Ch 7 4.1 says "2 mugs each
+        time, twice a day, 7 days"; the week is "(7 days)" in Ch 12 4.9; Ch 2 4.2 asks "how many rupees";
+      - hard words are replaced: "hydrated", "empathy", "camouflage", "flexible" (now "bends easily");
+      - options that were fragments ("Only fish", "Kerala") are now parallel, full answers.
+    - **Fixed in the tests (also-right options and loose set-ups):**
+      - Ch 12 1.5 (National Cleanliness Day, 30 January) had the distractor "2 October", which is Swachh Bharat
+        Diwas. A child who knows that could pick it. Replaced with "14 November".
+      - Ch 1 1.7 "Families can be… Only people" read oddly. The question now asks which sentence is true, and the
+        last option is "Families have only people, never pets".
+      - Ch 2 1.2 asked who needed help to walk "because her legs hurt", but in the book Dadiji only says her legs
+        hurt. The question now asks who was not sure about going, and why.
+      - Ch 4 4.6 (ber is "a tree or shrub") had an explanation about naming plants in your own language. The question
+        now says the stem is woody, and the explanation says why ber is a tree or a shrub.
+      - Ch 5 4.4 and 4.5 (which list eats plants / lives in trees) now have distractors with no plant-eaters and no
+        tree-dwellers. Before, "Owl, bat, squirrel" contained fruit-eaters.
+      - Ch 9 4.3 asked "which week-table result" and leaned on a table the child never saw. It now describes Riya's
+        table.
+      - Ch 10 4.9 asked "How many states of matter does the chapter name?". It now asks how many of ink, a stone,
+        smoke, ice and steam are solids. The answer is **2** (it was 3); `n` and `e` are updated.
+      - Ch 4 2.3 had the explanation "grass stems are hollow" for a question about leaves; it now explains the
+        leaves.
+      - No other wrong key turned up. Each right option is still first. `check_tests` recomputed 11 keys from `k`.
+    - **Notes (2 small edits):**
+      - Ch 1 Q25 said "the eight members of her family". The family web includes Kusum Mausi, who is the mother's
+        friend, not a relative. It now says "eight people and pets in her life".
+      - Ch 12's Top traps line said 2 October "is Gandhi Jayanti". It now also says 2 October is Swachh Bharat Diwas,
+        a different day, so a child who has heard of that is not confused.
+      - All other notes questions read fine with the teaching or figure just above them. Most are the book's own
+        open questions, with sample answers.
+    - Left for the orchestrator: nothing to split or remove, and no figures need fixing.
+    - Small things left alone (judgement calls): Ch 7 Q21's answer says Surya's mother stored the two buckets (the
+      book says only "we have stored two buckets"). Ch 12's bin sort puts cloth in the blue bin (the book lists metal,
+      glass, plastic and paper; cloth is dry waste, so this is reasonable).
+    - Checks: `check_tests.py 3-science` → 480 questions, 0 problems. `check_notes.py class3/science` → 12 chapters,
+      0 problems, 0 soft warnings.
+    - Browser (http://localhost:8000):
+      - `class3-science-tests.html` lists all 48 tests.
+      - The changed tests Ch 10 T4 and Ch 9 T3 render with the new stems, including the new numeric Q9.
+      - `class3-science.html` renders: 60 images, 0 broken, and both notes edits are on the page.
+      - No console errors.
+  - Learning: the class 3 EVS tests were mostly correct, but almost every stem was a fragment ("X is called…",
+    "Y are…"). Writing them as full questions also showed where story set-ups were missing. Check distractor dates
+    against other observances (2 October is Swachh Bharat Diwas as well as Gandhi Jayanti).
+- [x] **Class 4 World (EVS)** — 10 chapters: 400 test questions, 415 notes questions.
+  - 2026-12-09: read all 400 test questions and all 415 notes questions (Check yourself + Exercises, 10 chapters),
+    re-checking facts against the notes and the book (`deev101`–`deev110`, `pdftotext -layout`).
+    - **Tests: almost every stem reworded (about 390 of 400; all 10 chapters).** Most stems were fragments ending in
+      "…" ("Van Mahotsav is a festival for…", "Desert houses are made of mud and…", "Henna on paper gives a…") or
+      note-style shorthand ("Savings (₹)?", "Hours of sleep?", "2 kg wheat = 1 litre milk", "Coin, bangle, pencil… how
+      many spin well?"). They are now full questions with a clear ask. Story questions that leaned on the chapter
+      now set the scene: Chandan's village and the park (Noor, Sameer, Babita), the Kanker bridge, Navya and Dada ji's
+      bus ride, Abha Didi's trail at Pachmarhi, Reena and Amit's solar-powered village, Surbhi's grandmother, the four
+      children's holiday trips, the Web of Life game, the torch-and-stick shadow set-ups, the leaf autograph, the dye
+      experiment. Each 5 Rs stem now says the action first and asks "Which of the 5 Rs is this?". Times now say "9
+      o'clock at night … 6 o'clock the next morning", the honey label says "8 March 2025 / 7 March 2026", and "0.5 m"
+      is "half a metre". Explanations (`e`) that were just a slogan ("Teamwork.", "Ask them!", "Observe beaks!") now
+      give the reason. Some short options are now full phrases; the right option is still first everywhere.
+    - **Fixed (also-right options and ambiguity):** Ch 8 T4 Q8 (cloth bags = Reuse) had "Refuse" as an option, and
+      refusing plastic bags is also right. It now says "using the same bags many times" and the option is "None of
+      the 5 Rs". Ch 3 T4 Q3 "a bird with a long thin beak eats…" had "Fish only" as an option (a heron also fits). It
+      is now "pushes its beak deep into flowers", and the option is "Grass". Ch 7 T4 Q6 counted a pencil as "not
+      spinning well" (a pencil spins lying flat). The list is now coin, bangle, eraser, top = 3, matching the book's
+      "coins and bangles spin, erasers don't". Ch 9 T4 Q3 option "Mountains — Odisha" (Odisha has hills) is now
+      "Snowy mountains — Odisha". Ch 2 T1 Q6 `e` "The Sun rises in the east" did not explain why East is on the
+      right of a map; it now does. No wrong keys found. `check_tests` recomputed 10 keys.
+    - **Notes (4 questions, the rest read fine in context):** Ch 4 Ex 5 (dye colours) had "yellow" and
+      "yellow-orange" for turmeric and marigold, which a child could swap. It now says "orange marigold" and lists
+      yellow / green / pink-red / orange, each used once. Ch 7 Ex 3 (float/sink sort) said "spoon" but the answer
+      said "steel spoon"; the question now says "steel spoon". Ch 1 Q7 (saplings) wording now gives the "7 days" a
+      reason to be there. Ch 10 Ex 5 shadow is now "half a metre" and the answer "2½ metres" (class 4 has no
+      decimals).
+    - Left for the orchestrator: nothing to split, remove or redraw. Notes still ask two things in a few
+      open-ended items (e.g. Ch 2 Ex 5 barter eggs + "why is money easier"). I left these, because splitting
+      would change the coverage counts.
+    - `check_tests.py 4-science`: 400 questions, 0 problems. `check_notes.py class4/science`: 10 chapters, 0
+      problems, 0 soft warnings. Browser (localhost:8000): `class4-science-tests.html` lists all 40 tests;
+      Ch 2 T4, Ch 8 T4 and Ch 10 T4 render with the new stems and options. `class4-science.html` has 415 Show-answer
+      buttons (= coverage) and 57 images, none broken, and the four notes edits are in place. No console errors.
+  - Learning: in the class 2–4 EVS tests, the most common problem is the "…" fragment stem and the story recall
+    question ("Sameer offered to fix the…"). Name the story's set-up in one clause ("In Chandan's village, everyone
+    helped to get the park ready…") and the question works without the notes. For 5 Rs and similar "which category"
+    questions, check every distractor against every category's definition. Refuse, Reduce and Reuse overlap easily.
+- [x] **English 2–4** (`grammar-early`) — 13 lessons: 520 test questions, 724 notes questions.
+  - 2026-12-09: read all 520 test questions (13 lessons × 4 tests × 10) and all 724 notes questions (Check yourself +
+    Exercises), each re-solved, keys and every option checked for a second acceptable answer.
+    - **Tests: 306 questions changed** (L1 9, L2 21, L3 22, L4 26, L5 32, L6 13, L7 19, L8 29, L9 37, L10 19, L11 26,
+      L12 29, L13 24). Most were stems with no ask, which a 7-year-old can't read as a question:
+      - bare gap lines ("___ dog", "The ball ___ round.", "a ___ of bees", "two ___ (boy)") → "Which word fills the gap? …";
+      - sentence fragments ending in "…" ("A sentence starts with a …", "We use *he* for …", "The many word for *cup* is …",
+        "Another name for a naming word is a …") → full questions;
+      - shorthand ("Fill in: …", "Choose: …", "Join: …", "Fix the jumble: …", "Change to many: …", "Countable or
+        uncountable: …", "dance → ?", "a thick book → a ___ book", "Match: day ↔ ?", "Same way → ___. Opposite way → ___.",
+        "Hint: … Unscramble: S H U P") → plain sentences that say what to do;
+      - "Fill in *ch* or *sh*" stems whose options also had *st*/*sk* now just ask which letters fill the gap.
+    - **Fixed (also-right options / wrong or loose keys):**
+      - L2 T2.4 "Which word could start an asking sentence?" had *Dadi* as a wrong option (*Dadi, can you…?*) → now asks
+        for the question word, options Where / The / My / Tree.
+      - L2 T3.6 option *We played in the cricket park.* uses all six cards and is good English → replaced by
+        *We cricket played in the park.*; T4.5 option *You will come with me to the market?* is spoken English → replaced.
+      - L6 T1.9 *fish* is also an action word ("I can fish") → *boat*; T1.10 "How does a horse move?" had *swims* (horses
+        can swim) → *hops*.
+      - L10 T2.4 *Every day Dadi ___ the plants.* had *watered* (a past habit, also right) → *water*; explanation rewritten.
+      - L11 where-word gaps where another option also fits the bare sentence: T1.4 milk "kept cold ___ the fridge"
+        (*on* fitted), T1.5 and T2.1 *under* option replaced by *there*, T2.2 pencils "kept … with the lid shut", T2.4 "sat
+        on the grass ___ the tree, in its shade" (*in* fitted), T2.5 clothes "and shut its doors"; T3.1 *The bag is under
+        the chair.* was also a correct fix → stem now says the bag rests on the seat; T3.3 "on/under the cupboard" were
+        good sentences → stem now says the books are behind the cupboard doors.
+      - L12 T4.5 shorthand made into a real question with readable options.
+      - L1 T4.10 key said *good* and *food* "end with different sounds" — they end with the same *d*; key now "the *oo* is
+        said differently".
+      - L7 T3.2 key was *a long road* for "rewrite *The road is long.*" → *the long road*; T3.5/3.6 stems had
+        "small___" before options that already contain the whole word; T3.6 "January is the coldest month" now says
+        "In Delhi"; T4.10 "picture word" → "describing word".
+      - L3 T3.5 *a team of singers* is arguable → option *herd*.
+    - **Notes: 724 questions read; 18 questions changed and 6 sets given a missing instruction line** (no questions
+      added or removed):
+      - L1 Q1.1 "letters in English" → "in the English alphabet"; 1.7 Q3 "Make three words from p _ n" now says put a
+        vowel in the gap; Ex 6 asked for a sentence where *every* word starts with p, but the model answer used *in her*
+        and said that was fine — answer now gives an all-p sentence (*Pinky packs pink pencils.*).
+      - L5 "How many vowels in English" → alphabet; five "Fill in:" stems (a/an/the set, Ex 10, Ex 15) now name the
+        words to choose from.
+      - L6 "action or not" Q6 and Ex 1 taught *book* and *face* as "not action words" — both are verbs (*book a ticket*,
+        *face the wall*) → *lamp*, *cup*, *bag*.
+      - L7 "better sentences" Q2 said the only untrue word in *The hot sun shone in the cold blue sky. The ice was hot.*
+        was the last *hot* — "cold sky" with a hot sun is untrue too → *cold* removed.
+      - L11 Q4–6 (in/on/under) and Ex 4: the bare sentences also fitted another word (*on the pencil box*, *under the
+        table*, *in the tree*, *on the cupboard*) → a short condition added.
+      - L13 "odd one out" Q5–6 were unscrambles with no ask ("Hint: … Letters: S H U P") → say what to do.
+      - Instruction lines added to sets that started with bare items: L2 "longer jumbles", L7 "-er or -est?", L8 "he, she
+        or it?", L12 "join with *and*", "join with *but*", "*and* or *but*?".
+      - Everything else reads fine with the teaching just above it.
+    - Left for the orchestrator: nothing to split or remove; no figure changes needed.
+    - Checks: `check_tests.py grammar-early` → 520 questions, 0 problems. `check_notes.py grammar-early/notes` → 13
+      chapters, 0 problems, 0 soft warnings. Browser (localhost:8000): class3-english-tests.html lists 52 tests; changed
+      tests L12 T4 (Class 3), L11 T1 (Class 4), L2 T1 (Class 2) render with the new stems and 4 options each;
+      class4-english.html renders with the notes edits present, 76 images, none broken; no console errors.
+  - Learning: the English early tests were mostly right but terse — the main fix was giving bare gap lines and "…"
+    fragments a real question. For gap-fills with where-words, *a/an/the* or tense, read the bare sentence with every
+    option in it: often a second option is also good English (*under the table*, *watered every day*, *I can fish*).
+- **Round 2 orchestrator check (2026-12-09) — Phase 6 done:** `check_tests` 3-science / 4-science / grammar-early:
+  480 / 400 / 520 questions, 0 problems (whole site 10,360, 0 problems); `check_notes`: 244 chapters, 0 problems, no
+  soft warnings in these batches. Browser: class 3 World 425, class 4 World 415, class 4 English 724 Show-answer blocks
+  (= coverage), no broken images; a changed World test renders; no console errors. Across Phase 6: no wrong test keys
+  in maths; World and English fixed a handful of also-right options (e.g. class 3 World "2 October") and E gave six
+  notes sets an instruction line. Left as judgement calls (W3): Ch 7 Q21 says Surya's mother stored two buckets (the
+  book says "we"); Ch 12 puts cloth in the dry-waste bin.
 
 ## Later (not agreed yet — ask the user before starting)
 

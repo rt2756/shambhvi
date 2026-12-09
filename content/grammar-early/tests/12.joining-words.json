@@ -4,7 +4,7 @@
   {
    "q": [
     {
-     "t": "Which word goes with <em>cup</em>?",
+     "t": "Which word often goes with <em>cup</em>, as in <em>cup and ___</em>?",
      "o": [
       "saucer",
       "shoe",
@@ -14,7 +14,7 @@
      "e": "A cup sits on a saucer: cup and saucer."
     },
     {
-     "t": "Which word goes with <em>bread</em>?",
+     "t": "Which word often goes with <em>bread</em>, as in <em>bread and ___</em>?",
      "o": [
       "butter",
       "socks",
@@ -24,7 +24,7 @@
      "e": "We spread butter on bread: bread and butter."
     },
     {
-     "t": "Fill in: <em>needle ___ thread</em>",
+     "t": "Which word fills the gap? <em>needle ___ thread</em>",
      "o": [
       "and",
       "but",
@@ -34,7 +34,7 @@
      "e": "‘and’ joins two things that go together."
     },
     {
-     "t": "Which word goes with <em>lock</em>?",
+     "t": "Which word often goes with <em>lock</em>, as in <em>lock and ___</em>?",
      "o": [
       "key",
       "saucer",
@@ -44,7 +44,7 @@
      "e": "A key opens a lock: lock and key."
     },
     {
-     "t": "<em>and</em> and <em>but</em> are …",
+     "t": "What kind of words are <em>and</em> and <em>but</em>?",
      "o": [
       "joining words",
       "naming words",
@@ -54,7 +54,7 @@
      "e": "They join two words or two sentences."
     },
     {
-     "t": "Fill in: <em>sing ___ dance</em>",
+     "t": "Which word fills the gap? <em>sing ___ dance</em>",
      "o": [
       "and",
       "but",
@@ -64,7 +64,7 @@
      "e": "Both are things you do at a party — join them with and."
     },
     {
-     "t": "Which word goes with <em>shoes</em>?",
+     "t": "Which word often goes with <em>shoes</em>, as in <em>shoes and ___</em>?",
      "o": [
       "socks",
       "butter",
@@ -74,7 +74,7 @@
      "e": "We wear socks inside our shoes."
     },
     {
-     "t": "Join: <em>eat, drink</em>",
+     "t": "Join the two words <em>eat</em> and <em>drink</em> with a joining word. Which is right?",
      "o": [
       "eat and drink",
       "eat but drink",
@@ -84,7 +84,7 @@
      "e": "Put ‘and’ between the two words."
     },
     {
-     "t": "Which word goes with <em>dal</em>?",
+     "t": "Which word often goes with <em>dal</em>, as in <em>dal and ___</em>?",
      "o": [
       "rice",
       "shoes",
@@ -94,7 +94,7 @@
      "e": "We eat dal with rice."
     },
     {
-     "t": "Which word goes with <em>salt</em>?",
+     "t": "Which word often goes with <em>salt</em>, as in <em>salt and ___</em>?",
      "o": [
       "pepper",
       "socks",
@@ -108,7 +108,7 @@
   {
    "q": [
     {
-     "t": "Join: <em>Suresh went to the market. Gopal went to the market.</em>",
+     "t": "Join these two sentences into one: <em>Suresh went to the market. Gopal went to the market.</em> Which is right?",
      "o": [
       "Suresh and Gopal went to the market.",
       "Suresh went and Gopal to the market.",
@@ -118,7 +118,7 @@
      "e": "Keep the different parts, put ‘and’ between them, say the same part once."
     },
     {
-     "t": "Join: <em>The cat sat on the mat. The dog sat on the mat.</em>",
+     "t": "Join these two sentences into one: <em>The cat sat on the mat. The dog sat on the mat.</em> Which is right?",
      "o": [
       "The cat and the dog sat on the mat.",
       "The cat sat and the dog on the mat.",
@@ -128,7 +128,7 @@
      "e": "Say ‘sat on the mat’ only once."
     },
     {
-     "t": "Join: <em>I like to eat mangoes. I like to eat grapes.</em>",
+     "t": "Join these two sentences into one: <em>I like to eat mangoes. I like to eat grapes.</em> Which is right?",
      "o": [
       "I like to eat mangoes and grapes.",
       "I like and to eat mangoes grapes.",
@@ -138,7 +138,7 @@
      "e": "The different parts are at the end: mangoes, grapes."
     },
     {
-     "t": "Fill in: <em>Riya and Aman ___ happy.</em>",
+     "t": "Which word fills the gap? <em>Riya and Aman ___ happy.</em>",
      "o": [
       "are",
       "is",
@@ -148,7 +148,7 @@
      "e": "Two people joined by ‘and’ — more than one, so ‘are’."
     },
     {
-     "t": "Write with commas: apples, bananas, grapes",
+     "t": "How do we write these three fruits as a list in a sentence: apples, bananas, grapes?",
      "o": [
       "apples, bananas and grapes",
       "apples and bananas and and grapes",
@@ -158,7 +158,7 @@
      "e": "Commas between, and ‘and’ before the last one."
     },
     {
-     "t": "Join: <em>There are tables in my class. There are chairs in my class.</em>",
+     "t": "Join these two sentences into one: <em>There are tables in my class. There are chairs in my class.</em> Which is right?",
      "o": [
       "There are tables and chairs in my class.",
       "There are tables in my class and.",
@@ -168,7 +168,7 @@
      "e": "Different: tables, chairs. Say the rest once."
     },
     {
-     "t": "When we join two sentences with <em>and</em>, the same part is said …",
+     "t": "When we join two sentences with <em>and</em>, how many times do we say the part that is the same in both?",
      "o": [
       "only once",
       "two times",
@@ -178,7 +178,7 @@
      "e": "Saying it twice is slow — once is enough."
     },
     {
-     "t": "Join: <em>The monkey climbed the tree. The monkey ate a banana.</em>",
+     "t": "Join these two sentences into one: <em>The monkey climbed the tree. The monkey ate a banana.</em> Which is right?",
      "o": [
       "The monkey climbed the tree and ate a banana.",
       "The monkey and the monkey climbed the tree ate a banana.",
@@ -188,7 +188,7 @@
      "e": "Same: the monkey. Different: the two actions."
     },
     {
-     "t": "Join: <em>This ball has red dots. This ball has blue dots.</em>",
+     "t": "Join these two sentences into one: <em>This ball has red dots. This ball has blue dots.</em> Which is right?",
      "o": [
       "This ball has red and blue dots.",
       "This ball and has red blue dots.",
@@ -212,7 +212,7 @@
   {
    "q": [
     {
-     "t": "Join: <em>I like milk. I don’t like tea.</em>",
+     "t": "Which is the best way to join these two sentences? <em>I like milk. I don’t like tea.</em>",
      "o": [
       "I like milk, but I don’t like tea.",
       "I like milk and I don’t like tea.",
@@ -222,7 +222,7 @@
      "e": "A yes and a no go opposite ways — use but."
     },
     {
-     "t": "Join: <em>Shall we play carrom? Shall we play ludo?</em>",
+     "t": "Which is the best way to join these two sentences? <em>Shall we play carrom? Shall we play ludo?</em>",
      "o": [
       "Shall we play carrom or ludo?",
       "Shall we play carrom because ludo?",
@@ -232,7 +232,7 @@
      "e": "It is a choice — one game — so we use or, and say ‘Shall we play’ only once."
     },
     {
-     "t": "We use <em>but</em> when the second part …",
+     "t": "When do we use <em>but</em>? When the second part …",
      "o": [
       "goes the other way",
       "is the same",
@@ -242,7 +242,7 @@
      "e": "but turns the sentence round."
     },
     {
-     "t": "We use <em>or</em> when …",
+     "t": "When do we use <em>or</em>?",
      "o": [
       "there is a choice — one or the other",
       "we want both things",
@@ -252,7 +252,7 @@
      "e": "or gives a choice: tea or coffee — you get one, not both."
     },
     {
-     "t": "We use <em>because</em> to give …",
+     "t": "What does the part after <em>because</em> give us?",
      "o": [
       "the reason — it answers ‘Why?’",
       "a choice",
@@ -262,7 +262,7 @@
      "e": "The part after because says why something happened."
     },
     {
-     "t": "Choose: <em>The box is big ___ it is light.</em>",
+     "t": "Which is the best word for the gap? <em>The box is big ___ it is light.</em>",
      "o": [
       "but",
       "and",
@@ -272,7 +272,7 @@
      "e": "Big boxes are usually heavy — light is a surprise."
     },
     {
-     "t": "Join: <em>I wore a sweater. It was cold.</em>",
+     "t": "Which is the best way to join these two sentences? <em>I wore a sweater. It was cold.</em>",
      "o": [
       "I wore a sweater because it was cold.",
       "I wore a sweater or it was cold.",
@@ -316,7 +316,7 @@
   {
    "q": [
     {
-     "t": "Choose: <em>The cake looked nice ___ it tasted bad.</em>",
+     "t": "Which is the best word for the gap? <em>The cake looked nice ___ it tasted bad.</em>",
      "o": [
       "but",
       "and",
@@ -356,12 +356,12 @@
      "e": "Having no money goes against what I wanted — the other way, so but."
     },
     {
-     "t": "Same way → ___. Opposite way → ___.",
+     "t": "Which joining word do we use when the two parts go the same way, and which when they go opposite ways?",
      "o": [
-      "and, but",
-      "but, and",
-      "and, and",
-      "but, but"
+      "same way: and; opposite way: but",
+      "same way: but; opposite way: and",
+      "same way: and; opposite way: and",
+      "same way: but; opposite way: but"
      ],
      "e": "and adds on the same side; but turns round."
     },
@@ -396,7 +396,7 @@
      "e": "You can’t sit on both at once — you pick one, so or."
     },
     {
-     "t": "Which is better?",
+     "t": "Which sentence is the best?",
      "o": [
       "Dadi made laddoos and jalebis.",
       "Dadi made laddoos and Dadi made jalebis.",

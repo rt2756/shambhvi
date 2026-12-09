@@ -4,7 +4,7 @@
   {
    "q": [
     {
-     "t": "How many letters are there in English?",
+     "t": "How many letters are there in the English alphabet?",
      "o": [
       "26",
       "24",
@@ -64,7 +64,7 @@
      "e": "cat and hat both end with -at."
     },
     {
-     "t": "Fill in <em>ch</em> or <em>sh</em>: I sit on a __air.",
+     "t": "Which letters fill the gap? I sit on a __air.",
      "o": [
       "ch",
       "sh",
@@ -84,7 +84,7 @@
      "e": "Clap as you say it: <strong>pea</strong> — <strong>cock</strong>. Two claps, two syllables."
     },
     {
-     "t": "Fill in the end: A du__ swims in the pond.",
+     "t": "Which letters fill the gap? A du__ swims in the pond.",
      "o": [
       "ck",
       "ch",
@@ -108,7 +108,7 @@
   {
    "q": [
     {
-     "t": "Change the middle sound of <em>b _ g</em>. Which is NOT a real word?",
+     "t": "We can put different letters in the middle of <em>b _ g</em>. Which of these is NOT a real word?",
      "o": [
       "bjg",
       "bag",
@@ -158,7 +158,7 @@
      "e": "Clap them: <em>ba-na-na</em> (3), <em>man-go</em> (2), <em>ap-ple</em> (2), <em>grape</em> (1)."
     },
     {
-     "t": "Fill in <em>ch</em> or <em>sh</em>: I eat my lun__ at school.",
+     "t": "Which letters fill the gap? I eat my lun__ at school.",
      "o": [
       "ch",
       "sh",
@@ -326,7 +326,7 @@
      "e": "Say it slowly: 'shhh-op', not 's-h-op'. In a blend like st you can still hear both letters."
     },
     {
-     "t": "<em>Chetan cuts cake.</em> Which is true?",
+     "t": "Look at the words in <em>Chetan cuts cake.</em> Which of these is true about them?",
      "o": [
       "All start with the letter c, but Chetan starts with a different sound",
       "All start with the same sound",
@@ -356,7 +356,7 @@
      "e": "Hundreds of years ago people said the k in knife and the gh in light. The way people spoke changed, but the spelling did not."
     },
     {
-     "t": "Which is right?",
+     "t": "Which of these is correct?",
      "o": [
       "an hour",
       "a hour",
@@ -376,7 +376,7 @@
      "e": "In shelf you hear the l. walk (silent l), write (silent w) and thumb (silent b) all hide a letter."
     },
     {
-     "t": "<em>The frog was ___ from stone to stone.</em>",
+     "t": "Which word fills the gap? <em>The frog was ___ from stone to stone.</em>",
      "o": [
       "hopping",
       "hoping",
@@ -408,7 +408,7 @@
     {
      "t": "Why don’t <em>good</em> and <em>food</em> rhyme?",
      "o": [
-      "They are spelt alike but end with different sounds",
+      "They are spelt alike, but the oo is said differently",
       "They start with different letters",
       "food is longer",
       "good has a silent letter"

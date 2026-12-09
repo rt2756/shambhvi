@@ -14,7 +14,7 @@
      "e": "It tells who (the cat) and what happens (drinks milk)."
     },
     {
-     "t": "A sentence starts with a …",
+     "t": "What does a sentence start with?",
      "o": [
       "capital letter",
       "full stop",
@@ -24,7 +24,7 @@
      "e": "The capital letter says 'a new idea starts here'."
     },
     {
-     "t": "A telling sentence ends with a …",
+     "t": "What does a telling sentence end with?",
      "o": [
       "full stop ( . )",
       "question mark ( ? )",
@@ -34,7 +34,7 @@
      "e": "A telling sentence ends with a full stop."
     },
     {
-     "t": "An asking sentence ends with a …",
+     "t": "What does an asking sentence end with?",
      "o": [
       "question mark ( ? )",
       "full stop ( . )",
@@ -44,7 +44,7 @@
      "e": "A question ends with a question mark."
     },
     {
-     "t": "Add the end mark: <em>What is your name</em>",
+     "t": "Which mark goes at the end of this sentence? <em>What is your name</em>",
      "o": [
       "?",
       "."
@@ -52,7 +52,7 @@
      "e": "It asks something, so it needs a question mark."
     },
     {
-     "t": "Add the end mark: <em>The sun is hot</em>",
+     "t": "Which mark goes at the end of this sentence? <em>The sun is hot</em>",
      "o": [
       ".",
       "?"
@@ -70,7 +70,7 @@
      "e": "Capital at the start, full stop at the end."
     },
     {
-     "t": "Which word is always a capital letter?",
+     "t": "Which word is always written with a capital letter?",
      "o": [
       "I",
       "the",
@@ -80,7 +80,7 @@
      "e": "The word I is always a capital."
     },
     {
-     "t": "<em>Can you swim?</em> is …",
+     "t": "What kind of sentence is <em>Can you swim?</em>",
      "o": [
       "an asking sentence",
       "a telling sentence",
@@ -114,7 +114,7 @@
      "e": "We don't know WHO went — the 'who' is missing."
     },
     {
-     "t": "Fix the jumble: <em>milk drinks cat the</em>",
+     "t": "Put these words in the right order to make a sentence: <em>milk drinks cat the</em>",
      "o": [
       "The cat drinks milk.",
       "Milk drinks the cat.",
@@ -124,7 +124,7 @@
      "e": "Who (the cat) → does what (drinks) → what (milk)."
     },
     {
-     "t": "Fix the jumble: <em>kite flies a Raju</em>",
+     "t": "Put these words in the right order to make a sentence: <em>kite flies a Raju</em>",
      "o": [
       "Raju flies a kite.",
       "A kite flies Raju.",
@@ -134,17 +134,17 @@
      "e": "Who first, then what he does, then the rest."
     },
     {
-     "t": "Which word could start an asking sentence?",
+     "t": "Which of these is a question word?",
      "o": [
       "Where",
       "The",
       "My",
-      "Dadi"
+      "Tree"
      ],
-     "e": "Question words: what, where, who, when, why, how …"
+     "e": "Question words like what, where, who, when, why and how start asking sentences: Where is my bag?"
     },
     {
-     "t": "Add the end mark: <em>Do you like mangoes</em>",
+     "t": "Which mark goes at the end of this sentence? <em>Do you like mangoes</em>",
      "o": [
       "?",
       "."
@@ -152,7 +152,7 @@
      "e": "It starts with Do and wants an answer."
     },
     {
-     "t": "Add the end mark: <em>I live near the temple</em>",
+     "t": "Which mark goes at the end of this sentence? <em>I live near the temple</em>",
      "o": [
       ".",
       "?"
@@ -180,7 +180,7 @@
      "e": "A sentence needs a 'who' — Ramona went to school."
     },
     {
-     "t": "What is missing? <em>my new red shoes</em>",
+     "t": "<em>my new red shoes</em> is not a sentence. What is missing from it?",
      "o": [
       "what happens or what they are like",
       "a 'who'",
@@ -190,7 +190,7 @@
      "e": "Finish it: My new red shoes are shiny."
     },
     {
-     "t": "<em>I am ready.</em> is …",
+     "t": "What kind of sentence is <em>I am ready.</em>?",
      "o": [
       "a telling sentence",
       "an asking sentence",
@@ -204,7 +204,7 @@
   {
    "q": [
     {
-     "t": "Fix the jumble: <em>took his Raghav book</em>",
+     "t": "Put these words in the right order to make a sentence: <em>took his Raghav book</em>",
      "o": [
       "Raghav took his book.",
       "His book took Raghav.",
@@ -214,7 +214,7 @@
      "e": "Who (Raghav) → did what (took) → what (his book)."
     },
     {
-     "t": "Fix the jumble: <em>walk for a Moti likes go to</em>",
+     "t": "Put these words in the right order to make a sentence: <em>walk for a Moti likes go to</em>",
      "o": [
       "Moti likes to go for a walk.",
       "Moti go to likes for a walk.",
@@ -254,17 +254,17 @@
      "e": "Only ‘We sat under the tree.’ has a who and what happened. The others leave you waiting."
     },
     {
-     "t": "Fix the jumble: <em>park / the / played / in / we / cricket</em>",
+     "t": "Put these word cards in the right order to make a sentence: <em>park / the / played / in / we / cricket</em>",
      "o": [
       "We played cricket in the park.",
-      "We played in the cricket park.",
+      "We cricket played in the park.",
       "The park played cricket in we.",
       "In the park we cricket played."
      ],
      "e": "who (We) → does what (played) → what (cricket) → where (in the park). Six cards, six words."
     },
     {
-     "t": "Fix the jumble: <em>every / brushes / Arjun / teeth / his / night</em>",
+     "t": "Put these word cards in the right order to make a sentence: <em>every / brushes / Arjun / teeth / his / night</em>",
      "o": [
       "Arjun brushes his teeth every night.",
       "Every night his teeth brushes Arjun.",
@@ -328,7 +328,7 @@
      "e": "It asks and ends with ?."
     },
     {
-     "t": "Fix the jumble: <em>wearing they are both shoes black</em>",
+     "t": "Put these words in the right order to make a sentence: <em>wearing they are both shoes black</em>",
      "o": [
       "They are both wearing black shoes.",
       "They are black wearing both shoes.",
@@ -338,7 +338,7 @@
      "e": "Who (They) → are both wearing → black shoes."
     },
     {
-     "t": "Fix the jumble: <em>garden / in / the / Dadi / flowers / waters / the / morning / every</em>",
+     "t": "Put these word cards in the right order to make a sentence: <em>garden / in / the / Dadi / flowers / waters / the / morning / every</em>",
      "o": [
       "Dadi waters the flowers in the garden every morning.",
       "Dadi waters the garden in the flowers every morning.",
@@ -348,10 +348,10 @@
      "e": "Make chunks — the flowers, in the garden, every morning — then order: who → does → what → where → when."
     },
     {
-     "t": "Fix the jumble: <em>you / will / with / come / me / market / the / to</em>",
+     "t": "Put these word cards in the right order to make an asking sentence: <em>you / will / with / come / me / market / the / to</em>",
      "o": [
       "Will you come with me to the market?",
-      "You will come with me to the market?",
+      "Come you will with me to the market?",
       "Will you come to me with the market?",
       "Will me come with you to the market."
      ],
