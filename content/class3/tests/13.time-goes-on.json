@@ -9,8 +9,8 @@
 {"t": "Which month comes right after June?", "o": ["July", "August", "May", "January"], "e": "The order goes … May, June, July, August …"},
 {"t": "Which month has fewer than 30 days?", "o": ["February", "March", "April", "June"], "e": "February has only 28 days (29 in a leap year). The others have 30 or 31."},
 {"t": "What date is 3 days after July 22?", "n": 25, "e": "Count on 3: July 23, 24, 25."},
-{"t": "‘Half past 8’ is the same as:", "o": ["8:30", "8:15", "8:45", "9:30"], "e": "Half of an hour is 30 minutes, so half past 8 is 30 minutes after 8 o’clock."},
-{"t": "‘Quarter past 8’ is the same as:", "o": ["8:15", "8:30", "8:45", "7:45"], "e": "A quarter of an hour is 15 minutes, so 15 minutes after 8 o’clock."},
+{"t": "Which time is the same as ‘half past 8’?", "o": ["8:30", "8:15", "8:45", "9:30"], "e": "Half of an hour is 30 minutes, so half past 8 is 30 minutes after 8 o’clock."},
+{"t": "Which time is the same as ‘quarter past 8’?", "o": ["8:15", "8:30", "8:45", "7:45"], "e": "A quarter of an hour is 15 minutes, so 15 minutes after 8 o’clock."},
 {"t": "Hetal starts breakfast at 7:00 and finishes at 7:15. How many minutes did she take?", "n": 15, "u": "minutes", "k": "15-0", "e": "From 7:00 to 7:15 the minute hand moves 15 minutes."}
 ]},
 {"q": [
@@ -22,8 +22,8 @@
 {"t": "Bincy’s birth date is written 2/5/2015 (day/month/year). When was she born?", "o": ["2 May 2015", "5 February 2015", "2 February 2015", "5 May 2015"], "e": "The first number is the day (2) and the second is the month (5th month = May)."},
 {"t": "Bincy was born on 2 May 2015. How old will she be on 2 May 2025?", "n": 10, "u": "years", "k": "2025-2015", "e": "Each birthday adds one year: 2025 − 2015 = 10."},
 {"t": "A school period of 40 minutes starts at 10:00. When does it end?", "o": ["10:40", "10:04", "11:40", "10:30"], "e": "Add 40 minutes to 10:00 and the hour stays 10: 10:40."},
-{"t": "A radish takes about how long to grow?", "o": ["2 or 3 weeks", "2 or 3 minutes", "2 or 3 hours", "2 or 3 years"], "e": "Seeds need many days of sun and water — a radish takes a few weeks."},
-{"t": "Knitting a whole sweater by hand takes about:", "o": ["months", "minutes", "seconds", "an hour"], "e": "A sweater has thousands of stitches, so it takes a long time — Nani took two months."}
+{"t": "About how long does a radish take to grow from a seed?", "o": ["2 or 3 weeks", "2 or 3 minutes", "2 or 3 hours", "2 or 3 years"], "e": "Seeds need many days of sun and water — a radish takes a few weeks."},
+{"t": "About how long does it take to knit a whole sweater by hand?", "o": ["months", "minutes", "seconds", "an hour"], "e": "A sweater has thousands of stitches, so knitting it by hand takes a long time — usually months."}
 ]},
 {"q": [
 {"t": "A school is closed for 15 days. July 8 is the first holiday. On which July date does the school open again?", "n": 23, "k": "8+15", "e": "The holidays are July 8 to July 22 (15 days), so it opens on July 23."},
@@ -47,7 +47,7 @@
 {"t": "How many days are there in January and February together (not a leap year)?", "n": 59, "u": "days", "k": "31+28", "e": "January has 31 days and February has 28: 31 + 28 = 59."},
 {"t": "Ravi was born on 15 June 2017. How old is he on 15 June 2026?", "n": 9, "u": "years", "k": "2026-2017", "e": "It is his birthday, so count whole years: 2026 − 2017 = 9."},
 {"t": "In a July, the first Thursday is July 4. How many Thursdays are there in that month?", "n": 4, "u": "Thursdays", "e": "4, 11, 18, 25. The next, 32, is past July 31."},
-{"t": "Starting at 6:00, Asha does 25 minutes of homework, 45 minutes of play and 20 minutes of dinner. When does she finish?", "o": ["7:30", "7:00", "7:20", "8:30"], "e": "25 + 45 + 20 = 90 minutes = 1 hour and 30 minutes. 6:00 + 1 hour 30 minutes = 7:30."}
+{"t": "Starting at 6:00, Asha does 25 minutes of homework, then 45 minutes of play, then 20 minutes of eating dinner. At what time does she finish?", "o": ["7:30", "7:00", "7:20", "8:30"], "e": "25 + 45 + 20 = 90 minutes = 1 hour and 30 minutes. 6:00 + 1 hour 30 minutes = 7:30."}
 ]}
 ]
 }

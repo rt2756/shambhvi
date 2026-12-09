@@ -6,9 +6,9 @@
 {"t": "How many months are there in a year?", "n": 12, "u": "months", "k": "12", "e": "January to December makes 12 months."},
 {"t": "How many days are there in January?", "n": 31, "u": "days", "k": "31", "e": "January is one of the long months, with 31 days."},
 {"t": "Which month comes just after March?", "o": ["April", "February", "May", "June"], "e": "The order goes January, February, March, April …"},
-{"t": "The poem in this chapter says how many seasons are there in a year?", "n": 5, "u": "seasons", "k": "5", "e": "Spring, summer, rainy season, autumn and winter — five seasons."},
+{"t": "Many parts of India have these seasons: spring, summer, rainy season, autumn and winter. How many seasons is that?", "n": 5, "u": "seasons", "k": "5", "e": "Count them: spring, summer, rainy season, autumn, winter — that is 5 seasons."},
 {"t": "The short hand of a clock is on 3 and the long hand is on 12. What time is it?", "o": ["3 o’clock", "12 o’clock", "6 o’clock", "9 o’clock"], "e": "The short (hour) hand tells the hour; the long hand on 12 means exactly o’clock."},
-{"t": "On a clock, the short hand is the:", "o": ["Hour hand", "Minute hand", "Pendulum", "Number 12"], "e": "The short hand moves slowly and tells the hour."},
+{"t": "On a clock, what is the short hand called?", "o": ["Hour hand", "Minute hand", "Pendulum", "Number 12"], "e": "The short hand moves slowly and tells the hour."},
 {"t": "You stand facing the rising sun. Which direction are you facing?", "o": ["East", "West", "North", "South"], "e": "The sun rises in the East."},
 {"t": "In which season do peacocks dance and frogs hop in lots of rain?", "o": ["Rainy season", "Winter", "Summer", "Autumn"], "e": "Peacocks dance and frogs come out when it rains a lot."},
 {"t": "In which season do leaves fall to the ground?", "o": ["Autumn", "Spring", "Rainy season", "Summer"], "e": "In autumn many trees drop their old leaves."}
@@ -39,9 +39,9 @@
 ]},
 {"q": [
 {"t": "June has 30 days and July has 31 days. How many days in both together?", "n": 61, "u": "days", "k": "30+31", "e": "30 + 31 = 61."},
-{"t": "Today is the 25th of a month that has 30 days. How many more days until the last day of the month?", "n": 5, "u": "days", "k": "30-25", "e": "Count on from 25: 26, 27, 28, 29, 30 — 5 days."},
+{"t": "Today is the 25th of a month that has 30 days. How many days are there from today to the last day of the month?", "n": 5, "u": "days", "k": "30-25", "e": "Count on from 25: 26, 27, 28, 29, 30 — 5 days."},
 {"t": "A trip starts on 24 November and ends on 28 November. How many days long is the trip, counting both the first and last day?", "n": 5, "u": "days", "k": "28-24+1", "e": "24, 25, 26, 27, 28 — five days. (28 − 24 = 4, plus the first day.)"},
-{"t": "A train leaves at 2 o’clock. The journey takes 3 hours. When does it arrive?", "o": ["5 o’clock", "3 o’clock", "6 o’clock", "1 o’clock"], "e": "2 + 3 = 5, so 5 o’clock."},
+{"t": "A train leaves at 2 o’clock in the afternoon. The journey takes 3 hours. At what time does it arrive?", "o": ["5 o’clock", "3 o’clock", "6 o’clock", "1 o’clock"], "e": "2 + 3 = 5, so 5 o’clock."},
 {"t": "It is 11 o’clock. What time will it be 2 hours later?", "o": ["1 o’clock", "13 o’clock", "9 o’clock", "12 o’clock"], "e": "11 → 12 is 1 hour, 12 → 1 is another. A clock starts again at 1 after 12."},
 {"t": "You face North, then turn all the way round to face the opposite way. Which direction do you face now?", "o": ["South", "East", "West", "North"], "e": "North and South are opposite each other."},
 {"t": "You face West. Which direction is on your left?", "o": ["South", "North", "East", "West"], "e": "Facing West is the reverse of facing East, so left and right swap: North goes to your right, South to your left."},

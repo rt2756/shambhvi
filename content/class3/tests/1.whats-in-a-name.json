@@ -4,8 +4,8 @@
 {"q": [
 {"t": "Deba makes one mark on the wall for each cow that goes out. He makes 9 marks. How many cows went out?", "n": 9, "u": "cows", "e": "One mark stands for one cow, so 9 marks mean 9 cows."},
 {"t": "How many letters are there in the word ‘tiger’?", "n": 5, "k": "len('tiger')", "e": "t-i-g-e-r: count one by one, 5 letters."},
-{"t": "Which animal has the longest name (the most letters)?", "o": ["elephant", "goat", "lion", "deer"], "e": "‘elephant’ has 8 letters; the others have only 4."},
-{"t": "Which animal has the shortest name (the fewest letters)?", "o": ["ox", "goat", "deer", "lion"], "e": "‘ox’ has just 2 letters; the others have 4."},
+{"t": "Look at these four animals. Which one has the longest name (the most letters)?", "o": ["elephant", "goat", "lion", "deer"], "e": "‘elephant’ has 8 letters; the others have only 4."},
+{"t": "Look at these four animals. Which one has the shortest name (the fewest letters)?", "o": ["ox", "goat", "deer", "lion"], "e": "‘ox’ has just 2 letters; the others have 4."},
 {"t": "How many letters are there in ‘seventeen’?", "n": 9, "k": "len('seventeen')", "e": "s-e-v-e-n-t-e-e-n: 9 letters."},
 {"t": "Which of these needs electricity to work?", "o": ["Fan", "Pillow", "Chair", "Blanket"], "e": "A fan has a motor that runs on electricity; the others just sit there."},
 {"t": "Which one does NOT eat food?", "o": ["Doll", "Cat", "Parrot", "Cow"], "e": "A doll is not alive, so it does not eat. Cats, parrots and cows do."},
@@ -31,11 +31,11 @@
 {"t": "‘fifty-six’ has 8 letters. Which other number name also has 8 letters?", "o": ["forty-two", "fifty-five", "sixty", "seventy-one"], "e": "‘forty’ (5) + ‘two’ (3) = 8. ‘fifty-five’ has 9, ‘sixty’ has 5, ‘seventy-one’ has 10."},
 {"t": "24 marks were made in the morning. In the evening 20 marks were struck out. Later 3 more cows came home and 3 more marks were struck out. How many cows are still missing?", "n": 1, "u": "cow", "k": "24-20-3", "e": "Marks left = cows still out: 24 − 20 = 4, then 4 − 3 = 1."},
 {"t": "Rita sorts 12 toys into ‘things with wheels’ and ‘things without wheels’. 5 toys have wheels. How many have no wheels?", "n": 7, "u": "toys", "k": "12-5", "e": "Every toy goes into exactly one group, so the two groups together make 12: 12 − 5 = 7."},
-{"t": "Which roll number has a number name with exactly 5 letters?", "o": ["7", "11", "13", "10"], "e": "‘seven’ has 5 letters. ‘eleven’ has 6, ‘thirteen’ has 8 and ‘ten’ has 3."},
+{"t": "Which of these numbers has a number name with exactly 5 letters?", "o": ["7", "11", "13", "10"], "e": "‘seven’ has 5 letters. ‘eleven’ has 6, ‘thirteen’ has 8 and ‘ten’ has 3."},
 {"t": "Four friends are called Ib, Asha, Gopal and Venkat. How many letters are in all four names together?", "n": 17, "k": "len('IbAshaGopalVenkat')", "e": "Ib 2 + Asha 4 + Gopal 5 + Venkat 6 = 17."},
 {"t": "Which list goes from the shortest name to the longest name?", "o": ["Om, Ravi, Sunita, Gurpreet", "Ravi, Om, Sunita, Gurpreet", "Om, Sunita, Ravi, Gurpreet", "Gurpreet, Sunita, Ravi, Om"], "e": "Om has 2 letters, Ravi 4, Sunita 6 and Gurpreet 8."},
 {"t": "How many numbers from 1 to 99 have a number name with only 3 letters?", "n": 4, "e": "Only one, two, six and ten have 3 letters; every other number name is longer."},
-{"t": "In a class, 6 children have one ponytail, 4 have two ponytails and 5 have short hair. How many children are there?", "n": 15, "u": "children", "k": "6+4+5", "e": "Every child is in exactly one hair-style group, so add the groups: 6 + 4 + 5 = 15."}
+{"t": "In a class, 6 children have one ponytail, 4 have two ponytails and 5 have short hair. Every child is in just one of these groups. How many children are there in the class?", "n": 15, "u": "children", "k": "6+4+5", "e": "Every child is in exactly one hair-style group, so add the groups: 6 + 4 + 5 = 15."}
 ]},
 {"q": [
 {"t": "Deep makes one mark for each cow and each goat that goes out: 18 cows and 9 goats. In the evening, 25 marks are struck out. How many animals are still outside?", "n": 2, "u": "animals", "k": "18+9-25", "e": "Marks made = 18 + 9 = 27. Marks left = 27 − 25 = 2, and each mark left is an animal still out."},

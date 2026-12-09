@@ -26,7 +26,7 @@
 {"t": "On a calendar, 15 August is a Tuesday. What day is 16 August?", "o": ["Wednesday", "Monday", "Tuesday", "Thursday"], "e": "The next date is the next day of the week, and Wednesday comes after Tuesday."}
 ]},
 {"q": [
-{"t": "Use the digit cards 3 and 5 once each. What is the bigger number you can make?", "n": 53, "k": "53", "e": "Put the bigger digit, 5, in the tens place: 5 tens beats 3 tens."},
+{"t": "You have two digit cards, 3 and 5. Use each card once to make a two-digit number. What is the biggest number you can make?", "n": 53, "k": "53", "e": "Put the bigger digit, 5, in the tens place: 5 tens beats 3 tens."},
 {"t": "Swap the two digits of 27. What new number do you get?", "n": 72, "k": "72", "e": "The 2 moves to the ones place and the 7 to the tens place: 7 tens and 2 ones = 72."},
 {"t": "What is the largest two-digit number where no digit is repeated?", "n": 98, "k": "98", "e": "99 repeats the 9, so keep 9 tens and take the next biggest digit, 8, for the ones."},
 {"t": "What is the smallest two-digit number whose two digits are the same?", "n": 11, "k": "11", "e": "10 has different digits; the first one with matching digits is 11."},
@@ -46,7 +46,7 @@
 {"t": "Meena has 5 tens and 9 ones. Ravi has 6 tens and 0 ones. Who has more?", "o": ["Ravi, because 6 tens is more than 5 tens", "Meena, because 9 ones is more than 0 ones", "Both have the same", "Meena, because she has more ones"], "e": "Meena has 59 and Ravi has 60. Compare tens first: 6 tens wins, whatever the ones are."},
 {"t": "Use any two of the cards 4, 9 and 1. What is the biggest two-digit number you can make?", "n": 94, "k": "94", "e": "Put the biggest digit, 9, in the tens place and the next biggest, 4, in the ones place."},
 {"t": "Use any two of the cards 4, 9 and 1. What is the smallest two-digit number you can make?", "n": 14, "k": "14", "e": "Put the smallest digit, 1, in the tens place and the next smallest, 4, in the ones place."},
-{"t": "On a calendar, 15 August is a Tuesday. What is the date of the next Tuesday?", "n": 22, "k": "15+7", "e": "A week has 7 days, so the same day comes again 7 dates later: 15 + 7 = 22."},
+{"t": "On a calendar, 15 August is a Tuesday. On which date in August is the next Tuesday?", "n": 22, "k": "15+7", "e": "A week has 7 days, so the same day comes again 7 dates later: 15 + 7 = 22."},
 {"t": "Arya’s jersey number has 1 ten and 7 ones. His friend’s number is 10 more. What is the friend’s number?", "n": 27, "k": "17+10", "e": "Arya’s number is 17. Adding 10 adds one more ten: 27."}
 ]}
 ]

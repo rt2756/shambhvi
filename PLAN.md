@@ -1695,8 +1695,131 @@ has not had it. Run the **same check as Phase 3** (complete in itself, one meani
 see its list above) over every class 2–4 notes and tests file, reading each question as a 7–9-year-old would with
 nothing but the question in front of them. Fix in place; keep every answer still right and every checker at 0 problems.
 
-- [ ] Plan the boxes first (per class and subject, sized like Phase 3's), and ask the user whether to run them one
+- [x] Plan the boxes first (per class and subject, sized like Phase 3's), and ask the user whether to run them one
   session at a time or as an orchestrated split.
+  - 2026-12-09: sized (test questions + notes answers): about 2,960 test questions and 3,950 notes questions in all.
+    Read every test question and every notes question; for notes, judge the question *with* the teaching above it
+    (Phase 3: most notes items read fine in context — fix only real gaps). Same checklist as Phase 3, plus for these
+    ages: words a 7–9-year-old knows, one ask per question, and no figure or picture the child can't see.
+
+  - **Orchestrated split, three at a time (user's choice, 2026-12-09):** child sessions in the orchestrator's worktree,
+    Remote Control on, **no commits**. Brief: `tmp/clarity24/BRIEF.md`; helper `tmp/clarity24/qtool.py` (show / patch
+    test questions by `T.Q`, other lines byte-for-byte unchanged); Done notes to `tmp/clarity24/<session>.md`; children
+    never touch `PLAN.md`, coverage or manifests and don't add/remove notes questions. Commit and push after each round.
+
+    | Round | Session | Batch |
+    |---|---|---|
+    | 1 | M2, M3, M4 | Class 2, 3, 4 maths |
+    | 2 | W3, W4, E | Class 3 World, Class 4 World, English 2–4 |
+
+  - **Round 1 orchestrator check (2026-12-09):** all three sessions stopped once at the account's 5-hour usage limit
+    and were resumed; M2 had finished. `check_tests` 2 / 3 / 4: 440 / 560 / 560 questions, 0 problems; `check_notes`
+    class 2–4 maths: 0 problems, 0 soft warnings. Browser (the server had stopped, so M3/M4 skipped it; re-checked
+    here): class 3 maths 775 and class 4 maths 1,024 Show-answer blocks (= coverage), no broken images; a changed
+    class 4 test renders; no console errors. No wrong test keys in any of the three; M2 fixed 5 notes answers.
+
+- [x] **Class 2 maths** — 11 chapters: 440 test questions, 590 notes questions.
+  - 2026-12-09: read all 440 test questions and all 590 notes questions (Check yourself + Exercises), each re-solved.
+    Reworded 95 test stems (Ch 1: 2, Ch 2: 7, Ch 3: 4, Ch 4: 6, Ch 5: 16, Ch 6: 3, Ch 7: 9, Ch 8: 4, Ch 9: 4,
+    Ch 10: 7, Ch 11: 38). Kinds: note-style stems ending in a colon ("A brick is shaped like a:", "A ladder ... makes
+    a:", "The capital letter V is made of:") turned into full questions; Ch 11 data shorthand ("Favourite colours:
+    Red 5, Green 3 …", "Coming to school: …", "Family sizes: 2 people — 3 families …") written as sentences;
+    follow-ons that leaned on the question before now restate the set-up (Ch 5 T1 Q8 loose thread, T4 Q8 "the same
+    house"); "Another carpet design (not the one in the notes)" and "The poem in this chapter" removed (Ch 4 T4 Q1,
+    Ch 9 T1 Q5 now lists the five seasons and asks how many); the balloon game rules written into Ch 10 T4 Q4; "(same
+    eraser/book)" asides made sentences; asks made exact ("How much for 2 tickets?", "How many ₹5 coins?", "to reach
+    35" → "35 times in all", "Which path is faster?" → "shorter", "how many glasses to empty a jug" → "can you fill").
+    Notes: 13 questions changed in 8 chapters.
+    Fixed: no wrong test keys found. Notes: Ch 1 digit cards Q1(e) said "largest you can make" = 99 but the cards are
+    one per digit — now says so and the answer is **98** (99 only with two 9 cards); Ch 2 Ex 6 "roll and stand still"
+    had two right answers (the answer itself said a cone works too) — now "roll in a straight line", answer cylinder;
+    Ch 3 Q12 answer said the red ant is on "the 4th mark after 20" (it is the 4th mark counting 20 as 1st) — wording
+    fixed, answer 50 unchanged; Ch 7 Q15(b) "each orange is heavier than a whole box of crayons" (not true for a big
+    box) softened; Ch 9 Q35(c)(d) blanks "walk ___ and then ___" have two right orders — the answers now say so.
+    Other notes rewording: Ch 3 Q11 (guess-my-number set-up), Ch 3 Ex 10, Ch 6 Q31, Ch 9 Ex 5, Ch 10 Ex 9, Ch 11 Q33
+    ("Most families" → "more families … than any other number") and Ch 11 Ex 7–10 (shorthand data as sentences).
+    Left for the orchestrator: nothing — no questions to split or remove, no figure changes needed.
+    `check_tests.py 2`: 440 questions, 0 problems. `check_notes.py class2/math`: 11 chapters, 0 problems, 0 soft
+    warnings. Browser (localhost:8000): class2-tests.html and three changed tests (Ch 11 T4, Ch 5 T1, Ch 10 T4)
+    render with the new stems; class2-math.html renders with the edits in place (255 images); no console errors.
+  - Learning: in class 2, the test answer unit "₹" shows after the input box like other units, so stems should ask
+    "How many rupees …" or "How much money …"; and the notes' own "(… works too)" asides are a quick way to find
+    questions with two right answers.
+- [x] **Class 3 maths** — 14 chapters: 560 test questions, 775 notes questions.
+  - 2026-12-09: read 560 test questions and 775 notes questions (Check yourself + Exercises, all 14 chapters).
+    Re-solved every key; no wrong key or also-right option turned up this time.
+    - **Tests (~150 stems reworded):** Ch 1 4, Ch 2 11, Ch 3 8, Ch 4 19, Ch 5 11, Ch 6 5, Ch 7 9, Ch 8 9, Ch 9 6,
+      Ch 10 12, Ch 11 19, Ch 12 16, Ch 13 5, Ch 14 6. The kinds of change:
+      - fragment stems ("A ball is shaped like a:", "Shopkeepers measure cloth with a:") are now full questions;
+      - unnamed subjects ("They have 15 stamps…") now say who;
+      - stories the test leaned on are spelled out: Nani Maa's hidden-seed trick, the 1–100 number grid with 10 in
+        a row, the crane on a number line, the apartment floor rule (+10 up, +1 right), magic count, the mirror game
+        and the painter's mirror trick;
+      - the dice "opposite faces add to 7" rule is stated in every dice question;
+      - matchstick-square rows now say how sticks are shared, and the triangle pattern says it carries on;
+      - rope-cutting says "straight across";
+      - "How many more" now says "than whom";
+      - pan-balance questions say the units weigh the same;
+      - "Which is more?" with four options became "which is the biggest?".
+    - **Fixed in the tests:**
+      - Ch 11 1.10 asked what Ritu's sister did, so it leaned on the story. It now asks how to compare milk fairly,
+        with new options. The right option is still first.
+      - Ch 11 4.2 (bag balances 6 books) could be read as taking books out of the bag. It now takes them off the
+        other pan.
+      - Ch 7 3.2 and Ch 10 1.9 had explanations that didn't match the question (wheels; door handle). Both are
+        rewritten.
+      - Ch 13 2.10 explanation leaned on "Nani took two months"; it no longer does.
+      - Ch 1 3.10: every child is now said to be in just one hair-style group.
+      - Ch 11 4.10: the word "about" is gone, since the numbers are given exactly.
+    - **Notes (11 questions reworded):**
+      - Ch 1: Q3 said "no cows were outside", which read as if all the cows were home. It now says no more cows
+        were coming in. In Ex 3(a), "very near to 100" became "nearest to 100", so only 98 fits.
+      - Ch 4: three questions now say what to count ("How many books in the two days?" and similar).
+      - Ch 5 Q21: now asks for the *greatest* number of squares from 12 sticks.
+      - Ch 7 Q9 (Karry the crow): now says each cow has 2 horns and 4 legs, and asks for *cow* legs, since the crow
+        has legs too.
+      - Ch 9 Ex 6(c): "zero tens and zero ones" fitted both 100 and 400. It now adds "more than 300".
+      - Ch 11 Ex 6, Ch 12 (3 items), Ch 13 Q4 (school closed for 15 days starting July 7): small wording fixes.
+      - All other notes questions read fine with the teaching and figure just above them.
+    - Left for the orchestrator: nothing to split or remove, and no figures need fixing.
+    - Checks: check_tests 3 → 560 questions, 0 problems. check_notes class3/math → 0 problems, 0 soft warnings.
+    - Browser check NOT done: nothing is serving http://localhost:8000 (curl gives exit 7, connection refused), and
+      the brief says not to start a server. Please open class3-math.html and class3-tests.html (for example
+      Ch 4, 11 and 12 tests) once the static server is running.
+  - Learning: class 3 test stems were mostly correct but terse; the main gaps were fragments, "they" with no
+    subject, and set-ups from the notes' stories. Pan-balance and rope-cutting questions need their hidden
+    conditions stated (same-weight units, straight cuts).
+- [x] **Class 4 maths** — 14 chapters: 560 test questions, 1,024 notes questions (the biggest box).
+  - 2026-12-09: read all 560 test questions and all 1,024 notes questions (Check yourself + Exercises), re-solving each
+    answer. Reworded 167 test stems (Ch 1–14: 12, 5, 9, 5, 11, 18, 12, 15, 12, 19, 4, 10, 8, 27) and 23 notes questions (plus one list intro).
+    Kinds of test fixes: "1 m = how many cm?" / "1 kg = how many grams?" / "1 hour = how many minutes?" stems written as
+    questions; "X is called:" / "X is the same as:" / "7 + 9 is:" endings turned into real questions; shorthand set-ups
+    written out ("Cost ₹185, paid ₹200.", "24 laddoos: 1/4 go to Ravi…", "Golas eaten: Red 12…", "Chess only — 6 girls,
+    4 boys…", "A class of 32 children:"); "How many more…" now says "than …"; set-ups that leaned on the notes now restated
+    (the NIM rules in Ch 10, the grid-game move rule in Ch 2, "one picture stands for 5" in the pictographs, the
+    squirrel/frog story in Ch 9, the subject letters T/A/P/M/L in Ch 14, DD/MM/YYYY and the 24-hour clock in Ch 12);
+    "an ordinary dice"; "About" removed where the answer is exact (whale/crocodile, pumpkin half); ambiguous asks
+    pinned down ("Which car came second?" → "went the second-longest distance"; "boxes in Row 2 and Column 3 together"
+    → "different boxes"; "catch the rat" → "first land together"; Bujji pays with "as few ₹200 notes as he can"; the
+    trip's boat cost "shared equally"; Ch 5 dhokla shares now say Sumedha, Idha and Vinayak are among the 5 people).
+    Fixed: Ch 3 T4 Q1 said "She plucks … How many coconuts does he pluck?" (pronoun clash) — now "she" throughout;
+    Ch 1 T2 Q7 "obtuse = bigger than a right angle" now adds "but smaller than a straight line" (a straight angle is
+    also bigger than a right angle). No wrong keys and no also-right options found; check_tests recomputed 401 keys.
+    Notes (most read fine in context): Ch 4 langar list intro says what each line means; Ch 5 Q42–43 (cookies) now have
+    an ask; Ch 7 Q1–7 "Cost ₹185, paid ₹200. Balance?" written as sentences; Ch 8 Q14–15, Q21–22 complete; Ch 10 Q2–5
+    (wildlife table) now give the numbers instead of leaning on earlier examples; Ch 11 Q13 names the digits 0, 1, 8;
+    Ch 14 exercises 2, 4, 6, 8 written as sentences.
+    Left for the orchestrator: nothing to split, remove or redraw. Note: Ch 11 tests (3.4 "181", 4.6 "1881") treat 1 as
+    a symmetric digit, as the notes do ("block-letter digits", from the book) — kept.
+    check_tests 4: 560 questions, 0 problems; check_notes class4/math: 14 chapters, 0 problems, 0 soft warnings.
+    Browser check NOT done: the static server on http://localhost:8000 was down (curl: connection refused), and the
+    brief says not to start one — please run the browser check on class4-math.html / class4-tests.html.
+  - Learning: printing each notes question with its first answer line (a small extractor over `> [!ANSWER]` blocks)
+    makes 1,000 notes questions readable in about 14 short files; most real gaps were note-style shorthand lists in
+    Check yourself blocks, and end-of-chapter recap questions that said "from the … questions" instead of the numbers.
+- [ ] **Class 3 World (EVS)** — 12 chapters: 480 test questions, 425 notes questions.
+- [ ] **Class 4 World (EVS)** — 10 chapters: 400 test questions, 415 notes questions.
+- [ ] **English 2–4** (`grammar-early`) — 13 lessons: 520 test questions, 724 notes questions.
 
 ## Later (not agreed yet — ask the user before starting)
 

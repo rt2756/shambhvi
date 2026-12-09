@@ -3,7 +3,7 @@
 "tests": [
 {"q": [
 {"t": "900 + ___ = 1000. Find the missing number.", "n": 100, "k": "1000-900", "e": "900 is 9 hundreds; one more hundred makes 10 hundreds, which is 1000."},
-{"t": "10 Hundreds make:", "o": ["1000", "100", "10000", "110"], "e": "Just as 10 Ones make a Ten and 10 Tens make a Hundred, 10 Hundreds make a Thousand."},
+{"t": "What number do 10 Hundreds make?", "o": ["1000", "100", "10000", "110"], "e": "Just as 10 Ones make a Ten and 10 Tens make a Hundred, 10 Hundreds make a Thousand."},
 {"t": "Write the number for 4 Ones + 7 Tens.", "n": 74, "k": "7*10+4", "e": "7 Tens is 70, and 4 more Ones make 74. The Tens digit is written first, even though the Ones were said first."},
 {"t": "Write the number for 3 Thousands + 4 Hundreds + 5 Tens + 2 Ones.", "n": 3452, "k": "3000+400+50+2", "e": "Put each digit in its place, from Thousands down to Ones: 3 4 5 2."},
 {"t": "What number comes just after 999?", "n": 1000, "k": "999+1", "e": "999 + 1 fills up the ones, tens and hundreds, making one Thousand."},
@@ -19,17 +19,17 @@
 {"t": "Ram wrote 7 Thousands 0 Hundreds 2 Tens 4 Ones as 724. What is the correct number?", "n": 7024, "k": "7000+0+20+4", "e": "The 0 must be written to hold the Hundreds place, or the 7 slides down to Hundreds."},
 {"t": "What is the largest 4-digit number?", "n": 9999, "k": "9999", "e": "Put the biggest digit, 9, in every one of the 4 places."},
 {"t": "850 + ___ = 1000. Find the missing number.", "n": 150, "k": "1000-850", "e": "850 → 900 needs 50, and 900 → 1000 needs 100: 50 + 100 = 150."},
-{"t": "Increase 2785 by 10.", "n": 2795, "k": "2785+10", "e": "Adding 10 makes the tens digit go from 8 to 9."},
+{"t": "What number do you get when you increase 2785 by 10?", "n": 2795, "k": "2785+10", "e": "Adding 10 makes the tens digit go from 8 to 9."},
 {"t": "Which number lies between 2226 and 3226?", "o": ["3216", "3316", "3236", "2216"], "e": "3216 has 3 Thousands, so it is more than 2226; and it has 1 Ten where 3226 has 2 Tens, so it is less than 3226."},
 {"t": "What is the value of the digit 6 in 5648?", "n": 600, "k": "600", "e": "The 6 is in the Hundreds place, so it means 6 Hundreds."},
-{"t": "Decrease 3369 by 2.", "n": 3367, "k": "3369-2", "e": "Only the ones digit changes: 9 − 2 = 7."},
+{"t": "What number do you get when you decrease 3369 by 2?", "n": 3367, "k": "3369-2", "e": "Only the ones digit changes: 9 − 2 = 7."},
 {"t": "Write the number for 15 Tens and 23 Ones.", "n": 173, "k": "150+23", "e": "15 Tens = 150, and 23 Ones = 23, so 150 + 23."}
 ]},
 {"q": [
 {"t": "How many numbers are there strictly between 7000 and 8000 (not counting 7000 and 8000)?", "n": 999, "k": "8000-7000-1", "e": "From 7001 up to 7999 is 999 numbers, just as there are 99 numbers between 700 and 800."},
 {"t": "Write the number for 12 Hundreds, 18 Tens and 2 Ones.", "n": 1382, "k": "1200+180+2", "e": "12 Hundreds = 1200 and 18 Tens = 180, so 1200 + 180 + 2."},
 {"t": "Write the number for 1 Thousand, 5 Hundreds, 10 Tens and 17 Ones.", "n": 1617, "k": "1000+500+100+17", "e": "10 Tens make 1 more Hundred, and 17 Ones are 1 Ten and 7 Ones: 1000 + 600 + 17."},
-{"t": "Which mountain height is the greatest?", "o": ["8611 m", "8586 m", "7816 m", "7138 m"], "e": "Compare Thousands first (8 beats 7), then Hundreds: 6 Hundreds beats 5 Hundreds."},
+{"t": "Here are the heights of four mountains. Which height is the greatest?", "o": ["8611 m", "8586 m", "7816 m", "7138 m"], "e": "Compare Thousands first (8 beats 7), then Hundreds: 6 Hundreds beats 5 Hundreds."},
 {"t": "Write 15 Ones + 9 Tens + 3 Hundreds as a number.", "n": 405, "k": "15+90+300", "e": "15 Ones is 1 Ten and 5 Ones, so 3 Hundreds, 10 Tens, 5 Ones = 4 Hundreds and 5 Ones."},
 {"t": "What is the largest 4-digit number you can make using 2, 3, 4 and 7 once each?", "n": 7432, "k": "int(''.join(sorted('2347',reverse=True)))", "e": "Put the biggest digit in the biggest place: 7, then 4, then 3, then 2."},
 {"t": "What is the smallest 4-digit number you can make using 3, 5, 0 and 8 once each?", "n": 3058, "k": "3058", "e": "0 cannot go first (that would make a 3-digit number), so start with 3, then 0, 5, 8."},
@@ -38,7 +38,7 @@
 {"t": "How many Hundreds are there in 4000?", "n": 40, "k": "4000//100", "e": "Each Thousand is 10 Hundreds, so 4 Thousands are 40 Hundreds."}
 ]},
 {"q": [
-{"t": "1000 people are expected for a lunch. 508 came in the first slot and 325 in the second. How many more must come to reach 1000?", "n": 167, "k": "1000-508-325", "e": "508 + 325 = 833 have come, and 1000 − 833 = 167."},
+{"t": "1000 people are expected for a lunch. 508 people came in the first group and 325 in the second group. How many more people must come to make 1000?", "n": 167, "k": "1000-508-325", "e": "508 + 325 = 833 have come, and 1000 − 833 = 167."},
 {"t": "Write the number for 4 Thousands, 0 Hundreds, 13 Tens and 5 Ones.", "n": 4135, "k": "4000+130+5", "e": "13 Tens is 1 Hundred and 3 Tens, so the number is 4 Th, 1 H, 3 T, 5 O."},
 {"t": "A 4-digit number has all four digits the same and lies between 5000 and 6000. What is it?", "n": 5555, "k": "5555", "e": "Between 5000 and 6000 the thousands digit must be 5, so every digit is 5."},
 {"t": "I am a 4-digit number. My thousands digit is 3, my hundreds digit is double that, my tens digit is 0 and my ones digit is one less than my thousands digit. What am I?", "n": 3602, "k": "3000+600+0+2", "e": "Thousands 3, Hundreds 6 (double 3), Tens 0, Ones 2 (one less than 3)."},

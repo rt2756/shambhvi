@@ -2,11 +2,11 @@
 "title": "2. Shapes Around Us",
 "tests": [
 {"q": [
-{"t": "A football is shaped like a:", "o": ["Sphere", "Cube", "Cone", "Cylinder"], "e": "A sphere is round all over, just like a ball."},
-{"t": "A dice is shaped like a:", "o": ["Cube", "Sphere", "Cone", "Cylinder"], "e": "A dice has 6 flat faces that are all the same square — that is a cube."},
-{"t": "An empty ice-cream cone is shaped like a:", "o": ["Cone", "Cube", "Sphere", "Cuboid"], "e": "It is round at the top and comes to one pointed corner at the bottom — a cone."},
-{"t": "A drum is shaped most like a:", "o": ["Cylinder", "Cone", "Cube", "Sphere"], "e": "A drum has two flat round faces and a curved side, like a cylinder."},
-{"t": "A brick is shaped like a:", "o": ["Cuboid", "Sphere", "Cone", "Cylinder"], "e": "A brick is a box with 6 flat rectangle faces — a cuboid."},
+{"t": "Which shape is a football like?", "o": ["Sphere", "Cube", "Cone", "Cylinder"], "e": "A sphere is round all over, just like a ball."},
+{"t": "Which shape is a dice like?", "o": ["Cube", "Sphere", "Cone", "Cylinder"], "e": "A dice has 6 flat faces that are all the same square — that is a cube."},
+{"t": "Which shape is an empty ice-cream cone like?", "o": ["Cone", "Cube", "Sphere", "Cuboid"], "e": "It is round at the top and comes to one pointed corner at the bottom — a cone."},
+{"t": "Which shape is a drum most like?", "o": ["Cylinder", "Cone", "Cube", "Sphere"], "e": "A drum has two flat round faces and a curved side, like a cylinder."},
+{"t": "Which shape is a brick like?", "o": ["Cuboid", "Sphere", "Cone", "Cylinder"], "e": "A brick is a box with 6 flat rectangle faces — a cuboid."},
 {"t": "How many faces does a cube have?", "n": 6, "u": "faces", "k": "6", "e": "Top, bottom, front, back, left and right — 6 faces."},
 {"t": "How many corners does a sphere have?", "n": 0, "u": "corners", "k": "0", "e": "A sphere is round all over, so no edges meet anywhere to make a corner."},
 {"t": "Which shape can roll easily in every direction?", "o": ["Sphere", "Cube", "Cuboid", "Cone"], "e": "A sphere is curved everywhere, so it rolls whichever way you push it."},
@@ -23,7 +23,7 @@
 {"t": "Which of these is NOT shaped like a cylinder?", "o": ["A football", "A tin can", "A pipe", "A candle"], "e": "A can, a pipe and a candle have flat round ends and a curved side; a football is round all over."},
 {"t": "How is a harmonium (a box shape) different from a drum?", "o": ["The harmonium has flat faces and corners; the drum has a curved side", "The harmonium is round all over", "The harmonium has no edges", "The harmonium rolls like a drum"], "e": "A box has only flat faces that meet at corners; a drum has a curved side and no corners."},
 {"t": "Which shape can both roll and also stand still on a flat face?", "o": ["Cylinder", "Cube", "Sphere", "Cuboid"], "e": "On its curved side a cylinder rolls; stood on a flat end, it stays still."},
-{"t": "A shehnai is narrow at one end and gets wider at the other end. It looks most like a:", "o": ["Cone", "Cube", "Sphere", "Cuboid"], "e": "A shape that widens from a narrow end is like a cone."}
+{"t": "A shehnai is narrow at one end and gets wider at the other end. Which shape is it most like?", "o": ["Cone", "Cube", "Sphere", "Cuboid"], "e": "A shape that widens from a narrow end is like a cone."}
 ]},
 {"q": [
 {"t": "To put one ribbon on every edge of a cube-shaped box, how many ribbons do you need?", "n": 12, "u": "ribbons", "k": "12", "e": "A cube has 12 edges, so one ribbon each makes 12."},
@@ -40,7 +40,7 @@
 {"q": [
 {"t": "Heena decorates a cube box: one star on each face and one pompom on each corner. How many stars and pompoms in all?", "n": 14, "k": "6+8", "e": "6 faces need 6 stars and 8 corners need 8 pompoms: 6 + 8 = 14."},
 {"t": "Atif puts one ribbon on every edge of a cuboid and one star on every face. How many ribbons and stars together?", "n": 18, "k": "12+6", "e": "12 edges need 12 ribbons and 6 faces need 6 stars: 12 + 6 = 18."},
-{"t": "Stars cost ₹2 each. How much do you pay for one star on every face of a cube?", "n": 12, "u": "₹", "k": "6*2", "e": "A cube has 6 faces, so 6 stars: 2 + 2 + 2 + 2 + 2 + 2 = 12 rupees."},
+{"t": "Stars cost ₹2 each. You put one star on every face of a cube. How many rupees do you pay?", "n": 12, "u": "₹", "k": "6*2", "e": "A cube has 6 faces, so 6 stars: 2 + 2 + 2 + 2 + 2 + 2 = 12 rupees."},
 {"t": "Who am I? I have no corners. I have 2 flat faces. I can roll.", "o": ["Cylinder", "Sphere", "Cone", "Cuboid"], "e": "A sphere has no flat faces, a cone has a corner and a cuboid has corners — only a cylinder fits."},
 {"t": "Who am I? I have 1 corner and 1 flat face.", "o": ["Cone", "Cylinder", "Cube", "Sphere"], "e": "A cone has one pointed corner and one flat round base."},
 {"t": "Who am I? I have 8 corners, and my faces are rectangles that are not all the same.", "o": ["Cuboid", "Cube", "Cylinder", "Cone"], "e": "8 corners means a box. If the faces are not all the same square, it is a cuboid, not a cube."},

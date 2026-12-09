@@ -9,15 +9,15 @@
 {"t": "300 + 60 + 8 = ?", "n": 368, "k": "300+60+8", "e": "3 hundreds, 6 tens and 8 ones: 368."},
 {"t": "Between which two hundreds does 468 lie?", "o": ["400 and 500", "460 and 470", "450 and 500", "300 and 400"], "e": "468 has 4 hundreds, so it is after 400 and before 500."},
 {"t": "400 − 32 = ?", "n": 368, "k": "400-32", "e": "400 − 30 = 370, then 370 − 2 = 368."},
-{"t": "Birbal said there were 963 crows. Which is its number name?", "o": ["Nine hundred sixty-three", "Nine hundred thirty-six", "Six hundred ninety-three", "Ninety-six three"], "e": "9 hundreds, 6 tens (sixty) and 3 ones (three)."},
+{"t": "Birbal said there were 963 crows. What is the number name of 963?", "o": ["Nine hundred sixty-three", "Nine hundred thirty-six", "Six hundred ninety-three", "Ninety-six three"], "e": "9 hundreds, 6 tens (sixty) and 3 ones (three)."},
 {"t": "850 + 10 = ?", "n": 860, "k": "850+10", "e": "Adding 10 adds one ten: 5 tens become 6 tens."},
 {"t": "How many hundreds make 1000?", "n": 10, "u": "hundreds", "k": "1000//100", "e": "Counting in hundreds: 100, 200 … 1000 is ten hundreds."}
 ]},
 {"q": [
 {"t": "Between which two tens does 468 lie?", "o": ["460 and 470", "400 and 500", "450 and 500", "468 and 478"], "e": "468 has 46 tens and 8 ones, so it is after 460 and before 470."},
-{"t": "Between which two fifties does 468 lie?", "o": ["450 and 500", "400 and 450", "460 and 470", "400 and 500"], "e": "Fifties go 400, 450, 500 … and 468 is after 450 but before 500."},
-{"t": "A crane is at 667 and wants to reach 700. How many steps forward?", "n": 33, "k": "700-667", "e": "667 + 3 = 670, then + 30 = 700: 3 + 30 = 33."},
-{"t": "A crane is at 667 and wants to reach 650. How many steps back?", "n": 17, "k": "667-650", "e": "667 − 7 = 660, then − 10 = 650: 7 + 10 = 17."},
+{"t": "Count in fifties: 400, 450, 500, 550 … Between which two of these numbers does 468 lie?", "o": ["450 and 500", "400 and 450", "460 and 470", "400 and 500"], "e": "Fifties go 400, 450, 500 … and 468 is after 450 but before 500."},
+{"t": "On a number line, a crane stands on 667. Each step moves it by 1. How many steps forward must it take to reach 700?", "n": 33, "k": "700-667", "e": "667 + 3 = 670, then + 30 = 700: 3 + 30 = 33."},
+{"t": "On a number line, a crane stands on 667. Each step moves it by 1. How many steps back must it take to reach 650?", "n": 17, "k": "667-650", "e": "667 − 7 = 660, then − 10 = 650: 7 + 10 = 17."},
 {"t": "Adding 25 each time: 850, 875, 900, ___. What comes next?", "n": 925, "k": "900+25", "e": "900 + 25 = 925."},
 {"t": "Adding 100 each time: 330, 430, 530, ___. What comes next?", "n": 630, "k": "530+100", "e": "Adding 100 changes only the hundreds digit: 5 becomes 6."},
 {"t": "290 + 110 = ?", "n": 400, "k": "290+110", "e": "290 + 10 = 300, then + 100 = 400."},
@@ -38,10 +38,10 @@
 {"t": "Riddle: I am between 400 and 450. My tens digit is 3 and my ones digit is 5. Who am I?", "n": 435, "e": "Between 400 and 450 means 4 hundreds; then 3 tens and 5 ones: 435."}
 ]},
 {"q": [
-{"t": "There were 963 crows. 48 flew away and then 25 more came. How many crows now?", "n": 940, "u": "crows", "k": "963-48+25", "e": "963 − 48 = 915, then 915 + 25 = 940."},
+{"t": "There were 963 crows. 48 flew away, and then 25 more came. How many crows are there now?", "n": 940, "u": "crows", "k": "963-48+25", "e": "963 − 48 = 915, then 915 + 25 = 940."},
 {"t": "Counting on by 15: 905, 920, 935, ___. What comes next?", "n": 950, "k": "935+15", "e": "935 + 15 = 950."},
 {"t": "Put 384, 23, 176 and 905 in order from smallest to largest. Which number is second?", "n": 176, "e": "23 has no hundreds, then 176 (1 hundred), 384 (3), 905 (9). The second is 176."},
-{"t": "A driver shows his rice sacks with 9 hundred tiles, 4 ten tiles and 7 one tiles. He unloads 2 hundred sacks. How many sacks are left?", "n": 747, "u": "sacks", "k": "947-200", "e": "He had 947. Taking away 200 changes only the hundreds digit: 9 becomes 7."},
+{"t": "A truck driver shows how many rice sacks he has with tiles: 9 hundred-tiles, 4 ten-tiles and 7 one-tiles. He unloads 200 sacks. How many sacks are left?", "n": 747, "u": "sacks", "k": "947-200", "e": "He had 947. Taking away 200 changes only the hundreds digit: 9 becomes 7."},
 {"t": "Riddle: I am between 570 and 630. My tens digit is 1 and my ones digit is 5. Who am I?", "n": 615, "e": "Between 570 and 630 with tens digit 1 can only be in the 600s: 615."},
 {"t": "Which number lies between 595 and 605?", "o": ["599", "594", "606", "610"], "e": "599 is more than 595 and less than 605. The others are outside."},
 {"t": "Between which two hundreds does 750 lie?", "o": ["700 and 800", "750 and 800", "700 and 750", "600 and 700"], "e": "750 has 7 hundreds, so it comes after 700 and before 800 — exactly in the middle."},

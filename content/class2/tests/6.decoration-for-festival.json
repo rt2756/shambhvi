@@ -28,7 +28,7 @@
 {"q": [
 {"t": "Anushka collected 63 shells. She gave 26 to her brother. How many are left?", "n": 37, "u": "shells", "k": "63-26", "e": "Open 1 ten: 5 tens and 13 ones. 13 − 6 = 7, 5 − 2 = 3. So 37."},
 {"t": "56 birds sat on a tree. More birds came. Now there are 87. How many birds came?", "n": 31, "u": "birds", "k": "87-56", "e": "The new birds are the difference: 87 − 56 = 31. Check: 56 + 31 = 87."},
-{"t": "Arman dribbled the ball 18 times. How many more times must he dribble to reach 35?", "n": 17, "k": "35-18", "e": "Find what to add to 18 to make 35: 35 − 18 = 17. Check: 18 + 17 = 35."},
+{"t": "Arman has dribbled (bounced) the ball 18 times. He wants to dribble 35 times in all. How many more times must he dribble?", "n": 17, "k": "35-18", "e": "Find what to add to 18 to make 35: 35 − 18 = 17. Check: 18 + 17 = 35."},
 {"t": "Kanika made 72 bangles and sold 36. How many are left?", "n": 36, "u": "bangles", "k": "72-36", "e": "Open 1 ten: 6 tens and 12 ones. 12 − 6 = 6, 6 − 3 = 3. So 36."},
 {"t": "Heena has 34 red marbles and 57 blue marbles. How many marbles in all?", "n": 91, "u": "marbles", "k": "34+57", "e": "Ones: 4 + 7 = 11 → carry 1 ten. Tens: 3 + 5 + 1 = 9. So 91."},
 {"t": "In an addition pyramid, the top box is the sum of the two boxes below it. The bottom boxes are 5 and 3. What is on top?", "n": 8, "k": "5+3", "e": "Top = 5 + 3 = 8."},
@@ -38,7 +38,7 @@
 {"t": "There were 40 balloons. 13 burst. How many are left?", "n": 27, "u": "balloons", "k": "40-13", "e": "Open 1 ten: 3 tens and 10 ones. 10 − 3 = 7, 3 − 1 = 2. So 27."}
 ]},
 {"q": [
-{"t": "Tara and Meena have ₹85. They buy a gift wrapper for ₹26 and ribbons for ₹35. How much do they spend?", "n": 61, "u": "₹", "k": "26+35", "e": "Spent = 26 + 35. Ones: 6 + 5 = 11 → carry 1. Tens: 2 + 3 + 1 = 6. So ₹61."},
+{"t": "Tara and Meena have ₹85. They buy a gift wrapper for ₹26 and ribbons for ₹35. How much money do they spend in all?", "n": 61, "u": "₹", "k": "26+35", "e": "Spent = 26 + 35. Ones: 6 + 5 = 11 → carry 1. Tens: 2 + 3 + 1 = 6. So ₹61."},
 {"t": "Tara and Meena have ₹85. They spend ₹26 on a gift wrapper and ₹35 on ribbons. How much money is left?", "n": 24, "u": "₹", "k": "85-26-35", "e": "They spend 26 + 35 = 61 in all, and 85 − 61 = 24."},
 {"t": "Jyoti has 73 flowers. She gives 47 to her mother and 5 to a friend. How many are left?", "n": 21, "u": "flowers", "k": "73-47-5", "e": "73 − 47 = 26, then 26 − 5 = 21."},
 {"t": "A bus has 36 men and 47 women. At a stop, 25 people get off. How many people are on the bus now?", "n": 58, "u": "people", "k": "36+47-25", "e": "First add: 36 + 47 = 83 people. Then take away: 83 − 25 = 58."},
@@ -47,7 +47,7 @@
 {"t": "Aman and Avni each need 20 skips. Aman has done 14 and Avni has done 12. How many more skips do they need altogether?", "n": 14, "u": "skips", "k": "(20-14)+(20-12)", "e": "Aman needs 20 − 14 = 6, Avni needs 20 − 12 = 8, and 6 + 8 = 14."},
 {"t": "A girl made 75 diyas. She sold 35 in the morning and 28 in the evening. How many are left?", "n": 12, "u": "diyas", "k": "75-35-28", "e": "75 − 35 = 40, then 40 − 28 = 12."},
 {"t": "Which two numbers add up to 50 and also have a difference of 10?", "o": ["30 and 20", "25 and 25", "40 and 10", "35 and 25"], "e": "30 + 20 = 50 and 30 − 20 = 10. The others fail one of the two checks."},
-{"t": "Fact family of 20, 80 and 100: 100 − ___ = 20", "n": 80, "k": "100-20", "e": "Since 20 + 80 = 100, taking 80 from 100 leaves 20."}
+{"t": "20, 80 and 100 make a fact family, because 20 + 80 = 100. Fill in the blank: 100 − ___ = 20", "n": 80, "k": "100-20", "e": "Since 20 + 80 = 100, taking 80 from 100 leaves 20."}
 ]}
 ]
 }
