@@ -4,7 +4,7 @@
     {
       "q": [
         {
-          "t": "A quadrilateral is called convex when…",
+          "t": "When is a quadrilateral called convex?",
           "o": [
             "every internal angle is less than 180°",
             "it has a pair of parallel sides",
@@ -24,7 +24,7 @@
           "e": "A quadrilateral is convex exactly when its two diagonals intersect."
         },
         {
-          "t": "How many different names (like ABCD, BCDA, DCBA) does one quadrilateral ABCD have?",
+          "t": "A quadrilateral ABCD can be named by reading its corners in order round the shape, starting at any corner and going either way (ABCD, BCDA, DCBA, …). How many such names does it have?",
           "o": [
             "8",
             "4",
@@ -200,7 +200,7 @@
           "e": "EF is half the sum of the parallel sides: (10 + 16) ÷ 2 = 13."
         },
         {
-          "t": "The angle bisectors of parallelogram ABCD (with AB ≠ BC) meet in pairs at P, Q, R, S. What is each angle of PQRS (in degrees)?",
+          "t": "In parallelogram ABCD (with AB ≠ BC), the bisectors of all four angles are drawn. Where they cross, they make a quadrilateral PQRS. What is the size of each angle of PQRS, in degrees?",
           "n": 90,
           "k": "180 - 180/2",
           "e": "½∠A + ½∠B = 90°, so the third angle of each small triangle is 90°: PQRS is a rectangle."
@@ -216,7 +216,7 @@
           "e": "Bisecting each other makes it a parallelogram; perpendicular then makes adjacent sides equal."
         },
         {
-          "t": "Self-intersecting ABCD has sides AB and CD crossing at E, with ∠AED = 150°. What is ∠A + ∠B + ∠C + ∠D?",
+          "t": "ABCD is a self-intersecting quadrilateral: its sides AB and CD cross at a point E, and ∠AED = 150°. What is ∠A + ∠B + ∠C + ∠D (the angles at the four corners)?",
           "o": [
             "60°",
             "360°",
@@ -236,13 +236,13 @@
           "e": "Three pentagons make 324° and four make 432°; neither is 360°."
         },
         {
-          "t": "A straight segment on ruled paper (equally spaced lines) has its ends on two lines 6 gaps apart. How many gaps from either end is the ruled line through its midpoint?",
+          "t": "A straight segment is drawn on ruled paper (equally spaced parallel lines). Its two ends lie on ruled lines that are 6 gaps apart. Its midpoint also lies on a ruled line. How many gaps is that line from the line through either end?",
           "n": 3,
           "k": "6/2",
           "e": "The middle ruled line, 3 gaps from each end, bisects it (converse of the Midpoint Theorem)."
         },
         {
-          "t": "In triangle ABC, M and N are midpoints of AB and AC, and D is any point on BC. What does MN do to AD?",
+          "t": "In triangle ABC, M and N are the midpoints of AB and AC, and D is any point on BC. What does the segment MN do to the segment AD?",
           "o": [
             "It bisects AD",
             "It is perpendicular to AD",
@@ -252,7 +252,7 @@
           "e": "In △ABD, MN passes through the midpoint of AB parallel to BD, so it bisects AD (Theorem 7)."
         },
         {
-          "t": "A quadrilateral has three sides 3, 4 and 9. Which could be the fourth side?",
+          "t": "Three sides of a quadrilateral are 3 cm, 4 cm and 9 cm long. Which of these could be the length of the fourth side, in cm?",
           "o": [
             "5",
             "1",
@@ -282,13 +282,13 @@
           "e": "Each side of the Varignon parallelogram is half a diagonal: 10 ÷ 2 = 5."
         },
         {
-          "t": "ABCD is a trapezium with parallel sides AD = 3 cm and BC = 5 cm, and EF joins the midpoints of the other two sides. If the area of the top part AEFD is 21 cm², find the area of the bottom part EBCF (in cm²).",
+          "t": "ABCD is a trapezium with parallel sides AD = 3 cm and BC = 5 cm. E and F are the midpoints of AB and DC, and EF cuts the trapezium into two parts. The part AEFD has area 21 cm². Find the area of the other part, EBCF (in cm²).",
           "n": 27,
           "k": "21*9/7",
           "e": "EF = 4 and both parts have the same height, so the areas are in the ratio (3+4) : (4+5) = 7 : 9; 21 × 9/7 = 27."
         },
         {
-          "t": "In triangle ABC, P on AB and Q on AC with PQ ∥ BC. AP = 2 cm, PB = 3 cm and AQ = 4 cm. Find QC (in cm).",
+          "t": "In triangle ABC, P is a point on AB and Q is a point on AC with PQ ∥ BC. AP = 2 cm, PB = 3 cm and AQ = 4 cm. Find QC (in cm).",
           "n": 6,
           "k": "4*3/2",
           "e": "Parallel lines cut the sides in the same ratio: AQ : QC = 2 : 3, so QC = 4 × 3/2 = 6."
@@ -306,7 +306,7 @@
           "e": "(n − 2) × 180 = 7 × 180 = 1260."
         },
         {
-          "t": "Four points in a plane, no three on a line, are the corners of a convex shape. Of the 3 quadrilaterals they form, how many are self-intersecting?",
+          "t": "Four points in a plane, no three on a line, are the corners of a convex quadrilateral. Joining the same four points in different orders gives 3 different quadrilaterals (counting ones whose sides cross). How many of the 3 are self-intersecting?",
           "o": [
             "2",
             "0",
@@ -316,7 +316,7 @@
           "e": "One order goes round the outside (convex); the other two use crossing segments as sides."
         },
         {
-          "t": "Four points in a plane, no three on a line, with one inside the triangle of the other three. How many of the 3 quadrilaterals they form are convex?",
+          "t": "Four points lie in a plane, no three on a line, and one of them is inside the triangle made by the other three. Joining the four points in different orders gives 3 different quadrilaterals. How many of the 3 are convex?",
           "o": [
             "0",
             "1",
@@ -326,7 +326,7 @@
           "e": "All three have a dent at the inside point, so none is convex (and none crosses)."
         },
         {
-          "t": "In a square with corners joined to side midpoints so that four lines enclose a small square in the middle, what fraction of the big square is the small square?",
+          "t": "In square ABCD, each corner is joined to the midpoint of a side, going round the same way: A to the midpoint of BC, B to the midpoint of CD, C to the midpoint of DA, and D to the midpoint of AB. The four lines enclose a small square in the middle. What fraction of the area of ABCD is the small square?",
           "o": [
             "1/5",
             "1/4",
@@ -336,7 +336,7 @@
           "e": "With side 2, the strip between two parallel lines has area 2 and slant length √5, so the small square has side 2/√5 and area 4/5, which is 1/5 of 4."
         },
         {
-          "t": "P is the midpoint of AB in triangle ABC and Q is on AC with PQ = ½BC. Which is true?",
+          "t": "In triangle ABC, P is the midpoint of AB and Q is a point on AC with PQ = ½BC. Which of these is true?",
           "o": [
             "Q need not be the midpoint of AC",
             "Q must be the midpoint of AC",
@@ -346,7 +346,7 @@
           "e": "A circle about P of radius ½BC can meet AC at the midpoint and at a second point."
         },
         {
-          "t": "The 6 small triangles made by the three medians of triangle ABC are re-assembled into 3 congruent triangles. What are the sides of each (M is the centroid)?",
+          "t": "The three medians of triangle ABC meet at the centroid M and cut the triangle into 6 small triangles. The two small triangles next to each side's midpoint are put together (one is given a half-turn about the midpoint) to make a new triangle, so we get 3 congruent triangles. How long are the sides of each?",
           "o": [
             "AM, BM and CM",
             "AB/2, BC/2 and CA/2",

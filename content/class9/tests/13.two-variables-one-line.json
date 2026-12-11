@@ -172,7 +172,7 @@
   {
    "q": [
     {
-     "t": "Which pair of lines is parallel?",
+     "t": "Which pair of lines is parallel but not the same line?",
      "o": [
       "x − 2y = 4 and 2x − 4y = 6",
       "x + y = 4 and 2x + 2y = 8",
@@ -182,7 +182,7 @@
      "e": "For x − 2y = 4 and 2x − 4y = 6: a₁/a₂ = b₁/b₂ = 1/2 but c₁/c₂ = 4/6 ≠ 1/2. So the lines have the same slope and different positions."
     },
     {
-     "t": "Solve 7x + 6y = 8880 and 3x + 5y = 4000. Give x.",
+     "t": "Solve the pair 7x + 6y = 8880 and 3x + 5y = 4000. What is the value of x?",
      "n": 1200,
      "k": "F(8880*5-4000*6,35-18)",
      "e": "Multiply the first by 5 and the second by 6, then subtract: 17x = 20400, so x = 1200."
@@ -195,13 +195,13 @@
      "e": "Subtracting: 5 km cost ₹65, so ₹13 per km and the fixed charge is ₹25. So 25 km costs 25 + 25 × 13 = ₹350."
     },
     {
-     "t": "Find p if (2, −1) solves 2px + 3y = 7.",
+     "t": "x = 2, y = −1 is a solution of 2px + 3y = 7. Find p.",
      "n": 2.5,
      "k": "F(10,4)",
      "e": "4p − 3 = 7, so 4p = 10 and p = 2.5."
     },
     {
-     "t": "For what values of p does 4x + py + 8 = 0, 2x + 2y + 2 = 0 have exactly one solution?",
+     "t": "For what values of p does the pair 4x + py + 8 = 0 and 2x + 2y + 2 = 0 have exactly one solution?",
      "o": [
       "p ≠ 4",
       "p = 4",
@@ -211,14 +211,14 @@
      "e": "One solution needs 4/2 ≠ p/2, that is p ≠ 4."
     },
     {
-     "t": "A wheelchair ramp must rise 1 cm per 12 cm across. How long must it be, horizontally, to rise 18 cm (in cm)?",
+     "t": "A wheelchair ramp must rise 1 cm for every 12 cm it goes across. What horizontal distance must it cover to rise 18 cm (in cm)?",
      "n": 216,
      "u": "cm",
      "k": "18*12",
      "e": "Slope 1/12 = 18/L, so L = 18 × 12 = 216 cm."
     },
     {
-     "t": "Ski hills rise 60 m over 70 m (A), 60 m over 110 m (B) and 80 m over 100 m (C). Which order is least steep to steepest?",
+     "t": "Ski hill A rises 60 m over a horizontal distance of 70 m, hill B rises 60 m over 110 m, and hill C rises 80 m over 100 m. Which order goes from the least steep hill to the steepest?",
      "o": [
       "B, C, A",
       "A, C, B",
@@ -228,13 +228,13 @@
      "e": "Slopes: B = 0.55, C = 0.8, A ≈ 0.86."
     },
     {
-     "t": "A fraction becomes 9/11 when 2 is added to its top and bottom, and 5/6 when 3 is added to both. What is its numerator?",
+     "t": "A fraction becomes 9/11 when 2 is added to both its numerator and its denominator, and 5/6 when 3 is added to both. What is its numerator?",
      "n": 7,
      "k": "F(-4*5-(-3)*9,11*5-6*9)",
      "e": "11x − 9y = −4 and 6x − 5y = −3 give x = 7, y = 9: the fraction is 7/9."
     },
     {
-     "t": "Five years ago Nuri was three times Sonu's age; in ten years Nuri will be twice Sonu's age. How old is Nuri now?",
+     "t": "Five years ago, Nuri was three times as old as Sonu. In ten years, Nuri will be twice as old as Sonu. How old is Nuri now, in years?",
      "n": 50,
      "k": "10+2*20",
      "e": "x − 3y = −10 and x − 2y = 10 give y = 20, x = 50."
@@ -255,57 +255,57 @@
   {
    "q": [
     {
-     "t": "Find b so that (a + b)x − 2by = 5a + 2b + 1 and 3x − y = 14 have infinitely many solutions.",
+     "t": "The pair (a + b)x − 2by = 5a + 2b + 1 and 3x − y = 14 has infinitely many solutions. Find b.",
      "n": 1,
      "k": "1",
      "e": "Equal ratios: (a + b)/3 = 2b, so a = 5b; then 2b = (5a + 2b + 1)/14 gives 28b = 27b + 1, so b = 1 (and a = 5)."
     },
     {
-     "t": "Find k so that x + 2y = 3 and (k − 1)x + (k + 1)y = k + 3 are the same line.",
+     "t": "Find the value of k for which x + 2y = 3 and (k − 1)x + (k + 1)y = k + 3 are the same line.",
      "n": 3,
      "k": "3",
      "e": "1/(k − 1) = 2/(k + 1) gives k = 3; check: 2/4 = 3/6."
     },
     {
-     "t": "9 citrons and 7 wood-apples cost 107; 7 citrons and 9 wood-apples cost 101. What does a citron cost?",
+     "t": "9 citrons and 7 wood-apples together cost 107 coins, and 7 citrons and 9 wood-apples cost 101 coins. How many coins does one citron cost?",
      "n": 8,
      "k": "F(13+3,2)",
      "e": "Adding gives x + y = 13; subtracting gives x − y = 3; so x = 8."
     },
     {
-     "t": "A train would take 6 hours less at 6 km/h faster, and 6 hours more at 4 km/h slower. Find the distance (in km).",
+     "t": "A train covers a fixed distance at a steady speed. If it went 6 km/h faster, the journey would take 6 hours less. If it went 4 km/h slower, the journey would take 6 hours more. Find the distance (in km).",
      "n": 720,
      "u": "km",
      "k": "24*30",
      "e": "t − v = 6 and 3v − 2t = 12 give v = 24 km/h and t = 30 h, so the distance is 720 km."
     },
     {
-     "t": "The digits of a two-digit number add to 15, and swapping them makes a number 9 larger. Find the number.",
+     "t": "The digits of a two-digit number add up to 15. Swapping its two digits gives a number that is 9 more. Find the number.",
      "n": 78,
      "k": "10*7+8",
      "e": "x + y = 15 and y − x = 1 give x = 7, y = 8: the number is 78."
     },
     {
-     "t": "In a cyclic quadrilateral ∠A = (x + 7)°, ∠B = (y + 8)°, ∠C = (3y + 23)°, ∠D = (4x + 12)°. Find ∠C in degrees.",
+     "t": "ABCD is a cyclic quadrilateral (its corners lie on a circle, so its opposite angles add up to 180°). ∠A = (x + 7)°, ∠B = (y + 8)°, ∠C = (3y + 23)° and ∠D = (4x + 12)°. Find ∠C in degrees.",
      "n": 143,
      "k": "3*40+23",
      "e": "Opposite angles add to 180°: x + 3y = 150 and 4x + y = 160, so x = 30 and y = 40. Then ∠C = 3 × 40 + 23 = 143°."
     },
     {
-     "t": "A father's age equals the sum of his 4 children's ages. In 20 years their ages will add to twice his. How old is he now?",
+     "t": "A father's age is equal to the sum of the ages of his 4 children. In 20 years, the children's ages will add up to twice his age then. How old is he now, in years?",
      "n": 40,
      "k": "80-40",
      "e": "s = f and s + 80 = 2(f + 20). Each of the 4 children gains 20 years, so f + 80 = 2f + 40 and f = 40."
     },
     {
-     "t": "Phone plan A costs ₹50 + ₹0.20 per minute; plan B costs ₹30 + ₹0.30 per minute. For how many minutes do they cost the same?",
+     "t": "Phone plan A costs ₹50 a month plus ₹0.20 for each minute of calls. Plan B costs ₹30 a month plus ₹0.30 for each minute. For how many minutes of calls in a month do the two plans cost the same?",
      "n": 200,
      "u": "minutes",
      "k": "F(20)/F(1,10)",
      "e": "50 + 0.2t = 30 + 0.3t, so 0.1t = 20 and t = 200."
     },
     {
-     "t": "Jacob's watch reads a minutes past 2; fifteen minutes later it reads b minutes past 3, and a = 6b. What time is it at his second look?",
+     "t": "Jacob looks at his watch and it reads a minutes past 2. Fifteen minutes later he looks again and it reads b minutes past 3. If a = 6b, what time is it at his second look?",
      "o": [
       "3:09",
       "2:54",

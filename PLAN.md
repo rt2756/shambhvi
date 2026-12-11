@@ -2362,6 +2362,39 @@ Brief `tmp/math9p2/BRIEF.md`; children register each chapter (both class 9 manif
   checked by eye. `0.syllabus.md` now lists Part II. Remote Control could not be switched on for P1–P3 (the app needs
   the user at the computer to approve); they ran without it.
 
+### Phase 9 — clarity check, class 9 maths Ch 9–14 (agreed 2026-12-12)
+
+The Phase 3 clarity check, run over the six Part II chapters written in Phase 8.
+
+- [x] Ch 9–14 tests (240 questions) and notes (412 Check yourself + exercise answers)
+  - 2026-12-12: every test stem and notes question read as the student would, and every answer re-solved
+    (computer checks for the gcds, the 100 cm² cuboids and the long sums). **No wrong keys or answers found.**
+  - Tests: **96 stems reworded** and one option made self-contained. The main kinds of change:
+    - Ch 14: 18 numeric stems now name the unit to type (cm², cm³, m²).
+    - Ch 10: set-ups written out: who the averages belong to, the units, and what the weights are. The pool now
+      says to weight each depth by its section's length; plain "mean depth" also fits 5.6.
+    - Ch 13 T3 Q1 asked "which pair is parallel", but x + y = 4 / 2x + 2y = 8 is the same line, so it now asks
+      for "parallel but not the same line". The cyclic-quadrilateral question now states that opposite angles add
+      to 180°.
+    - Ch 9 T4 Q2 said "(same triangle set-up)", leaning on Q1; it now restates the triangle, and the right option
+      names the 60°-80°-40° counterexample.
+    - Ch 12 T4 Q8 (square with corners joined to midpoints) said nothing of how the lines are drawn; it now says
+      which midpoint each corner goes to. T4 Q10 (medians' 6 pieces) now says how the pieces are paired.
+    - Ch 11 stems that named "step 5", "the first divisors algorithm" or "reduction steps" now say what that step
+      or algorithm does.
+    - Ch 14 T4 Q9 (balls in a box) says how the 16 balls sit.
+  - Notes: questions read fine in context. Five small fixes:
+    - Ch 13: two Check-yourself stems repeated their own title ("Equations with the same solutions. Equations with
+      the same solutions."; "Which pairs have solutions? Which pairs have solutions?").
+    - Ch 14 Ex 18 now gives the classroom floor (8 m × 6 m) that its answer uses.
+    - Ch 14 Ex 21 ("volume halved when surface doubled") now states the reading its answer takes: cuboid B has half
+      A's volume and double its surface.
+    - Ch 9 Ex 13 (i) answer notes that n = 0 also gives a non-prime (1), as (iii) already did.
+  - Checks: `check_tests 9` 560 questions, 0 problems; `check_notes class9/math` 0 problems, the same 6 soft
+    warnings as Phase 8. Browser: class9-math Ch 9–14 answers all open (35/96/26/79/101/75 = coverage), 124 figures
+    load, no KaTeX or console errors. Ch 14 Hardest test renders, and the 6 numeric answers typed (48, 3, 2, 20,
+    197.12, 488) all mark right. The saved answers were removed from localStorage afterwards.
+
 ## Later (not agreed yet — ask the user before starting)
 
 - (nothing waiting)
