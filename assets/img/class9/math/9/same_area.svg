@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 438 174" width="438" height="174" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<polygon points="14.0,116.0 218.0,116.0 82.0,48.0" fill="#e3f2fd" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<line x1="82.0" y1="48.0" x2="82.0" y2="116.0" stroke="#43a047" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="5 4"/>
+<polyline points="90.0,116.0 90.0,108.0 82.0,108.0" fill="none" stroke="#263238" stroke-width="1.6"/>
+<text x="116.0" y="136.6" font-size="13" fill="#263238" text-anchor="middle">base 6</text>
+<text x="108.0" y="86.5" font-size="13" fill="#43a047" text-anchor="middle">h 2</text>
+<text x="116.0" y="158.6" font-size="13" fill="#1e88e5" text-anchor="middle" font-weight="bold">area ½ × 6 × 2 = 6</text>
+<polygon points="286.0,116.0 422.0,116.0 320.0,14.0" fill="#fff3e0" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<line x1="320.0" y1="14.0" x2="320.0" y2="116.0" stroke="#43a047" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="5 4"/>
+<polyline points="328.0,116.0 328.0,108.0 320.0,108.0" fill="none" stroke="#263238" stroke-width="1.6"/>
+<text x="354.0" y="136.6" font-size="13" fill="#263238" text-anchor="middle">base 4</text>
+<text x="346.0" y="69.5" font-size="13" fill="#43a047" text-anchor="middle">h 3</text>
+<text x="354.0" y="158.6" font-size="13" fill="#1e88e5" text-anchor="middle" font-weight="bold">area ½ × 4 × 3 = 6</text>
+</svg>

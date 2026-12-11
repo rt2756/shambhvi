@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 826 146" width="826" height="146" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<polygon points="62.6,34.3 181.4,34.3 148.1,105.6 29.4,105.6" fill="#fff8e1" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="62.6" cy="34.3" r="3.6" fill="#263238"/>
+<text x="52.6" y="30.2" font-size="12" fill="#263238" text-anchor="middle" font-weight="bold">A</text>
+<circle cx="181.4" cy="34.3" r="3.6" fill="#263238"/>
+<text x="193.1" y="33.0" font-size="12" fill="#263238" text-anchor="middle" font-weight="bold">B</text>
+<circle cx="148.1" cy="105.6" r="3.6" fill="#263238"/>
+<text x="158.1" y="118.1" font-size="12" fill="#263238" text-anchor="middle" font-weight="bold">C</text>
+<circle cx="29.4" cy="105.6" r="3.6" fill="#263238"/>
+<text x="17.6" y="115.3" font-size="12" fill="#263238" text-anchor="middle" font-weight="bold">D</text>
+<line x1="122.0" y1="27.3" x2="122.0" y2="41.3" stroke="#263238" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="88.7" y1="98.6" x2="88.7" y2="112.6" stroke="#263238" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="53.4" y1="70.6" x2="40.7" y2="64.7" stroke="#263238" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="51.3" y1="75.2" x2="38.6" y2="69.3" stroke="#263238" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="172.1" y1="70.6" x2="159.5" y2="64.7" stroke="#263238" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="170.0" y1="75.2" x2="157.3" y2="69.3" stroke="#263238" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="62.6" y1="34.3" x2="148.1" y2="105.6" stroke="#8a969c" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="4 3"/>
+<text x="106.4" y="129.4" font-size="11" fill="#263238" text-anchor="middle">opposite sides equal</text>
+<polygon points="267.6,34.3 386.4,34.3 353.1,105.6 234.4,105.6" fill="#fff8e1" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="267.6" cy="34.3" r="3.6" fill="#263238"/>
+<text x="257.6" y="30.2" font-size="12" fill="#263238" text-anchor="middle" font-weight="bold">A</text>
+<circle cx="386.4" cy="34.3" r="3.6" fill="#263238"/>
+<text x="398.1" y="33.0" font-size="12" fill="#263238" text-anchor="middle" font-weight="bold">B</text>
+<circle cx="353.1" cy="105.6" r="3.6" fill="#263238"/>
+<text x="363.1" y="118.1" font-size="12" fill="#263238" text-anchor="middle" font-weight="bold">C</text>
+<circle cx="234.4" cy="105.6" r="3.6" fill="#263238"/>
+<text x="222.6" y="115.3" font-size="12" fill="#263238" text-anchor="middle" font-weight="bold">D</text>
+<path d="M260.9,48.8 A16,16 0 0 0 283.6,34.3" fill="none" stroke="#1565c0" stroke-width="1.8"/>
+<text x="284.3" y="65.8" font-size="15" fill="#1565c0" text-anchor="middle">x</text>
+<path d="M359.9,91.1 A16,16 0 0 0 337.1,105.6" fill="none" stroke="#1565c0" stroke-width="1.8"/>
+<text x="336.5" y="84.7" font-size="15" fill="#1565c0" text-anchor="middle">x</text>
+<path d="M370.4,34.3 A16,16 0 0 0 379.6,48.8" fill="none" stroke="#1565c0" stroke-width="1.8"/>
+<text x="360.2" y="56.2" font-size="15" fill="#1565c0" text-anchor="middle">y</text>
+<path d="M250.4,105.6 A16,16 0 0 0 241.1,91.1" fill="none" stroke="#1565c0" stroke-width="1.8"/>
+<text x="260.5" y="94.2" font-size="15" fill="#1565c0" text-anchor="middle">y</text>
+<text x="311.4" y="129.4" font-size="11" fill="#263238" text-anchor="middle">opposite angles equal</text>
+<polygon points="472.6,34.3 591.4,34.3 558.1,105.6 439.4,105.6" fill="#fff8e1" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="472.6" cy="34.3" r="3.6" fill="#263238"/>
+<text x="462.6" y="30.2" font-size="12" fill="#263238" text-anchor="middle" font-weight="bold">A</text>
+<circle cx="591.4" cy="34.3" r="3.6" fill="#263238"/>
+<text x="603.1" y="33.0" font-size="12" fill="#263238" text-anchor="middle" font-weight="bold">B</text>
+<circle cx="558.1" cy="105.6" r="3.6" fill="#263238"/>
+<text x="568.1" y="118.1" font-size="12" fill="#263238" text-anchor="middle" font-weight="bold">C</text>
+<circle cx="439.4" cy="105.6" r="3.6" fill="#263238"/>
+<text x="427.6" y="115.3" font-size="12" fill="#263238" text-anchor="middle" font-weight="bold">D</text>
+<line x1="472.6" y1="34.3" x2="558.1" y2="105.6" stroke="#e53935" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="591.4" y1="34.3" x2="439.4" y2="105.6" stroke="#e53935" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="498.5" y1="46.8" x2="489.5" y2="57.5" stroke="#e53935" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="541.2" y1="82.4" x2="532.3" y2="93.1" stroke="#e53935" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="558.6" y1="57.4" x2="552.7" y2="44.7" stroke="#e53935" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="554.1" y1="59.5" x2="548.1" y2="46.9" stroke="#e53935" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="482.6" y1="93.0" x2="476.7" y2="80.4" stroke="#e53935" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="478.1" y1="95.2" x2="472.1" y2="82.5" stroke="#e53935" stroke-width="1.6" stroke-linecap="round"/>
+<text x="516.4" y="129.4" font-size="11" fill="#263238" text-anchor="middle">diagonals bisect each other</text>
+<polygon points="677.6,34.3 796.4,34.3 763.1,105.6 644.4,105.6" fill="#fff8e1" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="677.6" cy="34.3" r="3.6" fill="#263238"/>
+<text x="667.6" y="30.2" font-size="12" fill="#263238" text-anchor="middle" font-weight="bold">A</text>
+<circle cx="796.4" cy="34.3" r="3.6" fill="#263238"/>
+<text x="808.1" y="33.0" font-size="12" fill="#263238" text-anchor="middle" font-weight="bold">B</text>
+<circle cx="763.1" cy="105.6" r="3.6" fill="#263238"/>
+<text x="773.1" y="118.1" font-size="12" fill="#263238" text-anchor="middle" font-weight="bold">C</text>
+<circle cx="644.4" cy="105.6" r="3.6" fill="#263238"/>
+<text x="632.6" y="115.3" font-size="12" fill="#263238" text-anchor="middle" font-weight="bold">D</text>
+<line x1="737.0" y1="27.3" x2="737.0" y2="41.3" stroke="#263238" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="703.7" y1="98.6" x2="703.7" y2="112.6" stroke="#263238" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="708.9" y1="39.5" x2="716.2" y2="34.3" stroke="#263238" stroke-width="2" stroke-linecap="round"/>
+<line x1="708.9" y1="29.2" x2="716.2" y2="34.3" stroke="#263238" stroke-width="2" stroke-linecap="round"/>
+<line x1="675.6" y1="110.7" x2="683.0" y2="105.6" stroke="#263238" stroke-width="2" stroke-linecap="round"/>
+<line x1="675.6" y1="100.4" x2="683.0" y2="105.6" stroke="#263238" stroke-width="2" stroke-linecap="round"/>
+<line x1="677.6" y1="34.3" x2="763.1" y2="105.6" stroke="#8a969c" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="4 3"/>
+<line x1="796.4" y1="34.3" x2="644.4" y2="105.6" stroke="#8a969c" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="4 3"/>
+<text x="721.4" y="129.4" font-size="11" fill="#263238" text-anchor="middle">one pair equal and parallel</text>
+</svg>

@@ -1,0 +1,361 @@
+{
+  "title": "12. Quadrilaterals",
+  "tests": [
+    {
+      "q": [
+        {
+          "t": "A quadrilateral is called convex when…",
+          "o": [
+            "every internal angle is less than 180°",
+            "it has a pair of parallel sides",
+            "two of its sides cross",
+            "its diagonals are equal"
+          ],
+          "e": "Convex means no dent: all four internal angles are under 180°."
+        },
+        {
+          "t": "Which test tells you a quadrilateral is convex?",
+          "o": [
+            "Its diagonals cross each other",
+            "Two of its sides are equal",
+            "One angle is 90°",
+            "Its sides are all different"
+          ],
+          "e": "A quadrilateral is convex exactly when its two diagonals intersect."
+        },
+        {
+          "t": "How many different names (like ABCD, BCDA, DCBA) does one quadrilateral ABCD have?",
+          "o": [
+            "8",
+            "4",
+            "24",
+            "2"
+          ],
+          "e": "Start at any of 4 corners and go either way round: 4 × 2 = 8."
+        },
+        {
+          "t": "In quadrilateral ABCD, which side is opposite side AB?",
+          "o": [
+            "CD",
+            "BC",
+            "DA",
+            "AC"
+          ],
+          "e": "CD is the only side with no vertex in common with AB."
+        },
+        {
+          "t": "A quadrilateral has both pairs of opposite sides equal. What must it be?",
+          "o": [
+            "A parallelogram",
+            "A rhombus",
+            "A rectangle",
+            "A trapezium that is not a parallelogram"
+          ],
+          "e": "Theorem 2: equal opposite sides make △ABC ≅ △CDA (SSS), which gives the parallel sides."
+        },
+        {
+          "t": "The diagonals of a quadrilateral bisect each other. What must it be?",
+          "o": [
+            "A parallelogram",
+            "A square",
+            "A kite",
+            "A rhombus"
+          ],
+          "e": "Theorem 4: diagonals bisecting each other give congruent triangles (SAS) and alternate angles, so both pairs of sides are parallel."
+        },
+        {
+          "t": "P and Q are the midpoints of sides AB and AC of triangle ABC, and BC = 18 cm. How long is PQ (in cm)?",
+          "n": 9,
+          "k": "18/2",
+          "e": "Midpoint Theorem: PQ is half of BC, 18 ÷ 2 = 9."
+        },
+        {
+          "t": "P and Q are the midpoints of sides AB and AC of triangle ABC. How is PQ placed compared with BC?",
+          "o": [
+            "Parallel to BC",
+            "Perpendicular to BC",
+            "Equal to BC",
+            "Meets BC at its midpoint"
+          ],
+          "e": "The Midpoint Theorem says PQ ∥ BC and PQ = ½BC."
+        },
+        {
+          "t": "The medians of a triangle meet at the centroid. In what ratio does it divide each median (vertex part : other part)?",
+          "o": [
+            "2 : 1",
+            "1 : 1",
+            "1 : 2",
+            "3 : 1"
+          ],
+          "e": "The longer part, from the vertex, is twice the other part."
+        },
+        {
+          "t": "You join the midpoints of the four sides of any quadrilateral in order. What shape do you always get?",
+          "o": [
+            "A parallelogram",
+            "A square",
+            "A rectangle",
+            "A kite"
+          ],
+          "e": "Varignon's theorem: two sides are parallel to one diagonal and two to the other."
+        }
+      ]
+    },
+    {
+      "q": [
+        {
+          "t": "In parallelogram ABCD, ∠A = 65°. Find ∠B (in degrees).",
+          "n": 115,
+          "k": "180-65",
+          "e": "Adjacent angles of a parallelogram add to 180°: 180 − 65 = 115."
+        },
+        {
+          "t": "A quadrilateral has angles 80°, 100°, 80°, 100° in order round the shape. Is it a parallelogram?",
+          "o": [
+            "Yes, both pairs of opposite angles are equal",
+            "No, no angle is 90°",
+            "Only if its sides are equal",
+            "No, the angles add to more than 360°"
+          ],
+          "e": "Theorem 3: equal opposite angles make adjacent angles add to 180°, so opposite sides are parallel."
+        },
+        {
+          "t": "The diagonals of PQRS meet at O with OP = OR = 4 cm, OQ = 3 cm and OS = 5 cm. Is PQRS a parallelogram?",
+          "o": [
+            "No, O is not the midpoint of QS",
+            "Yes, O is the midpoint of PR",
+            "Yes, every quadrilateral is",
+            "Only if PQ = RS"
+          ],
+          "e": "A parallelogram's diagonals bisect each other; here OQ ≠ OS, so it is not one."
+        },
+        {
+          "t": "The sides of triangle ABC are 8 cm, 10 cm and 12 cm. Find the perimeter of the triangle formed by joining the midpoints of its sides (in cm).",
+          "n": 15,
+          "k": "(8+10+12)/2",
+          "e": "Each side of the midpoint triangle is half a side of ABC, so the perimeter is half of 30."
+        },
+        {
+          "t": "G is the centroid of triangle ABC and the median AD is 21 cm. Find AG (in cm).",
+          "n": 14,
+          "k": "21*2/3",
+          "e": "AG is 2 of the 3 equal parts of the median: 2 × 7 = 14."
+        },
+        {
+          "t": "G is the centroid of triangle ABC and BG = 10 cm, where BE is a median. Find GE (in cm).",
+          "n": 5,
+          "k": "10/2",
+          "e": "BG : GE = 2 : 1, so GE = 10 ÷ 2 = 5."
+        },
+        {
+          "t": "A quadrilateral has diagonals of 12 cm and 16 cm. Find the perimeter of the parallelogram formed by the midpoints of its sides (in cm).",
+          "n": 28,
+          "k": "12+16",
+          "e": "Its sides are 6, 8, 6, 8: half the diagonals, so the perimeter is the sum of the diagonals."
+        },
+        {
+          "t": "Which statement is FALSE?",
+          "o": [
+            "A quadrilateral with equal diagonals is a rectangle",
+            "A parallelogram with a right angle is a rectangle",
+            "A parallelogram with equal diagonals is a rectangle",
+            "A quadrilateral whose diagonals bisect each other is a parallelogram"
+          ],
+          "e": "An isosceles trapezium has equal diagonals but is not a rectangle."
+        },
+        {
+          "t": "A quadrilateral has one pair of opposite sides equal and parallel. What can you conclude?",
+          "o": [
+            "It is a parallelogram",
+            "It is a rhombus",
+            "It is a rectangle",
+            "Nothing"
+          ],
+          "e": "Theorem 5: equal and parallel opposite sides make it a parallelogram."
+        },
+        {
+          "t": "In a quadrilateral, AB ∥ DC. Which is true?",
+          "o": [
+            "It must be convex",
+            "It must be non-convex",
+            "It must be a parallelogram",
+            "Its diagonals must be equal"
+          ],
+          "e": "∠A + ∠D = 180° and ∠B + ∠C = 180° (interior angles), so every angle is under 180°."
+        }
+      ]
+    },
+    {
+      "q": [
+        {
+          "t": "P and Q are the midpoints of AB and AC in triangle ABC. PQ = (3x − 2) cm and BC = (5x + 2) cm. Find x.",
+          "n": 6,
+          "k": "6",
+          "e": "BC = 2PQ: 5x + 2 = 6x − 4, so x = 6."
+        },
+        {
+          "t": "ABCD is a trapezium with AB ∥ DC, AB = 10 cm and DC = 16 cm. E and F are the midpoints of AD and BC. Find EF (in cm).",
+          "n": 13,
+          "k": "(10+16)/2",
+          "e": "EF is half the sum of the parallel sides: (10 + 16) ÷ 2 = 13."
+        },
+        {
+          "t": "The angle bisectors of parallelogram ABCD (with AB ≠ BC) meet in pairs at P, Q, R, S. What is each angle of PQRS (in degrees)?",
+          "n": 90,
+          "k": "180 - 180/2",
+          "e": "½∠A + ½∠B = 90°, so the third angle of each small triangle is 90°: PQRS is a rectangle."
+        },
+        {
+          "t": "The diagonals of a quadrilateral bisect each other at right angles. What must it be?",
+          "o": [
+            "A rhombus",
+            "A rectangle",
+            "A kite that is not a rhombus",
+            "A trapezium"
+          ],
+          "e": "Bisecting each other makes it a parallelogram; perpendicular then makes adjacent sides equal."
+        },
+        {
+          "t": "Self-intersecting ABCD has sides AB and CD crossing at E, with ∠AED = 150°. What is ∠A + ∠B + ∠C + ∠D?",
+          "o": [
+            "60°",
+            "360°",
+            "300°",
+            "150°"
+          ],
+          "e": "Sum = 360° − 2∠AED = 360 − 300 = 60°."
+        },
+        {
+          "t": "Can a regular pentagon tile the plane?",
+          "o": [
+            "No, 108° does not divide 360° exactly",
+            "Yes, three fit round a point",
+            "Yes, like squares",
+            "Only if it is large"
+          ],
+          "e": "Three pentagons make 324° and four make 432°; neither is 360°."
+        },
+        {
+          "t": "A straight segment on ruled paper (equally spaced lines) has its ends on two lines 6 gaps apart. How many gaps from either end is the ruled line through its midpoint?",
+          "n": 3,
+          "k": "6/2",
+          "e": "The middle ruled line, 3 gaps from each end, bisects it (converse of the Midpoint Theorem)."
+        },
+        {
+          "t": "In triangle ABC, M and N are midpoints of AB and AC, and D is any point on BC. What does MN do to AD?",
+          "o": [
+            "It bisects AD",
+            "It is perpendicular to AD",
+            "It does not meet AD",
+            "It cuts off one third of AD"
+          ],
+          "e": "In △ABD, MN passes through the midpoint of AB parallel to BD, so it bisects AD (Theorem 7)."
+        },
+        {
+          "t": "A quadrilateral has three sides 3, 4 and 9. Which could be the fourth side?",
+          "o": [
+            "5",
+            "1",
+            "2",
+            "20"
+          ],
+          "e": "The longest side must be less than the sum of the other three; 9 < 3 + 4 + 5 = 12 works, 9 < 3 + 4 + 2 fails."
+        },
+        {
+          "t": "In a quadrilateral ABCD, ∠A = ∠C. Where can a dent (reflex angle) be?",
+          "o": [
+            "Only at B or D",
+            "Only at A or C",
+            "Anywhere",
+            "It cannot have a dent"
+          ],
+          "e": "A dent at A would make ∠C reflex too, and two reflex angles add to more than 360°."
+        }
+      ]
+    },
+    {
+      "q": [
+        {
+          "t": "A quadrilateral has diagonals that are equal and perpendicular, each 10 cm long. Its Varignon parallelogram is then a square. Find the side of that square (in cm).",
+          "n": 5,
+          "k": "10/2",
+          "e": "Each side of the Varignon parallelogram is half a diagonal: 10 ÷ 2 = 5."
+        },
+        {
+          "t": "ABCD is a trapezium with parallel sides AD = 3 cm and BC = 5 cm, and EF joins the midpoints of the other two sides. If the area of the top part AEFD is 21 cm², find the area of the bottom part EBCF (in cm²).",
+          "n": 27,
+          "k": "21*9/7",
+          "e": "EF = 4 and both parts have the same height, so the areas are in the ratio (3+4) : (4+5) = 7 : 9; 21 × 9/7 = 27."
+        },
+        {
+          "t": "In triangle ABC, P on AB and Q on AC with PQ ∥ BC. AP = 2 cm, PB = 3 cm and AQ = 4 cm. Find QC (in cm).",
+          "n": 6,
+          "k": "4*3/2",
+          "e": "Parallel lines cut the sides in the same ratio: AQ : QC = 2 : 3, so QC = 4 × 3/2 = 6."
+        },
+        {
+          "t": "How many diagonals does a 10-sided polygon have?",
+          "n": 35,
+          "k": "10*7/2",
+          "e": "n(n − 3)/2 = 10 × 7 / 2 = 35."
+        },
+        {
+          "t": "What is the sum of the interior angles of a (flat, non-crossing) 9-sided polygon (in degrees)?",
+          "n": 1260,
+          "k": "7*180",
+          "e": "(n − 2) × 180 = 7 × 180 = 1260."
+        },
+        {
+          "t": "Four points in a plane, no three on a line, are the corners of a convex shape. Of the 3 quadrilaterals they form, how many are self-intersecting?",
+          "o": [
+            "2",
+            "0",
+            "1",
+            "3"
+          ],
+          "e": "One order goes round the outside (convex); the other two use crossing segments as sides."
+        },
+        {
+          "t": "Four points in a plane, no three on a line, with one inside the triangle of the other three. How many of the 3 quadrilaterals they form are convex?",
+          "o": [
+            "0",
+            "1",
+            "2",
+            "3"
+          ],
+          "e": "All three have a dent at the inside point, so none is convex (and none crosses)."
+        },
+        {
+          "t": "In a square with corners joined to side midpoints so that four lines enclose a small square in the middle, what fraction of the big square is the small square?",
+          "o": [
+            "1/5",
+            "1/4",
+            "1/3",
+            "2/9"
+          ],
+          "e": "With side 2, the strip between two parallel lines has area 2 and slant length √5, so the small square has side 2/√5 and area 4/5, which is 1/5 of 4."
+        },
+        {
+          "t": "P is the midpoint of AB in triangle ABC and Q is on AC with PQ = ½BC. Which is true?",
+          "o": [
+            "Q need not be the midpoint of AC",
+            "Q must be the midpoint of AC",
+            "PQ must be parallel to BC",
+            "Q must be at C"
+          ],
+          "e": "A circle about P of radius ½BC can meet AC at the midpoint and at a second point."
+        },
+        {
+          "t": "The 6 small triangles made by the three medians of triangle ABC are re-assembled into 3 congruent triangles. What are the sides of each (M is the centroid)?",
+          "o": [
+            "AM, BM and CM",
+            "AB/2, BC/2 and CA/2",
+            "the three medians",
+            "AB, BC and CA"
+          ],
+          "e": "Two pieces at a midpoint P make a triangle with sides 2MP = AM, MC and BM."
+        }
+      ]
+    }
+  ]
+}

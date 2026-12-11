@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 532 150" width="532" height="150" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<line x1="79.6" y1="14.0" x2="79.6" y2="92.0" stroke="#cfd8dc" stroke-width="1" stroke-linecap="round"/>
+<text x="79.6" y="109.8" font-size="11" fill="#263238" text-anchor="middle">0</text>
+<line x1="149.6" y1="14.0" x2="149.6" y2="92.0" stroke="#cfd8dc" stroke-width="1" stroke-linecap="round"/>
+<text x="149.6" y="109.8" font-size="11" fill="#263238" text-anchor="middle">50</text>
+<line x1="219.6" y1="14.0" x2="219.6" y2="92.0" stroke="#cfd8dc" stroke-width="1" stroke-linecap="round"/>
+<text x="219.6" y="109.8" font-size="11" fill="#263238" text-anchor="middle">100</text>
+<line x1="289.6" y1="14.0" x2="289.6" y2="92.0" stroke="#cfd8dc" stroke-width="1" stroke-linecap="round"/>
+<text x="289.6" y="109.8" font-size="11" fill="#263238" text-anchor="middle">150</text>
+<line x1="359.6" y1="14.0" x2="359.6" y2="92.0" stroke="#cfd8dc" stroke-width="1" stroke-linecap="round"/>
+<text x="359.6" y="109.8" font-size="11" fill="#263238" text-anchor="middle">200</text>
+<line x1="429.6" y1="14.0" x2="429.6" y2="92.0" stroke="#cfd8dc" stroke-width="1" stroke-linecap="round"/>
+<text x="429.6" y="109.8" font-size="11" fill="#263238" text-anchor="middle">250</text>
+<line x1="499.6" y1="14.0" x2="499.6" y2="92.0" stroke="#cfd8dc" stroke-width="1" stroke-linecap="round"/>
+<text x="499.6" y="109.8" font-size="11" fill="#263238" text-anchor="middle">300</text>
+<text x="71.6" y="37.2" font-size="12" fill="#263238" text-anchor="end" font-weight="bold">Home</text>
+<polygon points="79.6,46.0 166.4,46.0 166.4,20.0 79.6,20.0" fill="#1e88e5" stroke="#ffffff" stroke-width="2" stroke-linejoin="round"/>
+<text x="123.0" y="36.9" font-size="11" fill="#ffffff" text-anchor="middle" font-weight="bold">62</text>
+<polygon points="166.4,46.0 306.4,46.0 306.4,20.0 166.4,20.0" fill="#e53935" stroke="#ffffff" stroke-width="2" stroke-linejoin="round"/>
+<text x="236.4" y="36.9" font-size="11" fill="#ffffff" text-anchor="middle" font-weight="bold">100</text>
+<polygon points="306.4,46.0 351.2,46.0 351.2,20.0 306.4,20.0" fill="#fbc02d" stroke="#ffffff" stroke-width="2" stroke-linejoin="round"/>
+<text x="328.8" y="36.9" font-size="11" fill="#263238" text-anchor="middle" font-weight="bold">32</text>
+<text x="359.2" y="37.2" font-size="12" fill="#263238" text-anchor="start" font-weight="bold">194</text>
+<text x="71.6" y="77.2" font-size="12" fill="#263238" text-anchor="end" font-weight="bold">Overseas</text>
+<polygon points="79.6,86.0 320.4,86.0 320.4,60.0 79.6,60.0" fill="#1e88e5" stroke="#ffffff" stroke-width="2" stroke-linejoin="round"/>
+<text x="200.0" y="76.8" font-size="11" fill="#ffffff" text-anchor="middle" font-weight="bold">172</text>
+<polygon points="320.4,86.0 389.0,86.0 389.0,60.0 320.4,60.0" fill="#e53935" stroke="#ffffff" stroke-width="2" stroke-linejoin="round"/>
+<text x="354.7" y="76.8" font-size="11" fill="#ffffff" text-anchor="middle" font-weight="bold">49</text>
+<polygon points="389.0,86.0 488.4,86.0 488.4,60.0 389.0,60.0" fill="#fbc02d" stroke="#ffffff" stroke-width="2" stroke-linejoin="round"/>
+<text x="438.7" y="76.8" font-size="11" fill="#263238" text-anchor="middle" font-weight="bold">71</text>
+<text x="496.4" y="77.2" font-size="12" fill="#263238" text-anchor="start" font-weight="bold">292</text>
+<polygon points="79.6,136.0 91.6,136.0 91.6,124.0 79.6,124.0" fill="#1e88e5" stroke="#ffffff" stroke-width="2" stroke-linejoin="round"/>
+<text x="96.6" y="134.2" font-size="12" fill="#263238" text-anchor="start">Test</text>
+<polygon points="141.4,136.0 153.4,136.0 153.4,124.0 141.4,124.0" fill="#e53935" stroke="#ffffff" stroke-width="2" stroke-linejoin="round"/>
+<text x="158.4" y="134.2" font-size="12" fill="#263238" text-anchor="start">ODI</text>
+<polygon points="196.3,136.0 208.3,136.0 208.3,124.0 196.3,124.0" fill="#fbc02d" stroke="#ffffff" stroke-width="2" stroke-linejoin="round"/>
+<text x="213.3" y="134.2" font-size="12" fill="#263238" text-anchor="start">T20</text>
+</svg>

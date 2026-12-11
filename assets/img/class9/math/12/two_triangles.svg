@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 382 212" width="382" height="212" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<polygon points="78.9,39.0 123.9,179.0 218.9,179.0" fill="#e3f2fd" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="78.9,39.0 53.9,109.0 123.9,179.0" fill="#c8e6c9" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="53.9,109.0 28.9,179.0 123.9,179.0" fill="#ffe0b2" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="78.9" cy="39.0" r="3.6" fill="#263238"/>
+<text x="74.8" y="31.2" font-size="13" fill="#263238" text-anchor="middle" font-weight="bold">A</text>
+<circle cx="28.9" cy="179.0" r="3.6" fill="#263238"/>
+<text x="17.9" y="190.5" font-size="13" fill="#263238" text-anchor="middle" font-weight="bold">B</text>
+<circle cx="218.9" cy="179.0" r="3.6" fill="#263238"/>
+<text x="230.8" y="189.0" font-size="13" fill="#263238" text-anchor="middle" font-weight="bold">C</text>
+<circle cx="123.9" cy="179.0" r="3.6" fill="#263238"/>
+<text x="127.7" y="196.1" font-size="13" fill="#263238" text-anchor="middle" font-weight="bold">P</text>
+<circle cx="53.9" cy="109.0" r="3.6" fill="#263238"/>
+<text x="41.7" y="109.1" font-size="13" fill="#263238" text-anchor="middle" font-weight="bold">N</text>
+<polygon points="318.9,39.0 293.9,109.0 363.9,179.0" fill="#c8e6c9" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="318.9,39.0 223.9,39.0 293.9,109.0" fill="#ffe0b2" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="318.9" cy="39.0" r="3.6" fill="#263238"/>
+<text x="318.9" y="30.6" font-size="13" fill="#263238" text-anchor="middle" font-weight="bold">A</text>
+<circle cx="293.9" cy="109.0" r="3.6" fill="#263238"/>
+<text x="281.7" y="118.0" font-size="13" fill="#263238" text-anchor="middle" font-weight="bold">N</text>
+<circle cx="363.9" cy="179.0" r="3.6" fill="#263238"/>
+<text x="363.9" y="196.6" font-size="13" fill="#263238" text-anchor="middle" font-weight="bold">P</text>
+<circle cx="223.9" cy="39.0" r="3.6" fill="#263238"/>
+<text x="210.9" y="43.5" font-size="13" fill="#263238" text-anchor="middle" font-weight="bold">P′</text>
+</svg>

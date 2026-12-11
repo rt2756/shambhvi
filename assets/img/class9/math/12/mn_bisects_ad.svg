@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 249 221" width="249" height="221" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<line x1="89.3" y1="38.5" x2="29.3" y2="188.5" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="29.3" y1="188.5" x2="219.3" y2="188.5" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="219.3" y1="188.5" x2="89.3" y2="38.5" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="89.3" y1="38.5" x2="99.3" y2="188.5" stroke="#1e88e5" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="59.3" y1="113.5" x2="154.3" y2="113.5" stroke="#43a047" stroke-width="2" stroke-linecap="round"/>
+<line x1="98.7" y1="75.5" x2="84.8" y2="76.4" stroke="#e53935" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="103.7" y1="150.5" x2="89.8" y2="151.4" stroke="#e53935" stroke-width="1.6" stroke-linecap="round"/>
+<circle cx="89.3" cy="38.5" r="3.6" fill="#263238"/>
+<text x="85.5" y="30.6" font-size="13" fill="#263238" text-anchor="middle" font-weight="bold">A</text>
+<circle cx="29.3" cy="188.5" r="3.6" fill="#263238"/>
+<text x="17.9" y="199.4" font-size="13" fill="#263238" text-anchor="middle" font-weight="bold">B</text>
+<circle cx="219.3" cy="188.5" r="3.6" fill="#263238"/>
+<text x="230.9" y="198.9" font-size="13" fill="#263238" text-anchor="middle" font-weight="bold">C</text>
+<circle cx="99.3" cy="188.5" r="3.6" fill="#263238"/>
+<text x="94.4" y="205.1" font-size="13" fill="#263238" text-anchor="middle" font-weight="bold">D</text>
+<circle cx="59.3" cy="113.5" r="3.6" fill="#263238"/>
+<text x="47.3" y="113.0" font-size="13" fill="#263238" text-anchor="middle" font-weight="bold">M</text>
+<circle cx="154.3" cy="113.5" r="3.6" fill="#263238"/>
+<text x="164.8" y="110.5" font-size="13" fill="#263238" text-anchor="middle" font-weight="bold">N</text>
+<circle cx="94.3" cy="113.5" r="3.6" fill="#263238"/>
+<text x="107.4" y="113.2" font-size="13" fill="#263238" text-anchor="middle" font-weight="bold">K</text>
+</svg>

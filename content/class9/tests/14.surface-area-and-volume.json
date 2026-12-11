@@ -1,0 +1,53 @@
+{
+  "title": "14. Math of Space: Surface Area and Volume",
+  "tests": [
+    { "q": [
+      { "t": "A cuboid measures 5 cm × 4 cm × 3 cm. What is its volume?", "n": 60, "u": "cm³", "k": "5*4*3", "e": "Volume = length × width × height = 5 × 4 × 3." },
+      { "t": "What is the total surface area of a cube of side 3 cm?", "n": 54, "u": "cm²", "k": "6*3**2", "e": "Six square faces, each 3 × 3 = 9 cm²: 6 × 9 = 54." },
+      { "t": "Which formula gives the volume of a cone of base radius r and height h?", "o": ["⅓πr²h", "πr²h", "⅔πr³", "πrl"], "e": "A cone holds one third of the cylinder with the same base and height." },
+      { "t": "A cylinder has radius 7 cm and height 10 cm. Taking π = 22/7, what is its curved surface area?", "n": 440, "u": "cm²", "k": "2*F(22,7)*7*10", "e": "CSA = 2πrh = 2 × 22/7 × 7 × 10 = 440 — the side unrolls into a 2πr by h rectangle." },
+      { "t": "Which formula gives the surface area of a sphere of radius r?", "o": ["4πr²", "2πr²", "3πr²", "⁴⁄₃πr³"], "e": "Archimedes: it equals the curved surface of the snug cylinder, 2πr × 2r = 4πr²." },
+      { "t": "A cube has volume 27 cm³. How long is each side?", "n": 3, "u": "cm", "k": "3", "e": "3 × 3 × 3 = 27, so the side is ∛27 = 3." },
+      { "t": "How many cubic centimetres make 1 litre?", "n": 1000, "u": "cm³", "e": "1 litre = 1000 cm³ (a cube 10 cm on each side)." },
+      { "t": "A cone has base radius 3 cm and height 4 cm. What is its slant height?", "n": 5, "u": "cm", "e": "l² = h² + r² = 16 + 9 = 25, so l = 5 (Baudhāyana–Pythagoras)." },
+      { "t": "Which formula gives the volume of a hemisphere of radius r?", "o": ["⅔πr³", "⁴⁄₃πr³", "2πr²", "⅓πr³"], "e": "Half of the sphere's ⁴⁄₃πr³." },
+      { "t": "A right triangle is spun once round one of its two shorter sides. What solid does it sweep out?", "o": ["A cone", "A cylinder", "A sphere", "A pyramid"], "e": "The leg becomes the height, the other leg the base radius, the hypotenuse the slant side." }
+    ] },
+    { "q": [
+      { "t": "A closed box measures 10 cm × 6 cm × 4 cm. What is its total surface area?", "n": 248, "u": "cm²", "k": "2*(10*6+6*4+4*10)", "e": "2(lw + wh + hl) = 2(60 + 24 + 40) = 248." },
+      { "t": "A cylinder has radius 7 cm and height 10 cm. Taking π = 22/7, what is its volume?", "n": 1540, "u": "cm³", "k": "F(22,7)*7**2*10", "e": "πr²h = 22/7 × 49 × 10 = 154 × 10." },
+      { "t": "A cone has base radius 7 cm and slant height 25 cm. Taking π = 22/7, what is its curved surface area?", "n": 550, "u": "cm²", "k": "F(22,7)*7*25", "e": "CSA = πrl = 22/7 × 7 × 25." },
+      { "t": "A ball has radius 7 cm. Taking π = 22/7, what is its surface area?", "n": 616, "u": "cm²", "k": "4*F(22,7)*7**2", "e": "4πr² = 4 × 22/7 × 49 = 4 × 154." },
+      { "t": "A cylinder holds 300 cm³. A cone has the same base radius and the same height. How much does the cone hold?", "n": 100, "u": "cm³", "k": "F(300,3)", "e": "A cone holds exactly one third of the matching cylinder." },
+      { "t": "A solid hemisphere has radius 21 cm. Taking π = 22/7, what is its total surface area?", "n": 4158, "u": "cm²", "k": "3*F(22,7)*21**2", "e": "Curved 2πr² plus the flat circle πr² makes 3πr² = 3 × 1386." },
+      { "t": "How many cubes of side 20 cm can be packed into a cubical box of side 2 m?", "n": 1000, "k": "(200//20)**3", "e": "2 m = 200 cm; 200 ÷ 20 = 10 along each edge, so 10 × 10 × 10." },
+      { "t": "A closed cylindrical tin has radius 7 cm and height 3 cm. Taking π = 22/7, what is its total surface area?", "n": 440, "u": "cm²", "k": "2*F(22,7)*7*(3+7)", "e": "2πr(h + r) = 2 × 22/7 × 7 × 10 = 440 — the side plus two circular ends." },
+      { "t": "A cone has base radius 6 cm and height 8 cm. Taking π = 3.14, what is its curved surface area?", "n": 188.4, "u": "cm²", "k": "F('3.14')*6*10", "e": "First l = √(64 + 36) = 10, then πrl = 3.14 × 6 × 10." },
+      { "t": "What is the volume of a sphere of radius 3 cm?", "o": ["36π cm³", "27π cm³", "12π cm³", "108π cm³"], "e": "⁴⁄₃π × 27 = 36π." }
+    ] },
+    { "q": [
+      { "t": "The three faces of a cuboid that meet at one corner have areas 6 cm², 15 cm² and 10 cm². What is its volume?", "n": 30, "u": "cm³", "e": "lw × wh × hl = (lwh)² = 900, so lwh = 30 (the edges are 2, 3 and 5)." },
+      { "t": "A 4 cm cube is painted on all faces and cut into 1 cm cubes. How many small cubes have exactly two painted faces?", "n": 24, "k": "12*(4-2)", "e": "They lie on the 12 edges but not at the corners: 12 × (4 − 2) = 24." },
+      { "t": "The radius of a cylinder is doubled and its height stays the same. How many times as large does its volume become?", "n": 4, "k": "2**2", "e": "Volume πr²h has the radius squared: 2² = 4." },
+      { "t": "A cone-shaped cup, point down, is filled with water to half its depth. What fraction of the cup is full?", "o": ["1/8", "1/2", "1/4", "1/3"], "e": "The water is a cone with half the height and half the radius: ½ × ½ × ½ = ⅛." },
+      { "t": "The radius of a sphere is increased by 10%. By what percentage does its volume increase?", "n": 33.1, "u": "%", "k": "(F('1.1')**3-1)*100", "e": "1.1³ = 1.331, so the volume grows by 33.1%." },
+      { "t": "A solid metal cube of side 12 cm is melted and made into solid rods of radius 2 cm and height 12 cm (π = 22/7). How many complete rods can be made?", "n": 11, "k": "int(12**3/(F(22,7)*4*12))", "e": "1728 ÷ (22/7 × 4 × 12) = 1728 ÷ 150.86 ≈ 11.45, so 11 complete rods." },
+      { "t": "Two solid spheres of the same metal: one weighs 8 times as much as the other. What is the ratio of their radii?", "o": ["2 : 1", "8 : 1", "4 : 1", "√8 : 1"], "e": "8 times the weight means 8 times the volume; volume goes as r³ and 2³ = 8." },
+      { "t": "A joker's cap is a cone of base radius 7 cm and height 24 cm. Taking π = 22/7, how much sheet does one cap need?", "n": 550, "u": "cm²", "e": "l = √(576 + 49) = 25; a cap has no base, so πrl = 22/7 × 7 × 25." },
+      { "t": "A cube has volume 64 cm³. What is its total surface area?", "n": 96, "u": "cm²", "k": "6*4**2", "e": "Side ∛64 = 4, so 6 × 4² = 96." },
+      { "t": "The length of a cuboid with dimensions l, w, h is increased by 1 unit. By how much does its volume increase?", "o": ["wh", "lw", "1", "lwh + 1"], "e": "(l + 1)wh − lwh = wh: a new slab 1 unit thick on the w × h end." }
+    ] },
+    { "q": [
+      { "t": "A glass of radius 4 cm has water at 16 cm. How many marbles of radius 1 cm must be dropped in to raise the water to 20 cm?", "n": 48, "k": "F(16*4, F(4,3))", "e": "Water must rise 4 cm: π × 16 × 4 = 64π. One marble is ⁴⁄₃π, and 64 ÷ ⁴⁄₃ = 48." },
+      { "t": "A string is tight round a sphere's equator. A second string, 1 m longer, forms a circle the same height above the surface everywhere. How high is it?", "o": ["About 16 cm, whatever the size of the sphere", "About 1 mm on the Earth, more on a volleyball", "About 1 m", "About 50 cm"], "e": "2π(R + h) − 2πR = 1 gives h = 1/(2π) ≈ 0.16 m; R cancels out." },
+      { "t": "A sphere of radius 5 cm has five times the surface area of the curved surface of a cone of base radius 4 cm. What is the height of the cone?", "n": 3, "u": "cm", "e": "4π × 25 = 100π, so the cone's πrl = 20π, l = 5; then h = √(25 − 16) = 3." },
+      { "t": "A square pyramid sits inside a cylinder of radius r and height h, its base corners on the cylinder's base circle and its apex on the top. What is the ratio of the pyramid's volume to the cylinder's?", "o": ["2 : 3π", "1 : 3", "2 : π", "1 : 3π"], "e": "The square's diagonal is 2r, so its area is 2r²; ⅓ × 2r² × h : πr²h = 2 : 3π." },
+      { "t": "How many different cuboids with whole-number edges (in cm, not counting the same box turned round) have a total surface area of exactly 100 cm²?", "n": 2, "e": "ab + bc + ca = 50 gives only 1 × 2 × 16 and 2 × 4 × 7." },
+      { "t": "The radius of a sphere is increased by x% and its volume increases by 72.8%. What is x?", "n": 20, "k": "20", "e": "(1 + x/100)³ = 1.728 = 1.2³, so x = 20." },
+      { "t": "The radius of a cylinder is increased by 10%. By about what percentage must its height be decreased to keep the volume the same?", "o": ["About 17.4%", "10%", "About 21%", "About 8.3%"], "e": "1.21 × (1 − x/100) = 1 gives x = 2100/121 ≈ 17.4." },
+      { "t": "A hemispherical dome has a base circumference of 35.2 m. Taking π = 22/7, what is its curved surface area?", "n": 197.12, "u": "m²", "k": "2*F(22,7)*F('5.6')**2", "e": "2πr = 35.2 gives r = 5.6 m; curved surface 2πr² = 197.12 m²." },
+      { "t": "16 metal balls of radius 2 cm fill a box 16 cm × 8 cm × 8 cm, which is then topped up with liquid. Taking π = 22/7, about how much liquid is needed, to the nearest cm³?", "n": 488, "k": "round(16*8*8 - 16*F(4,3)*F(22,7)*8)", "e": "1024 − 16 × ⁴⁄₃π × 8 ≈ 1024 − 536.4 ≈ 488." },
+      { "t": "What fraction of the smallest cylinder that encloses a sphere does the sphere fill?", "o": ["2/3", "1/2", "3/4", "1/3"], "e": "⁴⁄₃πr³ ÷ (πr² × 2r) = ⁴⁄₃ ÷ 2 = ⅔ (Archimedes)." }
+    ] }
+  ]
+}

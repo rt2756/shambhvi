@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 573 182" width="573" height="182" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<polygon points="14.0,148.0 112.0,148.0 112.0,64.0" fill="#e3f2fd" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="112.0,140.0 104.0,140.0 104.0,148.0" fill="none" stroke="#263238" stroke-width="1.6"/>
+<text x="63.0" y="166.2" font-size="12" fill="#263238" text-anchor="middle">70 m</text>
+<text x="118.0" y="110.2" font-size="12" fill="#263238" text-anchor="start">60 m</text>
+<text x="63.0" y="58.9" font-size="14" fill="#263238" text-anchor="middle" font-weight="bold">A</text>
+<polygon points="172.0,148.0 326.0,148.0 326.0,64.0" fill="#e3f2fd" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="326.0,140.0 318.0,140.0 318.0,148.0" fill="none" stroke="#263238" stroke-width="1.6"/>
+<text x="249.0" y="166.2" font-size="12" fill="#263238" text-anchor="middle">110 m</text>
+<text x="332.0" y="110.2" font-size="12" fill="#263238" text-anchor="start">60 m</text>
+<text x="249.0" y="58.9" font-size="14" fill="#263238" text-anchor="middle" font-weight="bold">B</text>
+<polygon points="386.0,148.0 526.0,148.0 526.0,36.0" fill="#e3f2fd" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="526.0,140.0 518.0,140.0 518.0,148.0" fill="none" stroke="#263238" stroke-width="1.6"/>
+<text x="456.0" y="166.2" font-size="12" fill="#263238" text-anchor="middle">100 m</text>
+<text x="532.0" y="96.2" font-size="12" fill="#263238" text-anchor="start">80 m</text>
+<text x="456.0" y="30.9" font-size="14" fill="#263238" text-anchor="middle" font-weight="bold">C</text>
+</svg>

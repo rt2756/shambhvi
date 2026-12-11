@@ -1,0 +1,330 @@
+{
+ "title": "13. Two Variables, One Line",
+ "tests": [
+  {
+   "q": [
+    {
+     "t": "Which of these is a linear equation in two variables?",
+     "o": [
+      "3x − 2y = 7",
+      "x² + y = 4",
+      "xy = 6",
+      "1/x + y = 2"
+     ],
+     "e": "Each variable appears alone to the power 1. The others have x², xy or 1/x."
+    },
+    {
+     "t": "Write 5x = 3y + 4 in standard form ax + by + c = 0.",
+     "o": [
+      "5x − 3y − 4 = 0",
+      "5x + 3y + 4 = 0",
+      "5x − 3y + 4 = 0",
+      "3y − 5x = 4"
+     ],
+     "e": "Subtract 3y and 4 from both sides so everything is on the left."
+    },
+    {
+     "t": "Is (2, 3) a solution of 3x + 2y = 12?",
+     "o": [
+      "Yes, because 6 + 6 = 12",
+      "No, because 3 + 2 ≠ 12",
+      "No, because 2 + 3 = 5",
+      "Only if x and y are swapped"
+     ],
+     "e": "Put x = 2 and y = 3 into the equation: 3 × 2 + 2 × 3 = 12, which matches the right-hand side."
+    },
+    {
+     "t": "The point (4, k) lies on 2x + y = 11. Find k.",
+     "n": 3,
+     "k": "11-2*4",
+     "e": "2 × 4 + k = 11, so k = 3."
+    },
+    {
+     "t": "Where does 4x + 3y = 12 cross the x-axis? Give the x-coordinate.",
+     "n": 3,
+     "k": "F(12,4)",
+     "e": "On the x-axis y = 0, so 4x = 12 and x = 3."
+    },
+    {
+     "t": "How many solutions does x + y = 10 have?",
+     "o": [
+      "Infinitely many",
+      "Exactly one",
+      "Exactly ten",
+      "None"
+     ],
+     "e": "Every x has a partner y = 10 − x, and there are infinitely many choices of x."
+    },
+    {
+     "t": "Find the slope of the line through (1, 2) and (3, 8).",
+     "n": 3,
+     "k": "F(8-2,3-1)",
+     "e": "Rise 8 − 2 = 6 over run 3 − 1 = 2: slope 6/2 = 3."
+    },
+    {
+     "t": "What is the slope of y = −4x + 7?",
+     "n": -4,
+     "k": "-4",
+     "e": "In y = mx + d the slope is m, the number multiplying x."
+    },
+    {
+     "t": "What is the slope of the horizontal line y = 3?",
+     "o": [
+      "0",
+      "3",
+      "Undefined",
+      "1"
+     ],
+     "e": "Every point has y = 3, so the rise between any two points is 0 and the slope is 0."
+    },
+    {
+     "t": "Solve x + y = 9 and x − y = 3.",
+     "o": [
+      "x = 6, y = 3",
+      "x = 3, y = 6",
+      "x = 12, y = −3",
+      "x = 9, y = 0"
+     ],
+     "e": "Add the equations: 2x = 12, so x = 6, then y = 9 − 6 = 3."
+    }
+   ]
+  },
+  {
+   "q": [
+    {
+     "t": "For 3x − 5y + 15 = 0, what are a, b and c?",
+     "o": [
+      "a = 3, b = −5, c = 15",
+      "a = 3, b = 5, c = 15",
+      "a = 3, b = −5, c = −15",
+      "a = −5, b = 3, c = 15"
+     ],
+     "e": "Read the numbers in front of x and y and the constant, keeping their signs."
+    },
+    {
+     "t": "(−3, 4) is a solution of 3ax + 4y = −2. Find a.",
+     "n": 2,
+     "k": "F(-2-16,-9)",
+     "e": "3a(−3) + 16 = −2, so −9a = −18 and a = 2."
+    },
+    {
+     "t": "Find the slope of the line through (−4, 5) and (−1, 2).",
+     "n": -1,
+     "k": "F(2-5,-1+4)",
+     "e": "(2 − 5)/(−1 − (−4)) = −3/3 = −1. The line goes down to the right."
+    },
+    {
+     "t": "Find the slope of 2x + 5y = 10.",
+     "n": -0.4,
+     "k": "F(-2,5)",
+     "e": "Rearranged: y = −(2/5)x + 2, so the slope is −2/5 = −0.4. In general it is −a/b."
+    },
+    {
+     "t": "A ramp rises 2.5 m over a run of 4 m. Find its slope as a decimal.",
+     "n": 0.625,
+     "k": "F(25,10)/4",
+     "e": "Slope = rise ÷ run = 2.5 ÷ 4 = 0.625."
+    },
+    {
+     "t": "How many solutions does the pair 2x + 3y = 9, 4x + 6y = 18 have?",
+     "o": [
+      "Infinitely many",
+      "Exactly one",
+      "None",
+      "Exactly two"
+     ],
+     "e": "The second equation is double the first, so they are the same line: every point on it is a solution."
+    },
+    {
+     "t": "How many solutions does the pair x + 2y = 4, 2x + 4y = 12 have?",
+     "o": [
+      "None",
+      "Exactly one",
+      "Infinitely many",
+      "Exactly two"
+     ],
+     "e": "1/2 = 2/4 but 4/12 = 1/3: equal x and y ratios, a different constant ratio, so the lines are parallel."
+    },
+    {
+     "t": "Solve 2x + y = 7 and x − y = 2.",
+     "o": [
+      "x = 3, y = 1",
+      "x = 1, y = 5",
+      "x = 2, y = 3",
+      "x = 3, y = −1"
+     ],
+     "e": "Add: 3x = 9, so x = 3, then y = 7 − 6 = 1. Check: 3 − 1 = 2."
+    },
+    {
+     "t": "Two angles of a triangle are x° and 4x°, and the third is 50°. Find x.",
+     "n": 26,
+     "k": "F(130,5)",
+     "e": "x + 4x + 50 = 180, so 5x = 130 and x = 26."
+    },
+    {
+     "t": "The sum of two numbers is 25 and their difference is 11. Find the larger number.",
+     "n": 18,
+     "k": "F(25+11,2)",
+     "e": "x + y = 25 and x − y = 11; adding gives 2x = 36, so x = 18."
+    }
+   ]
+  },
+  {
+   "q": [
+    {
+     "t": "Which pair of lines is parallel?",
+     "o": [
+      "x − 2y = 4 and 2x − 4y = 6",
+      "x + y = 4 and 2x + 2y = 8",
+      "2x + y = 6 and x − y = 2",
+      "x = 2 and y = 2"
+     ],
+     "e": "For x − 2y = 4 and 2x − 4y = 6: a₁/a₂ = b₁/b₂ = 1/2 but c₁/c₂ = 4/6 ≠ 1/2. So the lines have the same slope and different positions."
+    },
+    {
+     "t": "Solve 7x + 6y = 8880 and 3x + 5y = 4000. Give x.",
+     "n": 1200,
+     "k": "F(8880*5-4000*6,35-18)",
+     "e": "Multiply the first by 5 and the second by 6, then subtract: 17x = 20400, so x = 1200."
+    },
+    {
+     "t": "A taxi fare is a fixed charge plus a rate per km. 10 km costs ₹155 and 15 km costs ₹220. What does 25 km cost (in ₹)?",
+     "n": 350,
+     "u": "₹",
+     "k": "25+25*13",
+     "e": "Subtracting: 5 km cost ₹65, so ₹13 per km and the fixed charge is ₹25. So 25 km costs 25 + 25 × 13 = ₹350."
+    },
+    {
+     "t": "Find p if (2, −1) solves 2px + 3y = 7.",
+     "n": 2.5,
+     "k": "F(10,4)",
+     "e": "4p − 3 = 7, so 4p = 10 and p = 2.5."
+    },
+    {
+     "t": "For what values of p does 4x + py + 8 = 0, 2x + 2y + 2 = 0 have exactly one solution?",
+     "o": [
+      "p ≠ 4",
+      "p = 4",
+      "p ≠ 2",
+      "Every value of p"
+     ],
+     "e": "One solution needs 4/2 ≠ p/2, that is p ≠ 4."
+    },
+    {
+     "t": "A wheelchair ramp must rise 1 cm per 12 cm across. How long must it be, horizontally, to rise 18 cm (in cm)?",
+     "n": 216,
+     "u": "cm",
+     "k": "18*12",
+     "e": "Slope 1/12 = 18/L, so L = 18 × 12 = 216 cm."
+    },
+    {
+     "t": "Ski hills rise 60 m over 70 m (A), 60 m over 110 m (B) and 80 m over 100 m (C). Which order is least steep to steepest?",
+     "o": [
+      "B, C, A",
+      "A, C, B",
+      "B, A, C",
+      "C, B, A"
+     ],
+     "e": "Slopes: B = 0.55, C = 0.8, A ≈ 0.86."
+    },
+    {
+     "t": "A fraction becomes 9/11 when 2 is added to its top and bottom, and 5/6 when 3 is added to both. What is its numerator?",
+     "n": 7,
+     "k": "F(-4*5-(-3)*9,11*5-6*9)",
+     "e": "11x − 9y = −4 and 6x − 5y = −3 give x = 7, y = 9: the fraction is 7/9."
+    },
+    {
+     "t": "Five years ago Nuri was three times Sonu's age; in ten years Nuri will be twice Sonu's age. How old is Nuri now?",
+     "n": 50,
+     "k": "10+2*20",
+     "e": "x − 3y = −10 and x − 2y = 10 give y = 20, x = 50."
+    },
+    {
+     "t": "At what temperature do the Celsius and Fahrenheit scales show the same number? (F = 9C/5 + 32)",
+     "o": [
+      "−40°",
+      "0°",
+      "32°",
+      "100°"
+     ],
+     "k": "F(-32*5,4)",
+     "e": "Put F = C: C = 9C/5 + 32, so −4C/5 = 32 and C = −40."
+    }
+   ]
+  },
+  {
+   "q": [
+    {
+     "t": "Find b so that (a + b)x − 2by = 5a + 2b + 1 and 3x − y = 14 have infinitely many solutions.",
+     "n": 1,
+     "k": "1",
+     "e": "Equal ratios: (a + b)/3 = 2b, so a = 5b; then 2b = (5a + 2b + 1)/14 gives 28b = 27b + 1, so b = 1 (and a = 5)."
+    },
+    {
+     "t": "Find k so that x + 2y = 3 and (k − 1)x + (k + 1)y = k + 3 are the same line.",
+     "n": 3,
+     "k": "3",
+     "e": "1/(k − 1) = 2/(k + 1) gives k = 3; check: 2/4 = 3/6."
+    },
+    {
+     "t": "9 citrons and 7 wood-apples cost 107; 7 citrons and 9 wood-apples cost 101. What does a citron cost?",
+     "n": 8,
+     "k": "F(13+3,2)",
+     "e": "Adding gives x + y = 13; subtracting gives x − y = 3; so x = 8."
+    },
+    {
+     "t": "A train would take 6 hours less at 6 km/h faster, and 6 hours more at 4 km/h slower. Find the distance (in km).",
+     "n": 720,
+     "u": "km",
+     "k": "24*30",
+     "e": "t − v = 6 and 3v − 2t = 12 give v = 24 km/h and t = 30 h, so the distance is 720 km."
+    },
+    {
+     "t": "The digits of a two-digit number add to 15, and swapping them makes a number 9 larger. Find the number.",
+     "n": 78,
+     "k": "10*7+8",
+     "e": "x + y = 15 and y − x = 1 give x = 7, y = 8: the number is 78."
+    },
+    {
+     "t": "In a cyclic quadrilateral ∠A = (x + 7)°, ∠B = (y + 8)°, ∠C = (3y + 23)°, ∠D = (4x + 12)°. Find ∠C in degrees.",
+     "n": 143,
+     "k": "3*40+23",
+     "e": "Opposite angles add to 180°: x + 3y = 150 and 4x + y = 160, so x = 30 and y = 40. Then ∠C = 3 × 40 + 23 = 143°."
+    },
+    {
+     "t": "A father's age equals the sum of his 4 children's ages. In 20 years their ages will add to twice his. How old is he now?",
+     "n": 40,
+     "k": "80-40",
+     "e": "s = f and s + 80 = 2(f + 20). Each of the 4 children gains 20 years, so f + 80 = 2f + 40 and f = 40."
+    },
+    {
+     "t": "Phone plan A costs ₹50 + ₹0.20 per minute; plan B costs ₹30 + ₹0.30 per minute. For how many minutes do they cost the same?",
+     "n": 200,
+     "u": "minutes",
+     "k": "F(20)/F(1,10)",
+     "e": "50 + 0.2t = 30 + 0.3t, so 0.1t = 20 and t = 200."
+    },
+    {
+     "t": "Jacob's watch reads a minutes past 2; fifteen minutes later it reads b minutes past 3, and a = 6b. What time is it at his second look?",
+     "o": [
+      "3:09",
+      "2:54",
+      "3:15",
+      "3:06"
+     ],
+     "e": "a + 15 = 60 + b gives a − b = 45, and a = 6b, so b = 9: the time is 3:09."
+    },
+    {
+     "t": "Which line has an undefined slope?",
+     "o": [
+      "x = −1",
+      "y = −1",
+      "y = x",
+      "x + y = 0"
+     ],
+     "e": "x = −1 is vertical, so the run between any two of its points is 0. You cannot divide by 0, so the slope is undefined."
+    }
+   ]
+  }
+ ]
+}

@@ -2214,6 +2214,154 @@ brief `tmp/soft610/BRIEF.md`, Done notes to `tmp/soft610/<session>.md`.
   no broken images, no console errors. Correction to B's fix: class 10 Ch 11 Ex 5(iii) segment is 40.04 cm² exactly
   but 40.05 cm² with √3 ≈ 1.732 (B wrote 40.04 "with √3 ≈ 1.732"); the answer now shows the 1.732 working → 40.05.
 
+### Phase 8 — class 9 maths, *Ganita Manjari* Part II (agreed 2026-12-11)
+
+NCERT published Part II (first edition Aug 2026, on sale 21 Sep 2026); our class 9 maths covered Part I only (Ch 1–8).
+Six new chapters, downloaded 2026-12-09 to `ncert_books/class_9/raw/iemh2/` (`iemh201`–`iemh206.pdf`, front pages
+`iemh2ps.pdf`; no answer key). Each gets full notes to the notes standard, figures, and a 4×10 test, like Part I.
+
+**Orchestrated split, three at once:** child sessions in the orchestrator's worktree, Remote Control on, **no commits**.
+Brief `tmp/math9p2/BRIEF.md`; children register each chapter (both class 9 manifests + coverage) only with
+`tmp/math9p2/add_entry.py` (locked); Done notes to `tmp/math9p2/<session>.md`. The orchestrator updates
+`0.syllabus.md`, checks everything, and commits and pushes once.
+
+| Session | Chapters | Book pages |
+|---|---|---|
+| P1 | 9 Propositions and their Converses · 10 Understanding Data · 11 The World of Algorithms | 7 + 29 + 14 |
+| P2 | 12 Quadrilaterals · 13 Two Variables, One Line | 34 + 38 |
+| P3 | 14 Math of Space: Surface Area and Volume | 42 |
+
+- [x] **Ch 9 Propositions and their Converses** (P1)
+  - 2026-12-11: notes (5 sections, 11 Check yourself + 24 exercises, ~6200 words, 7 figures from class9_math_9.py:
+    iso_altitude, incentre_iso, incentre_60, pyth_converse, same_area, sticks, multiples), test 4×10. Book: iemh201.pdf
+    7 pp — propositions, converses, counterexamples (Fermat/Euler), proving each direction (perfect squares ⇔ odd number
+    of factors), converse of Baudhāyana–Pythagoras by building a right triangle + SSS, other ways to say "if … then".
+    Reading choices: the chapter's only exercise set (9.1, Q1-Q17) sits at the end, so it is the "Exercises — try
+    first" section; open Think and Reflect prompts get sample answers; Q17 (ii) split into (c), (d). Q3's converse
+    (IE = IF ⇒ AB = AC) is FALSE: any triangle with ∠A = 60° has IE = IF — shown with a 60-80-40 triangle (figure
+    asserts IE = IF and AB ≠ AC) and an elementary proof (I equidistant from AB and AC, both cevians meet the sides at
+    80°). check_notes 0 problems, 2 soft warnings (Try this 2 vs 7, sections 5 vs 17 — a 7-page logic chapter; fine);
+    check_tests 0 problems; browser check: chapter in class9-math.html, 35 answers open, 7 figures load, no console
+    errors; Simple test renders.
+- [x] **Ch 10 How Quantities Combine: Understanding Data** (P1)
+  - 2026-12-11: notes (5 sections, 57 Check yourself + 39 exercises, ~12200 words, 20 figures from class9_math_10.py:
+    cluster charts ×2, family stacked/100%, electricity ×2, gardens 100% + two cases, time use by age, IUCN, cricket ×2,
+    smartwatch 100%, Suvarna's gold line, space objects, plays share/count, triathlon, disability, mixing line),
+    test 4×10. Book: iemh202.pdf 29 pp — average of averages, mixtures, weighted mean (Brahmagupta, Śrīdharācārya),
+    custom weights and ratings; cluster vs stacked vs 100% stacked bar charts, what a 100% chart can't tell you.
+    Reading choices: the book's real-world charts (IUCN Red List, objects orbiting Earth, playground map, play
+    ratings, disability by age, time use by age) are NOT copied — values were read off the charts, rounded, tabulated
+    in our own words and redrawn; answers based on them are "about" values. Book slips: langur Q7 (i) options (b)-(d)
+    print "= −14.925" (read as "= 14.925", so (a) and (b) are right since x + y = 60); the family table says weekly
+    while its chart says monthly (we just say "spending"); the gardens prose swaps Naveen's monsoon/winter shares (chart
+    and worked cases 40/25/35 used). Langur (v) taken after (iv) (23 males): 16.46 kg (same to 2 d.p. from 25 males).
+    check_notes 0 problems, 3 soft warnings (callouts 1.1 vs 2.3, Try this 2 vs 7, sections 5 vs 17: a long
+    data-and-charts chapter with 96 answered questions and 20 charts; fine); check_tests 0 problems; browser check:
+    96 answers, 20 figures load, no console errors; Hardest test renders.
+- [x] **Ch 11 The World of Algorithms** (P1)
+  - 2026-12-11: notes (6 sections, 16 Check yourself + 10 exercises, ~7000 words, 4 figures from class9_math_11.py:
+    addition (made by running the algorithm), tiles, euclid_rect (60 × 16 cut into squares, asserts last side =
+    gcd 4), flowchart), test 4×10. Book: iemh203.pdf 14 pp — algorithm for column addition and why it works, divisors
+    and gcd from the definition, lists as a data structure, improving the gcd scan, Euclid's subtraction method,
+    Āryabhaṭa's division method (long-division layout), al-Khwārizmī and the word "algorithm". Book slip: the printed
+    addition steps say "if the sum is more than 10" (exactly 10 has no instruction); our steps say "10 or more" and the
+    first practice answer + a Try this point it out. End Q1 (iii) gcd(1789287, 237656) = 1 (13 divisions), (iv)
+    gcd(2587392, 157656) = 24 — both checked by computer. End Q5's lead-in ("write a prime-factorisation algorithm") is
+    its own part (a); (i), (ii) are (b), (c). check_notes 0 problems, 1 soft warning (Try this 2 vs 7: a
+    procedures chapter; fine); check_tests 0 problems; browser check: 26 answers (tables inside answers render), 4
+    figures load, code-block long division renders, no console errors; Hard test renders.
+  - Learning: a parent question with parts inside "### Check yourself" must not use a `**1.**` marker (the checker
+    reads it as an unanswered question) — use `**Question 1.**` or a `### N.` heading, as Part I does.
+- [x] **Ch 12 Quadrilaterals** (P2)
+  - 2026-12-11: notes (6 sections, 37 Check yourself + 42 exercises, ~16500 words, 39 figures from class9_math_12.py:
+    grid_shear, which_quads, convex_dart, kinds_examples, seven_regions, thm1, converses, bisectors, four_triangles,
+    midpoint_proof, converse_two, centroid, centroid_proof, centroid_alt, varignon, mn_bisects_ad, trap_gh, half_turn,
+    tiling, tiling_varignon, pentagon_gap, triangle_tiling, ruled_q, ruled_a, self_int, apcq, fold, three_triangles,
+    two_triangles, trap_mid, para_line_o, trap_ratio, parallels_ratio, trisect, varignon_odd, square_inscribed,
+    midpoint_alt, pmid_half, shaded_square), test 4×10. Book: iemh204.pdf 34 pp. It teaches: what counts as a
+    quadrilateral (planar, closed, non-crossing, no three corners in a line); convex and non-convex; parallelogram
+    Theorems 1–5 and their converses, with proofs; the Midpoint Theorem and its converse (Theorems 6–7); medians meet
+    at the centroid and split 2 : 1 (Theorem 8); Varignon (Theorem 9); every quadrilateral tiles the plane (half-turns
+    about edge midpoints, or from the Varignon grid). Reading choices: the seven "is it a quadrilateral?" shapes, the
+    ruled-paper segment (4 gaps), the tiling quadrilateral SOME and all exercise figures are our own drawings with the
+    book's labels and numbers; the three tiling photos are described in words; the 'hat' tile and the pentagon tiling
+    are mentioned in words only. No answer key in the book, so every answer is worked out here. Some that are easy to
+    get wrong:
+    - the 7-regions question has 1 convex, 4 non-convex and 2 self-intersecting quadrilaterals;
+    - a self-intersecting 4-gon's angle sum is 360° − 2∠AED;
+    - the trapezium area ratio is 7 : 9;
+    - Q11 lengths are 2√5, √5/3 and 2√5/3;
+    - the Q22(iii) counterexample is A(0,0), B(6,4), C(8,0), Q(2,0);
+    - the Q24 shaded fraction is 1/5.
+    check_notes 0 problems, 0 soft warnings (after adding examples, callouts and Try this activities); check_tests 0
+    problems; browser check: the chapter is in class9-math.html and the nav, all 39 images load, 79 answers open and
+    render, no console errors; the Harder test renders (10 questions).
+  - Learning: geo.py figures can be checked as a gallery by swapping body.innerHTML for <img> tags on any site page
+    (document.open() fails on an SVG page). In the browser pane, scroll with document.scrollingElement.scrollTop:
+    scrollIntoView did not move the page there.
+- [x] **Ch 13 Two Variables, One Line** (P2)
+  - 2026-12-11: notes (6 sections, 74 Check yourself + 27 exercises, ~17000 words, 31 figures from class9_math_13.py:
+    line_3x2y12, line_2xy7, line_4x3y12, line_2x5y0, exercise_3x7y, quadrant_lines, slope_sign, rise_run, slope_ABD,
+    slope_ex_up, slope_ex_down, line_m5, horiz_vert, ski_hills, slopes_q, shape_puzzle, pair_unique, pair_parallel,
+    pair_coincident, four_pairs, pairs_q4, quiz_graph, stool, y3x, y3x_x3, celsius, ex3_graph, two_lines_q, plans,
+    robots, robots_ii), test 4×10. Every line in the figures is drawn from its equation, every labelled point is
+    asserted to satisfy it, and every crossing point is solved exactly and asserted. Book: iemh205.pdf 38 pp. It
+    teaches: the standard form ax + by + c = 0; why there are infinitely many solutions and why they make a line;
+    slope as rise/run and the proof that m in y = mx + d is the slope; zero and undefined slope; pairs of equations
+    solved by substitution and by elimination; the one / none / infinitely many cases and the ratio test, with a
+    proof; solving a pair by graph; why equal slopes mean parallel lines. Reading choices:
+    - End-of-Chapter Q4 ("the lines on the cover page"): the cover picture is not in the local files (iemh2ps.pdf p1
+      is the title page), so our own pair of drawn lines is used (crossing at (4, 3)).
+    - The Ex 13.5 Q4 graphs and the robot paths are drawn here.
+    Book slips and subtleties found:
+    - Robots Q11(i): the zigzag paths first touch at (24, 28), before the lines through their corners meet at (30, 40);
+      both robots do turn at (30, 40). The answer gives both points.
+    - Robots Q11(ii): the corner lines meet at (4.5, 1.5), which neither robot reaches. The actual paths share the
+      stretch of the x-axis from (7, 0) to (8, 0). The figure asserts both facts.
+    - The paratha/dahi prices come out as ₹110/3 and ₹80/3, which are not whole rupees but are correct.
+    - Example 10 (digits differ by 2, sum with the reverse is 66): the book says 42 is the unique answer, but 24
+      works too, so the notes give both.
+    - The book writes "T, S and C" for the shape values where it means T, R and C.
+    check_notes 0 problems, 0 soft warnings (after adding callouts); check_tests 0 problems (560 questions, 236 keys);
+    browser check:
+    - the chapter is in class9-math.html and the nav; 31 images load; 101 answers; 6 tables; no console errors;
+    - an answer with a figure inside it (quadrant_lines) opens and renders;
+    - the Hardest test renders; on the Hard test, all 6 numeric answers (including −0.4 and 0.625) mark as right;
+    - the saved test answers I typed were removed from localStorage afterwards.
+  - Learning: when a word problem is a zigzag or step path, the "line through the corners" answer and the true path
+    can differ. Brute-force the shared points in the figure script and assert them.
+- [x] **Ch 14 Math of Space: Surface Area and Volume** (P3)
+  - 2026-12-11: notes (6 sections 14.1-14.6, 46 Check yourself + 29 exercises, ~12,900 words, 23 figures from
+    class9_math_14.py: cuboid, cuboid_net, card_stack, cube, two_cubes, painted_cube, cylinders, cylinder_net,
+    cross_sections, cube_cylinder, crow_glass, cone_parts, cone_net, cone_slices, cone_cylinder, cone_half_cup,
+    pyramids, pyramid_in_cylinder, sphere_cylinder, sphere_cones, hemispheres, string_round_earth, packing),
+    test 4×10. Book: iemh206.pdf 42 pp (26 pp chapter + graph paper + cut-out nets) — cuboid/cube TSA and volume
+    (pack-of-cards model), right circular cylinder (CSA/TSA open and closed, volume, cross-sections, khakhra
+    stack), cone (l² = h² + r², CSA by thin triangles and by sector, ⅓πr²h by salt/clay experiment), pyramids
+    (⅓ × base × height, no exercises), sphere (Archimedes 4πr² via snug cylinder, string-winding activity,
+    ⁴⁄₃πr³ as a bundle of thin cones), hemisphere, guesstimates (golgappas, tennis balls, sphere packing).
+    Reading choices: π = 22/7 unless 3.14 makes numbers neat (tent Q gives 63 m with 3.14, 63.06 with 22/7);
+    guesstimates state every assumption (classroom 8×6×3 m, 8 billion people, a 17×24 cm 150-page book, etc.);
+    end Q10's Moon/Jupiter/volleyball answered in one block (answer is the same 1/(2π) m for all); end Q21 read
+    as "cuboid A → cuboid B with half the volume and double the surface" (8×14×14 → 1×28×28, found by search);
+    the B/C packing estimate (≈23.5 lakh balls) is our own working; 2 pyramid Check-yourself items are own
+    (section has no questions). Book slips: the Pyraminx-style puzzle is credited to Ernő Rubik (it was invented
+    by Uwe Mèffert) — we don't name an inventor; Example 4's 89.8 cm³ is right (89.83). check_notes 0 problems,
+    0 soft warnings (added 4 "Try this" to reach 7); check_tests 9: 0 problems; browser check: class9-math.html
+    shows Ch 14 with all 23 figures loading, 75 Show-answer buttons, the nutshell table renders, no console
+    errors; class9-tests.html lists Ch 14 and test 4 renders.
+  - Learning: 3D solids are easy with geo.py if you sample ellipses as segment polylines (front half solid,
+    back half dashed) and draw boxes in an oblique view — see ellipse()/box()/cylinder()/cone() helpers in
+    class9_math_14.py.
+- **Orchestrator check (2026-12-11) — Phase 8 done, class 9 maths complete (Ch 1–14):** `check_notes`: 250 chapters,
+  0 problems; 6 soft warnings, all in Ch 9–11 (few Try this / sections / callouts in a 7-page logic chapter, a data
+  chapter of averages and charts, and a procedures chapter) — kept, reasons in P1's notes. `check_tests 9`: 560
+  questions, 0 problems. Both class 9 manifests list Ch 1–14 in order; coverage Ch 9–14 = 35 / 96 / 26 / 79 / 101 / 75
+  answers. Browser: class9-math 1,067 Show-answer blocks (= coverage), 271 images, none broken, no KaTeX errors, no
+  console errors; class9-tests lists all 24 new tests; Ch 12 Hardest test renders; Varignon and cone-net figures
+  checked by eye. `0.syllabus.md` now lists Part II. Remote Control could not be switched on for P1–P3 (the app needs
+  the user at the computer to approve); they ran without it.
+
 ## Later (not agreed yet — ask the user before starting)
 
 - (nothing waiting)
