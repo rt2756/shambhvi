@@ -296,7 +296,7 @@ Never type `x²`, `√2` or `H2SO4` as plain text in class 11–12 files; the ch
 | Units | `$5\ \text{m s}^{-2}$` |
 | Vectors | `$\vec{F}$`, `$\hat{i}$` |
 
-- Put one equation per `$$` line. Wide ones scroll on a phone, so split them.
+- Put one equation per `$$` line. Split one that is wider than the desktop column; the display check lists them.
 - A skeleton equation, or an organic one that leaves out by-products, needs `<!-- unbalanced -->` in the same paragraph
   (in a test question, `"ub": true`).
 - Figures are SVG and can't use this typesetting: use `<tspan>` with a baseline shift for powers and subscripts.
@@ -363,9 +363,9 @@ Maths tests are just `<N>`). They refuse: maths or formulas typed as plain text,
 don't balance, number answers that don't match their formula, unanswered or missing questions, figures that don't match
 their script, missing sections. The pre-commit hook runs them again.
 
-**2. Display check.** With the preview server running, open `tools/render-check.html?only=class<N>/<subject>`. It typesets
-every formula in notes and tests at phone width and lists any that fail, mistyped commands, and figures that don't load.
-It must show **0 errors**. Then look at the real pages, on phone width and in dark mode.
+**2. Display check.** **Desktop only (user, 2026-12-15): don't check or tune phone layouts.** With the preview server running, open `tools/render-check.html?only=class<N>/<subject>`. It typesets
+every formula in notes and tests at desktop width and lists any that fail, mistyped commands, and figures that don't load.
+It must show **0 errors**. Then look at the real pages at desktop width (about 1440 px), in light and dark mode.
 
 **3. Answers.**
 - Every book question is compared with the book's own answer key. Differences are listed in the Done note and settled by working it again.

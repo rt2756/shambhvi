@@ -5,13 +5,13 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Render check</title>
 <!-- Developer page, not linked from the site. Renders every formula and figure in a class 11-12 set the
-     way a phone would show it and lists what fails. Serve the repo root, then open
+     way a desktop page shows it (776 px column) and lists what fails. Serve the repo root, then open
        tools/render-check.html            every class 11-12 set
        tools/render-check.html?only=class11/math     sets whose path starts with this
      window.renderCheck holds { done, formulas, images, errors, wide } for scripts. -->
 <base href="../">
-<link rel="stylesheet" href="assets/css/style.css?v=25">
-<style>body{padding:16px} #stage{width:340px;position:relative} pre{white-space:pre-wrap}</style>
+<link rel="stylesheet" href="assets/css/style.css?v=27">
+<style>body{padding:16px} #stage{width:776px;position:relative} pre{white-space:pre-wrap}</style>
 </head>
 <body>
 <h1>Render check</h1>
@@ -47,7 +47,7 @@
     await Promise.all(imgs.map(function (im) {
       return im.decode().catch(function () { R.errors.push(where + ": figure didn't load: " + im.getAttribute("src")); });
     }));
-    // anything that sticks out of the column makes the whole phone page scroll sideways
+    // anything that sticks out of the column makes the whole page scroll sideways
     if (stage.scrollWidth > stage.clientWidth + 2) {
       var edge = stage.getBoundingClientRect().right + 2, out = Array.from(stage.querySelectorAll("*")).filter(function (x) {
         return x.getBoundingClientRect().right > edge && !x.closest("table, .tex-block, pre");
@@ -77,7 +77,7 @@
   stage.innerHTML = ""; R.done = true;
   document.getElementById("out").textContent = R.files + " files, " + R.formulas + " formulas, " + R.images + " figures\n" +
     R.errors.length + " errors\n" + R.errors.join("\n") + "\n\n" + R.wide.length +
-    " formulas wider than a phone screen (they scroll; split them if you can)\n" + R.wide.join("\n");
+    " formulas wider than the desktop column (split them)\n" + R.wide.join("\n");
 })();
 </script>
 </body>
