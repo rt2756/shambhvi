@@ -11,10 +11,10 @@ first unticked item under *Progress*. Tick it when done, with the date, and add 
 | A. Plan, decisions, source books | ✅ done 2026-12-15 |
 | B. Site setup | ✅ done 2026-12-15 |
 | C. Three sample chapters, then the user's approval | 🔄 writing, started 2026-12-15 |
-| D. Full run: the other 75 chapters, in rounds | ⬜ |
-| E. Mock papers | ⬜ later |
+| D. Full run: the other 84 chapters, in rounds | ⬜ |
+| E. Mock papers (about 5 Main, 3 Advanced) | ⬜ later |
 
-Chapters finished: **0 of 78**.
+Chapters finished: **0 of 87** (74 NCERT + 13 JEE-only).
 
 ### B. Site setup
 - [x] Copy brought up to date with `main` (71 commits)
@@ -23,6 +23,8 @@ Chapters finished: **0 of 78**.
 - [x] JEE question types and JEE marking in the tests (see §5)
 - [x] Checkers and pre-commit hook know Physics and Chemistry; notation, equation and display checks (see §7)
 - [x] Setup committed and pushed
+- [x] Merged the useful parts of an older separate JEE plan (user, 2026-12-15): formulas work offline, figures in test
+  questions, "When it breaks down" notes, Advanced-only topics checked against the official syllabus (§3)
 
 ### C. Sample chapters (three child sessions, in parallel)
 - [ ] Maths: class 11 Ch 10 *Conic Sections*. Also makes `tools/figures/plot.py` (curves, conics, shaded areas)
@@ -55,7 +57,9 @@ Rounds of 3–4 sessions, one block each, one block per subject where possible. 
   and pushes once. It then switches Remote Control off and archives the children.
 - Physics notes explain any calculus they use, so Physics doesn't have to wait for Maths.
 - File names: `<ch>.<short-name>.md` and the same name `.json`. JEE-only chapters take the next free number:
-  class 11 Physics 15, class 12 Physics 15, class 12 Chemistry 11 (p-Block) and 12 (Practical Chemistry).
+  class 11 Physics 15; class 12 Physics 15; class 11 Chemistry 10 States of Matter, 11 Hydrogen, 12 s-Block Elements,
+  13 Environmental Chemistry; class 12 Chemistry 11 p-Block Elements, 12 Practical Chemistry, 13 Solid State,
+  14 Surface Chemistry, 15 Isolation of Metals, 16 Polymers, 17 Chemistry in Everyday Life.
 
 ---
 
@@ -84,8 +88,8 @@ It has two stages.
 - **School boards** (CBSE class 12) also use the NCERT books. The same notes help with boards too.
 
 > **Rules change every year.** The JEE Main 2027 syllabus and bulletin are saved in `ncert_books/jee/` and checked (§3).
-> The JEE Advanced 2027 syllabus was not out on 2026-12-15: look again on jeeadv.ac.in before writing Chemistry's
-> inorganic block.
+> For JEE Advanced we use the official 2026 syllabus (saved there too), which says it is unchanged from 2025. Look again on
+> jeeadv.ac.in for the 2027 one before starting Chemistry's inorganic block.
 
 ### When this matters for us
 
@@ -147,7 +151,7 @@ Physics and Chemistry. **No Biology**, because JEE does not test it.
 
 ---
 
-## 3. Chapter map (current NCERT books, to be checked against the PDFs)
+## 3. Chapter map (current NCERT books)
 
 **Checked 2026-12-15:** all 74 chapters below match the contents pages of the books now on
 ncert.nic.in (Reprint 2026-27, the current books). Press reports say new class 11 books arrive in
@@ -158,11 +162,27 @@ Chemistry 20.
 - p-Block (groups 13-18, general trends only), Practical Chemistry and Experimental Skills are in it.
 - s-Block, hydrogen, metallurgy, solid state, surface chemistry and communication systems are not.
 - Linear Inequalities and Linear Programming are not in it. We keep them because NCERT has them.
-- **JEE Advanced 2027 syllabus is not published yet.** Coaching sites list s-block, hydrogen, states
-  of matter, solid state, surface chemistry and isolation of metals for Advanced. Treat these as
-  provisional extra ★ chapters until the official PDF is read.
 
- ★ marks JEE syllabus topics that are not in the
+**JEE Advanced syllabus (official IIT PDF for 2026, read 2026-12-15).** In Advanced but not in JEE Main:
+- **Chemistry, as 9 whole chapters** (★, class 11 Ch 10-13 and class 12 Ch 13-17): states of matter, hydrogen, s-block,
+  environmental chemistry, solid state, surface chemistry, isolation of metals, polymers, chemistry in everyday life. They have no
+  current NCERT chapter, but each has an Exemplar unit in our library. p-Block (class 12 Ch 11) also goes deeper than
+  Main: preparation, properties and uses of named compounds. Practical Chemistry adds salt analysis for 12 listed cations.
+- **Physics, inside the matching chapter's "Going further (JEE)":** damped and forced oscillations, resonance (Oscillations);
+  Doppler effect in sound (Waves); Carnot efficiency (Thermodynamics); Kirchhoff's, Wien's and Stefan's radiation laws
+  (Thermal Properties); law of radioactive decay, half-life, mean life (Nuclei); X-rays and Moseley's law (Atoms);
+  RC and LR circuits with d.c. (Alternating Current); point masses hitting rigid bodies (Rotation).
+- **Maths, the same way:** cube roots of unity, geometry of complex numbers; elementary row and column operations; L'Hospital's
+  rule, intermediate value property, Rolle's and Lagrange's theorems; definite integral as a limit of sums; tangents and normals
+  to circles and conics, parametric forms, circles through the intersection of two circles; equation of a plane; scalar and
+  vector triple products; general solutions of trigonometric equations.
+
+**In Main but not Advanced:** semiconductor electronics.
+**Advanced says these are left out, so don't set Level 4 questions on them:** R,S and E,Z naming; benzyne and cine
+substitution; stereochemistry of acid-catalysed hydration and elimination; Poiseuille's equation; drug structures.
+Label a topic **JEE Advanced** in the notes when Main doesn't need it.
+
+★ marks JEE syllabus topics that are not in the
 current NCERT book. These become JEE-only chapters.
 
 ### Physics (NCERT Part I + Part II for each class)
@@ -188,13 +208,14 @@ are in JEE Main 2027; communication systems are not.
 Elements and Periodicity · 4 Chemical Bonding and Molecular Structure · 5 Thermodynamics ·
 6 Equilibrium · 7 Redox Reactions · 8 Organic Chemistry: Some Basic Principles and Techniques ·
 9 Hydrocarbons
+★ States of Matter · Hydrogen · s-Block Elements · Environmental Chemistry (all Advanced only)
 
 **Class 12:** 1 Solutions · 2 Electrochemistry · 3 Chemical Kinetics · 4 The d- and f-Block
 Elements · 5 Coordination Compounds · 6 Haloalkanes and Haloarenes · 7 Alcohols, Phenols and
 Ethers · 8 Aldehydes, Ketones and Carboxylic Acids · 9 Amines · 10 Biomolecules
 ★ p-Block Elements (groups 13–18). ★ Principles of Practical Chemistry (salt analysis, titrations,
-tests for functional groups). ★ Advanced-only topics such as s-block, hydrogen and metallurgy,
-only if the current Advanced syllabus lists them.
+tests for functional groups). ★ Solid State · Surface Chemistry · Isolation of Metals · Polymers · Chemistry in Everyday Life
+(all Advanced only).
 
 ### Maths
 
@@ -211,9 +232,8 @@ Geometry · 12 Linear Programming · 13 Probability
 chapter rather than as separate chapters: quadratic equations in depth (location of roots),
 properties of triangles, and so on. Maths changes least between syllabi.
 
-**Size of the job:** about 74 NCERT chapters plus about 6–8 JEE-only chapters, so roughly 80
-notes files and about 3,200 test questions. A class 11–12 chapter is about 2–3 times the size of a
-class 7 chapter. Plan for **one chapter per session**, not a batch.
+**Size of the job:** 74 NCERT chapters plus 13 JEE-only ones: 87 notes files and 3,480 test questions. A class 11–12
+chapter is about 2–3 times the size of a class 7 chapter.
 
 ---
 
@@ -242,7 +262,11 @@ The notes standard does not change. These are additions for JEE:
 6. **Links between chapters.** JEE problems cross chapters (rotation + energy, electrostatics +
    capacitors + circuits, calculus inside physics). Notes should say where an idea comes back,
    for example "you will use this in Ch 6".
-7. **Top traps** come from mistakes students really make in JEE: sign conventions, units,
+7. **"When it breaks down".** Next to each key formula's *why*, add a `**When it breaks down:**` line saying what it assumes and
+   when it stops being true (small angles, ideal gas, constant force, inertial frame, $x \ne 0$), with a quick example.
+   Students lose JEE marks by using a right formula in the wrong place.
+8. **Start with links back.** The opening lines say which earlier ideas the chapter needs.
+9. **Top traps** come from mistakes students really make in JEE: sign conventions, units,
    assuming a "frictionless" surface that the question does not give, wrong options built from
    the most common slip.
 
@@ -253,9 +277,7 @@ The notes standard does not change. These are additions for JEE:
   diagrams and graphs (x–t, v–t, P–V). Every labelled length, angle and value is still asserted
   against the drawn geometry.
 - **Chemistry:** structural formulas and reaction mechanisms (curly arrows), orbital diagrams,
-  periodic trends, titration curves. **Option:** use **RDKit** (offline Python library) to draw
-  molecules into SVG in a fixed, repeatable way. Hand-drawn SVG would be too slow for organic
-  chemistry. *(Needs a `pip install`, so ask first.)*
+  periodic trends, titration curves. Drawn by `org.py`; RDKit only checks the structures (in `tools/verify/`).
 - **Maths:** graphs of functions, conics, 3D figures, areas under curves. `geo.py` mostly covers
   these already. Add a plotting helper for curves.
 
@@ -287,9 +309,12 @@ Never type `x²`, `√2` or `H2SO4` as plain text in class 11–12 files; the ch
 | More than one right option | `"o": ["right", "right", "wrong", "wrong"], "m": 2` |
 | Rounded decimal answer | `"n": 1.41, "tol": 0.01, "k": "math.sqrt(2)"` |
 | Passage shared by 3 questions | `"p": "passage", "pn": 3` on the first of them |
+| Figure under the question | `"img": "assets/img/class11/physics/5/name.svg", "alt": "plain words"` |
+| Figure under the passage | `"pimg": "…svg", "palt": "plain words"` |
 | Match the following | an ordinary one-right-option question over the codes |
 
-Every number answer must have `k`, a formula that recomputes it. Results also show JEE marks: +4 right, −1 wrong, 0 blank;
+Use figures in tests where JEE would: circuits, graphs, free-body diagrams, ray diagrams, structures. Draw them in the chapter's
+figure script. The alt text must not give away the answer. Every number answer must have `k`, a formula that recomputes it. Results also show JEE marks: +4 right, −1 wrong, 0 blank;
 tick-all questions give +1 per right option if some are missed and −2 if a wrong one is ticked. In JSON, double every
 backslash (`"$\\frac{1}{2}$"`).
 
@@ -315,9 +340,9 @@ Numbers are NCERT chapter numbers; ★ = JEE-only chapter. When a chapter is fin
 | Physics | Electricity and magnetism | none | 1, 2, 3, 4, 5, 6, 7, 8 |
 | Physics | Optics | none | 9, 10 |
 | Physics | Modern physics | none | 11, 12, 13, 14, ★15 |
-| Chemistry | Physical | 1, 2, 5, 6, 7 | 1, 2, 3 |
-| Chemistry | Inorganic | 3, 4 | 4, 5, ★11 |
-| Chemistry | Organic | 8, 9 | 6, 7, 8, 9, 10, ★12 |
+| Chemistry | Physical | 1, 2, 5, 6, 7, ★10 | 1, 2, 3, ★13, ★14 |
+| Chemistry | Inorganic | 3, 4, ★11, ★12, ★13 | 4, 5, ★11, ★15 |
+| Chemistry | Organic | 8, 9 | 6, 7, 8, 9, 10, ★12, ★16, ★17 |
 
 ### Later — mock papers
 - [ ] Mock papers: one full paper for each 10–15 finished chapters, mixed across
@@ -385,7 +410,7 @@ R groups or drawn structures. Those rely on layers 3 to 5.
 - Some pages have little or no extractable text (e.g. class 11 Gravitation, Chemistry Units 8-9).
   Render those pages with `pdftoppm` and read them as images.
 - Exemplar unit numbers follow the older, longer textbooks. Match units to chapters by title.
-- 2026-12-15: KaTeX 0.16.11 with mhchem loads from jsDelivr, pinned by hash, only on class 11–12 pages and their tests. It needs
-  internet; offline, the raw formula text shows. Classes 2–10 are unchanged.
+- 2026-12-15: KaTeX 0.16.11 with mhchem is kept in `assets/vendor/katex/` (about 630 KB, woff2 fonts only), so formulas don't
+  depend on another website. Loaded only on class 11–12 pages and their tests.
 - KaTeX prints an unknown command in red without raising an error; `render-check.html` looks for that colour.
 - Formulas are typeset when a chapter is opened, so a page with 15 long chapters still loads fast.

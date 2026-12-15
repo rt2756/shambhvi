@@ -483,3 +483,4 @@ html[data-theme="dark"] .topic-body img{ border-color:var(--line); }
 .tq-passage{ margin-bottom:14px; }
 .tq-multi{ color:var(--soft); font-size:.9rem; font-weight:700; margin:.2em 0 .4em; }
 .test-jee{ color:var(--soft); font-size:.9rem; margin-top:.4em; }
+.tq-fig{ display:block; max-width:100%; height:auto; border:1px solid var(--line); border-radius:10px; margin:.6em 0; background:#ffffff; }

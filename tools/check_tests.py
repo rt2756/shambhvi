@@ -11,7 +11,8 @@
 Structure: every file in the manifest exists, has 4 tests of 10 questions, each question is
 either multiple choice ("o", right answer first, no duplicate options) or numeric ("n"), and
 has an explanation ("e"). Class 11-12 questions may also have "m" (the first m options are all
-right), "tol" (allowed error for "n"), and "p" + "pn" (a passage shared by pn questions).
+right), "tol" (allowed error for "n"), "p" + "pn" (a passage shared by pn questions), and
+"img" + "alt" / "pimg" + "palt" (a figure under the question / passage; the file must exist).
 
 Answer keys: a question may carry "k" — a Python formula for its answer (F = Fraction).
 The script works it out and compares it with "n", or with the number at the start of the
@@ -41,7 +42,7 @@ def lead_number(s):
 
 def check_jee_fields(q, qi, count, where, problems, jee):
     """The extra class 11-12 fields: m, tol, p/pn, a formula for every number answer, and correct notation."""
-    used = [k for k in ("m", "tol", "p", "pn") if k in q]
+    used = [k for k in ("m", "tol", "p", "pn", "img", "alt", "pimg", "palt") if k in q]
     if used and not jee: problems.append(f"{where}: {used} only allowed in class 11-12 tests")
     if "m" in q and ("o" not in q or not isinstance(q["m"], int) or not 1 <= q["m"] <= len(q["o"])):
         problems.append(f"{where}: m must count right options among o")
@@ -50,6 +51,13 @@ def check_jee_fields(q, qi, count, where, problems, jee):
         problems.append(f"{where}: tol needs n, and must be small")
     if ("p" in q) != ("pn" in q): problems.append(f"{where}: p and pn go together")
     if "pn" in q and not 1 <= q["pn"] <= count - qi + 1: problems.append(f"{where}: pn runs past the last question")
+    for src, alt in (("img", "alt"), ("pimg", "palt")):
+        if (src in q) != (alt in q): problems.append(f"{where}: {src} and {alt} go together")
+        if src in q:
+            if not re.fullmatch(r"assets/img/class1[12]/[\w./-]+\.svg", q[src]): problems.append(f"{where}: {src} must be an SVG under assets/img/class<N>/")
+            elif not os.path.exists(os.path.join(ROOT, q[src])): problems.append(f"{where}: {src} not found: {q[src]}")
+            if "$" in str(q.get(alt, "")) or not str(q.get(alt, "")).strip(): problems.append(f"{where}: {alt} must be plain words")
+    if "pimg" in q and "p" not in q: problems.append(f"{where}: pimg needs p")
     if jee:
         if "n" in q and "k" not in q: problems.append(f"{where}: a number answer needs k, a formula that recomputes it")
         for part in [q.get("t", ""), q.get("e", ""), q.get("p", "")] + list(q.get("o", [])):

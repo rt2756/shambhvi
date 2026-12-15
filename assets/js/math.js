@@ -5,13 +5,11 @@
                            touch its _ * \ or |
      SiteMath.show(html)   after: turns tokens into <span class="tex"> holding the raw formula
      SiteMath.render(el)   typesets every .tex span inside el (call it when el becomes visible)
-   If KaTeX can't load (offline), the raw formula stays readable. */
+   KaTeX 0.16.11 and mhchem are kept in assets/vendor/katex/, so no other site is needed.
+   If they can't load, the raw formula stays readable. */
 (function () {
   "use strict";
-  var CDN = "https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/";
-  var JS_HASH = "sha384-7zkQWkzuo3B5mTepMUcHkMB5jZaolc2xDwL6VFqjFALcbeS9Ggm/Yr2r3Dy4lfFg";
-  var CSS_HASH = "sha384-nB0miv6/jRmo5UMMR1wu3Gz6NLsoTkbqJghGIsx//Rlm+ZU03BU6SQNC66uf4l5+";
-  var CHEM_HASH = "sha384-ifpG+NlgMq0kvOSGqGQxW1mJKpjjMDmZdpKGq3tbvD3WPhyshCEEYClriK/wRVU0";
+  var DIR = "assets/vendor/katex/";
   var RE = /\\\$|\$\$([\s\S]+?)\$\$|\$((?:\\[\s\S]|[^$\\\n])+?)\$/g;
   var store = [], loading = null;
 
@@ -35,16 +33,15 @@
     if (loading) return loading;
     loading = new Promise(function (resolve, reject) {
       var css = document.createElement("link");
-      css.rel = "stylesheet"; css.href = CDN + "katex.min.css";
-      css.integrity = CSS_HASH; css.crossOrigin = "anonymous";
+      css.rel = "stylesheet"; css.href = DIR + "katex.min.css";
       document.head.appendChild(css);
-      function script(file, hash, next) {
+      function script(file, next) {
         var js = document.createElement("script");
-        js.src = CDN + file; js.integrity = hash; js.crossOrigin = "anonymous";
+        js.src = DIR + file;
         js.onload = next; js.onerror = reject;
         document.head.appendChild(js);
       }
-      script("katex.min.js", JS_HASH, function () { script("contrib/mhchem.min.js", CHEM_HASH, resolve); });
+      script("katex.min.js", function () { script("mhchem.min.js", resolve); });
     });
     return loading;
   }

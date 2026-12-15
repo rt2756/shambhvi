@@ -18,7 +18,7 @@
 <pre id="out">Checking…</pre>
 <div id="stage" class="topic-body"></div>
 <script src="assets/js/marked.min.js"></script>
-<script src="assets/js/math.js?v=1"></script>
+<script src="assets/js/math.js?v=2"></script>
 <script>
 (async function () {
   var only = new URLSearchParams(location.search).get("only") || "";
@@ -60,7 +60,8 @@
         for (var t = 0; t < data.tests.length; t++) for (var q = 0; q < data.tests[t].q.length; q++) {
           var x = data.tests[t].q[q];
           await show(where + " T" + (t + 1) + " Q" + (q + 1), [x.p, x.t].concat(x.o || [], x.e).filter(Boolean)
-            .map(function (s) { return "<div>" + SiteMath.show(SiteMath.hide(s)) + "</div>"; }).join(""));
+            .map(function (s) { return "<div>" + SiteMath.show(SiteMath.hide(s)) + "</div>"; })
+            .concat([x.pimg, x.img].filter(Boolean).map(function (s) { return '<img src="' + s + '">'; })).join(""));
         }
       }
     }

@@ -16,6 +16,8 @@
      "m": 2         with "o": the first 2 options are right, and all of them must be ticked
      "tol": 0.01    with "n": accept an answer this close (for rounded decimals)
      "p": "text", "pn": 3    a passage shown above this question, shared by 3 questions from here
+     "img": "assets/img/....svg", "alt": "plain words"     a figure under the question
+     "pimg", "palt"          the same, for a figure under the passage
      $...$          typeset maths in t, o, e and p (see math.js)
    JEE tests also show a score with JEE marking (+4, −1; see jeeMark). */
 (function () {
@@ -185,6 +187,13 @@
     return useMath && window.SiteMath ? window.SiteMath.show(window.SiteMath.hide(s)) : s;
   }
 
+  // A figure in a question or passage. The path is checked by tools/check_tests.py.
+  function figure(src, alt) {
+    var im = el("img", "tq-fig");
+    im.src = src; im.alt = alt || "";
+    return im;
+  }
+
   // Multiple-correct answers are saved as "0,2": the original indexes of the ticked options.
   function picks(given) { return given == null ? [] : String(given).split(",").map(Number); }
 
@@ -246,6 +255,7 @@
             pass.appendChild(el("span", "label")).textContent =
               q.pn > 1 ? "📄 For questions " + (i + 1) + "–" + (i + q.pn) : "📄 Read this first";
             pass.appendChild(el("div", "", tx(q.p)));
+            if (q.pimg) pass.appendChild(figure(q.pimg, q.palt));
             form.appendChild(pass);
           }
           var card = el("div", "qcard tq");
@@ -253,6 +263,7 @@
           card.appendChild(el("span", "qnum")).textContent = i + 1;
           var body = el("div", "qbody");
           body.appendChild(el("p", "tq-text", tx(q.t)));
+          if (q.img) body.appendChild(figure(q.img, q.alt));
           if (q.m) body.appendChild(el("p", "tq-multi", "Tick every correct option. There may be more than one."));
           if (q.o) {
             var saved = picks(state.answers[i]);
