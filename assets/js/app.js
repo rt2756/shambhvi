@@ -157,7 +157,9 @@
   // In questions/vocab mode the body is rebuilt as cards.
   function toTopic(fileName, mdText, mode) {
     var tmp = document.createElement("div");
-    tmp.innerHTML = window.marked.parse(mdText);
+    // Class 11–12 pages load math.js: keep formulas away from Markdown, typeset them on opening.
+    var M = window.SiteMath;
+    tmp.innerHTML = M ? M.show(window.marked.parse(M.hide(mdText))) : window.marked.parse(mdText);
     var h1 = tmp.querySelector("h1");
     var title = h1 ? h1.textContent.trim() : fileName.replace(/\.md$/, "");
     if (h1) h1.parentNode.removeChild(h1);
@@ -369,6 +371,9 @@
     body.className = "topic-body";
     while (topic.body.firstChild) body.appendChild(topic.body.firstChild);
     details.appendChild(body);
+    if (window.SiteMath) {
+      details.addEventListener("toggle", function () { if (details.open) window.SiteMath.render(body); });
+    }
     return details;
   }
 
@@ -440,6 +445,11 @@
         }));
       })
       .then(function (topics) {
+        if (!topics.length) {
+          mount.innerHTML = "";
+          mount.appendChild(emptyState("📝", "Notes coming soon", "Chapters will appear here as they are written."));
+          return;
+        }
         var panels = topics.map(buildPanel);
         var toc = buildToc(topics);
         var controls = buildControls(panels);

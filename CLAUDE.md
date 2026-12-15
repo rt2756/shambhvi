@@ -15,6 +15,9 @@ to `tmp/…`); start the preview server before starting them; when they finish, 
 over everything, tick `PLAN.md` from their notes, ask the user, then commit and push once and archive the
 children (switch their Remote Control off first).
 
+**Classes 11–12 (JEE) have their own plan: `jee_plan.md`.** For any class 11–12 work read that instead of `PLAN.md`. It sets
+the subjects (Maths, Physics, Chemistry), how formulas are typeset, the extra checks, and how child sessions are run.
+
 ## What this repo is
 
 CBSE / NCERT revision for a school student, **bucketed by class (5–10)**, published via

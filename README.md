@@ -11,6 +11,10 @@ Science follows the NCERT book as one subject up to class 10 (NCERT only splits 
 physics, chemistry and biology from class 11). English is the grammar course, filtered to the
 lessons each class is taught.
 
+**Classes 11–12** are for JEE as well as boards: Maths, Physics and Chemistry, each with notes and tests
+(`class11-*.html`, `class12-*.html`). Formulas are written as `$...$` and typeset by `assets/js/math.js` (KaTeX).
+See `jee_plan.md` for the plan, formula syntax and checks; `tools/render-check.html` tests that everything displays.
+
 ## Writing principle — always explain *why*, never just *how*
 
 These notes teach for **understanding, not memorisation**. Every rule, step, shortcut, or

@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Render check</title>
+<!-- Developer page, not linked from the site. Renders every formula and figure in a class 11-12 set the
+     way a phone would show it and lists what fails. Serve the repo root, then open
+       tools/render-check.html            every class 11-12 set
+       tools/render-check.html?only=class11/math     sets whose path starts with this
+     window.renderCheck holds { done, formulas, images, errors, wide } for scripts. -->
+<base href="../">
+<link rel="stylesheet" href="assets/css/style.css?v=23">
+<style>body{padding:16px} #stage{width:340px} pre{white-space:pre-wrap}</style>
+</head>
+<body>
+<h1>Render check</h1>
+<pre id="out">Checking…</pre>
+<div id="stage" class="topic-body"></div>
+<script src="assets/js/marked.min.js"></script>
+<script src="assets/js/math.js?v=1"></script>
+<script>
+(async function () {
+  var only = new URLSearchParams(location.search).get("only") || "";
+  var R = window.renderCheck = { done: false, files: 0, formulas: 0, images: 0, errors: [], wide: [] };
+  var stage = document.getElementById("stage"), sets = [];
+  [11, 12].forEach(function (n) {
+    ["math", "physics", "chemistry"].forEach(function (s) {
+      sets.push("class" + n + "/" + s, "class" + n + "/" + (s === "math" ? "tests" : s + "-tests"));
+    });
+  });
+  async function show(where, html) {
+    stage.innerHTML = html;
+    R.formulas += stage.querySelectorAll(".tex").length;
+    await SiteMath.render(stage);
+    stage.querySelectorAll(".tex").forEach(function (x) { R.errors.push(where + ": not typeset: " + x.textContent); });
+    stage.querySelectorAll(".katex-error").forEach(function (x) { R.errors.push(where + ": " + x.title); });
+    // an unknown command doesn't raise an error: KaTeX prints it in errorColor (set in math.js)
+    stage.querySelectorAll(".tex-done [style]").forEach(function (x) {
+      if (/#cc0001|rgb\(204, 0, 1\)/.test(x.getAttribute("style"))) R.errors.push(where + ": unknown command: " + x.textContent);
+    });
+    stage.querySelectorAll("details").forEach(function (d) { d.open = true; });
+    stage.querySelectorAll(".tex-block").forEach(function (b) {
+      if (b.scrollWidth > b.clientWidth + 2) R.wide.push(where + ": " + (b.querySelector("annotation") || b).textContent.slice(0, 90));
+    });
+    var imgs = Array.from(stage.querySelectorAll("img")); R.images += imgs.length;
+    await Promise.all(imgs.map(function (im) {
+      return im.decode().catch(function () { R.errors.push(where + ": figure didn't load: " + im.getAttribute("src")); });
+    }));
+  }
+  for (var dir of sets.filter(function (s) { return s.indexOf(only) === 0; })) {
+    var files = await (await fetch("content/" + dir + "/manifest.json", { cache: "no-cache" })).json();
+    for (var f of files) {
+      R.files++;
+      var r = await fetch("content/" + dir + "/" + f, { cache: "no-cache" }), where = dir + "/" + f;
+      if (!r.ok) { R.errors.push(where + ": missing"); continue; }
+      if (/\.md$/.test(f)) await show(where, SiteMath.show(marked.parse(SiteMath.hide(await r.text()))));
+      else {
+        var data = await r.json();
+        for (var t = 0; t < data.tests.length; t++) for (var q = 0; q < data.tests[t].q.length; q++) {
+          var x = data.tests[t].q[q];
+          await show(where + " T" + (t + 1) + " Q" + (q + 1), [x.p, x.t].concat(x.o || [], x.e).filter(Boolean)
+            .map(function (s) { return "<div>" + SiteMath.show(SiteMath.hide(s)) + "</div>"; }).join(""));
+        }
+      }
+    }
+  }
+  stage.innerHTML = ""; R.done = true;
+  document.getElementById("out").textContent = R.files + " files, " + R.formulas + " formulas, " + R.images + " figures\n" +
+    R.errors.length + " errors\n" + R.errors.join("\n") + "\n\n" + R.wide.length +
+    " formulas wider than a phone screen (they scroll; split them if you can)\n" + R.wide.join("\n");
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,391 @@
+# JEE Plan — Class 11–12 Physics, Chemistry, Maths
+
+**Working on JEE? Start here.** A new session reads this file and `CLAUDE.md` (the notes standard), then does the
+first unticked item under *Progress*. Tick it when done, with the date, and add anything a later session must know to
+*Learnings*. `PLAN.md` covers classes 2–10 only.
+
+## Progress
+
+| Stage | State |
+|---|---|
+| A. Plan, decisions, source books | ✅ done 2026-12-15 |
+| B. Site setup | ✅ done 2026-12-15 |
+| C. Three sample chapters, then the user's approval | 🔄 writing, started 2026-12-15 |
+| D. Full run: the other 75 chapters, in rounds | ⬜ |
+| E. Mock papers | ⬜ later |
+
+Chapters finished: **0 of 78**.
+
+### B. Site setup
+- [x] Copy brought up to date with `main` (71 commits)
+- [x] 12 pages (`class11-*.html`, `class12-*.html`), home-page cards, syllabus maps, empty test lists
+- [x] Typeset maths and chemistry on class 11–12 pages (`assets/js/math.js`)
+- [x] JEE question types and JEE marking in the tests (see §5)
+- [x] Checkers and pre-commit hook know Physics and Chemistry; notation, equation and display checks (see §7)
+- [x] Setup committed and pushed
+
+### C. Sample chapters (three child sessions, in parallel)
+- [ ] Maths: class 11 Ch 10 *Conic Sections*. Also makes `tools/figures/plot.py` (curves, conics, shaded areas)
+- [ ] Physics: class 11 Ch 5 *Work, Energy and Power*. Also makes `tools/figures/phys.py` (free-body diagrams, inclines,
+  pulleys, springs, graphs; circuits can reuse `comp()` in `class10_science_11.py`)
+- [ ] Chemistry: class 12 Ch 6 *Haloalkanes and Haloarenes*. Also makes `tools/figures/org.py` (structures, curly arrows),
+  starting from `struct()` in `class10_science_4.py`. Use RDKit to check each structure
+- [ ] Orchestrator's check of all three (§7), then the user reads them
+- [ ] Changes the user asked for are written into this file; samples added to `PILOTS` in `tools/check_notes.py` as
+  `math-jee`, `physics-jee`, `chemistry-jee`
+
+### D. Full run
+Rounds of 3–4 sessions, one block each, one block per subject where possible. Tick each chapter in the table in §6.
+
+## How we work (agreed 2026-12-15)
+
+- **This plan's main session is the orchestrator.** It starts one child session per block ("Physics: Mechanics"), directly,
+  with no subject-level sessions in between. At most 3–4 run at once, because more burn the usage limit and stop half-way.
+- Big blocks are split in two: Algebra (11 chapters), Mechanics (10), and others if a session runs long.
+- Children share the orchestrator's worktree and have Remote Control switched on. Each touches only its own chapters' files:
+  notes, tests, figure script, figures.
+- **Children never commit, and never edit** this file, `PLAN.md`, `CLAUDE.md`, the manifests, `tools/notes_coverage.json`,
+  the shared figure helpers (after the samples), `assets/js` or `assets/css`. They write `tmp/jee-progress/<class>_<subject>_<ch>.md`
+  with: what was counted, what was checked, differences from the answer key, learnings, and any helper change they need.
+- The one exception: `python3 tools/jee_add.py <path> CHECK EXERCISES "what was counted"` adds a finished chapter to the
+  manifests and the coverage file safely while other sessions run.
+- RDKit and SymPy live in `.venv` (gitignored; `python3 -m venv .venv && .venv/bin/pip install rdkit sympy`). Use them only in
+  `tools/verify/` scripts, run with `.venv/bin/python`. Figure scripts stay plain Python, because the commit hook runs them.
+- The orchestrator runs every check in §7, ticks this file, asks the user, then commits
+  and pushes once. It then switches Remote Control off and archives the children.
+- Physics notes explain any calculus they use, so Physics doesn't have to wait for Maths.
+- File names: `<ch>.<short-name>.md` and the same name `.json`. JEE-only chapters take the next free number:
+  class 11 Physics 15, class 12 Physics 15, class 12 Chemistry 11 (p-Block) and 12 (Practical Chemistry).
+
+---
+
+## 1. What JEE is
+
+**JEE (Joint Entrance Examination)** is India's national entrance exam for engineering colleges.
+It has two stages.
+
+| | **JEE Main** | **JEE Advanced** |
+|---|---|---|
+| Run by | NTA (National Testing Agency) | One of the IITs, in turn |
+| Who sits it | Anyone who has passed class 12 with PCM (about 12–14 lakh students) | Only the top ~2.5 lakh in JEE Main |
+| Gives entry to | NITs, IIITs, other government colleges. It is also the gate to Advanced | The IITs |
+| When | Twice a year (January and April). The better score counts | Once a year, about May–June |
+| Mode | Online (computer-based), 3 hours | Online, **two papers** of 3 hours each, on the same day |
+| Questions (Paper 1, B.E./B.Tech.) | 75: 25 per subject. In each subject, 20 single-correct MCQs and 5 numerical-answer questions | The pattern changes every year. Usual types: single-correct, **multiple-correct** (partial marks), numerical or integer answer, **paragraph-based**, **match the following** |
+| Marking | +4 for a right answer, −1 for a wrong one, 0 if left blank. Total 300 | Different for each question type. Multi-correct gives partial marks, and a wrong option can give a negative mark |
+| Syllabus | Published by NTA. Close to NCERT class 11 + 12 | Published by the IITs. NCERT plus some extra topics, with much deeper problems |
+
+**What each stage tests:**
+- **Main** tests **speed and accuracy** on standard ideas. You get about 2.4 minutes per question,
+  and you lose a mark for each guess that is wrong.
+- **Advanced** tests **deep understanding**. One problem can join two or three ideas, and you
+  cannot solve it from memory. This is why the repo's rule of **teaching *why*, not just *how***
+  matters most for JEE.
+- **School boards** (CBSE class 12) also use the NCERT books. The same notes help with boards too.
+
+> **Rules change every year.** The JEE Main 2027 syllabus and bulletin are saved in `ncert_books/jee/` and checked (§3).
+> The JEE Advanced 2027 syllabus was not out on 2026-12-15: look again on jeeadv.ac.in before writing Chemistry's
+> inorganic block.
+
+### When this matters for us
+
+The student is in class 7 now (2026–27). She would be in class 11 in **2030–31** and sit JEE in
+**2032**. This means:
+- **The NCERT class 11–12 books will probably change before then.** NCERT has announced new
+  Physics, Chemistry and Maths books for classes 11–12 from about 2026–28. Anything written now
+  against the current books may need to be reordered later.
+- **So the chapter list is keyed to the JEE syllabus topics**, which stay much more stable than
+  book chapter numbers. Each notes file says which current NCERT chapter it covers. When the new
+  books come out, we change the manifest order and the mapping, not the content.
+- There is no hurry. A pilot and a slow, steady build-out are fine.
+
+---
+
+## 2. What we build (same shape as class 5–10)
+
+Each class (11, 12) has **three subjects: Physics, Chemistry, Maths**. Each subject has the same
+**two things** as the lower classes:
+
+1. **Notes**: detailed teaching notes for each chapter, written to **the notes standard in
+   `CLAUDE.md`**. That means they stand alone, explain *why*, have drawn figures, solve every
+   question step by step, put answers behind **Show answer**, and end with "In a nutshell" and
+   "Top traps".
+2. **Tests**: self-marking **4-level tests**, 10 questions per level, for each chapter. For JEE,
+   each level matches a real target:
+
+   | Level | Target | Style |
+   |---|---|---|
+   | 🟢 Simple | NCERT / board level | Direct use of one idea |
+   | 🟡 Hard | JEE Main, standard | One idea, used in a less obvious way, timed thinking |
+   | 🟠 Harder | JEE Main, hard / Advanced, easy | Two ideas joined, numerical answers, common traps |
+   | 🔴 Hardest | JEE Advanced | Multi-concept, multi-correct, paragraph and match-type |
+
+Two additions that JEE needs. The user agreed to both on 2026-12-15 (see §8), although
+`CLAUDE.md` says "no other page types":
+- **JEE-only chapters** for syllabus topics that NCERT dropped in the 2023 rationalisation but JEE
+  still asks about (for example, p-block groups 13–18 in Chemistry for Main, and the experimental
+  skills units). They are still *notes + tests*, just with no NCERT chapter behind them.
+- **Full mock papers** (75 questions, 3 hours, +4/−1, all three subjects mixed). This would be a
+  new page type. It is the one thing chapter tests cannot copy: timing, choosing which questions
+  to skip, and moving between subjects.
+
+### Files and pages
+
+Same pattern as now, with one folder for each subject:
+
+| What | Path |
+|---|---|
+| Physics notes / tests | `content/class<N>/physics/*.md` · `content/class<N>/physics-tests/*.json` |
+| Chemistry notes / tests | `content/class<N>/chemistry/*.md` · `content/class<N>/chemistry-tests/*.json` |
+| Maths notes / tests | `content/class<N>/math/*.md` · `content/class<N>/tests/*.json` (as now) |
+| Pages | `class<N>-physics.html`, `class<N>-physics-tests.html`, `class<N>-chemistry.html`, `class<N>-chemistry-tests.html`, `class<N>-math.html`, `class<N>-tests.html` |
+| Figures | `tools/figures/class<N>_<subject>_<ch>.py` → `assets/img/class<N>/<subject>/<ch>/*.svg` |
+| Books | `ncert_books/class_11/`, `ncert_books/class_12/` (gitignored), `ncert_books/jee/` for the bulletins |
+
+From class 11, Science is split into Physics, Chemistry and Biology, just as NCERT does. We do
+Physics and Chemistry. **No Biology**, because JEE does not test it.
+
+---
+
+## 3. Chapter map (current NCERT books, to be checked against the PDFs)
+
+**Checked 2026-12-15:** all 74 chapters below match the contents pages of the books now on
+ncert.nic.in (Reprint 2026-27, the current books). Press reports say new class 11 books arrive in
+the 2027-28 session; not confirmed on an official NCERT page. Re-check before writing each subject.
+
+**JEE Main 2027 syllabus (official NTA PDF, read 2026-12-15):** Maths 14 units, Physics 20,
+Chemistry 20.
+- p-Block (groups 13-18, general trends only), Practical Chemistry and Experimental Skills are in it.
+- s-Block, hydrogen, metallurgy, solid state, surface chemistry and communication systems are not.
+- Linear Inequalities and Linear Programming are not in it. We keep them because NCERT has them.
+- **JEE Advanced 2027 syllabus is not published yet.** Coaching sites list s-block, hydrogen, states
+  of matter, solid state, surface chemistry and isolation of metals for Advanced. Treat these as
+  provisional extra ★ chapters until the official PDF is read.
+
+ ★ marks JEE syllabus topics that are not in the
+current NCERT book. These become JEE-only chapters.
+
+### Physics (NCERT Part I + Part II for each class)
+
+**Class 11:** 1 Units and Measurements · 2 Motion in a Straight Line · 3 Motion in a Plane ·
+4 Laws of Motion · 5 Work, Energy and Power · 6 System of Particles and Rotational Motion ·
+7 Gravitation · 8 Mechanical Properties of Solids · 9 Mechanical Properties of Fluids ·
+10 Thermal Properties of Matter · 11 Thermodynamics · 12 Kinetic Theory · 13 Oscillations · 14 Waves
+★ Experimental skills (vernier, screw gauge, simple pendulum, error analysis), with the error
+analysis part placed next to Ch 1.
+
+**Class 12:** 1 Electric Charges and Fields · 2 Electrostatic Potential and Capacitance ·
+3 Current Electricity · 4 Moving Charges and Magnetism · 5 Magnetism and Matter ·
+6 Electromagnetic Induction · 7 Alternating Current · 8 Electromagnetic Waves · 9 Ray Optics ·
+10 Wave Optics · 11 Dual Nature of Radiation and Matter · 12 Atoms · 13 Nuclei ·
+14 Semiconductor Electronics
+★ Experimental skills (meter bridge, potentiometer, optics bench, and so on). Logic gates
+are in JEE Main 2027; communication systems are not.
+
+### Chemistry (written in three strands: Physical · Inorganic · Organic)
+
+**Class 11:** 1 Some Basic Concepts of Chemistry · 2 Structure of Atom · 3 Classification of
+Elements and Periodicity · 4 Chemical Bonding and Molecular Structure · 5 Thermodynamics ·
+6 Equilibrium · 7 Redox Reactions · 8 Organic Chemistry: Some Basic Principles and Techniques ·
+9 Hydrocarbons
+
+**Class 12:** 1 Solutions · 2 Electrochemistry · 3 Chemical Kinetics · 4 The d- and f-Block
+Elements · 5 Coordination Compounds · 6 Haloalkanes and Haloarenes · 7 Alcohols, Phenols and
+Ethers · 8 Aldehydes, Ketones and Carboxylic Acids · 9 Amines · 10 Biomolecules
+★ p-Block Elements (groups 13–18). ★ Principles of Practical Chemistry (salt analysis, titrations,
+tests for functional groups). ★ Advanced-only topics such as s-block, hydrogen and metallurgy,
+only if the current Advanced syllabus lists them.
+
+### Maths
+
+**Class 11:** 1 Sets · 2 Relations and Functions · 3 Trigonometric Functions · 4 Complex Numbers
+and Quadratic Equations · 5 Linear Inequalities · 6 Permutations and Combinations · 7 Binomial
+Theorem · 8 Sequences and Series · 9 Straight Lines · 10 Conic Sections · 11 Introduction to
+Three-Dimensional Geometry · 12 Limits and Derivatives · 13 Statistics · 14 Probability
+
+**Class 12:** 1 Relations and Functions · 2 Inverse Trigonometric Functions · 3 Matrices ·
+4 Determinants · 5 Continuity and Differentiability · 6 Application of Derivatives · 7 Integrals ·
+8 Application of Integrals · 9 Differential Equations · 10 Vector Algebra · 11 Three-Dimensional
+Geometry · 12 Linear Programming · 13 Probability
+★ JEE depth that NCERT leaves out, written as **"Going further (JEE)"** sections inside the right
+chapter rather than as separate chapters: quadratic equations in depth (location of roots),
+properties of triangles, and so on. Maths changes least between syllabi.
+
+**Size of the job:** about 74 NCERT chapters plus about 6–8 JEE-only chapters, so roughly 80
+notes files and about 3,200 test questions. A class 11–12 chapter is about 2–3 times the size of a
+class 7 chapter. Plan for **one chapter per session**, not a batch.
+
+---
+
+## 4. How JEE notes differ from class 5–10 notes
+
+The notes standard does not change. These are additions for JEE:
+
+1. **Derive every formula.** Do not just state it. (This is the "teach why" rule at full
+   strength.) In Physics, every result comes from first principles: a free-body diagram, then
+   Newton's laws or conservation, then the result. In Maths, every identity and standard integral
+   is proved. In Chemistry, every trend is explained from its cause (effective nuclear charge,
+   orbital overlap, inductive and resonance effects), not just listed.
+2. **NCERT first, then "Going further (JEE)".** Each chapter first teaches the full NCERT content,
+   which is the board level. Then a clearly marked section takes the same ideas to JEE depth. A
+   student can stop after the first part for board revision.
+3. **Problem-solving method, not only content.** Each chapter has a short **"How to attack JEE
+   problems on this"** section. It covers which conservation law to try first, when to use
+   symmetry, limiting-case checks, dimension checks and elimination tricks for MCQs. Each one comes
+   with *why it works*.
+4. **Worked JEE-style examples.** Each chapter has at least 3 at Main level and at least 2 at
+   Advanced level, all solved step by step with a reason for every step. **Write original
+   questions.** Past papers are only for checking the style and difficulty. Do not copy them
+   word for word (same copyright rule as the NCERT books).
+5. **Exercises:** every NCERT end-of-chapter question is solved behind `[!ANSWER]` (same as now,
+   checked by `check_notes.py`). This includes the NCERT exemplar if we add it as a source.
+6. **Links between chapters.** JEE problems cross chapters (rotation + energy, electrostatics +
+   capacitors + circuits, calculus inside physics). Notes should say where an idea comes back,
+   for example "you will use this in Ch 6".
+7. **Top traps** come from mistakes students really make in JEE: sign conventions, units,
+   assuming a "frictionless" surface that the question does not give, wrong options built from
+   the most common slip.
+
+### Figures (extending `tools/figures/`)
+
+- **Physics:** extend `geo.py` (or add `phys.py`) with free-body diagrams, inclined planes,
+  pulleys, springs, field lines, circuits (resistor, capacitor, battery, inductor symbols), ray
+  diagrams and graphs (x–t, v–t, P–V). Every labelled length, angle and value is still asserted
+  against the drawn geometry.
+- **Chemistry:** structural formulas and reaction mechanisms (curly arrows), orbital diagrams,
+  periodic trends, titration curves. **Option:** use **RDKit** (offline Python library) to draw
+  molecules into SVG in a fixed, repeatable way. Hand-drawn SVG would be too slow for organic
+  chemistry. *(Needs a `pip install`, so ask first.)*
+- **Maths:** graphs of functions, conics, 3D figures, areas under curves. `geo.py` mostly covers
+  these already. Add a plotting helper for curves.
+
+---
+
+## 5. Writing formulas and test questions
+
+**Formulas.** Everything with a power, root, fraction, subscript, Greek letter or chemical formula is typeset.
+Never type `x²`, `√2` or `H2SO4` as plain text in class 11–12 files; the checker refuses it.
+
+| Want | Write |
+|---|---|
+| In a line | `$\sqrt{x^2+1}$` (root over both) or `$\sqrt{x^2}+1$` (root over the first only) |
+| On its own line | `$$\int_0^1 x^2\,dx = \frac{1}{3}$$` |
+| Chemistry | `$\ce{H2SO4}$`, `$\ce{Cr2O7^2-}$`, `$\ce{N2 + 3H2 <=> 2NH3}$` |
+| Units | `$5\ \text{m s}^{-2}$` |
+| Vectors | `$\vec{F}$`, `$\hat{i}$` |
+
+- Put one equation per `$$` line. Wide ones scroll on a phone, so split them.
+- A skeleton equation, or an organic one that leaves out by-products, needs `<!-- unbalanced -->` in the same paragraph
+  (in a test question, `"ub": true`).
+- Figures are SVG and can't use this typesetting: use `<tspan>` with a baseline shift for powers and subscripts.
+  Image alt text is plain words.
+
+**Test questions.** Fields on top of the usual `t`, `o`, `n`, `u`, `e`, `k`:
+
+| Need | Write |
+|---|---|
+| More than one right option | `"o": ["right", "right", "wrong", "wrong"], "m": 2` |
+| Rounded decimal answer | `"n": 1.41, "tol": 0.01, "k": "math.sqrt(2)"` |
+| Passage shared by 3 questions | `"p": "passage", "pn": 3` on the first of them |
+| Match the following | an ordinary one-right-option question over the codes |
+
+Every number answer must have `k`, a formula that recomputes it. Results also show JEE marks: +4 right, −1 wrong, 0 blank;
+tick-all questions give +1 per right option if some are missed and −2 if a wrong one is ticked. In JSON, double every
+backslash (`"$\\frac{1}{2}$"`).
+
+---
+
+## 6. Writing order and chapter checklist
+
+Each file is one NCERT chapter. The writing order follows topic blocks that run across both
+classes. Inside a block, do class 11 before class 12. Subjects run side by side, one block each per round.
+Numbers are NCERT chapter numbers; ★ = JEE-only chapter. When a chapter is finished, put ✅ after its number.
+
+| Subject | Block | Class 11 | Class 12 |
+|---|---|---|---|
+| Maths | Algebra | 1, 2, 4, 5, 6, 7, 8 | 1, 3, 4, 12 |
+| Maths | Trigonometry | 3 | 2 |
+| Maths | Coordinate geometry | 9, 10 | none |
+| Maths | Calculus | 12 | 5, 6, 7, 8, 9 |
+| Maths | Vectors and 3D | 11 | 10, 11 |
+| Maths | Statistics and probability | 13, 14 | 13 |
+| Physics | Mechanics | 1, 2, 3, 4, 5, 6, 7, 8, 9, ★15 | none |
+| Physics | Heat | 10, 11, 12 | none |
+| Physics | Oscillations and waves | 13, 14 | none |
+| Physics | Electricity and magnetism | none | 1, 2, 3, 4, 5, 6, 7, 8 |
+| Physics | Optics | none | 9, 10 |
+| Physics | Modern physics | none | 11, 12, 13, 14, ★15 |
+| Chemistry | Physical | 1, 2, 5, 6, 7 | 1, 2, 3 |
+| Chemistry | Inorganic | 3, 4 | 4, 5, ★11 |
+| Chemistry | Organic | 8, 9 | 6, 7, 8, 9, 10, ★12 |
+
+### Later — mock papers
+- [ ] Mock papers: one full paper for each 10–15 finished chapters, mixed across
+  subjects.
+
+### Later — when the new NCERT books arrive
+- [ ] Download them, compare their chapter lists with ours, and change the manifests, mappings
+  and `notes_coverage.json` counts. Solve any new end-of-chapter questions.
+
+---
+
+## 7. How we make sure it is right
+
+Nothing is ticked until it passes all five layers.
+
+**1. Automatic checks** (`python3 tools/check_notes.py class<N>/<subject>`, `python3 tools/check_tests.py <N>-<subject>`;
+Maths tests are just `<N>`). They refuse: maths or formulas typed as plain text, unpaired `$` or brackets, equations that
+don't balance, number answers that don't match their formula, unanswered or missing questions, figures that don't match
+their script, missing sections. The pre-commit hook runs them again.
+
+**2. Display check.** With the preview server running, open `tools/render-check.html?only=class<N>/<subject>`. It typesets
+every formula in notes and tests at phone width and lists any that fail, mistyped commands, and figures that don't load.
+It must show **0 errors**. Then look at the real pages, on phone width and in dark mode.
+
+**3. Answers.**
+- Every book question is compared with the book's own answer key. Differences are listed in the Done note and settled by working it again.
+- Every numerical answer in notes is recomputed by a script, not by eye. Keep it as `tools/verify/class<N>_<subject>_<ch>.py`
+  so it can be re-run. Check derivatives, integrals and identities at several values.
+- Check units and limiting cases (what if the angle is 0?), and that a question's given facts can all be true together.
+- For each one-right-option question, read every wrong option and make sure it really is wrong.
+
+**4. Diagrams.** Scripts draw from real coordinates and assert what they label: angles, lengths, forces that add up, rays
+that obey the lens formula, every atom's valency, number of electrons moved by curly arrows. Then look at every figure in
+the browser beside the book's figure: labels readable, nothing overlapping, arrows the right way, right in dark mode.
+
+**5. A fresh pair of eyes.** A separate reviewer that did not write the chapter gets the questions **without the answers**,
+solves the Harder and Hardest tests and the JEE section, and compares. It also reads the notes looking for wrong physics,
+missing reasons and unclear steps. Every disagreement is worked out, not voted on. The user reads the samples, and
+spot-checks one chapter per block.
+
+**Problems we didn't foresee.** When any layer, or the user, finds a new kind of mistake: (1) fix it, (2) search every
+finished chapter for the same mistake, (3) add an automatic check for it if a script can catch it, (4) write it in *Learnings*.
+So each kind of mistake should get through only once.
+
+**Known limits.** Scripts can't judge an explanation or a reaction mechanism, and the equation checker skips equations with
+R groups or drawn structures. Those rely on layers 3 to 5.
+
+---
+
+## 8. Decisions (user, 2026-12-15)
+
+1. **Start now.** The class 5–10 rewrite is done.
+2. **Mock papers:** yes, but later (stage E).
+3. **JEE-only chapters:** yes, add notes + tests for JEE topics that have no NCERT chapter.
+4. **RDKit:** yes, install it for drawing molecules.
+5. **Depth:** Main and Advanced, both from the start.
+6. **Order:** one NCERT chapter at a time, grouped into topic blocks (see §6).
+7. **NCERT Exemplar:** use it as an extra source.
+
+---
+
+## Learnings
+
+- 2026-12-15: chapter start pages for every book are in `ncert_books/INDEX.md`.
+- Some pages have little or no extractable text (e.g. class 11 Gravitation, Chemistry Units 8-9).
+  Render those pages with `pdftoppm` and read them as images.
+- Exemplar unit numbers follow the older, longer textbooks. Match units to chapters by title.
+- 2026-12-15: KaTeX 0.16.11 with mhchem loads from jsDelivr, pinned by hash, only on class 11–12 pages and their tests. It needs
+  internet; offline, the raw formula text shows. Classes 2–10 are unchanged.
+- KaTeX prints an unknown command in red without raising an error; `render-check.html` looks for that colour.
+- Formulas are typeset when a chapter is opened, so a page with 15 long chapters still loads fast.

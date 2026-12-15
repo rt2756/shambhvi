@@ -11,7 +11,13 @@
      { "t": "question", "n": 42, "u": "cm", "e": "why" }
    The right option is ALWAYS written first; the page shuffles the options (the same
    way every time for a given question), so the answer key can't drift out of step.
-   "k" is an optional self-check formula used only by tools/check_tests.py. */
+   "k" is an optional self-check formula used only by tools/check_tests.py.
+   Extra fields, used by the class 11–12 (JEE) tests:
+     "m": 2         with "o": the first 2 options are right, and all of them must be ticked
+     "tol": 0.01    with "n": accept an answer this close (for rounded decimals)
+     "p": "text", "pn": 3    a passage shown above this question, shared by 3 questions from here
+     $...$          typeset maths in t, o, e and p (see math.js)
+   JEE tests also show a score with JEE marking (+4, −1; see jeeMark). */
 (function () {
   "use strict";
 
@@ -32,22 +38,27 @@
   // A set is a class number ("7" -> content/class7/tests/, hub class7-tests.html) or a
   // class-free name ("grammar" -> content/grammar/tests/, hub grammar-tests.html).
   var SET_NAMES = { grammar: "English Grammar", "grammar-early": "English", music: "Music Theory" };
-  // A science set is "<N>-science" -> content/class<N>/science-tests/, hub class<N>-science-tests.html.
+  // A subject set is "<N>-science", "<N>-physics" or "<N>-chemistry"
+  // -> content/class<N>/<subject>-tests/, hub class<N>-<subject>-tests.html.
   function isClass(set) { return /^\d+$/.test(set); }
-  function sciClass(set) { var m = /^(\d+)-science$/.exec(set); return m ? m[1] : null; }
+  function subjectSet(set) {
+    var m = /^(\d+)-(science|physics|chemistry)$/.exec(set);
+    return m ? { n: m[1], subject: m[2] } : null;
+  }
+  function isJee(set) { return /^1[12](-|$)/.test(set); }
   function dirFor(cls) {
-    var s = sciClass(cls);
-    if (s) return "content/class" + s + "/science-tests/";
+    var s = subjectSet(cls);
+    if (s) return "content/class" + s.n + "/" + s.subject + "-tests/";
     return isClass(cls) ? "content/class" + cls + "/tests/" : "content/" + cls + "/tests/";
   }
   function hubFor(cls) {
-    var s = sciClass(cls);
-    if (s) return "class" + s + "-science-tests.html";
+    var s = subjectSet(cls);
+    if (s) return "class" + s.n + "-" + s.subject + "-tests.html";
     return isClass(cls) ? "class" + cls + "-tests.html" : cls + "-tests.html";
   }
   function labelFor(cls) {
-    var s = sciClass(cls);
-    if (s) return "Class " + s + " Science";
+    var s = subjectSet(cls);
+    if (s) return "Class " + s.n + " " + s.subject.charAt(0).toUpperCase() + s.subject.slice(1);
     return isClass(cls) ? "Class " + cls : (SET_NAMES[cls] || cls);
   }
   function keyFor(cls, file, t) { return "test:" + cls + ":" + file + ":" + t; }
@@ -93,6 +104,11 @@
       })
       .then(function (chapters) {
         mount.innerHTML = "";
+        if (!chapters.length) {
+          mount.innerHTML = '<div class="empty"><div class="big">📝</div><strong>Tests coming soon</strong>' +
+            "Tests will appear here as chapters are written.</div>";
+          return;
+        }
         var done = 0, total = 0;
         var list = el("div", "test-list");
         chapters.forEach(function (ch) {
@@ -163,6 +179,26 @@
   }
   function showNumber(n) { return String(n).replace("-", "−"); }
 
+  // Text with $maths$ -> HTML with .tex spans (only where math.js is loaded and the set is JEE).
+  var useMath = false;
+  function tx(s) {
+    return useMath && window.SiteMath ? window.SiteMath.show(window.SiteMath.hide(s)) : s;
+  }
+
+  // Multiple-correct answers are saved as "0,2": the original indexes of the ticked options.
+  function picks(given) { return given == null ? [] : String(given).split(",").map(Number); }
+
+  // JEE marks for one question. One right option or a number: +4, −1, 0 if blank (JEE Main).
+  // More than one right option: +4 for all of them, +1 for each right one if some are missed,
+  // −2 if any wrong one is ticked (JEE Advanced).
+  function jeeMark(q, given, ok) {
+    if (given == null) return 0;
+    if (ok) return 4;
+    if (!q.m) return -1;
+    var p = picks(given);
+    return p.some(function (x) { return x >= q.m; }) ? -2 : p.length;
+  }
+
   function initRun(mount) {
     var p = new URLSearchParams(location.search);
     var cls = (p.get("c") || "").replace(/[^a-z0-9\-]/gi, "");
@@ -179,6 +215,7 @@
         if (!test) throw new Error("no test " + t);
         var lvl = LEVELS[t - 1] || { name: "Test " + t, icon: "📝" };
         var Q = test.q;
+        useMath = isJee(cls);
         var state = loadState(key);
         if (!state.answers) state.answers = {};
 
@@ -202,22 +239,32 @@
 
         var form = el("form", "test-form");
         form.addEventListener("submit", function (e) { e.preventDefault(); });
-        var orders = [];
+        var orders = [], cards = [];
         Q.forEach(function (q, i) {
+          if (q.p) {
+            var pass = el("div", "box note tq-passage");
+            pass.appendChild(el("span", "label")).textContent =
+              q.pn > 1 ? "📄 For questions " + (i + 1) + "–" + (i + q.pn) : "📄 Read this first";
+            pass.appendChild(el("div", "", tx(q.p)));
+            form.appendChild(pass);
+          }
           var card = el("div", "qcard tq");
+          cards.push(card);
           card.appendChild(el("span", "qnum")).textContent = i + 1;
           var body = el("div", "qbody");
-          body.appendChild(el("p", "tq-text", q.t));
+          body.appendChild(el("p", "tq-text", tx(q.t)));
+          if (q.m) body.appendChild(el("p", "tq-multi", "Tick every correct option. There may be more than one."));
           if (q.o) {
+            var saved = picks(state.answers[i]);
             var order = shuffledOrder(q.o.length, key + ":" + i);
             orders[i] = order;
             order.forEach(function (orig, pos) {
               var label = el("label", "opt");
               var input = el("input");
-              input.type = "radio"; input.name = "q" + i; input.value = orig;
-              if (String(state.answers[i]) === String(orig)) input.checked = true;
+              input.type = q.m ? "checkbox" : "radio"; input.name = "q" + i; input.value = orig;
+              if (saved.indexOf(orig) >= 0) input.checked = true;
               label.appendChild(input);
-              label.appendChild(el("span", "opt-text", "(" + "abcd"[pos] + ") " + q.o[orig]));
+              label.appendChild(el("span", "opt-text", "(" + "abcd"[pos] + ") " + tx(q.o[orig])));
               body.appendChild(label);
             });
           } else {
@@ -257,8 +304,10 @@
           var answers = {};
           Q.forEach(function (q, i) {
             if (q.o) {
-              var c = form.querySelector('input[name="q' + i + '"]:checked');
-              if (c) answers[i] = c.value;
+              var c = form.querySelectorAll('input[name="q' + i + '"]:checked');
+              if (c.length) {
+                answers[i] = Array.prototype.map.call(c, function (x) { return +x.value; }).sort().join(",");
+              }
             } else {
               var v = form.querySelector('input[name="q' + i + '"]').value.trim();
               if (v) answers[i] = v;
@@ -271,25 +320,30 @@
         }
 
         function mark(scroll) {
-          var score = 0, blank = 0;
+          var score = 0, blank = 0, jee = 0;
           Q.forEach(function (q, i) {
-            var card = form.children[i], fb = card.querySelector(".fb");
+            var card = cards[i], fb = card.querySelector(".fb");
             var given = state.answers[i], ok, answer;
             if (q.o) {
-              ok = String(given) === "0";
-              answer = "(" + "abcd"[orders[i].indexOf(0)] + ") " + q.o[0];
+              var right = [];
+              for (var r = 0; r < (q.m || 1); r++) right.push(r);
+              ok = String(given) === right.join(",");
+              answer = right.map(function (x) { return { at: orders[i].indexOf(x), text: q.o[x] }; })
+                .sort(function (a, b) { return a.at - b.at; })
+                .map(function (x) { return "(" + "abcd"[x.at] + ") " + tx(x.text); }).join(" &nbsp; ");
             } else {
-              ok = given != null && Math.abs(toNumber(given) - q.n) < 1e-6;
+              ok = given != null && Math.abs(toNumber(given) - q.n) <= (q.tol || 0) + 1e-6;
               answer = showNumber(q.n) + (q.u ? " " + q.u : "");
             }
             if (given == null) blank++;
             if (ok) score++;
+            jee += jeeMark(q, given, ok);
             card.classList.add(ok ? "right" : "wrong");
             fb.innerHTML =
               (ok ? '<b class="ok">✓ Correct · 1 mark</b>'
                   : '<b class="bad">✗ ' + (given == null ? "Not answered" : "Wrong") + " · 0 marks</b>") +
               '<div class="fb-answer">Answer: <strong>' + answer + "</strong></div>" +
-              '<div class="fb-why"><strong>Why:</strong> ' + q.e + "</div>";
+              '<div class="fb-why"><strong>Why:</strong> ' + tx(q.e) + "</div>";
           });
           Array.prototype.forEach.call(form.querySelectorAll("input"), function (x) { x.disabled = true; });
           var pct = Math.round(100 * score / Q.length);
@@ -297,7 +351,10 @@
                       pct >= 50 ? "Good try — read the explanations for the red ones." :
                                   "Go through each explanation, then try again.";
           result.innerHTML = '<div class="test-marks">' + score + " / " + Q.length + "</div>" +
-            "<div>" + cheer + (blank ? " · Left blank: " + blank : "") + "</div>";
+            "<div>" + cheer + (blank ? " · Left blank: " + blank : "") + "</div>" +
+            (isJee(cls) ? '<div class="test-jee">With JEE marking: <strong>' + showNumber(jee) + " / " + 4 * Q.length +
+              "</strong> (+4 right, −1 wrong, 0 blank; tick-all questions can earn part marks or lose 2)</div>" : "");
+          if (useMath && window.SiteMath) window.SiteMath.render(form);
           result.hidden = false;
           submitBtn.hidden = true; retryBtn.hidden = false;
           progress.textContent = "Marks: " + score + " / " + Q.length;
@@ -324,6 +381,7 @@
           location.reload();
         });
 
+        if (useMath && window.SiteMath) window.SiteMath.render(form);
         syncProgress();
         if (state.done) mark(false);
       })

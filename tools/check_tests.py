@@ -6,10 +6,12 @@
     python3 tools/check_tests.py grammar    # the class-free grammar set
     python3 tools/check_tests.py grammar-early  # the class 2-4 English set
     python3 tools/check_tests.py 7-science  # one class's science tests
+    python3 tools/check_tests.py 11-physics # class 11-12 also have <N>-physics and <N>-chemistry
 
 Structure: every file in the manifest exists, has 4 tests of 10 questions, each question is
 either multiple choice ("o", right answer first, no duplicate options) or numeric ("n"), and
-has an explanation ("e").
+has an explanation ("e"). Class 11-12 questions may also have "m" (the first m options are all
+right), "tol" (allowed error for "n"), and "p" + "pn" (a passage shared by pn questions).
 
 Answer keys: a question may carry "k" — a Python formula for its answer (F = Fraction).
 The script works it out and compares it with "n", or with the number at the start of the
@@ -19,6 +21,8 @@ import glob, json, math, os, re, sys
 from fractions import Fraction as F
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, os.path.join(ROOT, "tools"))
+import jee_lint
 
 def lead_number(s):
     """'−3', '₹1,250', '2 3/4 m', '3/8', '12.5%' -> Fraction, else None."""
@@ -35,8 +39,25 @@ def lead_number(s):
     m = re.match(r"^-?\d+(?:\.\d+)?", s) or re.search(r"\d+(?:\.\d+)?", s)   # else: first number in the text
     return F(m.group(0)) if m else None
 
+def check_jee_fields(q, qi, count, where, problems, jee):
+    """The extra class 11-12 fields: m, tol, p/pn, a formula for every number answer, and correct notation."""
+    used = [k for k in ("m", "tol", "p", "pn") if k in q]
+    if used and not jee: problems.append(f"{where}: {used} only allowed in class 11-12 tests")
+    if "m" in q and ("o" not in q or not isinstance(q["m"], int) or not 1 <= q["m"] <= len(q["o"])):
+        problems.append(f"{where}: m must count right options among o")
+    if "m" in q and "k" in q: problems.append(f"{where}: k can't check a question with m")
+    if "tol" in q and ("n" not in q or not 0 < q["tol"] <= max(0.5, abs(q["n"]) * 0.05)):
+        problems.append(f"{where}: tol needs n, and must be small")
+    if ("p" in q) != ("pn" in q): problems.append(f"{where}: p and pn go together")
+    if "pn" in q and not 1 <= q["pn"] <= count - qi + 1: problems.append(f"{where}: pn runs past the last question")
+    if jee:
+        if "n" in q and "k" not in q: problems.append(f"{where}: a number answer needs k, a formula that recomputes it")
+        for part in [q.get("t", ""), q.get("e", ""), q.get("p", "")] + list(q.get("o", [])):
+            problems += [f"{where}: {p}" for p in jee_lint.lint(str(part), q.get("ub", False))]
+
 def check_file(path, problems):
     name = os.path.relpath(path, ROOT)
+    jee = bool(re.search(r"class1[12]/", name.replace(os.sep, "/")))
     data = json.load(open(path, encoding="utf-8"))
     checked = 0
     if not data.get("title"): problems.append(f"{name}: no title")
@@ -48,6 +69,7 @@ def check_file(path, problems):
         for qi, q in enumerate(qs, 1):
             where = f"{name} T{ti} Q{qi}"
             if not q.get("t") or not q.get("e"): problems.append(f"{where}: missing t or e")
+            check_jee_fields(q, qi, len(qs), where, problems, jee)
             if "o" in q:
                 o = q["o"]
                 if not 2 <= len(o) <= 4: problems.append(f"{where}: {len(o)} options")
@@ -64,6 +86,8 @@ def check_file(path, problems):
                     problems.append(f"{where}: k failed: {ex}"); continue
                 if target is None:
                     problems.append(f"{where}: k given but option has no number: {q['o'][0]!r}")
+                elif "tol" in q:
+                    if abs(float(got) - float(target)) > q["tol"]: problems.append(f"{where}: key says {target}, formula gives {got}")
                 elif (F(str(round(got, 9))) if isinstance(got, float) else F(got)) != target:   # floats come from square roots
                     problems.append(f"{where}: key says {target}, formula gives {got}")
                 checked += 1
@@ -71,16 +95,16 @@ def check_file(path, problems):
 
 def main():
     # a set is a class number (content/class<N>/tests) or a class-free name (content/<name>/tests)
-    # a science set is "<N>-science" (content/class<N>/science-tests)
+    # a subject set is "<N>-science", "<N>-physics" or "<N>-chemistry" (content/class<N>/<subject>-tests)
     sets = sys.argv[1:] or sorted(
         re.search(r"content/(?:class)?([^/]+)/tests", d.replace(os.sep, "/")).group(1)
         for d in glob.glob(os.path.join(ROOT, "content/*/tests"))) + sorted(
-        re.search(r"content/class(\d+)/science-tests", d.replace(os.sep, "/")).group(1) + "-science"
-        for d in glob.glob(os.path.join(ROOT, "content/class*/science-tests")))
+        "-".join(re.search(r"content/class(\d+)/(\w+)-tests", d.replace(os.sep, "/")).groups())
+        for d in glob.glob(os.path.join(ROOT, "content/class*/*-tests")))
     problems, total, checked = [], 0, 0
     for c in sets:
-        sci = re.fullmatch(r"(\d+)-science", c)
-        label = f"class{sci.group(1)}/science-tests" if sci else (f"class{c}/tests" if c.isdigit() else f"{c}/tests")
+        sub = re.fullmatch(r"(\d+)-(science|physics|chemistry)", c)
+        label = f"class{sub.group(1)}/{sub.group(2)}-tests" if sub else (f"class{c}/tests" if c.isdigit() else f"{c}/tests")
         d = os.path.join(ROOT, f"content/{label}")
         manifest = json.load(open(os.path.join(d, "manifest.json")))
         on_disk = {os.path.basename(p) for p in glob.glob(os.path.join(d, "*.json"))

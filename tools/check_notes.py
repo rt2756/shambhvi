@@ -21,7 +21,9 @@ questions, recorded so a question can't silently lose its answer.) Strict checks
   3. every image has alt text and points to a file that exists;
   4. the chapter's figure script (tools/figures/class<N>_<subject>_<ch>.py) runs — its angle checks
      pass — and reproduces the committed SVGs exactly (so nobody hand-edits a figure);
-  5. "In a nutshell" and a "Top traps" line are present, and the chapter is not too short.
+  5. "In a nutshell" and a "Top traps" line are present, and the chapter is not too short;
+  6. class 11-12 (JEE) chapters also need "## Going further (JEE)" and "## How to attack JEE problems",
+     no mention of the Exemplar, and correct notation (tools/jee_lint.py: formulas typeset, equations balanced).
 
 Soft check (warnings only, never blocks): each rewritten chapter is measured against the approved
 pilot for its subject (PILOTS below) — why-explanations, worked examples, callouts, figures, "Try
@@ -34,9 +36,11 @@ Exit status 1 if any strict check fails (the pre-commit hook relies on this).
 import glob, json, os, re, subprocess, sys, tempfile, filecmp
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, os.path.join(ROOT, "tools"))
+import jee_lint
 CONTENT = os.path.join(ROOT, "content")
 COVERAGE = os.path.join(ROOT, "tools", "notes_coverage.json")
-NOTES_DIRS = ["class*/math", "class*/science", "grammar/notes", "grammar-early/notes"]
+NOTES_DIRS = ["class*/math", "class*/science", "class*/physics", "class*/chemistry", "grammar/notes", "grammar-early/notes"]
 MIN_WORDS = 2000
 
 BANNED = [
@@ -134,7 +138,7 @@ def figure_script_for(rel):
     if m:
         return (os.path.join(ROOT, "tools", "figures", f"grammar_early_{m.group(1)}.py"),
                 os.path.join(ROOT, "assets", "img", "grammar-early", m.group(1)))
-    m = re.match(r"class(\d+)/(math|science)/(\d+)\.", rel)
+    m = re.match(r"class(\d+)/(math|science|physics|chemistry)/(\d+)\.", rel)
     return (m and os.path.join(ROOT, "tools", "figures", f"class{m.group(1)}_{m.group(2)}_{m.group(3)}.py"),
             m and os.path.join(ROOT, "assets", "img", f"class{m.group(1)}", m.group(2), m.group(3)))
 
@@ -185,6 +189,11 @@ def check_file(rel, coverage, problems):
     check_figures(rel, problems)
     if not re.search(r"^##\s+In a nutshell", text, re.M | re.I): problems.append(f"{rel}: no '## In a nutshell' section")
     if not re.search(r"Top traps", text): problems.append(f"{rel}: no 'Top traps' line")
+    if re.match(r"class1[12]/", rel):
+        for head in ("Going further (JEE)", "How to attack JEE problems"):
+            if not re.search(r"^##\s+" + re.escape(head), text, re.M): problems.append(f"{rel}: no '## {head}' section")
+        if re.search(r"\bExemplar\b", strip_comments(text), re.I): problems.append(f"{rel}: mentions the Exemplar")
+        problems += [f"{rel}: {p}" for p in jee_lint.lint(text)]
     words = len(re.sub(r"!\[[^\]]*\]\([^)]*\)", "", text).split())
     if words < MIN_WORDS: problems.append(f"{rel}: only {words} words (under {MIN_WORDS})")
     return counts
@@ -229,8 +238,9 @@ def profile(text):
 def subject_of(rel):
     if rel.startswith("grammar/"): return "grammar"
     if rel.startswith("grammar-early/"): return "grammar-early"   # classes 2-4 English (own pilot once approved)
-    m = re.match(r"class(\d+)/(math|science)/", rel)
+    m = re.match(r"class(\d+)/(math|science|physics|chemistry)/", rel)
     if not m: return None
+    if int(m.group(1)) > 10: return m.group(2) + "-jee"   # classes 11-12: own pilots, once approved
     # classes 2-4 are measured against their own, shorter pilot (once one exists for the subject)
     early = m.group(2) + "-early"
     return early if int(m.group(1)) < 5 and early in PILOTS else m.group(2)
