@@ -1,0 +1,372 @@
+{
+ "title": "5. Work, Energy and Power",
+ "tests": [
+  {
+   "q": [
+    {
+     "t": "A force $\\vec{F} = (2\\hat{i}+3\\hat{j}-\\hat{k})\\ \\text{N}$ moves a body through $\\vec{d} = (3\\hat{i}-2\\hat{j}+4\\hat{k})\\ \\text{m}$. The work done by the force is",
+     "o": [
+      "−4 J",
+      "4 J",
+      "16 J",
+      "8 J"
+     ],
+     "k": "2*3+3*(-2)+(-1)*4",
+     "e": "$W = \\vec{F}\\cdot\\vec{d} = 2(3)+3(-2)+(-1)(4) = 6-6-4 = -4\\ \\text{J}$. Keep the signs: dropping them gives $16$."
+    },
+    {
+     "t": "Which of these forces does no work?",
+     "o": [
+      "The tension in the string of a swinging pendulum",
+      "Friction on a block sliding across a floor",
+      "Gravity on a falling stone",
+      "A stretched spring pulling a block back to its natural length"
+     ],
+     "e": "The tension is along the string and the bob moves along the tangent, so they are always at right angles. Friction, gravity and the spring force in the other cases all have a part along the motion."
+    },
+    {
+     "t": "The momentum of a body is doubled. Its kinetic energy becomes",
+     "o": [
+      "4 times as large",
+      "2 times as large",
+      "8 times as large",
+      "half as large"
+     ],
+     "k": "2**2",
+     "e": "$K = \\dfrac{p^2}{2m}$ and $m$ stays the same, so $K$ is multiplied by $2^2 = 4$."
+    },
+    {
+     "t": "A $2\\ \\text{kg}$ body speeds up from $3\\ \\text{m s}^{-1}$ to $7\\ \\text{m s}^{-1}$. How much work does the net force do on it?",
+     "n": 40,
+     "u": "J",
+     "k": "0.5*2*(7**2-3**2)",
+     "e": "$W = \\Delta K = \\tfrac{1}{2}\\times 2\\times(7^2-3^2) = 49-9 = 40\\ \\text{J}$. It is $7^2-3^2$, not $(7-3)^2$."
+    },
+    {
+     "t": "The graph shows the force on a body, along its direction of motion. Find the total work it does from $x = 0$ to $x = 7\\ \\text{m}$.",
+     "n": 60,
+     "u": "J",
+     "k": "0.5*4*12+3*12",
+     "e": "Work is the area under the force-distance graph: a triangle $\\tfrac{1}{2}\\times 4\\times 12 = 24\\ \\text{J}$ plus a rectangle $3\\times 12 = 36\\ \\text{J}$, which is $60\\ \\text{J}$.",
+     "img": "assets/img/class11/physics/5/test_force_rise.svg",
+     "alt": "Graph of force against position: a straight line from 0 N at 0 m up to 12 N at 4 m, then level at 12 N up to 7 m"
+    },
+    {
+     "t": "How much energy is stored in a spring with $k = 500\\ \\text{N m}^{-1}$ when it is stretched by $4\\ \\text{cm}$?",
+     "n": 0.4,
+     "u": "J",
+     "k": "0.5*500*0.04**2",
+     "e": "$U = \\tfrac{1}{2}kx^2 = \\tfrac{1}{2}\\times 500\\times 0.04^2 = 0.4\\ \\text{J}$. Change the centimetres to metres first."
+    },
+    {
+     "t": "The dimensions of power are",
+     "o": [
+      "$[\\text{ML}^2\\text{T}^{-3}]$",
+      "$[\\text{ML}^2\\text{T}^{-2}]$",
+      "$[\\text{MLT}^{-2}]$",
+      "$[\\text{MLT}^{-1}]$"
+     ],
+     "e": "Power is work divided by time. Work has dimensions $[\\text{ML}^2\\text{T}^{-2}]$, and dividing by time gives one more $\\text{T}^{-1}$."
+    },
+    {
+     "t": "A pump lifts $200\\ \\text{kg}$ of water through $12\\ \\text{m}$ in $40\\ \\text{s}$. Find its useful power. Take $g = 10\\ \\text{m s}^{-2}$.",
+     "n": 600,
+     "u": "W",
+     "k": "200*10*12/40",
+     "e": "$P = \\dfrac{mgh}{t} = \\dfrac{200\\times 10\\times 12}{40} = 600\\ \\text{W}$."
+    },
+    {
+     "t": "A $3\\ \\text{kg}$ block moving at $4\\ \\text{m s}^{-1}$ hits a $1\\ \\text{kg}$ block at rest, and they stick together. Find their common speed.",
+     "n": 3,
+     "u": "m/s",
+     "k": "3*4/(3+1)",
+     "e": "Momentum is conserved: $3\\times 4 = (3+1)v$, so $v = 3\\ \\text{m s}^{-1}$. Kinetic energy is not conserved here, so don't use it."
+    },
+    {
+     "t": "Why does friction have no potential energy?",
+     "o": [
+      "Its work round a closed path is not zero",
+      "It acts only on bodies at rest",
+      "Its work is always zero",
+      "It is always at right angles to the motion"
+     ],
+     "e": "A potential energy exists only if the work round every closed path is zero. Friction opposes the motion on the way out and on the way back, so its work round a closed path is negative."
+    }
+   ]
+  },
+  {
+   "q": [
+    {
+     "t": "A force $F = 3x^2+4x$ (in N, with $x$ in m) acts along the $x$-axis. Find the work it does from $x = 1\\ \\text{m}$ to $x = 3\\ \\text{m}$.",
+     "n": 42,
+     "u": "J",
+     "k": "(3**3+2*3**2)-(1+2)",
+     "e": "$W = \\int_1^3(3x^2+4x)\\,dx = \\big[x^3+2x^2\\big]_1^3 = (27+18)-(1+2) = 42\\ \\text{J}$."
+    },
+    {
+     "t": "A $2\\ \\text{kg}$ particle moves along the $x$-axis with the potential energy $U$ shown, and no other force acts. At $x = 3\\ \\text{m}$ it is moving to the right at $3\\ \\text{m s}^{-1}$. At what $x$ does it turn back?",
+     "n": 7,
+     "u": "m",
+     "k": "4+(1+0.5*2*3**2-1)/((13-1)/(8-4))",
+     "e": "At $x = 3\\ \\text{m}$, $U = 1\\ \\text{J}$ and $K = \\tfrac{1}{2}(2)(3)^2 = 9\\ \\text{J}$, so $E = 10\\ \\text{J}$. It turns back where $U = E$. After $4\\ \\text{m}$ the line rises $12\\ \\text{J}$ in $4\\ \\text{m}$, which is $3\\ \\text{J}$ each metre, so it gains the $9\\ \\text{J}$ in $3\\ \\text{m}$: $x = 7\\ \\text{m}$.",
+     "img": "assets/img/class11/physics/5/test_energy_line.svg",
+     "alt": "Graph of potential energy against position: straight down from 7 J at 0 m to 1 J at 2 m, level at 1 J up to 4 m, then straight up to 13 J at 8 m"
+    },
+    {
+     "t": "A bullet loses half its speed after going $3\\ \\text{cm}$ into a fixed block. The resisting force is constant. How much further does it go before it stops?",
+     "n": 1,
+     "u": "cm",
+     "k": "3*F(1,4)/F(3,4)",
+     "e": "Half the speed means a quarter of the kinetic energy. So $\\tfrac{3}{4}$ of the energy went in $3\\ \\text{cm}$, and the last $\\tfrac{1}{4}$ takes a third of that distance: $1\\ \\text{cm}$."
+    },
+    {
+     "t": "A spring stretched by $x$ stores energy $U$. How much more energy is needed to stretch it to $3x$?",
+     "o": [
+      "$8U$",
+      "$9U$",
+      "$2U$",
+      "$4U$"
+     ],
+     "e": "Energy goes as the square of the stretch, so at $3x$ it stores $9U$. The extra is $9U-U = 8U$."
+    },
+    {
+     "t": "A $2\\ \\text{kg}$ body passes $x = 0$ at $2\\ \\text{m s}^{-1}$, moving in the $+x$ direction. The graph shows the net force on it. What is its speed at $x = 6\\ \\text{m}$?",
+     "n": 4,
+     "u": "m/s",
+     "k": "math.sqrt(2**2+2*(2*6+0.5*2*6-0.5*2*6)/2)",
+     "e": "Work is the area with its sign: $12+6-6 = 12\\ \\text{J}$. The part below the axis is negative, because there the force points backwards. $K = \\tfrac{1}{2}(2)(2)^2+12 = 16\\ \\text{J}$, so $v = 4\\ \\text{m s}^{-1}$. Counting all the area as positive gives $K = 28\\ \\text{J}$, which is wrong.",
+     "img": "assets/img/class11/physics/5/test_force_sign.svg",
+     "alt": "Graph of net force against position: level at 6 N from 0 m to 2 m, then a straight line falling through 0 N at 4 m to minus 6 N at 6 m"
+    },
+    {
+     "t": "A pendulum bob of mass $m$ is released from rest with the string horizontal. The tension at the lowest point is",
+     "o": [
+      "$3mg$",
+      "$mg$",
+      "$2mg$",
+      "$6mg$"
+     ],
+     "e": "Energy: $\\tfrac{1}{2}mv^2 = mgL$, so $\\dfrac{mv^2}{L} = 2mg$. At the bottom $T-mg = \\dfrac{mv^2}{L}$, so $T = 3mg$. The length doesn't matter. ($2mg$ is the net force, and $6mg$ is for a full circle.)"
+    },
+    {
+     "t": "A small block slides round the inside of a smooth vertical loop of radius $2\\ \\text{m}$. What is the least speed at the lowest point for it to go all the way round? Take $g = 10\\ \\text{m s}^{-2}$.",
+     "n": 10,
+     "u": "m/s",
+     "k": "math.sqrt(5*10*2)",
+     "e": "At the top the normal force is just zero: $v^2 = gR$. Energy: $u^2 = gR+4gR = 5gR = 100$, so $u = 10\\ \\text{m s}^{-1}$."
+    },
+    {
+     "t": "A ball dropped from $20\\ \\text{m}$ bounces up to $12.8\\ \\text{m}$. Find the coefficient of restitution between the ball and the floor.",
+     "n": 0.8,
+     "u": "",
+     "k": "math.sqrt(12.8/20)",
+     "e": "The speed just before or after the bounce is $\\sqrt{2gh}$, so $e = \\sqrt{\\dfrac{12.8}{20}} = \\sqrt{0.64} = 0.8$. The height ratio itself is $e^2$."
+    },
+    {
+     "t": "A ball of mass $m$ hits a ball of mass $3m$ at rest, head-on and elastically. What fraction of its kinetic energy passes to the heavier ball?",
+     "o": [
+      "$\\dfrac{3}{4}$",
+      "$\\dfrac{1}{4}$",
+      "$\\dfrac{1}{2}$",
+      "$\\dfrac{9}{16}$"
+     ],
+     "e": "Fraction passed $= \\dfrac{4m_1m_2}{(m_1+m_2)^2} = \\dfrac{4\\times 3}{16} = \\dfrac{3}{4}$. Check: the first ball keeps $\\left(\\dfrac{1-3}{1+3}\\right)^2 = \\dfrac{1}{4}$."
+    },
+    {
+     "t": "The kinetic energy of a body rises by 300%. By what percentage does its momentum rise?",
+     "n": 100,
+     "u": "%",
+     "k": "(math.sqrt(1+3)-1)*100",
+     "e": "A rise of 300% makes $K$ 4 times as large. Since $p = \\sqrt{2mK}$, $p$ is 2 times as large, a rise of 100%."
+    }
+   ]
+  },
+  {
+   "q": [
+    {
+     "t": "A $2\\ \\text{kg}$ block is dropped from $0.4\\ \\text{m}$ above the top of a light vertical spring with $k = 600\\ \\text{N m}^{-1}$. Find the greatest compression of the spring. Take $g = 10\\ \\text{m s}^{-2}$.",
+     "n": 20,
+     "u": "cm",
+     "k": "100*(20+math.sqrt(400+4*300*8))/600",
+     "e": "From rest to rest the block falls $0.4+x$: $mg(0.4+x) = \\tfrac{1}{2}kx^2$. So $300x^2-20x-8 = 0$ and $x = \\dfrac{20+100}{600} = 0.2\\ \\text{m} = 20\\ \\text{cm}$. Leaving out the extra fall $x$ gives a wrong answer.",
+     "img": "assets/img/class11/physics/5/test_drop_spring.svg",
+     "alt": "A 2 kg block held 0.4 m above the top of an upright spring that stands on the floor"
+    },
+    {
+     "t": "A uniform chain of length $2\\ \\text{m}$ and mass $4\\ \\text{kg}$ lies on a smooth table with $0.6\\ \\text{m}$ of it hanging over the edge. How much work is needed to pull the hanging part slowly onto the table? Take $g = 10\\ \\text{m s}^{-2}$.",
+     "n": 3.6,
+     "u": "J",
+     "k": "4*0.6/2*10*0.3",
+     "e": "The hanging part has mass $4\\times\\dfrac{0.6}{2} = 1.2\\ \\text{kg}$, and its centre is $0.3\\ \\text{m}$ below the table. $W = 1.2\\times 10\\times 0.3 = 3.6\\ \\text{J}$."
+    },
+    {
+     "t": "A $20\\ \\text{g}$ bullet sticks in a $1.98\\ \\text{kg}$ block hanging at rest from a long string. The block then rises by $0.2\\ \\text{m}$. Find the bullet's speed just before it hit. Take $g = 10\\ \\text{m s}^{-2}$.",
+     "n": 200,
+     "u": "m/s",
+     "k": "(0.02+1.98)*math.sqrt(2*10*0.2)/0.02",
+     "e": "Two stages. Swing: $v = \\sqrt{2\\times 10\\times 0.2} = 2\\ \\text{m s}^{-1}$ (energy). Collision: $0.020\\,u = 2.00\\times 2$ (momentum), so $u = 200\\ \\text{m s}^{-1}$. Energy is not conserved in the collision."
+    },
+    {
+     "t": "The potential energy of a particle is $U(x) = \\dfrac{a}{x^2}-\\dfrac{b}{x}$ for $x>0$, where $a$ and $b$ are positive constants. Its equilibrium position is",
+     "o": [
+      "$x = \\dfrac{2a}{b}$, stable",
+      "$x = \\dfrac{2a}{b}$, unstable",
+      "$x = \\dfrac{a}{b}$, stable",
+      "$x = \\dfrac{a}{2b}$, unstable"
+     ],
+     "e": "$\\dfrac{dU}{dx} = -\\dfrac{2a}{x^3}+\\dfrac{b}{x^2} = 0$ gives $x = \\dfrac{2a}{b}$. For smaller $x$ the slope is negative and for larger $x$ it is positive, so this is a minimum of $U$: stable."
+    },
+    {
+     "t": "A body starts from rest and is driven by constant power, with no resistance. When it has gone distance $s$ its speed is $v$. What is its speed when it has gone $8s$?",
+     "o": [
+      "$2v$",
+      "$2\\sqrt{2}\\,v$",
+      "$4v$",
+      "$8v$"
+     ],
+     "e": "$P = Fv = mv\\dfrac{dv}{dx}\\cdot v$, so $P\\,dx = mv^2\\,dv$ and $Px = \\tfrac{1}{3}mv^3$. So $v\\propto x^{1/3}$, and $8^{1/3} = 2$. The choice $2\\sqrt{2}\\,v$ would be for a constant force."
+    },
+    {
+     "t": "A block is pushed off up a rough slope of angle $37^\\circ$ at $10\\ \\text{m s}^{-1}$. The coefficient of friction is $0.5$. With what speed does it return to its starting point? Take $\\sin 37^\\circ = 0.6$, $\\cos 37^\\circ = 0.8$ and $g = 10\\ \\text{m s}^{-2}$. Give two decimal places.",
+     "n": 4.47,
+     "tol": 0.02,
+     "u": "m/s",
+     "k": "math.sqrt(2*(6-4)*10**2/(2*(6+4)))",
+     "e": "Going up, gravity and friction both act down the slope: $6+4 = 10\\ \\text{N}$ per kg, so the distance is $\\dfrac{10^2}{2\\times 10} = 5\\ \\text{m}$. Coming down, friction acts up: $6-4 = 2\\ \\text{N}$ per kg, so $v = \\sqrt{2\\times 2\\times 5} = \\sqrt{20} \\approx 4.47\\ \\text{m s}^{-1}$.",
+     "img": "assets/img/class11/physics/5/test_rough_slope.svg",
+     "alt": "A block moving up a slope of 37 degrees at 10 m/s; the coefficient of friction is 0.5"
+    },
+    {
+     "t": "A bob on a light string of length $L$ is given speed $\\sqrt{3gL}$ at its lowest point. At what height above the lowest point does the string go slack?",
+     "o": [
+      "$\\dfrac{4L}{3}$",
+      "$\\dfrac{3L}{2}$",
+      "$\\dfrac{5L}{3}$",
+      "$L$"
+     ],
+     "e": "$T = \\dfrac{mu^2}{L}-2mg+3mg\\cos\\theta = 0$ gives $\\cos\\theta = -\\dfrac{1}{3}$. Height $= L(1-\\cos\\theta) = \\dfrac{4L}{3}$. Putting all the energy into height gives $\\dfrac{3L}{2}$, but the bob never gets there, because it is still moving when the string goes slack."
+    },
+    {
+     "t": "A $2\\ \\text{kg}$ block moving at $5\\ \\text{m s}^{-1}$ on a smooth floor runs into a light spring ($k = 480\\ \\text{N m}^{-1}$) fixed to a $3\\ \\text{kg}$ block at rest. Find the greatest compression of the spring.",
+     "n": 25,
+     "u": "cm",
+     "k": "100*math.sqrt(2*(0.5*2*25-0.5*5*(10/5)**2)/480)",
+     "e": "At greatest compression both move at $\\dfrac{2\\times 5}{5} = 2\\ \\text{m s}^{-1}$. Energy in the spring: $25-\\tfrac{1}{2}(5)(4) = 15\\ \\text{J} = \\tfrac{1}{2}(480)x^2$, so $x = 0.25\\ \\text{m} = 25\\ \\text{cm}$.",
+     "img": "assets/img/class11/physics/5/test_spring_pair.svg",
+     "alt": "A 2 kg block moves at 5 m/s towards a spring fixed to a 3 kg block at rest"
+    },
+    {
+     "t": "A force $F = 6t$ (in N, with $t$ in s) acts on a $2\\ \\text{kg}$ body that starts from rest. How much work does it do in the first $2\\ \\text{s}$?",
+     "n": 36,
+     "u": "J",
+     "k": "(3*2**2)**2/(2*2)",
+     "e": "The force depends on time, so find the momentum first: $p = \\int_0^2 6t\\,dt = 3\\times 2^2 = 12\\ \\text{kg m s}^{-1}$. Then $W = \\Delta K = \\dfrac{p^2}{2m} = \\dfrac{144}{4} = 36\\ \\text{J}$."
+    },
+    {
+     "t": "A $1\\ \\text{kg}$ ball moving at $6\\ \\text{m s}^{-1}$ hits a $2\\ \\text{kg}$ ball at rest. Afterwards the $1\\ \\text{kg}$ ball moves at $2\\ \\text{m s}^{-1}$ at right angles to its first direction. How much kinetic energy is lost?",
+     "n": 6,
+     "u": "J",
+     "k": "0.5*36-(0.5*4+0.5*2*(3**2+1**2))",
+     "e": "Along the first direction: $6 = 2v_x$, so $v_x = 3$. At right angles: $0 = 2+2v_y$, so $v_y = -1$. After: $\\tfrac{1}{2}(1)(4)+\\tfrac{1}{2}(2)(9+1) = 12\\ \\text{J}$. Before: $18\\ \\text{J}$. Lost: $6\\ \\text{J}$."
+    }
+   ]
+  },
+  {
+   "q": [
+    {
+     "t": "A block of mass $m$ moving at speed $u$ on a smooth floor hits a light spring fixed to a second free block of mass $m$ at rest. Which statements are true?",
+     "o": [
+      "When the spring is most squeezed, both blocks move at $\\dfrac{u}{2}$",
+      "The greatest energy stored in the spring is $\\tfrac{1}{4}mu^2$",
+      "The total momentum is $mu$ at every moment",
+      "The total kinetic energy is the same at every moment"
+     ],
+     "m": 3,
+     "e": "The squeeze is greatest when both blocks have the same velocity, $\\dfrac{u}{2}$. Their kinetic energy is then $\\tfrac{1}{4}mu^2$, so the other $\\tfrac{1}{4}mu^2$ is in the spring. Momentum stays $mu$ because no outside horizontal force acts. Kinetic energy does change: it dips while the spring is squeezed."
+    },
+    {
+     "t": "A $1\\ \\text{kg}$ particle moves along the $x$-axis with potential energy $U = x^4-2x^2$ (in J, with $x$ in m), and no other force. Which statements are true?",
+     "o": [
+      "$x = 0$ is a position of unstable equilibrium",
+      "With total energy $8\\ \\text{J}$ it moves between $x = -2\\ \\text{m}$ and $x = 2\\ \\text{m}$",
+      "With total energy $8\\ \\text{J}$ its greatest speed is $4\\ \\text{m s}^{-1}$",
+      "With total energy $-0.5\\ \\text{J}$ it can cross $x = 0$"
+     ],
+     "m": 2,
+     "e": "$\\dfrac{dU}{dx} = 4x(x^2-1)$. At $x = 0$, $U$ has a maximum ($U = 0$), so it is unstable. For $E = 8$: $x^4-2x^2-8 = (x^2-4)(x^2+2) = 0$, so $x = \\pm 2$. The lowest $U$ is $-1\\ \\text{J}$ at $x = \\pm 1$, so the greatest speed has $\\tfrac{1}{2}v^2 = 9$ and $v\\approx 4.2\\ \\text{m s}^{-1}$, not $4$. With $E = -0.5\\ \\text{J}$ it can't reach $x = 0$, where $U = 0>E$."
+    },
+    {
+     "t": "A bob on a light string of length $2.7\\ \\text{m}$ is given speed $u = \\sqrt{4gL}$ at its lowest point, where $L$ is the length of the string. What is the greatest height, above the lowest point, that the bob reaches?",
+     "n": 5,
+     "tol": 0.02,
+     "u": "m",
+     "k": "2.7*(5/3+(2/3)*(5/9)/2)",
+     "e": "The string goes slack where $\\cos\\theta = \\dfrac{2}{3}-\\dfrac{4}{3} = -\\dfrac{2}{3}$, at height $\\dfrac{5L}{3}$, with $v^2 = 4gL-\\dfrac{10gL}{3} = \\dfrac{2gL}{3}$. Then it is a projectile with $v_y^2 = v^2\\sin^2\\theta = \\dfrac{2gL}{3}\\times\\dfrac{5}{9} = \\dfrac{10gL}{27}$, so it rises $\\dfrac{5L}{27}$ more. Total: $\\dfrac{50L}{27} = 5\\ \\text{m}$. The answer $2L$ is wrong, because the bob still has horizontal speed at the top."
+    },
+    {
+     "t": "A $1\\ \\text{kg}$ block sliding on a rough floor ($\\mu = 0.2$) reaches the free end of a light spring ($k = 28\\ \\text{N m}^{-1}$), fixed at its other end, with speed $3\\ \\text{m s}^{-1}$. It squeezes the spring and is pushed back. With what speed does it leave the spring? Take $g = 10\\ \\text{m s}^{-2}$ and give two decimal places.",
+     "n": 2.24,
+     "tol": 0.01,
+     "u": "m/s",
+     "k": "math.sqrt(9-2*2*2*(-2+math.sqrt(4+4*14*4.5))/28)",
+     "e": "Friction is $2\\ \\text{N}$. Going in: $4.5 = \\tfrac{1}{2}(28)x^2+2x$, so $14x^2+2x-4.5 = 0$ and $x = 0.5\\ \\text{m}$. There the spring pushes with $28\\times 0.5 = 14\\ \\text{N}$, more than the $2\\ \\text{N}$ of friction, so the block does come back. Friction acts over $0.5\\ \\text{m}$ in and $0.5\\ \\text{m}$ out, taking $2\\times 1.0 = 2\\ \\text{J}$. So $\\tfrac{1}{2}v^2 = 4.5-2 = 2.5$ and $v = \\sqrt{5} \\approx 2.24\\ \\text{m s}^{-1}$."
+    },
+    {
+     "t": "For $H = 1.25\\ \\text{m}$, how much kinetic energy is lost in the collision?",
+     "p": "Block $A$ ($2\\ \\text{kg}$) is released from rest at height $H$ on a smooth curved track. At the bottom, on a smooth level part, it hits block $B$ ($1\\ \\text{kg}$), which is at rest. The coefficient of restitution is $0.5$. Block $B$ then goes round the inside of a smooth vertical circular loop of radius $0.4\\ \\text{m}$. Take $g = 10\\ \\text{m s}^{-2}$. The blocks are small. Ignore any later collision between the blocks.",
+     "pn": 3,
+     "n": 6.25,
+     "u": "J",
+     "k": "0.5*(2*1/3)*(1-0.5**2)*(2*10*1.25)",
+     "e": "$u = \\sqrt{2gH} = 5\\ \\text{m s}^{-1}$. Momentum: $2v_A+v_B = 10$. Restitution: $v_B-v_A = 2.5$. So $v_A = 2.5$ and $v_B = 5\\ \\text{m s}^{-1}$. Lost: $25-(6.25+12.5) = 6.25\\ \\text{J}$.",
+     "pimg": "assets/img/class11/physics/5/test_track_loop.svg",
+     "palt": "Block A at height H at the top of a curved track; block B on the level part at the bottom, with a vertical circular loop of radius 0.4 m beyond it"
+    },
+    {
+     "t": "For $H = 1.25\\ \\text{m}$, what is the normal force of the track on $B$ at the top of the loop?",
+     "n": 12.5,
+     "u": "N",
+     "k": "(25-4*10*0.4)/0.4-10",
+     "e": "$v_B = 5\\ \\text{m s}^{-1}$ at the bottom. At the top $v^2 = 25-4gR = 25-16 = 9$. There the weight and the normal force both point to the centre: $N+mg = \\dfrac{mv^2}{R}$, so $N = \\dfrac{9}{0.4}-10 = 12.5\\ \\text{N}$."
+    },
+    {
+     "t": "What is the smallest $H$ for which $B$ goes all the way round the loop?",
+     "n": 1,
+     "u": "m",
+     "k": "5*10*0.4/((2*1.5/3)**2*2*10)",
+     "e": "$B$ needs $v_B^2 = 5gR = 20$. From momentum and restitution $v_B = \\dfrac{2(1+0.5)}{3}u = u$. So $u^2 = 20 = 2gH$ and $H = 1\\ \\text{m}$."
+    },
+    {
+     "t": "A body of mass $m$ has kinetic energy $K$ and hits a body at rest that is free to move. There is no friction. Match each case with the fraction of $K$ it asks for.<br>(I) It sticks to a body of mass $2m$: the fraction lost.<br>(II) It hits a body of mass $m$ head-on, with $e = \\tfrac{1}{2}$: the fraction lost.<br>(III) It is a smooth ball and hits an identical ball elastically, with the line of centres at $60^\\circ$ to its velocity: the fraction passed to the second ball.<br>(IV) It runs into a light spring fixed to a block of mass $3m$: the fraction stored in the spring at greatest squeeze.<br>(P) $\\tfrac{1}{4}$ (Q) $\\tfrac{3}{8}$ (R) $\\tfrac{2}{3}$ (S) $\\tfrac{3}{4}$",
+     "o": [
+      "I–R, II–Q, III–P, IV–S",
+      "I–S, II–Q, III–P, IV–R",
+      "I–R, II–S, III–P, IV–Q",
+      "I–R, II–P, III–Q, IV–S"
+     ],
+     "e": "With the second body (mass $M$) at rest, the relative kinetic energy is the fraction $\\dfrac{M}{m+M}$ of $K$. Only this part can be lost or stored. (I) All of it is lost: $\\dfrac{2}{3}$, R. (II) The fraction $1-e^2 = \\dfrac{3}{4}$ of it is lost: $\\dfrac{1}{2}\\times\\dfrac{3}{4} = \\dfrac{3}{8}$, Q. (III) The equal balls swap the velocity parts along the line of centres, so the second ball gets $u\\cos 60^\\circ$ and the fraction $\\cos^2 60^\\circ = \\dfrac{1}{4}$, P. (IV) At greatest squeeze both move together, so all of it is in the spring: $\\dfrac{3}{4}$, S."
+    },
+    {
+     "t": "A $1\\ \\text{kg}$ block is released from rest at height $1.2\\ \\text{m}$ on the smooth curved face of a $2\\ \\text{kg}$ wedge, which is itself free to slide on a smooth floor. The face is level at its foot. What is the speed of the wedge when the block leaves it? Take $g = 10\\ \\text{m s}^{-2}$.",
+     "n": 2,
+     "u": "m/s",
+     "k": "math.sqrt(2*1**2*10*1.2/(2*(1+2)))",
+     "e": "No outside horizontal force acts: $1\\times v = 2V$. Energy: $\\tfrac{1}{2}v^2+\\tfrac{1}{2}(2)V^2 = mgh = 12$. With $v = 2V$ this is $3V^2 = 12$, so $V = 2\\ \\text{m s}^{-1}$. The normal force does work here, because the face is moving.",
+     "img": "assets/img/class11/physics/5/test_wedge.svg",
+     "alt": "A 1 kg block on the curved face of a 2 kg wedge, 1.2 m above the foot of the curve; the wedge stands on a level floor"
+    },
+    {
+     "t": "A ball hits a smooth level floor at $10\\ \\text{m s}^{-1}$, at $45^\\circ$ to the normal. The coefficient of restitution is $0.5$. Which statements are true?",
+     "o": [
+      "The part of its velocity along the floor doesn't change",
+      "It leaves at $\\tan^{-1}2$ to the normal",
+      "It loses $37.5\\%$ of its kinetic energy",
+      "It leaves at $5\\ \\text{m s}^{-1}$"
+     ],
+     "m": 3,
+     "e": "Both parts of the velocity are $5\\sqrt{2}$ before. The smooth floor can't change the part along it. The normal part becomes $2.5\\sqrt{2}$. So $\\tan\\beta = \\dfrac{1}{0.5} = 2$. Speed squared after: $50+12.5 = 62.5$ against $100$, so $37.5\\%$ of the energy is lost and the speed is about $7.9\\ \\text{m s}^{-1}$, not $5$."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 433 260" width="433" height="260" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<line x1="40.7" y1="221.2" x2="369.5" y2="221.2" stroke="#263238" stroke-width="1.8" stroke-linecap="round"/>
+<polygon points="376.7,221.2 367.7,217.4 367.7,225.0" fill="#263238"/>
+<line x1="40.7" y1="221.2" x2="40.7" y2="42.4" stroke="#263238" stroke-width="1.8" stroke-linecap="round"/>
+<polygon points="40.7,35.2 36.9,44.2 44.5,44.2" fill="#263238"/>
+<text x="382.7" y="227.1" font-size="17" fill="#263238" text-anchor="start" xml:space="preserve"><tspan font-style="italic">x</tspan><tspan> (m)</tspan></text>
+<text x="40.7" y="28.1" font-size="17" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan font-style="italic">F</tspan><tspan> (N)</tspan></text>
+<line x1="223.6" y1="221.2" x2="223.6" y2="64.3" stroke="#78909c" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="5 4"/>
+<line x1="40.7" y1="64.3" x2="223.6" y2="64.3" stroke="#78909c" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="5 4"/>
+<line x1="360.7" y1="221.2" x2="360.7" y2="64.3" stroke="#78909c" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="5 4"/>
+<line x1="40.7" y1="64.3" x2="360.7" y2="64.3" stroke="#78909c" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="5 4"/>
+<polyline points="40.7,221.2 223.6,64.3 360.7,64.3" fill="none" stroke="#1565c0" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="223.6" y1="225.2" x2="223.6" y2="217.2" stroke="#263238" stroke-width="1.6" stroke-linecap="round"/>
+<text x="223.6" y="244.1" font-size="17" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>4</tspan></text>
+<line x1="360.7" y1="225.2" x2="360.7" y2="217.2" stroke="#263238" stroke-width="1.6" stroke-linecap="round"/>
+<text x="360.7" y="244.1" font-size="17" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>7</tspan></text>
+<line x1="36.7" y1="64.3" x2="44.7" y2="64.3" stroke="#263238" stroke-width="1.6" stroke-linecap="round"/>
+<text x="31.7" y="70.2" font-size="17" fill="#263238" text-anchor="end" xml:space="preserve"><tspan>12</tspan></text>
+</svg>

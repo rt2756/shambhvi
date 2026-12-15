@@ -22,7 +22,8 @@
     WARNING:   { cls: "warn", label: "⚠️ Common mistakes" },
     CAUTION:   { cls: "warn", label: "⚠️ Common mistakes" },
     NOTE:      { cls: "note", label: "📘 Note" },
-    IMPORTANT: { cls: "eg",   label: "📝 Example" }
+    // class 11–12 pages (the ones with math.js) use this box for definitions and key results
+    IMPORTANT: { cls: "eg",   label: window.SiteMath ? "🔑 Key idea" : "📝 Example" }
   };
   var ALERT_RE  = /^\s*\[!(TIP|WARNING|CAUTION|NOTE|IMPORTANT)\]\s*/;
   var ANSWER_RE = /^\s*\[!ANSWER\]\s*/;

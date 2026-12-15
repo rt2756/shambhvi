@@ -46,6 +46,19 @@
     });
     return loading;
   }
+  // A line can break on either side of a formula, leaving a full stop or bracket alone. Move punctuation
+  // that touches a formula into its first or last unbreakable piece.
+  function stick(s) {
+    var bases = s.querySelectorAll(".katex-html > .base"), prev = s.previousSibling, next = s.nextSibling, m;
+    if (!bases.length) return;
+    function piece(text) { var p = document.createElement("span"); p.className = "tex-punct"; p.textContent = text; return p; }
+    if (next && next.nodeType === 3 && (m = /^[.,;:!?)\]\u2019\u201d]+/.exec(next.data))) {
+      bases[bases.length - 1].appendChild(piece(m[0])); next.data = next.data.slice(m[0].length);
+    }
+    if (prev && prev.nodeType === 3 && (m = /[(\[\u2018\u201c]+$/.exec(prev.data))) {
+      bases[0].insertBefore(piece(m[0]), bases[0].firstChild); prev.data = prev.data.slice(0, -m[0].length);
+    }
+  }
   function render(root) {
     if (!root.querySelector(".tex")) return Promise.resolve();
     return load().then(function () {
@@ -53,6 +66,7 @@
         var block = s.dataset.block === "1";
         window.katex.render(s.textContent, s, { displayMode: block, throwOnError: false, errorColor: "#cc0001", strict: "ignore" });
         s.className = block ? "tex-done tex-block" : "tex-done";
+        if (!block) stick(s);
       });
     }).catch(function (e) { if (window.console) console.error("[math]", e); });
   }

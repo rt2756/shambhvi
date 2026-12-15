@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 436 300" width="436" height="300" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<line x1="36.2" y1="263.9" x2="416.2" y2="263.9" stroke="#263238" stroke-width="1.8" stroke-linecap="round"/>
+<polygon points="424.2,263.9 414.2,258.9 414.2,268.9" fill="#263238"/>
+<line x1="36.2" y1="263.9" x2="36.2" y2="37.9" stroke="#263238" stroke-width="1.8" stroke-linecap="round"/>
+<polygon points="36.2,29.9 31.2,39.9 41.2,39.9" fill="#263238"/>
+<path d="M48.2,181.9 C102.2,181.9 102.2,57.9 156.2,57.9 C192.2,57.9 192.2,111.9 228.2,111.9 C264.2,111.9 264.2,83.9 300.2,83.9 C354.2,83.9 354.2,211.9 408.2,211.9" fill="none" stroke="#1565c0" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="48.2" y1="181.9" x2="34.2" y2="181.9" stroke="#1565c0" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="408.2" y1="211.9" x2="422.2" y2="211.9" stroke="#1565c0" stroke-width="2.6" stroke-linecap="round"/>
+<text x="47.8" y="202.8" font-size="14" fill="#263238" xml:space="preserve">bromide + water</text>
+<text x="326" y="232.8" font-size="14" fill="#263238" xml:space="preserve">alcohol + HBr</text>
+<text x="165.5" y="286.8" font-size="14" fill="#263238" xml:space="preserve">Progress of reaction</text>
+<text x="12" y="22.8" font-size="14" fill="#263238" xml:space="preserve">Energy</text>
+</svg>

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 423 260" width="423" height="260" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<line x1="30.9" y1="221.2" x2="359.7" y2="221.2" stroke="#263238" stroke-width="1.8" stroke-linecap="round"/>
+<polygon points="366.9,221.2 357.9,217.4 357.9,225.0" fill="#263238"/>
+<line x1="30.9" y1="221.2" x2="30.9" y2="42.4" stroke="#263238" stroke-width="1.8" stroke-linecap="round"/>
+<polygon points="30.9,35.2 27.1,44.2 34.6,44.2" fill="#263238"/>
+<text x="372.9" y="227.1" font-size="17" fill="#263238" text-anchor="start" xml:space="preserve"><tspan font-style="italic">x</tspan><tspan> (m)</tspan></text>
+<text x="30.9" y="28.1" font-size="17" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan font-style="italic">U</tspan><tspan> (J)</tspan></text>
+<line x1="30.9" y1="164.5" x2="30.9" y2="54.0" stroke="#e65100" stroke-width="4" stroke-linecap="round"/>
+<polyline points="30.9,164.5 33.3,164.6 35.7,164.7 38.1,164.9 40.6,165.1 43.0,165.4 45.4,165.8 47.8,166.3 50.3,166.8 52.7,167.4 55.1,168.1 57.5,168.8 60.0,169.6 62.4,170.5 64.8,171.5 67.2,172.5 69.6,173.6 72.1,174.8 74.5,176.0 76.9,177.3 79.3,178.7 81.8,180.2 84.2,181.7 86.6,183.3 89.0,184.9 91.5,186.7 93.9,188.5 96.3,190.4 98.7,192.3 101.2,194.3 103.6,196.4 106.0,198.6 108.4,200.8 110.9,203.1 113.3,205.5 115.7,207.9 118.1,210.4 120.6,213.0 123.0,215.7 125.4,218.4 127.8,221.2 130.3,221.2 132.7,221.2 135.1,221.2 137.5,221.2 140.0,221.2 142.4,221.2 144.8,221.2 147.2,221.2 149.6,221.2 152.1,221.2 154.5,221.2 156.9,221.2 159.3,221.2 161.8,221.2 164.2,221.2 166.6,221.2 169.0,221.2 171.5,221.2 173.9,221.2 176.3,221.2 178.7,221.2 181.2,221.2 183.6,221.2 186.0,221.2 188.4,221.2 190.9,221.2 193.3,221.2 195.7,221.2 198.1,221.2 200.6,221.2 203.0,221.2 205.4,221.2 207.8,221.2 210.3,221.2 212.7,221.2 215.1,221.2 217.5,221.2 220.0,221.2 222.4,221.2 224.8,221.2 227.2,217.7 229.6,214.1 232.1,210.6 234.5,207.0 236.9,203.5 239.3,199.9 241.8,196.4 244.2,192.9 246.6,189.3 249.0,185.8 251.5,182.2 253.9,178.7 256.3,175.2 258.7,171.6 261.2,168.1 263.6,164.5 266.0,161.0 268.4,157.4 270.9,153.9 273.3,150.4 275.7,146.8 278.1,143.3 280.6,139.7 283.0,136.2 285.4,132.7 287.8,129.1 290.3,125.6 292.7,122.0 295.1,118.5 297.5,114.9 300.0,111.4 302.4,107.9 304.8,104.3 307.2,100.8 309.6,97.2 312.1,93.7 314.5,90.2 316.9,86.6 319.3,83.1 321.8,79.5 324.2,76.0 326.6,72.5 329.0,68.9 331.5,65.4 333.9,61.8 336.3,58.3" fill="none" stroke="#e65100" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="30.9" y1="79.5" x2="321.8" y2="79.5" stroke="#263238" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="176.3" y="72.8" font-size="17" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan font-style="italic">E</tspan><tspan> = 5 J</tspan></text>
+<circle cx="321.8" cy="79.5" r="3.6" fill="#263238"/>
+<text x="335.8" y="93.5" font-size="17" fill="#263238" text-anchor="start" xml:space="preserve"><tspan font-style="italic">F</tspan></text>
+<line x1="321.8" y1="221.2" x2="321.8" y2="79.5" stroke="#78909c" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="5 4"/>
+<line x1="127.8" y1="225.2" x2="127.8" y2="217.2" stroke="#263238" stroke-width="1.6" stroke-linecap="round"/>
+<text x="127.8" y="244.1" font-size="17" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>2</tspan></text>
+<line x1="224.8" y1="225.2" x2="224.8" y2="217.2" stroke="#263238" stroke-width="1.6" stroke-linecap="round"/>
+<text x="224.8" y="244.1" font-size="17" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>4</tspan></text>
+<line x1="321.8" y1="225.2" x2="321.8" y2="217.2" stroke="#263238" stroke-width="1.6" stroke-linecap="round"/>
+<text x="321.8" y="244.1" font-size="17" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>6</tspan></text>
+<line x1="26.9" y1="79.5" x2="34.9" y2="79.5" stroke="#263238" stroke-width="1.6" stroke-linecap="round"/>
+<text x="21.9" y="85.5" font-size="17" fill="#263238" text-anchor="end" xml:space="preserve"><tspan>5</tspan></text>
+<line x1="26.9" y1="164.5" x2="34.9" y2="164.5" stroke="#263238" stroke-width="1.6" stroke-linecap="round"/>
+<text x="21.9" y="170.4" font-size="17" fill="#263238" text-anchor="end" xml:space="preserve"><tspan>2</tspan></text>
+</svg>

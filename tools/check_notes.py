@@ -165,6 +165,20 @@ def check_figures(rel, problems):
                 problems.append(f"{rel}: figure {f} differs from what the script draws (re-run the script)")
 
 
+def stray_remarks(lines, start, end):
+    """Line numbers of plain text that follows an answer block but isn't the next question: a
+    remark about the answer there shows before the student clicks. 'For questions 7 to 12, ...' is fine."""
+    out, after = [], False
+    for i in range(start + 1, end):
+        line = lines[i]
+        if ANSWER.match(line): after = True
+        elif line.startswith(">") or not line.strip(): continue
+        else:
+            if after and not (QMARK.match(line) or re.match(r"#|!\[|\||---|\*\*|\d+\.|For questions?\b", line)): out.append(i + 1)
+            after = False
+    return out
+
+
 def check_file(rel, coverage, problems):
     path = os.path.join(CONTENT, rel)
     text = open(path, encoding="utf-8").read()
@@ -194,6 +208,8 @@ def check_file(rel, coverage, problems):
             if not re.search(r"^##\s+" + re.escape(head), text, re.M): problems.append(f"{rel}: no '## {head}' section")
         if re.search(r"\bExemplar\b", strip_comments(text), re.I): problems.append(f"{rel}: mentions the Exemplar")
         problems += [f"{rel}: {p}" for p in jee_lint.lint(text)]
+        for kind, a, b in sections(lines):
+            problems += [f"{rel}:{n}: remark outside the hidden answer (start the line with '> ')" for n in stray_remarks(lines, a, b)]
     words = len(re.sub(r"!\[[^\]]*\]\([^)]*\)", "", text).split())
     if words < MIN_WORDS: problems.append(f"{rel}: only {words} words (under {MIN_WORDS})")
     return counts
@@ -207,7 +223,10 @@ PILOTS = {"math": "class7/math/5.parallel-and-intersecting-lines.md",
           "grammar": "grammar/notes/9.subject-verb-agreement.md",           # approved 2026-11-30
           "math-early": "class3/math/6.house-of-hundreds-1.md",             # classes 2-4, approved 2026-12-04
           "science-early": "class3/science/1.family-and-friends.md",        # classes 3-4 EVS, approved 2026-12-05
-          "grammar-early": "grammar-early/notes/3.naming-words.md"}         # classes 2-4 English, approved 2026-12-08
+          "grammar-early": "grammar-early/notes/3.naming-words.md",         # classes 2-4 English, approved 2026-12-08
+          "math-jee": "class11/math/10.conic-sections.md",                  # classes 11-12, all three approved 2026-12-15
+          "physics-jee": "class11/physics/5.work-energy-and-power.md",
+          "chemistry-jee": "class12/chemistry/6.haloalkanes-and-haloarenes.md"}
 SOFT_RATIO = 0.5          # warn below half the pilot's value
 
 
@@ -309,6 +328,8 @@ def main():
             problems.append(f"tools/notes_coverage.json lists {rel}, which does not exist")
     for rel in files:
         if not is_rewritten(rel) and rel not in coverage: continue
+        # a class 11-12 chapter still being written (not yet added by jee_add.py) is checked only when named
+        if re.match(r"class1[12]/", rel) and rel not in coverage and not filters: continue
         done += 1
         check_file(rel, coverage, problems)
         soft += soft_compare(rel)

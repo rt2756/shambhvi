@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 385 260" width="385" height="260" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<line x1="12.0" y1="221.2" x2="320.8" y2="221.2" stroke="#263238" stroke-width="1.8" stroke-linecap="round"/>
+<polygon points="328.0,221.2 319.0,217.4 319.0,225.0" fill="#263238"/>
+<line x1="162.0" y1="221.2" x2="162.0" y2="42.4" stroke="#263238" stroke-width="1.8" stroke-linecap="round"/>
+<polygon points="162.0,35.2 158.2,44.2 165.8,44.2" fill="#263238"/>
+<text x="334.0" y="227.1" font-size="17" fill="#263238" text-anchor="start" xml:space="preserve"><tspan font-style="italic">x</tspan><tspan> (m)</tspan></text>
+<text x="162.0" y="28.1" font-size="17" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan font-style="italic">U</tspan><tspan> (J)</tspan></text>
+<polyline points="22.0,62.5 25.5,70.4 29.0,78.0 32.5,85.4 36.0,92.7 39.5,99.7 43.0,106.6 46.5,113.2 50.0,119.7 53.5,125.9 57.0,132.0 60.5,137.8 64.0,143.5 67.5,148.9 71.0,154.2 74.5,159.2 78.0,164.1 81.5,168.7 85.0,173.2 88.5,177.5 92.0,181.5 95.5,185.4 99.0,189.1 102.5,192.5 106.0,195.8 109.5,198.9 113.0,201.8 116.5,204.4 120.0,206.9 123.5,209.2 127.0,211.3 130.5,213.2 134.0,214.9 137.5,216.3 141.0,217.6 144.5,218.7 148.0,219.6 151.5,220.3 155.0,220.8 158.5,221.1 162.0,221.2 165.5,221.1 169.0,220.8 172.5,220.3 176.0,219.6 179.5,218.7 183.0,217.6 186.5,216.3 190.0,214.9 193.5,213.2 197.0,211.3 200.5,209.2 204.0,206.9 207.5,204.4 211.0,201.8 214.5,198.9 218.0,195.8 221.5,192.5 225.0,189.1 228.5,185.4 232.0,181.5 235.5,177.5 239.0,173.2 242.5,168.7 246.0,164.1 249.5,159.2 253.0,154.2 256.5,148.9 260.0,143.5 263.5,137.8 267.0,131.9 270.5,125.9 274.0,119.7 277.5,113.2 281.0,106.6 284.5,99.7 288.0,92.7 291.5,85.4 295.0,78.0 298.5,70.4 302.0,62.5" fill="none" stroke="#e65100" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="22.0" y1="140.2" x2="302.0" y2="140.2" stroke="#263238" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="307.0" y="146.1" font-size="17" fill="#263238" text-anchor="start" xml:space="preserve"><tspan font-style="italic">E</tspan><tspan> = 1 J</tspan></text>
+<circle cx="62.0" cy="140.2" r="3.6" fill="#c62828"/>
+<line x1="62.0" y1="221.2" x2="62.0" y2="140.2" stroke="#78909c" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="5 4"/>
+<line x1="62.0" y1="225.2" x2="62.0" y2="217.2" stroke="#263238" stroke-width="1.6" stroke-linecap="round"/>
+<text x="62.0" y="244.1" font-size="17" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>−2</tspan></text>
+<circle cx="262.0" cy="140.2" r="3.6" fill="#c62828"/>
+<line x1="262.0" y1="221.2" x2="262.0" y2="140.2" stroke="#78909c" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="5 4"/>
+<line x1="262.0" y1="225.2" x2="262.0" y2="217.2" stroke="#263238" stroke-width="1.6" stroke-linecap="round"/>
+<text x="262.0" y="244.1" font-size="17" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>2</tspan></text>
+</svg>

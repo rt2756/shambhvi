@@ -5,6 +5,7 @@ All maths, symbols with powers or subscripts, and chemical formulas must be type
 $\\sqrt{x^2+1}$, $\\ce{H2SO4}$. lint(text) returns a list of problems:
   - an odd number of $ signs in a paragraph, or brackets that don't pair up inside a formula
   - powers, roots or chemical formulas typed as plain text outside $...$
+  - a word subscript in italics: W_{net} should be W_{\\text{net}}
   - a \\ce{...} equation whose atoms or charges don't balance
 A line carrying <!-- unbalanced --> (or a test question with "ub": true) may hold a skeleton equation,
 or an organic reaction that leaves out by-products. Equations this can't read (R groups, structures)
@@ -84,6 +85,8 @@ def lint(text, unbalanced_ok=False):
         for m in MATH.finditer(p):
             tex = m.group(1) or m.group(2)
             if unpaired(tex): out.append(f"brackets don't pair up in ${tex.strip()[:70]}$")
+            m2 = re.search(r"[_^]\{([a-z]{3,})\}", re.sub(r"\\ce\{.*", "", tex))
+            if m2: out.append(f"word in a subscript needs \\text: _{{{m2.group(1)}}} in ${tex.strip()[:60]}$")
             for eq in ce_bodies(tex):
                 if ce_balanced(eq) is False and not ok: out.append(f"equation doesn't balance: {eq}")
         rest = MATH.sub(" ", p)
@@ -95,9 +98,9 @@ def lint(text, unbalanced_ok=False):
 
 if __name__ == "__main__":
     good = [r"The root $\sqrt{x^2+1}$ and $\ce{H2SO4}$ cost ₹50.", r"$$\ce{Cr2O7^2- + 14H+ + 6e- -> 2Cr^3+ + 7H2O}$$",
-            r"$\ce{N2(g) + 3H2(g) <=>[Fe] 2NH3(g)}$", r"$\ce{CuSO4*5H2O ->[heat] CuSO4 + 5H2O}$", "Class 12, Q3, 10 m, option A.",
+            r"$\ce{N2(g) + 3H2(g) <=>[Fe] 2NH3(g)}$", r"$\ce{CuSO4*5H2O ->[heat] CuSO4 + 5H2O}$", "Class 12, Q3, 10 m, option A.", r"$W_{\text{net}}=x_{ij}$",
             r"$\ce{H2 + 1/2O2 -> H2O}$", r"$\ce{R-X + KOH -> R-OH + KX}$", "$\\ce{Fe -> Fe2O3}$ <!-- unbalanced -->", r"$\left(\frac{1}{2}\right)$"]
-    bad = ["x² + 1", "√2", "H2SO4 is an acid", "CO2 gas", r"$\ce{Fe + O2 -> Fe2O3}$", r"$\ce{Fe^2+ -> Fe^3+}$", r"$\frac{1}{2$", "costs $5", "x^2", r"\frac{1}{2}"]
+    bad = ["x² + 1", "√2", "H2SO4 is an acid", "CO2 gas", r"$\ce{Fe + O2 -> Fe2O3}$", r"$\ce{Fe^2+ -> Fe^3+}$", r"$\frac{1}{2$", "costs $5", "x^2", r"\frac{1}{2}", "$W_{net}=0$"]
     for g in good: assert not lint(g), (g, lint(g))
     for b in bad: assert lint(b), b
     print("jee_lint.py ok")

@@ -10,11 +10,11 @@ first unticked item under *Progress*. Tick it when done, with the date, and add 
 |---|---|
 | A. Plan, decisions, source books | ✅ done 2026-12-15 |
 | B. Site setup | ✅ done 2026-12-15 |
-| C. Three sample chapters, then the user's approval | 🔄 writing, started 2026-12-15 |
-| D. Full run: the other 84 chapters, in rounds | ⬜ |
+| C. Three sample chapters, then the user's approval | ✅ done 2026-12-15 |
+| D. Full run: the other 84 chapters, in rounds | 🔄 round 1 started 2026-12-15 |
 | E. Mock papers (about 5 Main, 3 Advanced) | ⬜ later |
 
-Chapters finished: **0 of 87** (74 NCERT + 13 JEE-only).
+Chapters finished: **3 of 87** (74 NCERT + 13 JEE-only).
 
 ### B. Site setup
 - [x] Copy brought up to date with `main` (71 commits)
@@ -27,17 +27,20 @@ Chapters finished: **0 of 87** (74 NCERT + 13 JEE-only).
   questions, "When it breaks down" notes, Advanced-only topics checked against the official syllabus (§3)
 
 ### C. Sample chapters (three child sessions, in parallel)
-- [ ] Maths: class 11 Ch 10 *Conic Sections*. Also makes `tools/figures/plot.py` (curves, conics, shaded areas)
-- [ ] Physics: class 11 Ch 5 *Work, Energy and Power*. Also makes `tools/figures/phys.py` (free-body diagrams, inclines,
-  pulleys, springs, graphs; circuits can reuse `comp()` in `class10_science_11.py`)
-- [ ] Chemistry: class 12 Ch 6 *Haloalkanes and Haloarenes*. Also makes `tools/figures/org.py` (structures, curly arrows),
-  starting from `struct()` in `class10_science_4.py`. Use RDKit to check each structure
-- [ ] Orchestrator's check of all three (§7), then the user reads them
-- [ ] Changes the user asked for are written into this file; samples added to `PILOTS` in `tools/check_notes.py` as
-  `math-jee`, `physics-jee`, `chemistry-jee`
+- [x] Maths: class 11 Ch 10 *Conic Sections*, with `tools/figures/plot.py`
+- [x] Physics: class 11 Ch 5 *Work, Energy and Power*, with `tools/figures/phys.py`
+- [x] Chemistry: class 12 Ch 6 *Haloalkanes and Haloarenes*, with `tools/figures/org.py`
+- [x] Checked and blind-reviewed: all 120 test answers matched, no wrong final answer
+- [x] **Approved by the user 2026-12-15**, with no changes asked for. Length (about 19,000-20,500 words) and the asymptotes
+  section were raised and accepted. The three are the `PILOTS` for `math-jee`, `physics-jee`, `chemistry-jee`
 
 ### D. Full run
 Rounds of 3–4 sessions, one block each, one block per subject where possible. Tick each chapter in the table in §6.
+A session takes about three chapters, so one usage limit doesn't cut off too much. Every session follows §9.
+
+| Round | Maths | Physics | Chemistry | State |
+|---|---|---|---|---|
+| 1 | Class 11: 1, 2, 4 | Class 11: 1, 2, 3 | Class 11: 1, 2, 5 | 🔄 started 2026-12-15 |
 
 ## How we work (agreed 2026-12-15)
 
@@ -330,11 +333,11 @@ Numbers are NCERT chapter numbers; ★ = JEE-only chapter. When a chapter is fin
 |---|---|---|---|
 | Maths | Algebra | 1, 2, 4, 5, 6, 7, 8 | 1, 3, 4, 12 |
 | Maths | Trigonometry | 3 | 2 |
-| Maths | Coordinate geometry | 9, 10 | none |
+| Maths | Coordinate geometry | 9, 10 ✅ | none |
 | Maths | Calculus | 12 | 5, 6, 7, 8, 9 |
 | Maths | Vectors and 3D | 11 | 10, 11 |
 | Maths | Statistics and probability | 13, 14 | 13 |
-| Physics | Mechanics | 1, 2, 3, 4, 5, 6, 7, 8, 9, ★15 | none |
+| Physics | Mechanics | 1, 2, 3, 4, 5 ✅, 6, 7, 8, 9, ★15 | none |
 | Physics | Heat | 10, 11, 12 | none |
 | Physics | Oscillations and waves | 13, 14 | none |
 | Physics | Electricity and magnetism | none | 1, 2, 3, 4, 5, 6, 7, 8 |
@@ -342,7 +345,7 @@ Numbers are NCERT chapter numbers; ★ = JEE-only chapter. When a chapter is fin
 | Physics | Modern physics | none | 11, 12, 13, 14, ★15 |
 | Chemistry | Physical | 1, 2, 5, 6, 7, ★10 | 1, 2, 3, ★13, ★14 |
 | Chemistry | Inorganic | 3, 4, ★11, ★12, ★13 | 4, 5, ★11, ★15 |
-| Chemistry | Organic | 8, 9 | 6, 7, 8, 9, 10, ★12, ★16, ★17 |
+| Chemistry | Organic | 8, 9 | 6 ✅, 7, 8, 9, 10, ★12, ★16, ★17 |
 
 ### Later — mock papers
 - [ ] Mock papers: one full paper for each 10–15 finished chapters, mixed across
@@ -404,6 +407,48 @@ R groups or drawn structures. Those rely on layers 3 to 5.
 
 ---
 
+## 9. Standing brief for a chapter session
+
+The orchestrator's message names your chapters. Everything else is here. Read `CLAUDE.md`, this file (all of it), then the approved
+sample for your subject (notes, tests, figure script, verify script). That sample sets the depth, style and layout.
+
+**One chapter at a time.** Finish a chapter completely, with its Done note, before you open the next. If a usage limit stops you, only
+one chapter is half done. When you are resumed, look at the files first and carry on from there.
+
+**For each chapter**
+1. Read the whole chapter in the book PDF, its exercises and its answer key, and the matching Exemplar unit. The books are only in the
+   main checkout: `/Users/ranjeet/Downloads/shambhvi/ncert_books/` (start pages in `INDEX.md`). Render pages that have no text layer.
+   Count the exercise questions before you write.
+2. Check §3 and both syllabus PDFs (`ncert_books/jee/`) for what Main and Advanced need from this chapter. Label **JEE Advanced**
+   only what the Main syllabus doesn't name. Leave out what Advanced excludes.
+3. Write the notes: the full board-level chapter, then `## Going further (JEE)`, `## How to attack JEE problems`, exercises, nutshell,
+   top traps. Restate Exemplar questions in your own words as practice, without naming the source.
+4. Draw the figures with a script, using `geo.py`, `plot.py`, `phys.py` or `org.py`. Don't edit those helpers: put a new shape in your
+   chapter's script and say in the Done note that it is worth sharing.
+5. Write the 4 x 10 tests. Level 4 is truly Advanced: two or more ideas, with some tick-all, a passage and figures where JEE would.
+6. Write the verify script. It recomputes every number in notes and tests. Plant a few wrong answers to prove it catches them.
+7. Run `tools/jee_add.py`, then `check_notes.py`, `check_tests.py`, the verify script and
+   `tools/render-check.html?only=class<N>/<subject>`. All must show 0 problems.
+8. Look at every figure, and read the real pages at 1440 px in light and dark. **Desktop only: never check or tune phone layouts.**
+9. Write the Done note, `tmp/jee-progress/<class>_<subject>_<ch>.md`.
+
+**What the blind reviewers found in the samples. Check for these yourself before you finish.**
+- A side remark or "for example" that is false. Work every example, even the ones in passing.
+- A result proved for a special case, then used in general. Extend the proof or say the limit.
+- "It can be shown", "clearly", or a result in a figure with no reason given.
+- A question with a missing condition (sign of a constant, acute or obtuse, free to move, dilute or concentrated), or with two right answers.
+- One letter with two meanings in a section. Use `c_0`, `m_{\text{red}}` and so on.
+- Two places in the chapter that disagree with each other.
+- A fact from memory. Give its source in the Done note, or leave it out.
+- A Level 4 question that is really Level 2 or 3.
+- Practice questions that repeat an exercise or a worked example.
+
+**Rules.** Never commit or push. Never edit this file, `PLAN.md`, `CLAUDE.md`, the manifests or coverage file by hand, `assets/js`,
+`assets/css`, the shared helpers or checkers, or another chapter's files. Don't start other sessions or agents. Use the preview server
+already running on port 8000 and leave it running. Anything you can't settle goes under "Unsure" in the Done note.
+
+---
+
 ## Learnings
 
 - 2026-12-15: chapter start pages for every book are in `ncert_books/INDEX.md`.
@@ -416,3 +461,9 @@ R groups or drawn structures. Those rely on layers 3 to 5.
 - Formulas are typeset when a chapter is opened, so a page with 15 long chapters still loads fast.
 - 2026-12-15: a formula inside a table made the whole phone page scroll sideways (found by the Physics sample). Fixed in
   `style.css`; `render-check.html` now reports "page too wide" for anything that sticks out. Class 11–12 table cells now wrap.
+- 2026-12-15: `math.js` keeps a full stop, comma or bracket that touches a formula on the same line as it. Nothing to do when writing.
+- In bold answers write variables with `$\boldsymbol{mgL}$`; `\mathbf` prints them upright, like vectors. Keep `\mathbf` for numbers with units.
+- Messages to a child session wait until its current turn ends, so put every rule in the brief at the start (e.g. desktop only).
+- A blind review finds what scripts can't: wrong syllabus labels, a false side remark, missing conditions, reasons left out. Keep one per chapter.
+- Test options are shuffled, so explanations must name the option's content, never "the first" or "the last", and figure labels use P, Q, R, S.
+- Remarks about an answer stay inside its `[!ANSWER]` block (`check_notes.py` now catches strays on class 11-12 pages).

@@ -90,7 +90,7 @@ Write them as GitHub-style alerts (these also render as proper boxes when you vi
 | `> [!TIP]` | 💡 green tip box |
 | `> [!WARNING]` or `> [!CAUTION]` | ⚠️ red "common mistakes" box |
 | `> [!NOTE]` | 📘 blue note box |
-| `> [!IMPORTANT]` | 📝 purple example box |
+| `> [!IMPORTANT]` | 📝 purple example box (🔑 "Key idea" on class 11–12 pages) |
 
 ### Adding a new topic
 

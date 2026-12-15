@@ -62,6 +62,7 @@ def check_jee_fields(q, qi, count, where, problems, jee):
         if "n" in q and "k" not in q: problems.append(f"{where}: a number answer needs k, a formula that recomputes it")
         for part in [q.get("t", ""), q.get("e", ""), q.get("p", "")] + list(q.get("o", [])):
             problems += [f"{where}: {p}" for p in jee_lint.lint(str(part), q.get("ub", False))]
+            if "**" in str(part): problems.append(f"{where}: ** shows as asterisks in a test; use <b>...</b>")
 
 def check_file(path, problems):
     name = os.path.relpath(path, ROOT)

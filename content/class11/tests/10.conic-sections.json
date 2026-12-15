@@ -1,0 +1,382 @@
+{
+ "title": "10. Conic Sections",
+ "tests": [
+  {
+   "q": [
+    {
+     "t": "What is the centre of the circle $x^2 + y^2 - 10x + 6y + 9 = 0$?",
+     "o": [
+      "$(5, -3)$",
+      "$(-5, 3)$",
+      "$(5, 3)$",
+      "$(10, -6)$"
+     ],
+     "e": "Complete the squares: $(x-5)^2 + (y+3)^2 = 25$. The centre is $(5, -3)$: half of each coefficient, with the sign changed."
+    },
+    {
+     "t": "What is the focus of the parabola $y^2 = -28x$?",
+     "o": [
+      "$(-7, 0)$",
+      "$(7, 0)$",
+      "$(0, -7)$",
+      "$(-28, 0)$"
+     ],
+     "e": "$4a = 28$, so $a = 7$. $y$ is squared, so the axis is the $x$-axis, and the minus sign makes it open left. The focus is $(-7, 0)$."
+    },
+    {
+     "t": "What is the length of the latus rectum of the parabola $x^2 = 20y$?",
+     "n": 20,
+     "u": "units",
+     "k": "4*5",
+     "e": "Compare with $x^2 = 4ay$: $4a = 20$, and $4a$ is the length of the latus rectum."
+    },
+    {
+     "t": "What is the eccentricity of the ellipse $\\frac{x^2}{49} + \\frac{y^2}{24} = 1$?",
+     "o": [
+      "$\\frac{5}{7}$",
+      "$\\frac{2\\sqrt{6}}{7}$",
+      "$\\frac{24}{49}$",
+      "$\\frac{\\sqrt{73}}{7}$"
+     ],
+     "e": "$a = 7$ and $c = \\sqrt{49 - 24} = 5$, so $e = \\frac{c}{a} = \\frac{5}{7}$. ($\\frac{\\sqrt{73}}{7}$ comes from adding, which is the rule for a hyperbola. It is more than $1$, so it can't belong to an ellipse.)"
+    },
+    {
+     "t": "What are the foci of the hyperbola $\\frac{x^2}{144} - \\frac{y^2}{25} = 1$?",
+     "o": [
+      "$(\\pm 13, 0)$",
+      "$(\\pm\\sqrt{119}, 0)$",
+      "$(0, \\pm 13)$",
+      "$(\\pm 12, 0)$"
+     ],
+     "e": "For a hyperbola $c^2 = a^2 + b^2 = 144 + 25 = 169$, so $c = 13$. The $x$ term is positive, so the foci are on the $x$-axis. $(\\pm 12, 0)$ are the vertices."
+    },
+    {
+     "t": "The sides of a cone make an angle of $40°$ with its axis. A plane that misses the vertex cuts the cone at $40°$ to the axis. What is the curve?",
+     "o": [
+      "a parabola",
+      "a circle",
+      "an ellipse",
+      "a hyperbola"
+     ],
+     "e": "The plane has the same tilt as the sides ($\\beta = \\alpha$), so it is parallel to a generator. It never comes out through that side, so the curve is open at one end: a parabola."
+    },
+    {
+     "t": "Which is the circle with centre $(-2, 5)$ and radius $3$?",
+     "o": [
+      "$(x+2)^2 + (y-5)^2 = 9$",
+      "$(x-2)^2 + (y+5)^2 = 9$",
+      "$(x+2)^2 + (y-5)^2 = 3$",
+      "$(x+2)^2 + (y+5)^2 = 9$"
+     ],
+     "e": "$(x-h)^2 + (y-k)^2 = r^2$ with $h = -2$, $k = 5$ and $r^2 = 9$. Note that $x - (-2) = x + 2$."
+    },
+    {
+     "t": "What is the length of the major axis of the ellipse $16x^2 + 25y^2 = 400$?",
+     "n": 10,
+     "u": "units",
+     "k": "2*math.sqrt(F(400, 16))",
+     "e": "Divide by $400$: $\\frac{x^2}{25} + \\frac{y^2}{16} = 1$. So $a = 5$ and the major axis is $2a = 10$."
+    },
+    {
+     "t": "What is the length of the latus rectum of the hyperbola $\\frac{x^2}{9} - \\frac{y^2}{36} = 1$?",
+     "n": 24,
+     "u": "units",
+     "k": "2*F(36, 3)",
+     "e": "The $x$ term is positive, so $a^2 = 9$ and $b^2 = 36$. The length is $\\frac{2b^2}{a} = \\frac{72}{3} = 24$."
+    },
+    {
+     "t": "A parabola has vertex $(0, 0)$ and focus $(0, -4)$. What is its equation?",
+     "o": [
+      "$x^2 = -16y$",
+      "$x^2 = 16y$",
+      "$y^2 = -16x$",
+      "$x^2 = -4y$"
+     ],
+     "e": "The focus is below the vertex, so it opens down: $x^2 = -4ay$. The distance from the vertex to the focus is $a = 4$, so $4a = 16$."
+    }
+   ]
+  },
+  {
+   "q": [
+    {
+     "t": "The ends of a diameter of a circle are $(-2, 5)$ and $(4, -3)$. How long is the chord that the circle cuts from the $x$-axis?",
+     "o": [
+      "$4\\sqrt{6}$",
+      "$2\\sqrt{6}$",
+      "$8$",
+      "$10$"
+     ],
+     "e": "The diameter form is $(x+2)(x-4) + (y-5)(y+3) = 0$. On the $x$-axis $y = 0$, so $x^2 - 2x - 23 = 0$ and $x = 1 \\pm \\sqrt{24}$. The chord is the gap between the two values: $2\\sqrt{24} = 4\\sqrt{6}$. ($2\\sqrt{6}$ is only half of it, and $10$ is the diameter.)"
+    },
+    {
+     "t": "What is the length of the chord that the line $3x + 4y = 15$ cuts from the circle $x^2 + y^2 = 25$?",
+     "n": 8,
+     "u": "units",
+     "k": "2*math.sqrt(25 - F(15, 5)**2)",
+     "e": "The distance of the centre from the line is $p = \\frac{15}{5} = 3$. Half the chord is $\\sqrt{25 - 9} = 4$, so the chord is $8$."
+    },
+    {
+     "t": "A point in the first quadrant on $y^2 = 16x$ is $13$ units from the focus. What is its $y$-coordinate?",
+     "n": 12,
+     "k": "math.sqrt(16*(13 - 4))",
+     "e": "$a = 4$. The focal distance is $x + a = 13$, so $x = 9$. Then $y^2 = 144$ and $y = 12$."
+    },
+    {
+     "t": "An ellipse with centre at the origin and foci on the $x$-axis has its foci $6$ apart and its directrices $24$ apart. What is its equation?",
+     "o": [
+      "$\\frac{x^2}{36} + \\frac{y^2}{27} = 1$",
+      "$\\frac{x^2}{27} + \\frac{y^2}{36} = 1$",
+      "$\\frac{x^2}{36} + \\frac{y^2}{9} = 1$",
+      "$\\frac{x^2}{144} + \\frac{y^2}{135} = 1$"
+     ],
+     "e": "$2ae = 6$ and $\\frac{2a}{e} = 24$. Multiply: $4a^2 = 144$, so $a^2 = 36$ and $e = \\frac{1}{2}$. Then $b^2 = a^2 - c^2 = 36 - 9 = 27$."
+    },
+    {
+     "t": "The latus rectum of a hyperbola is as long as its transverse axis. What is its eccentricity?",
+     "o": [
+      "$\\sqrt{2}$",
+      "$2$",
+      "$\\sqrt{3}$",
+      "$\\frac{3}{2}$"
+     ],
+     "e": "$\\frac{2b^2}{a} = 2a$ gives $b^2 = a^2$. Then $c^2 = a^2 + b^2 = 2a^2$, so $e = \\frac{c}{a} = \\sqrt{2}$."
+    },
+    {
+     "t": "The figure shows an ellipse that meets the axes at $(\\pm 6, 0)$ and $(0, \\pm 10)$. What is its eccentricity?",
+     "o": [
+      "$\\frac{4}{5}$",
+      "$\\frac{3}{5}$",
+      "$\\frac{4}{3}$",
+      "$\\frac{\\sqrt{34}}{5}$"
+     ],
+     "img": "assets/img/class11/math/10/test_ellipse.svg",
+     "alt": "An ellipse centred at the origin O. It meets the x-axis at 6 and -6, and the y-axis at 10 and -10.",
+     "e": "The longer half-axis is $10$, along the $y$-axis, so $a = 10$ and $b = 6$. Then $c = \\sqrt{100 - 36} = 8$ and $e = \\frac{c}{a} = \\frac{8}{10} = \\frac{4}{5}$. ($\\frac{4}{3}$ comes from taking $a = 6$. It is more than $1$, so it can't belong to an ellipse.)"
+    },
+    {
+     "t": "The parabola in the figure has its vertex at the origin and the $y$-axis as its axis. It passes through $P(12, -9)$. How far is $P$ from the focus?",
+     "n": 13,
+     "u": "units",
+     "k": "9 + F(12**2, 4*9)",
+     "img": "assets/img/class11/math/10/test_parabola.svg",
+     "alt": "A parabola with its vertex at the origin O, opening downwards. The point P(12, -9) is marked on it.",
+     "e": "It opens down, so $x^2 = -4ay$. At $P$: $144 = 36a$, so $a = 4$. The distance from the focus equals the distance from the directrix $y = 4$, which is $9 + 4 = 13$."
+    },
+    {
+     "t": "An ellipse has eccentricity $\\frac{1}{\\sqrt{2}}$ and latus rectum $8$. What is the length of its major axis?",
+     "n": 16,
+     "u": "units",
+     "k": "2*8",
+     "e": "$b^2 = a^2(1 - e^2) = \\frac{a^2}{2}$. So the latus rectum $\\frac{2b^2}{a}$ equals $a$. Then $a = 8$ and the major axis is $2a = 16$."
+    },
+    {
+     "t": "$P$ moves on the hyperbola $\\frac{x^2}{16} - \\frac{y^2}{4} = 1$, and $O$ is the origin. On which curve does the midpoint of $OP$ move?",
+     "o": [
+      "$\\frac{x^2}{4} - y^2 = 1$",
+      "$\\frac{x^2}{8} - \\frac{y^2}{2} = 1$",
+      "$\\frac{x^2}{64} - \\frac{y^2}{16} = 1$",
+      "$\\frac{x^2}{4} - \\frac{y^2}{4} = 1$"
+     ],
+     "e": "If the midpoint is $(h, k)$, then $P = (2h, 2k)$. Put this in: $\\frac{4h^2}{16} - \\frac{4k^2}{4} = 1$, so $\\frac{h^2}{4} - k^2 = 1$. Every length is halved, so each denominator is divided by $4$."
+    },
+    {
+     "t": "The vertex of $y^2 = 4ax$ ($a > 0$) is joined to the ends of its latus rectum, and the triangle has area $18$. What is the length of the latus rectum?",
+     "n": 12,
+     "u": "units",
+     "k": "4*math.sqrt(F(18, 2))",
+     "e": "The base is $4a$ and the height is $a$, so the area is $2a^2 = 18$ and $a = 3$. The latus rectum is $4a = 12$."
+    }
+   ]
+  },
+  {
+   "q": [
+    {
+     "t": "The line $3x + 4y = k$, with $k > 0$, cuts the circle $x^2 + y^2 = 50$ at $A$ and $B$, and $\\angle AOB = 90°$, where $O$ is the centre. Find $k$.",
+     "n": 25,
+     "k": "5*math.sqrt(F(50, 2))",
+     "img": "assets/img/class11/math/10/test_chord.svg",
+     "alt": "A circle centred at the origin O. The line 3x + 4y = k cuts it at A and B. The radii OA and OB are at right angles.",
+     "e": "Triangle $AOB$ has two equal sides $r = \\sqrt{50}$ and a right angle between them, so $AB = \\sqrt{50 + 50} = 10$. The distance of $O$ from the chord is $p = \\sqrt{50 - 25} = 5$. But $p = \\frac{k}{\\sqrt{3^2 + 4^2}} = \\frac{k}{5}$, so $k = 25$."
+    },
+    {
+     "t": "One end of a focal chord of $y^2 = 4x$ is $(4, 4)$. What is the length of the chord?",
+     "n": 6.25,
+     "u": "units",
+     "k": "(2 + F(1, 2))**2",
+     "e": "The focus is $(1, 0)$, so the chord has slope $\\frac{4}{3}$: $y = \\frac{4}{3}(x - 1)$. Put it in the curve: $16(x-1)^2 = 36x$, so $4x^2 - 17x + 4 = 0$ and $x = 4$ or $\\frac{1}{4}$. Each end is $x + 1$ from the focus, so the length is $5 + \\frac{5}{4} = 6.25$."
+    },
+    {
+     "t": "What is the shortest distance from the point $(6, 0)$ to the parabola $y^2 = 4x$, to two decimal places?",
+     "n": 4.47,
+     "u": "units",
+     "k": "math.sqrt(min([(F(i, 100) - 6)**2 + 4*F(i, 100) for i in range(0, 2001)]))",
+     "e": "For a point $(x, y)$ of the curve, $d^2 = (x-6)^2 + 4x = x^2 - 8x + 36 = (x-4)^2 + 20$. Since $x = 4$ is allowed ($x \\ge 0$), the least $d$ is $\\sqrt{20} = 2\\sqrt{5} \\approx 4.47$. Note that it is less than $6$, the distance to the vertex.",
+     "tol": 0.01
+    },
+    {
+     "t": "Which circle has its centre at the focus of the parabola $y^2 - 6y - 4x + 17 = 0$ and passes through its vertex?",
+     "o": [
+      "$x^2 + y^2 - 6x - 6y + 17 = 0$",
+      "$x^2 + y^2 - 4x - 6y + 12 = 0$",
+      "$x^2 + y^2 - 2x - 6y + 9 = 0$",
+      "$x^2 + y^2 - 6x - 6y + 14 = 0$"
+     ],
+     "e": "$y^2 - 6y + 9 = 4x - 17 + 9$, so $(y-3)^2 = 4(x-2)$. The vertex is $(2, 3)$ and $a = 1$, so the focus is $(3, 3)$ and the radius is $1$. The circle is $(x-3)^2 + (y-3)^2 = 1$. (The option with $12$ has its centre at the vertex, and the one with $14$ has radius $2$.)"
+    },
+    {
+     "t": "A rectangle with sides parallel to the axes has its four corners on $\\frac{x^2}{16} + \\frac{y^2}{9} = 1$. What is its greatest possible area?",
+     "n": 24,
+     "u": "square units",
+     "k": "2*4*3",
+     "e": "Let the corner in the first quadrant be $(x, y)$. The sides are $2x$ and $2y$, so the area is $4xy$. Write $u = \\frac{x^2}{16}$ and $v = \\frac{y^2}{9}$, so $u + v = 1$. Two positive numbers with a fixed sum have the greatest product when they are equal, because $4uv = (u+v)^2 - (u-v)^2$. So $u = v = \\frac{1}{2}$, which gives $x = 2\\sqrt{2}$ and $y = \\frac{3}{\\sqrt{2}}$. Then $xy = 6$ and the area is $24$."
+    },
+    {
+     "t": "For how many integers $k$ is $\\frac{x^2}{k-2} + \\frac{y^2}{9-k} = 1$ an ellipse?",
+     "n": 6,
+     "k": "sum([1 for k in range(-50, 50) if k - 2 > 0 and 9 - k > 0 and k - 2 != 9 - k])",
+     "e": "Both denominators must be positive, so $2 < k < 9$: $k = 3, 4, 5, 6, 7, 8$. They are equal only when $k = 5.5$ (a circle), which is not an integer. So there are $6$ values."
+    },
+    {
+     "t": "$P$ is a point on $\\frac{x^2}{25} + \\frac{y^2}{9} = 1$ for which $\\angle F_1PF_2 = 90°$. What is the area of triangle $F_1PF_2$?",
+     "n": 9,
+     "u": "square units",
+     "k": "F(10**2 - 8**2, 4)",
+     "e": "$PF_1 + PF_2 = 10$ and, by Pythagoras, $PF_1^2 + PF_2^2 = (2c)^2 = 64$. So $2 \\cdot PF_1 \\cdot PF_2 = 100 - 64 = 36$, the product is $18$ and the area is half of it: $9$."
+    },
+    {
+     "t": "In the figure, $F_1$ and $F_2$ are the foci of the hyperbola $\\frac{x^2}{a^2} - \\frac{y^2}{b^2} = 1$, and $LM$ is its latus rectum through $F_2$. Triangle $F_1LM$ is equilateral. What is the eccentricity?",
+     "o": [
+      "$\\sqrt{3}$",
+      "$\\sqrt{2}$",
+      "$2$",
+      "$\\frac{2}{\\sqrt{3}}$"
+     ],
+     "img": "assets/img/class11/math/10/test_equilateral.svg",
+     "alt": "A hyperbola with foci F1 and F2 on the x-axis. The chord LM passes through F2, at right angles to the x-axis. L and M are joined to F1.",
+     "e": "Let $LF_2 = d$. The triangle is equilateral, so $F_1L = LM = 2d$, and by Pythagoras $F_1F_2 = \\sqrt{4d^2 - d^2} = \\sqrt{3}\\,d$. The definition gives $2a = F_1L - F_2L = 2d - d = d$. So $e = \\frac{2c}{2a} = \\frac{\\sqrt{3}\\,d}{d} = \\sqrt{3}$."
+    },
+    {
+     "t": "A hyperbola has the same foci as $\\frac{x^2}{25} + \\frac{y^2}{16} = 1$ and eccentricity $\\frac{3}{2}$. What is its equation?",
+     "o": [
+      "$\\frac{x^2}{4} - \\frac{y^2}{5} = 1$",
+      "$\\frac{x^2}{4} - \\frac{y^2}{9} = 1$",
+      "$\\frac{x^2}{5} - \\frac{y^2}{4} = 1$",
+      "$\\frac{y^2}{4} - \\frac{x^2}{5} = 1$"
+     ],
+     "e": "For the ellipse $c = \\sqrt{25 - 16} = 3$. The hyperbola has $c = 3$ and $e = \\frac{3}{2}$, so $a = 2$ and $b^2 = c^2 - a^2 = 5$. The foci are on the $x$-axis, so the $x$ term is positive."
+    },
+    {
+     "t": "$(x, y)$ is any point on the circle $(x-3)^2 + (y-4)^2 = 9$. What is the greatest value of $x^2 + y^2$?",
+     "n": 64,
+     "k": "(math.sqrt(3**2 + 4**2) + 3)**2",
+     "e": "$x^2 + y^2$ is the squared distance from the origin. The centre is $5$ from the origin and the radius is $3$, so the farthest point is $5 + 3 = 8$ away. $8^2 = 64$."
+    }
+   ]
+  },
+  {
+   "q": [
+    {
+     "t": "$PQ$ is a focal chord of $y^2 = 8x$ with $P = (8, 8)$. Which statements are true?",
+     "o": [
+      "$PQ = \\frac{25}{2}$",
+      "The tangents at $P$ and $Q$ meet at $(-2, 3)$",
+      "The circle with diameter $PQ$ touches the directrix",
+      "The slope of $PQ$ is $\\frac{3}{4}$"
+     ],
+     "m": 3,
+     "e": "$a = 2$ and $4t = 8$ gives $t = 2$, so $Q$ has parameter $-\\frac{1}{2}$ and $Q = \\left(\\frac{1}{2}, -2\\right)$. Length $= 2\\left(\\frac{5}{2}\\right)^2 = \\frac{25}{2}$. The tangents meet at $(at_1t_2, a(t_1+t_2)) = (-2, 3)$. The midpoint of $PQ$ has $x = \\frac{17}{4}$, so it is $\\frac{17}{4} + 2 = \\frac{25}{4}$ from the directrix, which is the radius. The slope is $\\frac{10}{15/2} = \\frac{4}{3}$, not $\\frac{3}{4}$."
+    },
+    {
+     "t": "$P$ is a point on the ellipse $\\frac{x^2}{16} + \\frac{y^2}{12} = 1$ with foci $F_1$ and $F_2$. Which statements are true?",
+     "o": [
+      "The greatest value of $PF_1 \\cdot PF_2$ is $16$",
+      "The greatest value of $\\angle F_1PF_2$ is $60°$",
+      "$\\angle F_1PF_2 = 90°$ for some $P$",
+      "The latus rectum is $3$"
+     ],
+     "m": 2,
+     "e": "$a = 4$, $c = 2$, $e = \\frac{1}{2}$. $PF_1 \\cdot PF_2 = (a + ex)(a - ex) = 16 - \\frac{x^2}{4}$, so it is greatest, $16$, at $x = 0$. If the product is $q$, then $PF_1^2 + PF_2^2 = 64 - 2q$, so $\\cos\\angle F_1PF_2 = \\frac{64 - 2q - 16}{2q} = \\frac{24}{q} - 1$. This is least when $q = 16$: $\\cos = \\frac{1}{2}$, an angle of $60°$. So $90°$ is impossible. The latus rectum is $\\frac{2 \\times 12}{4} = 6$."
+    },
+    {
+     "t": "A chord of the ellipse $\\frac{x^2}{25} + \\frac{y^2}{16} = 1$ has its midpoint at $(2, 1)$. What is its slope?",
+     "o": [
+      "$-\\frac{32}{25}$",
+      "$\\frac{32}{25}$",
+      "$-\\frac{25}{32}$",
+      "$-\\frac{1}{2}$"
+     ],
+     "e": "Subtract the equations of the two ends: $\\frac{(x_1-x_2)(x_1+x_2)}{25} + \\frac{(y_1-y_2)(y_1+y_2)}{16} = 0$. Here $x_1 + x_2 = 4$ and $y_1 + y_2 = 2$, so the slope is $-\\frac{16 \\times 4}{25 \\times 2} = -\\frac{32}{25}$."
+    },
+    {
+     "t": "Which line touches both $y^2 = 4x$ and $x^2 = 32y$?",
+     "o": [
+      "$x + 2y + 4 = 0$",
+      "$x - 2y + 4 = 0$",
+      "$2x + y + 4 = 0$",
+      "$x + 2y - 4 = 0$"
+     ],
+     "e": "A line touching $y^2 = 4x$ is $y = mx + \\frac{1}{m}$. In $x^2 = 32y$ it gives $x^2 - 32mx - \\frac{32}{m} = 0$. Equal roots: $1024m^2 + \\frac{128}{m} = 0$, so $m^3 = -\\frac{1}{8}$ and $m = -\\frac{1}{2}$. The line is $y = -\\frac{x}{2} - 2$. ($x - 2y + 4 = 0$ touches only the first parabola.)"
+    },
+    {
+     "t": "The tangents to the parabola at $A$ and $B$ meet at $T$. What is the area of triangle $TAB$?",
+     "n": 4,
+     "u": "square units",
+     "k": "F(1, 2)*4*2",
+     "e": "$x^2 + 4x = 5$ gives $x = 1$ (and $x = -5$, which is impossible on the parabola). So $A = (1, 2)$, $B = (1, -2)$. The tangent at $A$ is $2y = 2(x+1)$, that is $y = x + 1$, and at $B$ it is $y = -x - 1$. They meet at $T(-1, 0)$. The area is $\\frac{1}{2} \\times 4 \\times 2 = 4$.",
+     "p": "The circle $x^2 + y^2 = 5$ and the parabola $y^2 = 4x$ meet at $A$ and $B$, where $A$ is in the first quadrant.",
+     "pn": 3,
+     "pimg": "assets/img/class11/math/10/test_passage.svg",
+     "palt": "The circle and the parabola on the same axes. They meet at A, above the x-axis, and at B, directly below it."
+    },
+    {
+     "t": "The acute angle between the two curves at $A$ (the angle between their tangents there) is $\\varphi$. What is $\\tan\\varphi$?",
+     "o": [
+      "$3$",
+      "$\\frac{1}{3}$",
+      "$1$",
+      "$2$"
+     ],
+     "e": "At $A(1, 2)$ the circle's tangent is $x + 2y = 5$, with slope $-\\frac{1}{2}$. The parabola's tangent is $y = x + 1$, with slope $1$. $\\tan\\varphi = \\left|\\frac{1 + \\frac{1}{2}}{1 - \\frac{1}{2}}\\right| = 3$."
+    },
+    {
+     "t": "What is the area of the triangle formed by the $x$-axis and the tangents to the two curves at $A$?",
+     "n": 6,
+     "u": "square units",
+     "k": "F(1, 2)*(5 - (-1))*2",
+     "e": "$x + 2y = 5$ meets the $x$-axis at $(5, 0)$, and $y = x + 1$ meets it at $(-1, 0)$. The base is $6$ and the height is the $y$-coordinate of $A$, $2$. The area is $6$."
+    },
+    {
+     "t": "Match each curve with its property.<br>(P) $\\frac{x^2}{25} + \\frac{y^2}{16} = 1$ &nbsp; (Q) $y^2 = 12x$ &nbsp; (R) $x^2 - y^2 = 8$ &nbsp; (S) $\\frac{x^2}{4} - \\frac{y^2}{12} = 1$<br>(1) the latus rectum is $12$ and $e = 1$<br>(2) $e = \\sqrt{2}$<br>(3) the distance between the directrices is $\\frac{50}{3}$<br>(4) $e = 2$",
+     "o": [
+      "P–3, Q–1, R–2, S–4",
+      "P–3, Q–1, R–4, S–2",
+      "P–1, Q–3, R–2, S–4",
+      "P–2, Q–1, R–3, S–4"
+     ],
+     "e": "P: $c = 3$, $e = \\frac{3}{5}$, and $\\frac{2a}{e} = \\frac{50}{3}$. Q: $4a = 12$, a parabola, so $e = 1$. R: $a = b$, so $e = \\sqrt{2}$. S: $c^2 = 4 + 12 = 16$, so $e = \\frac{4}{2} = 2$. (S also has latus rectum $12$, but its $e$ is not $1$.)"
+    },
+    {
+     "t": "Which statements are true for the hyperbola $\\frac{x^2}{16} - \\frac{y^2}{9} = 1$?",
+     "o": [
+      "$y = x + \\sqrt{7}$ is a tangent",
+      "No tangent has slope $\\frac{1}{2}$",
+      "Its asymptotes are $3x + 4y = 0$ and $3x - 4y = 0$",
+      "Perpendicular tangents meet on the circle $x^2 + y^2 = 25$"
+     ],
+     "m": 3,
+     "e": "A tangent $y = mx + c_0$ has $c_0^2 = 16m^2 - 9$. For $m = 1$, $c_0^2 = 7$. For $m = \\frac{1}{2}$, $c_0^2 = -5$, which is impossible. The asymptotes come from $\\frac{x^2}{16} - \\frac{y^2}{9} = 0$. Perpendicular tangents meet on $x^2 + y^2 = a^2 - b^2 = 7$, not $25$."
+    },
+    {
+     "t": "On which curve do the midpoints of all focal chords of $y^2 = 4ax$ lie?",
+     "o": [
+      "$y^2 = 2a(x - a)$",
+      "$y^2 = 4a(x - a)$",
+      "$y^2 = 2a(x + a)$",
+      "$y^2 = a(x - 2a)$"
+     ],
+     "e": "The ends are $t$ and $-\\frac{1}{t}$. The midpoint has $y = a\\left(t - \\frac{1}{t}\\right)$ and $x = \\frac{a}{2}\\left(t^2 + \\frac{1}{t^2}\\right)$. Since $\\left(t - \\frac{1}{t}\\right)^2 = t^2 + \\frac{1}{t^2} - 2$, we get $y^2 = a^2\\left(\\frac{2x}{a} - 2\\right) = 2a(x - a)$. Check: the latus rectum has midpoint $(a, 0)$, and it fits."
+    }
+   ]
+  }
+ ]
+}

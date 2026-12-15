@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 288 222" width="288" height="222" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<polygon points="12.0,210.0 276.0,210.0 276.0,12.0" fill="#eceff1" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<path d="M52.0,210.0 A40,40 0 0 0 44.0,186.0" fill="none" stroke="#263238" stroke-width="1.8"/>
+<text x="72.7" y="195.1" font-size="15" fill="#263238" text-anchor="middle">37°</text>
+<polygon points="58.4,175.2 93.6,148.8 74.4,123.2 39.2,149.6" fill="#ffe0b2" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<line x1="88.8" y1="132.4" x2="144.8" y2="90.4" stroke="#2e7d32" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="140.6" y1="99.5" x2="144.8" y2="90.4" stroke="#2e7d32" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="134.9" y1="91.9" x2="144.8" y2="90.4" stroke="#2e7d32" stroke-width="2.2" stroke-linecap="round"/>
+<text x="102.4" y="103.2" font-size="17" fill="#2e7d32" text-anchor="end" xml:space="preserve"><tspan>10 m/s</tspan></text>
+<text x="202.0" y="155.9" font-size="17" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan font-style="italic">μ</tspan><tspan> = 0.5</tspan></text>
+</svg>

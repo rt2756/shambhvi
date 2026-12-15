@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 333 240" width="333" height="240" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<path d="M12.0,173.7 A150.0,150.0 0 0 0 242.9,12.0" fill="none" stroke="#78909c" stroke-width="1.6" stroke-dasharray="6 5"/>
+<circle cx="98.0" cy="50.8" r="3.6" fill="#263238"/>
+<text x="84.0" y="52.8" font-size="17" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan font-style="italic">O</tspan></text>
+<line x1="98.0" y1="50.8" x2="98.0" y2="200.8" stroke="#78909c" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="5 4"/>
+<line x1="98.0" y1="50.8" x2="212.9" y2="147.2" stroke="#6d4c41" stroke-width="2" stroke-linecap="round"/>
+<path d="M98.0,80.8 A30,30 0 0 0 121.0,70.1" fill="none" stroke="#263238" stroke-width="1.8"/>
+<text x="117.1" y="96.8" font-size="15" fill="#263238" text-anchor="middle"></text>
+<text x="117.5" y="98.5" font-size="17" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>θ</tspan></text>
+<circle cx="212.9" cy="147.2" r="10" fill="#ffe0b2" stroke="#263238" stroke-width="2"/>
+<line x1="212.9" y1="147.2" x2="154.2" y2="98.0" stroke="#c62828" stroke-width="2.8" stroke-linecap="round"/>
+<polygon points="147.5,92.3 153.0,102.9 158.9,95.9" fill="#c62828"/>
+<text x="170.7" y="95.5" font-size="17" fill="#c62828" text-anchor="middle" xml:space="preserve"><tspan font-style="italic">T</tspan></text>
+<line x1="212.9" y1="147.2" x2="212.9" y2="190.4" stroke="#6a1b9a" stroke-width="2.8" stroke-linecap="round"/>
+<polygon points="212.9,199.2 217.6,188.2 208.3,188.2" fill="#6a1b9a"/>
+<text x="212.9" y="220.1" font-size="17" fill="#6a1b9a" text-anchor="middle" xml:space="preserve"><tspan font-style="italic">mg</tspan></text>
+<line x1="212.9" y1="147.2" x2="231.8" y2="163.1" stroke="#e65100" stroke-width="2" stroke-linecap="round"/>
+<polygon points="238.5,168.7 233.1,158.1 227.2,165.2" fill="#e65100"/>
+<text x="247.7" y="182.3" font-size="17" fill="#e65100" text-anchor="start" xml:space="preserve"><tspan font-style="italic">mg</tspan><tspan> cos θ</tspan></text>
+<line x1="212.9" y1="147.2" x2="193.0" y2="171.0" stroke="#e65100" stroke-width="2" stroke-linecap="round"/>
+<polygon points="187.3,177.8 197.9,172.3 190.9,166.4" fill="#e65100"/>
+<text x="179.6" y="192.8" font-size="17" fill="#e65100" text-anchor="end" xml:space="preserve" stroke="#ffffff" stroke-width="5" paint-order="stroke" stroke-linejoin="round"><tspan font-style="italic">mg</tspan><tspan> sin θ</tspan></text>
+<line x1="221.9" y1="136.5" x2="254.1" y2="98.2" stroke="#2e7d32" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="252.0" y1="108.0" x2="254.1" y2="98.2" stroke="#2e7d32" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="244.8" y1="102.0" x2="254.1" y2="98.2" stroke="#2e7d32" stroke-width="2.2" stroke-linecap="round"/>
+<text x="263.1" y="93.5" font-size="17" fill="#2e7d32" text-anchor="middle" xml:space="preserve"><tspan font-style="italic">v</tspan></text>
+<text x="98.0" y="224.4" font-size="16" fill="#78909c" text-anchor="middle" xml:space="preserve"><tspan>lowest point</tspan></text>
+</svg>
