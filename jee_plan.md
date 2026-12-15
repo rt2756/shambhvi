@@ -414,3 +414,5 @@ R groups or drawn structures. Those rely on layers 3 to 5.
   depend on another website. Loaded only on class 11–12 pages and their tests.
 - KaTeX prints an unknown command in red without raising an error; `render-check.html` looks for that colour.
 - Formulas are typeset when a chapter is opened, so a page with 15 long chapters still loads fast.
+- 2026-12-15: a formula inside a table made the whole phone page scroll sideways (found by the Physics sample). Fixed in
+  `style.css`; `render-check.html` now reports "page too wide" for anything that sticks out. Class 11–12 table cells now wrap.

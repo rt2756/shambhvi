@@ -11,6 +11,7 @@
   "use strict";
   var DIR = "assets/vendor/katex/";
   var RE = /\\\$|\$\$([\s\S]+?)\$\$|\$((?:\\[\s\S]|[^$\\\n])+?)\$/g;
+  document.documentElement.classList.add("has-math");   // style.css: wrapping table cells
   var store = [], loading = null;
 
   function esc(s) {

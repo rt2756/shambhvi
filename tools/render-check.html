@@ -10,15 +10,15 @@
        tools/render-check.html?only=class11/math     sets whose path starts with this
      window.renderCheck holds { done, formulas, images, errors, wide } for scripts. -->
 <base href="../">
-<link rel="stylesheet" href="assets/css/style.css?v=23">
-<style>body{padding:16px} #stage{width:340px} pre{white-space:pre-wrap}</style>
+<link rel="stylesheet" href="assets/css/style.css?v=25">
+<style>body{padding:16px} #stage{width:340px;position:relative} pre{white-space:pre-wrap}</style>
 </head>
 <body>
 <h1>Render check</h1>
 <pre id="out">Checking…</pre>
 <div id="stage" class="topic-body"></div>
 <script src="assets/js/marked.min.js"></script>
-<script src="assets/js/math.js?v=2"></script>
+<script src="assets/js/math.js?v=3"></script>
 <script>
 (async function () {
   var only = new URLSearchParams(location.search).get("only") || "";
@@ -47,6 +47,14 @@
     await Promise.all(imgs.map(function (im) {
       return im.decode().catch(function () { R.errors.push(where + ": figure didn't load: " + im.getAttribute("src")); });
     }));
+    // anything that sticks out of the column makes the whole phone page scroll sideways
+    if (stage.scrollWidth > stage.clientWidth + 2) {
+      var edge = stage.getBoundingClientRect().right + 2, out = Array.from(stage.querySelectorAll("*")).filter(function (x) {
+        return x.getBoundingClientRect().right > edge && !x.closest("table, .tex-block, pre");
+      })[0];
+      R.errors.push(where + ": page too wide (" + stage.scrollWidth + " px): " +
+        (out ? (out.closest(".tex-done") || out).textContent.slice(0, 80) : "something inside a table or formula"));
+    }
   }
   for (var dir of sets.filter(function (s) { return s.indexOf(only) === 0; })) {
     var files = await (await fetch("content/" + dir + "/manifest.json", { cache: "no-cache" })).json();
