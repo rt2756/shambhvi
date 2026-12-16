@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 260" width="580" height="260" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<g transform="translate(10.0,10.0)">
+<rect x="60" y="58" width="150" height="12" rx="0" fill="#cfd8dc" stroke="#263238" stroke-width="1.8"/>
+<rect x="230" y="58" width="150" height="12" rx="0" fill="#cfd8dc" stroke="#263238" stroke-width="1.8"/>
+<rect x="60" y="188" width="320" height="12" rx="0" fill="#cfd8dc" stroke="#263238" stroke-width="1.8"/>
+<circle cx="167.6" cy="30.0" r="2.5" fill="#ffe082" stroke="#263238" stroke-width="0.8"/>
+<circle cx="194.0" cy="28.1" r="2.5" fill="#ffe082" stroke="#263238" stroke-width="0.8"/>
+<circle cx="245.1" cy="45.8" r="2.5" fill="#ffe082" stroke="#263238" stroke-width="0.8"/>
+<circle cx="122.6" cy="20.4" r="2.5" fill="#ffe082" stroke="#263238" stroke-width="0.8"/>
+<circle cx="171.9" cy="40.3" r="2.5" fill="#ffe082" stroke="#263238" stroke-width="0.8"/>
+<circle cx="319.1" cy="32.5" r="2.5" fill="#ffe082" stroke="#263238" stroke-width="0.8"/>
+<circle cx="287.3" cy="32.3" r="2.5" fill="#ffe082" stroke="#263238" stroke-width="0.8"/>
+<circle cx="247.8" cy="43.0" r="2.5" fill="#ffe082" stroke="#263238" stroke-width="0.8"/>
+<circle cx="247.0" cy="19.4" r="2.5" fill="#ffe082" stroke="#263238" stroke-width="0.8"/>
+<circle cx="224.6" cy="23.5" r="2.5" fill="#ffe082" stroke="#263238" stroke-width="0.8"/>
+<circle cx="254.3" cy="45.9" r="2.5" fill="#ffe082" stroke="#263238" stroke-width="0.8"/>
+<circle cx="271.6" cy="28.5" r="2.5" fill="#ffe082" stroke="#263238" stroke-width="0.8"/>
+<circle cx="180.3" cy="47.0" r="2.5" fill="#ffe082" stroke="#263238" stroke-width="0.8"/>
+<circle cx="293.1" cy="32.4" r="2.5" fill="#ffe082" stroke="#263238" stroke-width="0.8"/>
+<circle cx="263.8" cy="19.0" r="2.5" fill="#ffe082" stroke="#263238" stroke-width="0.8"/>
+<circle cx="262.8" cy="17.6" r="2.5" fill="#ffe082" stroke="#263238" stroke-width="0.8"/>
+<circle cx="220" cy="130" r="12" fill="#ffe082" stroke="#263238" stroke-width="1.4"/>
+<line x1="220" y1="118" x2="220" y2="80" stroke="#1565c0" stroke-width="2.6" stroke-linecap="round"/>
+<polygon points="220,80 216.7,87.3 223.3,87.3" fill="#1565c0"/>
+<line x1="220" y1="142" x2="220" y2="180" stroke="#c62828" stroke-width="2.6" stroke-linecap="round"/>
+<polygon points="220,180 223.3,172.7 216.7,172.7" fill="#c62828"/>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="397.0" y="69.2" font-size="15" fill="#263238" text-anchor="start" xml:space="preserve"><tspan>+ plate</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="397.0" y="199.2" font-size="15" fill="#263238" text-anchor="start" xml:space="preserve"><tspan>− plate</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="345.0" y="32.9" font-size="14" fill="#263238" text-anchor="start" xml:space="preserve"><tspan>mist of oil drops</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="233.0" y="98.9" font-size="14" fill="#1565c0" text-anchor="start" xml:space="preserve"><tspan>electric force </tspan><tspan font-family="Times New Roman, Times, serif" font-size="15.7" font-style="italic">qE</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="233.0" y="170.9" font-size="14" fill="#c62828" text-anchor="start" xml:space="preserve"><tspan>weight </tspan><tspan font-family="Times New Roman, Times, serif" font-size="15.7" font-style="italic">mg</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="199.0" y="134.9" font-size="14" fill="#263238" text-anchor="end" xml:space="preserve"><tspan>drop with charge </tspan><tspan font-family="Times New Roman, Times, serif" font-size="15.7">−</tspan><tspan font-family="Times New Roman, Times, serif" font-size="15.7" font-style="italic">q</tspan></text>
+</g>
+</svg>

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 534" width="620" height="534" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<g transform="translate(10.0,13.5)">
+<line x1="30" y1="490.0" x2="560" y2="490.0" stroke="#263238" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="30" y1="320.0" x2="230" y2="320.0" stroke="#263238" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="30" y1="275.1" x2="230" y2="275.1" stroke="#263238" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="30" y1="225.1" x2="230" y2="225.1" stroke="#263238" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="30" y1="20.0" x2="560" y2="20.0" stroke="#263238" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="330" y1="164.2" x2="560" y2="164.2" stroke="#263238" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="215" y1="320.0" x2="215" y2="490.0" stroke="#1565c0" stroke-width="2.4" stroke-linecap="round"/>
+<polygon points="215,490.0 218.3,482.7 211.7,482.7" fill="#1565c0"/>
+<line x1="245" y1="320.0" x2="245" y2="275.1" stroke="#c62828" stroke-width="2.4" stroke-linecap="round"/>
+<polygon points="245,275.1 241.7,282.4 248.3,282.4" fill="#c62828"/>
+<line x1="245" y1="275.1" x2="245" y2="225.1" stroke="#c62828" stroke-width="2.4" stroke-linecap="round"/>
+<polygon points="245,225.1 241.7,232.4 248.3,232.4" fill="#c62828"/>
+<line x1="215" y1="225.1" x2="215" y2="20.0" stroke="#c62828" stroke-width="2.4" stroke-linecap="round"/>
+<polygon points="215,20.0 211.7,27.3 218.3,27.3" fill="#c62828"/>
+<line x1="520" y1="20.0" x2="520" y2="164.2" stroke="#1565c0" stroke-width="2.4" stroke-linecap="round"/>
+<polygon points="520,164.2 523.3,156.9 516.7,156.9" fill="#1565c0"/>
+<line x1="520" y1="490.0" x2="520" y2="164.2" stroke="#2e7d32" stroke-width="2.4" stroke-linecap="round"/>
+<polygon points="520,164.2 516.7,171.5 523.3,171.5" fill="#2e7d32"/>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="295.0" y="482.1" font-size="14" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>NaCl(s)</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="106.9" y="303.4" font-size="14" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>Na(s) + </tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="138.0" y="293.8" font-size="12.9" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan font-family="Times New Roman, Times, serif" font-size="14.4">1</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="138.0" y="312.3" font-size="12.9" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan font-family="Times New Roman, Times, serif" font-size="14.4">2</tspan></text>
+<line x1="133.3" y1="298.5" x2="142.7" y2="298.5" stroke="#263238" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="161.1" y="303.4" font-size="14" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>Cl</tspan><tspan font-size="10.1" font-family="Times New Roman, Times, serif" dy="2.8">2</tspan><tspan dy="-2.8">(g)</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="106.9" y="258.5" font-size="14" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>Na(g) + </tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="138.0" y="248.9" font-size="12.9" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan font-family="Times New Roman, Times, serif" font-size="14.4">1</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="138.0" y="267.4" font-size="12.9" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan font-family="Times New Roman, Times, serif" font-size="14.4">2</tspan></text>
+<line x1="133.3" y1="253.6" x2="142.7" y2="253.6" stroke="#263238" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="161.1" y="258.5" font-size="14" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>Cl</tspan><tspan font-size="10.1" font-family="Times New Roman, Times, serif" dy="2.8">2</tspan><tspan dy="-2.8">(g)</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="130.0" y="217.2" font-size="14" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>Na(g) + Cl(g)</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="295.0" y="12.1" font-size="14" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>Na</tspan><tspan font-size="10.1" font-family="Times New Roman, Times, serif" dy="-5.0">+</tspan><tspan dy="5.0">(g) + e</tspan><tspan font-size="10.1" font-family="Times New Roman, Times, serif" dy="-5.0">−</tspan><tspan dy="5.0"> + Cl(g)</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="445.0" y="156.3" font-size="14" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>Na</tspan><tspan font-size="10.1" font-family="Times New Roman, Times, serif" dy="-5.0">+</tspan><tspan dy="5.0">(g) + Cl</tspan><tspan font-size="10.1" font-family="Times New Roman, Times, serif" dy="-5.0">−</tspan><tspan dy="5.0">(g)</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="222.0" y="409.9" font-size="14" fill="#1565c0" text-anchor="start" xml:space="preserve"><tspan>formation −411.2</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="252.0" y="302.5" font-size="14" fill="#c62828" text-anchor="start" xml:space="preserve"><tspan>sublimation +108.4</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="252.0" y="255.0" font-size="14" fill="#c62828" text-anchor="start" xml:space="preserve"><tspan>half of Cl–Cl +121</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="222.0" y="127.5" font-size="14" fill="#c62828" text-anchor="start" xml:space="preserve"><tspan>ionisation +496</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="513.0" y="97.0" font-size="14" fill="#1565c0" text-anchor="end" xml:space="preserve"><tspan>electron gain −348.6</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="513.0" y="332.0" font-size="14" fill="#2e7d32" text-anchor="end" xml:space="preserve"><tspan>lattice enthalpy = +788</tspan></text>
+</g>
+</svg>

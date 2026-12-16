@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 451 304" width="451" height="304" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<g transform="translate(10.0,21.4)">
+<line x1="0.0" y1="140.8" x2="387.2" y2="140.8" stroke="#263238" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="387.2,140.8 379.9,137.5 379.9,144.1" fill="#263238"/>
+<line x1="193.6" y1="272.8" x2="193.6" y2="0.0" stroke="#263238" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="193.6,0.0 190.3,7.3 196.9,7.3" fill="#263238"/>
+<line x1="193.6" y1="140.8" x2="325.6" y2="52.8" stroke="#1565c0" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="193.6" y1="140.8" x2="325.6" y2="228.8" stroke="#1565c0" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="193.6" y1="140.8" x2="61.6" y2="228.8" stroke="#e65100" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="325.6" y1="52.8" x2="325.6" y2="228.8" stroke="#78909c" stroke-width="2" stroke-linecap="round" stroke-dasharray="6 5"/>
+<polyline points="335.6,140.8 335.6,130.8 325.6,130.8" fill="none" stroke="#263238" stroke-width="1.4"/>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="387.2" y="162.4" font-size="15" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>Re</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="186.6" y="5.2" font-size="15" fill="#263238" text-anchor="end" xml:space="preserve"><tspan>Im</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="188.3" y="159.2" font-size="15" fill="#263238" text-anchor="end" xml:space="preserve"><tspan font-family="Times New Roman, Times, serif" font-size="16.8" font-style="italic">O</tspan></text>
+<circle cx="325.6" cy="52.8" r="3.6" fill="#1565c0"/>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="330.9" y="44.9" font-size="15" fill="#1565c0" text-anchor="start" xml:space="preserve"><tspan font-family="Times New Roman, Times, serif" font-size="16.8" font-style="italic">z</tspan></text>
+<circle cx="325.6" cy="228.8" r="3.6" fill="#1565c0"/>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="330.9" y="247.2" font-size="15" fill="#1565c0" text-anchor="start" xml:space="preserve"><tspan>conjugate of </tspan><tspan font-family="Times New Roman, Times, serif" font-size="16.8" font-style="italic">z</tspan></text>
+<circle cx="61.6" cy="228.8" r="3.6" fill="#e65100"/>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="56.4" y="247.2" font-size="15" fill="#e65100" text-anchor="end" xml:space="preserve"><tspan font-family="Times New Roman, Times, serif" font-size="16.8">−</tspan><tspan font-family="Times New Roman, Times, serif" font-size="16.8" font-style="italic">z</tspan></text>
+</g>
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 294" width="580" height="294" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<g transform="translate(10.0,13.5)">
+<line x1="30" y1="57.8" x2="240" y2="57.8" stroke="#263238" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="260" y1="20.0" x2="440" y2="20.0" stroke="#263238" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="30" y1="250.0" x2="440" y2="250.0" stroke="#263238" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="60" y1="57.8" x2="60" y2="250.0" stroke="#1565c0" stroke-width="2.4" stroke-linecap="round"/>
+<polygon points="60,250.0 63.3,242.7 56.7,242.7" fill="#1565c0"/>
+<line x1="410" y1="20.0" x2="410" y2="250.0" stroke="#c62828" stroke-width="2.4" stroke-linecap="round"/>
+<polygon points="410,250.0 413.3,242.7 406.7,242.7" fill="#c62828"/>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="135.0" y="49.9" font-size="14" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>3C(graphite) + 4H</tspan><tspan font-size="10.1" font-family="Times New Roman, Times, serif" dy="2.8">2</tspan><tspan dy="-2.8">(g)</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="350.0" y="12.1" font-size="14" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>C</tspan><tspan font-size="10.1" font-family="Times New Roman, Times, serif" dy="2.8">3</tspan><tspan dy="-2.8">H</tspan><tspan font-size="10.1" font-family="Times New Roman, Times, serif" dy="2.8">6</tspan><tspan dy="-2.8">(g) + H</tspan><tspan font-size="10.1" font-family="Times New Roman, Times, serif" dy="2.8">2</tspan><tspan dy="-2.8">(g)</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="235.0" y="242.2" font-size="14" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>C</tspan><tspan font-size="10.1" font-family="Times New Roman, Times, serif" dy="2.8">3</tspan><tspan dy="-2.8">H</tspan><tspan font-size="10.1" font-family="Times New Roman, Times, serif" dy="2.8">8</tspan><tspan dy="-2.8">(g)</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="67.0" y="158.8" font-size="14" fill="#1565c0" text-anchor="start" xml:space="preserve"><tspan>−103.8 kJ</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="403.0" y="139.9" font-size="14" fill="#c62828" text-anchor="end" xml:space="preserve"><tspan>?</tspan></text>
+</g>
+</svg>

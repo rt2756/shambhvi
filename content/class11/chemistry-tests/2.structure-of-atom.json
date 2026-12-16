@@ -1,0 +1,369 @@
+{
+ "title": "2. Structure of Atom",
+ "tests": [
+  {
+   "q": [
+    {
+     "t": "Which observation led Rutherford to say that most of an atom is empty?",
+     "o": [
+      "Most α-particles went straight through the gold foil",
+      "A few α-particles came almost straight back",
+      "The zinc sulphide screen flashed",
+      "Some α-particles were turned by small angles"
+     ],
+     "e": "If nothing heavy is in the way, the particle isn't turned. Most weren't, so most of the atom is empty. The few that came back showed something else: a tiny, heavy, positive nucleus."
+    },
+    {
+     "t": "How many electrons, protons and neutrons does $\\ce{^{40}_{20}Ca^2+}$ have, in that order?",
+     "o": [
+      "18, 20, 20",
+      "20, 20, 20",
+      "22, 20, 20",
+      "18, 18, 22"
+     ],
+     "e": "$Z = 20$, so 20 protons, and $40-20 = 20$ neutrons. A 2+ ion has lost two electrons: 18."
+    },
+    {
+     "t": "Which pair are isobars?",
+     "o": [
+      "$\\ce{^{40}_{18}Ar}$ and $\\ce{^{40}_{20}Ca}$",
+      "$\\ce{^{35}_{17}Cl}$ and $\\ce{^{37}_{17}Cl}$",
+      "$\\ce{^{39}_{19}K}$ and $\\ce{^{40}_{20}Ca}$",
+      "$\\ce{^{12}_6C}$ and $\\ce{^{13}_6C}$"
+     ],
+     "e": "Isobars have the same mass number and different atomic numbers. The chlorine pair and the carbon pair are isotopes. $\\ce{^{39}K}$ and $\\ce{^{40}Ca}$ have the same number of neutrons, 20."
+    },
+    {
+     "t": "Light has a frequency of $6.0\\times10^{14}\\ \\text{Hz}$. What is its wavelength in nm? ($c = 3.0\\times10^{8}\\ \\text{m s}^{-1}$)",
+     "n": 500,
+     "k": "F(3*10**8)/(6*10**14)*10**9",
+     "e": "$\\lambda = \\dfrac{c}{\\nu} = \\dfrac{3.0\\times10^{8}}{6.0\\times10^{14}} = 5.0\\times10^{-7}\\ \\text{m}$, which is 500 nm.",
+     "u": "nm"
+    },
+    {
+     "t": "In the photoelectric effect, what does brighter light of the same colour change?",
+     "o": [
+      "The number of electrons per second",
+      "The greatest kinetic energy of the electrons",
+      "The threshold frequency",
+      "The work function"
+     ],
+     "e": "Brighter light has more photons, each with the same energy. One photon frees one electron, so there are more electrons, but no faster ones. The threshold and the work function belong to the metal."
+    },
+    {
+     "t": "The energy of hydrogen's first orbit is −13.6 eV. What is the energy of the second orbit, in eV?",
+     "n": -3.4,
+     "k": "-F('13.6')/4",
+     "e": "$E_n = \\dfrac{-13.6}{n^2}$, so $E_2 = \\dfrac{-13.6}{4} = -3.4\\ \\text{eV}$. It is less negative: the electron is held less tightly.",
+     "u": "eV"
+    },
+    {
+     "t": "Which series of hydrogen lines lies partly in the visible region?",
+     "o": [
+      "Balmer",
+      "Lyman",
+      "Paschen",
+      "Brackett"
+     ],
+     "e": "Balmer jumps end at $n = 2$, and the first few carry 1.9 to 3.0 eV, which is visible light. Lyman photons carry more (ultraviolet). Paschen and Brackett photons carry less (infrared)."
+    },
+    {
+     "t": "What does the quantum number $l$ tell you about an orbital?",
+     "o": [
+      "its shape",
+      "its direction in space",
+      "the spin of its electron",
+      "how many electrons it holds"
+     ],
+     "e": "$l = 0, 1, 2$ are s, p, d: a sphere, two lobes, and for most d orbitals four lobes. The direction comes from $m_l$ and the spin from $m_s$. Every orbital holds at most two electrons."
+    },
+    {
+     "t": "How many orbitals are there in the 4d subshell?",
+     "n": 5,
+     "k": "2*2+1",
+     "e": "For d, $l = 2$, and there are $2l+1 = 5$ values of $m_l$: −2, −1, 0, +1, +2. The shell number doesn't change this."
+    },
+    {
+     "t": "What is the ground-state configuration of chromium ($Z = 24$)?",
+     "o": [
+      "$[\\text{Ar}]\\,3\\text{d}^5\\,4\\text{s}^1$",
+      "$[\\text{Ar}]\\,3\\text{d}^4\\,4\\text{s}^2$",
+      "$[\\text{Ar}]\\,3\\text{d}^6$",
+      "$[\\text{Ar}]\\,4\\text{s}^2\\,4\\text{p}^4$"
+     ],
+     "e": "3d and 4s are very close in energy. Moving one electron gives a half-filled 3d subshell, with the largest number of like-spin pairs, and the atom is more stable."
+    }
+   ]
+  },
+  {
+   "q": [
+    {
+     "t": "How many photons of wavelength 662.6 nm carry a total energy of 3.0 J? Write it as $N\\times10^{18}$ and give $N$. ($h = 6.626\\times10^{-34}\\ \\text{J s}$, $c = 3.0\\times10^{8}\\ \\text{m s}^{-1}$)",
+     "n": 10,
+     "k": "F(3)*F('662.6')/(F('6.626')*3)/10",
+     "e": "One photon: $\\dfrac{6.626\\times10^{-34}\\times3.0\\times10^{8}}{662.6\\times10^{-9}} = 3.0\\times10^{-19}\\ \\text{J}$. Number: $\\dfrac{3.0}{3.0\\times10^{-19}} = 1.0\\times10^{19}$, so $N = 10$."
+    },
+    {
+     "t": "The work function of a metal is 2.5 eV. Photons of 4.0 eV fall on it. What is the stopping potential?",
+     "n": 1.5,
+     "k": "F(4)-F('2.5')",
+     "e": "The fastest electrons have $4.0-2.5 = 1.5\\ \\text{eV}$. A voltage of 1.5 V takes exactly this much from an electron.",
+     "u": "V"
+    },
+    {
+     "t": "The graph shows the greatest kinetic energy of electrons from metals P and Q against the frequency of the light. Which statement is right?",
+     "o": [
+      "Q has the larger work function, and the two lines have the same slope",
+      "P has the larger work function, and the two lines have the same slope",
+      "Q has the larger work function, and its line is steeper",
+      "At $5\\times10^{14}\\ \\text{Hz}$ both metals give out electrons"
+     ],
+     "e": "Where a line meets the axis is the threshold: $4\\times10^{14}$ Hz for P and $6\\times10^{14}$ Hz for Q. A larger threshold means a larger work function. K.E. $= h\\nu - W_0$, so both slopes are $h$. At $5\\times10^{14}$ Hz only P gives out electrons.",
+     "img": "assets/img/class11/chemistry/2/t_ke_graph.svg",
+     "alt": "Two straight lines rising from the frequency axis, P starting at 4 and Q at 6 in units of ten to the fourteen hertz"
+    },
+    {
+     "t": "What is the radius of the third Bohr orbit of $\\ce{Li^2+}$, in pm? ($a_0 = 52.9\\ \\text{pm}$)",
+     "n": 158.7,
+     "k": "F('52.9')*9/3",
+     "e": "$r = 52.9\\times\\dfrac{n^2}{Z} = 52.9\\times\\dfrac{9}{3} = 158.7\\ \\text{pm}$.",
+     "u": "pm",
+     "tol": 0.4
+    },
+    {
+     "t": "Which jump in a hydrogen atom gives out light of the shortest wavelength?",
+     "o": [
+      "$n = 2$ to $n = 1$",
+      "$n = 3$ to $n = 2$",
+      "$n = 6$ to $n = 2$",
+      "$n = 6$ to $n = 3$"
+     ],
+     "e": "The shortest wavelength is the largest energy gap. $2\\to1$ is $13.6(1-\\frac14) = 10.2\\ \\text{eV}$. All jumps that end at $n = 2$ are less than 3.4 eV, and those that end at $n = 3$ are less still. A jump over more levels isn't always bigger."
+    },
+    {
+     "t": "Hydrogen atoms are excited to $n = 5$. How many different lines can be given out as they return to the ground state by all possible routes?",
+     "n": 10,
+     "k": "5*4/2",
+     "e": "Each pair of levels gives a line: $\\dfrac{5\\times4}{2} = 10$."
+    },
+    {
+     "t": "An electron, a proton and an α-particle have the same <b>kinetic energy</b>. In what order are their de Broglie wavelengths?",
+     "o": [
+      "electron > proton > α-particle",
+      "α-particle > proton > electron",
+      "proton > electron > α-particle",
+      "all three are equal"
+     ],
+     "e": "$\\text{K.E.} = \\dfrac{p^2}{2m}$, so $p = \\sqrt{2m\\,\\text{K.E.}}$ and $\\lambda = \\dfrac{h}{\\sqrt{2m\\,\\text{K.E.}}}$. The lightest has the longest wavelength."
+    },
+    {
+     "t": "Which set of quantum numbers $(n, l, m_l, m_s)$ is <b>not</b> possible?",
+     "o": [
+      "$(3, 2, -3, +\\frac12)$",
+      "$(4, 3, -2, +\\frac12)$",
+      "$(2, 0, 0, -\\frac12)$",
+      "$(3, 2, +2, -\\frac12)$"
+     ],
+     "e": "$m_l$ runs only from $-l$ to $+l$. With $l = 2$ it can't be −3. The others are 4f, 2s and 3d."
+    },
+    {
+     "t": "Which orbital has 2 radial nodes and 1 angular node?",
+     "o": [
+      "4p",
+      "3p",
+      "4d",
+      "3s"
+     ],
+     "e": "Angular nodes $= l = 1$, so it is p. Radial nodes $= n-l-1 = 2$, so $n = 4$."
+    },
+    {
+     "t": "How many unpaired electrons does $\\ce{Co^3+}$ have in its ground state as a free ion? ($Z = 27$)",
+     "n": 4,
+     "k": "5-1",
+     "e": "Co is $[\\text{Ar}]\\,3\\text{d}^7\\,4\\text{s}^2$. Remove both 4s electrons and one 3d: $3\\text{d}^6$. Five go in singly and the sixth pairs, leaving 4."
+    }
+   ]
+  },
+  {
+   "q": [
+    {
+     "t": "The longest wavelength in the Balmer series of hydrogen is 656 nm. What is the longest wavelength in its Lyman series, in nm?",
+     "n": 121.5,
+     "k": "656*F(5,36)/F(3,4)",
+     "e": "$\\dfrac1\\lambda = R_{\\text{H}}\\left(\\dfrac1{n_1^2}-\\dfrac1{n_2^2}\\right)$. Balmer $3\\to2$: $\\frac{5}{36}R_{\\text{H}}$. Lyman $2\\to1$: $\\frac34R_{\\text{H}}$. So $\\lambda = 656\\times\\dfrac{5/36}{3/4} = 121.5\\ \\text{nm}$.",
+     "u": "nm",
+     "tol": 1
+    },
+    {
+     "t": "Light of wavelength $\\lambda$ gives a stopping potential of 3.0 V on a metal. Light of wavelength $2\\lambda$ gives 0.50 V. What is the work function, in eV?",
+     "n": 2,
+     "k": "F('3.0')-2*F('0.5')",
+     "e": "Let the first photon have energy $E$. $E - W_0 = 3.0$ and $\\dfrac E2 - W_0 = 0.50$. Subtract: $\\dfrac E2 = 2.5$, so $E = 5.0$ and $W_0 = 5.0-3.0 = 2.0\\ \\text{eV}$.",
+     "u": "eV"
+    },
+    {
+     "t": "In a hydrogen atom an electron moves from $n = 1$ to $n = 2$ in Bohr's model. What happens?",
+     "o": [
+      "Its kinetic energy falls and its potential energy rises",
+      "Both its kinetic and potential energy rise",
+      "Its kinetic energy rises and its potential energy falls",
+      "Its kinetic energy stays the same and its potential energy rises"
+     ],
+     "e": "K.E. $= -E$ goes from 13.6 to 3.4 eV: the electron is slower in a wider orbit. P.E. $= 2E$ goes from −27.2 to −6.8 eV: it rises. The rise is twice the fall, so the total goes up by 10.2 eV."
+    },
+    {
+     "t": "An electron is accelerated from rest through 50 V. A proton has the same wavelength as this electron. Through what voltage was the proton accelerated, in mV? (Take the proton as 1836 times as heavy.)",
+     "n": 27.2,
+     "k": "F(50,1836)*1000",
+     "e": "Same wavelength, same momentum. $qV = \\dfrac{p^2}{2m}$, so for equal $p$ and equal size of charge $V\\propto\\dfrac1m$. $V = \\dfrac{50}{1836} = 0.0272\\ \\text{V}$, which is 27.2 mV.",
+     "u": "mV",
+     "tol": 0.3
+    },
+    {
+     "t": "The graph shows $r^2R^2$ against $r$ for one orbital of hydrogen, for all $r$ where it is large enough to see. Which orbital could it be?",
+     "o": [
+      "3p",
+      "2p",
+      "3s",
+      "3d"
+     ],
+     "e": "The number of peaks is $n-l$. There are two, so $n-l = 2$: 2s, 3p, 4d, 5f, … Of the orbitals offered only 3p fits. 2p and 3d have one peak, and 3s has three.",
+     "img": "assets/img/class11/chemistry/2/t_radial.svg",
+     "alt": "A curve from zero with a small hump, a point touching the axis, then a larger hump that dies away"
+    },
+    {
+     "t": "The arrows show four jumps in a one-electron atom. Which statements are right?",
+     "o": [
+      "P gives the longest wavelength",
+      "R gives out a photon with the energy of P, Q and a $2\\to1$ jump added together",
+      "In a hydrogen atom Q is a visible line",
+      "S gives out light in the ultraviolet"
+     ],
+     "e": "P ($4\\to3$) is the smallest gap, so it has the longest wavelength. Energies add along a path: $4\\to3\\to2\\to1$ has the same total as $4\\to1$. In hydrogen $3\\to2$ is the red line at 656 nm. S goes <em>up</em>, so energy is taken in, and no photon is given out.",
+     "m": 3,
+     "img": "assets/img/class11/chemistry/2/t_levels.svg",
+     "alt": "Energy levels 1 to 4 with arrow P from 4 to 3, Q from 3 to 2, R from 4 to 1, and S from 1 to 2"
+    },
+    {
+     "t": "The speed of a 100 g ball is uncertain by $5.27\\times10^{-5}\\ \\text{m s}^{-1}$. The least uncertainty in its position is $N\\times10^{-29}\\ \\text{m}$. Find $N$. (Take $\\dfrac{h}{4\\pi} = 5.27\\times10^{-35}\\ \\text{J s}$.)",
+     "n": 1,
+     "k": "F('5.27')/(F('0.1')*F('5.27'))/10",
+     "e": "$\\Delta x = \\dfrac{h}{4\\pi m\\,\\Delta v} = \\dfrac{5.27\\times10^{-35}}{0.100\\times5.27\\times10^{-5}} = 1.0\\times10^{-29}\\ \\text{m}$, so $N = 1$. It is far too small to notice."
+    },
+    {
+     "t": "How many electrons in a ground-state manganese atom ($Z = 25$) have $l = 1$ or $m_l = 0$ (or both)?",
+     "n": 21,
+     "k": "12+4*2+1",
+     "e": "Mn: $1\\text{s}^2\\,2\\text{s}^2\\,2\\text{p}^6\\,3\\text{s}^2\\,3\\text{p}^6\\,3\\text{d}^5\\,4\\text{s}^2$. $l = 1$: all 12 p electrons. With $m_l = 0$ and not p: the 8 s electrons and one of the five 3d electrons. Total $12+8+1 = 21$."
+    },
+    {
+     "t": "Match each quantity for a one-electron atom with how it depends on $n$.<br>P: radius of the orbit<br>Q: speed of the electron<br>R: time for one revolution<br>S: energy needed to ionise<br>(1) $n^3$, (2) $n^2$, (3) $\\dfrac1n$, (4) $\\dfrac{1}{n^2}$",
+     "o": [
+      "P-2, Q-3, R-1, S-4",
+      "P-2, Q-4, R-1, S-3",
+      "P-1, Q-3, R-2, S-4",
+      "P-2, Q-3, R-4, S-1"
+     ],
+     "e": "$r\\propto n^2$ and $v\\propto\\frac1n$. Then $T = \\dfrac{2\\pi r}{v}\\propto n^3$. The ionisation energy is $|E_n|\\propto\\dfrac{1}{n^2}$."
+    },
+    {
+     "t": "A 2+ ion of a first-row transition metal has a spin-only magnetic moment of 5.92 BM. What is the atomic number of the metal?",
+     "n": 25,
+     "k": "18+5+2",
+     "e": "$N(N+2) = 5.92^2 = 35$, so $N = 5$: $3\\text{d}^5$. The ion has $18+5 = 23$ electrons, so the atom has 25: manganese."
+    }
+   ]
+  },
+  {
+   "q": [
+    {
+     "t": "What is $n$?",
+     "n": 2,
+     "k": "round(((F(204)/F('40.8')*3+1)/4)**F(1,2))",
+     "e": "Let $W = 13.6Z^2$. $W\\left(1-\\dfrac{1}{4n^2}\\right) = 204$ and $W\\left(\\dfrac{1}{n^2}-\\dfrac{1}{4n^2}\\right) = 40.8$. Divide, so that $W$ cancels: $\\dfrac{4n^2-1}{3} = 5$. So $n^2 = 4$ and $n = 2$.",
+     "p": "Ions of one kind, each with <b>one electron</b>, are all in the excited level $2n$. A jump from this level straight to the ground state gives a photon of 204 eV. A jump from the same level to level $n$ gives a photon of 40.8 eV.",
+     "pn": 3
+    },
+    {
+     "t": "What is the atomic number of the ion?",
+     "n": 4,
+     "k": "round((F(204)/(1-F(1,16))/F('13.6'))**F(1,2))",
+     "e": "The ions start in level $2n = 4$. $13.6Z^2\\times\\left(1-\\dfrac{1}{16}\\right) = 204$, so $Z^2 = 16$ and $Z = 4$: $\\ce{Be^3+}$."
+    },
+    {
+     "t": "What is the smallest photon energy, in eV, that these ions can give out in any single jump on the way down to the ground state?",
+     "n": 10.6,
+     "k": "F('13.6')*16*(F(1,9)-F(1,16))",
+     "e": "The levels crowd together higher up, so the smallest gap is the top one, $4\\to3$: $13.6\\times16\\times\\left(\\dfrac19-\\dfrac{1}{16}\\right) = 10.6\\ \\text{eV}$. The other gaps between neighbours, $3\\to2$ and $2\\to1$, are 30.2 and 163.2 eV.",
+     "u": "eV",
+     "tol": 0.1
+    },
+    {
+     "t": "The graph shows $\\psi$ against $r$ for an orbital of hydrogen that has no angular node. Which statements are right?",
+     "o": [
+      "The orbital is 3s",
+      "$\\psi^2$ is zero at two distances from the nucleus (not counting infinity)",
+      "Its radial distribution curve has three peaks",
+      "$\\psi^2$ is greatest at the outermost peak"
+     ],
+     "e": "The curve crosses zero twice: 2 radial nodes. With $l = 0$, $n = 2+0+1 = 3$. The radial distribution has $n-l = 3$ peaks. But $\\psi$ is largest at $r = 0$, so $\\psi^2$ is largest there too. The last small rise in $\\psi$ is the biggest peak only in the <em>radial distribution</em>, because the shell is large there.",
+     "m": 3,
+     "img": "assets/img/class11/chemistry/2/t_psi.svg",
+     "alt": "A curve that starts high, crosses the axis, dips below, crosses again and then flattens towards the axis"
+    },
+    {
+     "t": "A photon frees an electron from a $\\ce{He+}$ ion in its ground state. The free electron has a de Broglie wavelength of 388 pm. What was the photon's energy, in eV? (For an electron, $\\lambda = \\dfrac{1226}{\\sqrt V}$ pm, and $V$ in volts is its kinetic energy in eV.)",
+     "n": 64.4,
+     "k": "F('54.4')+(F(1226,388))**2",
+     "e": "Kinetic energy: $\\left(\\dfrac{1226}{388}\\right)^2 = 9.98\\ \\text{eV}$. Removing the electron takes $13.6\\times2^2 = 54.4\\ \\text{eV}$. Photon: $54.4+9.98 = 64.4\\ \\text{eV}$.",
+     "u": "eV",
+     "tol": 0.3
+    },
+    {
+     "t": "The 1s orbital of an ion with one electron has its largest radial probability at 13.2 pm from the nucleus. A photon takes this ion from $n = 1$ to $n = 2$. What is the photon's energy, in eV? ($a_0 = 52.9\\ \\text{pm}$)",
+     "n": 163.2,
+     "k": "F('13.6')*16*F(3,4)",
+     "e": "The peak is at $\\dfrac{a_0}{Z}$, so $Z = \\dfrac{52.9}{13.2} = 4.0$: $\\ce{Be^3+}$. $\\Delta E = 13.6\\times4^2\\times\\left(1-\\dfrac14\\right) = 163.2\\ \\text{eV}$.",
+     "u": "eV",
+     "tol": 1
+    },
+    {
+     "t": "The free ion $\\ce{M^2+}$ of a first-row transition metal has a spin-only magnetic moment of 3.87 BM, and $\\ce{M^3+}$ has 4.90 BM. Which statements are right?",
+     "o": [
+      "The atomic number of M is 27",
+      "$\\ce{M^3+}$ has 10 pairs of like-spin electrons in 3d",
+      "A neutral atom of M has three unpaired electrons",
+      "To form $\\ce{M^2+}$ the atom loses two 3d electrons"
+     ],
+     "e": "$\\sqrt{N(N+2)}$: 3.87 means $N = 3$ ($\\text{d}^3$ or $\\text{d}^7$), and 4.90 means $N = 4$. Losing one more electron must <b>raise</b> $N$, so it was one of a pair: $\\text{d}^7\\to\\text{d}^6$. ($\\text{d}^3\\to\\text{d}^2$ would give 2.83.) $\\ce{M^2+}$ has $18+7 = 25$ electrons, so $Z = 27$, cobalt. $\\text{d}^6$ is five ↑ and one ↓: $\\frac{5\\times4}{2} = 10$ pairs. The atom is $3\\text{d}^7\\,4\\text{s}^2$, with three unpaired. Making $\\ce{M^2+}$ takes away the two 4s electrons, not 3d ones.",
+     "m": 3
+    },
+    {
+     "t": "Ions of one kind, each with one electron, give out light. It falls on a metal. Photons from the $2\\to1$ jump give a stopping potential of 36.30 V, and photons from the $3\\to1$ jump give 43.86 V. What is the work function of the metal, in eV?",
+     "n": 4.5,
+     "k": "F('13.6')*F(3,4)*round((F('43.86')-F('36.30'))/(F('13.6')*F(5,36)))-F('36.30')",
+     "e": "Neither the ion nor the metal is known. Subtract, and the work function cancels: $43.86-36.30 = 7.56\\ \\text{eV}$. This is the gap from 3 to 2: $13.6Z^2\\left(\\dfrac14-\\dfrac19\\right) = 1.889Z^2$, so $Z^2 = 4$ and the ion is $\\ce{He+}$. Its $2\\to1$ photon has $13.6\\times4\\times\\dfrac34 = 40.8\\ \\text{eV}$. Work function: $40.8-36.3 = 4.5\\ \\text{eV}$.",
+     "u": "eV",
+     "tol": 0.1
+    },
+    {
+     "t": "A $\\ce{Li^2+}$ ion falls from $n = 3$ to $n = 2$. The photon frees the electron of a hydrogen atom in its ground state. In which orbit of hydrogen would a bound electron have the same de Broglie wavelength as this free electron? Give $n$.",
+     "n": 2,
+     "k": "round((1/(F(9)*F(5,36)-1))**F(1,2))",
+     "e": "Photon: $13.6\\times9\\times\\left(\\dfrac14-\\dfrac19\\right) = 17.0\\ \\text{eV}$. Freeing the electron takes 13.6 eV, so it keeps $17.0-13.6 = 3.4\\ \\text{eV}$. The same wavelength means the same momentum, so the same kinetic energy. In orbit $n$ the kinetic energy is $\\dfrac{13.6}{n^2}$, and $\\dfrac{13.6}{n^2} = 3.4$ gives $n = 2$."
+    },
+    {
+     "t": "Which statements about exchange energy and configurations are right?",
+     "o": [
+      "$\\ce{Fe^3+}$ has 10 pairs of like-spin electrons in 3d",
+      "Going from $\\ce{Fe^2+}$ to $\\ce{Fe^3+}$ loses no exchange pairs",
+      "A $3\\text{d}^{10}$ subshell has 20 pairs of like spin",
+      "Chromium's real configuration has fewer 3d exchange pairs than $3\\text{d}^4\\,4\\text{s}^2$"
+     ],
+     "e": "$\\text{d}^5$ with all spins alike has $\\frac{5\\times4}{2} = 10$. $\\text{d}^6$ has five ↑ and one ↓: also 10, so losing the ↓ electron costs nothing. $\\text{d}^{10}$ has five of each: 20. But Cr $3\\text{d}^5\\,4\\text{s}^1$ has 10 pairs in 3d and $3\\text{d}^4\\,4\\text{s}^2$ would have only 6, so chromium's real configuration has more, not fewer.",
+     "m": 3
+    }
+   ]
+  }
+ ]
+}

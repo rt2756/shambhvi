@@ -1,0 +1,384 @@
+{
+ "title": "5. Thermodynamics",
+ "tests": [
+  {
+   "q": [
+    {
+     "t": "Which of these is an intensive property?",
+     "o": [
+      "density",
+      "internal energy",
+      "heat capacity",
+      "volume"
+     ],
+     "e": "Take half the sample. The density is the same, but the internal energy, the heat capacity and the volume are all halved."
+    },
+    {
+     "t": "A system gives out 120 J of heat while 300 J of work is done on it. What is $\\Delta U$, in joules?",
+     "n": 180,
+     "k": "-120+300",
+     "e": "Heat leaves: $q = -120\\ \\text{J}$. Work comes in: $w = +300\\ \\text{J}$. $\\Delta U = -120+300 = 180\\ \\text{J}$.",
+     "u": "J"
+    },
+    {
+     "t": "For which reaction are $\\Delta H$ and $\\Delta U$ equal?",
+     "o": [
+      "$\\ce{H2(g) + Cl2(g) -> 2HCl(g)}$",
+      "$\\ce{N2O4(g) -> 2NO2(g)}$",
+      "$\\ce{CaCO3(s) -> CaO(s) + CO2(g)}$",
+      "$\\ce{2CO(g) + O2(g) -> 2CO2(g)}$"
+     ],
+     "e": "$\\Delta H = \\Delta U+\\Delta n_{\\text{g}}RT$. Two moles of gas give two moles of HCl, so $\\Delta n_{\\text{g}} = 0$. In the others it is +1, +1 and −1."
+    },
+    {
+     "t": "An ideal gas in an insulated vessel expands into a vacuum. Which is right?",
+     "o": [
+      "$q = 0$, $w = 0$ and $\\Delta T = 0$",
+      "$q = 0$, $w<0$ and $\\Delta T<0$",
+      "$q>0$, $w<0$ and $\\Delta T = 0$",
+      "$q = 0$, $w = 0$ and $\\Delta T<0$"
+     ],
+     "e": "Insulated, so no heat. Nothing pushes back, so no work. Then $\\Delta U = 0$, and for an ideal gas the temperature can't change."
+    },
+    {
+     "t": "The enthalpy change of which reaction is a standard enthalpy of formation?",
+     "o": [
+      "$\\ce{C(graphite) + 2H2(g) -> CH4(g)}$",
+      "$\\ce{H2(g) + Cl2(g) -> 2HCl(g)}$",
+      "$\\ce{CaO(s) + CO2(g) -> CaCO3(s)}$",
+      "$\\ce{CO(g) + 1/2 O2(g) -> CO2(g)}$"
+     ],
+     "e": "It must make <b>1 mol</b> of a compound from <b>elements</b> in their most stable forms. The HCl equation makes 2 mol. The other two start from compounds."
+    },
+    {
+     "t": "How much heat, in kJ, melts 36 g of ice at 0 °C? ($\\Delta_{\\text{fus}}H^\\circ = 6.01\\ \\text{kJ mol}^{-1}$, $M = 18\\ \\text{g mol}^{-1}$)",
+     "n": 12.02,
+     "k": "F(36,18)*F('6.01')",
+     "e": "36 g is 2 mol: $2\\times6.01 = 12.02\\ \\text{kJ}$.",
+     "u": "kJ",
+     "tol": 0.05
+    },
+    {
+     "t": "Which has the highest entropy per mole at 298 K?",
+     "o": [
+      "$\\ce{H2O(g)}$",
+      "$\\ce{H2O(l)}$",
+      "$\\ce{H2O(s)}$",
+      "graphite"
+     ],
+     "e": "Gas molecules move freely through a large volume, so there are by far the most ways to arrange them."
+    },
+    {
+     "t": "For a reaction $\\Delta H = -50\\ \\text{kJ mol}^{-1}$ and $\\Delta S = +100\\ \\text{J K}^{-1}\\,\\text{mol}^{-1}$. What is $\\Delta G$ at 300 K, in $\\text{kJ mol}^{-1}$?",
+     "n": -80,
+     "k": "-50-300*F(100,1000)",
+     "e": "$T\\,\\Delta S = 300\\times0.100 = 30\\ \\text{kJ}$. $\\Delta G = -50-30 = -80\\ \\text{kJ mol}^{-1}$.",
+     "u": "kJ mol⁻¹"
+    },
+    {
+     "t": "A reaction is exothermic, and its entropy change is negative. When is it spontaneous?",
+     "o": [
+      "only below a certain temperature",
+      "only above a certain temperature",
+      "at every temperature",
+      "at no temperature"
+     ],
+     "e": "$\\Delta G = \\Delta H-T\\,\\Delta S$. Here $\\Delta H$ helps and $-T\\,\\Delta S$ is positive. Keep $T$ small, and $\\Delta H$ wins."
+    },
+    {
+     "t": "What is true of a reaction mixture at equilibrium, at constant temperature and pressure?",
+     "o": [
+      "$\\Delta_rG = 0$",
+      "$\\Delta_rG^\\circ = 0$",
+      "$\\Delta_rH = 0$",
+      "$K = 1$"
+     ],
+     "e": "At equilibrium $G$ is at its lowest, so there is no push either way: $\\Delta_rG = 0$. $\\Delta_rG^\\circ = -RT\\ln K$ is zero only in the special case $K = 1$."
+    }
+   ]
+  },
+  {
+   "q": [
+    {
+     "t": "1.00 mol of an ideal gas expands reversibly at 300 K to 10 times its volume. What is $w$, in kJ? ($R = 8.314\\ \\text{J K}^{-1}\\,\\text{mol}^{-1}$, $\\ln10 = 2.303$)",
+     "n": -5.74,
+     "k": "-F('8.314')*300*F('2.303')/1000",
+     "e": "$w = -nRT\\ln\\dfrac{V_2}{V_1} = -8.314\\times300\\times2.303 = -5744\\ \\text{J}$. Negative, because the gas does the work.",
+     "u": "kJ",
+     "tol": 0.05
+    },
+    {
+     "t": "Find $\\Delta H-\\Delta U$, in $\\text{kJ mol}^{-1}$, for $\\ce{C6H6(l) + 15/2 O2(g) -> 6CO2(g) + 3H2O(l)}$ at 300 K. ($R = 8.314\\ \\text{J K}^{-1}\\,\\text{mol}^{-1}$)",
+     "n": -3.74,
+     "k": "(6-F(15,2))*F('8.314')*300/1000",
+     "e": "Count gas only: $\\Delta n_{\\text{g}} = 6-7.5 = -1.5$. $\\Delta n_{\\text{g}}RT = -1.5\\times8.314\\times300 = -3741\\ \\text{J}$.",
+     "u": "kJ mol⁻¹",
+     "tol": 0.05
+    },
+    {
+     "t": "An ideal gas goes from A to B by the three paths X, Y and Z. In which order is the size of the work that the gas gives?",
+     "o": [
+      "Y > X > Z",
+      "X > Y > Z",
+      "Z > X > Y",
+      "all equal, because A and B are the same"
+     ],
+     "e": "The work is the area under the path. Y keeps the pressure high while the gas expands. Z drops it first. X is between them. Work is a path function, so equal end points don't make it equal.",
+     "img": "assets/img/class11/chemistry/5/t_paths.svg",
+     "alt": "Pressure-volume graph from A at 1 litre 8 bar to B at 4 litres 2 bar: X a smooth curve, Y across and then down, Z down and then across"
+    },
+    {
+     "t": "$\\Delta_fH^\\circ$ is +90.3 for $\\ce{NO(g)}$ and +33.2 $\\text{kJ mol}^{-1}$ for $\\ce{NO2(g)}$. Find $\\Delta_rH^\\circ$ for $\\ce{2NO(g) + O2(g) -> 2NO2(g)}$, in $\\text{kJ mol}^{-1}$.",
+     "n": -114.2,
+     "k": "2*F('33.2')-2*F('90.3')",
+     "e": "Products − reactants: $2\\times33.2-2\\times90.3 = -114.2\\ \\text{kJ mol}^{-1}$. $\\ce{O2}$ is an element, so it counts as zero.",
+     "u": "kJ mol⁻¹",
+     "tol": 0.2
+    },
+    {
+     "t": "Bond enthalpies: H–H 436, F–F 155 $\\text{kJ mol}^{-1}$. $\\Delta_fH^\\circ$ of $\\ce{HF(g)}$ is −273 $\\text{kJ mol}^{-1}$. What is the H–F bond enthalpy, in $\\text{kJ mol}^{-1}$?",
+     "n": 568.5,
+     "k": "(436+155+2*273)/F(2)",
+     "e": "For $\\ce{H2(g) + F2(g) -> 2HF(g)}$, $\\Delta_rH^\\circ = -546$. Broken − formed: $436+155-2x = -546$, so $x = \\dfrac{1137}{2} = 568.5$.",
+     "u": "kJ mol⁻¹",
+     "tol": 1
+    },
+    {
+     "t": "The diagram shows enthalpy levels at 298 K. $\\Delta_fH^\\circ$ of propene, $\\ce{C3H6(g)}$, is $+20.4\\ \\text{kJ mol}^{-1}$. What is the value of the arrow marked “?”, in $\\text{kJ mol}^{-1}$?",
+     "n": -124.2,
+     "k": "-F('103.8')-F('20.4')",
+     "e": "The arrow starts 20.4 above the elements and ends 103.8 below them: $-103.8-20.4 = -124.2\\ \\text{kJ mol}^{-1}$. It is the enthalpy of adding hydrogen to propene.",
+     "u": "kJ mol⁻¹",
+     "tol": 0.5,
+     "img": "assets/img/class11/chemistry/5/t_levels.svg",
+     "alt": "Enthalpy levels: propene and hydrogen at the top, the elements just below, propane at the bottom, 103.8 kJ below the elements; an arrow marked with a question mark goes from the top level to the bottom one"
+    },
+    {
+     "t": "A liquid has $\\Delta_{\\text{vap}}H = 30.0\\ \\text{kJ mol}^{-1}$ and $\\Delta_{\\text{vap}}S = 75.0\\ \\text{J K}^{-1}\\,\\text{mol}^{-1}$. What is its boiling point at 1 bar, in kelvin?",
+     "n": 400,
+     "k": "30000/F(75)",
+     "e": "At the boiling point liquid and vapour are in equilibrium, so $\\Delta G = 0$ and $T = \\dfrac{\\Delta H}{\\Delta S} = \\dfrac{30000}{75.0} = 400\\ \\text{K}$.",
+     "u": "K"
+    },
+    {
+     "t": "0.160 g of methane ($M = 16.0\\ \\text{g mol}^{-1}$) is burnt in a bomb calorimeter of heat capacity $8.00\\ \\text{kJ K}^{-1}$. The temperature rises by 1.11 K. What is $\\Delta U$, in $\\text{kJ mol}^{-1}$?",
+     "n": -888,
+     "k": "-F('8.00')*F('1.11')/(F('0.160')/16)",
+     "e": "Heat: $8.00\\times1.11 = 8.88\\ \\text{kJ}$ from $\\dfrac{0.160}{16.0} = 0.0100\\ \\text{mol}$. So 888 kJ per mole, given <b>out</b>: $\\Delta U = -888\\ \\text{kJ mol}^{-1}$.",
+     "u": "kJ mol⁻¹",
+     "tol": 2
+    },
+    {
+     "t": "$\\Delta_rG^\\circ = -11.49\\ \\text{kJ mol}^{-1}$ at 300 K. What is $K$? ($R = 8.314\\ \\text{J K}^{-1}\\,\\text{mol}^{-1}$, $\\ln10 = 2.303$)",
+     "n": 100,
+     "k": "10**round(11490/(2.303*8.314*300),3)",
+     "e": "$\\log K = \\dfrac{11490}{2.303\\times8.314\\times300} = 2.00$, so $K = 10^2 = 100$.",
+     "tol": 1
+    },
+    {
+     "t": "A gas in an insulated cylinder is compressed by a piston. What happens?",
+     "o": [
+      "Its internal energy and its temperature rise",
+      "Its temperature stays the same, because no heat enters",
+      "Its internal energy falls, because its volume falls",
+      "Heat leaves, and the temperature stays the same"
+     ],
+     "e": "$q = 0$ and $w>0$, so $\\Delta U = w>0$. For a gas that means a higher temperature. “No heat” doesn't mean “no change in temperature”: work also carries energy."
+    }
+   ]
+  },
+  {
+   "q": [
+    {
+     "t": "A gas is taken round the cycle A → B → C → A. What is $w$ for one cycle, in joules, in the chemistry convention? ($1\\ \\text{L bar} = 100\\ \\text{J}$)",
+     "n": 800,
+     "k": "F(1,2)*(5-1)*(6-2)*100",
+     "e": "Area: $\\frac12\\times4\\times4 = 8\\ \\text{L bar} = 800\\ \\text{J}$. The gas expands along the bottom and is compressed along the higher line, so it gets more work than it gives: $w = +800\\ \\text{J}$ (anticlockwise).",
+     "u": "J",
+     "img": "assets/img/class11/chemistry/5/t_cycle.svg",
+     "alt": "A triangle on a pressure-volume graph: A at 1 litre 2 bar, B at 5 litres 2 bar, C at 1 litre 6 bar, with arrows from A to B to C and back to A"
+    },
+    {
+     "t": "A diatomic ideal gas ($C_V = \\frac52R$) at 300 K and 4 bar expands adiabatically against a constant 1 bar until its own pressure is 1 bar. What is its final temperature, in kelvin?",
+     "n": 235.7,
+     "k": "(F(5,2)*300+F(300,4))/F(7,2)",
+     "e": "It isn't reversible, so use $\\Delta U = w$. Per mole: $\\frac52R(T_2-300) = -\\left(RT_2-\\dfrac{300R}{4}\\right)$. So $3.5T_2 = 750+75 = 825$, and $T_2 = 236\\ \\text{K}$.",
+     "u": "K",
+     "tol": 1
+    },
+    {
+     "t": "1 mol of a diatomic ideal gas ($C_V = \\frac52R$) is cooled at constant volume from 300 K to 150 K, and then expands at 150 K to 4 times its volume. What is $\\Delta S$ of the gas, in $\\text{J K}^{-1}$? ($R = 8.314$, $\\ln2 = 0.693$)",
+     "n": -2.88,
+     "k": "F('8.314')*F('0.693')*(2-F(5,2))",
+     "e": "Cooling: $\\frac52R\\ln\\frac12 = -2.5R\\ln2$. Expansion: $R\\ln4 = 2R\\ln2$. Total $-0.5R\\ln2 = -0.5\\times8.314\\times0.693 = -2.88\\ \\text{J K}^{-1}$.",
+     "u": "J K⁻¹",
+     "tol": 0.05
+    },
+    {
+     "t": "In a large amount of water, $\\ce{CuSO4(s)}$ dissolves with $\\Delta H = -66.5$ and $\\ce{CuSO4.5H2O(s)}$ with $\\Delta H = +11.7\\ \\text{kJ mol}^{-1}$. What is $\\Delta H$ for $\\ce{CuSO4(s) + 5H2O(l) -> CuSO4.5H2O(s)}$, in $\\text{kJ mol}^{-1}$?",
+     "n": -78.2,
+     "k": "-F('66.5')-F('11.7')",
+     "e": "Both end in the same solution. Go from the dry solid to the solution (−66.5), then back up to the blue crystals (−11.7): $-66.5-11.7 = -78.2\\ \\text{kJ mol}^{-1}$.",
+     "u": "kJ mol⁻¹",
+     "tol": 0.2
+    },
+    {
+     "t": "The lines show $\\Delta G^\\circ$ of two reactions, P and Q, against temperature ($\\Delta H^\\circ$ and $\\Delta S^\\circ$ are constant). Which statements are right?",
+     "o": [
+      "P has $\\Delta S^\\circ = +150\\ \\text{J K}^{-1}\\,\\text{mol}^{-1}$",
+      "For P, $K = 1$ at 400 K",
+      "For Q, $K$ is greater than 1 at 600 K",
+      "Q is endothermic"
+     ],
+     "e": "$\\Delta G^\\circ = \\Delta H^\\circ-T\\,\\Delta S^\\circ$: the start of the line is $\\Delta H^\\circ$, and the slope is $-\\Delta S^\\circ$. P falls by 60 kJ in 400 K, so $\\Delta S^\\circ = \\dfrac{60000}{400} = 150$. It crosses zero at 400 K, where $K = 1$. Q is still below zero at 600 K, so $K>1$. Q starts at −40 kJ, so it is <em>exothermic</em>.",
+     "m": 3,
+     "img": "assets/img/class11/chemistry/5/t_gibbs.svg",
+     "alt": "Two straight lines of standard Gibbs energy change against temperature: P starts at plus 60 and crosses zero at 400 kelvin; Q starts at minus 40 and crosses zero at 800 kelvin"
+    },
+    {
+     "t": "A reaction has $\\Delta_rH^\\circ = -40.0\\ \\text{kJ mol}^{-1}$, and $K = 1$ at 400 K. Taking $\\Delta_rH^\\circ$ and $\\Delta_rS^\\circ$ as constant, find $\\ln K$ at 320 K. ($R = 8.314\\ \\text{J K}^{-1}\\,\\text{mol}^{-1}$)",
+     "n": 3.01,
+     "k": "(40000-320*100)/(F('8.314')*320)",
+     "e": "$K = 1$ at 400 K gives $\\Delta_rS^\\circ = \\dfrac{-40000}{400} = -100\\ \\text{J K}^{-1}\\,\\text{mol}^{-1}$. At 320 K: $\\Delta_rG^\\circ = -40000+32000 = -8000\\ \\text{J}$. $\\ln K = \\dfrac{8000}{8.314\\times320} = 3.01$.",
+     "tol": 0.03
+    },
+    {
+     "t": "10.0 g of ice at 0 °C is put into 50.0 g of water at 40.0 °C in an insulated cup. What is the final temperature, in °C? ($\\Delta_{\\text{fus}}H = 334\\ \\text{J g}^{-1}$, $c = 4.18\\ \\text{J g}^{-1}\\,\\text{K}^{-1}$)",
+     "n": 20,
+     "k": "(50*F('4.18')*40-3340)/(60*F('4.18'))",
+     "e": "Measure from water at 0 °C. The warm water brings $50.0\\times4.18\\times40.0 = 8360\\ \\text{J}$. Melting uses $10.0\\times334 = 3340\\ \\text{J}$. The 5020 J left warms 60.0 g: $\\dfrac{5020}{60.0\\times4.18} = 20.0\\ \\text{°C}$.",
+     "u": "°C",
+     "tol": 0.3
+    },
+    {
+     "t": "Supercooled water at −5 °C and 1 bar freezes by itself. What are the signs of $\\Delta H$, $\\Delta S$ and $\\Delta G$ of the water?",
+     "o": [
+      "−, −, −",
+      "−, −, 0",
+      "−, +, −",
+      "+, −, −"
+     ],
+     "e": "Freezing gives out heat and makes order, so $\\Delta H<0$ and $\\Delta S<0$. It happens by itself at constant $T$ and $p$, so $\\Delta G<0$. $\\Delta G$ would be zero only at 0 °C, where water and ice are in equilibrium."
+    },
+    {
+     "t": "Match each process with the signs of $\\Delta S$ for (system, surroundings).<br>P: an ideal gas expands reversibly at constant temperature<br>Q: an ideal gas in an insulated box expands into a vacuum<br>R: an ideal gas expands reversibly and adiabatically<br>S: steam condenses at 90 °C and 1 bar<br>(1) (0, 0), (2) (+, 0), (3) (−, +), (4) (+, −)",
+     "o": [
+      "P-4, Q-2, R-1, S-3",
+      "P-2, Q-4, R-1, S-3",
+      "P-4, Q-1, R-2, S-3",
+      "P-1, Q-2, R-4, S-3"
+     ],
+     "e": "P takes heat from the surroundings: (+, −). In Q nothing crosses, but the gas spreads out: (+, 0). In R $q_{\\text{rev}} = 0$, so neither changes. S becomes more ordered and gives out heat: (−, +)."
+    },
+    {
+     "t": "Find the electron gain enthalpy of Br, in $\\text{kJ mol}^{-1}$. Data in $\\text{kJ mol}^{-1}$: $\\Delta_fH^\\circ(\\ce{NaBr(s)}) = -361$; sublimation of Na 108; ionisation of Na 496; vaporisation of $\\ce{Br2(l)}$ 31; Br–Br bond 192; $\\ce{NaBr(s) -> Na+(g) + Br-(g)}$ 752.",
+     "n": -324.5,
+     "k": "-361+752-108-496-F(31+192,2)",
+     "e": "Formation $=$ the sum of the steps: $-361 = 108+496+\\dfrac{31+192}{2}+x-752$. So $x = -361+752-108-496-111.5 = -324.5$. Bromine starts as a <b>liquid</b>, so half its vaporisation belongs in the cycle too.",
+     "u": "kJ mol⁻¹",
+     "tol": 1
+    }
+   ]
+  },
+  {
+   "q": [
+    {
+     "t": "What percentage of the heat that the gas takes in during one cycle comes out as net work?",
+     "n": 12.3,
+     "k": "100*(1-F('0.693'))/F(5,2)",
+     "e": "Heat enters only from A to B. The volume doubles at constant pressure, so $T_{\\text{B}} = 600\\ \\text{K}$ and $q = \\frac52\\times8.314\\times300 = 6236\\ \\text{J}$. B → C cools the gas and C → A compresses it at constant $T$, so both give heat out. Net work given: $8.314\\times300-8.314\\times300\\times0.693 = 766\\ \\text{J}$. $\\dfrac{766}{6236} = 0.123$, or 12.3%.",
+     "u": "%",
+     "tol": 0.2,
+     "p": "1 mol of a monatomic ideal gas ($C_V = \\frac32R$) goes round the reversible cycle A → B → C → A shown. A is at 300 K. C → A is isothermal. Take $R = 8.314\\ \\text{J K}^{-1}\\,\\text{mol}^{-1}$ and $\\ln2 = 0.693$.",
+     "pn": 3,
+     "pimg": "assets/img/class11/chemistry/5/t_loop.svg",
+     "palt": "Pressure-volume graph: A to B at constant pressure from V0 to 2V0, B to C at constant volume down to half the pressure, and C back to A along a curve"
+    },
+    {
+     "t": "Which statements about the cycle are right?",
+     "o": [
+      "$\\Delta U$ from B to C is about −3741 J",
+      "From C to A the gas gives out about 1728 J of heat",
+      "$\\Delta H$ for the whole cycle is zero",
+      "$\\Delta S$ of the gas from A to B and from B to C are equal in size"
+     ],
+     "e": "B → C: $\\frac32\\times8.314\\times(300-600) = -3741\\ \\text{J}$. C → A is isothermal, so $\\Delta U = 0$ and $q = -w = 8.314\\times300\\times\\ln\\frac12 = -1728\\ \\text{J}$: heat out. $H$ is a state function, so it comes back to its start. Both A → B and B → C are between 300 K and 600 K, but at constant pressure the size is $C_p\\ln2$ and at constant volume $C_V\\ln2$, which is smaller. C → A makes up the difference.",
+     "m": 3
+    },
+    {
+     "t": "Now B → C is done differently. The gas, at fixed volume, is simply left in contact with surroundings at 300 K until it is at 300 K too. The other two steps stay reversible. What is the total entropy change of the gas and the surroundings for one cycle, in $\\text{J K}^{-1}$?",
+     "n": 3.83,
+     "k": "F(3,2)*F('8.314')*(1-F('0.693'))",
+     "e": "The reversible steps add nothing to the total, so look only at B → C. The gas goes from 600 K to 300 K: $\\frac32R\\ln\\frac12 = -1.5\\times8.314\\times0.693 = -8.64\\ \\text{J K}^{-1}$. The surroundings take in $\\frac32R\\times300 = 3741\\ \\text{J}$ at 300 K: $\\dfrac{3741}{300} = +12.47\\ \\text{J K}^{-1}$. Total: $12.47-8.64 = +3.83\\ \\text{J K}^{-1}$. The cycle brings the <em>gas</em> back to its start, but not the surroundings.",
+     "u": "J K⁻¹",
+     "tol": 0.05
+    },
+    {
+     "t": "From the same state, one sample of an ideal gas expands reversibly and isothermally, another reversibly and adiabatically, to the <b>same final pressure</b>. Which statements are right?",
+     "o": [
+      "The isothermal sample ends with the larger volume",
+      "The isothermal sample gives more work",
+      "$\\Delta S$ of the gas is zero only for the adiabatic sample",
+      "$\\Delta U$ is negative for both samples"
+     ],
+     "e": "The adiabatic sample cools, so at the same final pressure its volume is smaller. Its curve lies below the isothermal one and stops earlier, so there is less area and less work. $q_{\\text{rev}} = 0$ makes its $\\Delta S$ zero, while the isothermal one has $nR\\ln\\frac{V_2}{V_1}$. $\\Delta U$ is negative only for the adiabatic one, and zero for the other.",
+     "m": 3
+    },
+    {
+     "t": "For $\\text{A(g)}\\rightleftharpoons\\text{B(g)}+\\text{C(g)}$, $\\Delta_rG^\\circ = +2.74\\ \\text{kJ mol}^{-1}$ at 300 K. We start with pure A and keep the total pressure at 1 bar. What percentage of A has split up at equilibrium? ($R = 8.314\\ \\text{J K}^{-1}\\,\\text{mol}^{-1}$, $e^{-1.10} = 0.333$)",
+     "n": 50,
+     "k": "(F('0.333')/(1+F('0.333')))**F(1,2)*100",
+     "e": "$\\ln K = -\\dfrac{2740}{8.314\\times300} = -1.10$, so $K = 0.333$. If a fraction $x$ splits, the moles are $1-x$, $x$ and $x$, in total $1+x$. At 1 bar $K = \\dfrac{x^2}{1-x^2}$, so $x^2 = \\dfrac{0.333}{1.333} = 0.25$ and $x = 0.50$. Half of A splits, although $\\Delta_rG^\\circ$ is positive.",
+     "u": "%",
+     "tol": 1
+    },
+    {
+     "t": "A rigid, insulated box has two equal halves. One holds 1 mol of He at 400 K, the other 1 mol of $\\ce{N2}$ at 300 K. The wall is removed, and the gases mix (both ideal; $C_V = \\frac32R$ and $\\frac52R$). Find the total entropy change, in $\\text{J K}^{-1}$. ($R = 8.314$)",
+     "n": 11.9,
+     "k": "8.314*(1.5*math.log(337.5/400)+2.5*math.log(337.5/300)+2*math.log(2))",
+     "e": "No heat or work crosses, so $U$ is constant: $1.5(400-T) = 2.5(T-300)$ and $T = 337.5\\ \\text{K}$. Each gas doubles its volume. He: $1.5R\\ln\\dfrac{337.5}{400}+R\\ln2$. $\\ce{N2}$: $2.5R\\ln\\dfrac{337.5}{300}+R\\ln2$. Sum: $R(-0.255+0.294+1.386) = 11.9\\ \\text{J K}^{-1}$.",
+     "u": "J K⁻¹",
+     "tol": 0.2
+    },
+    {
+     "t": "A change at constant temperature and pressure has $\\Delta G<0$ for the mixture as it is now. Which statements <b>must</b> be true?",
+     "o": [
+      "The entropy of the universe rises as it goes on",
+      "The useful work it can give is at most $-\\Delta G$",
+      "The change gives out heat",
+      "$K$ is greater than 1"
+     ],
+     "e": "$\\Delta G = -T\\,\\Delta S_{\\text{total}}$, so the total entropy rises, and $-\\Delta G$ is the limit of the non-expansion work. It may be endothermic if $\\Delta S$ is large enough. And $K>1$ needs $\\Delta G^\\circ<0$. Here only $\\Delta G$ is known, and it also depends on $Q$.",
+     "m": 2
+    },
+    {
+     "t": "Hydrogen burns at constant pressure in <b>excess</b> air, starting at 298 K: $\\ce{H2(g) + 1/2 O2(g) -> H2O(g)}$, $\\Delta_rH^\\circ = -241.8\\ \\text{kJ mol}^{-1}$. Air has 4 mol of $\\ce{N2}$ for each mol of $\\ce{O2}$. Take $C_p$ as 36 for steam and 30 $\\text{J K}^{-1}\\,\\text{mol}^{-1}$ for $\\ce{N2}$ and $\\ce{O2}$. No heat escapes. What percentage of <b>excess</b> air keeps the products at 1598 K?",
+     "n": 120,
+     "k": "(F(241800,1300)-96)/75*100",
+     "e": "The products warm by $1598-298 = 1300\\ \\text{K}$, so for 1 mol of $\\ce{H2}$ their heat capacity must be $\\dfrac{241800}{1300} = 186\\ \\text{J K}^{-1}$. The steam and the 2 mol of $\\ce{N2}$ from the air that is needed have $36+2\\times30 = 96$. The other 90 is extra air. The air needed is 0.5 mol of $\\ce{O2}$ and 2 mol of $\\ce{N2}$, 2.5 mol in all, with $2.5\\times30 = 75\\ \\text{J K}^{-1}$. $\\dfrac{90}{75} = 1.20$: 120% excess.",
+     "u": "%",
+     "tol": 2
+    },
+    {
+     "t": "1 mol of an ideal gas doubles its volume, starting from the same state at 300 K: once reversibly at constant temperature, and once into a vacuum in an insulated box. Which statements are right?",
+     "o": [
+      "Both end in the same state",
+      "$\\Delta S$ of the gas is the same in both",
+      "$\\Delta S$ of the surroundings is different in the two",
+      "$\\Delta G$ of the gas is zero for the reversible one"
+     ],
+     "e": "The free expansion has $q = w = 0$, so it too ends at 300 K and $2V$: the same state. So every state function changes by the same amount, $\\Delta S = R\\ln2$ for the gas. The surroundings lose heat only in the reversible one. $\\Delta G = \\Delta H-T\\,\\Delta S = -RT\\ln2$ for <em>both</em>, not zero. ($\\Delta G = 0$ for a reversible change needs constant $p$ as well as constant $T$.)",
+     "m": 3
+    },
+    {
+     "t": "Carbon reduces iron oxide: $\\ce{2Fe2O3(s) + 3C(s) -> 4Fe(s) + 3CO2(g)}$. The $\\ce{CO2}$ is pumped away, so that its pressure stays at 0.010 bar. Above what temperature, in kelvin, can the reaction go? ($R = 8.314\\ \\text{J K}^{-1}\\,\\text{mol}^{-1}$, $\\ln10 = 2.303$) $\\Delta_fH^\\circ$ in $\\text{kJ mol}^{-1}$: $\\ce{Fe2O3}$ −824.2, $\\ce{CO2}$ −393.5. $S^\\circ$ in $\\text{J K}^{-1}\\,\\text{mol}^{-1}$: $\\ce{Fe2O3}$ 87.4, C 5.7, Fe 27.3, $\\ce{CO2}$ 213.7. Take $\\Delta_rH^\\circ$ and $\\Delta_rS^\\circ$ as constant.",
+     "n": 695,
+     "k": "1000*(3*F('-393.5')+2*F('824.2'))/(4*F('27.3')+3*F('213.7')-2*F('87.4')-3*F('5.7')+3*F('8.314')*2*F('2.303'))",
+     "e": "$\\Delta_rH^\\circ = 3(-393.5)-2(-824.2) = 467.9\\ \\text{kJ}$. $\\Delta_rS^\\circ = 4(27.3)+3(213.7)-2(87.4)-3(5.7) = 558.4\\ \\text{J K}^{-1}$. $Q = p^3$, so $\\Delta_rG = \\Delta_rH^\\circ-T\\,\\Delta_rS^\\circ+3RT\\ln p$, and $3R\\ln0.010 = -3\\times8.314\\times2\\times2.303 = -114.9\\ \\text{J K}^{-1}$. $\\Delta_rG = 0$ at $T = \\dfrac{467900}{558.4+114.9} = 695\\ \\text{K}$. With $\\ce{CO2}$ at 1 bar it would be 838 K: taking the gas away helps.",
+     "u": "K",
+     "tol": 3
+    }
+   ]
+  }
+ ]
+}

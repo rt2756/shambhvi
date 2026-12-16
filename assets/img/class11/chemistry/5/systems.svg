@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 710 263" width="710" height="263" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<g transform="translate(10.0,10.0)">
+<rect x="65" y="105" width="100" height="80" rx="0" fill="#bbdefb" stroke="none" stroke-width="0"/>
+<polyline points="65,70 65,185 165,185 165,70" fill="none" stroke="#263238" stroke-width="2.6" stroke-linejoin="round"/>
+<line x1="100" y1="115" x2="100" y2="45" stroke="#1565c0" stroke-width="2" stroke-linecap="round"/>
+<polygon points="100,45 96.7,52.3 103.3,52.3" fill="#1565c0"/>
+<line x1="152" y1="145" x2="210" y2="145" stroke="#c62828" stroke-width="2" stroke-linecap="round"/>
+<polygon points="210,145 202.7,141.7 202.7,148.3" fill="#c62828"/>
+<rect x="295" y="105" width="100" height="80" rx="0" fill="#bbdefb" stroke="none" stroke-width="0"/>
+<rect x="295" y="73" width="100" height="112" rx="0" fill="none" stroke="#263238" stroke-width="2.6"/>
+<line x1="382" y1="145" x2="440" y2="145" stroke="#c62828" stroke-width="2" stroke-linecap="round"/>
+<polygon points="440,145 432.7,141.7 432.7,148.3" fill="#c62828"/>
+<rect x="525" y="105" width="100" height="80" rx="0" fill="#bbdefb" stroke="none" stroke-width="0"/>
+<rect x="513" y="65" width="124" height="132" rx="10" fill="none" stroke="#8d6e63" stroke-width="9"/>
+<rect x="525" y="73" width="100" height="112" rx="0" fill="none" stroke="#263238" stroke-width="2.6"/>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="100.0" y="34.4" font-size="13" fill="#1565c0" text-anchor="middle" xml:space="preserve"><tspan>vapour</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="188.0" y="132.4" font-size="13" fill="#c62828" text-anchor="middle" xml:space="preserve"><tspan>heat</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="115.0" y="220.2" font-size="15" fill="#263238" text-anchor="middle" font-weight="bold" xml:space="preserve"><tspan>Open</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="115.0" y="237.6" font-size="13" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>matter and energy cross</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="418.0" y="132.4" font-size="13" fill="#c62828" text-anchor="middle" xml:space="preserve"><tspan>heat</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="345.0" y="220.2" font-size="15" fill="#263238" text-anchor="middle" font-weight="bold" xml:space="preserve"><tspan>Closed</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="345.0" y="237.6" font-size="13" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>only energy crosses</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="575.0" y="46.4" font-size="13" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>insulating walls</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="575.0" y="220.2" font-size="15" fill="#263238" text-anchor="middle" font-weight="bold" xml:space="preserve"><tspan>Isolated</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="575.0" y="237.6" font-size="13" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>nothing crosses</tspan></text>
+</g>
+</svg>

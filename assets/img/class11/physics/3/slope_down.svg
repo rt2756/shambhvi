@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 464 352" width="464" height="352" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<polygon points="12.0,40.2 52.0,40.2 452.0,340.2 12.0,340.2" fill="#eceff1" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="52.0,40.2 56.2,40.2 60.4,40.4 64.7,40.6 68.9,40.8 73.1,41.2 77.3,41.6 81.5,42.1 85.8,42.7 90.0,43.4 94.2,44.2 98.4,45.0 102.6,45.9 106.8,46.9 111.1,48.0 115.3,49.1 119.5,50.3 123.7,51.6 127.9,53.0 132.2,54.5 136.4,56.0 140.6,57.6 144.8,59.3 149.0,61.1 153.2,63.0 157.5,64.9 161.7,66.9 165.9,69.0 170.1,71.2 174.3,73.5 178.6,75.8 182.8,78.2 187.0,80.7 191.2,83.3 195.4,85.9 199.7,88.6 203.9,91.5 208.1,94.3 212.3,97.3 216.5,100.4 220.8,103.5 225.0,106.7 229.2,110.0 233.4,113.3 237.6,116.8 241.8,120.3 246.1,123.9 250.3,127.6 254.5,131.3 258.7,135.2 262.9,139.1 267.2,143.1 271.4,147.1 275.6,151.3 279.8,155.5 284.0,159.8 288.2,164.2 292.5,168.7 296.7,173.2 300.9,177.9 305.1,182.6 309.3,187.4 313.6,192.2 317.8,197.2 322.0,202.2 326.2,207.3 330.4,212.5 334.7,217.7 338.9,223.1 343.1,228.5 347.3,234.0 351.5,239.6 355.8,245.2 360.0,251.0 364.2,256.8 368.4,262.7 372.6,268.6 376.8,274.7 381.1,280.8 385.3,287.0 389.5,293.3" fill="none" stroke="#1565c0" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="52.0" y1="40.2" x2="123.2" y2="40.2" stroke="#c62828" stroke-width="2.8" stroke-linecap="round"/>
+<polygon points="132.0,40.2 121.0,35.6 121.0,44.8" fill="#c62828"/>
+<text x="92.0" y="28.1" font-size="17" fill="#c62828" text-anchor="middle" xml:space="preserve"><tspan>15 m s</tspan><tspan dy="-6.5" font-size="12.2">−1</tspan></text>
+<line x1="52.0" y1="40.2" x2="162.0" y2="40.2" stroke="#78909c" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="5 4"/>
+<path d="M84.0,64.2 A40,40 0 0 0 92.0,40.2" fill="none" stroke="#1565c0" stroke-width="1.8"/>
+<text x="104.2" y="62.9" font-size="15" fill="#1565c0" text-anchor="middle"></text>
+<text x="105.1" y="63.8" font-size="17" fill="#1565c0" text-anchor="middle" xml:space="preserve"><tspan font-style="italic">α</tspan></text>
+<circle cx="389.5" cy="293.3" r="3.6" fill="#263238"/>
+<line x1="220.8" y1="103.5" x2="190.4" y2="144.0" stroke="#2e7d32" stroke-width="2.2" stroke-linecap="round"/>
+<text x="230.8" y="97.1" font-size="16" fill="#2e7d32" text-anchor="start" xml:space="preserve"><tspan>farthest, at 1.125 s</tspan></text>
+<text x="138.0" y="175.8" font-size="16" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>42.2 m</tspan></text>
+</svg>

@@ -1,0 +1,362 @@
+{
+ "title": "1. Units and Measurement",
+ "tests": [
+  {
+   "q": [
+    {
+     "t": "Express an area of $0.25\\ \\text{m}^2$ in $\\text{cm}^2$.",
+     "n": 2500,
+     "u": "cm²",
+     "k": "F(1,4)*100**2",
+     "e": "$1\\ \\text{m}^2 = (100\\ \\text{cm})^2 = 10^4\\ \\text{cm}^2$, so $0.25\\times10^4 = 2500\\ \\text{cm}^2$. The square acts on the 100 as well."
+    },
+    {
+     "t": "A car moves at $54\\ \\text{km h}^{-1}$. Find its speed in $\\text{m s}^{-1}$.",
+     "n": 15,
+     "u": "m/s",
+     "k": "F(54*1000,3600)",
+     "e": "$54\\times\\dfrac{1000}{3600} = 54\\times\\dfrac{5}{18} = 15\\ \\text{m s}^{-1}$."
+    },
+    {
+     "t": "How many significant figures are there in $0.04050\\ \\text{kg}$?",
+     "o": [
+      "4",
+      "3",
+      "5",
+      "6"
+     ],
+     "e": "They are 4, 0, 5, 0. The zeros in front only place the decimal point. The last zero comes after the decimal point at the end, so it was measured."
+    },
+    {
+     "t": "What current does the meter show?",
+     "n": 1.8,
+     "u": "A",
+     "k": "1+F(8,10)",
+     "e": "There are 10 divisions from 1 to 2, so each is $0.1\\ \\text{A}$. The needle is 8 divisions past 1: $1.8\\ \\text{A}$.",
+     "img": "assets/img/class11/physics/1/test_meter.svg",
+     "alt": "An ammeter scale from 0 to 3 A with ten small divisions in each ampere; the needle is on a small mark between 1 and 2"
+    },
+    {
+     "t": "The dimensions of pressure are",
+     "o": [
+      "$[\\text{ML}^{-1}\\text{T}^{-2}]$",
+      "$[\\text{MLT}^{-2}]$",
+      "$[\\text{ML}^{-2}\\text{T}^{-2}]$",
+      "$[\\text{ML}^2\\text{T}^{-2}]$"
+     ],
+     "e": "Pressure is force divided by area: $\\dfrac{[\\text{MLT}^{-2}]}{[\\text{L}^2]} = [\\text{ML}^{-1}\\text{T}^{-2}]$."
+    },
+    {
+     "t": "Add $25.42\\ \\text{g}$, $7.1\\ \\text{g}$ and $0.364\\ \\text{g}$. The sum, to the right number of significant figures, is",
+     "o": [
+      "32.9 g",
+      "32.884 g",
+      "32.88 g",
+      "33 g"
+     ],
+     "k": "round(25.42+7.1+0.364,1)",
+     "e": "The plain sum is $32.884$. In a sum, count decimal places. The fewest is one, in $7.1$, so the answer is $32.9\\ \\text{g}$. Keeping two significant figures, as in $7.1$, is the rule for products."
+    },
+    {
+     "t": "Which two quantities have the same dimensions?",
+     "o": [
+      "Work and torque",
+      "Force and momentum",
+      "Power and energy",
+      "Pressure and force"
+     ],
+     "e": "Work and torque are both force times distance, $[\\text{ML}^2\\text{T}^{-2}]$. Momentum is force times time, energy is power times time, and force is pressure times area, so none of the other pairs match."
+    },
+    {
+     "t": "The surface tension of water is $0.072\\ \\text{N m}^{-1}$. Express it in $\\text{dyn cm}^{-1}$. ($1\\ \\text{N} = 10^5\\ \\text{dyn}$)",
+     "n": 72,
+     "u": "dyn/cm",
+     "k": "F(72,1000)*10**5/100",
+     "e": "$0.072\\times\\dfrac{10^5\\ \\text{dyn}}{10^2\\ \\text{cm}} = 0.072\\times10^3 = 72\\ \\text{dyn cm}^{-1}$."
+    },
+    {
+     "t": "The position of a body is $x = at+bt^3$, where $t$ is time. The dimensions of $b$ are",
+     "o": [
+      "$[\\text{LT}^{-3}]$",
+      "$[\\text{LT}^{3}]$",
+      "$[\\text{LT}^{-1}]$",
+      "$[\\text{LT}^{-2}]$"
+     ],
+     "e": "Each term added must be a length. So $[b][\\text{T}^3] = [\\text{L}]$ and $[b] = [\\text{LT}^{-3}]$. The dimensions $[\\text{LT}^{-1}]$ belong to $a$."
+    },
+    {
+     "t": "$v$ is a speed, $h$ a height, $g$ the acceleration due to gravity and $t$ a time. Which equation is certainly wrong?",
+     "o": [
+      "$v = \\sqrt{2gt}$",
+      "$v = \\sqrt{2gh}$",
+      "$v = 5gt$",
+      "$h = \\tfrac{1}{3}gt^2$"
+     ],
+     "e": "$[gt] = [\\text{LT}^{-1}]$ is already a speed, so its square root is not. The others are dimensionally correct, so dimensions alone can't rule them out (even though $5gt$ and $\\tfrac{1}{3}gt^2$ have strange numbers)."
+    }
+   ]
+  },
+  {
+   "q": [
+    {
+     "t": "Both ends of the rod are read on the scale, each to within $0.1\\ \\text{cm}$. The length of the rod should be given as",
+     "o": [
+      "$4.5\\pm0.2\\ \\text{cm}$",
+      "$4.5\\pm0.1\\ \\text{cm}$",
+      "$5.7\\pm0.1\\ \\text{cm}$",
+      "$4.5\\pm0.0\\ \\text{cm}$"
+     ],
+     "img": "assets/img/class11/physics/1/test_rod.svg",
+     "alt": "A rod lying along a centimetre scale with millimetre marks; neither end is at zero",
+     "e": "The ends are at $1.2$ and $5.7\\ \\text{cm}$, so the length is $5.7-1.2 = 4.5\\ \\text{cm}$. In a difference the absolute errors add: $0.1+0.1 = 0.2\\ \\text{cm}$."
+    },
+    {
+     "t": "The density of a cube is found from its mass and the length of its side. The percentage errors are 2% in the mass and 1% in the side. What is the greatest percentage error in the density?",
+     "n": 5,
+     "u": "%",
+     "k": "2+3*1",
+     "e": "$\\rho = \\dfrac{m}{a^3}$, so the percentage error is $2+3\\times1 = 5\\%$. The side is cubed, so its error counts three times. Dividing doesn't make errors subtract."
+    },
+    {
+     "t": "$g$ is found from $T = 2\\pi\\sqrt{\\dfrac{l}{g}}$. The error in $l$ is 0.4%. What is the largest percentage error allowed in $T$, if $g$ must be right to within 1.2%?",
+     "n": 0.4,
+     "u": "%",
+     "k": "(F(12,10)-F(4,10))/2",
+     "e": "$g = \\dfrac{4\\pi^2l}{T^2}$, so $\\dfrac{\\Delta g}{g} = \\dfrac{\\Delta l}{l}+2\\dfrac{\\Delta T}{T}$. Then $1.2 = 0.4+2x$ and $x = 0.4\\%$."
+    },
+    {
+     "t": "In a new system the units of mass, length and time are $2\\ \\text{kg}$, $10\\ \\text{m}$ and $5\\ \\text{s}$. What is $640\\ \\text{J}$ in this system?",
+     "n": 80,
+     "u": "",
+     "k": "640/F(2*10**2,5**2)",
+     "e": "The new unit of energy is $\\dfrac{2\\times10^2}{5^2} = 8\\ \\text{J}$. So $640\\ \\text{J}$ is $\\dfrac{640}{8} = 80$ new units."
+    },
+    {
+     "t": "The speed of a body varies as $v = a+\\dfrac{b}{t+c}$, where $t$ is time. The dimensions of $b$ are",
+     "o": [
+      "$[\\text{L}]$",
+      "$[\\text{LT}^{-1}]$",
+      "$[\\text{LT}]$",
+      "$[\\text{LT}^{-2}]$"
+     ],
+     "e": "$c$ is added to $t$, so it is a time, and so is $t+c$. Then $\\dfrac{[b]}{[\\text{T}]} = [\\text{LT}^{-1}]$, which gives $[b] = [\\text{L}]$. The dimensions $[\\text{LT}^{-1}]$ belong to $a$."
+    },
+    {
+     "t": "Kinetic energy is worked out from $K = \\dfrac{p^2}{2m}$. The error in the momentum $p$ is 3% and in the mass $m$ is 1%. Find the greatest percentage error in $K$.",
+     "n": 7,
+     "u": "%",
+     "k": "2*3+1",
+     "e": "$2\\times3\\%+1\\% = 7\\%$. The 2 below the line is an exact number, so it adds nothing."
+    },
+    {
+     "t": "Five timings of the same event are $2.01$, $2.03$, $1.99$, $1.97$ and $2.00\\ \\text{s}$. Find the mean absolute error, to three decimal places.",
+     "n": 0.016,
+     "u": "s",
+     "k": "F(1+3+1+3+0,500)",
+     "e": "The mean is $2.00\\ \\text{s}$. The distances from it are $0.01$, $0.03$, $0.01$, $0.03$ and $0$. Their mean is $\\dfrac{0.08}{5} = 0.016\\ \\text{s}$. With signs kept they would add to zero."
+    },
+    {
+     "t": "The Sun is $1.5\\times10^{11}\\ \\text{m}$ away and looks $32$ minutes of arc wide. Find its diameter in units of $10^9\\ \\text{m}$, to two decimal places. ($1^\\circ = 60$ minutes of arc)",
+     "n": 1.4,
+     "tol": 0.01,
+     "u": "× 10⁹ m",
+     "k": "32/60*math.pi/180*150",
+     "e": "$\\theta = \\dfrac{32}{60}\\times\\dfrac{\\pi}{180} = 9.31\\times10^{-3}\\ \\text{rad}$. Then $D = \\theta d = 9.31\\times10^{-3}\\times1.5\\times10^{11} = 1.40\\times10^9\\ \\text{m}$. The angle must be in radians."
+    },
+    {
+     "t": "The graph of $y$ against $x$ follows $y = kx^n$, where $y$ is an energy and $x$ is a length. The dimensions of $k$ are",
+     "o": [
+      "$[\\text{MT}^{-2}]$",
+      "$[\\text{MLT}^{-2}]$",
+      "$[\\text{ML}^2\\text{T}^{-2}]$",
+      "$[\\text{ML}^{-1}\\text{T}^{-2}]$"
+     ],
+     "img": "assets/img/class11/physics/1/test_graph.svg",
+     "alt": "A curve through the origin that bends upwards; at x = d the height is h, and at x = 2d the height is 4h",
+     "e": "When $x$ doubles, $y$ becomes 4 times as large, so $n = 2$. Then $[k] = \\dfrac{[\\text{ML}^2\\text{T}^{-2}]}{[\\text{L}^2]} = [\\text{MT}^{-2}]$. (The energy of a spring is like this.)"
+    },
+    {
+     "t": "The sides of the block are measured as shown. Find the greatest percentage error in its volume.",
+     "n": 8.75,
+     "u": "%",
+     "k": "100*(F(1,80)+F(1,40)+F(1,20))",
+     "e": "$\\dfrac{0.1}{8.0}+\\dfrac{0.1}{4.0}+\\dfrac{0.1}{2.0} = 1.25\\%+2.5\\%+5\\% = 8.75\\%$. The same $0.1\\ \\text{cm}$ matters most for the shortest side.",
+     "img": "assets/img/class11/physics/1/test_block.svg",
+     "alt": "A rectangular block with sides 8.0, 4.0 and 2.0 cm, each with an error of 0.1 cm"
+    }
+   ]
+  },
+  {
+   "q": [
+    {
+     "t": "The speed of sound in a gas depends only on the pressure $P$ and the density $\\rho$. The pressure is made 2 times as large and the density 8 times as large. The speed is multiplied by what number?",
+     "n": 0.5,
+     "u": "",
+     "k": "math.sqrt(2/8)",
+     "e": "$v = kP^x\\rho^y$ with $[P] = [\\text{ML}^{-1}\\text{T}^{-2}]$ and $[\\rho] = [\\text{ML}^{-3}]$. T gives $x = \\tfrac{1}{2}$ and M gives $y = -\\tfrac{1}{2}$, so $v = k\\sqrt{\\dfrac{P}{\\rho}}$. The factor is $\\sqrt{\\dfrac{2}{8}} = \\dfrac{1}{2}$."
+    },
+    {
+     "t": "For a real gas, $\\left(P+\\dfrac{a}{V^2}\\right)(V-b) = C$, where $P$ is pressure and $V$ is volume. The quantity $\\dfrac{a}{b}$ has the dimensions of",
+     "o": [
+      "energy",
+      "pressure",
+      "force",
+      "volume"
+     ],
+     "e": "$b$ is taken from $V$, so it is a volume. $\\dfrac{a}{V^2}$ is added to $P$, so $[a] = [PV^2]$. Then $\\left[\\dfrac{a}{b}\\right] = [PV]$, which is $[\\text{ML}^{-1}\\text{T}^{-2}][\\text{L}^3] = [\\text{ML}^2\\text{T}^{-2}]$, an energy."
+    },
+    {
+     "t": "The focal length of a lens is found from $\\dfrac{1}{f} = \\dfrac{1}{u}+\\dfrac{1}{v}$, where $u$ and $v$ are the sizes of the two distances, with $u = 40.0\\pm0.4\\ \\text{cm}$ and $v = 40.0\\pm1.2\\ \\text{cm}$. Find the greatest error in $f$.",
+     "n": 0.4,
+     "u": "cm",
+     "k": "F(20**2)*(F(4,10)/1600+F(12,10)/1600)",
+     "e": "$f = 20\\ \\text{cm}$. The absolute error of $\\tfrac{1}{x}$ is $\\tfrac{\\Delta x}{x^2}$, so $\\tfrac{\\Delta f}{f^2} = \\tfrac{0.4}{1600}+\\tfrac{1.2}{1600} = 0.001$ and $\\Delta f = 400\\times0.001 = 0.4\\ \\text{cm}$. Using $f = \\tfrac{uv}{u+v}$ with the product rule counts $u$ and $v$ twice and gives too much."
+    },
+    {
+     "t": "The air drag on a car depends only on the density of the air, the front area of the car and its speed. The car must go 3 times as fast. How many times as much power is needed against the drag?",
+     "n": 27,
+     "u": "times",
+     "k": "3**3",
+     "e": "$F = k\\rho^xA^yv^z$. M gives $x = 1$, T gives $z = 2$ and L gives $-3+2y+2 = 1$, so $y = 1$. So $F\\propto v^2$. Power is force times speed, so it goes as $v^3$, and $3^3 = 27$. (9 is the factor for the force.)"
+    },
+    {
+     "t": "The loudness level of a sound is $L = 10\\log_{10}\\dfrac{I}{I_0}$ decibels, where $I_0$ is an exact constant. The intensity $I$ is known to 3%. Find the error in $L$ in decibels, to two decimal places.",
+     "n": 0.13,
+     "tol": 0.005,
+     "u": "dB",
+     "k": "10*0.03/math.log(10)",
+     "e": "$\\log_{10}x = \\dfrac{\\ln x}{2.303}$, and the absolute error of $\\ln x$ is the relative error of $x$. So $\\Delta L = \\dfrac{10}{2.303}\\times0.03 = 0.13\\ \\text{dB}$. The error doesn't depend on how loud the sound is."
+    },
+    {
+     "t": "Energy $E$, speed $v$ and time $T$ are taken as the base quantities. The dimensions of pressure are",
+     "o": [
+      "$[Ev^{-3}T^{-3}]$",
+      "$[Ev^{-2}T^{-2}]$",
+      "$[Ev^{-2}T^{-3}]$",
+      "$[Ev^{-1}T^{-1}]$"
+     ],
+     "e": "Pressure is energy divided by volume. A length is $vT$, so a volume is $v^3T^3$. The choice $[Ev^{-2}T^{-2}]$ is energy per area (surface tension) and $[Ev^{-1}T^{-1}]$ is a force."
+    },
+    {
+     "t": "A body of mass $m$ starts from rest and moves a distance $s$ in time $t$ under a constant force, which is worked out from $F = \\dfrac{2ms}{t^2}$. The errors in $m$, $s$ and $t$ are 1%, 2% and 3%. Find the greatest percentage error in $F$.",
+     "n": 9,
+     "u": "%",
+     "k": "1+2+2*3",
+     "e": "$1+2+2\\times3 = 9\\%$. The time is squared, so it causes two thirds of the whole error. Improve the timing first."
+    },
+    {
+     "t": "$Z = \\dfrac{A-B}{C}$ with $A = 10.0\\pm0.1$, $B = 6.0\\pm0.1$ and $C = 2.0\\pm0.1$. Find the greatest percentage error in $Z$.",
+     "n": 10,
+     "u": "%",
+     "k": "100*(F(2,10)/4+F(1,10)/2)",
+     "e": "First the difference: $A-B = 4.0\\pm0.2$, which is 5%. Then the division: $C$ has 5% as well. Together, 10%. Adding the percentage errors of $A$, $B$ and $C$ gives $7.7\\%$, which is wrong, because the rule for a difference uses absolute errors."
+    },
+    {
+     "t": "In a system of units the unit of mass is $50\\ \\text{g}$ and the unit of length is $2\\ \\text{cm}$. What is a density of $5\\ \\text{g cm}^{-3}$ in this system?",
+     "n": 0.8,
+     "u": "",
+     "k": "5/F(50,8)",
+     "e": "The new unit of density is $\\dfrac{50\\ \\text{g}}{(2\\ \\text{cm})^3} = 6.25\\ \\text{g cm}^{-3}$. So $n = \\dfrac{5}{6.25} = 0.8$. The new unit is larger than the density, so the number is less than 1."
+    },
+    {
+     "t": "A drop of radius $0.6\\ \\text{mm}$ holds 1 part of oil in 40 parts of solution by volume. On water the solvent goes, and the oil spreads into a circle of radius $6\\ \\text{cm}$, one molecule thick. Estimate the size of the molecule in nanometres.",
+     "n": 2,
+     "u": "nm",
+     "k": "4*0.6e-3**3/(3*40*0.06**2)*1e9",
+     "e": "Oil in the drop: $\\dfrac{1}{40}\\times\\tfrac{4}{3}\\pi r^3$. This equals $\\pi R^2t$. So $t = \\dfrac{4r^3}{3\\times40\\times R^2} = \\dfrac{4\\times(6\\times10^{-4})^3}{120\\times(0.06)^2} = 2\\times10^{-9}\\ \\text{m} = 2\\ \\text{nm}$."
+    }
+   ]
+  },
+  {
+   "q": [
+    {
+     "t": "$h$ is Planck's constant, $c$ the speed of light, $G$ the gravitational constant and $m$ a mass. Which of these have the dimensions of time?",
+     "o": [
+      "$\\dfrac{h}{mc^2}$",
+      "$\\dfrac{Gm}{c^3}$",
+      "$\\sqrt{\\dfrac{hG}{c^5}}$",
+      "$\\dfrac{Gm}{c^2}$"
+     ],
+     "m": 3,
+     "e": "$h$ is energy × time and $mc^2$ is an energy, so $\\tfrac{h}{mc^2}$ is a time. $\\tfrac{Gm}{r}$ has the dimensions of speed squared, so $\\tfrac{Gm}{c^2}$ is a length, and dividing by $c$ once more gives a time. The product of the two times, $\\tfrac{h}{mc^2}\\times\\tfrac{Gm}{c^3} = \\tfrac{hG}{c^5}$, is a time squared, so its square root is a time."
+    },
+    {
+     "t": "In one system of units Planck's constant $h$ and the speed of light $c$ are both taken as pure numbers, with no dimensions. Every quantity can then be written with the dimension $[\\text{M}]$ of mass alone. Which statements are true?",
+     "o": [
+      "Length has the dimension $[\\text{M}^{-1}]$",
+      "Force has the dimension $[\\text{M}^{2}]$",
+      "The gravitational constant has the dimension $[\\text{M}^{-2}]$",
+      "Pressure has the dimension $[\\text{M}^{2}]$"
+     ],
+     "m": 3,
+     "e": "$c$ is a pure number, so $\\text{L} = \\text{T}$. $[h] = [\\text{ML}^2\\text{T}^{-1}] = [\\text{ML}] = 1$, so $\\text{L} = \\text{T} = \\text{M}^{-1}$. Force: $[\\text{MLT}^{-2}] = [\\text{ML}^{-1}] = [\\text{M}^2]$. $G$: $[\\text{M}^{-1}\\text{L}^3\\text{T}^{-2}] = [\\text{M}^{-1}\\text{L}] = [\\text{M}^{-2}]$. Pressure is force ÷ area: $[\\text{M}^2][\\text{M}^2] = [\\text{M}^4]$, not $[\\text{M}^2]$."
+    },
+    {
+     "t": "When the front has grown to 4 times its radius, its speed is what fraction of the speed it had before?",
+     "n": 0.125,
+     "u": "",
+     "k": "4**(-1.5)",
+     "e": "M, L and T give $R^5 = k^5\\,\\tfrac{Et^2}{\\rho}$, so $R\\propto t^{2/5}$. Because $R = (\\text{constant})\\times t^{2/5}$, the speed (its derivative) is $\\tfrac{2}{5}\\,\\tfrac{R}{t}$. And $t\\propto R^{5/2}$, so the speed goes as $R^{-3/2}$. For 4 times the radius it is $4^{-3/2} = \\tfrac{1}{8} = 0.125$.",
+     "p": "A huge amount of energy $E$ is let go at one point on the ground in a very short time. A round front of air spreads out from that point. Its radius $R$ at time $t$ depends only on $E$, on $t$ and on the density $\\rho$ of the still air.",
+     "pn": 3,
+     "pimg": "assets/img/class11/physics/1/test_blast.svg",
+     "palt": "A half-round front of radius R spreading over the ground from a point where energy E was let go, into still air of density rho"
+    },
+    {
+     "t": "When the front is at $R = 100\\ \\text{m}$ it is moving at $4000\\ \\text{m s}^{-1}$. Take $\\rho = 1.2\\ \\text{kg m}^{-3}$ and the pure number in the formula for $R$ as 1. Find $E$ in units of $10^{13}\\ \\text{J}$.",
+     "n": 12,
+     "u": "× 10¹³ J",
+     "k": "1.2*100**5/(F(2,5)*100/4000)**2/1e13",
+     "e": "The time isn't given, but the speed gives it. $R\\propto t^{2/5}$, so the speed is $\\tfrac{2}{5}\\,\\tfrac{R}{t}$ and $t = \\tfrac{2}{5}\\times\\tfrac{100}{4000} = 0.010\\ \\text{s}$. From $R^5 = \\tfrac{Et^2}{\\rho}$, $E = \\tfrac{\\rho R^5}{t^2} = \\tfrac{1.2\\times10^{10}}{10^{-4}} = 1.2\\times10^{14}\\ \\text{J}$. Using $t = \\tfrac{R}{v}$, as if the speed had been steady, gives an energy that is too small."
+    },
+    {
+     "t": "One photograph gives $R$ to 2% and its time $t$ to 1%. $E$ is worked out from it, and then used to predict the <b>speed</b> of the front at a later time that is known exactly. $\\rho$ and the pure number are exact. Find the greatest percentage error in the predicted speed.",
+     "n": 2.4,
+     "tol": 0.02,
+     "u": "%",
+     "k": "(5*2+2*1)/5",
+     "e": "$E = \\tfrac{\\rho R^5}{t^2}$, so its error is $5\\times2\\%+2\\times1\\% = 12\\%$. At a later time $T$ the radius is $\\left(\\tfrac{ET^2}{\\rho}\\right)^{1/5}$ and the speed is $\\tfrac{2}{5}$ of that divided by $T$. $T$ and $\\rho$ are exact, so the speed goes as $E^{1/5}$, and its error is $\\tfrac{12\\%}{5} = 2.4\\%$. A poor value of $E$ still gives a good prediction, because of the fifth root."
+    },
+    {
+     "t": "$A = 10.0\\pm0.2$ and $B = 10.0\\pm0.2$ are measured separately. Find the greatest percentage error in $y = \\dfrac{A}{A+B}$.",
+     "n": 2,
+     "u": "%",
+     "k": "2*(F(102,10)/(F(102,10)+F(98,10))-F(1,2))*100",
+     "e": "$A$ is in the formula twice, so rewrite it: $y = \\dfrac{1}{1+B/A}$. The ratio $\\dfrac{B}{A}$ is 1 with an error of $2\\%+2\\% = 4\\%$, which is $0.04$. So the bottom is $2\\pm0.04$, an error of 2%, and $y$ has the same. Check: $\\dfrac{10.2}{10.2+9.8} = 0.51$, which is 2% more than $0.50$. The product rule used blindly gives 4%."
+    },
+    {
+     "t": "The drag force on a ball in a liquid is $F = k\\,\\rho^a\\eta^b v^c r^d$, where $k$ is a pure number, $\\rho$ is the density of the liquid, $\\eta$ its viscosity (dimensions $[\\text{ML}^{-1}\\text{T}^{-1}]$), $v$ the speed of the ball and $r$ its radius. In a certain range of speeds, doubling only $v$ makes $F$ equal to $2\\sqrt{2}$ times its old value. How many times as large does $F$ become if only the viscosity is made 16 times as large?",
+     "n": 4,
+     "u": "times",
+     "k": "16**(2-F(3,2))",
+     "e": "There are four unknown powers, but M, L and T give only three equations. The experiment gives the fourth: $2^c = 2\\sqrt{2}$, so $c = \\tfrac{3}{2}$. M: $a+b = 1$. T: $-b-c = -2$, so $b = 2-\\tfrac{3}{2} = \\tfrac{1}{2}$ (and $a = \\tfrac{1}{2}$). L: $-3a-b+c+d = 1$ gives $d = \\tfrac{3}{2}$. So $F\\propto\\sqrt{\\eta}$, and $\\sqrt{16} = 4$."
+    },
+    {
+     "t": "A pendulum of length $1.000\\pm0.002\\ \\text{m}$ has a period of about $2\\ \\text{s}$. The whole time for $N$ swings is measured with an error of $0.2\\ \\text{s}$. What is the smallest $N$ for which the error in $g$ is not more than 0.6%?",
+     "n": 50,
+     "u": "swings",
+     "k": "2*F(2,10)/2/(F(6,1000)-F(2,1000))",
+     "e": "$\\dfrac{\\Delta g}{g} = \\dfrac{\\Delta l}{l}+2\\dfrac{\\Delta t}{t}$ with $t = 2N$ seconds. So $0.2\\%+2\\times\\dfrac{0.2}{2N}\\times100\\% = 0.2\\%+\\dfrac{20}{N}\\%$. This must be at most $0.6\\%$, so $\\dfrac{20}{N}\\le0.4$ and $N\\ge50$."
+    },
+    {
+     "t": "A charge that accelerates gives out power $P$. $P$ depends only on its acceleration $a$, on the speed of light $c$ and on $K$, where $K$ is proportional to the square of the charge and has dimensions $[\\text{ML}^3\\text{T}^{-2}]$. If the charge is doubled and the acceleration is made 3 times as large, $P$ is multiplied by what number?",
+     "n": 36,
+     "u": "",
+     "k": "2**2*3**2",
+     "e": "$P = kK^xa^yc^z$. $[P] = [\\text{ML}^2\\text{T}^{-3}]$. M: $x = 1$. L: $3+y+z = 2$. T: $-2-2y-z = -3$. Adding the last two, $1-y = -1$, so $y = 2$ and $z = -3$. So $P\\propto\\dfrac{Ka^2}{c^3}$. The factor is $2^2\\times3^2 = 36$."
+    },
+    {
+     "t": "Two lengths are $x = 10.0\\pm0.1\\ \\text{cm}$ and $y = 5.0\\pm0.1\\ \\text{cm}$. Which statements about the greatest error are true?",
+     "o": [
+      "The error in $\\dfrac{x}{y}$ is 3%",
+      "$x^2-y^2 = 75\\pm3\\ \\text{cm}^2$",
+      "The error in $\\dfrac{x-y}{x+y}$ is 4%",
+      "The error in $\\sqrt{xy}$ is 3%"
+     ],
+     "m": 3,
+     "e": "Relative errors: $x$ 1%, $y$ 2%. Ratio: 3%. $x^2 = 100\\pm2$ and $y^2 = 25\\pm1$, so the difference is $75\\pm3$. For $\\tfrac{x-y}{x+y}$ the letters appear twice, so use $r = \\tfrac{x}{y} = 2\\pm0.06$: $\\tfrac{r-1}{r+1} = 1-\\tfrac{2}{r+1}$, and $r+1 = 3$ has an error of 2%. So $\\tfrac{2}{3}$ changes by $0.0133$, which is 4% of $\\tfrac{1}{3}$. The root halves the error: $\\sqrt{xy}$ has 1.5%, not 3%."
+    }
+   ]
+  }
+ ]
+}

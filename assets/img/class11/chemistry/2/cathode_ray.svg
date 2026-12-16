@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 757 240" width="757" height="240" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<g transform="translate(10.0,10.0)">
+<polygon points="30,145 430,145 590,182 590,38 430,75 30,75" fill="#f5f9fc" stroke="#78909c" stroke-width="1.8" stroke-linejoin="round"/>
+<rect x="48" y="90" width="8" height="40" rx="0" fill="#455a64" stroke="none" stroke-width="0"/>
+<rect x="130" y="114" width="8" height="22" rx="0" fill="#455a64" stroke="none" stroke-width="0"/>
+<rect x="130" y="84" width="8" height="22" rx="0" fill="#455a64" stroke="none" stroke-width="0"/>
+<rect x="250" y="86" width="90" height="6" rx="0" fill="#e53935" stroke="none" stroke-width="0"/>
+<rect x="250" y="128" width="90" height="6" rx="0" fill="#1e88e5" stroke="none" stroke-width="0"/>
+<line x1="56" y1="110" x2="250" y2="110" stroke="#1565c0" stroke-width="2.4" stroke-linecap="round"/>
+<polyline points="250.0,110.0 254.5,110.0 259.0,109.9 263.5,109.8 268.0,109.7 272.5,109.5 277.0,109.3 281.5,109.0 286.0,108.7 290.5,108.4 295.0,108.0 299.5,107.6 304.0,107.1 308.5,106.6 313.0,106.1 317.5,105.5 322.0,104.9 326.5,104.2 331.0,103.5 335.5,102.8 340.0,102.0 590,57.6" fill="none" stroke="#1565c0" stroke-width="2.2" stroke-linejoin="round"/>
+<polyline points="250.0,110.0 254.5,110.0 259.0,110.0 263.5,110.0 268.0,110.0 272.5,110.0 277.0,110.0 281.5,110.0 286.0,110.0 290.5,110.0 295.0,110.0 299.5,110.0 304.0,110.0 308.5,110.0 313.0,110.0 317.5,110.0 322.0,110.0 326.5,110.0 331.0,110.0 335.5,110.0 340.0,110.0 590,110.0" fill="none" stroke="#1565c0" stroke-width="2.2" stroke-linejoin="round"/>
+<polyline points="250.0,110.0 254.5,110.0 259.0,110.1 263.5,110.2 268.0,110.3 272.5,110.5 277.0,110.7 281.5,111.0 286.0,111.3 290.5,111.6 295.0,112.0 299.5,112.4 304.0,112.9 308.5,113.4 313.0,113.9 317.5,114.5 322.0,115.1 326.5,115.8 331.0,116.5 335.5,117.2 340.0,118.0 590,162.4" fill="none" stroke="#1565c0" stroke-width="2.2" stroke-linejoin="round"/>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="52.0" y="49.1" font-size="14" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>cathode (−)</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="146.0" y="49.1" font-size="14" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>anode (+)</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="295.0" y="49.1" font-size="14" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>plates and magnet</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="233.0" y="94.2" font-size="15" fill="#c62828" text-anchor="end" font-weight="bold" xml:space="preserve"><tspan>+</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="233.0" y="136.2" font-size="15" fill="#1565c0" text-anchor="end" font-weight="bold" xml:space="preserve"><tspan>−</tspan></text>
+<circle cx="590" cy="57.6" r="4" fill="#c62828"/>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="597.0" y="62.9" font-size="15" fill="#263238" text-anchor="start" font-weight="bold" xml:space="preserve"><tspan>A</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="613.0" y="62.1" font-size="13" fill="#263238" text-anchor="start" xml:space="preserve"><tspan>electric field only</tspan></text>
+<circle cx="590" cy="110.0" r="4" fill="#c62828"/>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="597.0" y="115.2" font-size="15" fill="#263238" text-anchor="start" font-weight="bold" xml:space="preserve"><tspan>B</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="613.0" y="114.5" font-size="13" fill="#263238" text-anchor="start" xml:space="preserve"><tspan>both fields balanced</tspan></text>
+<circle cx="590" cy="162.4" r="4" fill="#c62828"/>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="597.0" y="167.7" font-size="15" fill="#263238" text-anchor="start" font-weight="bold" xml:space="preserve"><tspan>C</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="613.0" y="167.0" font-size="13" fill="#263238" text-anchor="start" xml:space="preserve"><tspan>magnetic field only</tspan></text>
+</g>
+</svg>

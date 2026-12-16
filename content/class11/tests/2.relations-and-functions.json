@@ -1,0 +1,366 @@
+{
+ "title": "2. Relations and Functions",
+ "tests": [
+  {
+   "q": [
+    {
+     "t": "If $(x - 3,\\ y + 4) = (2, 1)$, what are $x$ and $y$?",
+     "o": [
+      "$x = 5$, $y = -3$",
+      "$x = -1$, $y = 5$",
+      "$x = 5$, $y = 5$",
+      "$x = -1$, $y = -3$"
+     ],
+     "e": "Equal pairs agree in each place. $x - 3 = 2$ gives $x = 5$, and $y + 4 = 1$ gives $y = -3$."
+    },
+    {
+     "t": "$A$ has $4$ elements and $B$ has $6$. How many ordered pairs are in $A \\times B$?",
+     "n": 24,
+     "k": "4*6",
+     "e": "Each of the $4$ elements of $A$ is paired with all $6$ of $B$: $4 \\times 6 = 24$."
+    },
+    {
+     "t": "$A = \\{a, b\\}$ and $B = \\{1, 2, 3\\}$. Which of these is a relation from $A$ to $B$?",
+     "o": [
+      "$\\{(a, 1), (b, 3)\\}$",
+      "$\\{(1, a), (3, b)\\}$",
+      "$\\{(a, b), (1, 2)\\}$",
+      "$\\{(a, 4), (b, 1)\\}$"
+     ],
+     "e": "A relation from $A$ to $B$ is a subset of $A \\times B$: the first element from $A$, the second from $B$. $(1, a)$ is the wrong way round, $(a, b)$ has $b \\notin B$, and $4 \\notin B$."
+    },
+    {
+     "t": "Which relation is a function from $\\{1, 2, 3\\}$ to $\\{4, 5, 6\\}$?",
+     "o": [
+      "$\\{(1, 4), (2, 4), (3, 4)\\}$",
+      "$\\{(1, 4), (2, 5)\\}$",
+      "$\\{(1, 4), (1, 5), (2, 6), (3, 6)\\}$",
+      "$\\{(4, 1), (5, 2), (6, 3)\\}$"
+     ],
+     "e": "Every input needs exactly one output. Sharing the output $4$ is allowed. The others fail: one gives $3$ no image, one gives $1$ two images, and one has its pairs the wrong way round."
+    },
+    {
+     "t": "$f(x) = 3x^2 - 2x + 1$. What is $f(-2)$?",
+     "n": 17,
+     "k": "3*(-2)**2 - 2*(-2) + 1",
+     "e": "$3(4) - 2(-2) + 1 = 12 + 4 + 1 = 17$. Watch the sign: $-2(-2) = +4$."
+    },
+    {
+     "t": "What is the domain of $f(x) = \\frac{x + 1}{x^2 - 9}$?",
+     "o": [
+      "$\\mathbb{R} - \\{-3, 3\\}$",
+      "$\\mathbb{R} - \\{3\\}$",
+      "$\\mathbb{R} - \\{-1\\}$",
+      "$\\mathbb{R} - \\{-3, -1, 3\\}$"
+     ],
+     "e": "Only a zero at the bottom matters. $x^2 - 9 = (x - 3)(x + 3)$ is $0$ at $3$ and $-3$. At $x = -1$ the top is $0$, and the value is just $0$."
+    },
+    {
+     "t": "$[x]$ is the greatest integer less than or equal to $x$. What is $[4.8] + [-4.8]$?",
+     "n": -1,
+     "k": "4 + (-5)",
+     "e": "$[4.8] = 4$. $[-4.8] = -5$, because $-4$ is greater than $-4.8$. So the sum is $-1$, not $0$."
+    },
+    {
+     "t": "What is the range of $f(x) = |x| + 3$, for $x \\in \\mathbb{R}$?",
+     "o": [
+      "$[3, \\infty)$",
+      "$[0, \\infty)$",
+      "$(3, \\infty)$",
+      "$\\mathbb{R}$"
+     ],
+     "e": "$|x|$ takes every value from $0$ upwards. Add $3$: every value from $3$ upwards. $3$ itself is reached, at $x = 0$."
+    },
+    {
+     "t": "Which of these is <b>not</b> a polynomial function?",
+     "o": [
+      "$\\sqrt{x} + 2$",
+      "$\\sqrt{2}\\,x + 1$",
+      "$x^3 - \\frac{x}{2}$",
+      "$7$"
+     ],
+     "e": "$\\sqrt{x} = x^{\\frac{1}{2}}$ has a power that is not an integer. $\\sqrt{2}$ and $\\frac{1}{2}$ are only coefficients, and a constant is a polynomial too."
+    },
+    {
+     "t": "$f(x) = x^2$ and $g(x) = x - 1$. What is $(f - g)(x)$?",
+     "o": [
+      "$x^2 - x + 1$",
+      "$x^2 - x - 1$",
+      "$x^2 + x - 1$",
+      "$x^3 - x^2$"
+     ],
+     "e": "$x^2 - (x - 1) = x^2 - x + 1$. The minus sign reaches both terms of the bracket."
+    }
+   ]
+  },
+  {
+   "q": [
+    {
+     "t": "$A = \\{1, 2, 3\\}$ and $B = \\{5, 6\\}$. How many relations are there from $A$ to $B$?",
+     "n": 64,
+     "k": "2**6",
+     "e": "$A \\times B$ has $3 \\times 2 = 6$ pairs. Each is in or out of the relation: $2^6 = 64$."
+    },
+    {
+     "t": "$A = \\{1, 2, 3\\}$ and $B = \\{5, 6\\}$. How many functions are there from $A$ to $B$?",
+     "n": 8,
+     "k": "2**3",
+     "e": "Each of the $3$ inputs chooses one of $2$ outputs: $2 \\times 2 \\times 2 = 8$. (It is not $3^2 = 9$.)"
+    },
+    {
+     "t": "The arrow diagram shows a relation from $A$ to $B$. Why is it <b>not</b> a function?",
+     "o": [
+      "$1$ has three images, $2$ has two, and $4$ has none",
+      "$6$ is the image of more than one element",
+      "$8$ is not the image of any element",
+      "$A$ and $B$ have the same number of elements"
+     ],
+     "e": "Look at the arrows that leave $A$. Each element needs exactly one. Here $1$ and $2$ have too many and $4$ has none. What happens in $B$ doesn't matter.",
+     "img": "assets/img/class11/math/2/test_arrow.svg",
+     "alt": "Arrow diagram from 1, 2, 3, 4 to 2, 4, 6, 8: 1 goes to 2, 4 and 6; 2 goes to 4 and 6; 3 goes to 6; no arrow leaves 4"
+    },
+    {
+     "t": "What is the domain of $f(x) = \\sqrt{x - 2} + \\sqrt{5 - x}$?",
+     "o": [
+      "$[2, 5]$",
+      "$(2, 5)$",
+      "$(-\\infty, 2] \\cup [5, \\infty)$",
+      "$[5, \\infty)$"
+     ],
+     "e": "Both roots must exist: $x \\ge 2$ and $x \\le 5$. Together, $2 \\le x \\le 5$. At the ends one root is $0$, which is allowed."
+    },
+    {
+     "t": "What is the range of $f(x) = \\sqrt{16 - x^2}$?",
+     "o": [
+      "$[0, 4]$",
+      "$[-4, 4]$",
+      "$[0, \\infty)$",
+      "$[0, 16]$"
+     ],
+     "e": "On the domain $[-4, 4]$, $16 - x^2$ takes every value from $0$ to $16$, so its root takes every value from $0$ to $4$. $[-4, 4]$ is the domain."
+    },
+    {
+     "t": "What is the range of $f(x) = \\frac{x^2 - 9}{x - 3}$?",
+     "o": [
+      "$\\mathbb{R} - \\{6\\}$",
+      "$\\mathbb{R}$",
+      "$\\mathbb{R} - \\{3\\}$",
+      "$\\mathbb{R} - \\{0\\}$"
+     ],
+     "e": "For $x \\ne 3$ it is $x + 3$. The only output that needed $x = 3$ is $6$, so $6$ is missing."
+    },
+    {
+     "t": "$f$ is a linear function with $f(1) = 5$ and $f(4) = 14$. What is $f(10)$?",
+     "n": 32,
+     "k": "5 + F(14 - 5, 4 - 1)*(10 - 1)",
+     "e": "Let $f(x) = mx + c$. $3m = 14 - 5 = 9$, so $m = 3$ and $c = 2$. Then $f(10) = 30 + 2 = 32$."
+    },
+    {
+     "t": "$f = \\{(1, 2), (2, 5), (3, 0), (4, 7)\\}$ and $g = \\{(2, 1), (3, 4), (4, 0), (5, 6)\\}$. What is the domain of $\\frac{f}{g}$?",
+     "o": [
+      "$\\{2, 3\\}$",
+      "$\\{2, 3, 4\\}$",
+      "$\\{2, 4\\}$",
+      "$\\{1, 2, 3, 4, 5\\}$"
+     ],
+     "e": "The common inputs are $2, 3, 4$. $g(4) = 0$, so $4$ is left out. $f(3) = 0$ does no harm: $\\frac{0}{4} = 0$."
+    },
+    {
+     "t": "Which set of values of $x$ satisfies $[x] = -3$?",
+     "o": [
+      "$[-3, -2)$",
+      "$(-4, -3]$",
+      "$(-3, -2]$",
+      "$[-4, -3)$"
+     ],
+     "e": "$[x] = n$ means $n \\le x < n + 1$. With $n = -3$ that is $-3 \\le x < -2$."
+    },
+    {
+     "t": "$A \\times A$ has $16$ elements. Two of them are $(1, 3)$ and $(5, 7)$. What is the sum of the elements of $A$?",
+     "n": 16,
+     "k": "1 + 3 + 5 + 7",
+     "e": "$n(A)^2 = 16$, so $A$ has $4$ elements. The pairs show that $1, 3, 5, 7$ are in $A$, so $A = \\{1, 3, 5, 7\\}$, with sum $16$."
+    }
+   ]
+  },
+  {
+   "q": [
+    {
+     "t": "What is the domain of $f(x) = \\sqrt{\\frac{x - 1}{x + 2}}$?",
+     "o": [
+      "$(-\\infty, -2) \\cup [1, \\infty)$",
+      "$[1, \\infty)$",
+      "$(-2, 1]$",
+      "$(-\\infty, -2] \\cup [1, \\infty)$"
+     ],
+     "e": "Marks at $-2$ and $1$. The sign from right to left is $+, -, +$. We want $+$ or $0$: $x \\ge 1$ or $x < -2$. $-2$ is left out, because the bottom is $0$ there. $[1, \\infty)$ alone misses values such as $x = -3$, where the fraction is $4$."
+    },
+    {
+     "t": "$[x]$ is the greatest integer function. The solutions of $[x]^2 - 7[x] + 12 = 0$ form an interval $[a, b)$. What is $a + b$?",
+     "n": 8,
+     "k": "3 + 5",
+     "e": "$([x] - 3)([x] - 4) = 0$, so $[x] = 3$ or $4$. That is $3 \\le x < 4$ or $4 \\le x < 5$: together $[3, 5)$, and $3 + 5 = 8$."
+    },
+    {
+     "t": "What is the range of $f(x) = \\frac{2x}{1 + x^2}$?",
+     "o": [
+      "$[-1, 1]$",
+      "$(-1, 1)$",
+      "$[0, 1]$",
+      "$\\mathbb{R}$"
+     ],
+     "e": "$yx^2 - 2x + y = 0$ has a real solution when $4 - 4y^2 \\ge 0$, so $-1 \\le y \\le 1$. The ends are reached at $x = \\pm 1$, and $y = 0$ at $x = 0$."
+    },
+    {
+     "t": "The graph shows one of these functions, where $[x]$ is the greatest integer function. Which one?",
+     "o": [
+      "$y = 1 - [x]$",
+      "$y = [1 - x]$",
+      "$y = [x] - 1$",
+      "$y = [-x]$"
+     ],
+     "e": "On $0 \\le x < 1$ the height is $1$, and each step goes down by $1$: $y = 1 - [x]$. $[1 - x]$ is close, but its steps are filled at the <b>right</b> end: at $x = 0.5$ it is $0$. $[x] - 1$ goes up, and $[-x]$ is $-1$ at $x = 0.5$.",
+     "img": "assets/img/class11/math/2/test_steps.svg",
+     "alt": "A staircase going down to the right. For x from 0 up to but not including 1 the height is 1; each step is filled at its left end and hollow at its right end"
+    },
+    {
+     "t": "$f(x) + 2f(1 - x) = 3x^2$ for all real $x$. What is $f(2)$?",
+     "n": -2,
+     "k": "F(2*3*1 - 3*4, 3)",
+     "e": "Put $x = 2$: $f(2) + 2f(-1) = 12$. Put $x = -1$: $f(-1) + 2f(2) = 3$. Twice the second minus the first: $3f(2) = 6 - 12 = -6$, so $f(2) = -2$."
+    },
+    {
+     "t": "How many functions $f : \\{1, 2, 3, 4, 5\\} \\to \\{1, 2, 3\\}$ take the value $3$ at least once?",
+     "n": 211,
+     "k": "3**5 - 2**5",
+     "e": "Count the opposite: functions that never take the value $3$ use only $1$ and $2$, so $2^5 = 32$. Then $3^5 - 2^5 = 243 - 32 = 211$."
+    },
+    {
+     "t": "What is the solution set of $|x - 2| + |x - 7| = 5$?",
+     "o": [
+      "$[2, 7]$",
+      "$\\{2, 7\\}$",
+      "$(2, 7)$",
+      "$\\varnothing$"
+     ],
+     "e": "The sum of the distances from $x$ to $2$ and to $7$ is $5$, the gap between them, for <b>every</b> $x$ from $2$ to $7$, ends included. Outside, the sum is bigger."
+    },
+    {
+     "t": "What is the domain of $f(x) = \\frac{1}{\\log_{10} (3 - x)}$?",
+     "o": [
+      "$(-\\infty, 2) \\cup (2, 3)$",
+      "$(-\\infty, 3)$",
+      "$(-\\infty, 2) \\cup (2, 3]$",
+      "$(3, \\infty)$"
+     ],
+     "e": "The log needs $3 - x > 0$, so $x < 3$. The bottom must not be $0$: $\\log_{10} (3 - x) = 0$ when $3 - x = 1$, so $x \\ne 2$."
+    },
+    {
+     "t": "$n(A) = 15$, $n(B) = 12$ and $n(A \\cup B) = 20$. How many pairs are in both $A \\times B$ and $B \\times A$?",
+     "n": 49,
+     "k": "(15 + 12 - 20)**2",
+     "e": "Both places must come from $A \\cap B$. $n(A \\cap B) = 15 + 12 - 20 = 7$, so there are $7^2 = 49$ pairs."
+    },
+    {
+     "t": "$f(x) = \\frac{ax + 3}{x - 2}$, and $f(f(x)) = x$ for every $x$ where both sides exist. What is $a$?",
+     "o": [
+      "$2$",
+      "$-2$",
+      "$3$",
+      "$1$"
+     ],
+     "e": "$f(f(x)) = \\frac{a(ax + 3) + 3(x - 2)}{(ax + 3) - 2(x - 2)} = \\frac{(a^2 + 3)x + 3a - 6}{(a - 2)x + 7}$. For this to be $x$ we need $a - 2 = 0$. Then it is $\\frac{7x}{7} = x$, so $a = 2$ works."
+    }
+   ]
+  },
+  {
+   "q": [
+    {
+     "t": "$f(x) = \\frac{x^2 + kx + 1}{x^2 + x + 1}$, where $k$ is a real number and $k \\ne 1$. Which statements are true?",
+     "o": [
+      "$f\\left(\\frac{1}{x}\\right) = f(x)$ for every $x \\ne 0$",
+      "If $k = 4$, the range of $f$ is $[-2, 2]$",
+      "The range of $f$ is an interval of length $4$ for exactly two values of $k$",
+      "The greatest value of $f$ is $\\frac{k + 2}{3}$ for every $k$"
+     ],
+     "e": "$x^2 + x + 1 = \\left(x + \\frac{1}{2}\\right)^2 + \\frac{3}{4}$ is always positive, so the domain is $\\mathbb{R}$. Put $\\frac{1}{x}$ for $x$ and multiply top and bottom by $x^2$: $f$ doesn't change. For the range, $y = f(x)$ gives $(y - 1)x^2 + (y - k)x + (y - 1) = 0$. Real roots need $(y - k)^2 - 4(y - 1)^2 = (2 - k - y)(3y - k - 2) \\ge 0$, so $y$ lies between $2 - k$ and $\\frac{k + 2}{3}$. Both ends are reached, at $x = -1$ and $x = 1$. ($y = 1$ is reached at $x = 0$ and lies between them.) For $k = 4$ the ends are $-2$ and $2$. The length of the range is the gap between the ends, $\\left|\\frac{k + 2}{3} - (2 - k)\\right| = \\frac{4|k - 1|}{3}$. It is $4$ when $|k - 1| = 3$, so $k = 4$ or $k = -2$. If $k < 1$, then $2 - k$ is the bigger end, so $\\frac{k + 2}{3}$ is the <b>least</b> value.",
+     "m": 3
+    },
+    {
+     "t": "What is the value of $f(3.5) + f(-3.5)$?",
+     "n": -0.5,
+     "k": "3*F(1,2) + (-4)*F(1,2)",
+     "e": "$f(3.5) = 3 \\times 0.5 = 1.5$. For $-3.5$, $[x] = -4$ and $\\{x\\} = 0.5$, so $f(-3.5) = -2$. The sum is $-0.5$.",
+     "p": "For a real number $x$, $[x]$ is the greatest integer less than or equal to $x$, and $\\{x\\} = x - [x]$ is its fractional part. Let $f(x) = [x]\\,\\{x\\}$ for all real $x$.",
+     "pn": 3
+    },
+    {
+     "t": "How many solutions does $f(x) = 1$ have with $0 \\le x \\le 10$?",
+     "n": 8,
+     "k": "len([m for m in range(0, 11) if m > 0 and F(1, m) < 1 and m + F(1, m) <= 10])",
+     "e": "Let $x = n + t$ with $0 \\le t < 1$. Then $nt = 1$, so $t = \\frac{1}{n}$, and $t < 1$ needs $n \\ge 2$. For $n = 2, 3, \\dots, 9$ there is one solution each: $8$. ($n = 10$ would give $x = 10.1$, which is too big.)"
+    },
+    {
+     "t": "Which statements about $f$ are true?",
+     "o": [
+      "$f(x) \\ge 0$ for every $x \\ge 0$",
+      "$f(x) \\le 0$ for every $x < 0$",
+      "$f(x) = 0$ for every $x$ with $0 \\le x < 1$",
+      "$f(-x) = -f(x)$ for every $x$"
+     ],
+     "e": "$\\{x\\} \\ge 0$ always, so the sign of $f(x)$ is the sign of $[x]$: $[x] \\ge 0$ for $x \\ge 0$, and $[x] \\le -1$ for $x < 0$. On $[0, 1)$, $[x] = 0$. $f(-x) = -f(x)$ fails at $x = 3.5$: $f(3.5) = 1.5$ but $f(-3.5) = -2$.",
+     "m": 3
+    },
+    {
+     "t": "The graph shows $y = f(x)$, where $f(x) = \\big||x - 1| - 2\\big|$. How many real solutions does $f(f(x)) = 1$ have?",
+     "n": 7,
+     "k": "len([x for x in range(-60, 61) if abs(abs(abs(abs(x - 1) - 2) - 1) - 2) == 1])",
+     "e": "Work from the outside in. Let $u = f(x)$. $f(u) = 1$ means $|u - 1| - 2 = \\pm 1$, so $|u - 1| = 3$ or $1$, and $u = 4, -2, 2$ or $0$. Now read $f(x) = u$ off the graph. Height $4$: two points. Height $-2$: none, because $f(x) \\ge 0$. Height $2$: three points, the peak at $x = 1$ and one on each arm. Height $0$: two points. Different heights give different $x$, so there are $2 + 0 + 3 + 2 = 7$ solutions: $-5, -3, -1, 1, 3, 5, 7$.",
+     "img": "assets/img/class11/math/2/test_w.svg",
+     "alt": "A W-shaped graph that touches the x-axis at -1 and 3 and has a peak of height 2 at x = 1"
+    },
+    {
+     "t": "$f$ is defined for all real numbers, $f(x + y) = 2^x f(y) + 4^y f(x)$ for all real $x$ and $y$, and $f(1) = 2$. What is the least value of $f(x)$?",
+     "n": -0.25,
+     "k": "min([F(t, 64)**2 - F(t, 64) for t in range(1, 257)])",
+     "e": "Put $y = 1$: $f(x + 1) = 2 \\times 2^x + 4f(x)$. Put $x = 1$, then call the other number $x$: $f(1 + x) = 2f(x) + 2 \\times 4^x$. The left sides are equal, so $2f(x) = 2 \\times 4^x - 2 \\times 2^x$ and $f(x) = 4^x - 2^x$. (It fits the rule: both sides are $4^{x + y} - 2^{x + y}$.) Let $t = 2^x > 0$. Then $f(x) = t^2 - t = \\left(t - \\frac{1}{2}\\right)^2 - \\frac{1}{4}$. $t = \\frac{1}{2}$ is allowed, at $x = -1$, so the least value is $-\\frac{1}{4} = -0.25$."
+    },
+    {
+     "t": "How many functions $f : \\{1, 2, 3, 4, 5\\} \\to \\{1, 2, 3, 4, 5\\}$ satisfy $f(1) + f(2) = 6$ and $f(3) \\le f(4)$?",
+     "n": 375,
+     "k": "5*15*5",
+     "e": "$f(1) + f(2) = 6$: $f(1)$ can be $1, 2, 3, 4, 5$, and then $f(2)$ is fixed and in the set, so $5$ ways. $f(3) \\le f(4)$: for $f(4) = 1, 2, 3, 4, 5$ there are $1, 2, 3, 4, 5$ choices of $f(3)$, so $15$ ways. $f(5)$ is free: $5$ ways. The product is $5 \\times 15 \\times 5 = 375$."
+    },
+    {
+     "t": "The graph of $y = f(x)$ is shown: $f(x) = 0$ for $|x| \\ge 2$, and $f(x) = 2 - |x|$ for $|x| < 2$. Match each equation with its number of real solutions.<br>(P) $f(x) = 1$ &nbsp; (Q) $f(x - 3) = 2$ &nbsp; (R) $f(x) + f(x - 4) = 2$ &nbsp; (S) $f(x) = x^2 + 3$<br>(1) none<br>(2) exactly one<br>(3) exactly two<br>(4) exactly three",
+     "o": [
+      "P–3, Q–2, R–3, S–1",
+      "P–3, Q–2, R–4, S–1",
+      "P–2, Q–3, R–3, S–1",
+      "P–3, Q–1, R–4, S–2"
+     ],
+     "e": "P: $|x| = 1$, two solutions. Q: the tent moves right $3$, and height $2$ is reached only at its top, $x = 3$: one. R: two tents, at $0$ and $4$, that meet only at $x = 2$, where both are $0$. So the sum is $2$ only at the tops, $x = 0$ and $x = 4$: two. S: $f(x) \\le 2$ but $x^2 + 3 \\ge 3$: none.",
+     "img": "assets/img/class11/math/2/test_tent.svg",
+     "alt": "A tent: height 0 for x up to -2, rising to height 2 at x = 0, falling to 0 at x = 2, then 0"
+    },
+    {
+     "t": "$f(x) = \\log_{x - 1} (6 + x - x^2)$, on its largest domain. Which statements are true?",
+     "o": [
+      "The domain of $f$ is $(1, 2) \\cup (2, 3)$",
+      "$f(x) < 0$ for every $x$ with $1 < x < 2$",
+      "$f(x) = 2$ has exactly one solution",
+      "$f(x) > 0$ for every $x$ with $2 < x < 3$"
+     ],
+     "e": "The base needs $x - 1 > 0$ and $x - 1 \\ne 1$. Also $6 + x - x^2 = (3 - x)(2 + x) > 0$ gives $-2 < x < 3$. Together: $(1, 2) \\cup (2, 3)$. For $1 < x < 2$ the base is less than $1$, and $(3 - x)(2 + x) > 1 \\times 3$, so the log is negative. $f(x) = 2$ means $6 + x - x^2 = (x - 1)^2$, so $2x^2 - 3x - 5 = (2x - 5)(x + 1) = 0$. Only $x = \\frac{5}{2}$ is in the domain. For $2 < x < 3$ the base is more than $1$, but near $3$ the inside is less than $1$: at $x = 2.9$ it is $0.49$, so $f(2.9) < 0$.",
+     "m": 3
+    },
+    {
+     "t": "$[x]$ is the greatest integer less than or equal to $x$. What is the sum of the <b>squares</b> of all real solutions of $x^2 - 4[x] + 3 = 0$?",
+     "n": 15,
+     "k": "sum([4*m - 3 for m in range(-50, 51) if 4*m - 3 >= 0 and m*m <= 4*m - 3 < (m + 1)**2])",
+     "e": "Let $n = [x]$, so $x^2 = 4n - 3$. This can't be negative, so $n \\ge 1$ and $x$ is positive. Then $n \\le x < n + 1$ means $n^2 \\le 4n - 3 < (n + 1)^2$. The left part is $(n - 1)(n - 3) \\le 0$, so $n = 1, 2$ or $3$. The right part is $n^2 - 2n + 4 > 0$, which is always true. So $x^2 = 1, 5$ and $9$ (that is $x = 1, \\sqrt{5}, 3$), and the sum is $15$."
+    }
+   ]
+  }
+ ]
+}

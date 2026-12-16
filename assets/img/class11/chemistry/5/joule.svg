@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 260" width="620" height="260" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<g transform="translate(10.0,10.0)">
+<rect x="50" y="70" width="190" height="130" rx="8" fill="#bbdefb" stroke="#8d6e63" stroke-width="8"/>
+<line x1="145" y1="148" x2="145" y2="35" stroke="#263238" stroke-width="3" stroke-linecap="round"/>
+<rect x="105" y="136" width="80" height="12" rx="0" fill="#90a4ae" stroke="#263238" stroke-width="1.2"/>
+<rect x="105" y="100" width="80" height="12" rx="0" fill="#90a4ae" stroke="#263238" stroke-width="1.2"/>
+<rect x="360" y="70" width="190" height="130" rx="8" fill="#bbdefb" stroke="#8d6e63" stroke-width="8"/>
+<polyline points="430,35 430,130 436,116 442,144 448,116 454,144 460,116 466,144 472,116 478,144 484,130 484,35" fill="none" stroke="#c62828" stroke-width="2.2" stroke-linejoin="round"/>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="145.0" y="24.4" font-size="13" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>weight falls, shaft turns</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="145.0" y="186.4" font-size="13" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>same water, same rise in </tspan><tspan font-family="Times New Roman, Times, serif" font-size="14.6" font-style="italic">T</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="145.0" y="230.2" font-size="15" fill="#263238" text-anchor="middle" font-weight="bold" xml:space="preserve"><tspan>paddles turned: 1 kJ</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="457.0" y="24.4" font-size="13" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>current</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="455.0" y="186.4" font-size="13" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>same water, same rise in </tspan><tspan font-family="Times New Roman, Times, serif" font-size="14.6" font-style="italic">T</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="455.0" y="230.2" font-size="15" fill="#263238" text-anchor="middle" font-weight="bold" xml:space="preserve"><tspan>electric heater: 1 kJ</tspan></text>
+</g>
+</svg>

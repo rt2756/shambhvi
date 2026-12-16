@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 446 241" width="446" height="241" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<polygon points="39.9,205.2 289.9,205.2 289.9,55.2 39.9,55.2" fill="#bbdefb" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="39.9,55.2 289.9,55.2 289.9,37.2 39.9,37.2" fill="#ffe0b2" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="289.9,205.2 315.9,205.2 315.9,55.2 289.9,55.2" fill="#c8e6c9" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="289.9,55.2 315.9,55.2 315.9,37.2 289.9,37.2" fill="#ffcdd2" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="164.9" y="136.1" font-size="17" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>area </tspan><tspan font-style="italic">AB</tspan></text>
+<text x="164.9" y="225.1" font-size="17" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan font-style="italic">A</tspan></text>
+<text x="27.9" y="136.1" font-size="17" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan font-style="italic">B</tspan></text>
+<text x="302.9" y="225.1" font-size="17" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>Δ</tspan><tspan font-style="italic">A</tspan></text>
+<text x="21.9" y="52.2" font-size="17" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>Δ</tspan><tspan font-style="italic">B</tspan></text>
+<text x="164.9" y="28.1" font-size="17" fill="#e65100" text-anchor="middle" xml:space="preserve"><tspan>strip </tspan><tspan font-style="italic">A</tspan><tspan> Δ</tspan><tspan font-style="italic">B</tspan></text>
+<text x="325.9" y="136.1" font-size="17" fill="#2e7d32" text-anchor="start" xml:space="preserve"><tspan>strip </tspan><tspan font-style="italic">B</tspan><tspan> Δ</tspan><tspan font-style="italic">A</tspan></text>
+<text x="325.9" y="37.1" font-size="17" fill="#c62828" text-anchor="start" xml:space="preserve"><tspan>corner Δ</tspan><tspan font-style="italic">A</tspan><tspan> Δ</tspan><tspan font-style="italic">B</tspan></text>
+</svg>

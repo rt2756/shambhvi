@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 458 316" width="458" height="316" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<g transform="translate(36.8,40.0)">
+<line x1="0.0" y1="210" x2="408.0" y2="210" stroke="#263238" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="408.0,210 400.7,206.7 400.7,213.3" fill="#263238"/>
+<line x1="34.0" y1="231.0" x2="34.0" y2="0" stroke="#263238" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="34.0,0 30.7,7.3 37.3,7.3" fill="#263238"/>
+<line x1="119.0" y1="206" x2="119.0" y2="214" stroke="#263238" stroke-width="1.3"/>
+<line x1="204.0" y1="206" x2="204.0" y2="214" stroke="#263238" stroke-width="1.3"/>
+<line x1="289.0" y1="206" x2="289.0" y2="214" stroke="#263238" stroke-width="1.3"/>
+<line x1="374.0" y1="206" x2="374.0" y2="214" stroke="#263238" stroke-width="1.3"/>
+<line x1="30.0" y1="140" x2="38.0" y2="140" stroke="#263238" stroke-width="1.3"/>
+<line x1="30.0" y1="70" x2="38.0" y2="70" stroke="#263238" stroke-width="1.3"/>
+<line x1="34.0" y1="210" x2="204.0" y2="46.9" stroke="#1565c0" stroke-width="3" stroke-linecap="round"/>
+<line x1="204.0" y1="46.9" x2="391.0" y2="46.9" stroke="#1565c0" stroke-width="3" stroke-linecap="round"/>
+<line x1="204.0" y1="210" x2="204.0" y2="46.9" stroke="#78909c" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="6 5"/>
+<line x1="34.0" y1="46.9" x2="204.0" y2="46.9" stroke="#78909c" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="6 5"/>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="408.0" y="231.6" font-size="15" fill="#263238" text-anchor="middle" xml:space="preserve"></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="27.0" y="5.2" font-size="15" fill="#263238" text-anchor="end" xml:space="preserve"></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="119.0" y="229.7" font-size="13" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan font-family="Times New Roman, Times, serif" font-size="14.6">10</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="204.0" y="229.7" font-size="13" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan font-family="Times New Roman, Times, serif" font-size="14.6">20</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="289.0" y="229.7" font-size="13" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan font-family="Times New Roman, Times, serif" font-size="14.6">30</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="374.0" y="229.7" font-size="13" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan font-family="Times New Roman, Times, serif" font-size="14.6">40</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="27.0" y="144.6" font-size="13" fill="#263238" text-anchor="end" xml:space="preserve"><tspan>1.00</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="27.0" y="74.5" font-size="13" fill="#263238" text-anchor="end" xml:space="preserve"><tspan>2.00</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="27.0" y="51.4" font-size="13" fill="#263238" text-anchor="end" xml:space="preserve"><tspan>2.33</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="212.5" y="260.1" font-size="14" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>volume of 0.50 M H</tspan><tspan font-size="10.1" font-family="Times New Roman, Times, serif" dy="2.8">2</tspan><tspan dy="-2.8">SO</tspan><tspan font-size="10.1" font-family="Times New Roman, Times, serif" dy="2.8">4</tspan><tspan dy="-2.8"> added (mL)</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="34.0" y="-14.4" font-size="14" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>mass of BaSO</tspan><tspan font-size="10.1" font-family="Times New Roman, Times, serif" dy="2.8">4</tspan><tspan dy="-2.8"> (g)</tspan></text>
+</g>
+</svg>

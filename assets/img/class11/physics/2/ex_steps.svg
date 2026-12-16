@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 539 310" width="539" height="310" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<line x1="40.7" y1="271.2" x2="479.5" y2="271.2" stroke="#263238" stroke-width="1.8" stroke-linecap="round"/>
+<polygon points="486.7,271.2 477.7,267.4 477.7,275.0" fill="#263238"/>
+<line x1="40.7" y1="271.2" x2="40.7" y2="42.4" stroke="#263238" stroke-width="1.8" stroke-linecap="round"/>
+<polygon points="40.7,35.2 36.9,44.2 44.5,44.2" fill="#263238"/>
+<text x="492.7" y="277.1" font-size="17" fill="#263238" text-anchor="start" xml:space="preserve"><tspan font-style="italic">t</tspan><tspan> (s)</tspan></text>
+<text x="40.7" y="28.1" font-size="17" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan font-style="italic">x</tspan><tspan> (m)</tspan></text>
+<polyline points="40.7,271.2 91.9,197.9 122.6,241.9 173.8,168.5 204.5,212.5 255.7,139.2 286.4,183.2 337.6,109.9 368.3,153.9 419.5,80.5" fill="none" stroke="#1565c0" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="40.7" y1="80.5" x2="470.7" y2="80.5" stroke="#78909c" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="5 4"/>
+<line x1="91.9" y1="275.2" x2="91.9" y2="267.2" stroke="#263238" stroke-width="1.6" stroke-linecap="round"/>
+<text x="91.9" y="294.1" font-size="17" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>5</tspan></text>
+<line x1="122.6" y1="275.2" x2="122.6" y2="267.2" stroke="#263238" stroke-width="1.6" stroke-linecap="round"/>
+<text x="122.6" y="294.1" font-size="17" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>8</tspan></text>
+<line x1="173.8" y1="275.2" x2="173.8" y2="267.2" stroke="#263238" stroke-width="1.6" stroke-linecap="round"/>
+<text x="173.8" y="294.1" font-size="17" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>13</tspan></text>
+<line x1="204.5" y1="275.2" x2="204.5" y2="267.2" stroke="#263238" stroke-width="1.6" stroke-linecap="round"/>
+<text x="204.5" y="294.1" font-size="17" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>16</tspan></text>
+<line x1="255.7" y1="275.2" x2="255.7" y2="267.2" stroke="#263238" stroke-width="1.6" stroke-linecap="round"/>
+<text x="255.7" y="294.1" font-size="17" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>21</tspan></text>
+<line x1="286.4" y1="275.2" x2="286.4" y2="267.2" stroke="#263238" stroke-width="1.6" stroke-linecap="round"/>
+<text x="286.4" y="294.1" font-size="17" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>24</tspan></text>
+<line x1="337.6" y1="275.2" x2="337.6" y2="267.2" stroke="#263238" stroke-width="1.6" stroke-linecap="round"/>
+<text x="337.6" y="294.1" font-size="17" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>29</tspan></text>
+<line x1="368.3" y1="275.2" x2="368.3" y2="267.2" stroke="#263238" stroke-width="1.6" stroke-linecap="round"/>
+<text x="368.3" y="294.1" font-size="17" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>32</tspan></text>
+<line x1="419.5" y1="275.2" x2="419.5" y2="267.2" stroke="#263238" stroke-width="1.6" stroke-linecap="round"/>
+<text x="419.5" y="294.1" font-size="17" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>37</tspan></text>
+<line x1="36.7" y1="197.9" x2="44.7" y2="197.9" stroke="#263238" stroke-width="1.6" stroke-linecap="round"/>
+<text x="31.7" y="203.8" font-size="17" fill="#263238" text-anchor="end" xml:space="preserve"><tspan>5</tspan></text>
+<line x1="36.7" y1="153.9" x2="44.7" y2="153.9" stroke="#263238" stroke-width="1.6" stroke-linecap="round"/>
+<text x="31.7" y="159.8" font-size="17" fill="#263238" text-anchor="end" xml:space="preserve"><tspan>8</tspan></text>
+<line x1="36.7" y1="80.5" x2="44.7" y2="80.5" stroke="#263238" stroke-width="1.6" stroke-linecap="round"/>
+<text x="31.7" y="86.5" font-size="17" fill="#263238" text-anchor="end" xml:space="preserve"><tspan>13</tspan></text>
+<circle cx="419.5" cy="80.5" r="3.6" fill="#c62828"/>
+<text x="163.6" y="71.5" font-size="16" fill="#c62828" text-anchor="middle" xml:space="preserve"><tspan>pit</tspan></text>
+<line x1="419.5" y1="271.2" x2="419.5" y2="80.5" stroke="#78909c" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="5 4"/>
+</svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 120" width="660" height="120" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<g transform="translate(10.0,10.0)">
+<circle cx="60" cy="38" r="13.8" fill="#ce93d8" stroke="#263238" stroke-width="1.2"/>
+<text x="60" y="42.2" font-size="12" text-anchor="middle" fill="#263238">Na</text>
+<circle cx="199.6" cy="38.0" r="11.2" fill="#eceff1" stroke="#263238" stroke-width="1.2"/>
+<text x="199.6" y="42.2" font-size="12" text-anchor="middle" fill="#263238">H</text>
+<circle cx="180.4" cy="38.0" r="11.2" fill="#eceff1" stroke="#263238" stroke-width="1.2"/>
+<text x="180.4" y="42.2" font-size="12" text-anchor="middle" fill="#263238">H</text>
+<circle cx="333.8" cy="38.0" r="16.2" fill="#e57373" stroke="#263238" stroke-width="1.2"/>
+<text x="333.8" y="42.2" font-size="12" text-anchor="middle" fill="#263238">O</text>
+<circle cx="306.2" cy="38.0" r="16.2" fill="#e57373" stroke="#263238" stroke-width="1.2"/>
+<text x="306.2" y="42.2" font-size="12" text-anchor="middle" fill="#263238">O</text>
+<circle cx="466.7" cy="51.1" r="11.2" fill="#eceff1" stroke="#263238" stroke-width="1.2"/>
+<text x="466.7" y="55.300000000000004" font-size="12" text-anchor="middle" fill="#263238">H</text>
+<circle cx="433.3" cy="51.1" r="11.2" fill="#eceff1" stroke="#263238" stroke-width="1.2"/>
+<text x="433.3" y="55.300000000000004" font-size="12" text-anchor="middle" fill="#263238">H</text>
+<circle cx="450.0" cy="38.0" r="16.2" fill="#e57373" stroke="#263238" stroke-width="1.2"/>
+<text x="450.0" y="42.2" font-size="12" text-anchor="middle" fill="#263238">O</text>
+<circle cx="607.5" cy="38.0" r="16.2" fill="#e57373" stroke="#263238" stroke-width="1.2"/>
+<text x="607.5" y="42.2" font-size="12" text-anchor="middle" fill="#263238">O</text>
+<circle cx="552.5" cy="38.0" r="16.2" fill="#e57373" stroke="#263238" stroke-width="1.2"/>
+<text x="552.5" y="42.2" font-size="12" text-anchor="middle" fill="#263238">O</text>
+<circle cx="580.0" cy="38.0" r="17.5" fill="#78909c" stroke="#263238" stroke-width="1.2"/>
+<text x="580.0" y="42.2" font-size="12" text-anchor="middle" fill="#263238">C</text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="60.0" y="86.9" font-size="14" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>sodium atom</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="190.0" y="86.9" font-size="14" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>hydrogen molecule</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="320.0" y="86.9" font-size="14" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>oxygen molecule</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="450.0" y="86.9" font-size="14" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>water molecule</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="580.0" y="86.9" font-size="14" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>carbon dioxide</tspan></text>
+</g>
+</svg>

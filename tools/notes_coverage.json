@@ -251,5 +251,14 @@
   "grammar-early/notes/13.word-friends.md": {"check": 48, "exercises": 20, "book": "Classes 2-4. Santoor 3 Ch 1 (word + friend-word = new word), Ch 8 (heavy/light opposites, write the opposite), Ch 10 (Sun + light, flower, set, rise, glasses, day); Mridang 2 Ch 2 (opposites); Santoor 4 Ch 2 (choose the opposite), Ch 8 (word that does not mean the same; unscramble with a hint), Ch 12 (similar-meaning words, odd one out). Own questions (no answer key). Check yourself 5+6+6+5+6+5+6 = 39; Exercises 1-17 Santoor 4 Ch 9 (their/there, two/too, through/threw, caught/cot, right/write) -> 13.8; Ch 11 (body-part words) -> 13.9; +9 Check yourself, exercises 18-20."},
   "class11/math/10.conic-sections.md": {"check": 26, "exercises": 70, "book": "end-of-chapter: 15 circles + 12 parabolas + 20 ellipses + 15 hyperbolas + 8 miscellaneous; check = our own practice questions (13 in Going further)"},
   "class11/physics/5.work-energy-and-power.md": {"check": 44, "exercises": 49, "book": "23 end-of-chapter exercises = 49 answers with parts; 44 practice questions are ours, 25 of them restated from the practice book"},
-  "class12/chemistry/6.haloalkanes-and-haloarenes.md": {"check": 44, "exercises": 94, "book": "check = 44 questions across the mid-chapter and JEE sets; exercises = 22 end-of-chapter questions counted by part"}
+  "class12/chemistry/6.haloalkanes-and-haloarenes.md": {"check": 44, "exercises": 94, "book": "check = 44 questions across the mid-chapter and JEE sets; exercises = 22 end-of-chapter questions counted by part"},
+  "class11/math/1.sets.md": {"check": 24, "exercises": 49, "book": "end-of-chapter: 6 describing sets + 6 empty/finite/equal + 8 subsets/intervals + 12 operations + 7 complements + 10 miscellaneous; check = our own practice questions (12 in Going further)"},
+  "class11/physics/1.units-and-measurement.md": {"check": 45, "exercises": 35, "book": "17 exercises, 35 answers with parts; practice 15 board + 30 JEE"},
+  "class11/chemistry/1.some-basic-concepts-of-chemistry.md": {"check": 53, "exercises": 70, "book": "53 practice questions of our own; 36 end-of-chapter questions, counted by part (70 answers)"},
+  "class11/math/2.relations-and-functions.md": {"check": 28, "exercises": 36, "book": "Exercises 2.1 (10), 2.2 (9), 2.3 (5) and the miscellaneous exercise (12)"},
+  "class11/physics/2.motion-in-a-straight-line.md": {"check": 41, "exercises": 39, "book": "41 practice questions; all 18 end-of-chapter questions = 39 answers"},
+  "class11/chemistry/2.structure-of-atom.md": {"check": 49, "exercises": 81, "book": "67 end-of-chapter questions, counted by part (81)"},
+  "class11/math/4.complex-numbers-and-quadratic-equations.md": {"check": 26, "exercises": 28, "book": "Exercise 4.1 (14) and the miscellaneous exercise (14)"},
+  "class11/physics/3.motion-in-a-plane.md": {"check": 40, "exercises": 43, "book": "40 practice questions; all 22 end-of-chapter questions = 43 answers"},
+  "class11/chemistry/5.thermodynamics.md": {"check": 52, "exercises": 22, "book": "22 end-of-chapter questions, one answer each"}
 }

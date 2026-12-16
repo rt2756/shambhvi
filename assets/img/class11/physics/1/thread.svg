@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 404 143" width="404" height="143" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<polygon points="12.0,99.2 352.0,99.2 352.0,59.2 12.0,59.2" fill="#ffe082" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="352.0,99.2 392.0,79.2 352.0,59.2" fill="#ffecb3" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="102.0,104.2 118.0,104.2 118.0,54.2 102.0,54.2" fill="#ffcdd2" stroke="#c62828" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="118.0,104.2 134.0,104.2 134.0,54.2 118.0,54.2" fill="#ffcdd2" stroke="#c62828" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="134.0,104.2 150.0,104.2 150.0,54.2 134.0,54.2" fill="#ffcdd2" stroke="#c62828" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="150.0,104.2 166.0,104.2 166.0,54.2 150.0,54.2" fill="#ffcdd2" stroke="#c62828" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="166.0,104.2 182.0,104.2 182.0,54.2 166.0,54.2" fill="#ffcdd2" stroke="#c62828" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="182.0,104.2 198.0,104.2 198.0,54.2 182.0,54.2" fill="#ffcdd2" stroke="#c62828" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="198.0,104.2 214.0,104.2 214.0,54.2 198.0,54.2" fill="#ffcdd2" stroke="#c62828" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="214.0,104.2 230.0,104.2 230.0,54.2 214.0,54.2" fill="#ffcdd2" stroke="#c62828" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="230.0,104.2 246.0,104.2 246.0,54.2 230.0,54.2" fill="#ffcdd2" stroke="#c62828" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="246.0,104.2 262.0,104.2 262.0,54.2 246.0,54.2" fill="#ffcdd2" stroke="#c62828" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="262.0,104.2 278.0,104.2 278.0,54.2 262.0,54.2" fill="#ffcdd2" stroke="#c62828" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="278.0,104.2 294.0,104.2 294.0,54.2 278.0,54.2" fill="#ffcdd2" stroke="#c62828" stroke-width="2" stroke-linejoin="round"/>
+<line x1="102.0" y1="37.2" x2="288.4" y2="37.2" stroke="#78909c" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="294.0,37.2 287.0,34.3 287.0,40.1" fill="#78909c"/>
+<line x1="294.0" y1="37.2" x2="107.6" y2="37.2" stroke="#78909c" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="102.0,37.2 109.0,40.1 109.0,34.3" fill="#78909c"/>
+<text x="198.0" y="28.1" font-size="17" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan font-style="italic">L</tspan><tspan> = width of </tspan><tspan font-style="italic">n</tspan><tspan> turns</tspan></text>
+<text x="198.0" y="126.8" font-size="16" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>diameter of the thread = </tspan><tspan font-style="italic">L</tspan><tspan> / </tspan><tspan font-style="italic">n</tspan></text>
+</svg>

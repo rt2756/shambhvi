@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 227" width="660" height="227" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<g transform="translate(10.0,10.0)">
+<polygon points="30,138 120,138 120,48 30,48" fill="#bbdefb" stroke="#263238" stroke-width="1.8" stroke-linejoin="round"/>
+<polygon points="30,48 64.2,13.8 154.2,13.8 120,48" fill="#bbdefb" stroke="#263238" stroke-width="1.8" stroke-linejoin="round"/>
+<polygon points="120,138 154.2,103.8 154.2,13.8 120,48" fill="#bbdefb" stroke="#263238" stroke-width="1.8" stroke-linejoin="round"/>
+<polygon points="30,138 39,138 39,129 30,129" fill="#c8e6c9" stroke="#263238" stroke-width="1.2" stroke-linejoin="round"/>
+<line x1="39" y1="129" x2="245" y2="48" stroke="#78909c" stroke-width="1" stroke-linecap="round" stroke-dasharray="4 4"/>
+<line x1="39" y1="138" x2="245" y2="138" stroke="#78909c" stroke-width="1" stroke-linecap="round" stroke-dasharray="4 4"/>
+<polygon points="245,138 335,138 335,48 245,48" fill="#c8e6c9" stroke="#263238" stroke-width="1.8" stroke-linejoin="round"/>
+<polygon points="245,48 279.2,13.8 369.2,13.8 335,48" fill="#c8e6c9" stroke="#263238" stroke-width="1.8" stroke-linejoin="round"/>
+<polygon points="335,138 369.2,103.8 369.2,13.8 335,48" fill="#c8e6c9" stroke="#263238" stroke-width="1.8" stroke-linejoin="round"/>
+<polygon points="245,138 254,138 254,129 245,129" fill="#ffe0b2" stroke="#263238" stroke-width="1.2" stroke-linejoin="round"/>
+<line x1="254" y1="129" x2="460" y2="48" stroke="#78909c" stroke-width="1" stroke-linecap="round" stroke-dasharray="4 4"/>
+<line x1="254" y1="138" x2="460" y2="138" stroke="#78909c" stroke-width="1" stroke-linecap="round" stroke-dasharray="4 4"/>
+<polygon points="460,138 550,138 550,48 460,48" fill="#ffe0b2" stroke="#263238" stroke-width="1.8" stroke-linejoin="round"/>
+<polygon points="460,48 494.2,13.8 584.2,13.8 550,48" fill="#ffe0b2" stroke="#263238" stroke-width="1.8" stroke-linejoin="round"/>
+<polygon points="550,138 584.2,103.8 584.2,13.8 550,48" fill="#ffe0b2" stroke="#263238" stroke-width="1.8" stroke-linejoin="round"/>
+<polygon points="460,138 469,138 469,129 460,129" fill="#ffffff" stroke="#263238" stroke-width="1.2" stroke-linejoin="round"/>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="75.0" y="157.9" font-size="14" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>side 1 m</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="90.0" y="181.2" font-size="15" fill="#263238" text-anchor="middle" font-weight="bold" xml:space="preserve"><tspan>1 m</tspan><tspan font-size="10.8" font-family="Times New Roman, Times, serif" dy="-5.4">3</tspan><tspan dy="5.4"> = 1000 L</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="90.0" y="200.9" font-size="14" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>holds 1000 dm</tspan><tspan font-size="10.1" font-family="Times New Roman, Times, serif" dy="-5.0">3</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="290.0" y="157.9" font-size="14" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>side 10 cm</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="305.0" y="181.2" font-size="15" fill="#263238" text-anchor="middle" font-weight="bold" xml:space="preserve"><tspan>1 dm</tspan><tspan font-size="10.8" font-family="Times New Roman, Times, serif" dy="-5.4">3</tspan><tspan dy="5.4"> = 1 L</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="305.0" y="200.9" font-size="14" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>holds 1000 cm</tspan><tspan font-size="10.1" font-family="Times New Roman, Times, serif" dy="-5.0">3</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="505.0" y="157.9" font-size="14" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>side 1 cm</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="520.0" y="181.2" font-size="15" fill="#263238" text-anchor="middle" font-weight="bold" xml:space="preserve"><tspan>1 cm</tspan><tspan font-size="10.8" font-family="Times New Roman, Times, serif" dy="-5.4">3</tspan><tspan dy="5.4"> = 1 mL</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="520.0" y="200.9" font-size="14" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>holds 1000 mm</tspan><tspan font-size="10.1" font-family="Times New Roman, Times, serif" dy="-5.0">3</tspan></text>
+</g>
+</svg>

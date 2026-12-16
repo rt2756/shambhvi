@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 310" width="580" height="310" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<g transform="translate(10.0,10.0)">
+<rect x="143" y="30" width="14" height="200" rx="7" fill="#ffffff" stroke="#263238" stroke-width="1.8"/>
+<rect x="146" y="117.5" width="8" height="112.5" rx="0" fill="#ef5350" stroke="none" stroke-width="0"/>
+<circle cx="150" cy="238" r="13" fill="#ef5350" stroke="#263238" stroke-width="1.4"/>
+<line x1="157" y1="38.8" x2="166" y2="38.8" stroke="#263238" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="157" y1="117.5" x2="166" y2="117.5" stroke="#263238" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="157" y1="163.8" x2="166" y2="163.8" stroke="#263238" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="157" y1="213.8" x2="166" y2="213.8" stroke="#263238" stroke-width="1.5" stroke-linecap="round"/>
+<rect x="293" y="30" width="14" height="200" rx="7" fill="#ffffff" stroke="#263238" stroke-width="1.8"/>
+<rect x="296" y="117.5" width="8" height="112.5" rx="0" fill="#ef5350" stroke="none" stroke-width="0"/>
+<circle cx="300" cy="238" r="13" fill="#ef5350" stroke="#263238" stroke-width="1.4"/>
+<line x1="307" y1="38.8" x2="316" y2="38.8" stroke="#263238" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="307" y1="117.5" x2="316" y2="117.5" stroke="#263238" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="307" y1="163.8" x2="316" y2="163.8" stroke="#263238" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="307" y1="213.8" x2="316" y2="213.8" stroke="#263238" stroke-width="1.5" stroke-linecap="round"/>
+<rect x="443" y="30" width="14" height="200" rx="7" fill="#ffffff" stroke="#263238" stroke-width="1.8"/>
+<rect x="446" y="117.5" width="8" height="112.5" rx="0" fill="#ef5350" stroke="none" stroke-width="0"/>
+<circle cx="450" cy="238" r="13" fill="#ef5350" stroke="#263238" stroke-width="1.4"/>
+<line x1="457" y1="38.8" x2="466" y2="38.8" stroke="#263238" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="457" y1="117.5" x2="466" y2="117.5" stroke="#263238" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="457" y1="163.8" x2="466" y2="163.8" stroke="#263238" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="457" y1="213.8" x2="466" y2="213.8" stroke="#263238" stroke-width="1.5" stroke-linecap="round"/>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="150.0" y="273.2" font-size="15" fill="#263238" text-anchor="middle" font-weight="bold" xml:space="preserve"><tspan>Celsius</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="171.0" y="43.7" font-size="14" fill="#263238" text-anchor="start" xml:space="preserve"><tspan>100 °C</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="171.0" y="122.4" font-size="14" fill="#263238" text-anchor="start" xml:space="preserve"><tspan>37 °C</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="171.0" y="168.7" font-size="14" fill="#263238" text-anchor="start" xml:space="preserve"><tspan>0 °C</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="171.0" y="218.7" font-size="14" fill="#263238" text-anchor="start" xml:space="preserve"><tspan>−40 °C</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="300.0" y="273.2" font-size="15" fill="#263238" text-anchor="middle" font-weight="bold" xml:space="preserve"><tspan>Fahrenheit</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="321.0" y="43.7" font-size="14" fill="#263238" text-anchor="start" xml:space="preserve"><tspan>212 °F</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="321.0" y="122.4" font-size="14" fill="#263238" text-anchor="start" xml:space="preserve"><tspan>98.6 °F</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="321.0" y="168.7" font-size="14" fill="#263238" text-anchor="start" xml:space="preserve"><tspan>32 °F</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="321.0" y="218.7" font-size="14" fill="#263238" text-anchor="start" xml:space="preserve"><tspan>−40 °F</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="450.0" y="273.2" font-size="15" fill="#263238" text-anchor="middle" font-weight="bold" xml:space="preserve"><tspan>Kelvin</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="471.0" y="43.7" font-size="14" fill="#263238" text-anchor="start" xml:space="preserve"><tspan>373.15 K</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="471.0" y="122.4" font-size="14" fill="#263238" text-anchor="start" xml:space="preserve"><tspan>310.15 K</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="471.0" y="168.7" font-size="14" fill="#263238" text-anchor="start" xml:space="preserve"><tspan>273.15 K</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="471.0" y="218.7" font-size="14" fill="#263238" text-anchor="start" xml:space="preserve"><tspan>233.15 K</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="111.0" y="43.7" font-size="14" fill="#455a64" text-anchor="end" xml:space="preserve"><tspan>water boils</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="111.0" y="122.4" font-size="14" fill="#455a64" text-anchor="end" xml:space="preserve"><tspan>body</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="111.0" y="168.7" font-size="14" fill="#455a64" text-anchor="end" xml:space="preserve"><tspan>ice melts</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="111.0" y="218.7" font-size="14" fill="#455a64" text-anchor="end" xml:space="preserve"><tspan>°C and °F agree</tspan></text>
+</g>
+</svg>

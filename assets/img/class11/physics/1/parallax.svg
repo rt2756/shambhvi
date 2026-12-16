@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 219" width="480" height="219" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<circle cx="89.0" cy="109.6" r="70.0" fill="none" stroke="#78909c" stroke-width="1.6" stroke-dasharray="5 5"/>
+<line x1="89.0" y1="39.6" x2="419.0" y2="109.6" stroke="#1565c0" stroke-width="1.8" stroke-linecap="round"/>
+<circle cx="89.0" cy="39.6" r="8" fill="#bbdefb" stroke="#263238" stroke-width="2"/>
+<line x1="89.0" y1="179.6" x2="419.0" y2="109.6" stroke="#1565c0" stroke-width="1.8" stroke-linecap="round"/>
+<circle cx="89.0" cy="179.6" r="8" fill="#bbdefb" stroke="#263238" stroke-width="2"/>
+<line x1="89.0" y1="109.6" x2="419.0" y2="109.6" stroke="#78909c" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="5 4"/>
+<circle cx="89.0" cy="109.6" r="15" fill="#ffe082" stroke="#263238" stroke-width="2"/>
+<text x="55.0" y="115.2" font-size="16" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>Sun</tspan></text>
+<text x="79.0" y="27.2" font-size="16" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>Earth in January</tspan></text>
+<text x="79.0" y="203.2" font-size="16" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>Earth in July</tspan></text>
+<circle cx="419.0" cy="109.6" r="3.6" fill="#c62828"/>
+<text x="429.0" y="115.5" font-size="17" fill="#263238" text-anchor="start" xml:space="preserve"><tspan>star</tspan></text>
+<path d="M346.7,94.2 A74,74 0 0 0 345.0,109.6" fill="none" stroke="#263238" stroke-width="1.8"/>
+<text x="330.5" y="105.5" font-size="15" fill="#263238" text-anchor="middle"></text>
+<text x="327.0" y="105.5" font-size="17" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan font-style="italic">p</tspan></text>
+<line x1="89.0" y1="109.6" x2="89.0" y2="39.6" stroke="#e65100" stroke-width="2.4" stroke-linecap="round"/>
+<text x="101.0" y="75.2" font-size="16" fill="#e65100" text-anchor="start" xml:space="preserve"><tspan>1 AU</tspan></text>
+<line x1="89.0" y1="135.6" x2="413.4" y2="135.6" stroke="#78909c" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="419.0,135.6 412.0,132.7 412.0,138.5" fill="#78909c"/>
+<line x1="419.0" y1="135.6" x2="94.6" y2="135.6" stroke="#78909c" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="89.0,135.6 96.0,138.5 96.0,132.7" fill="#78909c"/>
+<text x="254.0" y="131.5" font-size="17" fill="#263238" text-anchor="middle" xml:space="preserve"></text>
+<text x="314.0" y="181.5" font-size="17" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>distance </tspan><tspan font-style="italic">d</tspan></text>
+</svg>

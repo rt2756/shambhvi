@@ -14,7 +14,7 @@ first unticked item under *Progress*. Tick it when done, with the date, and add 
 | D. Full run: the other 84 chapters, in rounds | 🔄 round 1 started 2026-12-15 |
 | E. Mock papers (about 5 Main, 3 Advanced) | ⬜ later |
 
-Chapters finished: **3 of 87** (74 NCERT + 13 JEE-only).
+Chapters finished: **12 of 87** (74 NCERT + 13 JEE-only).
 
 ### B. Site setup
 - [x] Copy brought up to date with `main` (71 commits)
@@ -40,7 +40,26 @@ A session takes about three chapters, so one usage limit doesn't cut off too muc
 
 | Round | Maths | Physics | Chemistry | State |
 |---|---|---|---|---|
-| 1 | Class 11: 1, 2, 4 | Class 11: 1, 2, 3 | Class 11: 1, 2, 5 | 🔄 started 2026-12-15 |
+| 1 | Class 11: 1, 2, 4 | Class 11: 1, 2, 3 | Class 11: 1, 2, 5 | ✅ 2026-12-16. All 9 blind-reviewed (360 of 360 test answers match; reports in `tmp/jee-progress/reviews/`), fixed, rechecked and committed; sessions archived |
+| 2 | Class 11: 5, 6, 7 | Class 11: 4, 6, 7 | Class 11: 6, 7, ★10 | ⬜ Briefs ready below; three proposal cards are up. **The app lets only the user start new sessions from a scheduled run: wait for the user's word** |
+
+**Round 2, points for each chapter** (besides §9):
+- **Physics 4 Laws of Motion:** pulleys and constraints, friction (two-block problems), level and banked roads, pseudo forces. Every free-body
+  diagram shows all the forces on one body, from the right points. Don't repeat Ch 3's projectiles and relative motion.
+- **Physics 6 Rotation:** Advanced also names point masses hitting rigid bodies. Derive the moments of inertia used. State the point or axis for
+  every torque and angular momentum, and when tau = I alpha may be used.
+- **Physics 7 Gravitation:** several pages have no text layer: render them with `pdftoppm`. Keep the sign of potential energy right.
+- **Chemistry 6 Equilibrium:** state and check the assumption behind each approximation. Keep one convention for the units of K. Link to delta G in
+  Ch 5 and match its notation. Give a source for each Ka, Kb and Ksp, the book's tables first.
+- **Chemistry 7 Redox:** oxidation number, balancing by both methods in acid and base, redox titrations (not those of Ch 1), electrode potentials as far
+  as the book goes. The verify script checks that every equation balances in atoms and charge.
+- **Chemistry ★10 States of Matter:** JEE Advanced only, no NCERT chapter. Scope: the Advanced syllabus PDF and the Exemplar unit of that title, whose
+  questions are the exercises. Advanced leaves out Poiseuille's equation.
+- **Maths 5 Linear Inequalities:** not in either JEE syllabus, so a full board chapter. The JEE part uses it as a tool (modulus, rational and quadratic inequalities,
+  sign line) and doesn't repeat Ch 2 and Ch 4 J9.
+- **Maths 6 Permutations and Combinations:** say why order matters or not in each question. Gaps, groups, identical things, circles, derangements. Check
+  every count by listing in the verify script.
+- **Maths 7 Binomial Theorem:** board part as in the current book. JEE: general and middle term, greatest term, coefficient sums, remainders. Don't assume calculus.
 
 ## How we work (agreed 2026-12-15)
 
@@ -331,19 +350,19 @@ Numbers are NCERT chapter numbers; ★ = JEE-only chapter. When a chapter is fin
 
 | Subject | Block | Class 11 | Class 12 |
 |---|---|---|---|
-| Maths | Algebra | 1, 2, 4, 5, 6, 7, 8 | 1, 3, 4, 12 |
+| Maths | Algebra | 1 ✅, 2 ✅, 4 ✅, 5, 6, 7, 8 | 1, 3, 4, 12 |
 | Maths | Trigonometry | 3 | 2 |
 | Maths | Coordinate geometry | 9, 10 ✅ | none |
 | Maths | Calculus | 12 | 5, 6, 7, 8, 9 |
 | Maths | Vectors and 3D | 11 | 10, 11 |
 | Maths | Statistics and probability | 13, 14 | 13 |
-| Physics | Mechanics | 1, 2, 3, 4, 5 ✅, 6, 7, 8, 9, ★15 | none |
+| Physics | Mechanics | 1 ✅, 2 ✅, 3 ✅, 4, 5 ✅, 6, 7, 8, 9, ★15 | none |
 | Physics | Heat | 10, 11, 12 | none |
 | Physics | Oscillations and waves | 13, 14 | none |
 | Physics | Electricity and magnetism | none | 1, 2, 3, 4, 5, 6, 7, 8 |
 | Physics | Optics | none | 9, 10 |
 | Physics | Modern physics | none | 11, 12, 13, 14, ★15 |
-| Chemistry | Physical | 1, 2, 5, 6, 7, ★10 | 1, 2, 3, ★13, ★14 |
+| Chemistry | Physical | 1 ✅, 2 ✅, 5 ✅, 6, 7, ★10 | 1, 2, 3, ★13, ★14 |
 | Chemistry | Inorganic | 3, 4, ★11, ★12, ★13 | 4, 5, ★11, ★15 |
 | Chemistry | Organic | 8, 9 | 6 ✅, 7, 8, 9, 10, ★12, ★16, ★17 |
 
@@ -385,6 +404,12 @@ the browser beside the book's figure: labels readable, nothing overlapping, arro
 solves the Harder and Hardest tests and the JEE section, and compares. It also reads the notes looking for wrong physics,
 missing reasons and unclear steps. Every disagreement is worked out, not voted on. The user reads the samples, and
 spot-checks one chapter per block.
+
+How to run it: `python3 tools/jee_blind.py class<N>/<subject>/<name> OUTDIR` makes the question paper (options shuffled, answers removed)
+and the key. Start one reviewer agent per chapter, at most three at once, and only when the 5-hour limit has plenty left. It first
+solves everything and saves its answers to a file; only then does it open the chapter, compare, and read all of it. It edits nothing
+and reports problems only, worst first, each with the line and the exact correction. Ask it to check the Done note's "from memory" and
+"differs from the key" lists too.
 
 **Problems we didn't foresee.** When any layer, or the user, finds a new kind of mistake: (1) fix it, (2) search every
 finished chapter for the same mistake, (3) add an automatic check for it if a script can catch it, (4) write it in *Learnings*.
@@ -430,7 +455,7 @@ one chapter is half done. When you are resumed, look at the files first and carr
 7. Run `tools/jee_add.py`, then `check_notes.py`, `check_tests.py`, the verify script and
    `tools/render-check.html?only=class<N>/<subject>`. All must show 0 problems.
 8. Look at every figure, and read the real pages at 1440 px in light and dark. **Desktop only: never check or tune phone layouts.**
-9. Write the Done note, `tmp/jee-progress/<class>_<subject>_<ch>.md`.
+9. Write the Done note, with the ideas each Level 4 question joins, `tmp/jee-progress/<class>_<subject>_<ch>.md`.
 
 **What the blind reviewers found in the samples. Check for these yourself before you finish.**
 - A side remark or "for example" that is false. Work every example, even the ones in passing.
@@ -440,7 +465,10 @@ one chapter is half done. When you are resumed, look at the files first and carr
 - One letter with two meanings in a section. Use `c_0`, `m_{\text{red}}` and so on.
 - Two places in the chapter that disagree with each other.
 - A fact from memory. Give its source in the Done note, or leave it out.
-- A Level 4 question that is really Level 2 or 3.
+- **A Level 4 question that is really Level 2 or 3. Found in every round 1 chapter.** For each Level 4 question write down the two or more ideas it joins. If
+  it is a worked example with new numbers, or one formula used once, replace it.
+- A new test question with the same numbers as a worked example, in this chapter or another one of the subject.
+- A rule given without its condition: "only expansion work", "if they are getting nearer", "both coefficients rational".
 - Practice questions that repeat an exercise or a worked example.
 
 **Rules.** Never commit or push. Never edit this file, `PLAN.md`, `CLAUDE.md`, the manifests or coverage file by hand, `assets/js`,
@@ -467,3 +495,12 @@ already running on port 8000 and leave it running. Anything you can't settle goe
 - A blind review finds what scripts can't: wrong syllabus labels, a false side remark, missing conditions, reasons left out. Keep one per chapter.
 - Test options are shuffled, so explanations must name the option's content, never "the first" or "the last", and figure labels use P, Q, R, S.
 - Remarks about an answer stay inside its `[!ANSWER]` block (`check_notes.py` now catches strays on class 11-12 pages).
+- Archive finished child sessions as soon as their chapters are committed (Remote Control off first), even while other sessions
+  share the folder: tried 2026-12-15, and the shared folder stays. While sessions are writing, commit only the finished chapters' files.
+- The user wants the work to restart by itself after each 5-hour limit resets (2026-12-15). The orchestrator schedules a one-shot restart
+  at the start of each run, for just after the next reset. It starts nothing new above about 85% usage. It still never commits without approval.
+- `check_tests.py` now refuses explanations that point at an option by its place ("the last one is false").
+- 2026-12-16: class 11 Maths Ch 2 points ahead to class 12 Maths Ch 1 for one-one, onto, composition, inverse and equivalence relations. That
+  chapter must teach them, and also how to count one-one functions, onto functions and equivalence relations.
+- Every replaced question is solved again by the orchestrator before a round counts as finished (round 1: 36 of 36 right).
+- A reviewer agent can stop at a permission prompt (moving a file in `/tmp`). Tell reviewers to write only in their own folder and not to move files.

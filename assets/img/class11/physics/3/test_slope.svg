@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 292 158" width="292" height="158" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<polygon points="12.0,146.2 280.3,146.2 280.3,12.0" fill="#eceff1" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<path d="M42.0,146.2 A30,30 0 0 0 38.8,132.7" fill="none" stroke="#1565c0" stroke-width="1.8"/>
+<text x="55.8" y="141.1" font-size="15" fill="#1565c0" text-anchor="middle"></text>
+<text x="58.7" y="141.0" font-size="17" fill="#1565c0" text-anchor="middle" xml:space="preserve"><tspan font-style="italic">α</tspan></text>
+<line x1="12.0" y1="146.2" x2="55.4" y2="66.0" stroke="#c62828" stroke-width="2.8" stroke-linecap="round"/>
+<polygon points="59.6,58.2 50.3,65.7 58.4,70.1" fill="#c62828"/>
+<text x="42.0" y="52.2" font-size="17" fill="#c62828" text-anchor="middle" xml:space="preserve"><tspan font-style="italic">v</tspan><tspan dy="4.2" font-size="12.2">0</tspan></text>
+<path d="M71.0,116.6 A66,66 0 0 0 43.4,88.1" fill="none" stroke="#1565c0" stroke-width="1.8"/>
+<text x="70.2" y="95.0" font-size="15" fill="#1565c0" text-anchor="middle"></text>
+<text x="72.4" y="93.7" font-size="17" fill="#1565c0" text-anchor="middle" xml:space="preserve"><tspan font-style="italic">β</tspan></text>
+</svg>

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 270" width="620" height="270" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<g transform="translate(10.0,10.0)">
+<circle cx="140" cy="115" r="90" fill="#ffebee" stroke="#e57373" stroke-width="1.8"/>
+<circle cx="197.2" cy="82.0" r="8" fill="#ffffff" stroke="#263238" stroke-width="1.2"/>
+<line x1="192.8" y1="82.0" x2="201.6" y2="82.0" stroke="#263238" stroke-width="1.6" stroke-linecap="round"/>
+<circle cx="140.0" cy="49.0" r="8" fill="#ffffff" stroke="#263238" stroke-width="1.2"/>
+<line x1="135.6" y1="49.0" x2="144.4" y2="49.0" stroke="#263238" stroke-width="1.6" stroke-linecap="round"/>
+<circle cx="82.8" cy="82.0" r="8" fill="#ffffff" stroke="#263238" stroke-width="1.2"/>
+<line x1="78.4" y1="82.0" x2="87.2" y2="82.0" stroke="#263238" stroke-width="1.6" stroke-linecap="round"/>
+<circle cx="82.8" cy="148.0" r="8" fill="#ffffff" stroke="#263238" stroke-width="1.2"/>
+<line x1="78.4" y1="148.0" x2="87.2" y2="148.0" stroke="#263238" stroke-width="1.6" stroke-linecap="round"/>
+<circle cx="140.0" cy="181.0" r="8" fill="#ffffff" stroke="#263238" stroke-width="1.2"/>
+<line x1="135.6" y1="181.0" x2="144.4" y2="181.0" stroke="#263238" stroke-width="1.6" stroke-linecap="round"/>
+<circle cx="197.2" cy="148.0" r="8" fill="#ffffff" stroke="#263238" stroke-width="1.2"/>
+<line x1="192.8" y1="148.0" x2="201.6" y2="148.0" stroke="#263238" stroke-width="1.6" stroke-linecap="round"/>
+<circle cx="440" cy="115" r="5" fill="#e53935" stroke="#c62828" stroke-width="1.4"/>
+<circle cx="440" cy="115" r="40" fill="none" stroke="#90a4ae" stroke-width="1.4" stroke-dasharray="4 4"/>
+<circle cx="440" cy="115" r="65" fill="none" stroke="#90a4ae" stroke-width="1.4" stroke-dasharray="4 4"/>
+<circle cx="440" cy="115" r="90" fill="none" stroke="#90a4ae" stroke-width="1.4" stroke-dasharray="4 4"/>
+<circle cx="474.6" cy="95.0" r="8" fill="#ffffff" stroke="#263238" stroke-width="1.2"/>
+<line x1="470.2" y1="95.0" x2="479.0" y2="95.0" stroke="#263238" stroke-width="1.6" stroke-linecap="round"/>
+<circle cx="405.4" cy="135.0" r="8" fill="#ffffff" stroke="#263238" stroke-width="1.2"/>
+<line x1="401.0" y1="135.0" x2="409.8" y2="135.0" stroke="#263238" stroke-width="1.6" stroke-linecap="round"/>
+<circle cx="407.5" cy="58.7" r="8" fill="#ffffff" stroke="#263238" stroke-width="1.2"/>
+<line x1="403.1" y1="58.7" x2="411.9" y2="58.7" stroke="#263238" stroke-width="1.6" stroke-linecap="round"/>
+<circle cx="472.5" cy="171.3" r="8" fill="#ffffff" stroke="#263238" stroke-width="1.2"/>
+<line x1="468.1" y1="171.3" x2="476.9" y2="171.3" stroke="#263238" stroke-width="1.6" stroke-linecap="round"/>
+<circle cx="463.3" cy="28.1" r="8" fill="#ffffff" stroke="#263238" stroke-width="1.2"/>
+<line x1="458.9" y1="28.1" x2="467.7" y2="28.1" stroke="#263238" stroke-width="1.6" stroke-linecap="round"/>
+<circle cx="409.2" cy="199.6" r="8" fill="#ffffff" stroke="#263238" stroke-width="1.2"/>
+<line x1="404.8" y1="199.6" x2="413.6" y2="199.6" stroke="#263238" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="437" y1="119" x2="320" y2="175" stroke="#455a64" stroke-width="1" stroke-linecap="round"/>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="140.0" y="115.9" font-size="14" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>positive charge</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="140.0" y="133.9" font-size="14" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>everywhere</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="140.0" y="235.2" font-size="15" fill="#263238" text-anchor="middle" font-weight="bold" xml:space="preserve"><tspan>Thomson's model</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="440.0" y="235.2" font-size="15" fill="#263238" text-anchor="middle" font-weight="bold" xml:space="preserve"><tspan>Rutherford's model</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="315.0" y="181.9" font-size="14" fill="#263238" text-anchor="end" xml:space="preserve"><tspan>nucleus</tspan></text>
+</g>
+</svg>

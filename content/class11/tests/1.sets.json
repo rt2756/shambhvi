@@ -1,0 +1,335 @@
+{
+ "title": "1. Sets",
+ "tests": [
+  {
+   "q": [
+    {
+     "t": "Which of these collections is a set?",
+     "o": [
+      "the prime numbers less than $50$",
+      "the five best novels ever written",
+      "the most beautiful rivers of India",
+      "the easy questions in a test"
+     ],
+     "e": "A set must be well-defined: everyone must agree on what is in it. \"Prime and less than $50$\" is settled by a rule. \"Best\", \"most beautiful\" and \"easy\" are opinions."
+    },
+    {
+     "t": "How many elements does $\\{x : x \\in \\mathbb{Z}, x^2 \\le 10\\}$ have?",
+     "n": 7,
+     "k": "len([x for x in range(-50, 51) if x*x <= 10])",
+     "e": "$3^2 = 9 \\le 10$ but $4^2 = 16 > 10$. Negative integers count too: $-3, -2, -1, 0, 1, 2, 3$."
+    },
+    {
+     "t": "Which interval is $\\{x : x \\in \\mathbb{R}, -3 < x \\le 8\\}$?",
+     "o": [
+      "$(-3, 8]$",
+      "$[-3, 8)$",
+      "$(-3, 8)$",
+      "$[-3, 8]$"
+     ],
+     "e": "$-3$ is left out, so it takes a round bracket. $8$ is included, so it takes a square one."
+    },
+    {
+     "t": "Let $A = \\{1, 2, \\{3\\}, 4\\}$. Which statement is true?",
+     "o": [
+      "$\\{3\\} \\in A$",
+      "$3 \\in A$",
+      "$\\{3\\} \\subset A$",
+      "$\\{1, 3\\} \\subset A$"
+     ],
+     "e": "The four elements are $1$, $2$, the set $\\{3\\}$ and $4$. So $\\{3\\}$ is an element. The number $3$ is not, and $\\{3\\} \\subset A$ and $\\{1, 3\\} \\subset A$ would both need $3 \\in A$."
+    },
+    {
+     "t": "$A = \\{2, 3, 5, 7, 11\\}$ and $B = \\{1, 3, 5, 7, 9\\}$. What is $A - B$?",
+     "o": [
+      "$\\{2, 11\\}$",
+      "$\\{1, 9\\}$",
+      "$\\{3, 5, 7\\}$",
+      "$\\{1, 2, 9, 11\\}$"
+     ],
+     "e": "Cross the members of $B$ out of $A$: $3$, $5$ and $7$ go, and $2$ and $11$ stay. ($\\{1, 9\\}$ is $B - A$.)"
+    },
+    {
+     "t": "$U = \\{1, 2, \\dots, 12\\}$ and $A$ is the set of multiples of $3$ in $U$. How many elements does $A'$ have?",
+     "n": 8,
+     "k": "12 - len([x for x in range(1, 13) if x % 3 == 0])",
+     "e": "$A = \\{3, 6, 9, 12\\}$ has $4$ elements, so $12 - 4 = 8$ are left."
+    },
+    {
+     "t": "If $B \\subset A$, which of these is always equal to $A$?",
+     "o": [
+      "$A \\cup B$",
+      "$A \\cap B$",
+      "$A - B$",
+      "$B - A$"
+     ],
+     "e": "Every element of $B$ is already in $A$, so joining $B$ adds nothing: $A \\cup B = A$. ($A \\cap B$ is $B$, and $B - A$ is empty.)"
+    },
+    {
+     "t": "How many elements does the set of letters of the word MISSISSIPPI have?",
+     "n": 4,
+     "k": "len([i for i in range(11) if 'MISSISSIPPI'.find('MISSISSIPPI'[i]) == i])",
+     "e": "Repeats are written once: $\\{M, I, S, P\\}$."
+    },
+    {
+     "t": "What is $(A \\cup B)'$ equal to?",
+     "o": [
+      "$A' \\cap B'$",
+      "$A' \\cup B'$",
+      "$(A \\cap B)'$",
+      "$A' \\cap B$"
+     ],
+     "e": "This is De Morgan's law. Not in \"$A$ or $B$\" means not in $A$ <b>and</b> not in $B$, so the sign turns over."
+    },
+    {
+     "t": "Which of these is the empty set?",
+     "o": [
+      "$\\{x : x \\in \\mathbb{N}, x^2 = 3\\}$",
+      "$\\{\\varnothing\\}$",
+      "$\\{x : x \\in \\mathbb{Z}, x^2 = 0\\}$",
+      "$\\{x : x \\in \\mathbb{N}, x < 2\\}$"
+     ],
+     "e": "No natural number has square $3$. $\\{\\varnothing\\}$ has one element, the empty set itself. The other two are $\\{0\\}$ and $\\{1\\}$."
+    }
+   ]
+  },
+  {
+   "q": [
+    {
+     "t": "In a class of $70$ students, $45$ play cricket, $30$ play tennis and $12$ play neither. How many play both?",
+     "n": 17,
+     "k": "45 + 30 - (70 - 12)",
+     "e": "At least one game: $70 - 12 = 58$. So $58 = 45 + 30 - x$ and $x = 17$."
+    },
+    {
+     "t": "How many subsets of $\\{1, 2, 3, 4, 5, 6, 7\\}$ contain $1$ but don't contain $7$?",
+     "n": 32,
+     "k": "2**5",
+     "e": "The choices for $1$ and $7$ are fixed. Each of the other $5$ numbers is in or out: $2^5 = 32$."
+    },
+    {
+     "t": "How many integers from $1$ to $300$ are divisible by $6$ or by $10$?",
+     "n": 70,
+     "k": "len([x for x in range(1, 301) if x % 6 == 0 or x % 10 == 0])",
+     "e": "Multiples of $6$: $50$. Multiples of $10$: $30$. Divisible by both means a multiple of the LCM, $30$ (not $60$): $10$. So $50 + 30 - 10 = 70$."
+    },
+    {
+     "t": "The Venn diagram shows the numbers of students in two clubs $P$ and $Q$. There are $57$ students in all. How many are in $Q$?",
+     "n": 36,
+     "k": "3*F(57 - 5 - 4, 4)",
+     "e": "Add the regions: $(x + 4) + x + 2x + 5 = 57$, so $4x = 48$ and $x = 12$. $Q$ has $x + 2x = 36$ students.",
+     "img": "assets/img/class11/math/1/test_two.svg",
+     "alt": "Two overlapping circles P and Q in a rectangle U. Only P: x + 4. Both: x. Only Q: 2x. Outside both: 5."
+    },
+    {
+     "t": "What is $A \\cap (A' \\cup B)$ equal to?",
+     "o": [
+      "$A \\cap B$",
+      "$A \\cup B$",
+      "$A$",
+      "$B$"
+     ],
+     "e": "Distribute: $(A \\cap A') \\cup (A \\cap B) = \\varnothing \\cup (A \\cap B) = A \\cap B$."
+    },
+    {
+     "t": "$A = [-1, 4]$ and $B = (2, 7)$. What is $A - B$?",
+     "o": [
+      "$[-1, 2]$",
+      "$[-1, 2)$",
+      "$(4, 7)$",
+      "$(2, 4]$"
+     ],
+     "e": "Keep the part of $A$ that is not in $B$. $2$ is in $A$ and is not in $B$, because $B$ starts just after $2$. So $2$ stays: $[-1, 2]$."
+    },
+    {
+     "t": "One finite set has $m$ elements and another has $n$. The first has $240$ more subsets than the second. What is $m + n$?",
+     "n": 12,
+     "k": "[m + n for m in range(0, 20) for n in range(0, 20) if 2**m - 2**n == 240][0]",
+     "e": "$2^n(2^{m-n} - 1) = 240 = 2^4 \\times 15$. The bracket is odd, so $2^n = 2^4$ and $2^{m-n} = 16$. So $n = 4$, $m = 8$ and $m + n = 12$."
+    },
+    {
+     "t": "$80\\%$ of candidates passed Mathematics and $55\\%$ passed Physics. At least what percentage must have passed both?",
+     "n": 35,
+     "k": "80 + 55 - 100",
+     "e": "The union is at most $100\\%$. So $80 + 55 - x \\le 100$, and $x \\ge 35$."
+    },
+    {
+     "t": "Which set is shaded in the figure?",
+     "o": [
+      "$A' \\cup B$",
+      "$A \\cup B'$",
+      "$A' \\cap B$",
+      "$A - B$"
+     ],
+     "e": "The only region left white is inside $A$ and outside $B$, which is $A - B = A \\cap B'$. So the shaded set is $(A \\cap B')' = A' \\cup B$, by De Morgan's law.",
+     "img": "assets/img/class11/math/1/test_shade2.svg",
+     "alt": "Two overlapping circles A and B in a rectangle U. Everything is shaded except the part of A that lies outside B."
+    },
+    {
+     "t": "$n(A) = 12$ and $n(B) = 9$, and nothing else is known. Which values can $n(A \\cup B)$ take?",
+     "o": [
+      "every whole number from $12$ to $21$",
+      "every whole number from $9$ to $21$",
+      "every whole number from $3$ to $12$",
+      "only $21$"
+     ],
+     "e": "$n(A \\cup B) = 21 - n(A \\cap B)$. The overlap can be anything from $0$ (disjoint sets) to $9$ ($B \\subset A$), so the union runs from $12$ to $21$."
+    }
+   ]
+  },
+  {
+   "q": [
+    {
+     "t": "How many integers from $1$ to $330$ are divisible by at least one of $2$, $3$ and $5$?",
+     "n": 242,
+     "k": "len([x for x in range(1, 331) if x % 2 == 0 or x % 3 == 0 or x % 5 == 0])",
+     "e": "Singles: $165 + 110 + 66 = 341$. Pairs (multiples of $6$, $15$, $10$): $55 + 22 + 33 = 110$. All three (multiples of $30$): $11$. So $341 - 110 + 11 = 242$."
+    },
+    {
+     "t": "Of $100$ students, $45$ read newspaper $P$, $50$ read $Q$ and $38$ read $R$. $12$ read none and $7$ read all three. How many read exactly two?",
+     "n": 31,
+     "k": "(45 + 50 + 38) - (100 - 12) - 2*7",
+     "e": "At least one: $88$. Let $p$ read exactly one and $q$ exactly two: $p + q + 7 = 88$. Counting readings, $p + 2q + 21 = 45 + 50 + 38 = 133$. Subtract: $q + 14 = 45$, so $q = 31$."
+    },
+    {
+     "t": "How many subsets of $\\{1, 2, 3, \\dots, 10\\}$ have $3$ as their smallest element and $9$ as their largest?",
+     "n": 32,
+     "k": "2**5",
+     "e": "$3$ and $9$ are in, and $1$, $2$ and $10$ are out. The numbers $4, 5, 6, 7, 8$ are free: $2^5 = 32$."
+    },
+    {
+     "t": "Which set is shaded in the figure?",
+     "o": [
+      "$[A \\cap (B \\cup C)] - (A \\cap B \\cap C)$",
+      "$A \\cap (B \\cup C)$",
+      "$A - (B \\cap C)$",
+      "$(B \\cup C) - A$"
+     ],
+     "e": "The shaded parts are inside $A$ and in exactly one of $B$ and $C$. $A \\cap (B \\cup C)$ would also include the centre, so the centre is taken away. $A - (B \\cap C)$ is wrong because it also has the part of $A$ outside both $B$ and $C$.",
+     "img": "assets/img/class11/math/1/test_shade.svg",
+     "alt": "Three overlapping circles A, B and C. Two pieces are shaded: the part in A and B only, and the part in A and C only. The centre is white."
+    },
+    {
+     "t": "$A = \\{(x, y) : y = x^3, x \\in \\mathbb{R}\\}$ and $B = \\{(x, y) : y = 4x, x \\in \\mathbb{R}\\}$. How many non-empty subsets does $A \\cap B$ have?",
+     "n": 7,
+     "k": "2**len([x for x in range(-100, 101) if x**3 == 4*x]) - 1",
+     "e": "A point in both has $x^3 = 4x$, so $x(x-2)(x+2) = 0$ and $x = 0, 2, -2$. $A \\cap B$ has $3$ points, so it has $2^3 - 1 = 7$ non-empty subsets."
+    },
+    {
+     "t": "Of $80$ families, $52$ have a car and $47$ have a scooter. At most $8$ families have neither. What is the greatest possible number of families that have both?",
+     "n": 27,
+     "k": "max([b for b in range(0, 48) if 0 <= 80 - (52 + 47 - b) <= 8])",
+     "e": "$n(\\text{both}) = 52 + 47 - n(\\text{union}) = 99 - n(\\text{union})$. At most $8$ have neither, so the union is at least $72$. So both is at most $99 - 72 = 27$. (It can't go up to $47$, because then $28$ families would have neither.)"
+    },
+    {
+     "t": "In how many ways can an ordered pair $(A, B)$ of subsets of $\\{1, 2, 3, 4, 5, 6\\}$ be chosen so that $A \\cup B$ is the whole set and $A \\cap B$ has exactly $2$ elements?",
+     "n": 240,
+     "k": "15*2**4",
+     "e": "Choose the two common elements: there are $15$ pairs from $6$ numbers ($5 + 4 + 3 + 2 + 1$). Each of the other $4$ elements must be in exactly one of $A$ and $B$: $2$ ways each, so $2^4 = 16$. In all $15 \\times 16 = 240$."
+    },
+    {
+     "t": "$P(X)$ is the power set of $X$. $P(A)$ has $64$ elements, $P(B)$ has $32$ and $P(A \\cap B)$ has $8$. How many elements does $P(A \\cup B)$ have?",
+     "n": 256,
+     "k": "2**(6 + 5 - 3)",
+     "e": "$n(A) = 6$, $n(B) = 5$ and $n(A \\cap B) = 3$. So $n(A \\cup B) = 6 + 5 - 3 = 8$, and $P(A \\cup B)$ has $2^8 = 256$ elements. (Don't add the sizes of the power sets: a subset of $A \\cup B$ may mix elements of both.)"
+    },
+    {
+     "t": "Which of these is true for <b>all</b> sets $A$, $B$ and $C$?",
+     "o": [
+      "$A - (B \\cup C) = (A - B) - C$",
+      "$A - (B - C) = (A - B) - C$",
+      "$(A \\cup B) - C = A \\cup (B - C)$",
+      "$A \\cup (B - C) = (A \\cup B) - (A \\cup C)$"
+     ],
+     "e": "$A - (B \\cup C)$ and $(A - B) - C$ both mean: in $A$, not in $B$, not in $C$. The other three fail for $A = B = C = \\{1\\}$: $A - (B - C) = \\{1\\}$ but $(A - B) - C = \\varnothing$; $(A \\cup B) - C = \\varnothing$ but $A \\cup (B - C) = \\{1\\}$; $A \\cup (B - C) = \\{1\\}$ but $(A \\cup B) - (A \\cup C) = \\varnothing$."
+    },
+    {
+     "t": "A school has $9$ clubs. Every student belongs to exactly two clubs, and every two clubs have exactly one student in common. How many students are there?",
+     "n": 36,
+     "k": "F(9*8, 2)",
+     "e": "Each student gives one pair of clubs, and each pair of clubs gives one student. So there are as many students as pairs of clubs: $8 + 7 + \\dots + 1 = 36$. Check by counting twice: each club has $8$ members, and $\\frac{9 \\times 8}{2} = 36$."
+    }
+   ]
+  },
+  {
+   "q": [
+    {
+     "t": "$A \\,\\triangle\\, B = (A - B) \\cup (B - A)$. Which statements are true for all sets $A$, $B$ and $C$?",
+     "o": [
+      "If $A \\,\\triangle\\, B = \\varnothing$, then $A = B$",
+      "If $A \\,\\triangle\\, B = A \\cup B$, then $A \\cap B = \\varnothing$",
+      "$(A \\,\\triangle\\, B) \\cap C = (A \\cap C) \\,\\triangle\\, (B \\cap C)$",
+      "$(A \\,\\triangle\\, B) \\cup C = (A \\cup C) \\,\\triangle\\, (B \\cup C)$"
+     ],
+     "e": "$A \\,\\triangle\\, B$ holds what is in exactly one of the two. If it is empty, neither set has anything the other lacks. It is $A \\cup B$ without $A \\cap B$, so it equals $A \\cup B$ only if $A \\cap B$ is empty. For $\\cap$: an element outside $C$ is in neither side, and for an element of $C$ both sides ask if it is in exactly one of $A$ and $B$. For $\\cup$: an element of $C$ is in the left side, but it is in both $A \\cup C$ and $B \\cup C$, so it is not in the right side.",
+     "m": 3
+    },
+    {
+     "t": "$S = \\{1, 2, 3, 4\\}$. How many ordered triples $(A, B, C)$ of subsets of $S$ have $A \\cup B \\cup C = S$ and $A \\cap B \\cap C = \\varnothing$?",
+     "n": 1296,
+     "k": "6**4",
+     "e": "Each element is in or out of each of the three sets: $2^3 = 8$ places. \"In none\" is not allowed, because of the union, and \"in all three\" is not allowed, because of the intersection. That leaves $6$ places for each of the $4$ elements: $6^4 = 1296$."
+    },
+    {
+     "t": "How many unordered pairs $\\{A, B\\}$ of disjoint subsets does a set with $5$ elements have? (The pair $\\varnothing, \\varnothing$ counts as one.)",
+     "n": 122,
+     "k": "F(3**5 + 1, 2)",
+     "e": "Ordered pairs: each element is in $A$ only, in $B$ only, or in neither, so $3^5 = 243$. If $A \\ne B$, each unordered pair was counted twice. Disjoint sets with $A = B$ are both empty: one pair, counted once. So the number is $\\frac{243 - 1}{2} + 1 = 122$."
+    },
+    {
+     "t": "What is the greatest possible number of candidates who pass all three papers?",
+     "n": 34,
+     "k": "max([x for x in range(0, 55) if 69 - 2*x >= 0])",
+     "e": "Let $p$, $y$ and $x$ candidates pass exactly one, exactly two and all three. $p + y + x = 120$ and $p + 2y + 3x = 189$. Subtract: $y + 2x = 69$, so $y = 69 - 2x \\ge 0$. That gives $x \\le 34.5$, and $x$ is a whole number, so $x \\le 34$. It is reached: with $x = 34$ and $y = 1$ (say $P$ and $Q$), the numbers passing only $P$, only $Q$ and only $R$ are $37$, $28$ and $20$, and all the totals fit.",
+     "p": "$120$ candidates take three papers $P$, $Q$ and $R$, and every one of them passes at least one. $72$ pass $P$, $63$ pass $Q$ and $54$ pass $R$.",
+     "pn": 3
+    },
+    {
+     "t": "By how much does the number who pass exactly one paper exceed the number who pass all three?",
+     "n": 51,
+     "k": "2*120 - (72 + 63 + 54)",
+     "e": "With the same letters, $p + y + x = 120$ and $p + 2y + 3x = 189$. Twice the first minus the second removes $y$: $p - x = 240 - 189 = 51$. So the answer is the same whatever $x$ is."
+    },
+    {
+     "t": "How many different values can the number who pass <b>only</b> $P$ take?",
+     "n": 55,
+     "k": "len([w for w in range(0, 73) if 63 <= 120 - w <= 63 + 54])",
+     "e": "Everyone who doesn't pass only $P$ passes $Q$ or $R$. So the number who pass only $P$ is $120 - n(Q \\cup R) = 120 - (63 + 54) + n(Q \\cap R) = 3 + n(Q \\cap R)$. The overlap $n(Q \\cap R)$ can be anything from $0$ to $54$, the smaller set. Each value $k$ is possible: the other $69 - k$ who pass $P$ can be chosen from the $117 - k$ in $Q \\cup R$. So the number runs from $3$ to $57$: $55$ values."
+    },
+    {
+     "t": "$U = \\{1, 2, \\dots, 8\\}$, $A = \\{1, 2, 3, 4\\}$ and $B = \\{3, 4, 5, 6\\}$. The set $X$ satisfies $A \\,\\triangle\\, X = B'$, where $\\triangle$ is the symmetric difference. What is the sum of the elements of $X$?",
+     "n": 22,
+     "k": "sum([x for x in range(1, 9) if (x <= 4) != (x not in (3, 4, 5, 6))])",
+     "e": "Take the symmetric difference of both sides with $A$. Since $A \\,\\triangle\\, A = \\varnothing$, $X = A \\,\\triangle\\, B'$. Here $B' = \\{1, 2, 7, 8\\}$, so $X = \\{3, 4, 7, 8\\}$, with sum $22$."
+    },
+    {
+     "t": "$S = \\{1, 2, 3\\}$. Match each condition with the number of ordered pairs $(A, B)$ of subsets of $S$ that satisfy it. ($A \\subset B$ allows $A = B$, and $\\triangle$ is the symmetric difference.)<br>(P) $A \\subset B$ &nbsp; (Q) $A \\cup B = S$ and $A \\cap B = \\varnothing$ &nbsp; (R) $n(A \\,\\triangle\\, B) = 1$ &nbsp; (S) $A \\cup B = S$ and $A \\ne B$<br>(1) $8$<br>(2) $24$<br>(3) $26$<br>(4) $27$",
+     "o": [
+      "P–4, Q–1, R–2, S–3",
+      "P–3, Q–1, R–2, S–4",
+      "P–4, Q–2, R–1, S–3",
+      "P–2, Q–1, R–4, S–3"
+     ],
+     "e": "Each element has four places: in both, in $A$ only, in $B$ only, in neither. P: \"$A$ only\" is not allowed, so $3^3 = 27$. Q: it must be in exactly one set, so $2^3 = 8$. R: choose the one element that is in exactly one set ($3$ ways) and which set ($2$ ways). The other two are in both or in neither ($2^2$ ways): $3 \\times 2 \\times 4 = 24$. S: \"neither\" is not allowed, so $27$, but this includes the one pair $A = B = S$: $26$."
+    },
+    {
+     "t": "For each natural number $k$ let $M_k$ be the set of all natural numbers that are multiples of $k$. $a$, $b$ and $c$ are natural numbers. Which statements are <b>always</b> true?",
+     "o": [
+      "If $M_a \\cup M_b = M_c$, then one of $a$ and $b$ divides the other",
+      "If $M_a \\cap M_b = M_{ab}$, then $a$ and $b$ have no common factor greater than $1$",
+      "If $M_a - M_b = \\varnothing$, then $b$ divides $a$",
+      "If $M_a - M_b = M_a - M_c$, then $b = c$"
+     ],
+     "e": "Union: $c \\in M_c$, so $c$ is in $M_a$ or $M_b$, say $M_a$, and $a$ divides $c$. Also $a \\in M_c$, so $c$ divides $a$. So $a = c$, and then $b \\in M_a$, so $a$ divides $b$. Intersection: $M_a \\cap M_b$ is the set of multiples of the LCM, so the LCM is $ab$. LCM $\\times$ HCF $= ab$, so the HCF is $1$. Empty difference: $a \\in M_a$, so $a \\in M_b$. Equal differences don't give $b = c$: for $a = 2$, $b = 3$, $c = 6$, an even number is a multiple of $3$ exactly when it is a multiple of $6$, so $M_2 - M_3 = M_2 - M_6$.",
+     "m": 3
+    },
+    {
+     "t": "For every ordered pair $(A, B)$ of subsets of $\\{1, 2, 3, 4, 5\\}$, write down $n(A \\cap B)$. What is the sum of all these numbers?",
+     "n": 1280,
+     "k": "5*4**4",
+     "e": "Count element by element. The number $1$ adds $1$ for each pair with $1 \\in A$ and $1 \\in B$. Then each of the other four elements has $4$ free places (in both, $A$ only, $B$ only, neither), so this happens for $4^4 = 256$ pairs. The same holds for each of the $5$ elements: $5 \\times 256 = 1280$."
+    }
+   ]
+  }
+ ]
+}

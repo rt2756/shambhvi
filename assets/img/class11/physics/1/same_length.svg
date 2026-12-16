@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 504 146" width="504" height="146" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<polygon points="12.0,42.0 432.0,42.0 432.0,12.0 12.0,12.0" fill="#ffe0b2" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="222.0" y="32.6" font-size="16" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>the length to be measured</tspan></text>
+<polygon points="12.0,84.0 222.0,84.0 222.0,60.0 12.0,60.0" fill="#bbdefb" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="117.0" y="77.6" font-size="16" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan font-style="italic">u</tspan><tspan dy="4.0" font-size="11.5">1</tspan></text>
+<polygon points="222.0,84.0 432.0,84.0 432.0,60.0 222.0,60.0" fill="#bbdefb" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="327.0" y="77.6" font-size="16" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan font-style="italic">u</tspan><tspan dy="4.0" font-size="11.5">1</tspan></text>
+<text x="446.0" y="78.0" font-size="17" fill="#1565c0" text-anchor="start" xml:space="preserve"><tspan font-style="italic">n</tspan><tspan dy="4.2" font-size="12.2">1</tspan><tspan dy="-4.2"> = 2</tspan></text>
+<polygon points="12.0,134.0 82.0,134.0 82.0,110.0 12.0,110.0" fill="#c8e6c9" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="47.0" y="127.6" font-size="16" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan font-style="italic">u</tspan><tspan dy="4.0" font-size="11.5">2</tspan></text>
+<polygon points="82.0,134.0 152.0,134.0 152.0,110.0 82.0,110.0" fill="#c8e6c9" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="117.0" y="127.6" font-size="16" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan font-style="italic">u</tspan><tspan dy="4.0" font-size="11.5">2</tspan></text>
+<polygon points="152.0,134.0 222.0,134.0 222.0,110.0 152.0,110.0" fill="#c8e6c9" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="187.0" y="127.6" font-size="16" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan font-style="italic">u</tspan><tspan dy="4.0" font-size="11.5">2</tspan></text>
+<polygon points="222.0,134.0 292.0,134.0 292.0,110.0 222.0,110.0" fill="#c8e6c9" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="257.0" y="127.6" font-size="16" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan font-style="italic">u</tspan><tspan dy="4.0" font-size="11.5">2</tspan></text>
+<polygon points="292.0,134.0 362.0,134.0 362.0,110.0 292.0,110.0" fill="#c8e6c9" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="327.0" y="127.6" font-size="16" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan font-style="italic">u</tspan><tspan dy="4.0" font-size="11.5">2</tspan></text>
+<polygon points="362.0,134.0 432.0,134.0 432.0,110.0 362.0,110.0" fill="#c8e6c9" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="397.0" y="127.6" font-size="16" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan font-style="italic">u</tspan><tspan dy="4.0" font-size="11.5">2</tspan></text>
+<text x="446.0" y="128.0" font-size="17" fill="#2e7d32" text-anchor="start" xml:space="preserve"><tspan font-style="italic">n</tspan><tspan dy="4.2" font-size="12.2">2</tspan><tspan dy="-4.2"> = 6</tspan></text>
+</svg>

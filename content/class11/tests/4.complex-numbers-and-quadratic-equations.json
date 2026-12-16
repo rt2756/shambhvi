@@ -1,0 +1,379 @@
+{
+ "title": "4. Complex Numbers and Quadratic Equations",
+ "tests": [
+  {
+   "q": [
+    {
+     "t": "What is the imaginary part of $3 - 7i$?",
+     "o": [
+      "$-7$",
+      "$-7i$",
+      "$7$",
+      "$3$"
+     ],
+     "e": "In $a + ib$ the imaginary part is the <b>real number</b> $b$, with its sign: $-7$. It doesn't include $i$."
+    },
+    {
+     "t": "What is $i^{50}$?",
+     "n": -1,
+     "k": "(-1)**25",
+     "e": "$50 = 4 \\times 12 + 2$, so $i^{50} = i^2 = -1$."
+    },
+    {
+     "t": "What is $(2 + 3i)(4 - i)$?",
+     "o": [
+      "$11 + 10i$",
+      "$5 + 10i$",
+      "$8 - 3i$",
+      "$11 + 14i$"
+     ],
+     "e": "$8 - 2i + 12i - 3i^2 = 8 + 3 + 10i = 11 + 10i$. Watch the sign: $-3i^2 = +3$."
+    },
+    {
+     "t": "What is $|5 - 12i|$?",
+     "n": 13,
+     "k": "math.sqrt(5**2 + 12**2)",
+     "e": "$\\sqrt{25 + 144} = \\sqrt{169} = 13$."
+    },
+    {
+     "t": "What is the conjugate of $-4i + 3$?",
+     "o": [
+      "$3 + 4i$",
+      "$-3 - 4i$",
+      "$4i - 3$",
+      "$3 - 4i$"
+     ],
+     "e": "The real part is $3$ and the imaginary part is $-4$. Change the sign of the imaginary part only: $3 + 4i$."
+    },
+    {
+     "t": "What is $\\sqrt{-4} \\times \\sqrt{-9}$?",
+     "o": [
+      "$-6$",
+      "$6$",
+      "$6i$",
+      "$-36$"
+     ],
+     "e": "Change to $i$ first: $2i \\times 3i = 6i^2 = -6$. The rule $\\sqrt{a}\\,\\sqrt{b} = \\sqrt{ab}$ fails when both are negative."
+    },
+    {
+     "t": "$x$ and $y$ are real, and $2x + i(x - y) = 6 + i$. What is $x + y$?",
+     "n": 5,
+     "k": "3 + (3 - 1)",
+     "e": "Real parts: $2x = 6$, so $x = 3$. Imaginary parts: $3 - y = 1$, so $y = 2$. The sum is $5$."
+    },
+    {
+     "t": "What is the multiplicative inverse of $1 + 2i$?",
+     "o": [
+      "$\\frac{1}{5} - \\frac{2}{5} i$",
+      "$\\frac{1}{5} + \\frac{2}{5} i$",
+      "$1 - 2i$",
+      "$-1 - 2i$"
+     ],
+     "e": "$\\frac{\\bar{z}}{|z|^2} = \\frac{1 - 2i}{1 + 4}$. $-1 - 2i$ is the <b>additive</b> inverse."
+    },
+    {
+     "t": "$z = -3 + 2i$. In which quadrant of the Argand plane is $\\bar{z}$?",
+     "o": [
+      "Third",
+      "First",
+      "Second",
+      "Fourth"
+     ],
+     "e": "$\\bar{z} = -3 - 2i$: left of the imaginary axis and below the real axis."
+    },
+    {
+     "t": "What are the roots of $x^2 - 2x + 5 = 0$?",
+     "o": [
+      "$1 \\pm 2i$",
+      "$2 \\pm 4i$",
+      "$-1 \\pm 2i$",
+      "$1 \\pm 4i$"
+     ],
+     "e": "$D = 4 - 20 = -16$, and $\\sqrt{D} = 4i$. So $x = \\frac{2 \\pm 4i}{2} = 1 \\pm 2i$."
+    }
+   ]
+  },
+  {
+   "q": [
+    {
+     "t": "What is $(1 + i)^8$?",
+     "n": 16,
+     "k": "2**4",
+     "e": "$(1 + i)^2 = 2i$. So $(1 + i)^8 = (2i)^4 = 16i^4 = 16$."
+    },
+    {
+     "t": "What is $\\frac{2 + i}{1 - i}$ in the form $a + ib$?",
+     "o": [
+      "$\\frac{1}{2} + \\frac{3}{2} i$",
+      "$\\frac{3}{2} + \\frac{1}{2} i$",
+      "$1 + 3i$",
+      "$2 - i$"
+     ],
+     "e": "$\\frac{(2 + i)(1 + i)}{(1 - i)(1 + i)} = \\frac{2 + 2i + i - 1}{2} = \\frac{1 + 3i}{2}$."
+    },
+    {
+     "t": "What is $\\left|\\frac{(3 + 4i)(5 - 12i)}{6 - 8i}\\right|$?",
+     "n": 6.5,
+     "k": "F(5*13, 10)",
+     "e": "Take the moduli one by one: $\\frac{5 \\times 13}{10} = 6.5$. There is no need to multiply out."
+    },
+    {
+     "t": "What is $i + i^2 + i^3 + \\dots + i^{2027}$?",
+     "o": [
+      "$-1$",
+      "$0$",
+      "$i$",
+      "$-i$"
+     ],
+     "e": "Blocks of four add up to $0$. $2027 = 4 \\times 506 + 3$, so three terms are left: $i - 1 - i = -1$."
+    },
+    {
+     "t": "The picture shows a number $z$ in the Argand plane. Which point is $iz$?",
+     "o": [
+      "$A$",
+      "$B$",
+      "$C$",
+      "$D$"
+     ],
+     "e": "Multiplying by $i$ turns $z$ through a right angle about $O$, anticlockwise. That is $A$. $C$ is $-z$, $D$ is $\\bar{z}$ and $B$ is $i\\bar{z}$.",
+     "img": "assets/img/class11/math/4/test_turn.svg",
+     "alt": "The Argand plane with z in the first quadrant, A a quarter-turn anticlockwise from z, B in the first quadrant nearer the real axis, C opposite z, and D below z as its mirror image in the real axis"
+    },
+    {
+     "t": "$x$ is real and $\\frac{1 + ix}{1 - i}$ has real part $0$. What is $x$?",
+     "n": 1,
+     "k": "1",
+     "e": "Multiply top and bottom by $1 + i$: $\\frac{(1 - x) + i(1 + x)}{2}$. The real part is $0$ when $x = 1$. (The number is then $i$.)"
+    },
+    {
+     "t": "$3 - 2i$ is a root of $x^2 + bx + c = 0$, with $b$ and $c$ real. What is $b + c$?",
+     "n": 7,
+     "k": "-6 + 13",
+     "e": "The other root is $3 + 2i$. The sum is $6 = -b$, and the product is $9 + 4 = 13 = c$. So $b + c = -6 + 13 = 7$."
+    },
+    {
+     "t": "$\\alpha$ and $\\beta$ are the roots of $2x^2 - 5x + 1 = 0$. What is $\\alpha^2 + \\beta^2$?",
+     "n": 5.25,
+     "k": "F(5, 2)**2 - 2*F(1, 2)",
+     "e": "$\\alpha + \\beta = \\frac{5}{2}$ and $\\alpha\\beta = \\frac{1}{2}$. So $\\alpha^2 + \\beta^2 = \\frac{25}{4} - 1 = \\frac{21}{4} = 5.25$."
+    },
+    {
+     "t": "For which real values of $k$ are the roots of $x^2 - kx + 9 = 0$ <b>not</b> real?",
+     "o": [
+      "$-6 < k < 6$",
+      "$k < -6$ or $k > 6$",
+      "$-6 \\le k \\le 6$",
+      "$k < 6$"
+     ],
+     "e": "$D = k^2 - 36 < 0$ means $-6 < k < 6$. At $k = \\pm 6$ the roots are real and equal."
+    },
+    {
+     "t": "Which of these is true for <b>all</b> complex numbers $z_1$ and $z_2$?",
+     "o": [
+      "$|z_1 z_2| = |z_1|\\,|z_2|$",
+      "$|z_1 + z_2| = |z_1| + |z_2|$",
+      "$z_1^2 = |z_1|^2$",
+      "$|z_1 - z_2| = |z_1| - |z_2|$"
+     ],
+     "e": "The modulus of a product is the product of the moduli. Try $z_1 = i$ and $z_2 = 1$ in the others: $|i + 1| = \\sqrt{2}$ but $1 + 1 = 2$; $i^2 = -1$ but $|i|^2 = 1$; $|i - 1| = \\sqrt{2}$ but $1 - 1 = 0$."
+    }
+   ]
+  },
+  {
+   "q": [
+    {
+     "t": "What is the principal argument of $\\frac{1 + i\\sqrt{3}}{-1 - i}$?",
+     "o": [
+      "$-\\frac{11\\pi}{12}$",
+      "$\\frac{11\\pi}{12}$",
+      "$-\\frac{5\\pi}{12}$",
+      "$\\frac{7\\pi}{12}$"
+     ],
+     "e": "$\\arg(1 + i\\sqrt{3}) = \\frac{\\pi}{3}$ and $\\arg(-1 - i) = -\\frac{3\\pi}{4}$. Subtract: $\\frac{13\\pi}{12}$. That is more than $\\pi$, so take away $2\\pi$: $-\\frac{11\\pi}{12}$."
+    },
+    {
+     "t": "What is $\\left(\\frac{1 + i}{\\sqrt{2}}\\right)^{2026}$?",
+     "o": [
+      "$i$",
+      "$-i$",
+      "$1$",
+      "$-1$"
+     ],
+     "e": "The modulus is $1$ and the argument is $\\frac{\\pi}{4}$, so $8$ powers make a full turn. $2026 = 8 \\times 253 + 2$, so the power has argument $\\frac{2\\pi}{4} = \\frac{\\pi}{2}$: it is $i$."
+    },
+    {
+     "t": "What are the square roots of $5 - 12i$?",
+     "o": [
+      "$\\pm(3 - 2i)$",
+      "$\\pm(3 + 2i)$",
+      "$\\pm(2 - 3i)$",
+      "$\\pm(9 - 4i)$"
+     ],
+     "e": "$x^2 - y^2 = 5$ and $x^2 + y^2 = 13$ give $x^2 = 9$, $y^2 = 4$. $2xy = -12$ is negative, so $x$ and $y$ have opposite signs: $\\pm(3 - 2i)$."
+    },
+    {
+     "t": "$|z - 5 - 12i| \\le 4$. What is the greatest value of $|z|$?",
+     "n": 17,
+     "k": "13 + 4",
+     "e": "$z$ is in a disc of radius $4$ about $5 + 12i$, which is $13$ from $O$. The farthest point is on the line from $O$ through the centre: $13 + 4 = 17$."
+    },
+    {
+     "t": "Which set of points is given by $|z - 2| = |z - 2i|$?",
+     "o": [
+      "The line $y = x$",
+      "The line $x + y = 2$",
+      "The circle with centre $1 + i$ through $2$",
+      "The line $y = -x$"
+     ],
+     "e": "$z$ is equally far from $2$ and $2i$, so it is on the perpendicular bisector of the segment that joins them. Check: $(x - 2)^2 + y^2 = x^2 + (y - 2)^2$ gives $-4x = -4y$. $x + y = 2$ is the line <b>through</b> the two points."
+    },
+    {
+     "t": "$\\alpha$ and $\\beta$ are the roots of $x^2 - 3x + 1 = 0$. What is $\\alpha^4 + \\beta^4$?",
+     "n": 47,
+     "k": "(3**2 - 2)**2 - 2",
+     "e": "$\\alpha\\beta = 1$. $\\alpha^2 + \\beta^2 = 9 - 2 = 7$. Do it again: $\\alpha^4 + \\beta^4 = 7^2 - 2(\\alpha\\beta)^2 = 49 - 2 = 47$."
+    },
+    {
+     "t": "$\\alpha$ and $\\beta$ are the roots of $x^2 - 3x + 5 = 0$. Which equation has the roots $2\\alpha + 1$ and $2\\beta + 1$?",
+     "o": [
+      "$x^2 - 8x + 27 = 0$",
+      "$x^2 - 6x + 20 = 0$",
+      "$x^2 + 8x + 27 = 0$",
+      "$x^2 - 7x + 21 = 0$"
+     ],
+     "e": "New sum: $2(3) + 2 = 8$. New product: $4\\alpha\\beta + 2(\\alpha + \\beta) + 1 = 20 + 6 + 1 = 27$."
+    },
+    {
+     "t": "For which real $a$ does $2$ lie strictly between the roots of $x^2 + (a - 3)x + a = 0$?",
+     "o": [
+      "$a < \\frac{2}{3}$",
+      "$a > \\frac{2}{3}$",
+      "$a < 1$",
+      "$a < 1$ or $a > 9$"
+     ],
+     "e": "The parabola opens upwards, so we need $f(2) < 0$: $4 + 2a - 6 + a = 3a - 2 < 0$. That is enough. $a < 1$ or $a > 9$ only makes the roots real and different."
+    },
+    {
+     "t": "The graph is $y = ax^2 + bx + c$. The dashed line marks its highest point. What are the signs of $a$, $b$ and $c$?",
+     "o": [
+      "$a < 0$, $b > 0$, $c > 0$",
+      "$a < 0$, $b < 0$, $c > 0$",
+      "$a < 0$, $b > 0$, $c < 0$",
+      "$a > 0$, $b < 0$, $c > 0$"
+     ],
+     "e": "It opens downwards, so $a < 0$. The axis $-\\frac{b}{2a}$ is positive and $a$ is negative, so $b > 0$. At $x = 0$ the curve is above the $x$-axis, so $c > 0$.",
+     "img": "assets/img/class11/math/4/test_parabola.svg",
+     "alt": "A parabola opening downwards. It crosses the negative x-axis once and the positive x-axis once, farther from O, and its highest point is to the right of the y-axis"
+    },
+    {
+     "t": "$p$ and $q$ are real. $x^2 + 2x + 5 = 0$ and $3x^2 + px + q = 0$ have a common root. What is $p + q$?",
+     "n": 21,
+     "k": "3*2 + 3*5",
+     "e": "The first has $D = 4 - 20 < 0$, so its roots are a conjugate pair. With real coefficients, one common root forces both. So the second is $3$ times the first: $p = 6$, $q = 15$, and $p + q = 21$."
+    }
+   ]
+  },
+  {
+   "q": [
+    {
+     "t": "$z_1$ and $z_2$ are non-zero complex numbers with $|z_1 + z_2| = |z_1 - z_2|$. Which statements <b>must</b> be true?",
+     "o": [
+      "$\\operatorname{Re}(z_1 \\bar{z}_2) = 0$",
+      "$\\frac{z_1}{z_2}$ has real part $0$",
+      "$|z_1 + z_2|^2 = |z_1|^2 + |z_2|^2$",
+      "$|z_1| = |z_2|$"
+     ],
+     "e": "$|z_1 \\pm z_2|^2 = |z_1|^2 + |z_2|^2 \\pm 2\\operatorname{Re}(z_1 \\bar{z}_2)$, so they are equal exactly when $\\operatorname{Re}(z_1 \\bar{z}_2) = 0$. Then the sum formula loses its last term. And $\\frac{z_1}{z_2} = \\frac{z_1 \\bar{z}_2}{|z_2|^2}$ has real part $0$ too. The moduli can differ: $z_1 = 2$, $z_2 = i$. (A parallelogram with equal diagonals is a rectangle, not always a square.)",
+     "m": 3
+    },
+    {
+     "t": "$z_1$ and $z_2$ are both in $R$. What is the greatest value of $|z_1 - z_2|^2$? Give your answer to 2 decimal places.",
+     "n": 9.37,
+     "tol": 0.01,
+     "k": "32 - 16*math.sqrt(2)",
+     "e": "Let $|z_1| = r$ and $|z_2| = s$, and let $\\theta$ be the angle between them. Then $|z_1 - z_2|^2 = r^2 + s^2 - 2rs\\cos\\theta$. This is greatest when $\\theta$ is greatest, so $\\theta = \\frac{\\pi}{4}$: one point on each straight edge. It is then $r^2 + s^2 - \\sqrt{2}\\,rs$. For a fixed $s$ this is a parabola in $r$ that opens upwards, so its greatest value is at an end, $r = 2$ or $r = 4$. The same is true for $s$. So only corners matter. $r = s = 4$ gives $32 - 16\\sqrt{2} \\approx 9.37$. $r = 4$, $s = 2$ gives only $20 - 8\\sqrt{2} \\approx 8.69$, and $r = s = 2$ gives $8 - 4\\sqrt{2} \\approx 2.34$.",
+     "p": "$R$ is the set of all $z$ with $2 \\le |z| \\le 4$ and $\\frac{\\pi}{4} \\le \\arg z \\le \\frac{\\pi}{2}$. It is the shaded region in the picture.",
+     "pn": 3,
+     "img": "assets/img/class11/math/4/test_region.svg",
+     "alt": "The part of the ring between the circles of radius 2 and 4 about O that lies between the ray at 45 degrees and the positive imaginary axis"
+    },
+    {
+     "t": "$z$ is in $R$. What is the least value of $|z - 4|$?",
+     "o": [
+      "$2\\sqrt{2}$",
+      "$2$",
+      "$\\sqrt{20 - 8\\sqrt{2}}$",
+      "$4\\sqrt{2 - \\sqrt{2}}$"
+     ],
+     "e": "It is the distance from $4$ to $R$. The nearest edge is the one at $\\frac{\\pi}{4}$. The perpendicular from $4$ to that ray has length $4\\sin\\frac{\\pi}{4} = 2\\sqrt{2}$, and its foot is $4\\cos\\frac{\\pi}{4} = 2\\sqrt{2} \\approx 2.83$ from $O$. That is between $2$ and $4$, so the foot is in $R$. $\\sqrt{20 - 8\\sqrt{2}}$ and $4\\sqrt{2 - \\sqrt{2}}$ are the distances to the two corners on that ray, and both are greater."
+    },
+    {
+     "t": "Let $w = z^2$, where $z$ runs through $R$. Which statements are true?",
+     "o": [
+      "$|w|$ takes every value from $4$ to $16$",
+      "$\\operatorname{Re} w \\le 0$ for every such $w$",
+      "The area of the region of all such $w$ is $60\\pi$",
+      "$\\operatorname{Im} w$ can be negative"
+     ],
+     "e": "Squaring squares the modulus and doubles the argument. So $4 \\le |w| \\le 16$ and $\\frac{\\pi}{2} \\le \\arg w \\le \\pi$. That is a quarter of a ring in the second quadrant: the real part is $\\le 0$ and the imaginary part is $\\ge 0$. Its area is $\\frac{1}{4}(256\\pi - 16\\pi) = 60\\pi$. (The area is <b>not</b> just squared.)",
+     "m": 3
+    },
+    {
+     "t": "$ABCD$ is the square in the picture, with $A = 1$ and $B = 4 + i$. $E$ is the point outside the square for which the triangle $BCE$ is equilateral. What is $AE^2$?",
+     "o": [
+      "$10(2 + \\sqrt{3})$",
+      "$10(2 - \\sqrt{3})$",
+      "$20$",
+      "$10(1 + \\sqrt{3})$"
+     ],
+     "e": "Let $v = B - A = 3 + i$, so $|v|^2 = 10$, and $C - B = iv$. $E$ is $\\frac{\\sqrt{3}}{2}$ of a side beyond the middle of $BC$, in the direction of $v$: $E - A = v\\left(1 + \\frac{\\sqrt{3}}{2} + \\frac{i}{2}\\right)$. So $AE^2 = 10\\left[\\left(1 + \\frac{\\sqrt{3}}{2}\\right)^2 + \\frac{1}{4}\\right] = 10(2 + \\sqrt{3})$. With $E$ inside the square the sign of $\\sqrt{3}$ changes.",
+     "img": "assets/img/class11/math/4/test_square.svg",
+     "alt": "A tilted square A B C D in the Argand plane with A at 1 on the real axis, B at 4 + i, and C and D above"
+    },
+    {
+     "t": "$\\omega$ is a cube root of $1$ that is not real. $a$, $b$ and $c$ are three <b>different</b> numbers from $\\{1, 2, 3, 4, 5, 6\\}$. For how many ordered triples $(a, b, c)$ is $|a + b\\omega + c\\omega^2|^2 = 3$?",
+     "n": 24,
+     "k": "len([1 for a in range(1, 7) for b in range(1, 7) for c in range(1, 7) if len({a, b, c}) == 3 and a*a + b*b + c*c - a*b - b*c - c*a == 3])",
+     "e": "The conjugate of $\\omega$ is $\\omega^2$, so the square is $(a + b\\omega + c\\omega^2)(a + b\\omega^2 + c\\omega)$. Multiply out, with $\\omega^3 = 1$ and $\\omega + \\omega^2 = -1$: it is $a^2 + b^2 + c^2 - ab - bc - ca = \\frac{1}{2}\\left[(a - b)^2 + (b - c)^2 + (c - a)^2\\right]$. So the three squares must add up to $6$. For three different whole numbers the gaps are at least $1$, $1$ and $2$, and $1 + 1 + 4 = 6$ already. So the numbers must be consecutive. There are $4$ such sets, from $\\{1, 2, 3\\}$ to $\\{4, 5, 6\\}$, and each can be put in $3! = 6$ orders: $4 \\times 6 = 24$."
+    },
+    {
+     "t": "For which real $a$ does $4^x - 2a \\cdot 2^x + a + 2 = 0$ have two different solutions, both <b>positive</b>?",
+     "o": [
+      "$2 < a < 3$",
+      "$a > 2$",
+      "$a > 3$",
+      "$a < -1$ or $2 < a < 3$"
+     ],
+     "e": "Let $t = 2^x$. $x > 0$ means $t > 1$. So $f(t) = t^2 - 2at + a + 2$ must have two different roots, both greater than $1$. $D > 0$: $a^2 - a - 2 > 0$, so $a < -1$ or $a > 2$. Axis: $a > 1$. $f(1) = 3 - a > 0$, so $a < 3$. Together: $2 < a < 3$. $a > 2$ alone gives two real solutions, but one of them may be $\\le 0$."
+    },
+    {
+     "t": "Match each condition with the set of points $z$ that it gives.<br>(P) $|z - i| = |z + i|$ &nbsp; (Q) $|z + 4| + |z - 4| = 8$ &nbsp; (R) $\\operatorname{Re}(z^2) = 0$ &nbsp; (S) $z\\bar{z} + z + \\bar{z} = 0$<br>(1) a circle<br>(2) one straight line<br>(3) a line segment<br>(4) two straight lines",
+     "o": [
+      "P–2, Q–3, R–4, S–1",
+      "P–2, Q–1, R–4, S–3",
+      "P–4, Q–3, R–2, S–1",
+      "P–3, Q–2, R–4, S–1"
+     ],
+     "e": "P: equally far from $i$ and $-i$: the real axis. Q: the points $-4$ and $4$ are $8$ apart, so the two distances can only add up to $8$ on the segment between them (equality in the triangle inequality). R: $x^2 - y^2 = 0$, so $y = x$ or $y = -x$. S: $x^2 + y^2 + 2x = 0$ is $|z + 1| = 1$."
+    },
+    {
+     "t": "$|z| = 1$. What is the greatest value of $|1 + z| + |1 - z + z^2|$?",
+     "n": 3.25,
+     "k": "3 + F(1, 2) - F(1, 2)**2",
+     "e": "Let $t = |1 + z|$, so $0 \\le t \\le 2$ and $t^2 = 2 + 2\\operatorname{Re} z$. As $|z| = 1$, $|1 - z + z^2| = \\left|\\frac{1}{z} - 1 + z\\right| = |2\\operatorname{Re} z - 1| = |t^2 - 3|$. For $t^2 \\le 3$ the sum is $3 + t - t^2 = \\frac{13}{4} - \\left(t - \\frac{1}{2}\\right)^2$, at most $\\frac{13}{4}$. For $t^2 \\ge 3$ it is $t^2 + t - 3$, at most $3$ (at $t = 2$). So the greatest value is $\\frac{13}{4} = 3.25$."
+    },
+    {
+     "t": "$p$ and $q$ are real. The roots $\\alpha$ and $\\beta$ of $x^2 + px + q = 0$ are not real, and $|\\alpha| = 1$. Which statements <b>must</b> be true?",
+     "o": [
+      "$|\\alpha - 1|^2 = 2 + p$",
+      "If $\\alpha^3$ is real, then $p = 1$ or $p = -1$",
+      "If $1$, $\\alpha$ and $\\beta$ are the corners of an equilateral triangle, then $p = 1$",
+      "The triangle with corners $1$, $\\alpha$ and $\\beta$ has its greatest area when $p = 0$"
+     ],
+     "e": "The roots are conjugates, so $q = \\alpha\\bar{\\alpha} = 1$. Put $x = 1$ in $x^2 + px + 1 = (x - \\alpha)(x - \\bar{\\alpha})$: $2 + p = (1 - \\alpha)(1 - \\bar{\\alpha}) = |\\alpha - 1|^2$. Now let $\\alpha = \\cos\\theta + i\\sin\\theta$, so $p = -2\\cos\\theta$. $\\alpha^3$ is real when $\\sin 3\\theta = 0$. As $\\alpha$ is not real, $\\theta$ is $\\pm\\frac{\\pi}{3}$ or $\\pm\\frac{2\\pi}{3}$, so $p = -1$ or $p = 1$. All three points are on the unit circle, so an equilateral triangle has its corners at the cube roots of $1$. Then $\\alpha + \\beta = -1$ and $p = 1$. The area is <b>not</b> greatest at $p = 0$: there $\\alpha, \\beta = \\pm i$ and the area is $1$. At $p = 1$ the base is $\\sqrt{3}$ and the height is $\\frac{3}{2}$, so the area is $\\frac{3\\sqrt{3}}{4} \\approx 1.30$.",
+     "m": 3
+    }
+   ]
+  }
+ ]
+}

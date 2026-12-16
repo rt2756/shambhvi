@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 364" width="580" height="364" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<g transform="translate(10.0,13.5)">
+<line x1="30" y1="20.0" x2="500" y2="20.0" stroke="#263238" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="30" y1="43.3" x2="270" y2="43.3" stroke="#263238" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="30" y1="320.0" x2="500" y2="320.0" stroke="#263238" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="470" y1="20.0" x2="470" y2="320.0" stroke="#1565c0" stroke-width="2.4" stroke-linecap="round"/>
+<polygon points="470,320.0 473.3,312.7 466.7,312.7" fill="#1565c0"/>
+<line x1="60" y1="43.3" x2="60" y2="320.0" stroke="#c62828" stroke-width="2.4" stroke-linecap="round"/>
+<polygon points="60,320.0 63.3,312.7 56.7,312.7" fill="#c62828"/>
+<line x1="250" y1="20.0" x2="250" y2="43.3" stroke="#1565c0" stroke-width="2.4" stroke-linecap="round"/>
+<polygon points="250,43.3 253.3,36.0 246.7,36.0" fill="#1565c0"/>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="265.0" y="12.1" font-size="14" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>elements: C(graphite) + 2H</tspan><tspan font-size="10.1" font-family="Times New Roman, Times, serif" dy="2.8">2</tspan><tspan dy="-2.8">(g) + 2O</tspan><tspan font-size="10.1" font-family="Times New Roman, Times, serif" dy="2.8">2</tspan><tspan dy="-2.8">(g)</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="150.0" y="35.4" font-size="14" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>CH</tspan><tspan font-size="10.1" font-family="Times New Roman, Times, serif" dy="2.8">4</tspan><tspan dy="-2.8">(g) + 2O</tspan><tspan font-size="10.1" font-family="Times New Roman, Times, serif" dy="2.8">2</tspan><tspan dy="-2.8">(g)</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="265.0" y="312.1" font-size="14" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>CO</tspan><tspan font-size="10.1" font-family="Times New Roman, Times, serif" dy="2.8">2</tspan><tspan dy="-2.8">(g) + 2H</tspan><tspan font-size="10.1" font-family="Times New Roman, Times, serif" dy="2.8">2</tspan><tspan dy="-2.8">O(l)</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="463.0" y="174.9" font-size="14" fill="#1565c0" text-anchor="end" xml:space="preserve"><tspan>−965.2 kJ</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="67.0" y="186.5" font-size="14" fill="#c62828" text-anchor="start" xml:space="preserve"><tspan>Δ</tspan><tspan font-size="10.1" font-family="Times New Roman, Times, serif" font-style="italic" dy="2.8">r</tspan><tspan font-family="Times New Roman, Times, serif" font-size="15.7" font-style="italic" dy="-2.8">H</tspan><tspan> = −890.4 kJ</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="257.0" y="36.5" font-size="14" fill="#1565c0" text-anchor="start" xml:space="preserve"><tspan>−74.8 kJ</tspan></text>
+</g>
+</svg>

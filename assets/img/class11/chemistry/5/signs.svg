@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 597 220" width="597" height="220" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<g transform="translate(18.6,10.0)">
+<rect x="200" y="55" width="160" height="90" rx="10" fill="#e3f2fd" stroke="#263238" stroke-width="1.8"/>
+<line x1="150" y1="78" x2="198" y2="78" stroke="#c62828" stroke-width="2.8" stroke-linecap="round"/>
+<polygon points="198,78 190.7,74.7 190.7,81.3" fill="#c62828"/>
+<line x1="150" y1="122" x2="198" y2="122" stroke="#1565c0" stroke-width="2.8" stroke-linecap="round"/>
+<polygon points="198,122 190.7,118.7 190.7,125.3" fill="#1565c0"/>
+<line x1="362" y1="78" x2="410" y2="78" stroke="#c62828" stroke-width="2.8" stroke-linecap="round"/>
+<polygon points="410,78 402.7,74.7 402.7,81.3" fill="#c62828"/>
+<line x1="362" y1="122" x2="410" y2="122" stroke="#1565c0" stroke-width="2.8" stroke-linecap="round"/>
+<polygon points="410,122 402.7,118.7 402.7,125.3" fill="#1565c0"/>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="280.0" y="97.2" font-size="15" fill="#263238" text-anchor="middle" font-weight="bold" xml:space="preserve"><tspan>system</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="280.0" y="121.2" font-size="15" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan font-family="Times New Roman, Times, serif" font-size="16.8">ΔU</tspan><tspan font-family="Times New Roman, Times, serif" font-size="16.8"> = </tspan><tspan font-family="Times New Roman, Times, serif" font-size="16.8" font-style="italic">q</tspan><tspan font-family="Times New Roman, Times, serif" font-size="16.8"> + </tspan><tspan font-family="Times New Roman, Times, serif" font-size="16.8" font-style="italic">w</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="139.0" y="82.9" font-size="14" fill="#c62828" text-anchor="end" xml:space="preserve"><tspan>heat in: </tspan><tspan font-family="Times New Roman, Times, serif" font-size="15.7" font-style="italic">q</tspan><tspan> &gt; 0</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="139.0" y="126.9" font-size="14" fill="#1565c0" text-anchor="end" xml:space="preserve"><tspan>work done on it: </tspan><tspan font-family="Times New Roman, Times, serif" font-size="15.7" font-style="italic">w</tspan><tspan> &gt; 0</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="421.0" y="82.9" font-size="14" fill="#c62828" text-anchor="start" xml:space="preserve"><tspan>heat out: </tspan><tspan font-family="Times New Roman, Times, serif" font-size="15.7" font-style="italic">q</tspan><tspan> &lt; 0</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="421.0" y="126.9" font-size="14" fill="#1565c0" text-anchor="start" xml:space="preserve"><tspan>work done by it: </tspan><tspan font-family="Times New Roman, Times, serif" font-size="15.7" font-style="italic">w</tspan><tspan> &lt; 0</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="280.0" y="184.9" font-size="14" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>Everything that comes in counts as +</tspan></text>
+</g>
+</svg>

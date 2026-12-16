@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 328 248" width="328" height="248" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<line x1="12.0" y1="206.2" x2="264.8" y2="206.2" stroke="#263238" stroke-width="1.8" stroke-linecap="round"/>
+<polygon points="272.0,206.2 263.0,202.4 263.0,210.0" fill="#263238"/>
+<line x1="32.0" y1="226.2" x2="32.0" y2="43.4" stroke="#263238" stroke-width="1.8" stroke-linecap="round"/>
+<polygon points="32.0,36.2 28.2,45.2 35.8,45.2" fill="#263238"/>
+<text x="284.0" y="212.1" font-size="17" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan font-style="italic">x</tspan></text>
+<text x="32.0" y="28.1" font-size="17" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan font-style="italic">y</tspan></text>
+<line x1="32.0" y1="206.2" x2="205.0" y2="85.1" stroke="#1565c0" stroke-width="2.8" stroke-linecap="round"/>
+<polygon points="212.2,80.0 200.6,82.5 205.9,90.1" fill="#1565c0"/>
+<text x="111.8" y="134.3" font-size="17" fill="#1565c0" text-anchor="middle" xml:space="preserve"><tspan font-style="italic">A</tspan></text>
+<line x1="108.0" y1="117.8" x2="118.6" y2="117.8" stroke="#1565c0" stroke-width="1.3" stroke-linecap="round"/>
+<line x1="114.6" y1="115.2" x2="118.6" y2="117.8" stroke="#1565c0" stroke-width="1.3" stroke-linecap="round"/>
+<line x1="114.6" y1="120.4" x2="118.6" y2="117.8" stroke="#1565c0" stroke-width="1.3" stroke-linecap="round"/>
+<line x1="32.0" y1="206.2" x2="203.4" y2="206.2" stroke="#e65100" stroke-width="2.8" stroke-linecap="round" stroke-dasharray="7 5"/>
+<polygon points="212.2,206.2 201.2,201.6 201.2,210.8" fill="#e65100"/>
+<line x1="212.2" y1="206.2" x2="212.2" y2="88.8" stroke="#2e7d32" stroke-width="2.8" stroke-linecap="round" stroke-dasharray="7 5"/>
+<polygon points="212.2,80.0 207.6,91.0 216.8,91.0" fill="#2e7d32"/>
+<polyline points="212.2,195.2 201.2,195.2 201.2,206.2" fill="none" stroke="#263238" stroke-width="1.6"/>
+<text x="122.1" y="232.1" font-size="17" fill="#e65100" text-anchor="middle" xml:space="preserve"><tspan font-style="italic">A</tspan><tspan dy="4.2" font-size="12.2" font-style="italic">x</tspan><tspan dy="-4.2"> = </tspan><tspan font-style="italic">A</tspan><tspan> cos </tspan><tspan font-style="italic">θ</tspan></text>
+<text x="226.2" y="149.0" font-size="17" fill="#2e7d32" text-anchor="start" xml:space="preserve"><tspan font-style="italic">A</tspan><tspan dy="4.2" font-size="12.2" font-style="italic">y</tspan><tspan dy="-4.2"> = </tspan><tspan font-style="italic">A</tspan><tspan> sin </tspan><tspan font-style="italic">θ</tspan></text>
+<path d="M70.0,206.2 A38,38 0 0 0 63.1,184.4" fill="none" stroke="#1565c0" stroke-width="1.8"/>
+<text x="82.5" y="195.6" font-size="15" fill="#1565c0" text-anchor="middle"></text>
+<text x="83.5" y="195.9" font-size="17" fill="#1565c0" text-anchor="middle" xml:space="preserve"><tspan font-style="italic">θ</tspan></text>
+</svg>

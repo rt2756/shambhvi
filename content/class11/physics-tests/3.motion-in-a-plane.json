@@ -1,0 +1,352 @@
+{
+ "title": "3. Motion in a Plane",
+ "tests": [
+  {
+   "q": [
+    {
+     "t": "A boy walks $8\\ \\text{km}$ north and then $6\\ \\text{km}$ west. What is the size of his displacement?",
+     "n": 10,
+     "u": "km",
+     "k": "math.sqrt(8**2+6**2)",
+     "e": "The two legs are at right angles, so $\\sqrt{8^2+6^2} = 10\\ \\text{km}$. The path length is $14\\ \\text{km}$."
+    },
+    {
+     "t": "Which of these is a vector?",
+     "o": [
+      "acceleration",
+      "speed",
+      "time",
+      "path length"
+     ],
+     "e": "Acceleration has a direction and adds by the head-to-tail rule. The other three are complete with a number and a unit."
+    },
+    {
+     "t": "The picture shows $\\vec{A}$ and $\\vec{B}$. What is the size of $\\vec{A}+\\vec{B}$?",
+     "n": 5,
+     "u": "units",
+     "k": "math.sqrt((4-1)**2+(1+3)**2)",
+     "e": "Read the components: $\\vec{A} = 4\\hat{i}+\\hat{j}$ and $\\vec{B} = -\\hat{i}+3\\hat{j}$. The sum is $3\\hat{i}+4\\hat{j}$, of size $\\sqrt{9+16} = 5$.",
+     "img": "assets/img/class11/physics/3/test_vectors.svg",
+     "alt": "Squared grid with two arrows from one point: A goes 4 squares right and 1 up, B goes 1 square left and 3 up"
+    },
+    {
+     "t": "A velocity of $40\\ \\text{m s}^{-1}$ points $30^\\circ$ above the horizontal. What is its vertical component?",
+     "n": 20,
+     "u": "m/s",
+     "k": "40*math.sin(math.pi/6)",
+     "e": "$40\\sin30^\\circ = 20\\ \\text{m s}^{-1}$. The angle is measured from the horizontal, so the vertical part has the $\\sin$."
+    },
+    {
+     "t": "A ball is thrown at a slant. Leave out the air. What is true at the highest point of its path?",
+     "o": [
+      "Its velocity is horizontal and its acceleration is $g$ downwards",
+      "Its velocity and its acceleration are both zero",
+      "Its velocity is zero and its acceleration is $g$ downwards",
+      "Its velocity is horizontal and its acceleration is zero"
+     ],
+     "e": "Only the vertical part of the velocity is zero there. The horizontal part never changes, and gravity acts all the time."
+    },
+    {
+     "t": "A ball rolls off a table $1.25\\ \\text{m}$ high at $3\\ \\text{m s}^{-1}$. How far from the foot of the table does it land? Take $g = 10\\ \\text{m s}^{-2}$.",
+     "n": 1.5,
+     "u": "m",
+     "k": "3*math.sqrt(2*1.25/10)",
+     "e": "Fall: $1.25 = 5t^2$, so $t = 0.5\\ \\text{s}$. Sideways: $3\\times0.5 = 1.5\\ \\text{m}$."
+    },
+    {
+     "t": "A ball is thrown at $30\\ \\text{m s}^{-1}$ at $30^\\circ$ to level ground. How long is it in the air? Take $g = 10\\ \\text{m s}^{-2}$.",
+     "n": 3,
+     "u": "s",
+     "k": "2*30*math.sin(math.pi/6)/10",
+     "e": "The vertical part is $30\\sin30^\\circ = 15\\ \\text{m s}^{-1}$. Up takes $1.5\\ \\text{s}$ and down the same: $3\\ \\text{s}$."
+    },
+    {
+     "t": "A ball is thrown at a fixed speed at $25^\\circ$. Which other angle gives the same range on level ground?",
+     "o": [
+      "$65^\\circ$",
+      "$50^\\circ$",
+      "$75^\\circ$",
+      "$155^\\circ$"
+     ],
+     "e": "The range contains $\\sin\\theta\\cos\\theta$. Going from $\\theta$ to $90^\\circ-\\theta$ only swaps the two factors: $90^\\circ-25^\\circ = 65^\\circ$."
+    },
+    {
+     "t": "A toy car goes round a circle of radius $2\\ \\text{m}$ at a steady $4\\ \\text{m s}^{-1}$. What is its acceleration?",
+     "n": 8,
+     "u": "m/s²",
+     "k": "4**2/2",
+     "e": "$a_c = \\dfrac{v^2}{r} = \\dfrac{16}{2} = 8\\ \\text{m s}^{-2}$, towards the centre."
+    },
+    {
+     "t": "The position of a particle is $\\vec{r} = 3t\\,\\hat{i}+2t^2\\,\\hat{j}$ (m, s). What is its speed at $t = 1\\ \\text{s}$?",
+     "n": 5,
+     "u": "m/s",
+     "k": "math.sqrt(3**2+4**2)",
+     "e": "$\\vec{v} = 3\\hat{i}+4t\\,\\hat{j}$. At $1\\ \\text{s}$: $3\\hat{i}+4\\hat{j}$, of size $5\\ \\text{m s}^{-1}$."
+    }
+   ]
+  },
+  {
+   "q": [
+    {
+     "t": "Two displacements of $6\\ \\text{m}$ and $10\\ \\text{m}$ have an angle of $60^\\circ$ between them. What is the size of their sum?",
+     "n": 14,
+     "u": "m",
+     "k": "math.sqrt(36+100+2*6*10*0.5)",
+     "e": "$\\sqrt{6^2+10^2+2(6)(10)\\cos60^\\circ} = \\sqrt{36+100+60} = \\sqrt{196} = 14\\ \\text{m}$."
+    },
+    {
+     "t": "$\\vec{A} = 4\\hat{i}+3\\hat{j}$ and $\\vec{B} = 6\\hat{i}+c\\,\\hat{j}$ are perpendicular. Find $c$.",
+     "n": -8,
+     "u": "",
+     "k": "-4*6/3",
+     "e": "For perpendicular vectors $A_xB_x+A_yB_y = 0$: $24+3c = 0$, so $c = -8$."
+    },
+    {
+     "t": "A particle moves on the path shown, without air. At which marked point is its speed least?",
+     "o": [
+      "$Q$",
+      "$P$",
+      "$S$",
+      "The speed is the same at all three"
+     ],
+     "img": "assets/img/class11/physics/3/test_path.svg",
+     "alt": "Path of a ball over level ground, with P on the way up, Q at the highest point and S on the way down",
+     "e": "The horizontal part of the velocity is the same everywhere. The vertical part is zero at the top, $Q$, so the total is least there."
+    },
+    {
+     "t": "A ball thrown from level ground rises to $20\\ \\text{m}$ and lands $80\\ \\text{m}$ away. At what angle to the ground was it thrown?",
+     "n": 45,
+     "u": "°",
+     "k": "math.degrees(math.atan(4*20/80))",
+     "e": "$\\tan\\theta = \\dfrac{4H}{R} = \\dfrac{80}{80} = 1$, so $\\theta = 45^\\circ$."
+    },
+    {
+     "t": "A stone is thrown horizontally from a tower at $30\\ \\text{m s}^{-1}$. How fast is it moving $4\\ \\text{s}$ later, if it is still in the air? Take $g = 10\\ \\text{m s}^{-2}$.",
+     "n": 50,
+     "u": "m/s",
+     "k": "math.sqrt(30**2+40**2)",
+     "e": "$v_x = 30$ and $v_y = 40\\ \\text{m s}^{-1}$. Speed $\\sqrt{900+1600} = 50\\ \\text{m s}^{-1}$."
+    },
+    {
+     "t": "The graph shows $v_y$ against $v_x$ for a ball, from launch to landing. How far away does it land? Take $g = 10\\ \\text{m s}^{-2}$.",
+     "n": 75,
+     "u": "m",
+     "k": "15*(2*25/10)",
+     "e": "$v_x = 15$ all the time, and $v_y$ goes from $+25$ to $-25$. At $10\\ \\text{m s}^{-2}$ that takes $5\\ \\text{s}$. Range $15\\times5 = 75\\ \\text{m}$.",
+     "img": "assets/img/class11/physics/3/test_vxvy.svg",
+     "alt": "Axes v x and v y: a vertical line at v x equals 15, from 25 at launch down to minus 25 at landing"
+    },
+    {
+     "t": "A river $80\\ \\text{m}$ wide flows at $3\\ \\text{m s}^{-1}$. A boat that does $5\\ \\text{m s}^{-1}$ in still water goes straight across. How long does it take?",
+     "n": 20,
+     "u": "s",
+     "k": "80/math.sqrt(5**2-3**2)",
+     "e": "Part of the boat's speed cancels the current: across there is only $\\sqrt{25-9} = 4\\ \\text{m s}^{-1}$. $\\dfrac{80}{4} = 20\\ \\text{s}$."
+    },
+    {
+     "t": "The speed of a particle on a circle is doubled and the radius is halved. Its centripetal acceleration becomes how many times as large?",
+     "n": 8,
+     "u": "times",
+     "k": "2**2/0.5",
+     "e": "$a_c = \\dfrac{v^2}{r}$: $2^2 = 4$ from the speed and $2$ from the radius, so $8$ times."
+    },
+    {
+     "t": "A particle goes once round a circle at a steady speed $v$. During half a turn, the size of the change of its velocity is",
+     "o": [
+      "$2v$",
+      "zero",
+      "$v$",
+      "$\\sqrt{2}\\,v$"
+     ],
+     "e": "After half a turn the velocity points the opposite way. $-\\vec{v}-\\vec{v} = -2\\vec{v}$, of size $2v$. The change of <b>speed</b> is zero."
+    },
+    {
+     "t": "A particle starts at the origin with velocity $4\\hat{j}\\ \\text{m s}^{-1}$ and has a constant acceleration $6\\hat{i}-2\\hat{j}\\ \\text{m s}^{-2}$. What is $x$ when it crosses the $x$-axis again?",
+     "n": 48,
+     "u": "m",
+     "k": "0.5*6*(2*4/2)**2",
+     "e": "$y = 4t-t^2 = 0$ again at $t = 4\\ \\text{s}$. Then $x = \\tfrac{1}{2}(6)(16) = 48\\ \\text{m}$."
+    }
+   ]
+  },
+  {
+   "q": [
+    {
+     "t": "A man running east at $6\\ \\text{m s}^{-1}$ feels rain coming straight down. When he stands still, it comes at $45^\\circ$ to the vertical. What is the rain's speed over the ground? Give 1 decimal place.",
+     "n": 8.5,
+     "tol": 0.05,
+     "u": "m/s",
+     "k": "math.sqrt(6**2+6**2)",
+     "e": "Running, no sideways part is left: the rain moves east at $6\\ \\text{m s}^{-1}$ too. At $45^\\circ$ its downward part is also $6$. Speed $6\\sqrt{2} = 8.5\\ \\text{m s}^{-1}$."
+    },
+    {
+     "t": "$A$ and $B$ move at steady velocities, as shown. What is the least distance between them?",
+     "n": 40,
+     "u": "m",
+     "k": "50*4/5",
+     "e": "Ride on $A$: $\\vec{v}_{BA} = -4\\hat{i}-3\\hat{j}$, of size $5$. $B$ starts $50\\ \\text{m}$ away, along $+y$. The perpendicular distance from $A$ to the line of $B$ is $50\\times\\dfrac{4}{5} = 40\\ \\text{m}$.",
+     "img": "assets/img/class11/physics/3/test_relative.svg",
+     "alt": "A at the origin moving right at 4 metres per second; B 50 metres straight above A, moving down at 3 metres per second"
+    },
+    {
+     "t": "The path of a ball is $y = x-\\dfrac{x^2}{40}$ (metres, $y$ up). What was its launch speed? Take $g = 10\\ \\text{m s}^{-2}$.",
+     "n": 20,
+     "u": "m/s",
+     "k": "math.sqrt(10*40)",
+     "e": "The slope at the start is $1$, so $\\theta = 45^\\circ$. It lands where $y = 0$: $R = 40\\ \\text{m}$. At $45^\\circ$, $R = \\dfrac{v_0^2}{g}$, so $v_0 = \\sqrt{400} = 20\\ \\text{m s}^{-1}$."
+    },
+    {
+     "t": "A ball is thrown at $20\\ \\text{m s}^{-1}$ at $53.13^\\circ$ to the horizontal ($\\sin = 0.8$). After how long is its velocity perpendicular to its launch velocity? Take $g = 10\\ \\text{m s}^{-2}$.",
+     "n": 2.5,
+     "u": "s",
+     "k": "20/(10*0.8)",
+     "e": "$\\vec{v}_0 = (12,\\ 16)$ and $\\vec{v} = (12,\\ 16-10t)$. Right angle: $144+16(16-10t) = 0$, so $t = \\dfrac{400}{160} = 2.5\\ \\text{s}$. It is still in the air, since $T_f = 3.2\\ \\text{s}$."
+    },
+    {
+     "t": "A car on a bend of radius $100\\ \\text{m}$ has a speed of $20\\ \\text{m s}^{-1}$, and its speed is falling at $3\\ \\text{m s}^{-2}$. What is the size of its acceleration?",
+     "n": 5,
+     "u": "m/s²",
+     "k": "math.sqrt(3**2+(20**2/100)**2)",
+     "e": "To the centre: $\\dfrac{400}{100} = 4$. Backwards along the path: $3$. They are perpendicular: $\\sqrt{16+9} = 5\\ \\text{m s}^{-2}$."
+    },
+    {
+     "t": "A river flows at $u$ and a swimmer can do $v<u$ in still water. Which statement is true?",
+     "o": [
+      "The swimmer can still cross in a time $\\dfrac{d}{v}$, where $d$ is the width",
+      "The swimmer can't reach the other bank",
+      "The swimmer can land exactly opposite by pointing far enough upstream",
+      "The least drift is zero"
+     ],
+     "e": "Only the part of $v$ across the river matters for crossing, and the current doesn't touch it. But $\\sin\\alpha = \\dfrac{u}{v}$ would be more than 1, so landing exactly opposite is impossible and some drift always remains."
+    },
+    {
+     "t": "Two balls are thrown from the same point at the same moment, one at $10\\ \\text{m s}^{-1}$ straight up and one at $10\\ \\text{m s}^{-1}$ horizontally, from a high tower. How far apart are they after $2\\ \\text{s}$? Give 1 decimal place.",
+     "n": 28.3,
+     "tol": 0.1,
+     "u": "m",
+     "k": "2*math.sqrt(10**2+10**2)",
+     "e": "Gravity cancels in the difference. The relative velocity is $(10,\\ -10)$, steady, of size $14.14\\ \\text{m s}^{-1}$. In $2\\ \\text{s}$: $28.3\\ \\text{m}$."
+    },
+    {
+     "t": "A ball thrown from level ground just clears two posts, each $8\\ \\text{m}$ high, at $10\\ \\text{m}$ and $40\\ \\text{m}$ from the start. What is the $\\tan$ of the launch angle?",
+     "n": 1,
+     "u": "",
+     "k": "8*50/(10*40)",
+     "e": "Equal heights at $10$ and $40$: the range is $10+40 = 50\\ \\text{m}$. $8 = 10\\tan\\theta\\left(1-\\dfrac{10}{50}\\right) = 8\\tan\\theta$, so $\\tan\\theta = 1$."
+    },
+    {
+     "t": "A runner goes round the track shown at a steady $7\\ \\text{m s}^{-1}$. Find the size of the <b>average acceleration</b> between $B$ and $C$. Take $\\pi = \\dfrac{22}{7}$ and give 2 decimal places.",
+     "n": 0.89,
+     "tol": 0.02,
+     "u": "m/s²",
+     "k": "2*7/((22/7)*35/7)",
+     "e": "The half circle is $\\tfrac{22}{7}\\times35 = 110\\ \\text{m}$ long and takes $\\tfrac{110}{7} = 15.7\\ \\text{s}$. The velocity turns round: its change is $14\\ \\text{m s}^{-1}$. $\\tfrac{14}{15.7} = 0.89\\ \\text{m s}^{-2}$. (At each instant it is $\\tfrac{49}{35} = 1.4$, but the direction turns.)",
+     "img": "assets/img/class11/physics/3/test_track.svg",
+     "alt": "Running track: straight from A to B, 100 metres long, a half circle of radius 35 metres from B to C, a straight from C to D and a half circle back to A"
+    },
+    {
+     "t": "A ball is thrown horizontally at $20\\ \\text{m s}^{-1}$ from a tower. It lands at the foot of a slope of $45^\\circ$ and hits the slope squarely (at right angles). How high is the tower? Take $g = 10\\ \\text{m s}^{-2}$.",
+     "n": 20,
+     "u": "m",
+     "k": "(20*math.tan(math.pi/4))**2/20",
+     "e": "To hit squarely, the velocity must be perpendicular to the slope, so it points $45^\\circ$ below the horizontal. Then $v_y = v_x = 20\\ \\text{m s}^{-1}$, and $h = \\dfrac{20^2}{2\\times10} = 20\\ \\text{m}$.",
+     "img": "assets/img/class11/physics/3/test_drop.svg",
+     "alt": "A ball leaves the top of a tower of height h horizontally and lands at the foot of a slope that rises at 45 degrees away from the tower"
+    }
+   ]
+  },
+  {
+   "q": [
+    {
+     "t": "A ball is thrown from level ground at speed $v_0$ and angle $\\theta$ (not $90^\\circ$), without air. Which statements about the radius of curvature $\\rho$ of its path are true?",
+     "o": [
+      "$\\rho$ is least at the highest point",
+      "At the highest point $\\rho = \\dfrac{v_0^2\\cos^2\\theta}{g}$",
+      "Just after launch $\\rho = \\dfrac{v_0^2}{g\\cos\\theta}$",
+      "$\\rho$ is the same at all points of the path"
+     ],
+     "m": 3,
+     "e": "If the path makes an angle $\\psi$ with the horizontal, $v = \\dfrac{v_0\\cos\\theta}{\\cos\\psi}$ and $a_n = g\\cos\\psi$. So $\\rho = \\dfrac{v_0^2\\cos^2\\theta}{g\\cos^3\\psi}$. It is least for $\\psi = 0$, the top, where $\\cos\\psi = 1$. At launch $\\psi = \\theta$, which gives $\\dfrac{v_0^2}{g\\cos\\theta}$."
+    },
+    {
+     "t": "Two balls are thrown from one point at the same moment, in the same vertical plane and to the same side. Both have speed $20\\ \\text{m s}^{-1}$. One goes at $30^\\circ$ and the other at $60^\\circ$ to the horizontal. Take $g = 10\\ \\text{m s}^{-2}$. Which statements are true while both are in the air?",
+     "o": [
+      "The distance between them grows at a steady rate",
+      "The line joining them always makes $45^\\circ$ with the horizontal",
+      "At one moment their velocities are at right angles",
+      "At one moment after the throw they are at the same height"
+     ],
+     "m": 2,
+     "e": "Both have the same acceleration, so their relative velocity never changes. It is $20\\cos60^\\circ-20\\cos30^\\circ = -7.32$ across and $20\\sin60^\\circ-20\\sin30^\\circ = +7.32$ up. The gap grows at $10.4\\ \\text{m s}^{-1}$ along a line at $45^\\circ$, and its height $7.32\\,t$ is never zero again. For a right angle, $173.2+(10-10t)(17.32-10t) = 0$, or $100t^2-273.2t+346.4 = 0$. This has no real root."
+    },
+    {
+     "t": "Find $\\beta$ in degrees.",
+     "n": 45,
+     "tol": 0.5,
+     "u": "°",
+     "k": "math.degrees(math.atan(1/(2*0.5)))",
+     "e": "To hit at right angles, the velocity <b>along</b> the slope must be zero on landing. The flight lasts $T = \\tfrac{2v_0\\sin\\beta}{g\\cos\\alpha}$. So $v_0\\cos\\beta = g\\sin\\alpha\\,T = 2v_0\\sin\\beta\\tan\\alpha$, and $\\tan\\beta = \\tfrac{1}{2\\tan\\alpha} = 1$.",
+     "p": "A long smooth slope rises at an angle $\\alpha$ with $\\tan\\alpha = \\tfrac{1}{2}$. A ball is thrown up it from its foot at $20\\ \\text{m s}^{-1}$, at an angle $\\beta$ to the slope. It hits the slope <b>at right angles</b> and bounces without losing speed. Take $g = 10\\ \\text{m s}^{-2}$ and leave out the air. (The figure isn't to scale.)",
+     "pn": 3,
+     "pimg": "assets/img/class11/physics/3/test_slope.svg",
+     "palt": "A slope at angle alpha to the horizontal; the launch velocity v 0 leaves its foot at angle beta above the slope"
+    },
+    {
+     "t": "How far up the slope does it hit? Give 1 decimal place.",
+     "n": 22.4,
+     "tol": 0.1,
+     "u": "m",
+     "k": "(20*math.cos(math.pi/4))**2/(2*10/math.sqrt(5))",
+     "e": "Along the slope it slows from $20\\cos45^\\circ$ to zero at $g\\sin\\alpha$. From $\\tan\\alpha = \\tfrac{1}{2}$, $\\sin\\alpha = \\tfrac{1}{\\sqrt{5}} = 0.447$. So the distance is $\\tfrac{(20\\cos45^\\circ)^2}{2\\times4.47} = \\tfrac{200}{8.94} = 22.4\\ \\text{m}$."
+    },
+    {
+     "t": "How long after the throw is the ball back at the foot of the slope? Give 2 decimal places.",
+     "n": 6.32,
+     "tol": 0.03,
+     "u": "s",
+     "k": "2*2*20*math.sin(math.pi/4)/(10*2/math.sqrt(5))",
+     "e": "It hits at right angles and keeps its speed, so it goes straight back along its own path, like a film run backwards. Each way takes $\\tfrac{2v_0\\sin\\beta}{g\\cos\\alpha} = \\tfrac{28.28}{8.94} = 3.16\\ \\text{s}$. Both together take $6.32\\ \\text{s}$."
+    },
+    {
+     "t": "A tower is $40\\ \\text{m}$ high. A slope of $45^\\circ$ begins $20\\ \\text{m}$ from its foot and rises away from it. At what speed must a ball be thrown horizontally from the top of the tower to hit the slope at right angles? Take $g = 10\\ \\text{m s}^{-2}$.",
+     "n": 20,
+     "u": "m/s",
+     "k": "math.sqrt((40+20)*10/1.5)",
+     "e": "At right angles to the slope the velocity points $45^\\circ$ below the horizontal, so $v_y = v$ and $t = \\tfrac{v}{g}$. By then $x = \\tfrac{v^2}{g}$ and the ball has fallen $\\tfrac{v^2}{2g}$. On the slope the height is $x-20$, so $40-\\tfrac{v^2}{20} = \\tfrac{v^2}{10}-20$. This gives $v^2 = 400$ and $v = 20\\ \\text{m s}^{-1}$. The ball hits $40\\ \\text{m}$ from the tower, $20\\ \\text{m}$ up.",
+     "img": "assets/img/class11/physics/3/test_tower.svg",
+     "alt": "A tower 40 metres high; a slope of 45 degrees begins 20 metres from its foot; the ball leaves the top horizontally and hits the slope part of the way up at a right angle"
+    },
+    {
+     "t": "A river is $60\\ \\text{m}$ wide. Its current is zero at the banks and grows evenly to $3\\ \\text{m s}^{-1}$ in the middle. A swimmer who does $2.5\\ \\text{m s}^{-1}$ in still water keeps pointing in one fixed direction and lands exactly opposite the start. How long does the crossing take?",
+     "n": 30,
+     "u": "s",
+     "k": "60/math.sqrt(2.5**2-1.5**2)",
+     "e": "The part of the velocity across the river is steady, so equal widths take equal times. The average current is then the average height of a triangle, $1.5\\ \\text{m s}^{-1}$. To come out opposite, the upstream part must be $1.5\\ \\text{m s}^{-1}$. Across: $\\sqrt{2.5^2-1.5^2} = 2\\ \\text{m s}^{-1}$, so $\\tfrac{60}{2} = 30\\ \\text{s}$. The path itself is not straight: the swimmer is first upstream of the straight line and is then brought back."
+    },
+    {
+     "t": "A particle moves on a circle of radius $2\\ \\text{m}$. It slows down so that the tangential and normal parts of its acceleration are always equal in size. Its speed is $4\\ \\text{m s}^{-1}$ at $t = 0$. When is it $1\\ \\text{m s}^{-1}$?",
+     "n": 1.5,
+     "u": "s",
+     "k": "2*(1-F(1,4))",
+     "e": "The sizes are equal, so $\\tfrac{dv}{dt} = -\\tfrac{v^2}{r}$. Then $-\\tfrac{dv}{v^2} = \\tfrac{dt}{r}$, and adding up gives $\\tfrac{1}{v}-\\tfrac{1}{4} = \\tfrac{t}{2}$. For $v = 1$: $t = 2\\times\\tfrac{3}{4} = 1.5\\ \\text{s}$."
+    },
+    {
+     "t": "Three insects sit at the corners of an equilateral triangle of side $6\\ \\text{cm}$. They start together, and each crawls at $2\\ \\text{cm s}^{-1}$, always straight towards the next one. After how long do they meet?",
+     "n": 2,
+     "u": "s",
+     "k": "6/(2+2*0.5)",
+     "e": "By symmetry the triangle stays equilateral. Along the line joining two of them, the chaser moves at $2$ and the other comes <b>towards</b> the chaser with $2\\cos60^\\circ = 1$. The side shrinks at $3\\ \\text{cm s}^{-1}$: $\\dfrac{6}{3} = 2\\ \\text{s}$."
+    },
+    {
+     "t": "A wall $12\\ \\text{m}$ high stands $9\\ \\text{m}$ from a thrower on level ground. A ball is thrown from ground level at the <b>least</b> speed that can take it just over the wall. How far behind the wall does it land? Give 1 decimal place. Take $g = 10\\ \\text{m s}^{-2}$.",
+     "n": 7.2,
+     "tol": 0.05,
+     "u": "m",
+     "k": "9*12/math.hypot(9,12)",
+     "e": "At the least speed the top of the wall is at the very edge of what can be reached: $12 = \\tfrac{v^2}{20}-\\tfrac{10\\times81}{2v^2}$, or $v^4-240v^2-8100 = 0$, so $v^2 = 270$. The angle there has $\\tan\\theta = \\tfrac{v^2}{gx} = \\tfrac{270}{90} = 3$. So $\\sin2\\theta = \\tfrac{2\\times3}{1+9} = 0.6$ and the range is $27\\times0.6 = 16.2\\ \\text{m}$. Behind the wall: $16.2-9 = 7.2\\ \\text{m}$."
+    }
+   ]
+  }
+ ]
+}

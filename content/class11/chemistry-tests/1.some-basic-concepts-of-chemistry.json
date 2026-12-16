@@ -1,0 +1,371 @@
+{
+ "title": "1. Some Basic Concepts of Chemistry",
+ "tests": [
+  {
+   "q": [
+    {
+     "t": "Which of these is a homogeneous mixture?",
+     "o": [
+      "brass",
+      "ozone",
+      "distilled water",
+      "sand with salt"
+     ],
+     "e": "Brass is copper and zinc mixed evenly, in a ratio that can change. Ozone is an element, distilled water is a compound, and sand with salt has parts you can tell apart."
+    },
+    {
+     "t": "How many significant figures does 0.02050 have?",
+     "o": [
+      "4",
+      "3",
+      "5",
+      "6"
+     ],
+     "e": "The zeros in front only place the decimal point. The 2, the zero between 2 and 5, the 5 and the final zero all count: 4."
+    },
+    {
+     "t": "Add $15.25\\ \\text{g} + 0.4\\ \\text{g} + 3.125\\ \\text{g}$ and give the answer to the correct number of figures.",
+     "o": [
+      "18.8 g",
+      "18.78 g",
+      "18.775 g",
+      "19 g"
+     ],
+     "e": "The sum is 18.775 g. For addition, keep as many decimal <em>places</em> as the number with the fewest: 0.4 has one. So 18.8 g.",
+     "k": "round(15.25+0.4+3.125,1)"
+    },
+    {
+     "t": "Which pair can be used to show the law of multiple proportions?",
+     "o": [
+      "$\\ce{SO2}$ and $\\ce{SO3}$",
+      "$\\ce{H2O}$ and $\\ce{H2S}$",
+      "NaCl and KCl",
+      "$\\ce{O2}$ and $\\ce{O3}$"
+     ],
+     "e": "The law needs two or more <em>compounds</em> of the <em>same two</em> elements. For 32 g of sulphur, $\\ce{SO2}$ and $\\ce{SO3}$ have 32 g and 48 g of oxygen: 2 : 3. $\\ce{O2}$ and $\\ce{O3}$ are elements."
+    },
+    {
+     "t": "How many moles are there in 8.8 g of $\\ce{CO2}$?",
+     "n": 0.2,
+     "k": "F('8.8')/44",
+     "e": "$n = \\dfrac{8.8}{44} = 0.20\\ \\text{mol}$.",
+     "u": "mol"
+    },
+    {
+     "t": "How many oxygen atoms are there in 0.50 mol of $\\ce{H2SO4}$?",
+     "o": [
+      "$1.2\\times10^{24}$",
+      "$3.0\\times10^{23}$",
+      "$6.0\\times10^{23}$",
+      "$2.4\\times10^{24}$"
+     ],
+     "e": "Each molecule has 4 O atoms, so there are $0.50\\times4 = 2.0\\ \\text{mol}$ of O atoms. $2.0\\times6.022\\times10^{23} = 1.2\\times10^{24}$."
+    },
+    {
+     "t": "What is the mass per cent of nitrogen in ammonium nitrate, $\\ce{NH4NO3}$? (N = 14, H = 1, O = 16)",
+     "n": 35,
+     "k": "F(28,80)*100",
+     "e": "$M = 28+4+48 = 80$. Both N atoms count, also the one in $\\ce{NO3-}$: $\\dfrac{28}{80}\\times100 = 35\\%$.",
+     "u": "%"
+    },
+    {
+     "t": "What is the empirical formula of $\\ce{C4H10O2}$?",
+     "o": [
+      "$\\ce{C2H5O}$",
+      "$\\ce{C4H10O2}$",
+      "$\\ce{CH2O}$",
+      "$\\ce{C2H5O2}$"
+     ],
+     "e": "4, 10 and 2 can all be divided by 2, giving 2, 5 and 1. That can't be made any simpler."
+    },
+    {
+     "t": "How many moles of $\\ce{O2}$ are needed to burn 2 mol of propane, $\\ce{C3H8}$, completely?",
+     "n": 10,
+     "k": "2*(3+8/4)",
+     "e": "$\\ce{C3H8 + 5O2 -> 3CO2 + 4H2O}$. Each mole needs 5 mol of $\\ce{O2}$, so 2 mol needs 10.",
+     "u": "mol"
+    },
+    {
+     "t": "4.0 g of NaOH ($M = 40\\ \\text{g mol}^{-1}$) is dissolved and made up to 250 mL. What is the molarity?",
+     "n": 0.4,
+     "k": "F(4,40)/F(250,1000)",
+     "e": "$\\dfrac{4.0}{40} = 0.10\\ \\text{mol}$ in $0.250\\ \\text{L}$, so $\\dfrac{0.10}{0.250} = 0.40\\ \\text{M}$.",
+     "u": "M"
+    }
+   ]
+  },
+  {
+   "q": [
+    {
+     "t": "Round 4.75 and 4.85 to two significant figures. Use the rule for a final digit that is exactly 5.",
+     "o": [
+      "4.8 and 4.8",
+      "4.8 and 4.9",
+      "4.7 and 4.8",
+      "4.7 and 4.9"
+     ],
+     "e": "When the digit dropped is exactly 5, the digit before it becomes <em>even</em>. In 4.75 the 7 is odd, so it goes up to 8. In 4.85 the 8 is already even, so it stays."
+    },
+    {
+     "t": "The box is drawn before the reaction $\\ce{A + B2 -> AB2}$ starts. What is in it when the reaction is complete?",
+     "o": [
+      "4 $\\ce{AB2}$ and 2 $\\ce{B2}$ molecules",
+      "6 $\\ce{AB2}$ molecules only",
+      "4 $\\ce{AB2}$ molecules only",
+      "4 $\\ce{AB2}$ molecules and 2 A atoms"
+     ],
+     "e": "There are 4 A and 6 $\\ce{B2}$, and they react in equal numbers, so A runs out first, after making 4 $\\ce{AB2}$. Two $\\ce{B2}$ are left.",
+     "img": "assets/img/class11/chemistry/1/t_mixture.svg",
+     "alt": "A box holding single orange atoms A and pairs of blue atoms, B2 molecules"
+    },
+    {
+     "t": "Boron has two isotopes, with masses 10.0 u and 11.0 u. Its average atomic mass is 10.8 u. What percentage of boron atoms are the lighter isotope?",
+     "n": 20,
+     "k": "(F(11)-F('10.8'))/(11-10)*100",
+     "e": "Let the fraction be $x$: $10.0x+11.0(1-x) = 10.8$, so $x = 0.20$. The average is closer to 11, so the heavier isotope must be the more common.",
+     "u": "%"
+    },
+    {
+     "t": "In a solution in water, the mole fraction of the solute is 0.10. Find its molality.",
+     "n": 6.17,
+     "k": "0.10/(0.90*18.0/1000)",
+     "e": "Take 1 mol in total: 0.10 mol of solute and 0.90 mol of water, which is $0.90\\times18.0 = 16.2\\ \\text{g} = 0.0162\\ \\text{kg}$. Molality $= \\dfrac{0.10}{0.0162} = 6.2\\ \\text{m}$.",
+     "u": "mol/kg",
+     "tol": 0.05
+    },
+    {
+     "t": "24.5 g of $\\ce{KClO3}$ ($M = 122.5\\ \\text{g mol}^{-1}$) is fully decomposed: $\\ce{2KClO3 -> 2KCl + 3O2}$. What volume of $\\ce{O2}$ forms at STP ($22.7\\ \\text{L mol}^{-1}$)?",
+     "n": 6.81,
+     "k": "F('24.5')/F('122.5')*F(3,2)*F('22.7')",
+     "e": "$n(\\ce{KClO3}) = 0.200$. $n(\\ce{O2}) = \\frac{3}{2}\\times0.200 = 0.300$. Volume $= 0.300\\times22.7 = 6.81\\ \\text{L}$.",
+     "u": "L",
+     "tol": 0.03
+    },
+    {
+     "t": "Which sample has the most atoms?",
+     "o": [
+      "8.0 g of $\\ce{CH4}$",
+      "9.0 g of $\\ce{H2O}$",
+      "22 g of $\\ce{CO2}$",
+      "14 g of $\\ce{N2}$"
+     ],
+     "e": "All four are 0.50 mol of molecules. So the one with the most atoms per molecule wins: $\\ce{CH4}$ has 5, the others have 3, 3 and 2."
+    },
+    {
+     "t": "5.00 g of limestone gives 1.76 g of $\\ce{CO2}$ when heated strongly: $\\ce{CaCO3 -> CaO + CO2}$. The impurities don't change. Find the percentage purity.",
+     "n": 80,
+     "k": "F('1.76')/44*100/5*100",
+     "e": "$n(\\ce{CO2}) = \\dfrac{1.76}{44.0} = 0.0400$, so there was $0.0400\\times100 = 4.00\\ \\text{g}$ of $\\ce{CaCO3}$. $\\dfrac{4.00}{5.00}\\times100 = 80.0\\%$.",
+     "u": "%",
+     "tol": 0.1
+    },
+    {
+     "t": "100 mL of $0.50\\ \\text{M}$ NaCl is mixed with 300 mL of $0.10\\ \\text{M}$ NaCl. The volumes add. What is the new molarity?",
+     "n": 0.2,
+     "k": "F(100*50+300*10,400*100)",
+     "e": "Add the moles and add the volumes: $\\dfrac{50+30}{400} = 0.20\\ \\text{M}$. The plain average, 0.30, is wrong because the volumes are unequal.",
+     "u": "M"
+    },
+    {
+     "t": "50 mL of $0.20\\ \\text{M}$ $\\ce{AlCl3}$ is diluted with water to 100 mL. Taking $\\ce{AlCl3}$ as fully split into ions, what is $[\\ce{Cl-}]$ now?",
+     "n": 0.3,
+     "k": "F(50*20*3,100*100)",
+     "e": "Each $\\ce{AlCl3}$ gives 3 $\\ce{Cl-}$: $0.60\\ \\text{M}$ before dilution. Doubling the volume halves it: $0.30\\ \\text{M}$.",
+     "u": "M"
+    },
+    {
+     "t": "An oxide $\\ce{M2O3}$ contains 47.1% oxygen by mass. What is the atomic mass of M, to the nearest whole number?",
+     "n": 27,
+     "k": "round((48/0.471-48)/2)",
+     "e": "One mole of oxide has 48 g of O, and this is 47.1%. So the molar mass is $\\dfrac{48}{0.471} = 101.9$. Two M atoms weigh $101.9-48 = 53.9$, so one is 27 (aluminium).",
+     "u": "u"
+    }
+   ]
+  },
+  {
+   "q": [
+    {
+     "t": "10 mL of a gaseous hydrocarbon is sparked with excess oxygen. On cooling back to room temperature there is a contraction of 35 mL. KOH then absorbs 40 mL. The hydrocarbon is",
+     "o": [
+      "$\\ce{C4H10}$",
+      "$\\ce{C4H8}$",
+      "$\\ce{C3H8}$",
+      "$\\ce{C4H6}$"
+     ],
+     "e": "$\\ce{CO2}$ is 40 mL from 10 mL, so there are 4 C. The contraction is $1+\\frac{y}{4}$ volumes for each volume of gas: $1+\\frac{y}{4} = 3.5$, so $y = 10$."
+    },
+    {
+     "t": "$0.50\\ \\text{M}$ $\\ce{H2SO4}$ is run into 40 mL of $\\ce{BaCl2}$ solution and the mass of $\\ce{BaSO4}$ is plotted. What is the molarity of the $\\ce{BaCl2}$?",
+     "n": 0.25,
+     "k": "F(20*50,40*100)",
+     "e": "At the corner of the graph the two are in exactly the right ratio, 1 : 1. That is at 20 mL of acid, or $20\\times0.50 = 10\\ \\text{mmol}$. So $\\dfrac{10\\ \\text{mmol}}{40\\ \\text{mL}} = 0.25\\ \\text{M}$. (The height agrees: $\\dfrac{2.33}{233} = 0.010\\ \\text{mol}$.)",
+     "u": "M",
+     "img": "assets/img/class11/chemistry/1/t_graph.svg",
+     "alt": "A graph of mass of barium sulphate against volume of sulphuric acid: it rises in a straight line to 2.33 grams at 20 mL, then is level"
+    },
+    {
+     "t": "1.915 g of a mixture of NaCl ($M = 58.5$) and KCl ($M = 74.5$) gives 4.305 g of AgCl ($M = 143.5$) with excess $\\ce{AgNO3}$. Find the mass per cent of NaCl.",
+     "n": 61.1,
+     "k": "(74.5*4.305/143.5-1.915)/(74.5-58.5)*58.5/1.915*100",
+     "e": "Total chloride: $\\dfrac{4.305}{143.5} = 0.0300\\ \\text{mol}$. Let $x$ be the moles of NaCl: $58.5x+74.5(0.0300-x) = 1.915$, so $x = 0.0200$. Mass $= 1.17\\ \\text{g}$, which is 61.1%.",
+     "u": "%",
+     "tol": 0.6
+    },
+    {
+     "t": "All the sulphur in 120 g of pure $\\ce{FeS2}$ ($M = 120\\ \\text{g mol}^{-1}$) is turned into $\\ce{H2SO4}$ in three steps, through $\\ce{SO2}$ and $\\ce{SO3}$. Each step has a yield of 90.0%. What mass of $\\ce{H2SO4}$ ($M = 98.0$) is made?",
+     "n": 143,
+     "k": "2*0.9**3*98.0",
+     "e": "Follow the sulphur: 1 mol of $\\ce{FeS2}$ has 2 mol of S, so at best 2 mol of $\\ce{H2SO4}$. Yields multiply: $0.900^3 = 0.729$. Mass $= 2\\times0.729\\times98.0 = 143\\ \\text{g}$.",
+     "u": "g",
+     "tol": 1
+    },
+    {
+     "t": "A 4.00 molal solution of $\\ce{H2SO4}$ ($M = 98.0$) in water has a density of $1.16\\ \\text{g mL}^{-1}$. What is its molarity?",
+     "n": 3.33,
+     "k": "4.00/((1000+4*98.0)/1.16/1000)",
+     "e": "Take 1000 g of water with 4.00 mol (392 g) of acid. The solution weighs 1392 g, so its volume is $\\dfrac{1392}{1.16} = 1200\\ \\text{mL}$. $\\dfrac{4.00}{1.200} = 3.33\\ \\text{M}$.",
+     "u": "M",
+     "tol": 0.02
+    },
+    {
+     "t": "Which samples contain exactly one mole of oxygen <b>atoms</b>? (H = 1, C = 12, O = 16)",
+     "o": [
+      "18 g of water",
+      "22 g of carbon dioxide",
+      "16 g of ozone, $\\ce{O3}$",
+      "16 g of methanol, $\\ce{CH3OH}$"
+     ],
+     "e": "Water: $\\frac{18}{18} = 1$ molecule-mole with 1 O. $\\ce{CO2}$: $\\frac{22}{44} = 0.5$ with 2 O. Ozone: 16 g of oxygen atoms, however they are joined, is 1 mol of O atoms. Methanol: $\\frac{16}{32} = 0.5$ with 1 O, so only half a mole.",
+     "m": 3
+    },
+    {
+     "t": "1.00 g of impure $\\ce{NH4Cl}$ is boiled with 50.0 mL of $0.500\\ \\text{M}$ NaOH until no more ammonia comes off: $\\ce{NH4Cl + NaOH -> NaCl + NH3 + H2O}$. The NaOH left needs 22.0 mL of $0.500\\ \\text{M}$ HCl. Find the percentage of $\\ce{NH4Cl}$ ($M = 53.5$).",
+     "n": 74.9,
+     "k": "(50.0-22.0)*0.5*53.5/1000/1.00*100",
+     "e": "NaOH at the start 25.0 mmol, left 11.0 mmol, used 14.0 mmol. That is also the $\\ce{NH4Cl}$: $14.0\\times53.5 = 749\\ \\text{mg}$, so 74.9%.",
+     "u": "%",
+     "tol": 0.2
+    },
+    {
+     "t": "$\\ce{Al4C3 + 12H2O -> 4Al(OH)3 + 3CH4}$. 14.4 g of $\\ce{Al4C3}$ ($M = 144$) is mixed with 18.0 g of water. What mass of methane can form?",
+     "n": 4,
+     "k": "min(14.4/144,18.0/18/12)*3*16",
+     "e": "$\\ce{Al4C3}$: 0.100 mol ÷ 1 = 0.100. Water: 1.00 mol ÷ 12 = 0.0833. Water limits, although there are ten times as many moles of it. $\\ce{CH4}$: $0.0833\\times3 = 0.250\\ \\text{mol} = 4.00\\ \\text{g}$.",
+     "u": "g",
+     "tol": 0.01
+    },
+    {
+     "t": "1.18 g of a solid organic acid burns to give 1.76 g of $\\ce{CO2}$ and 0.54 g of $\\ce{H2O}$ and nothing else. Another 1.18 g needs 20.0 mL of $1.00\\ \\text{M}$ NaOH for complete neutralisation. Each molecule has <b>two</b> acidic H atoms. What is its molecular formula? (H = 1, C = 12, O = 16)",
+     "o": [
+      "$\\ce{C4H6O4}$",
+      "$\\ce{C2H3O2}$",
+      "$\\ce{C3H4O4}$",
+      "$\\ce{C8H12O8}$"
+     ],
+     "e": "Burning: C $\\frac{1.76}{44} = 0.040\\ \\text{mol}$, H $2\\times\\frac{0.54}{18} = 0.060\\ \\text{mol}$. Oxygen is the rest: $1.18-0.48-0.06 = 0.64\\ \\text{g}$, or 0.040 mol. The ratio 2 : 3 : 2 gives only the empirical formula $\\ce{C2H3O2}$ (59). Titration: 20.0 mmol of NaOH means 10.0 mmol of acid, so $M = \\dfrac{1.18}{0.0100} = 118$, twice 59: $\\ce{C4H6O4}$."
+    },
+    {
+     "t": "30 mL of $0.10\\ \\text{M}$ $\\ce{AgNO3}$ is mixed with 20 mL of $0.20\\ \\text{M}$ NaCl. Taking AgCl as insoluble, what is $[\\ce{Cl-}]$ in the final solution?",
+     "n": 0.02,
+     "k": "F(20*20-30*10,100*50)",
+     "e": "$\\ce{Ag+}$ 3.0 mmol, $\\ce{Cl-}$ 4.0 mmol. They react one to one, so 1.0 mmol of $\\ce{Cl-}$ is left, in 50 mL: $0.020\\ \\text{M}$.",
+     "u": "M"
+    }
+   ]
+  },
+  {
+   "q": [
+    {
+     "t": "At R the solid is filtered off. More of the same limewater is added to the clear solution until $\\ce{Ca(HCO3)2 + Ca(OH)2 -> 2CaCO3 + 2H2O}$ is just complete. How many mL of limewater does this take?",
+     "n": 240,
+     "k": "(20-8)/F(20,400)",
+     "e": "The line turns at 20 mmol because the $\\ce{Ca(OH)2}$ has just run out, so the limewater is $\\dfrac{20\\ \\text{mmol}}{400\\ \\text{mL}} = 0.050\\ \\text{M}$. At R, 8 of the 20 mmol of calcium is solid, so 12 mmol is dissolved as $\\ce{Ca(HCO3)2}$. That needs 12 mmol of $\\ce{Ca(OH)2}$: $\\dfrac{12}{0.050} = 240\\ \\text{mL}$.",
+     "u": "mL",
+     "tol": 1,
+     "p": "$\\ce{CO2}$ is passed slowly into 400 mL of limewater. First $\\ce{Ca(OH)2 + CO2 -> CaCO3 + H2O}$ goes to completion. More $\\ce{CO2}$ then dissolves the solid: $\\ce{CaCO3 + CO2 + H2O -> Ca(HCO3)2}$. The graph shows the amount of solid $\\ce{CaCO3}$ present.",
+     "pn": 3,
+     "pimg": "assets/img/class11/chemistry/1/t_two_stage.svg",
+     "palt": "A graph of calcium carbonate present against carbon dioxide passed in: up to a peak Q at 20, 20 and back down to zero at 40; P and R are both at height 8"
+    },
+    {
+     "t": "At R the solid is filtered off. How much heavier is the clear solution than the limewater at the start, in grams? ($\\ce{CO2}$ 44, $\\ce{CaCO3}$ 100; no water is lost.)",
+     "n": 0.608,
+     "k": "F(32*44-8*100,1000)",
+     "e": "Follow the mass. All the $\\ce{CO2}$ passed in stays in the beaker: 32 mmol at R, or $0.032\\times44 = 1.408\\ \\text{g}$. The filter takes out 8 mmol of $\\ce{CaCO3}$: $0.008\\times100 = 0.800\\ \\text{g}$. Change: $1.408-0.800 = +0.608\\ \\text{g}$.",
+     "u": "g",
+     "tol": 0.01
+    },
+    {
+     "t": "1.816 L of a mixture of $\\ce{N2}$ and $\\ce{CO2}$ at STP ($22.7\\ \\text{L mol}^{-1}$) is bubbled through 400 mL of the <b>same</b> fresh limewater until all the $\\ce{CO2}$ is absorbed. 0.80 g of $\\ce{CaCO3}$ is present at the end. The gas could have contained, by volume,",
+     "o": [
+      "10% $\\ce{CO2}$",
+      "40% $\\ce{CO2}$",
+      "25% $\\ce{CO2}$",
+      "50% $\\ce{CO2}$"
+     ],
+     "e": "0.80 g is 8.0 mmol, and the graph reaches that height <b>twice</b>: at 8 mmol of $\\ce{CO2}$ (P) and at 32 mmol (R). The gas is $\\dfrac{1.816}{22.7} = 0.0800\\ \\text{mol} = 80.0\\ \\text{mmol}$, so $\\dfrac{8}{80} = 10\\%$ or $\\dfrac{32}{80} = 40\\%$. 25% is the peak and 50% leaves no solid.",
+     "m": 2
+    },
+    {
+     "t": "A mixture of FeO and $\\ce{Fe2O3}$ is heated in air until all the iron is $\\ce{Fe2O3}$. Its mass goes up by 5.00%. What was the mass per cent of FeO? (Fe = 56, O = 16)",
+     "n": 45,
+     "k": "5.00/(32/288)",
+     "e": "$\\ce{4FeO + O2 -> 2Fe2O3}$: 288 g of FeO gains 32 g, which is $\\frac{1}{9}$ of its mass. $\\ce{Fe2O3}$ gains nothing. In 100 g of mixture, $\\dfrac{w}{9} = 5.00$, so $w = 45.0\\ \\text{g}$.",
+     "u": "%",
+     "tol": 0.1
+    },
+    {
+     "t": "Which statements about 100 g of 112% oleum are true? (H = 1, O = 16, S = 32)",
+     "o": [
+      "It holds about 53 g of free $\\ce{SO3}$",
+      "It needs about 2.29 mol of NaOH for complete neutralisation",
+      "It holds about 1.14 mol of sulphur atoms",
+      "It holds 88 g of $\\ce{H2SO4}$ before water is added"
+     ],
+     "e": "It takes in 12 g of water and becomes 112 g of $\\ce{H2SO4}$. Free $\\ce{SO3}$: $12\\times\\frac{80}{18} = 53.3\\ \\text{g}$. $\\ce{H2SO4}$ after water: $\\frac{112}{98} = 1.143\\ \\text{mol}$, which is also the moles of S, and it needs twice as many moles of NaOH, 2.29. Before water is added there is $100-53.3 = 46.7\\ \\text{g}$ of $\\ce{H2SO4}$, not 88 g.",
+     "m": 3
+    },
+    {
+     "t": "A solution holds $\\ce{H2C2O4}$ and $\\ce{NaHC2O4}$. One portion needs 50.0 mL of $0.100\\ \\text{M}$ NaOH for complete neutralisation. An equal portion, in acid, needs 60.0 mL of $0.0200\\ \\text{M}$ $\\ce{KMnO4}$: $\\ce{2MnO4- + 5H2C2O4 + 6H+ -> 2Mn^2+ + 10CO2 + 8H2O}$. How many millimoles of $\\ce{H2C2O4}$ are in each portion?",
+     "n": 2,
+     "k": "50.0*0.1-60.0*0.02*5/2",
+     "e": "Let there be $x$ mmol of $\\ce{H2C2O4}$ and $y$ of $\\ce{NaHC2O4}$. NaOH counts acidic H: $2x+y = 5.00$. $\\ce{KMnO4}$ counts oxalate, whichever form it came in: $x+y = \\frac{5}{2}\\times1.20 = 3.00$. Subtract: $x = 2.00$.",
+     "u": "mmol",
+     "tol": 0.01
+    },
+    {
+     "t": "1.00 mol of $\\ce{N2}$ and 2.40 mol of $\\ce{H2}$ are heated with a catalyst, and the reaction is stopped before it is complete. All the $\\ce{NH3}$ is absorbed in 500 mL of $1.00\\ \\text{M}$ $\\ce{H2SO4}$ (no change in volume). 50.0 mL of this solution needs 40.0 mL of $1.00\\ \\text{M}$ NaOH to neutralise the acid that is left. What is the percentage yield of $\\ce{NH3}$?",
+     "n": 37.5,
+     "k": "(2*F(1,2)-10*F(40,1000))/(F(24,10)/3*2)*100",
+     "e": "Acid at the start: 0.500 mol of $\\ce{H2SO4}$ holds 1.00 mol of acidic H. Left: 0.0400 mol in 50.0 mL, so 0.400 mol in 500 mL. The $\\ce{NH3}$ used up $1.00-0.400 = 0.600\\ \\text{mol}$, one for one. The most possible: $\\frac{2.40}{3} = 0.800$ is less than $\\frac{1.00}{1}$, so $\\ce{H2}$ limits, and $2\\times0.800 = 1.60\\ \\text{mol}$. Yield: $\\dfrac{0.600}{1.60} = 0.375$, or 37.5%.",
+     "u": "%",
+     "tol": 0.2
+    },
+    {
+     "t": "10.0 mL of a mixture of $\\ce{C2H4}$ and $\\ce{C2H2}$ burns completely in excess oxygen. After cooling to the starting temperature and pressure, the contraction is 18.0 mL. What percentage of the mixture, by volume, is $\\ce{C2H4}$?",
+     "n": 60,
+     "k": "(18.0-1.5*10)/(2-1.5)/10*100",
+     "e": "Both give the same $\\ce{CO2}$, so only the contraction can tell them apart. Per volume it is $1+\\frac{y}{4}$: 2.0 for $\\ce{C2H4}$ and 1.5 for $\\ce{C2H2}$. $2.0a+1.5(10.0-a) = 18.0$ gives $a = 6.0\\ \\text{mL}$, or 60%.",
+     "u": "%",
+     "tol": 0.5
+    },
+    {
+     "t": "What mass of water must be added to 100 mL of 98.0% $\\ce{H2SO4}$ (density $1.84\\ \\text{g mL}^{-1}$) to make $5.00\\ \\text{M}$ acid (density $1.29\\ \\text{g mL}^{-1}$)? The volumes do <b>not</b> add. ($M = 98.0$)",
+     "n": 291,
+     "k": "184*0.98/98.0/5.00*1000*1.29-184",
+     "e": "The moles of acid and the total <em>mass</em> are safe; the volume is not. Acid: $\\dfrac{184\\times0.980}{98.0} = 1.84\\ \\text{mol}$. Final volume $= \\dfrac{1.84}{5.00} = 0.368\\ \\text{L} = 368\\ \\text{mL}$, which weighs $368\\times1.29 = 475\\ \\text{g}$. Water added $= 475-184 = 291\\ \\text{g}$. Subtracting volumes would give 268, which is wrong.",
+     "u": "g",
+     "tol": 1
+    },
+    {
+     "t": "$\\ce{3Cl2 + 6NaOH -> 5NaCl + NaClO3 + 3H2O}$ and $\\ce{4NaClO3 -> 3NaClO4 + NaCl}$. The first reaction has a yield of 80.0% and the second goes to completion. How many moles of $\\ce{Cl2}$ are needed to make 1.00 mol of $\\ce{NaClO4}$?",
+     "n": 5,
+     "k": "F(4,3)*3/F(4,5)",
+     "e": "Chlorine ends up in two products, so counting Cl atoms alone won't work. Go backwards: 1.00 mol of $\\ce{NaClO4}$ needs $\\frac{4}{3}$ mol of $\\ce{NaClO3}$. At 100% that would need $3\\times\\frac{4}{3} = 4.00$ mol of $\\ce{Cl2}$. Divide by the yield: $\\dfrac{4.00}{0.800} = 5.00$ mol.",
+     "u": "mol",
+     "tol": 0.01
+    }
+   ]
+  }
+ ]
+}

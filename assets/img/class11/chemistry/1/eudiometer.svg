@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 276" width="660" height="276" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<g transform="translate(10.0,10.0)">
+<rect x="40" y="161.0" width="90" height="44" rx="0" fill="#ffcc80" stroke="#263238" stroke-width="1.8"/>
+<rect x="40" y="29.0" width="90" height="132" rx="0" fill="#ef9a9a" stroke="#263238" stroke-width="1.8"/>
+<line x1="142" y1="130" x2="184" y2="130" stroke="#263238" stroke-width="2" stroke-linecap="round"/>
+<polygon points="184,130 176.7,126.7 176.7,133.3" fill="#263238"/>
+<rect x="195" y="161.0" width="90" height="44" rx="0" fill="#b0bec5" stroke="#263238" stroke-width="1.8"/>
+<rect x="195" y="73.0" width="90" height="88" rx="0" fill="#90caf9" stroke="#263238" stroke-width="1.8"/>
+<rect x="195" y="29.0" width="90" height="44" rx="0" fill="#ef9a9a" stroke="#263238" stroke-width="1.8"/>
+<line x1="297" y1="130" x2="339" y2="130" stroke="#263238" stroke-width="2" stroke-linecap="round"/>
+<polygon points="339,130 331.7,126.7 331.7,133.3" fill="#263238"/>
+<rect x="350" y="161.0" width="90" height="44" rx="0" fill="#b0bec5" stroke="#263238" stroke-width="1.8"/>
+<rect x="350" y="117.0" width="90" height="44" rx="0" fill="#ef9a9a" stroke="#263238" stroke-width="1.8"/>
+<line x1="452" y1="130" x2="494" y2="130" stroke="#263238" stroke-width="2" stroke-linecap="round"/>
+<polygon points="494,130 486.7,126.7 486.7,133.3" fill="#263238"/>
+<rect x="505" y="161.0" width="90" height="44" rx="0" fill="#ef9a9a" stroke="#263238" stroke-width="1.8"/>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="85.0" y="187.9" font-size="14" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>10 mL CH</tspan><tspan font-size="10.1" font-family="Times New Roman, Times, serif" dy="2.8">4</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="85.0" y="99.9" font-size="14" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>30 mL O</tspan><tspan font-size="10.1" font-family="Times New Roman, Times, serif" dy="2.8">2</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="85.0" y="228.9" font-size="14" fill="#263238" text-anchor="middle" font-weight="bold" xml:space="preserve"><tspan>before</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="85.0" y="249.9" font-size="14" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>total 40 mL</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="240.0" y="187.9" font-size="14" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>10 mL CO</tspan><tspan font-size="10.1" font-family="Times New Roman, Times, serif" dy="2.8">2</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="240.0" y="121.9" font-size="14" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>20 mL H</tspan><tspan font-size="10.1" font-family="Times New Roman, Times, serif" dy="2.8">2</tspan><tspan dy="-2.8">O</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="240.0" y="55.9" font-size="14" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>10 mL O</tspan><tspan font-size="10.1" font-family="Times New Roman, Times, serif" dy="2.8">2</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="240.0" y="228.9" font-size="14" fill="#263238" text-anchor="middle" font-weight="bold" xml:space="preserve"><tspan>after the spark, hot</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="240.0" y="249.9" font-size="14" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>total 40 mL</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="395.0" y="187.9" font-size="14" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>10 mL CO</tspan><tspan font-size="10.1" font-family="Times New Roman, Times, serif" dy="2.8">2</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="395.0" y="143.9" font-size="14" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>10 mL O</tspan><tspan font-size="10.1" font-family="Times New Roman, Times, serif" dy="2.8">2</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="395.0" y="228.9" font-size="14" fill="#263238" text-anchor="middle" font-weight="bold" xml:space="preserve"><tspan>cooled</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="395.0" y="249.9" font-size="14" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>total 20 mL</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="550.0" y="187.9" font-size="14" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>10 mL O</tspan><tspan font-size="10.1" font-family="Times New Roman, Times, serif" dy="2.8">2</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="550.0" y="228.9" font-size="14" fill="#263238" text-anchor="middle" font-weight="bold" xml:space="preserve"><tspan>after KOH</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="550.0" y="249.9" font-size="14" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>total 10 mL</tspan></text>
+</g>
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 284" width="580" height="284" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<g transform="translate(10.0,13.5)">
+<line x1="30" y1="240.0" x2="200" y2="240.0" stroke="#263238" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="30" y1="20.0" x2="440" y2="20.0" stroke="#263238" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="270" y1="238.9" x2="440" y2="238.9" stroke="#263238" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="40" y1="240.0" x2="40" y2="20.0" stroke="#c62828" stroke-width="2.4" stroke-linecap="round"/>
+<polygon points="40,20.0 36.7,27.3 43.3,27.3" fill="#c62828"/>
+<line x1="434" y1="20.0" x2="434" y2="238.9" stroke="#1565c0" stroke-width="2.4" stroke-linecap="round"/>
+<polygon points="434,238.9 437.3,231.6 430.7,231.6" fill="#1565c0"/>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="115.0" y="232.2" font-size="14" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>NaCl(s) + water</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="235.0" y="12.1" font-size="14" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>Na</tspan><tspan font-size="10.1" font-family="Times New Roman, Times, serif" dy="-5.0">+</tspan><tspan dy="5.0">(g) + Cl</tspan><tspan font-size="10.1" font-family="Times New Roman, Times, serif" dy="-5.0">−</tspan><tspan dy="5.0">(g) + water</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="355.0" y="231.1" font-size="14" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>Na</tspan><tspan font-size="10.1" font-family="Times New Roman, Times, serif" dy="-5.0">+</tspan><tspan dy="5.0">(aq) + Cl</tspan><tspan font-size="10.1" font-family="Times New Roman, Times, serif" dy="-5.0">−</tspan><tspan dy="5.0">(aq)</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="47.0" y="134.9" font-size="14" fill="#c62828" text-anchor="start" xml:space="preserve"><tspan>lattice +788 kJ</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="427.0" y="134.4" font-size="14" fill="#1565c0" text-anchor="end" xml:space="preserve"><tspan>hydration −784 kJ</tspan></text>
+</g>
+</svg>
