@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 274 300" width="274" height="300" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<circle cx="137.0" cy="162.6" r="125" fill="#eceff1" stroke="#263238" stroke-width="2"/>
+<circle cx="137.0" cy="162.6" r="62.5" fill="#ffab91" stroke="#263238" stroke-width="2"/>
+<circle cx="137.0" cy="162.6" r="3.6" fill="#263238"/>
+<polygon points="132.0,101.1 142.0,101.1 142.0,35.6 132.0,35.6" fill="#ffffff" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="137.0" cy="41.6" r="4" fill="#c62828" stroke="#c62828" stroke-width="2"/>
+<text x="137.0" y="146.5" font-size="17" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>9ρ</tspan></text>
+<text x="219.0" y="126.5" font-size="17" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>ρ</tspan></text>
+<text x="153.0" y="27.2" font-size="16" fill="#263238" text-anchor="start" xml:space="preserve"><tspan>shaft</tspan></text>
+<line x1="137.0" y1="162.6" x2="193.9" y2="162.6" stroke="#78909c" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="199.5,162.6 192.5,159.7 192.5,165.5" fill="#78909c"/>
+<line x1="199.5" y1="162.6" x2="142.6" y2="162.6" stroke="#78909c" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="137.0,162.6 144.0,165.5 144.0,159.7" fill="#78909c"/>
+<text x="168.2" y="181.5" font-size="17" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan font-style="italic">R</tspan><tspan>/2</tspan></text>
+<line x1="137.0" y1="162.6" x2="34.6" y2="234.3" stroke="#78909c" stroke-width="1.5" stroke-linecap="round"/>
+<text x="55.2" y="209.0" font-size="17" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan font-style="italic">R</tspan></text>
+</svg>

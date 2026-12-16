@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 215 245" width="215" height="245" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<polygon points="112.0,211.6 122.0,211.6 122.0,31.6 112.0,31.6" fill="#ffe0b2" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="117.0" cy="31.6" r="6" fill="#78909c" stroke="#263238" stroke-width="2"/>
+<text x="133.0" y="27.2" font-size="16" fill="#263238" text-anchor="start" xml:space="preserve"><tspan>pin</tspan></text>
+<circle cx="47.0" cy="203.6" r="9" fill="#eceff1" stroke="#263238" stroke-width="2"/>
+<line x1="59.0" y1="203.6" x2="101.0" y2="203.6" stroke="#2e7d32" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="92.2" y1="208.3" x2="101.0" y2="203.6" stroke="#2e7d32" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="92.2" y1="198.9" x2="101.0" y2="203.6" stroke="#2e7d32" stroke-width="2.2" stroke-linecap="round"/>
+<text x="57.0" y="187.2" font-size="16" fill="#2e7d32" text-anchor="middle" xml:space="preserve"><tspan>12 m/s</tspan></text>
+<text x="35.0" y="229.2" font-size="16" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>0.5 kg</tspan></text>
+<text x="131.0" y="123.2" font-size="16" fill="#263238" text-anchor="start" xml:space="preserve"><tspan>3 kg, 1 m</tspan></text>
+<polyline points="137.9,180.1 139.7,179.9 141.4,179.6 143.2,179.3 144.9,179.0 146.6,178.7 148.4,178.3 150.1,177.9 151.8,177.5 153.5,177.1 155.2,176.7 156.9,176.2 158.6,175.7 160.3,175.2 162.0,174.7 163.7,174.2 165.4,173.6 167.0,173.0 168.7,172.4 170.4,171.8 172.0,171.2 173.7,170.5 175.3,169.8 176.9,169.1 178.5,168.4 180.1,167.7 181.7,166.9 183.3,166.2 184.9,165.4 186.5,164.6 188.0,163.7 189.6,162.9 191.1,162.0 192.7,161.1 194.2,160.2 195.7,159.3 197.2,158.4 198.7,157.4 200.2,156.5 201.6,155.5 203.1,154.5" fill="none" stroke="#2e7d32" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="196.8" y1="162.2" x2="203.1" y2="154.5" stroke="#2e7d32" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="193.1" y1="153.6" x2="203.1" y2="154.5" stroke="#2e7d32" stroke-width="2.2" stroke-linecap="round"/>
+<text x="177.9" y="191.9" font-size="17" fill="#2e7d32" text-anchor="middle" xml:space="preserve"><tspan font-style="italic">ω</tspan></text>
+</svg>

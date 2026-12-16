@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 514 260" width="514" height="260" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<polygon points="12.0,212.2 216.8,212.2 216.8,68.8" fill="#eceff1" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<path d="M46.0,212.2 A34,34 0 0 0 39.9,192.7" fill="none" stroke="#263238" stroke-width="1.8"/>
+<text x="67.3" y="199.9" font-size="15" fill="#263238" text-anchor="middle">θ</text>
+<polygon points="123.4,134.2 162.7,106.6 143.2,78.8 103.9,106.3" fill="#ffe0b2" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<line x1="133.3" y1="106.5" x2="87.9" y2="41.7" stroke="#c62828" stroke-width="2.8" stroke-linecap="round"/>
+<polygon points="82.9,34.5 85.4,46.1 93.0,40.8" fill="#c62828"/>
+<text x="74.3" y="28.1" font-size="17" fill="#c62828" text-anchor="middle" xml:space="preserve"><tspan font-style="italic">N</tspan></text>
+<line x1="133.3" y1="106.5" x2="133.3" y2="169.7" stroke="#6a1b9a" stroke-width="2.8" stroke-linecap="round"/>
+<polygon points="133.3,178.5 137.9,167.5 128.7,167.5" fill="#6a1b9a"/>
+<text x="133.3" y="199.4" font-size="17" fill="#6a1b9a" text-anchor="middle" xml:space="preserve"><tspan font-style="italic">mg</tspan></text>
+<text x="114.0" y="243.8" font-size="16" fill="#263238" text-anchor="middle" xml:space="preserve" font-weight="bold"><tspan>from the ground</tspan></text>
+<line x1="62.0" y1="82.2" x2="12.0" y2="82.2" stroke="#2e7d32" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="20.8" y1="77.5" x2="12.0" y2="82.2" stroke="#2e7d32" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="20.8" y1="86.9" x2="12.0" y2="82.2" stroke="#2e7d32" stroke-width="2.2" stroke-linecap="round"/>
+<text x="37.0" y="74.2" font-size="17" fill="#2e7d32" text-anchor="middle" xml:space="preserve"><tspan font-style="italic">a</tspan></text>
+<polygon points="297.0,212.2 501.8,212.2 501.8,68.8" fill="#eceff1" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<path d="M331.0,212.2 A34,34 0 0 0 324.9,192.7" fill="none" stroke="#263238" stroke-width="1.8"/>
+<text x="352.3" y="199.9" font-size="15" fill="#263238" text-anchor="middle">θ</text>
+<polygon points="408.4,134.2 447.7,106.6 428.2,78.8 388.9,106.3" fill="#ffe0b2" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<line x1="418.3" y1="106.5" x2="372.9" y2="41.7" stroke="#c62828" stroke-width="2.8" stroke-linecap="round"/>
+<polygon points="367.9,34.5 370.4,46.1 378.0,40.8" fill="#c62828"/>
+<text x="359.3" y="28.1" font-size="17" fill="#c62828" text-anchor="middle" xml:space="preserve"><tspan font-style="italic">N</tspan></text>
+<line x1="418.3" y1="106.5" x2="418.3" y2="169.7" stroke="#6a1b9a" stroke-width="2.8" stroke-linecap="round"/>
+<polygon points="418.3,178.5 422.9,167.5 413.7,167.5" fill="#6a1b9a"/>
+<text x="418.3" y="199.4" font-size="17" fill="#6a1b9a" text-anchor="middle" xml:space="preserve"><tspan font-style="italic">mg</tspan></text>
+<line x1="418.3" y1="106.5" x2="459.9" y2="106.5" stroke="#2e7d32" stroke-width="2.8" stroke-linecap="round"/>
+<polygon points="468.7,106.5 457.7,101.9 457.7,111.1" fill="#2e7d32"/>
+<text x="483.7" y="112.5" font-size="17" fill="#2e7d32" text-anchor="middle" xml:space="preserve"><tspan font-style="italic">ma</tspan></text>
+<text x="399.0" y="243.8" font-size="16" fill="#263238" text-anchor="middle" xml:space="preserve" font-weight="bold"><tspan>from the wedge</tspan></text>
+</svg>

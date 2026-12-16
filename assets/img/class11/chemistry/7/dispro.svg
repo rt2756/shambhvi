@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 230" width="540" height="230" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<g transform="translate(10.0,10.0)">
+<line x1="60" y1="35" x2="470" y2="35" stroke="#78909c" stroke-width="1" stroke-linecap="round" stroke-dasharray="4 4"/>
+<line x1="60" y1="95" x2="470" y2="95" stroke="#78909c" stroke-width="1" stroke-linecap="round" stroke-dasharray="4 4"/>
+<line x1="60" y1="155" x2="470" y2="155" stroke="#78909c" stroke-width="1" stroke-linecap="round" stroke-dasharray="4 4"/>
+<rect x="90.0" y="78.0" width="100" height="34" rx="8" fill="#e8f5e9" stroke="#263238" stroke-width="1.8"/>
+<rect x="350.0" y="18.0" width="100" height="34" rx="8" fill="#ffebee" stroke="#263238" stroke-width="1.8"/>
+<rect x="350.0" y="138.0" width="100" height="34" rx="8" fill="#e3f2fd" stroke="#263238" stroke-width="1.8"/>
+<line x1="194" y1="88" x2="346" y2="40" stroke="#c62828" stroke-width="2.2" stroke-linecap="round"/>
+<polygon points="346,40 338.1,39.1 340.0,45.3" fill="#c62828"/>
+<line x1="194" y1="102" x2="346" y2="150" stroke="#1565c0" stroke-width="2.2" stroke-linecap="round"/>
+<polygon points="346,150 340.0,144.7 338.1,150.9" fill="#1565c0"/>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="45.0" y="40.2" font-size="15" fill="#263238" text-anchor="end" font-weight="bold" xml:space="preserve"><tspan>+1</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="45.0" y="100.2" font-size="15" fill="#263238" text-anchor="end" font-weight="bold" xml:space="preserve"><tspan>0</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="45.0" y="160.2" font-size="15" fill="#263238" text-anchor="end" font-weight="bold" xml:space="preserve"><tspan>−1</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="140.0" y="100.2" font-size="15" fill="#263238" text-anchor="middle" font-weight="bold" xml:space="preserve"><tspan>Cl</tspan><tspan font-size="10.8" font-family="Times New Roman, Times, serif" dy="3.0">2</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="400.0" y="40.2" font-size="15" fill="#263238" text-anchor="middle" font-weight="bold" xml:space="preserve"><tspan>ClO</tspan><tspan font-size="10.8" font-family="Times New Roman, Times, serif" dy="-5.4">−</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="400.0" y="160.2" font-size="15" fill="#263238" text-anchor="middle" font-weight="bold" xml:space="preserve"><tspan>Cl</tspan><tspan font-size="10.8" font-family="Times New Roman, Times, serif" dy="-5.4">−</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="192.0" y="58.4" font-size="13" fill="#c62828" text-anchor="middle" xml:space="preserve"><tspan>loses 1 electron</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="192.0" y="140.7" font-size="13" fill="#1565c0" text-anchor="middle" xml:space="preserve"><tspan>gains 1 electron</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="260.0" y="198.6" font-size="13" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>one chlorine goes up, the other goes down</tspan></text>
+</g>
+</svg>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 254" width="256" height="254" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<circle cx="143.6" cy="142.2" r="100" fill="#bbdefb" stroke="#263238" stroke-width="2"/>
+<line x1="143.6" y1="142.2" x2="12.0" y2="66.2" stroke="#78909c" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="5 4"/>
+<line x1="57.0" y1="92.2" x2="57.0" y2="36.2" stroke="#2e7d32" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="61.7" y1="45.0" x2="57.0" y2="36.2" stroke="#2e7d32" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="52.3" y1="45.0" x2="57.0" y2="36.2" stroke="#2e7d32" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M57.0,70.2 A22,22 0 0 0 38.0,81.2" fill="none" stroke="#263238" stroke-width="1.8"/>
+<text x="37.0" y="62.9" font-size="15" fill="#263238" text-anchor="middle">60°</text>
+<circle cx="57.0" cy="92.2" r="5" fill="#ffe0b2" stroke="#263238" stroke-width="2"/>
+<circle cx="143.6" cy="142.2" r="3.6" fill="#263238"/>
+<text x="157.6" y="160.1" font-size="17" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan font-style="italic">O</tspan></text>
+<text x="57.0" y="28.1" font-size="17" fill="#2e7d32" text-anchor="middle" xml:space="preserve"><tspan font-style="italic">v</tspan></text>
+</svg>

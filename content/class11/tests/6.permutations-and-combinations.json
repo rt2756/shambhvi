@@ -1,0 +1,295 @@
+{
+ "title": "6. Permutations and Combinations",
+ "tests": [
+  {
+   "q": [
+    {
+     "t": "A canteen has $5$ starters, $4$ main dishes and $3$ desserts. A meal is one of each. How many different meals are possible?",
+     "n": 60,
+     "k": "5*4*3",
+     "e": "After each starter there are $4$ main dishes, and after each of these $3$ desserts. Steps joined by \"and then\" multiply: $5 \\times 4 \\times 3 = 60$."
+    },
+    {
+     "t": "What is the value of $\\frac{9!}{7! \\times 2!}$?",
+     "n": 36,
+     "k": "F(math.factorial(9), math.factorial(7)*2)",
+     "e": "$9! = 9 \\times 8 \\times 7!$. Cancel $7!$: $\\frac{72}{2} = 36$."
+    },
+    {
+     "t": "In which of these does the <b>order matter</b>?",
+     "o": [
+      "Giving a gold, a silver and a bronze medal to $3$ of $8$ runners",
+      "Choosing $3$ of $8$ runners for a team",
+      "Choosing $3$ of $8$ fruits for a salad",
+      "Joining $2$ of $8$ points by a segment"
+     ],
+     "e": "Swap two of the chosen runners: a different person has the gold medal, so the result is new. In a team, a salad or a segment a swap changes nothing."
+    },
+    {
+     "t": "What is the value of ${}^{7}P_{3}$?",
+     "o": [
+      "$210$",
+      "$35$",
+      "$343$",
+      "$21$"
+     ],
+     "e": "Three places, with one choice fewer each time: $7 \\times 6 \\times 5 = 210$. ($35$ is ${}^{7}C_{3}$, where the order doesn't matter, and $343 = 7^3$ allows repetition.)"
+    },
+    {
+     "t": "A shop has $8$ flavours of ice cream. How many different bowls with $3$ <b>different</b> flavours can you order?",
+     "n": 56,
+     "k": "math.comb(8, 3)",
+     "e": "The order doesn't matter: the bowl is the same whichever scoop goes in first. So ${}^{8}C_{3} = \\frac{8 \\times 7 \\times 6}{6} = 56$."
+    },
+    {
+     "t": "How many words, with or without a meaning, can be made with all the letters of APPLE?",
+     "n": 60,
+     "k": "F(math.factorial(5), 2)",
+     "e": "There are $5$ letters, and the two P's are identical. Swapping them changes nothing, so $\\frac{5!}{2!} = 60$."
+    },
+    {
+     "t": "How many three-digit numbers can be made with the digits $2, 4, 6, 8$ if digits <b>may be repeated</b>?",
+     "n": 64,
+     "k": "4**3",
+     "e": "Nothing is used up, so each of the three places has $4$ choices: $4 \\times 4 \\times 4 = 64$."
+    },
+    {
+     "t": "The figure shows all the roads between three towns. In how many ways can you go from $A$ to $C$, if you never turn back?",
+     "n": 14,
+     "k": "3*4 + 2",
+     "img": "assets/img/class11/math/6/test_roads.svg",
+     "alt": "Three towns in a row. A and B are joined by 3 roads, B and C by 4 roads, and 2 outer roads go from A to C without passing through B.",
+     "e": "Through $B$: $3 \\times 4 = 12$ ways, because after each road to $B$ there are $4$ roads on. Straight to $C$: $2$ ways. The two cases have nothing in common, so add: $14$."
+    },
+    {
+     "t": "If ${}^{n}C_{5} = {}^{n}C_{7}$, what is $n$?",
+     "n": 12,
+     "k": "[n for n in range(7, 60) if math.comb(n, 5) == math.comb(n, 7)][0]",
+     "e": "$5 \\ne 7$, so choosing $5$ must be the same as leaving $7$: $n = 5 + 7 = 12$."
+    },
+    {
+     "t": "What is the value of $0! + 1! + 2! + 3!$?",
+     "n": 10,
+     "k": "sum([math.factorial(i) for i in range(4)])",
+     "e": "$0! = 1$, so the sum is $1 + 1 + 2 + 6 = 10$."
+    }
+   ]
+  },
+  {
+   "q": [
+    {
+     "t": "How many four-digit <b>even</b> numbers with different digits can be made from $0, 1, 2, 3, 5, 6$?",
+     "n": 156,
+     "k": "len([n for n in range(1000, 10000) if n % 2 == 0 and len(set(str(n))) == 4 and set(str(n)) <= set('012356')])",
+     "e": "The last digit is $0$, $2$ or $6$. Ending in $0$: $5 \\times 4 \\times 3 = 60$. Ending in $2$ or $6$: the first digit can't be $0$, so it has $4$ choices, then $4$ and $3$: $2 \\times 48 = 96$. Together $156$."
+    },
+    {
+     "t": "In how many arrangements of the letters of LOGARITHM are the three vowels all together?",
+     "n": 30240,
+     "k": "math.factorial(7)*6",
+     "e": "The vowels O, A, I make one block. With the $6$ consonants there are $7$ things: $7! = 5040$. Inside the block the order matters: $3! = 6$. So $5040 \\times 6 = 30240$."
+    },
+    {
+     "t": "A committee of $5$ is chosen from $6$ men and $4$ women. How many committees have <b>at least two</b> women?",
+     "n": 186,
+     "k": "sum([math.comb(4, w)*math.comb(6, 5 - w) for w in range(2, 5)])",
+     "e": "Take away the bad ones. All: ${}^{10}C_{5} = 252$. No woman: ${}^{6}C_{5} = 6$. Exactly one woman: $4 \\times {}^{6}C_{4} = 60$. So $252 - 66 = 186$."
+    },
+    {
+     "t": "Find $n$ if ${}^{n}P_{4} = 12 \\times {}^{n}P_{2}$ and $n \\ge 4$.",
+     "n": 6,
+     "k": "[n for n in range(4, 90) if math.perm(n, 4) == 12*math.perm(n, 2)][0]",
+     "e": "Cancel $n(n - 1)$, which is not $0$: $(n - 2)(n - 3) = 12 = 4 \\times 3$, so $n = 6$."
+    },
+    {
+     "t": "In how many ways can $4$ boys and $4$ girls stand in a row so that no two girls are side by side?",
+     "n": 2880,
+     "k": "24*math.perm(5, 4)",
+     "e": "Put the boys down first: $4! = 24$. They make $5$ gaps, and the $4$ girls take different gaps: ${}^{5}P_{4} = 120$. So $24 \\times 120 = 2880$."
+    },
+    {
+     "t": "The digits $1, 1, 2, 2, 3$ are all used to make a five-digit number. How many of these numbers are <b>odd</b>?",
+     "n": 18,
+     "k": "len([n for n in range(10001, 40000, 2) if sorted(str(n)) == sorted('11223')])",
+     "e": "Last digit $1$: arrange $1, 2, 2, 3$ in $\\frac{4!}{2!} = 12$ ways. Last digit $3$: arrange $1, 1, 2, 2$ in $\\frac{4!}{2! \\, 2!} = 6$ ways. Together $18$."
+    },
+    {
+     "t": "How many diagonals does a convex polygon with $15$ sides have?",
+     "n": 90,
+     "k": "math.comb(15, 2) - 15",
+     "e": "Pairs of corners: ${}^{15}C_{2} = 105$. Of these, $15$ are sides. So $105 - 15 = 90$."
+    },
+    {
+     "t": "How many rectangles of all sizes are there in the grid? (A square is a rectangle too. One rectangle is shaded as an example.)",
+     "n": 60,
+     "k": "math.comb(5, 2)*math.comb(4, 2)",
+     "img": "assets/img/class11/math/6/test_grid.svg",
+     "alt": "A grid of squares, 4 wide and 3 high. A block 3 wide and 2 high is shaded.",
+     "e": "A rectangle is fixed by two of the $5$ upright lines and two of the $4$ level lines. The order doesn't matter: ${}^{5}C_{2} \\times {}^{4}C_{2} = 10 \\times 6 = 60$."
+    },
+    {
+     "t": "If ${}^{n}C_{4} : {}^{n}C_{5} = 1 : 2$, what is $n$?",
+     "n": 14,
+     "k": "[n for n in range(5, 90) if math.comb(n, 5) == 2*math.comb(n, 4)][0]",
+     "e": "$\\frac{{}^{n}C_{5}}{{}^{n}C_{4}} = \\frac{n - 4}{5} = 2$, so $n = 14$."
+    },
+    {
+     "t": "$8$ married couples meet. Everybody shakes hands once with everybody else, except with their own husband or wife. How many handshakes are there?",
+     "n": 112,
+     "k": "math.comb(16, 2) - 8",
+     "e": "The order doesn't matter in a handshake. All pairs of $16$ people: ${}^{16}C_{2} = 120$. Take away the $8$ couples: $112$."
+    }
+   ]
+  },
+  {
+   "q": [
+    {
+     "t": "All the arrangements of the letters of PRIME are listed as in a dictionary. At which place is PRIME?",
+     "n": 94,
+     "k": "3*24 + 3*6 + 2 + 1 + 1",
+     "e": "The order is E, I, M, P, R. Before P: $3 \\times 4! = 72$. After P, before R come E, I, M: $3 \\times 3! = 18$. After PR, before I comes E: $1 \\times 2! = 2$. After PRI, before M comes E: $1$. So $72 + 18 + 2 + 1 = 93$ words come before it, and PRIME is number $94$."
+    },
+    {
+     "t": "How many <b>four-letter</b> words can be made from the letters of PINEAPPLE?",
+     "n": 626,
+     "k": "math.perm(6, 4) + 2*math.comb(5, 2)*12 + 6 + 5*4",
+     "e": "The letters are P three times, E twice, and I, N, A, L: $6$ kinds. All different: ${}^{6}P_{4} = 360$. One pair and two others: $2 \\times {}^{5}C_{2} \\times \\frac{4!}{2!} = 240$. Two pairs: $\\frac{4!}{2! \\, 2!} = 6$. Three P's and one other: $5 \\times 4 = 20$. Together $626$."
+    },
+    {
+     "t": "Five boys and five girls sit at a round table so that boys and girls alternate. Aman (a boy) and Bela (a girl) must <b>not</b> be neighbours. In how many ways can they sit?",
+     "n": 1728,
+     "k": "24*3*24",
+     "e": "A turn of the table is nothing new, so fix Aman. The other boys take the other $4$ boys' places in $4! = 24$ ways. Two of the $5$ girls' places are next to Aman, so Bela has $3$ choices, and the other girls $4! = 24$. So $24 \\times 3 \\times 24 = 1728$."
+    },
+    {
+     "t": "How many solutions in <b>integers</b> has $x + y + z = 12$ with $x \\ge 1$, $y \\ge 2$, $z \\ge 3$?",
+     "n": 28,
+     "k": "len([1 for x in range(1, 13) for y in range(2, 13) if 12 - x - y >= 3])",
+     "e": "Give the least amounts away first: $1 + 2 + 3 = 6$. Then $a + b + c = 6$ with $a, b, c \\ge 0$. Six discs and two bars: ${}^{8}C_{2} = 28$."
+    },
+    {
+     "t": "In how many ways can $6$ different books be given to $3$ children so that each child gets at least one?",
+     "n": 540,
+     "k": "3**6 - 3*2**6 + 3",
+     "e": "Each book chooses a child: $3^6 = 729$. One given child gets nothing: $2^6 = 64$, for $3$ children. Two given children get nothing: $1$, for $3$ pairs. So $729 - 192 + 3 = 540$."
+    },
+    {
+     "t": "What is the sum of all the four-digit numbers that use each of the digits $0, 1, 3, 5$ once?",
+     "n": 57996,
+     "k": "sum([n for n in range(1000, 10000) if sorted(str(n)) == sorted('0135')])",
+     "e": "First allow $0$ in front. In each column each digit stands $3! = 6$ times: $6 \\times 9 \\times 1111 = 59994$. The rows that begin with $0$ are three-digit numbers with $1, 3, 5$: each column adds up to $2 \\times 9$, so they give $18 \\times 111 = 1998$. The difference is $57996$."
+    },
+    {
+     "t": "How many divisors of $7200$ have the form $4m + 2$, where $m \\ge 0$ is an integer?",
+     "n": 9,
+     "k": "len([d for d in range(1, 7201) if 7200 % d == 0 and d % 4 == 2])",
+     "e": "$7200 = 2^5 \\times 3^2 \\times 5^2$. Such a divisor is even but not divisible by $4$, so it has exactly one factor $2$. The powers of $3$ and $5$ are free: $1 \\times 3 \\times 3 = 9$."
+    },
+    {
+     "t": "Six letters are put into six addressed envelopes, one in each. In how many ways are <b>at most two</b> letters in their own envelopes?",
+     "n": 664,
+     "k": "265 + 6*44 + math.comb(6, 2)*9",
+     "e": "None right: $D_6 = 265$. Exactly one: $6 \\times D_5 = 6 \\times 44 = 264$. Exactly two: ${}^{6}C_{2} \\times D_4 = 15 \\times 9 = 135$. Together $664$."
+    },
+    {
+     "t": "The figure shows $13$ points on the sides of a triangle, none of them at a corner. How many triangles have their corners at three of the $13$ points?",
+     "n": 261,
+     "k": "math.comb(13, 3) - 1 - 4 - 20",
+     "img": "assets/img/class11/math/6/test_sides.svg",
+     "alt": "A triangle with points marked on its sides: 3 points on the left side, 4 on the right side and 6 on the bottom side.",
+     "e": "The order of the corners doesn't matter: ${}^{13}C_{3} = 286$ triples. Three points on the same side make no triangle: ${}^{3}C_{3} + {}^{4}C_{3} + {}^{6}C_{3} = 1 + 4 + 20 = 25$. So $286 - 25 = 261$."
+    },
+    {
+     "t": "Ten chairs stand in a row. In how many ways can $3$ people sit on them so that no two are on neighbouring chairs?",
+     "n": 336,
+     "k": "math.perm(8, 3)",
+     "e": "The $7$ empty chairs make $8$ gaps, and each person, with a chair, takes a different gap. The people are different, so the order matters: ${}^{8}P_{3} = 8 \\times 7 \\times 6 = 336$."
+    }
+   ]
+  },
+  {
+   "q": [
+    {
+     "t": "For every set of <b>four</b> numbers chosen from $1, 2, 3, \\dots, 12$, the <b>second largest</b> number of the set is written down. What is the sum of all the numbers written down?",
+     "n": 3861,
+     "k": "3*math.comb(13, 5)",
+     "e": "Sort the sets by their second largest number $k$. The two smaller ones are chosen from $k - 1$ numbers and the largest from $12 - k$. So $k$ is written down ${}^{k-1}C_{2} \\times (12 - k)$ times, and it adds $k \\times {}^{k-1}C_{2} \\times (12 - k)$. <b>Captain first:</b> $k \\times {}^{k-1}C_{2} = 3 \\times {}^{k}C_{3}$. So the sum is $3$ times the total of ${}^{k}C_{3} \\times (12 - k)$ over all $k$. <b>Count that total at once:</b> choose $5$ numbers from $1, 2, \\dots, 13$ and sort by the fourth smallest, $k + 1$. Three lie below it, ${}^{k}C_{3}$ ways, and one above it, $12 - k$ ways. So the total is ${}^{13}C_{5} = 1287$, and the sum is $3 \\times 1287 = 3861$."
+    },
+    {
+     "t": "How many paths have <b>exactly three</b> turns and pass through <b>neither</b> $P$ nor $Q$?",
+     "n": 16,
+     "k": "2*(5*3 - (4 + 4 - 1))",
+     "p": "A street grid is $6$ blocks wide and $4$ blocks high. A <b>path</b> goes from $A$ to $B$ along the streets, in steps of one block, always to the right (R) or up (U). $P$ is $2$ blocks to the right of $A$ and $1$ block up. $Q$ is $4$ blocks to the right of $A$ and $3$ blocks up. A <b>turn</b> is a crossing where the path changes from R to U or from U to R.",
+     "pn": 2,
+     "pimg": "assets/img/class11/math/6/test_paths.svg",
+     "palt": "A street grid 6 blocks wide and 4 blocks high. A is at the bottom left corner, B at the top right corner. P is 2 blocks right and 1 up from A, Q is 4 blocks right and 3 up from A.",
+     "e": "Three turns make four runs: RURU or URUR. In both, the $6$ R's split into two runs ($5$ ways) and the $4$ U's into two runs ($3$ ways): $15$ paths of each kind. <b>RURU:</b> first $a$ R's, then $b$ U's, and the rest. It meets $P$ if it goes up $2$ to the right of $A$ ($a = 2$, any $b$: $3$ paths) or runs right at height $1$ from there or from further left ($b = 1$, $a = 1$: one more). So $4$ paths. It meets $Q$ if it runs right at height $3$ from $a \\le 4$ ($b = 3$: $4$ paths). With $a = 4$ and $b < 3$ it turns right below $Q$. Both: only $a = 2, b = 3$. So $4 + 4 - 1 = 7$ meet $P$ or $Q$, and $15 - 7 = 8$ are left. <b>URUR:</b> read a path backwards, from $B$ to $A$, and turn the grid by half a turn. $P$ and $Q$ change places, and RURU becomes URUR. So there are $8$ here too. Together $16$."
+    },
+    {
+     "t": "Which statements are true?",
+     "o": [
+      "$98$ paths have an <b>even</b> number of turns",
+      "$35$ paths have no two U steps one after the other",
+      "$60$ paths use the street block from $3$ right, $2$ up to $4$ right, $2$ up",
+      "No path has more than $7$ turns"
+     ],
+     "m": 3,
+     "e": "<b>Even number of turns:</b> the first and the last step are the same letter. R at both ends: ${}^{8}C_{4} = 70$. U at both ends: ${}^{8}C_{2} = 28$. Together $98$. <b>No UU:</b> the $6$ R's make $7$ gaps for $4$ identical U's: ${}^{7}C_{4} = 35$. <b>The block:</b> ${}^{5}C_{2} = 10$ ways to its start, then ${}^{4}C_{2} = 6$ ways from its end: $60$. <b>Most turns:</b> $4$ single U's can separate $5$ R-runs. That is $9$ runs and $8$ turns, as in RURURURURR, so the claim about $7$ is false."
+    },
+    {
+     "t": "The numbers $1, 2, 3, 4, 5, 6, 7$ are written in a row in some order. Which statements are true?",
+     "o": [
+      "In $144$ orders the sum of every two neighbours is odd",
+      "In $240$ orders $2, 4, 6$ appear in this order from left to right, and no two of them are neighbours",
+      "In $960$ orders $1$ and $2$ are neighbours, but $3$ is a neighbour of neither",
+      "In $1440$ orders $1$ stands somewhere before $2$ and $2$ somewhere before $3$"
+     ],
+     "m": 3,
+     "e": "<b>Odd sums:</b> odd and even must alternate, so the four odd numbers take places $1, 3, 5, 7$: $4! \\times 3! = 144$. <b>$2, 4, 6$ in order and apart:</b> the odd numbers in $4! = 24$ ways make $5$ gaps. Choose $3$, and the order is fixed: $24 \\times 10 = 240$. <b>$1$ beside $2$, not $3$:</b> a block gives $2 \\times 6! = 1440$. Take away those with $3$ at either end of the block: $4 \\times 5! = 480$. That leaves $960$. <b>$1$ before $2$ before $3$:</b> one of the $3!$ orders, so $\\frac{7!}{6} = 840$, not $1440$."
+    },
+    {
+     "t": "The digits $1, 2, 3, 4, 5, 6, 7$ are each used once to make a seven-digit number. How many of these numbers are divisible by $11$?",
+     "n": 576,
+     "k": "144*len([1 for a in range(1, 8) for b in range(a + 1, 8) for c in range(b + 1, 8) if a + b + c == 14])",
+     "e": "Let $S$ be the sum of the four digits at places $1, 3, 5, 7$. All the digits add up to $28$, so the alternating sum is $S - (28 - S) = 2S - 28$, and it must be a multiple of $11$. It is even, and $S$ is between $10$ and $22$, so it lies between $-8$ and $16$: only $0$ is possible, and $S = 14$. The other three digits also add up to $14$: $\\{1, 6, 7\\}$, $\\{2, 5, 7\\}$, $\\{3, 4, 7\\}$ or $\\{3, 5, 6\\}$. For each of these $4$ choices: $4! \\times 3! = 144$ orders. So $4 \\times 144 = 576$."
+    },
+    {
+     "t": "Each of six friends gives one present to another of the six, and each gets exactly one. In how many ways can this happen if <b>no two friends give presents to each other</b>?",
+     "n": 160,
+     "k": "math.factorial(5) + F(math.comb(6, 3), 2)*2*2",
+     "e": "Follow the presents: A gives to B, B gives to C, and so on until we are back at A. So the friends fall into circles. Nobody gives to themselves, and no two give to each other, so every circle has at least $3$ people. <b>One circle of $6$:</b> $5! = 120$. <b>Two circles of $3$:</b> split six people into two groups without names, $\\frac{1}{2} \\times {}^{6}C_{3} = 10$ ways, and each group makes $2!$ circles: $10 \\times 2 \\times 2 = 40$. Together $160$."
+    },
+    {
+     "t": "$12$ points are equally spaced on a circle with centre $O$. How many <b>obtuse-angled</b> triangles have their corners at three of these points? (One triangle is shown.)",
+     "n": 120,
+     "k": "12*len([1 for b in range(1, 12) for c in range(1, 12) if b + c <= 5])",
+     "img": "assets/img/class11/math/6/test_dodecagon.svg",
+     "alt": "A circle with centre O and 12 equally spaced points joined to their neighbours. One triangle with its corners at three of the points is shaded.",
+     "e": "Let the three corners cut the circle into arcs of $a$, $b$, $c$ steps, so $a + b + c = 12$. An angle of the triangle is half the angle at the centre on the opposite arc, so it is $15^\\circ$ for each step of that arc. It is obtuse exactly when the arc has more than $6$ steps. Only one arc can be that long. Choose the corner where the long arc starts, going clockwise: $12$ ways. Let the long arc have $a \\ge 7$ steps. The other two have $b + c = 12 - a \\le 5$ with $b, c \\ge 1$: for $b + c = 2, 3, 4, 5$ there are $1, 2, 3, 4$ ways, together $10$. So $12 \\times 10 = 120$."
+    },
+    {
+     "t": "Match each job with the number of ways to do it.<br>(P) Wear $5$ different rings on $3$ given fingers, at least one on each, where the order of the rings on a finger matters<br>(Q) Put $6$ different toys into $3$ identical bags, at least one in each<br>(R) Split $7$ people into three teams of $3$, $2$ and $2$, without team names<br>(S) Give $13$ identical coins to $3$ children so that each gets an odd number<br>(1) $21$<br>(2) $90$<br>(3) $105$<br>(4) $720$",
+     "o": [
+      "P–4, Q–2, R–3, S–1",
+      "P–4, Q–3, R–2, S–1",
+      "P–3, Q–2, R–4, S–1",
+      "P–4, Q–2, R–1, S–3"
+     ],
+     "e": "P: put the rings in a row, $5!$ ways, and cut the row with two bars in two of its $4$ inner gaps: $120 \\times {}^{4}C_{2} = 720$. Q: with named bags there are $3^6 - 3 \\times 2^6 + 3 = 540$ ways. The bags hold different toys, so each split is counted $3!$ times: $90$. R: $\\frac{7!}{3! \\, 2! \\, 2! \\times 2!} = 105$, as the two teams of $2$ can change places. S: put $x = 2a + 1$ and so on: $2(a + b + c) + 3 = 13$, so $a + b + c = 5$, with ${}^{7}C_{2} = 21$ solutions."
+    },
+    {
+     "t": "How many five-digit numbers contain <b>exactly three</b> different digits? (For example $30303$ has only two, and $12311$ has three.)",
+     "n": 16200,
+     "k": "len([n for n in range(10000, 100000) if len(set(str(n))) == 3])",
+     "e": "First allow $0$ in front. Choose the three digits: ${}^{10}C_{3} = 120$. Fill $5$ places so that each of them is used: $3^5 - 3 \\times 2^5 + 3 = 150$. That makes $18000$ rows. Each of the ten digits comes first equally often, because no digit is special, so one tenth of the rows begin with $0$. The other nine tenths are five-digit numbers: $16200$."
+    },
+    {
+     "t": "How many ordered triples $(a, b, c)$ of natural numbers have <b>least common multiple</b> $72$?",
+     "n": 703,
+     "k": "(4**3 - 3**3)*(3**3 - 2**3)",
+     "e": "$72 = 2^3 \\times 3^2$. So $a$, $b$, $c$ contain only the primes $2$ and $3$, and the <b>largest</b> power of $2$ among them is exactly $3$. All three powers are at most $3$: $4^3$ ways. Take away those where all are at most $2$: $3^3$. That is $64 - 27 = 37$. In the same way for the prime $3$: $3^3 - 2^3 = 19$. The primes are independent: $37 \\times 19 = 703$."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 210" width="620" height="210" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<g transform="translate(10.0,10.0)">
+<circle cx="60" cy="85" r="20" fill="#fff9c4" stroke="#263238" stroke-width="1.4"/>
+<circle cx="60" cy="85" r="44" fill="none" stroke="#78909c" stroke-width="1.2"/>
+<text x="60" y="90" font-size="15" text-anchor="middle" fill="#263238">Na</text>
+<circle cx="104" cy="85" r="4.5" fill="#1e88e5" stroke="none" stroke-width="1.4"/>
+<circle cx="216" cy="85" r="20" fill="#c8e6c9" stroke="#263238" stroke-width="1.4"/>
+<circle cx="216" cy="85" r="44" fill="none" stroke="#78909c" stroke-width="1.2"/>
+<text x="216" y="90" font-size="15" text-anchor="middle" fill="#263238">Cl</text>
+<circle cx="216.0" cy="41.0" r="4.5" fill="#e53935" stroke="none" stroke-width="1.4"/>
+<circle cx="181.6" cy="57.6" r="4.5" fill="#e53935" stroke="none" stroke-width="1.4"/>
+<circle cx="173.1" cy="94.8" r="4.5" fill="#e53935" stroke="none" stroke-width="1.4"/>
+<circle cx="196.9" cy="124.6" r="4.5" fill="#e53935" stroke="none" stroke-width="1.4"/>
+<circle cx="235.1" cy="124.6" r="4.5" fill="#e53935" stroke="none" stroke-width="1.4"/>
+<circle cx="258.9" cy="94.8" r="4.5" fill="#e53935" stroke="none" stroke-width="1.4"/>
+<circle cx="250.4" cy="57.6" r="4.5" fill="#e53935" stroke="none" stroke-width="1.4"/>
+<line x1="111" y1="85" x2="166" y2="85" stroke="#1565c0" stroke-width="2" stroke-linecap="round"/>
+<polygon points="166,85 158.7,81.7 158.7,88.3" fill="#1565c0"/>
+<line x1="272" y1="85" x2="322" y2="85" stroke="#263238" stroke-width="2.4" stroke-linecap="round"/>
+<polygon points="322,85 314.7,81.7 314.7,88.3" fill="#263238"/>
+<circle cx="380" cy="85" r="20" fill="#fff9c4" stroke="#263238" stroke-width="1.4"/>
+<text x="380" y="90" font-size="15" text-anchor="middle" fill="#263238">Na</text>
+<circle cx="520" cy="85" r="20" fill="#c8e6c9" stroke="#263238" stroke-width="1.4"/>
+<circle cx="520" cy="85" r="44" fill="none" stroke="#78909c" stroke-width="1.2"/>
+<text x="520" y="90" font-size="15" text-anchor="middle" fill="#263238">Cl</text>
+<circle cx="520.0" cy="41.0" r="4.5" fill="#e53935" stroke="none" stroke-width="1.4"/>
+<circle cx="488.9" cy="53.9" r="4.5" fill="#e53935" stroke="none" stroke-width="1.4"/>
+<circle cx="476.0" cy="85.0" r="4.5" fill="#e53935" stroke="none" stroke-width="1.4"/>
+<circle cx="488.9" cy="116.1" r="4.5" fill="#e53935" stroke="none" stroke-width="1.4"/>
+<circle cx="520.0" cy="129.0" r="4.5" fill="#e53935" stroke="none" stroke-width="1.4"/>
+<circle cx="551.1" cy="116.1" r="4.5" fill="#e53935" stroke="none" stroke-width="1.4"/>
+<circle cx="564.0" cy="85.0" r="4.5" fill="#e53935" stroke="none" stroke-width="1.4"/>
+<circle cx="551.1" cy="53.9" r="4.5" fill="#1e88e5" stroke="none" stroke-width="1.4"/>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="138.0" y="67.4" font-size="13" fill="#1565c0" text-anchor="middle" xml:space="preserve"><tspan>1 electron</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="60.0" y="158.6" font-size="13" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>1 outer electron</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="216.0" y="158.6" font-size="13" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>7 outer electrons</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="380.0" y="158.6" font-size="13" fill="#c62828" text-anchor="middle" xml:space="preserve"><tspan>Na</tspan><tspan font-size="9.4" font-family="Times New Roman, Times, serif" dy="-4.7">+</tspan><tspan dy="4.7">: lost 1, oxidised</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="520.0" y="158.6" font-size="13" fill="#1565c0" text-anchor="middle" xml:space="preserve"><tspan>Cl</tspan><tspan font-size="9.4" font-family="Times New Roman, Times, serif" dy="-4.7">−</tspan><tspan dy="4.7">: gained 1, reduced</tspan></text>
+</g>
+</svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 320" width="580" height="320" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<g transform="translate(10.0,10.0)">
+<rect x="141" y="12" width="18" height="110" rx="0" fill="#fff" stroke="#263238" stroke-width="1.5"/>
+<rect x="142" y="30" width="16" height="91" rx="0" fill="#8e24aa" stroke="none" stroke-width="0"/>
+<polygon points="141,122 147,132 147,144 153,144 153,132 159,122" fill="#8e24aa" stroke="#263238" stroke-width="1.2" stroke-linejoin="round"/>
+<circle cx="150" cy="154" r="3.5" fill="#8e24aa" stroke="none" stroke-width="1.4"/>
+<polygon points="90.0,250 210.0,250 188.0,215 112.0,215" fill="#f7fbf4" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<polyline points="134,162 134,180 90,250 210,250 166,180 166,162" fill="none" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<rect x="401" y="12" width="18" height="110" rx="0" fill="#fff" stroke="#263238" stroke-width="1.5"/>
+<rect x="402" y="68" width="16" height="53" rx="0" fill="#8e24aa" stroke="none" stroke-width="0"/>
+<polygon points="401,122 407,132 407,144 413,144 413,132 419,122" fill="#8e24aa" stroke="#263238" stroke-width="1.2" stroke-linejoin="round"/>
+<circle cx="410" cy="154" r="3.5" fill="#8e24aa" stroke="none" stroke-width="1.4"/>
+<polygon points="350.0,250 470.0,250 448.0,215 372.0,215" fill="#f8d7ee" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<polyline points="394,162 394,180 350,250 470,250 426,180 426,162" fill="none" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="150.0" y="272.9" font-size="14" fill="#263238" text-anchor="middle" font-weight="bold" xml:space="preserve"><tspan>before the end point</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="150.0" y="291.6" font-size="13" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>each purple drop loses its colour</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="410.0" y="272.9" font-size="14" fill="#263238" text-anchor="middle" font-weight="bold" xml:space="preserve"><tspan>end point</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="410.0" y="291.6" font-size="13" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>pale pink stays</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="171.0" y="69.9" font-size="14" fill="#263238" text-anchor="start" xml:space="preserve"><tspan>KMnO</tspan><tspan font-size="10.1" font-family="Times New Roman, Times, serif" dy="2.8">4</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="150.0" y="238.6" font-size="13" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>Fe</tspan><tspan font-size="9.4" font-family="Times New Roman, Times, serif" dy="-4.7">2+</tspan><tspan dy="4.7"> left</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="410.0" y="238.6" font-size="13" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>no Fe</tspan><tspan font-size="9.4" font-family="Times New Roman, Times, serif" dy="-4.7">2+</tspan><tspan dy="4.7"> left</tspan></text>
+</g>
+</svg>

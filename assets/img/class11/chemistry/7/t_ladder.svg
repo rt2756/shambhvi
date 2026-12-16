@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 320" width="540" height="320" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<g transform="translate(10.0,10.0)">
+<line x1="110" y1="266" x2="110" y2="8" stroke="#263238" stroke-width="1.8" stroke-linecap="round"/>
+<polygon points="110,8 106.7,15.3 113.3,15.3" fill="#263238"/>
+<line x1="104" y1="250.0" x2="116" y2="250.0" stroke="#263238" stroke-width="2" stroke-linecap="round"/>
+<line x1="200" y1="250.0" x2="360" y2="250.0" stroke="#78909c" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="104" y1="145.0" x2="116" y2="145.0" stroke="#263238" stroke-width="2" stroke-linecap="round"/>
+<line x1="200" y1="145.0" x2="360" y2="145.0" stroke="#78909c" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="104" y1="105.6" x2="116" y2="105.6" stroke="#263238" stroke-width="2" stroke-linecap="round"/>
+<line x1="200" y1="105.6" x2="360" y2="105.6" stroke="#78909c" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="104" y1="40.0" x2="116" y2="40.0" stroke="#263238" stroke-width="2" stroke-linecap="round"/>
+<line x1="200" y1="40.0" x2="360" y2="40.0" stroke="#78909c" stroke-width="2.2" stroke-linecap="round"/>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="95.0" y="18.9" font-size="14" fill="#263238" text-anchor="end" xml:space="preserve"><tspan font-family="Times New Roman, Times, serif" font-size="15.7" font-style="italic">E</tspan><tspan font-size="10.1" font-family="Times New Roman, Times, serif" dy="-5.0">°</tspan><tspan dy="5.0"> / V</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="91.0" y="254.9" font-size="14" fill="#263238" text-anchor="end" xml:space="preserve"><tspan>−0.60</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="185.0" y="255.2" font-size="15" fill="#263238" text-anchor="end" font-weight="bold" xml:space="preserve"><tspan>W</tspan><tspan font-size="10.8" font-family="Times New Roman, Times, serif" dy="-5.4">2+</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="375.0" y="255.2" font-size="15" fill="#263238" text-anchor="start" font-weight="bold" xml:space="preserve"><tspan>W</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="91.0" y="149.9" font-size="14" fill="#263238" text-anchor="end" xml:space="preserve"><tspan>+0.20</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="185.0" y="150.2" font-size="15" fill="#263238" text-anchor="end" font-weight="bold" xml:space="preserve"><tspan>X</tspan><tspan font-size="10.8" font-family="Times New Roman, Times, serif" dy="-5.4">+</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="375.0" y="150.2" font-size="15" fill="#263238" text-anchor="start" font-weight="bold" xml:space="preserve"><tspan>X</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="91.0" y="110.5" font-size="14" fill="#263238" text-anchor="end" xml:space="preserve"><tspan>+0.50</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="185.0" y="110.8" font-size="15" fill="#263238" text-anchor="end" font-weight="bold" xml:space="preserve"><tspan>Y</tspan><tspan font-size="10.8" font-family="Times New Roman, Times, serif" dy="-5.4">2+</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="375.0" y="110.8" font-size="15" fill="#263238" text-anchor="start" font-weight="bold" xml:space="preserve"><tspan>Y</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="91.0" y="44.9" font-size="14" fill="#263238" text-anchor="end" xml:space="preserve"><tspan>+1.00</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="185.0" y="45.2" font-size="15" fill="#263238" text-anchor="end" font-weight="bold" xml:space="preserve"><tspan>Z</tspan><tspan font-size="10.8" font-family="Times New Roman, Times, serif" dy="-5.4">+</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="375.0" y="45.2" font-size="15" fill="#263238" text-anchor="start" font-weight="bold" xml:space="preserve"><tspan>Z</tspan></text>
+</g>
+</svg>

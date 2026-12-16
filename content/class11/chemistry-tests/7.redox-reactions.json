@@ -1,0 +1,402 @@
+{
+ "title": "7. Redox Reactions",
+ "tests": [
+  {
+   "q": [
+    {
+     "t": "In a redox reaction, the oxidising agent",
+     "o": [
+      "gains electrons and is reduced",
+      "loses electrons and is oxidised",
+      "gains electrons and is oxidised",
+      "loses electrons and is reduced"
+     ],
+     "e": "It oxidises the other substance by taking its electrons. Gaining electrons is <b>reduction</b>, so it is itself reduced."
+    },
+    {
+     "t": "Find the oxidation number of sulphur in $\\ce{Na2SO3}$.",
+     "n": 4,
+     "k": "6-2",
+     "e": "Na is +1 and O is −2. $2(+1)+x+3(-2) = 0$, so $x = +4$."
+    },
+    {
+     "t": "What is the oxidation number of hydrogen in $\\ce{CaH2}$?",
+     "o": [
+      "−1",
+      "+1",
+      "0",
+      "+2"
+     ],
+     "e": "Calcium is a group 2 metal, so it is +2. Then $2+2x = 0$ and $x = -1$. With metals, hydrogen is the one that takes the electrons."
+    },
+    {
+     "t": "Which of these is <b>not</b> a redox reaction?",
+     "o": [
+      "$\\ce{AgNO3 + NaCl -> AgCl + NaNO3}$",
+      "$\\ce{Zn + 2AgNO3 -> Zn(NO3)2 + 2Ag}$",
+      "$\\ce{2H2 + O2 -> 2H2O}$",
+      "$\\ce{2KBr + Cl2 -> 2KCl + Br2}$"
+     ],
+     "e": "In the silver chloride reaction the ions only change partners: Ag +1, Cl −1, N +5 and O −2 on both sides. In each of the others a free element reacts, so its number changes."
+    },
+    {
+     "t": "In $\\ce{Mg + CuSO4 -> MgSO4 + Cu}$, the reducing agent is",
+     "o": [
+      "Mg",
+      "$\\ce{Cu^2+}$",
+      "$\\ce{SO4^2-}$",
+      "Cu"
+     ],
+     "e": "Mg goes from 0 to +2: it gives two electrons. The giver is the reducing agent. Sulphate doesn't change, and Cu is the product."
+    },
+    {
+     "t": "Which reaction is a disproportionation?",
+     "o": [
+      "$\\ce{3Br2 + 6OH- -> 5Br- + BrO3- + 3H2O}$",
+      "$\\ce{2KClO3 -> 2KCl + 3O2}$",
+      "$\\ce{2Fe + 3Cl2 -> 2FeCl3}$",
+      "$\\ce{CaCO3 -> CaO + CO2}$"
+     ],
+     "e": "Bromine starts at 0 and ends at −1 <b>and</b> +5: one element goes down and up. In $\\ce{KClO3}$ two different elements change (Cl down, O up). The iron reaction is a combination, and the breakdown of $\\ce{CaCO3}$ is not redox."
+    },
+    {
+     "t": "What is the Stock name of $\\ce{Cr2(SO4)3}$?",
+     "o": [
+      "chromium(III) sulphate",
+      "chromium(II) sulphate",
+      "chromium(VI) sulphate",
+      "dichromium sulphate"
+     ],
+     "e": "Three $\\ce{SO4^2-}$ carry $-6$. Two Cr share $+6$, so each is +3. The Roman numeral gives this number, not the number of atoms."
+    },
+    {
+     "t": "How many electrons must be added to the left of this half-reaction to balance it? $\\text{NO}_3^- + 10\\text{H}^+ \\rightarrow \\text{NH}_4^+ + 3\\text{H}_2\\text{O}$",
+     "n": 8,
+     "k": "-1+10-1",
+     "e": "Charge on the left: $-1+10 = +9$. On the right: +1. So add 8 electrons on the left. Check: N goes from +5 to −3, a fall of 8.",
+     "u": "electrons"
+    },
+    {
+     "t": "A silver ring is put into copper(II) sulphate solution. $E^\\circ$: $\\ce{Ag+}/\\ce{Ag}$ +0.80 V, $\\ce{Cu^2+}/\\ce{Cu}$ +0.34 V. What happens?",
+     "o": [
+      "Nothing",
+      "Copper is deposited on the ring",
+      "The ring dissolves and the solution loses its colour",
+      "Hydrogen is given off"
+     ],
+     "e": "$\\ce{Cu^2+}$ would have to take electrons from silver. But its couple is lower: $0.34 < 0.80$. So nothing happens."
+    },
+    {
+     "t": "In the Daniell cell, where does oxidation happen, and what is the sign of that electrode?",
+     "o": [
+      "at the zinc rod, which is negative",
+      "at the zinc rod, which is positive",
+      "at the copper rod, which is negative",
+      "at the copper rod, which is positive"
+     ],
+     "e": "Zinc has the lower $E^\\circ$, so it gives electrons: $\\ce{Zn -> Zn^2+ + 2e-}$. The electrons are left on the rod and make it negative. The place of oxidation is called the anode."
+    }
+   ]
+  },
+  {
+   "q": [
+    {
+     "t": "What is the oxidation number of chromium in $\\ce{[Cr(H2O)4Cl2]+}$?",
+     "n": 3,
+     "k": "1+2",
+     "e": "Water is neutral and counts 0. Each Cl is −1. $x-2 = +1$, so $x = +3$."
+    },
+    {
+     "t": "In which species does nitrogen have the <b>lowest</b> oxidation number?",
+     "o": [
+      "$\\ce{N2H4}$",
+      "$\\ce{NH2OH}$",
+      "$\\ce{N2O}$",
+      "$\\ce{NO2-}$"
+     ],
+     "e": "$\\ce{N2H4}$: −2. $\\ce{NH2OH}$: $x+3-2 = 0$, −1. $\\ce{N2O}$: +1 (average). $\\ce{NO2-}$: +3."
+    },
+    {
+     "t": "The equation $x\\,\\ce{MnO4-} + y\\,\\ce{H2S} + z\\,\\ce{H+}$ gives $\\ce{Mn^2+}$, S and water. With the smallest whole numbers, what is $x+y+z$?",
+     "n": 13,
+     "k": "2+5+6",
+     "e": "Mn falls by 5, S rises by 2 (−2 to 0). So $x = 2$ and $y = 5$. Charge: left $-2+z$, right $+4$, so $z = 6$. $$\\ce{2MnO4- + 5H2S + 6H+ -> 2Mn^2+ + 5S + 8H2O}$$ Sum: $2+5+6 = 13$."
+    },
+    {
+     "t": "Which species can act both as an oxidising agent <b>and</b> as a reducing agent through its <b>nitrogen or manganese</b> atom?",
+     "o": [
+      "$\\ce{HNO2}$",
+      "$\\ce{HNO3}$",
+      "$\\ce{KMnO4}$",
+      "$\\ce{NH3}$"
+     ],
+     "e": "In $\\ce{HNO2}$ nitrogen is +3, between −3 and +5. In $\\ce{HNO3}$ it is at its highest (+5), and so is Mn in $\\ce{KMnO4}$ (+7). In $\\ce{NH3}$ nitrogen is at its lowest (−3)."
+    },
+    {
+     "t": "25.0 mL of a solution of $\\ce{H2O2}$ needs 20.0 mL of $0.0300\\ \\text{M}$ $\\ce{KMnO4}$ in acid. $\\ce{O2}$ forms. Find $[\\ce{H2O2}]$.",
+     "n": 0.06,
+     "k": "20.0*0.0300*5/2/25.0",
+     "e": "Permanganate: $20.0\\times0.0300 = 0.600\\ \\text{mmol}$. Electrons: $0.600\\times5 = 3.00\\ \\text{mmol}$. Each $\\ce{H2O2}$ gives 2 (two O from −1 to 0): 1.50 mmol. $\\dfrac{1.50}{25.0} = 0.0600\\ \\text{M}$.",
+     "u": "M",
+     "tol": 0.0005
+    },
+    {
+     "t": "$E^\\circ$: $\\ce{Ni^2+}/\\ce{Ni}$ −0.25 V, $\\ce{Pb^2+}/\\ce{Pb}$ −0.13 V, $\\ce{Cd^2+}/\\ce{Cd}$ −0.40 V. Which metal can reduce the ions of both others?",
+     "o": [
+      "Cd",
+      "Ni",
+      "Pb",
+      "none of them"
+     ],
+     "e": "The couple with the lowest $E^\\circ$ gives electrons to all couples above it. That is Cd, at −0.40 V."
+    },
+    {
+     "t": "Match each change with the number of electrons <b>one formula unit</b> takes or gives: (P) $\\ce{Cr2O7^2-}$ to $\\ce{Cr^3+}$, (Q) $\\ce{C2O4^2-}$ to $\\ce{CO2}$, (R) $\\ce{MnO4-}$ to $\\ce{MnO2}$.",
+     "o": [
+      "P 6, Q 2, R 3",
+      "P 3, Q 1, R 3",
+      "P 6, Q 1, R 5",
+      "P 3, Q 2, R 4"
+     ],
+     "e": "P: two Cr fall by 3 each, 6. Q: two C rise by 1 each (+3 to +4), 2. R: Mn falls from +7 to +4, 3."
+    },
+    {
+     "t": "Why is dilute sulphuric acid used in titrations with $\\ce{KMnO4}$, and not hydrochloric acid?",
+     "o": [
+      "Permanganate would also oxidise $\\ce{Cl-}$ to $\\ce{Cl2}$",
+      "HCl would reduce $\\ce{Mn^2+}$ to Mn",
+      "HCl gives too few $\\ce{H+}$ ions",
+      "HCl has the same colour as permanganate"
+     ],
+     "e": "$\\ce{MnO4-}/\\ce{Mn^2+}$ has +1.51 V, above $\\ce{Cl2}/\\ce{Cl-}$ with +1.36 V. So $\\ce{Cl-}$ would use up some permanganate, and the reading would be too large."
+    },
+    {
+     "t": "Which statement about $\\ce{S4O6^2-}$ is right?",
+     "o": [
+      "Two S atoms are +5 and two are 0",
+      "All four S atoms are +2.5",
+      "Two S atoms are +6 and two are −1",
+      "Three S atoms are +2 and one is +4"
+     ],
+     "e": "The four S form a chain. The end atoms are bonded to three O each: +5. The middle ones are bonded only to S: 0. The value 2.5 is just the average."
+    },
+    {
+     "t": "When $\\ce{PH3}$ and $\\ce{H2PO2-}$ form from $\\ce{P4}$ in alkali, how many of every 100 phosphorus atoms become $\\ce{PH3}$?",
+     "n": 25,
+     "k": "100*1/(1+3)",
+     "e": "Going to $\\ce{PH3}$ an atom falls by 3. Going to $\\ce{H2PO2-}$ it rises by 1. To match, three atoms rise for each one that falls. So 1 in 4 becomes $\\ce{PH3}$: 25 of 100.",
+     "u": "atoms"
+    }
+   ]
+  },
+  {
+   "q": [
+    {
+     "t": "0.300 g of a steel sample is dissolved in acid, so that all its iron becomes $\\ce{Fe^2+}$. This needs 17.5 mL of $0.0500\\ \\text{M}$ $\\ce{K2Cr2O7}$. Find the percentage of iron. (Fe = 56.0)",
+     "n": 98,
+     "k": "17.5*0.0500*6*56.0/300*100",
+     "e": "Dichromate: $17.5\\times0.0500 = 0.875\\ \\text{mmol}$. Iron: $0.875\\times6 = 5.25\\ \\text{mmol}$, which is $5.25\\times56.0 = 294\\ \\text{mg}$. $\\dfrac{294}{300}\\times100 = 98.0\\%$.",
+     "u": "%",
+     "tol": 0.5
+    },
+    {
+     "t": "2.00 mmol of an ion $\\text{X}^{2+}$ is oxidised by exactly 0.800 mmol of $\\ce{MnO4-}$ in acid. What is X in the product?",
+     "o": [
+      "$\\text{XO}_2$",
+      "$\\text{X}^{3+}$",
+      "$\\text{XO}_3^-$",
+      "$\\text{XO}_4^{2-}$"
+     ],
+     "e": "Electrons: $0.800\\times5 = 4.00\\ \\text{mmol}$, so $\\dfrac{4.00}{2.00} = 2$ for each ion. X goes from +2 to +4. In $\\text{XO}_2$ it is +4. In the others it is +3, +5 and +6."
+    },
+    {
+     "t": "In base, $\\ce{Al}$ reduces $\\ce{NO3-}$ to $\\ce{NH3}$ and becomes $\\ce{[Al(OH)4]-}$. How many moles of $\\ce{NO3-}$ react with 1.60 mol of Al?",
+     "n": 0.6,
+     "k": "1.60*3/8",
+     "e": "Al: 0 to +3, gives 3. N: +5 to −3, takes 8. So $1.60\\times\\dfrac{3}{8} = 0.600\\ \\text{mol}$. The equation: $$\\ce{8Al + 3NO3- + 5OH- + 18H2O -> 8[Al(OH)4]- + 3NH3}$$",
+     "u": "mol",
+     "tol": 0.005
+    },
+    {
+     "t": "The ladder shows four couples under standard conditions. Which of these reactions go? <b>Tick all that apply.</b>",
+     "o": [
+      "$\\ce{W + 2X+ -> W^2+ + 2X}$",
+      "$\\ce{Y + 2Z+ -> Y^2+ + 2Z}$",
+      "$\\ce{2X + Y^2+ -> 2X+ + Y}$",
+      "$\\ce{2Z + Y^2+ -> 2Z+ + Y}$"
+     ],
+     "e": "The ion on the higher rung takes electrons from the metal on a lower rung. $\\text{X}^+$ (+0.20) takes from W (−0.60). $\\text{Z}^+$ (+1.00) takes from Y (+0.50). $\\text{Y}^{2+}$ (+0.50) takes from X (+0.20). But $\\text{Y}^{2+}$ can't take from Z, because it is on the lower rung.",
+     "m": 3,
+     "img": "assets/img/class11/chemistry/7/t_ladder.svg",
+     "alt": "Four couples on a potential scale: W two plus at minus 0.60 volt, X plus at 0.20, Y two plus at 0.50, Z plus at 1.00"
+    },
+    {
+     "t": "0.250 g of an impure sample of $\\ce{KIO3}$ ($M = 214$) is treated with excess KI and acid. The iodine needs 42.0 mL of $0.150\\ \\text{M}$ thiosulphate. Find the purity.",
+     "n": 89.9,
+     "k": "42.0*0.150/6*214/250*100",
+     "e": "$\\ce{IO3- + 5I- + 6H+ -> 3I2 + 3H2O}$ and $\\ce{I2 + 2S2O3^2- -> 2I- + S4O6^2-}$, so 1 iodate needs 6 thiosulphate. Thiosulphate: $42.0\\times0.150 = 6.30\\ \\text{mmol}$. Iodate: $\\dfrac{6.30}{6} = 1.05\\ \\text{mmol}$, which is $1.05\\times214 = 224.7\\ \\text{mg}$. Purity: $\\dfrac{224.7}{250}\\times100 = 89.9\\%$.",
+     "u": "%",
+     "tol": 0.4
+    },
+    {
+     "t": "The half-reaction $\\ce{MnO4- + 8H+ + 5e- -> Mn^2+ + 4H2O}$ is used to oxidise $\\ce{FeC2O4}$ completely. How many moles of $\\ce{FeC2O4}$ react with 3 mol of $\\ce{MnO4-}$?",
+     "o": [
+      "5",
+      "3",
+      "7.5",
+      "15"
+     ],
+     "e": "$\\ce{FeC2O4}$ gives 3 electrons: 1 from $\\ce{Fe^2+}$ and 2 from $\\ce{C2O4^2-}$. 3 mol of permanganate take 15 electrons. $\\dfrac{15}{3} = 5$. If you count only the iron you get 15, and only the oxalate 7.5."
+    },
+    {
+     "t": "The cell in the picture gives current. $E^\\circ$: $\\text{P}^{2+}/\\text{P}$ −0.25 V, $\\text{Q}^+/\\text{Q}$ +0.80 V. What happens while it runs? <b>Tick all that apply.</b>",
+     "o": [
+      "The rod P gets lighter",
+      "Negative ions of the salt bridge move into the left beaker",
+      "Electrons flow through the salt bridge from P to Q",
+      "One atom of Q is deposited for each atom of P that dissolves"
+     ],
+     "e": "P has the lower $E^\\circ$, so $\\text{P} \\rightarrow \\text{P}^{2+}+2\\text{e}^-$: the rod loses mass. $\\text{Q}^+$ is used up. The left beaker gets extra positive ions, so negative ions come in from the bridge. Electrons go only through the <b>wire</b>. P gives 2 electrons and $\\text{Q}^+$ takes 1, so <b>two</b> Q form for each P.",
+     "m": 2,
+     "img": "assets/img/class11/chemistry/7/t_cell.svg",
+     "alt": "Two beakers joined by a salt bridge and a wire with an ammeter: rod P in a solution of P two plus ions on the left, rod Q in a solution of Q plus ions on the right"
+    },
+    {
+     "t": "$\\ce{KMnO4}$ in strong alkali becomes $\\ce{MnO4^2-}$. How many mL of $0.0400\\ \\text{M}$ $\\ce{KMnO4}$ oxidise 0.250 mmol of formate, $\\ce{HCOO-}$, to carbonate in this solution?",
+     "n": 12.5,
+     "k": "0.250*2/1/0.0400",
+     "e": "Carbon in $\\ce{HCOO-}$ is +2, in $\\ce{CO3^2-}$ +4: it gives 2 electrons. In strong alkali each $\\ce{MnO4-}$ takes only <b>1</b>. So $0.250\\times2 = 0.500\\ \\text{mmol}$ is needed, and $\\dfrac{0.500}{0.0400} = 12.5\\ \\text{mL}$. With 5 electrons you would get 2.5 mL.",
+     "u": "mL",
+     "tol": 0.1
+    },
+    {
+     "t": "Which of these species can disproportionate in water, judging by these potentials? $\\ce{Sn^4+}/\\ce{Sn^2+}$ +0.15 V, $\\ce{Sn^2+}/\\ce{Sn}$ −0.14 V; $\\ce{Au^3+}/\\ce{Au+}$ +1.36 V, $\\ce{Au+}/\\ce{Au}$ +1.69 V.",
+     "o": [
+      "only $\\ce{Au+}$",
+      "only $\\ce{Sn^2+}$",
+      "both",
+      "neither"
+     ],
+     "e": "Compare the ion as a taker and as a giver. $\\ce{Au+}$ takes with +1.69 V and gives with +1.36 V: $1.69 > 1.36$, so $\\ce{3Au+ -> 2Au + Au^3+}$ goes. $\\ce{Sn^2+}$ takes with −0.14 V and gives with +0.15 V: it can't."
+    },
+    {
+     "t": "In which two acids does sulphur have the same oxidation number, although the simple rule (O is −2) gives different values?",
+     "o": [
+      "$\\ce{H2SO5}$ and $\\ce{H2S2O8}$",
+      "$\\ce{H2SO3}$ and $\\ce{H2SO4}$",
+      "$\\ce{H2SO4}$ and $\\ce{H2S2O7}$",
+      "$\\ce{H2S2O3}$ and $\\ce{H2S4O6}$"
+     ],
+     "e": "The simple rule gives +8 for $\\ce{H2SO5}$ and +7 for $\\ce{H2S2O8}$. Both are impossible. Each has one O–O link, with two O at −1: $2+x-2-6 = 0$ and $2+2x-2-12 = 0$. Both give +6. In $\\ce{H2SO4}$ and $\\ce{H2S2O7}$ sulphur is also the same, +6, but there the simple rule already agrees."
+    }
+   ]
+  },
+  {
+   "q": [
+    {
+     "t": "10.0 mL of $0.0500\\ \\text{M}$ hydroxylamine, $\\ce{NH2OH}$, is boiled with excess $\\ce{Fe^3+}$ in acid. The $\\ce{Fe^2+}$ that forms needs 10.0 mL of $0.0200\\ \\text{M}$ $\\ce{KMnO4}$. Which nitrogen product formed?",
+     "o": [
+      "$\\ce{N2O}$",
+      "$\\ce{N2}$",
+      "NO",
+      "$\\ce{HNO2}$"
+     ],
+     "e": "Work backwards with electrons. Permanganate took $10.0\\times0.0200\\times5 = 1.00\\ \\text{mmol}$ from $\\ce{Fe^2+}$, so 1.00 mmol of $\\ce{Fe^2+}$ had formed. Hydroxylamine gave this 1.00 mmol. There was $10.0\\times0.0500 = 0.500\\ \\text{mmol}$ of it, so each N gave <b>2</b> electrons. N starts at −1 and ends at +1: $\\ce{N2O}$. $$\\ce{2NH2OH + 4Fe^3+ -> N2O + 4Fe^2+ + 4H+ + H2O}$$"
+    },
+    {
+     "t": "A sample of wüstite has the formula $\\text{Fe}_x\\text{O}$, with $x$ a little less than 1, because some iron is $\\ce{Fe^3+}$. It is dissolved in acid without air. One portion needs 19.0 mL of a $\\ce{KMnO4}$ solution. An equal portion is first reduced with zinc and then needs 23.0 mL. Find $x$.",
+     "n": 0.92,
+     "k": "2/(3-19.0/23.0)",
+     "e": "<b>Titration:</b> before zinc only $\\ce{Fe^2+}$ reacts, after it all the iron. So the part of iron that is $\\ce{Fe^2+}$ is $\\dfrac{19.0}{23.0} = 0.826$. <b>Charge:</b> take one O, with charge −2. Let $x$ iron atoms hold $a$ of $\\ce{Fe^2+}$ and $b$ of $\\ce{Fe^3+}$: $a+b = x$ and $2a+3b = 2$. So $a = 3x-2$. <b>Join them:</b> $\\dfrac{3x-2}{x} = \\dfrac{19.0}{23.0}$, so $x = \\dfrac{2}{3-0.826} = 0.920$.",
+     "tol": 0.003
+    },
+    {
+     "t": "0.200 g of a pyrite ore ($\\ce{FeS2}$, $M = 120$, with sand) is shaken with 50.0 mL of $0.0800\\ \\text{M}$ $\\ce{KMnO4}$ in acid, until all of it has become $\\ce{Fe^3+}$ and $\\ce{SO4^2-}$. The permanganate left over needs 25.0 mL of $0.100\\ \\text{M}$ $\\ce{Fe^2+}$. Find the percentage of $\\ce{FeS2}$ in the ore.",
+     "n": 70,
+     "k": "(50.0*0.0800*5-25.0*0.100)/15*120/200*100",
+     "e": "Count electrons. Permanganate could take $50.0\\times0.0800\\times5 = 20.0\\ \\text{mmol}$. $\\ce{Fe^2+}$ gave $25.0\\times0.100 = 2.50\\ \\text{mmol}$, so the ore gave 17.5 mmol. <b>One $\\ce{FeS2}$ gives 15</b>: Fe +2 to +3 (1) and two S from −1 to +6 (14). So there is $\\dfrac{17.5}{15} = 1.167\\ \\text{mmol}$, or $1.167\\times120 = 140\\ \\text{mg}$: $\\dfrac{140}{200}\\times100 = 70.0\\%$.",
+     "u": "%",
+     "tol": 0.5
+    },
+    {
+     "t": "How many moles of thiosulphate are used for each mole of dissolved $\\ce{O2}$?",
+     "n": 4,
+     "k": "2*1*2",
+     "e": "One $\\ce{O2}$ makes 2 $\\ce{MnO2}$, these make 2 $\\ce{I2}$, and each $\\ce{I2}$ needs 2 $\\ce{S2O3^2-}$: 4. Or by electrons: $\\ce{O2}$ takes 4 (two O from 0 to −2), each thiosulphate gives 1, and everything else only passes them on.",
+     "u": "mol",
+     "pn": 1,
+     "p": "<b>Oxygen in pond water.</b> A bottle is filled with pond water, without any air bubble. $\\ce{Mn^2+}$ and $\\ce{OH-}$ are added. All the dissolved oxygen is used up and a brown solid forms: $$\\ce{2Mn^2+ + O2 + 4OH- -> 2MnO2 + 2H2O}$$ Then iodide and acid are added. The solid dissolves and iodine appears: $$\\ce{MnO2 + 2I- + 4H+ -> Mn^2+ + I2 + 2H2O}$$ The iodine is titrated with thiosulphate. $E^\\circ$: $\\ce{MnO2}/\\ce{Mn^2+}$ +1.23 V, $\\ce{Fe^3+}/\\ce{Fe^2+}$ +0.77 V, $\\ce{I2}/\\ce{I-}$ +0.54 V, $\\ce{SO4^2-}/\\ce{SO2}$ +0.17 V.",
+     "pimg": "assets/img/class11/chemistry/7/t_winkler.svg",
+     "palt": "Flow chart: dissolved oxygen gives manganese dioxide, which gives iodine, which thiosulphate turns into iodide"
+    },
+    {
+     "t": "200 mL of pond water needs 8.00 mL of $0.0250\\ \\text{M}$ thiosulphate. Fish need at least $5.0\\ \\text{mg}$ of $\\ce{O2}$ per litre. How many mg of $\\ce{O2}$ per litre does the pond have <b>above</b> this limit?",
+     "n": 3,
+     "k": "8.00*0.0250/4*32.0/0.200-5.0",
+     "e": "Thiosulphate: $8.00\\times0.0250 = 0.200\\ \\text{mmol}$. $\\ce{O2}$: $\\dfrac{0.200}{4} = 0.0500\\ \\text{mmol}$, which is $0.0500\\times32.0 = 1.60\\ \\text{mg}$ in 0.200 L, so $8.00\\ \\text{mg L}^{-1}$. That is 3.0 above the limit.",
+     "u": "mg/L",
+     "tol": 0.1,
+     "pn": 2,
+     "p": "<b>Oxygen in pond water.</b> A bottle is filled with pond water, without any air bubble. $\\ce{Mn^2+}$ and $\\ce{OH-}$ are added. All the dissolved oxygen is used up and a brown solid forms: $$\\ce{2Mn^2+ + O2 + 4OH- -> 2MnO2 + 2H2O}$$ Then iodide and acid are added. The solid dissolves and iodine appears: $$\\ce{MnO2 + 2I- + 4H+ -> Mn^2+ + I2 + 2H2O}$$ The iodine is titrated with thiosulphate. $E^\\circ$: $\\ce{MnO2}/\\ce{Mn^2+}$ +1.23 V, $\\ce{Fe^3+}/\\ce{Fe^2+}$ +0.77 V, $\\ce{I2}/\\ce{I-}$ +0.54 V, $\\ce{SO4^2-}/\\ce{SO2}$ +0.17 V.",
+     "pimg": "assets/img/class11/chemistry/7/t_winkler.svg",
+     "palt": "Flow chart: dissolved oxygen gives manganese dioxide, which gives iodine, which thiosulphate turns into iodide"
+    },
+    {
+     "t": "Which mistakes make the calculated amount of oxygen <b>too high</b>? <b>Tick all that apply.</b>",
+     "o": [
+      "The water already contains $\\ce{Fe^3+}$, which is still there when iodide and acid are added",
+      "An air bubble is left in the bottle when the first chemicals are added",
+      "The water contains dissolved $\\ce{SO2}$ when the acid and iodide are added",
+      "Some iodine vapour escapes before the titration"
+     ],
+     "e": "More iodine means more thiosulphate and a higher result. $\\ce{Fe^3+}$ (+0.77 V) is above $\\ce{I2}/\\ce{I-}$ (+0.54 V), so it frees <b>extra iodine</b>. The air bubble brings <b>extra oxygen</b>. $\\ce{SO2}$ has the lower couple (+0.17 V): it gives electrons to $\\ce{I2}$ and uses it up, so the result is too low. Lost iodine also makes it too low.",
+     "m": 2,
+     "pn": 3,
+     "p": "<b>Oxygen in pond water.</b> A bottle is filled with pond water, without any air bubble. $\\ce{Mn^2+}$ and $\\ce{OH-}$ are added. All the dissolved oxygen is used up and a brown solid forms: $$\\ce{2Mn^2+ + O2 + 4OH- -> 2MnO2 + 2H2O}$$ Then iodide and acid are added. The solid dissolves and iodine appears: $$\\ce{MnO2 + 2I- + 4H+ -> Mn^2+ + I2 + 2H2O}$$ The iodine is titrated with thiosulphate. $E^\\circ$: $\\ce{MnO2}/\\ce{Mn^2+}$ +1.23 V, $\\ce{Fe^3+}/\\ce{Fe^2+}$ +0.77 V, $\\ce{I2}/\\ce{I-}$ +0.54 V, $\\ce{SO4^2-}/\\ce{SO2}$ +0.17 V.",
+     "pimg": "assets/img/class11/chemistry/7/t_winkler.svg",
+     "palt": "Flow chart: dissolved oxygen gives manganese dioxide, which gives iodine, which thiosulphate turns into iodide"
+    },
+    {
+     "t": "The decomposition $\\ce{2H2O2 -> 2H2O + O2}$ is slow. A dissolved couple can speed it up by going back and forth: its oxidised form takes electrons from one $\\ce{H2O2}$, and its reduced form gives them to another. $E^\\circ$: $\\ce{H2O2}/\\ce{H2O}$ +1.78 V, $\\ce{O2}/\\ce{H2O2}$ +0.68 V. Judging only by $E^\\circ$, which couples can do this? <b>Tick all that apply.</b>",
+     "o": [
+      "$\\ce{Fe^3+}/\\ce{Fe^2+}$, +0.77 V",
+      "$\\ce{Br2}/\\ce{Br-}$, +1.09 V",
+      "$\\ce{Co^3+}/\\ce{Co^2+}$, +1.81 V",
+      "$\\ce{Sn^4+}/\\ce{Sn^2+}$, +0.15 V"
+     ],
+     "e": "Two steps must both go. <b>Step 1:</b> the oxidised form oxidises $\\ce{H2O2}$ to $\\ce{O2}$, so $E^\\circ > 0.68$. <b>Step 2:</b> $\\ce{H2O2}$ oxidises the reduced form back, so $E^\\circ < 1.78$. The couple must lie <b>between</b>: iron and bromine do. Cobalt is too high: $\\ce{H2O2}$ can't bring $\\ce{Co^2+}$ back. Tin is too low: $\\ce{Sn^4+}$ can't oxidise $\\ce{H2O2}$.",
+     "m": 2
+    },
+    {
+     "t": "1.00 mol of $\\ce{Cl2}$ is passed into warm NaOH solution and reacts completely. The products are $\\ce{Cl-}$, $\\ce{ClO-}$ and $\\ce{ClO3-}$, with 1.60 mol of $\\ce{Cl-}$. The solution is then acidified and treated with excess KI, which turns $\\ce{ClO-}$ and $\\ce{ClO3-}$ into $\\ce{Cl-}$. How many moles of $\\ce{I2}$ form?",
+     "n": 1,
+     "k": "(0.4-(1.6-0.4)/4)*1+(1.6-0.4)/4*3",
+     "e": "Let $p$ be the moles of $\\ce{ClO-}$ and $q$ of $\\ce{ClO3-}$. <b>Atoms:</b> $p+q = 2.00-1.60 = 0.40$. <b>Electrons:</b> $p+5q = 1.60$. So $q = 0.30$ and $p = 0.10$. With iodide, $\\ce{ClO-}$ takes 2 electrons (1 $\\ce{I2}$) and $\\ce{ClO3-}$ takes 6 (3 $\\ce{I2}$): $0.10+3\\times0.30 = 1.00\\ \\text{mol}$. <b>The short way:</b> in the end all the chlorine is $\\ce{Cl-}$, just as if $\\ce{Cl2}$ had met the iodide directly: $\\ce{Cl2 + 2I- -> 2Cl- + I2}$. So the answer is always the amount of $\\ce{Cl2}$.",
+     "u": "mol",
+     "tol": 0.01
+    },
+    {
+     "t": "Blue $\\ce{CrO5}$ (picture) forms from dichromate: $\\ce{Cr2O7^2- + 4H2O2 + 2H+ -> 2CrO5 + 5H2O}$. In acid it soon breaks down: $\\ce{4CrO5 + 12H+ -> 4Cr^3+ + 7O2 + 6H2O}$. Which statements are right? <b>Tick all that apply.</b>",
+     "o": [
+      "The formation of $\\ce{CrO5}$ is not a redox reaction",
+      "In the breakdown each Cr takes 3 electrons",
+      "In the breakdown, oxygen atoms at −1 are both oxidised and reduced",
+      "Chromium is +10 in $\\ce{CrO5}$"
+     ],
+     "e": "The picture shows two O–O links, so four O are −1 and one is −2: Cr is <b>+6</b>, not +10. <b>Formation:</b> Cr is +6 before and after, and the −1 oxygens of $\\ce{H2O2}$ only move over. No number changes. <b>Breakdown:</b> Cr goes from +6 to +3, 12 electrons for four Cr. Four $\\ce{CrO5}$ hold 16 O at −1. Of these 14 become $\\ce{O2}$ and give 14 electrons. The other 2 go to −2 and take 2. $12+2 = 14$ ✓",
+     "m": 3,
+     "img": "assets/img/class11/chemistry/7/t_cro5.svg",
+     "alt": "Chromium bonded to five oxygen atoms: one by a double bond, and four in two pairs, where the two oxygen atoms of each pair are bonded to each other"
+    },
+    {
+     "t": "A solid is a mixture of $\\ce{KHC2O4}$ and $\\ce{H2C2O4}$. A sample needs 30.0 mL of $0.100\\ \\text{M}$ NaOH for complete neutralisation. An equal sample in sulphuric acid needs 40.0 mL of $0.0200\\ \\text{M}$ $\\ce{KMnO4}$. What percentage of the <b>molecules and formula units</b> is $\\ce{H2C2O4}$?",
+     "n": 50,
+     "k": "(30.0*0.100-40.0*0.0200*5/2)/(40.0*0.0200*5/2)*100",
+     "e": "Let there be $a$ mmol of $\\ce{KHC2O4}$ and $b$ mmol of $\\ce{H2C2O4}$. <b>NaOH counts acidic H:</b> $a+2b = 30.0\\times0.100 = 3.00$. <b>Permanganate counts electrons</b>, 2 from every oxalate: $2(a+b) = 40.0\\times0.0200\\times5 = 4.00$, so $a+b = 2.00$. Subtract: $b = 1.00$ and $a = 1.00$. So $\\dfrac{1.00}{2.00}\\times100 = 50\\%$.",
+     "u": "%",
+     "tol": 0.5
+    }
+   ]
+  }
+ ]
+}

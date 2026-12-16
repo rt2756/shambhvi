@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 413 258" width="413" height="258" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<circle cx="117.0" cy="117.0" r="105.0" fill="none" stroke="#263238" stroke-width="2.6"/>
+<polygon points="180.2,33.1 178.7,32.1 177.2,31.0 175.7,30.0 174.2,28.9 172.6,28.0 171.1,27.0 169.5,26.1 167.9,25.2 166.3,24.3 164.7,23.4 164.7,210.6 166.3,209.7 167.9,208.8 169.5,207.9 171.1,207.0 172.6,206.0 174.2,205.1 175.7,204.0 177.2,203.0 178.7,201.9 180.2,200.9" fill="#ffcc80" fill-opacity="1"/>
+<line x1="180.2" y1="33.1" x2="180.2" y2="200.9" stroke="#263238" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="164.7" y1="23.4" x2="164.7" y2="210.6" stroke="#263238" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="117.0" y1="117.0" x2="382.0" y2="117.0" stroke="#78909c" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="117.0" y1="117.0" x2="172.6" y2="28.0" stroke="#263238" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="172.6" y1="28.0" x2="382.0" y2="117.0" stroke="#1565c0" stroke-width="2" stroke-linecap="round"/>
+<circle cx="117.0" cy="117.0" r="3.6" fill="#263238"/>
+<circle cx="382.0" cy="117.0" r="5" fill="#ffe0b2" stroke="#263238" stroke-width="2"/>
+<path d="M141.0,117.0 A24,24 0 0 0 129.7,96.6" fill="none" stroke="#263238" stroke-width="1.8"/>
+<text x="148.5" y="104.8" font-size="15" fill="#263238" text-anchor="middle">θ</text>
+<text x="105.0" y="136.9" font-size="17" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan font-style="italic">O</tspan></text>
+<text x="396.0" y="134.9" font-size="17" fill="#263238" text-anchor="middle" xml:space="preserve" font-weight="bold"><tspan font-style="italic">P</tspan></text>
+<text x="131.8" y="70.5" font-size="17" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan font-style="italic">R</tspan></text>
+<text x="287.3" y="64.5" font-size="17" fill="#1565c0" text-anchor="middle" xml:space="preserve"><tspan font-style="italic">s</tspan></text>
+<text x="297.0" y="137.9" font-size="17" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan font-style="italic">r</tspan></text>
+<line x1="174.2" y1="208.6" x2="217.0" y2="234.0" stroke="#78909c" stroke-width="1.2" stroke-linecap="round"/>
+<text x="221.0" y="241.6" font-size="16" fill="#263238" text-anchor="start" xml:space="preserve"><tspan>ring d</tspan><tspan font-style="italic">M</tspan></text>
+</svg>

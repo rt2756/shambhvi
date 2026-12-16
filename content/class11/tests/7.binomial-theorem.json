@@ -1,0 +1,319 @@
+{
+ "title": "7. Binomial Theorem",
+ "tests": [
+  {
+   "q": [
+    {
+     "t": "How many terms are there in the expansion of $(a + b)^9$?",
+     "n": 10,
+     "k": "9 + 1",
+     "e": "There is one term for each $r = 0, 1, 2, \\dots, 9$. That is $9 + 1 = 10$ terms."
+    },
+    {
+     "t": "The figure shows a part of Pascal's triangle. Which number is missing?",
+     "n": 56,
+     "k": "21 + 35",
+     "img": "assets/img/class11/math/7/test_tri.svg",
+     "alt": "Two rows of Pascal's triangle. The upper row shows 21, 35, 35. Below and between them are an unknown number and 70.",
+     "e": "Each number is the sum of the two just above it. So the missing number is $21 + 35 = 56$, just as $35 + 35 = 70$."
+    },
+    {
+     "t": "What is the coefficient of $x^2$ in $(1 + x)^8$?",
+     "n": 28,
+     "k": "math.comb(8, 2)",
+     "e": "Choose the $2$ brackets out of $8$ that give $x$: ${}^{8}C_{2} = \\frac{8 \\times 7}{2} = 28$."
+    },
+    {
+     "t": "What is the expansion of $(x - 2)^3$?",
+     "o": [
+      "$x^3 - 6x^2 + 12x - 8$",
+      "$x^3 - 6x^2 + 12x + 8$",
+      "$x^3 - 8$",
+      "$x^3 - 2x^2 + 4x - 8$"
+     ],
+     "e": "The row is $1, 3, 3, 1$ and the signs take turns: $x^3 - 3x^2 \\times 2 + 3x \\times 4 - 8$. Check with $x = 1$: $(-1)^3 = -1$, and $1 - 6 + 12 - 8 = -1$."
+    },
+    {
+     "t": "What is the value of ${}^{5}C_{0} + {}^{5}C_{1} + {}^{5}C_{2} + {}^{5}C_{3} + {}^{5}C_{4} + {}^{5}C_{5}$?",
+     "n": 32,
+     "k": "2**5",
+     "e": "Put $x = 1$ into $(1 + x)^5$: the sum is $2^5 = 32$. Check: $1 + 5 + 10 + 10 + 5 + 1 = 32$."
+    },
+    {
+     "t": "Which term of $(a + b)^7$ contains $b^3$?",
+     "o": [
+      "$35a^4b^3$",
+      "$35a^3b^3$",
+      "$21a^4b^3$",
+      "$7a^4b^3$"
+     ],
+     "e": "The two powers add up to $7$, so it is $a^4b^3$. Its coefficient is ${}^{7}C_{3} = 35$."
+    },
+    {
+     "t": "A term of the expansion of $(a + b)^{11}$ contains $a^7$. Which power of $b$ does it contain? Give the exponent.",
+     "n": 4,
+     "k": "11 - 7",
+     "e": "Each of the $11$ brackets gives one letter. If $7$ give $a$, the other $11 - 7 = 4$ give $b$."
+    },
+    {
+     "t": "What is the value of ${}^{9}C_{0} - {}^{9}C_{1} + {}^{9}C_{2} - {}^{9}C_{3} + \\dots - {}^{9}C_{9}$?",
+     "n": 0,
+     "k": "sum([(-1)**r*math.comb(9, r) for r in range(10)])",
+     "e": "Put $x = 1$ into $(1 - x)^9$: $0^9 = 0$. The signs take turns, as they do here."
+    },
+    {
+     "t": "What is the exact value of $(1.02)^3$?",
+     "o": [
+      "$1.061208$",
+      "$1.060008$",
+      "$1.0612$",
+      "$1.06$"
+     ],
+     "e": "$(1 + 0.02)^3 = 1 + 3 \\times 0.02 + 3 \\times 0.0004 + 0.000008 = 1.061208$. Stopping after two or three terms gives $1.06$ or $1.0612$, which are only close. And $1.060008$ leaves out the term $3 \\times 0.0004$."
+    },
+    {
+     "t": "What is the coefficient of $x$ in $(2 + 3x)^2$?",
+     "n": 12,
+     "k": "2*2*3",
+     "e": "$(2 + 3x)^2 = 4 + 2 \\times 2 \\times 3x + 9x^2$, so the coefficient is $12$."
+    }
+   ]
+  },
+  {
+   "q": [
+    {
+     "t": "What is the coefficient of $x^3$ in $(2 + x)^5$?",
+     "n": 40,
+     "k": "math.comb(5, 3)*2**2",
+     "e": "$T_4 = {}^{5}C_{3} \\times 2^2 \\times x^3 = 10 \\times 4 \\, x^3$. So it is $40$."
+    },
+    {
+     "t": "What is the term independent of $x$ in $\\left(x + \\frac{1}{x}\\right)^6$?",
+     "n": 20,
+     "k": "math.comb(6, 3)",
+     "e": "The power of $x$ is $6 - 2r$. It is $0$ for $r = 3$: ${}^{6}C_{3} = 20$."
+    },
+    {
+     "t": "What is the value of $(\\sqrt{7} + 1)^4 + (\\sqrt{7} - 1)^4$?",
+     "n": 184,
+     "k": "2*(49 + 42 + 1)",
+     "e": "The odd powers of $1$ cancel and the others double: $2\\left((\\sqrt{7})^4 + 6(\\sqrt{7})^2 + 1\\right) = 2(49 + 42 + 1) = 184$."
+    },
+    {
+     "t": "What is the remainder when $7^{50}$ is divided by $6$?",
+     "n": 1,
+     "k": "pow(7, 50, 6)",
+     "e": "$7^{50} = (6 + 1)^{50}$. Every term except the last contains $6$, and the last is $1$."
+    },
+    {
+     "t": "The binomial theorem shows something about $A = (1.001)^{2000}$ at once. What?",
+     "o": [
+      "$A > 3$",
+      "$A = 3$",
+      "$2 < A < 3$",
+      "$A < 2$"
+     ],
+     "e": "$(1 + 0.001)^{2000} = 1 + 2000 \\times 0.001 + \\dots = 1 + 2 + \\text{(positive terms)}$. So it is more than $3$."
+    },
+    {
+     "t": "What is the approximate value of $(0.98)^5$ if you use the first <b>three</b> terms of its expansion?",
+     "o": [
+      "$0.904$",
+      "$0.900$",
+      "$0.896$",
+      "$0.9004$"
+     ],
+     "e": "$(1 - 0.02)^5 \\approx 1 - 5 \\times 0.02 + 10 \\times 0.0004 = 1 - 0.1 + 0.004 = 0.904$. The third term is positive, because it contains $(-0.02)^2$. ($0.9004$ leaves out the coefficient $10$.)"
+    },
+    {
+     "t": "The coefficient of the second term of $(1 + x)^n$ is $12$. What is the coefficient of the <b>third</b> term?",
+     "n": 66,
+     "k": "math.comb(12, 2)",
+     "e": "The second coefficient is ${}^{n}C_{1} = n$, so $n = 12$. The third is ${}^{12}C_{2} = 66$."
+    },
+    {
+     "t": "What is the fourth term of $(x - 3)^6$?",
+     "o": [
+      "$-540x^3$",
+      "$540x^3$",
+      "$-20x^3$",
+      "$1215x^2$"
+     ],
+     "e": "The fourth term has $r = 3$: ${}^{6}C_{3}\\,x^3 (-3)^3 = 20 \\times (-27)\\,x^3 = -540x^3$. With $r = 4$ you would get $1215x^2$, which is the fifth term."
+    },
+    {
+     "t": "The bars show the coefficients of $(1 + x)^n$ in order. Only the first two are labelled. What is the value of the <b>tallest</b> bar?",
+     "n": 20,
+     "k": "math.comb(6, 3)",
+     "img": "assets/img/class11/math/7/test_bars.svg",
+     "alt": "Seven bars that rise to the middle one and then fall. The first is labelled 1 and the second 6.",
+     "e": "The second coefficient is $n = 6$, and there are $7$ bars, as it should be. The tallest is in the middle: ${}^{6}C_{3} = 20$."
+    },
+    {
+     "t": "What is the coefficient of the middle term of $(1 + 2x)^4$?",
+     "n": 24,
+     "k": "math.comb(4, 2)*2**2",
+     "e": "There are $5$ terms, so the third is in the middle: ${}^{4}C_{2}(2x)^2 = 6 \\times 4x^2 = 24x^2$."
+    }
+   ]
+  },
+  {
+   "q": [
+    {
+     "t": "What is the term independent of $x$ in $\\left(2x^2 - \\frac{1}{x}\\right)^9$?",
+     "n": 672,
+     "k": "math.comb(9, 6)*2**3",
+     "e": "$T_{r+1} = {}^{9}C_{r}\\,2^{9-r}(-1)^r x^{18-3r}$. The power is $0$ for $r = 6$: $84 \\times 2^3 \\times 1 = 672$."
+    },
+    {
+     "t": "How many terms of $(\\sqrt{3} + \\sqrt[4]{5})^{60}$ are <b>rational</b>?",
+     "n": 16,
+     "k": "len([r for r in range(61) if r % 4 == 0 and (60 - r) % 2 == 0])",
+     "e": "$T_{r+1} = {}^{60}C_{r} \\times 3^{\\frac{60-r}{2}} \\times 5^{\\frac{r}{4}}$. Both powers must be whole: $r$ is a multiple of $4$, and then $60 - r$ is even too. So $r = 0, 4, 8, \\dots, 60$, which is $16$ values."
+    },
+    {
+     "t": "Three neighbouring coefficients in $(1 + x)^n$ are in the ratio $5 : 10 : 14$. What is $n$?",
+     "n": 11,
+     "k": "[n for n in range(2, 40) for r in range(1, n) if math.comb(n, r) == 2*math.comb(n, r - 1) and 5*math.comb(n, r + 1) == 7*math.comb(n, r)][0]",
+     "e": "Let them be ${}^{n}C_{r-1}, {}^{n}C_{r}, {}^{n}C_{r+1}$. Then $\\frac{n-r+1}{r} = 2$ and $\\frac{n-r}{r+1} = \\frac{7}{5}$. So $n = 3r - 1$ and $5n = 12r + 7$. This gives $r = 4$ and $n = 11$. Check: $165, 330, 462$."
+    },
+    {
+     "t": "The terms of $(1 + 3x)^{12}$ are worked out for $x = \\frac{1}{2}$. The greatest of them is term number …",
+     "n": 8,
+     "k": "max(range(13), key=lambda r: math.comb(12, r)*F(3, 2)**r) + 1",
+     "e": "$\\frac{T_{r+1}}{T_r} = \\frac{13 - r}{r} \\times \\frac{3}{2} > 1$ means $39 - 3r > 2r$, so $r < 7.8$. The terms grow up to $r = 7$, which is term number $7 + 1 = 8$."
+    },
+    {
+     "t": "What is the remainder when $2^{2022}$ is divided by $17$?",
+     "n": 13,
+     "k": "pow(2, 2022, 17)",
+     "e": "$2^4 = 16 = 17 - 1$ and $2022 = 4 \\times 505 + 2$. So $2^{2022} = 4 \\times (17 - 1)^{505} = 4(17k - 1) = 68k - 4$. A remainder can't be negative: $-4 + 17 = 13$."
+    },
+    {
+     "t": "What is the coefficient of $x^5$ in $(1 + x)^6(1 - x)^9$?",
+     "o": [
+      "$-39$",
+      "$39$",
+      "$-51$",
+      "$51$"
+     ],
+     "e": "Simplify first: $(1 - x^2)^6(1 - x)^3 = (1 - 6x^2 + 15x^4 - \\dots)(1 - 3x + 3x^2 - x^3)$. Now $x^5$ comes from $-6x^2 \\times (-x^3)$ and $15x^4 \\times (-3x)$: $6 - 45 = -39$."
+    },
+    {
+     "t": "In the expansion of $(1 - x + 2x^2)^6$, what is the sum of the coefficients of the <b>even</b> powers of $x$ (the constant term included)?",
+     "n": 2080,
+     "k": "(2**6 + 4**6)//2",
+     "e": "$P(1) = 2^6 = 64$ is the sum of all. $P(-1) = 4^6 = 4096$ is the sum with a minus sign at the odd powers. Half of $64 + 4096$ is $2080$."
+    },
+    {
+     "t": "What is the greatest integer less than $(\\sqrt{5} + 2)^4$?",
+     "n": 321,
+     "k": "2*(25 + 120 + 16) - 1",
+     "e": "$(\\sqrt{5} + 2)^4 + (\\sqrt{5} - 2)^4 = 2(25 + 6 \\times 5 \\times 4 + 16) = 322$. As $0 < \\sqrt{5} - 2 < 1$, its fourth power is between $0$ and $1$ too. So $(\\sqrt{5} + 2)^4$ lies between $321$ and $322$."
+    },
+    {
+     "t": "$a$ and $b$ are positive. The bars show all the terms of $(a + b)^n$, and the first four values are given. What is the <b>fifth</b> term?",
+     "n": 4860,
+     "k": "math.comb(6, 4)*2**2*3**4",
+     "img": "assets/img/class11/math/7/test_terms.svg",
+     "alt": "Seven bars labelled T1 to T7. The first four have the values 64, 576, 2160 and 4320. The fifth is marked with a question mark.",
+     "e": "There are $7$ bars, so $n = 6$. $T_1 = a^6 = 64$ gives $a = 2$. $T_2 = 6a^5b = 192b = 576$ gives $b = 3$. Then $T_5 = {}^{6}C_{4}a^2b^4 = 15 \\times 4 \\times 81 = 4860$."
+    },
+    {
+     "t": "The expansion of $(1 + ax)^n$ begins $1 + 12x + 64x^2 + \\dots$ What is $n$?",
+     "n": 9,
+     "k": "[n for n in range(2, 50) if F(n*(n - 1), 2)*F(12, n)**2 == 64][0]",
+     "e": "$na = 12$ and $\\frac{n(n-1)}{2}a^2 = 64$. Use $n^2a^2 = 144$: the second one becomes $\\frac{n - 1}{n} \\times 72 = 64$. So $\\frac{n-1}{n} = \\frac{8}{9}$ and $n = 9$. (Then $a = \\frac{4}{3}$.)"
+    }
+   ]
+  },
+  {
+   "q": [
+    {
+     "t": "What is the value of $a_0 + a_3 + a_6 + a_9 + a_{12} + a_{15} + a_{18}$?",
+     "n": 19683,
+     "k": "3**9",
+     "p": "$(1 + x + x^2)^{10} = a_0 + a_1x + a_2x^2 + \\dots + a_{20}x^{20}$ for every $x$.",
+     "pn": 3,
+     "e": "Write the power as $(1 + x + x^2)^9 \\times (1 + x + x^2)$. A term $cx^m$ of the first part gives $cx^m + cx^{m+1} + cx^{m+2}$. Of three exponents in a row exactly <b>one</b> is a multiple of $3$. So each $c$ is counted exactly once, and the sum is the sum of all the coefficients of $(1 + x + x^2)^9$: $3^9 = 19683$. (Or put in $x = 1, \\omega, \\omega^2$ and add: $\\frac{3^{10} + 0 + 0}{3}$.)"
+    },
+    {
+     "t": "Which statements are true?",
+     "o": [
+      "$a_2 = 55$",
+      "$a_0 + a_1 + a_2 + \\dots + a_9 = \\frac{3^{10} - a_{10}}{2}$",
+      "$a_3 = 210$",
+      "$a_1 + a_3 + a_5 + \\dots + a_{19} = \\frac{3^{10} + 1}{2}$"
+     ],
+     "m": 3,
+     "e": "<b>$a_2$:</b> two brackets give $x$, or one gives $x^2$: ${}^{10}C_{2} + 10 = 55$. True. <b>The first ten:</b> the coefficients read the same from both ends, so the ten below the middle and the ten above it have equal sums. True. <b>$a_3$:</b> three brackets give $x$, or one gives $x$ and another gives $x^2$: ${}^{10}C_{3} + 10 \\times 9 = 120 + 90 = 210$. True. <b>Odd powers:</b> $\\frac{P(1) - P(-1)}{2} = \\frac{3^{10} - 1}{2}$, so $\\frac{3^{10} + 1}{2}$ is the sum for the even powers."
+    },
+    {
+     "t": "What is the value of $a_1 + 2a_2 + 3a_3 + \\dots + 20a_{20}$?",
+     "n": 590490,
+     "k": "10*3**10",
+     "e": "Call it $S$. Reverse the order: as $a_{20-r} = a_r$, also $S = \\sum (20 - r)a_r$. Add the two forms: $2S = 20 \\times (a_0 + a_1 + \\dots + a_{20}) = 20 \\times 3^{10}$. So $S = 10 \\times 59049 = 590490$."
+    },
+    {
+     "t": "$A$ and $B$ are subsets of $\\{1, 2, 3, 4, 5, 6, 7, 8\\}$ (they may be empty or equal). In how many ordered pairs $(A, B)$ does $A$ have <b>more</b> members than $B$?",
+     "n": 26333,
+     "k": "(4**8 - math.comb(16, 8))//2",
+     "e": "There are $2^8 \\times 2^8 = 65536$ pairs. Pairs with <b>equal</b> sizes: ${}^{8}C_{0}^2 + {}^{8}C_{1}^2 + \\dots + {}^{8}C_{8}^2 = {}^{16}C_{8} = 12870$. The rest fall into two equal halves, because swapping $A$ and $B$ turns \"more\" into \"fewer\". So $\\frac{65536 - 12870}{2} = 26333$."
+    },
+    {
+     "t": "$R = (3\\sqrt{3} + 5)^7 = I + f$, where $I$ is an integer and $0 \\le f < 1$. Which statements are true?",
+     "o": [
+      "$R \\times f = 128$",
+      "$I$ is divisible by $10$",
+      "$I + 1 = (3\\sqrt{3} + 5)^7 + (3\\sqrt{3} - 5)^7$",
+      "$f > \\frac{1}{2}$"
+     ],
+     "m": 2,
+     "e": "Let $g = (3\\sqrt{3} - 5)^7$. As $3\\sqrt{3} = 5.196\\ldots$, we have $0 < g < 1$. The power is <b>odd</b>, so $R - g$ has no roots in it: $R - g = 2\\left({}^{7}C_{1}(3\\sqrt{3})^6 \\times 5 + {}^{7}C_{3}(3\\sqrt{3})^4 \\times 5^3 + {}^{7}C_{5}(3\\sqrt{3})^2 \\times 5^5 + 5^7\\right)$. This is an integer, so it is $I$, and $f = g$. <b>Product:</b> $Rf = (27 - 25)^7 = 128$. <b>Divisible by $10$:</b> outside there is a $2$, and every term in the bracket contains $5$. <b>$I + 1$ as a sum:</b> false, because $R + g$ still has roots in it. <b>Size of $f$:</b> $0.2^7$ is already tiny, so $f > \\frac{1}{2}$ is false."
+    },
+    {
+     "t": "What is the remainder when $23^{23^{23}}$ is divided by $9$? (The exponent is $23^{23}$.)",
+     "n": 2,
+     "k": "pow(23, 23**23, 9)",
+     "e": "<b>The base:</b> $23 = 18 + 5$, so $23^N$ leaves the same remainder as $5^N$. And $5^3 = 125 = 126 - 1$, where $126 = 9 \\times 14$. So $5^6 = 9k + 1$, and only the remainder of $N$ on division by $6$ matters. <b>The exponent:</b> $23^{23} = (24 - 1)^{23} = 24m - 1$, which leaves remainder $5$ on division by $6$. <b>Together:</b> $5^5 = 5^3 \\times 25$ leaves the same remainder as $-25 = -27 + 2$: that is $2$."
+    },
+    {
+     "t": "What is the value of ${}^{20}C_{0} - 3\\,{}^{20}C_{2} + 3^2\\,{}^{20}C_{4} - 3^3\\,{}^{20}C_{6} + \\dots + 3^{10}\\,{}^{20}C_{20}$?",
+     "o": [
+      "$-2^{19}$",
+      "$2^{19}$",
+      "$2^{20}$",
+      "$-2^{20}$"
+     ],
+     "e": "$(i\\sqrt{3})^2 = -3$. So the sum is made of the terms with even $r$ in $(1 + i\\sqrt{3})^{20}$, which is its <b>real part</b>. Now $(1 + i\\sqrt{3})^2 = -2 + 2i\\sqrt{3}$ and $(1 + i\\sqrt{3})^3 = -8$. So $(1 + i\\sqrt{3})^{20} = (-8)^6 \\times (-2 + 2i\\sqrt{3})$, and the real part is $2^{18} \\times (-2) = -2^{19}$."
+    },
+    {
+     "t": "What is the value of $\\dfrac{{}^{8}C_{0}}{2} - \\dfrac{{}^{8}C_{1}}{3} + \\dfrac{{}^{8}C_{2}}{4} - \\dfrac{{}^{8}C_{3}}{5} + \\dots + \\dfrac{{}^{8}C_{8}}{10}$?",
+     "o": [
+      "$\\frac{1}{90}$",
+      "$\\frac{1}{10}$",
+      "$\\frac{1}{9}$",
+      "$\\frac{1}{72}$"
+     ],
+     "e": "Use the captain rule twice: ${}^{10}C_{r+2} = \\frac{10 \\times 9}{(r + 2)(r + 1)}\\,{}^{8}C_{r}$. So $\\frac{{}^{8}C_{r}}{r + 2} = \\frac{(r + 1)\\,{}^{10}C_{r+2}}{90}$. Put $k = r + 2$: the sum is $\\frac{1}{90}\\sum_{k=2}^{10} (-1)^k (k - 1)\\,{}^{10}C_{k}$. Over <b>all</b> $k$ from $0$ to $10$ this sum is $0$, because $\\sum (-1)^k k\\,{}^{10}C_{k} = 0$ (captain rule, then signs in turn) and $\\sum (-1)^k\\,{}^{10}C_{k} = 0$. The terms that are missing are $k = 0$, which is $-1$, and $k = 1$, which is $0$. So the part from $k = 2$ is $1$, and the answer is $\\frac{1}{90}$."
+    },
+    {
+     "t": "$(\\sqrt{2} + \\sqrt[3]{3} + \\sqrt[6]{5})^{30}$ is multiplied out and terms with the same three powers are put together. How many of the terms are <b>rational</b>?",
+     "n": 21,
+     "k": "len([1 for p in range(0, 31, 2) for q in range(0, 31 - p, 3) if (30 - p - q) % 6 == 0])",
+     "e": "A term is a whole number times $2^{\\frac{p}{2}} \\times 3^{\\frac{q}{3}} \\times 5^{\\frac{s}{6}}$ with $p + q + s = 30$. It is rational exactly when $p$ is even, $q$ is a multiple of $3$ and $s$ a multiple of $6$, because its sixth power $2^{3p} \\times 3^{2q} \\times 5^{s}$ must be the sixth power of a whole number. Then $q = 30 - p - s$ is even as well, so $q$ is a multiple of $6$, and so is $p = 30 - q - s$. Write $p = 6u$, $q = 6v$, $s = 6w$: $u + v + w = 5$ with whole numbers $\\ge 0$. Discs and bars: ${}^{7}C_{2} = 21$."
+    },
+    {
+     "t": "For which real $x$ is the <b>fourth</b> term of $\\left(2x + \\frac{1}{x}\\right)^{10}$ numerically greater than every other term?",
+     "o": [
+      "$\\sqrt{\\frac{7}{8}} < |x| < \\sqrt{\\frac{4}{3}}$",
+      "$\\frac{7}{8} < |x| < \\frac{4}{3}$",
+      "$\\sqrt{\\frac{7}{8}} < x < \\sqrt{\\frac{4}{3}}$ only",
+      "$|x| > \\sqrt{\\frac{7}{8}}$"
+     ],
+     "e": "The ratio of neighbouring terms is $\\frac{T_{r+1}}{T_r} = \\frac{11 - r}{r} \\times \\frac{1}{2x^2}$. It is positive for every $x \\ne 0$ and gets smaller as $r$ grows. So the terms rise and then fall, and it is enough that $T_4$ beats its two neighbours. <b>$T_4 > T_3$</b> ($r = 3$): $\\frac{8}{3} \\times \\frac{1}{2x^2} > 1$, so $x^2 < \\frac{4}{3}$. <b>$T_5 < T_4$</b> ($r = 4$): $\\frac{7}{4} \\times \\frac{1}{2x^2} < 1$, so $x^2 > \\frac{7}{8}$. Only $x^2$ appears, so negative $x$ count too: $\\sqrt{\\frac{7}{8}} < |x| < \\sqrt{\\frac{4}{3}}$."
+    }
+   ]
+  }
+ ]
+}

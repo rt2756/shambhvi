@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 235" width="580" height="235" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<g transform="translate(10.0,10.0)">
+<circle cx="70" cy="140" r="16" fill="#fff" stroke="#263238" stroke-width="1.4"/>
+<text x="70" y="145" font-size="15" text-anchor="middle" fill="#263238">H</text>
+<circle cx="270" cy="140" r="16" fill="#fff" stroke="#263238" stroke-width="1.4"/>
+<text x="270" y="145" font-size="15" text-anchor="middle" fill="#263238">H</text>
+<circle cx="170" cy="90" r="62" fill="#ffebee" stroke="#c62828" stroke-width="1.6" stroke-dasharray="5 4"/>
+<circle cx="170" cy="90" r="18" fill="#ffcdd2" stroke="#263238" stroke-width="1.4"/>
+<text x="170" y="95" font-size="15" text-anchor="middle" fill="#263238">O</text>
+<circle cx="133.2" cy="102.7" r="4.2" fill="#e53935" stroke="none" stroke-width="1.4"/>
+<circle cx="138.8" cy="113.3" r="4.2" fill="#1e88e5" stroke="none" stroke-width="1.4"/>
+<circle cx="201.2" cy="113.3" r="4.2" fill="#e53935" stroke="none" stroke-width="1.4"/>
+<circle cx="206.8" cy="102.7" r="4.2" fill="#1e88e5" stroke="none" stroke-width="1.4"/>
+<circle cx="150.9" cy="52.5" r="4.2" fill="#e53935" stroke="none" stroke-width="1.4"/>
+<circle cx="141.1" cy="59.5" r="4.2" fill="#e53935" stroke="none" stroke-width="1.4"/>
+<circle cx="198.9" cy="59.5" r="4.2" fill="#e53935" stroke="none" stroke-width="1.4"/>
+<circle cx="189.1" cy="52.5" r="4.2" fill="#e53935" stroke="none" stroke-width="1.4"/>
+<rect x="340.0" y="38.0" width="200" height="54" rx="8" fill="#ffebee" stroke="#263238" stroke-width="1.8"/>
+<rect x="340.0" y="112.0" width="200" height="54" rx="8" fill="#e3f2fd" stroke="#263238" stroke-width="1.8"/>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="170.0" y="189.6" font-size="13" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>both shared pairs counted for oxygen</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="440.0" y="60.5" font-size="14" fill="#263238" text-anchor="middle" font-weight="bold" xml:space="preserve"><tspan>O: 6 − 8 = −2</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="440.0" y="79.4" font-size="14" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>own 6, counted 8</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="440.0" y="134.5" font-size="14" fill="#263238" text-anchor="middle" font-weight="bold" xml:space="preserve"><tspan>H: 1 − 0 = +1</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="440.0" y="153.3" font-size="14" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>own 1, counted 0</tspan></text>
+</g>
+</svg>

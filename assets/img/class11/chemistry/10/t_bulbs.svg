@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 210" width="460" height="210" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<g transform="translate(10.0,10.0)">
+<rect x="144" y="74" width="140" height="12" rx="0" fill="#fafafa" stroke="#263238" stroke-width="1.8"/>
+<circle cx="90" cy="80" r="58" fill="#fff8e1" stroke="#263238" stroke-width="1.8"/>
+<circle cx="330" cy="80" r="50" fill="#e3f2fd" stroke="#263238" stroke-width="1.8"/>
+<polygon points="204.0,68 204.0,92 224.0,68 224.0,92" fill="#cfd8dc" stroke="#263238" stroke-width="1.8" stroke-linejoin="round"/>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="90.0" y="75.9" font-size="14" fill="#263238" text-anchor="middle" font-weight="bold" xml:space="preserve"><tspan>NH</tspan><tspan font-size="10.1" font-family="Times New Roman, Times, serif" dy="2.8">3</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="90.0" y="93.9" font-size="14" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>2.0 bar</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="90.0" y="158.9" font-size="14" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>3.0 L</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="330.0" y="75.9" font-size="14" fill="#263238" text-anchor="middle" font-weight="bold" xml:space="preserve"><tspan>HCl</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="330.0" y="93.9" font-size="14" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>2.0 bar</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="330.0" y="158.9" font-size="14" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>2.0 L</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="214.0" y="53.4" font-size="13" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>tap, closed</tspan></text>
+</g>
+</svg>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 210" width="460" height="210" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<g transform="translate(10.0,10.0)">
+<rect x="136" y="74" width="148" height="12" rx="0" fill="#fafafa" stroke="#263238" stroke-width="1.8"/>
+<circle cx="90" cy="80" r="50" fill="#ffe0b2" stroke="#263238" stroke-width="1.8"/>
+<circle cx="330" cy="80" r="50" fill="#e3f2fd" stroke="#263238" stroke-width="1.8"/>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="90.0" y="75.9" font-size="14" fill="#263238" text-anchor="middle" font-weight="bold" xml:space="preserve"><tspan>1.00 L</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="90.0" y="93.9" font-size="14" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>373 K</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="90.0" y="158.9" font-size="14" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>kept hot</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="330.0" y="75.9" font-size="14" fill="#263238" text-anchor="middle" font-weight="bold" xml:space="preserve"><tspan>1.00 L</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="330.0" y="93.9" font-size="14" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>298 K</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="330.0" y="158.9" font-size="14" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>in cool water</tspan></text>
+</g>
+</svg>

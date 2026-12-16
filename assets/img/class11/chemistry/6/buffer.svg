@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 235" width="660" height="235" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<g transform="translate(10.0,10.0)">
+<rect x="20" y="35" width="70" height="120" rx="0" fill="#ffcdd2" stroke="#263238" stroke-width="1.8"/>
+<rect x="100" y="83" width="70" height="72" rx="0" fill="#bbdefb" stroke="#263238" stroke-width="1.8"/>
+<line x1="12" y1="155" x2="178" y2="155" stroke="#263238" stroke-width="2" stroke-linecap="round"/>
+<rect x="245" y="59" width="70" height="96" rx="0" fill="#ffcdd2" stroke="#263238" stroke-width="1.8"/>
+<rect x="325" y="59" width="70" height="96" rx="0" fill="#bbdefb" stroke="#263238" stroke-width="1.8"/>
+<line x1="237" y1="155" x2="403" y2="155" stroke="#263238" stroke-width="2" stroke-linecap="round"/>
+<rect x="470" y="83" width="70" height="72" rx="0" fill="#ffcdd2" stroke="#263238" stroke-width="1.8"/>
+<rect x="550" y="35" width="70" height="120" rx="0" fill="#bbdefb" stroke="#263238" stroke-width="1.8"/>
+<line x1="462" y1="155" x2="628" y2="155" stroke="#263238" stroke-width="2" stroke-linecap="round"/>
+<line x1="236" y1="95" x2="186" y2="95" stroke="#c62828" stroke-width="2.6" stroke-linecap="round"/>
+<polygon points="186,95 193.3,98.3 193.3,91.7" fill="#c62828"/>
+<line x1="404" y1="95" x2="454" y2="95" stroke="#1565c0" stroke-width="2.6" stroke-linecap="round"/>
+<polygon points="454,95 446.7,91.7 446.7,98.3" fill="#1565c0"/>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="55.0" y="176.6" font-size="15" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>HA</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="135.0" y="176.6" font-size="15" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>A</tspan><tspan font-size="10.8" font-family="Times New Roman, Times, serif" dy="-5.4">−</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="95.0" y="204.9" font-size="14" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>H</tspan><tspan font-size="10.1" font-family="Times New Roman, Times, serif" dy="-5.0">+</tspan><tspan dy="5.0"> added: A</tspan><tspan font-size="10.1" font-family="Times New Roman, Times, serif" dy="-5.0">−</tspan><tspan dy="5.0"> → HA</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="280.0" y="176.6" font-size="15" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>HA</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="360.0" y="176.6" font-size="15" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>A</tspan><tspan font-size="10.8" font-family="Times New Roman, Times, serif" dy="-5.4">−</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="320.0" y="204.9" font-size="14" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>the buffer</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="505.0" y="176.6" font-size="15" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>HA</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="585.0" y="176.6" font-size="15" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>A</tspan><tspan font-size="10.8" font-family="Times New Roman, Times, serif" dy="-5.4">−</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="545.0" y="204.9" font-size="14" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>OH</tspan><tspan font-size="10.1" font-family="Times New Roman, Times, serif" dy="-5.0">−</tspan><tspan dy="5.0"> added: HA → A</tspan><tspan font-size="10.1" font-family="Times New Roman, Times, serif" dy="-5.0">−</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="211.0" y="81.9" font-size="15" fill="#c62828" text-anchor="middle" xml:space="preserve"><tspan>H</tspan><tspan font-size="10.8" font-family="Times New Roman, Times, serif" dy="-5.4">+</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="429.0" y="81.9" font-size="15" fill="#1565c0" text-anchor="middle" xml:space="preserve"><tspan>OH</tspan><tspan font-size="10.8" font-family="Times New Roman, Times, serif" dy="-5.4">−</tspan></text>
+</g>
+</svg>

@@ -1,0 +1,379 @@
+{
+ "title": "10. States of Matter",
+ "tests": [
+  {
+   "q": [
+    {
+     "t": "In which of these liquids are there hydrogen bonds between the molecules?",
+     "o": [
+      "$\\ce{CH3OH}$",
+      "$\\ce{CH3Cl}$",
+      "$\\ce{H2S}$",
+      "$\\ce{CH4}$"
+     ],
+     "e": "A hydrogen bond needs an H <b>directly on F, O or N</b>. Methanol has an O–H. In $\\ce{CH3Cl}$ and $\\ce{CH4}$ all H are on carbon, and in $\\ce{H2S}$ they are on sulphur."
+    },
+    {
+     "t": "3.0 L of a gas at 2.0 bar expands at constant temperature until its pressure is 1.2 bar. What is its volume?",
+     "n": 5,
+     "k": "3.0*2.0/1.2",
+     "e": "At constant temperature $P_1V_1 = P_2V_2$. So $V_2 = \\dfrac{2.0\\times3.0}{1.2} = 5.0\\ \\text{L}$. Lower pressure, larger volume ✓",
+     "u": "L",
+     "tol": 0.01
+    },
+    {
+     "t": "A gas fills 600 mL at 27 °C. What volume does it fill at 127 °C and the same pressure?",
+     "n": 800,
+     "k": "600*400/300",
+     "e": "Use kelvin: 300 K and 400 K. At constant pressure $V\\propto T$, so $V = 600\\times\\dfrac{400}{300} = 800\\ \\text{mL}$.",
+     "u": "mL",
+     "tol": 2
+    },
+    {
+     "t": "What does the average kinetic energy of the molecules of an ideal gas depend on?",
+     "o": [
+      "only on the temperature",
+      "on the temperature and the molar mass",
+      "on the pressure and the volume of the vessel",
+      "on the number of molecules"
+     ],
+     "e": "For one molecule it is $\\frac32kT$. No mass, pressure or amount is in it. A heavy molecule at the same temperature is slower, and its kinetic energy is just the same."
+    },
+    {
+     "t": "How many times as fast as sulphur dioxide ($M = 64$) does helium ($M = 4$) effuse at the same temperature and pressure?",
+     "n": 4,
+     "k": "math.sqrt(64/4)",
+     "e": "Graham: $\\dfrac{\\text{rate (He)}}{\\text{rate }(\\ce{SO2})} = \\sqrt{\\dfrac{64}{4}} = \\sqrt{16} = 4$.",
+     "u": "times"
+    },
+    {
+     "t": "A gas is collected over water. The total pressure is 0.980 bar, and the aqueous tension at that temperature is 0.030 bar. What is the pressure of the dry gas?",
+     "n": 0.95,
+     "k": "0.980-0.030",
+     "e": "Dalton: total = dry gas + water vapour. So $0.980-0.030 = 0.950\\ \\text{bar}$.",
+     "u": "bar",
+     "tol": 0.001
+    },
+    {
+     "t": "What does the constant $a$ in van der Waals' equation measure?",
+     "o": [
+      "the attraction between the molecules",
+      "the size of the molecules",
+      "the mass of the molecules",
+      "the average speed of the molecules"
+     ],
+     "e": "The term $\\dfrac{an^2}{V^2}$ repairs the pressure, which is lower than expected because the molecules pull each other back from the wall. Their size is in $b$."
+    },
+    {
+     "t": "Which gas can be made liquid at 300 K by pressure alone? The critical temperatures are given.",
+     "o": [
+      "ammonia, 406 K",
+      "oxygen, 155 K",
+      "nitrogen, 126 K",
+      "methane, 191 K"
+     ],
+     "e": "Pressure alone works only <b>below</b> the critical temperature. 300 K is below 406 K, but above the other three values. Those gases must first be cooled."
+    },
+    {
+     "t": "What happens to the viscosity on heating?",
+     "o": [
+      "It falls for liquids and rises for gases",
+      "It rises for liquids and for gases",
+      "It falls for liquids and for gases",
+      "It rises for liquids and falls for gases"
+     ],
+     "e": "In a <b>liquid</b>, friction comes from attraction between neighbours. Faster molecules break away more easily, so it falls. In a <b>gas</b>, layers brake each other because molecules fly across. Hotter molecules cross more often, so it rises."
+    },
+    {
+     "t": "Which of these does the surface tension of a liquid explain?",
+     "o": [
+      "Small drops are round",
+      "Water boils at a lower temperature on a mountain",
+      "Honey flows slowly",
+      "A gas fills its whole vessel"
+     ],
+     "e": "Molecules at the surface have a higher energy, so a liquid keeps its surface small. For a given volume, a ball has the smallest surface. Boiling on a mountain is about air pressure, and honey flows slowly because of its viscosity."
+    }
+   ]
+  },
+  {
+   "q": [
+    {
+     "t": "A gas has the density 2.00 g/L at 350 K and 1.164 bar. Find its molar mass.",
+     "n": 50,
+     "k": "2.00*0.08314*350/1.164",
+     "e": "$M = \\dfrac{\\rho RT}{P} = \\dfrac{2.00\\times0.08314\\times350}{1.164} = 50.0\\ \\text{g mol}^{-1}$.",
+     "u": "g/mol",
+     "tol": 0.5
+    },
+    {
+     "t": "An open flask holds air at 300 K. To what temperature must it be heated so that two fifths of the air leaves it?",
+     "n": 500,
+     "k": "300/(1-2/5)",
+     "e": "The flask is open and rigid: $P$ and $V$ are constant, so $nT$ is constant. Three fifths are left: $T = \\dfrac{300}{3/5} = 500\\ \\text{K}$.",
+     "u": "K",
+     "tol": 1
+    },
+    {
+     "t": "Equal masses of methane and sulphur dioxide are mixed. The total pressure is 1.50 bar. What is the partial pressure of $\\ce{SO2}$ (C = 12, H = 1, O = 16, S = 32)?",
+     "n": 0.3,
+     "k": "1.50*(1/64)/(1/16+1/64)",
+     "e": "Pressure counts <b>moles</b>. Take 64 g of each: 4 mol $\\ce{CH4}$ and 1 mol $\\ce{SO2}$. So $x(\\ce{SO2}) = \\dfrac15$ and $p = \\dfrac{1.50}{5} = 0.30\\ \\text{bar}$.",
+     "u": "bar",
+     "tol": 0.003
+    },
+    {
+     "t": "Some hydrogen leaves through a pinhole in 5.0 s. How long does the same volume of oxygen take, at the same temperature and pressure?",
+     "n": 20,
+     "k": "5.0*math.sqrt(32/2)",
+     "e": "Oxygen is $\\sqrt{\\dfrac{32}{2}} = 4$ times slower, so it needs 4 times as long: 20 s.",
+     "u": "s",
+     "tol": 0.1
+    },
+    {
+     "t": "At what temperature is the root mean square speed of $\\ce{SO2}$ ($M = 64$) the same as that of $\\ce{O2}$ ($M = 32$) at 300 K?",
+     "n": 600,
+     "k": "300*64/32",
+     "e": "$u_{\\text{rms}} = \\sqrt{\\dfrac{3RT}{M}}$ depends on $\\dfrac TM$. Twice the mass needs twice the temperature: 600 K.",
+     "u": "K",
+     "tol": 2
+    },
+    {
+     "t": "The most probable speed of a gas is 400 m/s. What is its root mean square speed at the same temperature?",
+     "n": 490,
+     "k": "400*math.sqrt(3/2)",
+     "e": "$\\dfrac{u_{\\text{rms}}}{u_{\\text{mp}}} = \\sqrt{\\dfrac{3RT/M}{2RT/M}} = \\sqrt{1.5} = 1.225$. So $u_{\\text{rms}} = 490\\ \\text{m s}^{-1}$.",
+     "u": "m/s",
+     "tol": 2
+    },
+    {
+     "t": "For one mole of a real gas at low pressure, the volume $V$ is so large that $b$ can be neglected. What is the compressibility factor then?",
+     "o": [
+      "$1-\\dfrac{a}{VRT}$",
+      "$1+\\dfrac{a}{VRT}$",
+      "$1+\\dfrac{Pb}{RT}$",
+      "$1-\\dfrac{Pb}{RT}$"
+     ],
+     "e": "Without $b$: $\\left(P+\\dfrac a{V^2}\\right)V = RT$, so $PV = RT-\\dfrac aV$. Divide by $RT$: $Z = 1-\\dfrac a{VRT}$. Attraction alone makes $Z$ smaller than 1."
+    },
+    {
+     "t": "Water rises 7.2 cm in a narrow tube. How high does ethanol rise in the same tube? Surface tensions 0.072 and 0.022 N/m, densities 1000 and $790\\ \\text{kg m}^{-3}$. Both wet the glass completely.",
+     "n": 2.78,
+     "k": "7.2*(22/72)*(1000/790)",
+     "e": "$h = \\dfrac{2\\gamma}{r\\rho g}$, so $h\\propto\\dfrac{\\gamma}{\\rho}$. $h = 7.2\\times\\dfrac{0.022}{0.072}\\times\\dfrac{1000}{790} = 2.78\\ \\text{cm}$. The lower surface tension matters more than the lower density.",
+     "u": "cm",
+     "tol": 0.03
+    },
+    {
+     "t": "A liquid and its vapour are in equilibrium in a closed vessel at constant temperature. Which changes leave the pressure of the vapour the same, as long as some liquid is there? <b>Tick all that apply.</b>",
+     "o": [
+      "making the vessel larger",
+      "taking away half of the liquid",
+      "adding more of the same liquid",
+      "dissolving salt in the liquid"
+     ],
+     "e": "Vapour pressure depends on the substance and the temperature, not on amounts or on the volume. In a larger vessel more liquid evaporates until the same pressure is reached. Salt is different: it takes up places at the surface and holds molecules back, so the vapour pressure falls.",
+     "m": 3
+    },
+    {
+     "t": "Which statements about the critical temperature $T_{\\text{c}}$ are right? <b>Tick all that apply.</b>",
+     "o": [
+      "Above $T_{\\text{c}}$ no pressure can make the gas liquid",
+      "At the critical point liquid and vapour have the same density",
+      "Strong attraction between the molecules gives a high $T_{\\text{c}}$",
+      "Below $T_{\\text{c}}$ the substance is always a liquid"
+     ],
+     "e": "Above $T_{\\text{c}}$ the molecules are too fast for their attraction to hold them, so strong attraction means a high $T_{\\text{c}}$. At the critical point both phases become the same, so the densities are equal. But <b>below</b> $T_{\\text{c}}$ the pressure decides: at low pressure the substance is a gas.",
+     "m": 3
+    }
+   ]
+  },
+  {
+   "q": [
+    {
+     "t": "The tap is opened. The gases react completely to solid $\\ce{NH4Cl}$, and the temperature is the same as before. Find the final pressure. (Neglect the volume of the solid.)",
+     "n": 0.4,
+     "k": "(2.0*3.0-2.0*2.0)/(3.0+2.0)",
+     "e": "At constant temperature $PV$ counts moles. $\\ce{NH3}$: $2.0\\times3.0 = 6.0$. HCl: $2.0\\times2.0 = 4.0$, in L bar. They react 1 : 1, so $6.0-4.0 = 2.0$ of $\\ce{NH3}$ is left. It fills all 5.0 L: $P = \\dfrac{2.0}{5.0} = 0.40\\ \\text{bar}$.",
+     "u": "bar",
+     "tol": 0.005,
+     "img": "assets/img/class11/chemistry/10/t_bulbs.svg",
+     "alt": "Two bulbs joined by a tube with a closed tap: 3.0 litres of ammonia at 2.0 bar and 2.0 litres of hydrogen chloride at 2.0 bar"
+    },
+    {
+     "t": "The curves belong to $\\ce{H2}$, $\\ce{N2}$ and $\\ce{CH4}$, all at 273 K. Which statements are right? <b>Tick all that apply.</b>",
+     "o": [
+      "P is hydrogen",
+      "At 273 K, P is above its Boyle temperature",
+      "If P were cold enough, its curve would dip below 1 too",
+      "Where Q crosses the line $Z = 1$, its molecules don't attract each other"
+     ],
+     "e": "P never goes below 1, so size wins at all pressures. That fits hydrogen, with its very weak attraction: 273 K is <b>above</b> its Boyle temperature. Below that temperature (about 112 K) attraction would win at first, and the curve would dip. Where Q crosses the line, attraction and size <b>cancel</b>. Both are still there.",
+     "m": 3,
+     "img": "assets/img/class11/chemistry/10/t_z.svg",
+     "alt": "Compressibility factor against pressure. P rises from 1 at once. Q dips a little below 1 and then rises above it. R dips deeper and crosses 1 at a higher pressure"
+    },
+    {
+     "t": "A closed vessel holds $\\ce{CO2}$ at 1.00 bar. Carbon is added, and $\\ce{C(s) + CO2(g) <=> 2CO(g)}$ comes to equilibrium at the same temperature. The total pressure is now 1.60 bar. Find $K_p$.",
+     "n": 3.6,
+     "k": "(2*0.60)**2/(1-0.60)",
+     "e": "Let $x$ bar of $\\ce{CO2}$ react: $p(\\ce{CO2}) = 1.00-x$, $p(\\ce{CO}) = 2x$. Total $1.00+x = 1.60$, so $x = 0.60$. $K_p = \\dfrac{1.20^2}{0.40} = 3.6$. (The solid carbon doesn't appear.)",
+     "tol": 0.03
+    },
+    {
+     "t": "A gas has the density 1.80 g/L at a pressure of 1.20 bar. Find the root mean square speed of its molecules. (You need neither the gas nor the temperature.)",
+     "n": 447,
+     "k": "math.sqrt(3*1.20e5/1.80)",
+     "e": "From $PV = \\frac13Nm\\overline{u^2}$, with $\\rho = \\dfrac{Nm}{V}$: $P = \\frac13\\rho\\overline{u^2}$. So $u_{\\text{rms}} = \\sqrt{\\dfrac{3P}{\\rho}}$. In SI units $P = 1.20\\times10^5\\ \\text{Pa}$ and $\\rho = 1.80\\ \\text{kg m}^{-3}$: $\\sqrt{2.00\\times10^5} = 447\\ \\text{m s}^{-1}$.",
+     "u": "m/s",
+     "tol": 3
+    },
+    {
+     "t": "A cylinder holds helium and methane in the mole ratio 3 : 2. Some gas escapes through a pinhole. What is the mole ratio of helium to methane in the first gas that comes out?",
+     "n": 3,
+     "k": "3/2*math.sqrt(16/4)",
+     "e": "The rate goes with partial pressure <b>and</b> with $\\dfrac1{\\sqrt M}$: $\\dfrac{\\text{He}}{\\ce{CH4}} = \\dfrac32\\times\\sqrt{\\dfrac{16}{4}} = 3$.",
+     "tol": 0.03
+    },
+    {
+     "t": "On a warm day at 303 K, the water vapour in the air has 80% of the pressure it would have over liquid water. A closed room of $1.00\\ \\text{m}^3$ is cooled to 293 K. How many grams of water condense? Aqueous tension: 0.0425 bar at 303 K, 0.0234 bar at 293 K.",
+     "n": 7,
+     "k": "(0.80*0.0425/303-0.0234/293)*1000/0.08314*18.0",
+     "e": "Before: $p = 0.80\\times0.0425 = 0.0340\\ \\text{bar}$, so $n = \\dfrac{0.0340\\times1000}{0.08314\\times303} = 1.350\\ \\text{mol}$. At 293 K the air can hold at most $n = \\dfrac{0.0234\\times1000}{0.08314\\times293} = 0.961\\ \\text{mol}$. The rest condenses: $0.389\\times18.0 = 7.0\\ \\text{g}$.",
+     "u": "g",
+     "tol": 0.1
+    },
+    {
+     "t": "A 1.00 L vessel holds gas at 1.00 bar. At each stroke a pump connects an empty 0.250 L cylinder to it, lets the gas spread out, closes the vessel and throws away what is in the cylinder. The temperature is constant. After how many strokes is the pressure first below 0.500 bar?",
+     "n": 4,
+     "k": "math.ceil(math.log(0.5)/math.log(1.00/1.25))",
+     "e": "At each stroke the gas expands from 1.00 to 1.25 L, so the pressure is multiplied by $\\dfrac{1.00}{1.25} = 0.800$. After 3 strokes: $0.800^3 = 0.512$. After 4: $0.410$. So 4 strokes. The pump never takes away the same amount twice, only the same <b>share</b>.",
+     "u": "strokes"
+    },
+    {
+     "t": "For a gas $b = 0.0320\\ \\text{L mol}^{-1}$. Treat its molecules as balls. Find their <b>diameter</b> in pm. ($N_{\\text{A}} = 6.022\\times10^{23}$)",
+     "n": 294,
+     "k": "2*(3*0.0320e-3/(4*6.022e23)/(4*math.pi))**(1/3)*1e12",
+     "e": "$b$ is 4 times the volume of the molecules themselves. One molecule: $\\dfrac{3.20\\times10^{-5}}{4\\times6.022\\times10^{23}} = 1.328\\times10^{-29}\\ \\text{m}^3$. From $\\frac43\\pi r^3$: $r^3 = 3.171\\times10^{-30}$, so $r = 1.469\\times10^{-10}\\ \\text{m}$. The diameter is 294 pm.",
+     "u": "pm",
+     "tol": 3
+    },
+    {
+     "t": "The table gives van der Waals constants, $a$ in $\\text{bar L}^2\\,\\text{mol}^{-2}$ and $b$ in $\\text{L mol}^{-1}$. By van der Waals' equation, which gas can be liquefied at 310 K by pressure alone?",
+     "o": [
+      "$a = 4.2$, $b = 0.037$",
+      "$a = 3.6$, $b = 0.043$",
+      "$a = 1.4$, $b = 0.039$",
+      "$a = 5.5$, $b = 0.070$"
+     ],
+     "e": "$T_{\\text{c}} = \\dfrac{8a}{27Rb} = 3.564\\times\\dfrac ab$ must be above 310 K. For $a = 4.2$ it is 405 K. For 3.6 it is 298 K, for 1.4 it is 128 K, and for 5.5 it is 280 K. The largest $a$ doesn't win: what counts is $\\dfrac ab$. Large molecules start to crowd sooner."
+    },
+    {
+     "t": "Water boils at 373 K at 1.01 bar. A pressure cooker holds 2.00 bar. At what temperature does water boil in it? ($\\Delta_{\\text{vap}}H = 40.7\\ \\text{kJ mol}^{-1}$, $\\ln1.98 = 0.683$)",
+     "n": 393.5,
+     "k": "1/(1/373-8.314*math.log(2.00/1.01)/40700)",
+     "e": "$\\ln\\dfrac{2.00}{1.01} = 0.683 = \\dfrac{40700}{8.314}\\left(\\dfrac1{373}-\\dfrac1T\\right)$. So $\\dfrac1T = 0.0026810-0.0001396 = 0.0025414$ and $T = 393.5\\ \\text{K}$, about 120 °C.",
+     "u": "K",
+     "tol": 1
+    }
+   ]
+  },
+  {
+   "q": [
+    {
+     "t": "Both bulbs first hold dry nitrogen at 298 K and 1.00 bar. Then a little water is put in, the left bulb is heated to 373 K, and the right one is kept at 298 K. At the end there is still liquid water. Find the total pressure. Vapour pressure of water: 0.0317 bar at 298 K, 1.01 bar at 373 K.",
+     "n": 1.14,
+     "k": "2*1.00/(1+298/373)+0.0317",
+     "e": "<b>Water:</b> the pressure is the same all through the tube, also that of the vapour. Over water at 373 K it would be 1.01 bar. But then vapour would condense in the cold bulb, until all the liquid is there. So the <b>coldest place</b> sets the vapour pressure: 0.0317 bar. <b>Nitrogen:</b> its moles are constant. $\\dfrac{1.00\\times2}{298} = p\\left(\\dfrac1{373}+\\dfrac1{298}\\right)$, so $p = \\dfrac{2}{0.799+1} = 1.112\\ \\text{bar}$. <b>Total:</b> $1.112+0.032 = 1.144\\ \\text{bar}$, about 1.14 bar.",
+     "u": "bar",
+     "tol": 0.006,
+     "img": "assets/img/class11/chemistry/10/t_cold.svg",
+     "alt": "Two bulbs of 1.00 litre each joined by an open tube: the left one kept hot at 373 kelvin, the right one in cool water at 298 kelvin"
+    },
+    {
+     "t": "A mixture of methane ($M = 16$) and a gas X has the density 1.411 g/L at 300 K and 1.00 bar. It leaks through a pinhole, and the first gas that comes out has 3 mol of methane for each mole of X. X is heavier than methane. Find the molar mass of X. (It is a whole number.)",
+     "n": 64,
+     "k": "64",
+     "e": "<b>Density:</b> mean $M = \\dfrac{1.411\\times0.08314\\times300}{1.00} = 35.2$. <b>Effusion:</b> let the vessel hold $y$ mol of methane for each mole of X. Then $y\\sqrt{\\dfrac{M}{16}} = 3$. Write $M = 16k^2$, so $y = \\dfrac3k$. <b>Mean:</b> $\\dfrac{16y+16k^2}{y+1} = 35.2$. Multiply by $k(y+1) = 3+k$: $48+16k^3 = 35.2(3+k)$, so $k^3-2.2k-3.6 = 0$. $k = 2$ fits ($8-4.4-3.6 = 0$), and there is no other positive root. $M = 16\\times4 = 64$, for example $\\ce{SO2}$.",
+     "u": "g/mol",
+     "tol": 1
+    },
+    {
+     "t": "A van der Waals gas has the critical temperature 160 K. Nothing else is known. Which statements follow? <b>Tick all that apply.</b>",
+     "o": [
+      "At 600 K, $Z$ is above 1 already at low pressures",
+      "At 400 K and low pressure, attraction has more effect than the size of the molecules",
+      "At 400 K the gas becomes liquid if the pressure is high enough",
+      "At 540 K, $Z$ is exactly 1 at every pressure"
+     ],
+     "e": "Two formulas with the same two constants: $T_{\\text{c}} = \\dfrac{8a}{27Rb}$ and $T_{\\text{B}} = \\dfrac{a}{Rb}$. So $T_{\\text{B}} = \\dfrac{27}{8}T_{\\text{c}} = 540\\ \\text{K}$, <b>without knowing $a$ or $b$</b>. 600 K is above it, so size wins and $Z>1$. 400 K is below it, so attraction wins at low pressure. But 400 K is above $T_{\\text{c}}$: no pressure gives a liquid. At $T_{\\text{B}}$ the two effects cancel only at <b>low</b> pressures. At high pressure $Z$ rises above 1.",
+     "m": 2
+    },
+    {
+     "t": "For a gas at 300 K, the density divided by the pressure, $\\dfrac{\\rho}{P}$, is 1.764 g/(L bar) at very low pressure and 1.839 g/(L bar) at 10.0 bar. For this gas $b = 0.043\\ \\text{L mol}^{-1}$. Find its van der Waals constant $a$, in $\\text{bar L}^2\\,\\text{mol}^{-2}$. (At 10 bar, $Z$ is still a straight line in $P$.)",
+     "n": 3.61,
+     "k": "(0.043+(1-1.764/1.839)*0.08314*300/10.0)*0.08314*300",
+     "e": "<b>Density to $Z$:</b> $\\rho = \\dfrac{PM}{ZRT}$, so $\\dfrac\\rho P = \\dfrac{M}{ZRT}$. At very low pressure $Z = 1$. The ratio of the two values gives $Z = \\dfrac{1.764}{1.839} = 0.9592$ at 10.0 bar. You don't need $M$. <b>$Z$ to $a$:</b> $Z = 1+\\left(b-\\dfrac a{RT}\\right)\\dfrac P{RT}$, with $RT = 24.94$. So $b-\\dfrac a{RT} = -0.0408\\times2.494 = -0.1017$, and $\\dfrac a{RT} = 0.1447$. $a = 0.1447\\times24.94 = 3.61$.",
+     "tol": 0.06
+    },
+    {
+     "t": "At 300 K the vapour is compressed slowly from a very large volume. At what volume does the first drop of liquid appear?",
+     "n": 16.6,
+     "k": "0.100*0.08314*300/0.150",
+     "e": "Liquid appears when the pressure of the vapour reaches the vapour pressure. All of X is still vapour at that moment: $V = \\dfrac{nRT}{P} = \\dfrac{0.100\\times0.08314\\times300}{0.150} = 16.6\\ \\text{L}$.",
+     "u": "L",
+     "tol": 0.1,
+     "p": "A cylinder with a piston holds 0.100 mol of a pure substance X and nothing else. X can be liquid or vapour. Its vapour pressure is 0.150 bar at 300 K and 0.600 bar at 340 K. The vapour is ideal, the volume of the liquid can be neglected, and the enthalpy of vaporisation is constant. $R = 0.08314\\ \\text{L bar K}^{-1}\\,\\text{mol}^{-1}$.",
+     "pn": 3
+    },
+    {
+     "t": "The piston is fixed at 8.00 L, and X is heated to 320 K. What is the pressure?",
+     "n": 0.313,
+     "k": "0.150*math.exp(math.log(4)*(1/300-1/320)/(1/300-1/340))",
+     "e": "<b>First the vapour pressure at 320 K.</b> $\\ln p$ is a straight line in $\\dfrac1T$: $\\ln\\dfrac{p}{0.150} = \\ln4\\times\\dfrac{1/300-1/320}{1/300-1/340} = 1.3863\\times0.5312 = 0.736$, so $p = 0.313\\ \\text{bar}$. <b>Then: is there still liquid?</b> If all X were vapour, the pressure would be $\\dfrac{0.100\\times0.08314\\times320}{8.00} = 0.333\\ \\text{bar}$. That is more than 0.313, so a little liquid is left, and the pressure is 0.313 bar.",
+     "u": "bar",
+     "tol": 0.004
+    },
+    {
+     "t": "Now 0.100 mol of nitrogen is added. The piston moves freely against a pressure of 1.00 bar, at 300 K. How many moles of X are liquid? (Nitrogen doesn't dissolve.)",
+     "n": 0.0824,
+     "k": "0.100-0.100*0.150/(1.00-0.150)",
+     "e": "Total 1.00 bar, and X over its liquid has 0.150 bar. So nitrogen has 0.850 bar. In the same volume at the same temperature, moles go with partial pressures: $n_{\\text{X}} = 0.100\\times\\dfrac{0.150}{0.850} = 0.0176\\ \\text{mol}$ of vapour. Liquid: $0.100-0.0176 = 0.0824\\ \\text{mol}$. Nitrogen carries some X into the gas. Alone at 1.00 bar, X would be all liquid.",
+     "u": "mol",
+     "tol": 0.0005
+    },
+    {
+     "t": "A closed cylinder of 50.0 L is divided by a wall that slides without friction. On the left is 1.00 mol of $\\ce{N2O4}$, on the right 1.00 mol of argon, all at 300 K. Part of the $\\ce{N2O4}$ turns into $\\ce{NO2}$. At equilibrium the left side has 60.0% of the volume. Find $K_p$ for $\\ce{N2O4 <=> 2NO2}$.",
+     "n": 1.66,
+     "k": "4*0.5**2/(1-0.5**2)*2.5*0.08314*300/50.0",
+     "e": "<b>The wall:</b> equal pressure and temperature on both sides, so volumes go with moles. The left has $1.00\\times\\dfrac{60}{40} = 1.50\\ \\text{mol}$. <b>Dissociation:</b> $1+\\alpha = 1.50$, so $\\alpha = 0.50$: 0.50 mol $\\ce{N2O4}$ and 1.00 mol $\\ce{NO2}$. <b>Pressure:</b> $P = \\dfrac{2.50\\times0.08314\\times300}{50.0} = 1.247\\ \\text{bar}$. <b>Equilibrium:</b> $p(\\ce{NO2}) = \\frac23P = 0.831$ and $p(\\ce{N2O4}) = \\frac13P = 0.416$. $K_p = \\dfrac{0.831^2}{0.416} = 1.66$.",
+     "tol": 0.02
+    },
+    {
+     "t": "The curves show the speeds of three noble gases P, Q and R at 400 K. The top of Q is at $\\sqrt2$ times the speed of the top of P. Which statements are right? <b>Tick all that apply.</b>",
+     "o": [
+      "The molar mass of Q is half that of P",
+      "At 800 K the curve of P would be exactly the one that Q has now",
+      "From a mixture of equal moles of P and Q, a pinhole first lets out 2 mol of Q for each mole of P",
+      "The atoms of R have the largest average kinetic energy"
+     ],
+     "e": "The whole curve is fixed by $\\dfrac TM$ alone, and its top is at $\\sqrt{\\dfrac{2RT}{M}}$. <b>Mass:</b> at equal $T$, a speed $\\sqrt2$ times as large means half the $M$. <b>Temperature:</b> twice the $T$ for P gives the $\\dfrac TM$ that Q has now, so the same curve. <b>Effusion</b> goes with the speed, not with its square: the ratio is $\\sqrt2 = 1.41$, not 2. <b>Kinetic energy</b> depends only on $T$: it is the same for all three.",
+     "m": 2,
+     "img": "assets/img/class11/chemistry/10/t_speeds.svg",
+     "alt": "Share of molecules against speed for three gases at the same temperature. P has the highest top at the lowest speed, then Q, then R with the lowest and widest curve"
+    },
+    {
+     "t": "An ideal gas in a closed rigid vessel is heated from $T$ to $4T$. Which statements are right? <b>Tick all that apply.</b>",
+     "o": [
+      "The mean free path of its molecules stays the same",
+      "The diffusion coefficient becomes 2 times as large",
+      "The number of molecules leaving per second through a pinhole becomes 2 times as large",
+      "The pressure becomes 2 times as large"
+     ],
+     "e": "Closed and rigid: $\\dfrac NV$ is constant, and $P\\propto T$ becomes <b>4</b> times as large. All speeds grow with $\\sqrt T$, so 2 times. <b>Mean free path:</b> $\\lambda = \\dfrac{1}{\\sqrt2\\pi\\sigma^2(N/V)}$ has only $\\dfrac NV$ in it, so it stays. <b>Diffusion:</b> $\\lambda u$ becomes 2 times as large. (Check: $\\dfrac{T^{3/2}}{P} = \\dfrac84 = 2$ ✓) <b>Pinhole:</b> $\\dfrac{P}{\\sqrt T} = \\dfrac42 = 2$ ✓. Each hit brings 2 times the momentum, and there are 2 times as many: so the pressure is 4 times.",
+     "m": 3
+    }
+   ]
+  }
+ ]
+}

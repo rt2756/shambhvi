@@ -260,5 +260,14 @@
   "class11/chemistry/2.structure-of-atom.md": {"check": 49, "exercises": 81, "book": "67 end-of-chapter questions, counted by part (81)"},
   "class11/math/4.complex-numbers-and-quadratic-equations.md": {"check": 26, "exercises": 28, "book": "Exercise 4.1 (14) and the miscellaneous exercise (14)"},
   "class11/physics/3.motion-in-a-plane.md": {"check": 40, "exercises": 43, "book": "40 practice questions; all 22 end-of-chapter questions = 43 answers"},
-  "class11/chemistry/5.thermodynamics.md": {"check": 52, "exercises": 22, "book": "22 end-of-chapter questions, one answer each"}
+  "class11/chemistry/5.thermodynamics.md": {"check": 52, "exercises": 22, "book": "22 end-of-chapter questions, one answer each"},
+  "class11/math/5.linear-inequalities.md": {"check": 22, "exercises": 40, "book": "Exercise 5.1 (26) and the miscellaneous exercise (14); check = our own practice questions (12 in Going further)"},
+  "class11/physics/4.laws-of-motion.md": {"check": 44, "exercises": 42, "book": "23 exercises, with parts = 42 answers; 44 practice questions (27 board, 17 JEE)"},
+  "class11/chemistry/6.equilibrium.md": {"check": 63, "exercises": 73, "book": "73 end-of-chapter exercises (6.1-6.73, parts kept together)"},
+  "class11/math/6.permutations-and-combinations.md": {"check": 43, "exercises": 42, "book": "Exercises 6.1 (6), 6.2 (5), 6.3 (11), 6.4 (9) and the miscellaneous exercise (11); check = our own practice questions (19 in Going further)"},
+  "class11/chemistry/7.redox-reactions.md": {"check": 40, "exercises": 30, "book": "30 end-of-chapter exercises (7.1-7.30, parts kept together)"},
+  "class11/physics/6.system-of-particles-and-rotational-motion.md": {"check": 45, "exercises": 20, "book": "17 exercises, with parts = 20 answers; 45 practice questions (25 board, 20 JEE)"},
+  "class11/math/7.binomial-theorem.md": {"check": 35, "exercises": 20, "book": "Exercise 7.1 (14) and the miscellaneous exercise (6); check = our own practice questions (20 in Going further)"},
+  "class11/chemistry/10.states-of-matter.md": {"check": 42, "exercises": 55, "book": "55 end-of-chapter exercises (Exemplar unit on states of matter)"},
+  "class11/physics/7.gravitation.md": {"check": 48, "exercises": 27, "book": "21 exercises, parts of 1, 2 and 6 answered separately = 27 answers"}
 }

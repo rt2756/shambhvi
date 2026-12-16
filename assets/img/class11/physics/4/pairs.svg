@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 526 255" width="526" height="255" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<polygon points="33.4,137.2 93.4,137.2 93.4,93.2 33.4,93.2" fill="#ffe0b2" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<line x1="63.4" y1="115.2" x2="63.4" y2="46.0" stroke="#c62828" stroke-width="2.8" stroke-linecap="round"/>
+<polygon points="63.4,37.2 58.8,48.2 68.0,48.2" fill="#c62828"/>
+<text x="63.4" y="28.1" font-size="17" fill="#c62828" text-anchor="middle" xml:space="preserve"><tspan font-style="italic">N</tspan><tspan> by floor</tspan></text>
+<line x1="63.4" y1="115.2" x2="63.4" y2="184.4" stroke="#6a1b9a" stroke-width="2.8" stroke-linecap="round"/>
+<polygon points="63.4,193.2 68.0,182.2 58.8,182.2" fill="#6a1b9a"/>
+<text x="63.4" y="214.1" font-size="17" fill="#6a1b9a" text-anchor="middle" xml:space="preserve"><tspan font-style="italic">mg</tspan><tspan> by Earth</tspan></text>
+<text x="63.4" y="238.8" font-size="16" fill="#263238" text-anchor="middle" xml:space="preserve" font-weight="bold"><tspan>on the block</tspan></text>
+<line x1="193.4" y1="115.2" x2="333.4" y2="115.2" stroke="#263238" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="203.4" y1="115.2" x2="196.4" y2="122.3" stroke="#78909c" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="215.4" y1="115.2" x2="208.4" y2="122.3" stroke="#78909c" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="227.4" y1="115.2" x2="220.4" y2="122.3" stroke="#78909c" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="239.4" y1="115.2" x2="232.4" y2="122.3" stroke="#78909c" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="251.4" y1="115.2" x2="244.4" y2="122.3" stroke="#78909c" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="263.4" y1="115.2" x2="256.4" y2="122.3" stroke="#78909c" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="275.4" y1="115.2" x2="268.4" y2="122.3" stroke="#78909c" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="287.4" y1="115.2" x2="280.4" y2="122.3" stroke="#78909c" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="299.4" y1="115.2" x2="292.4" y2="122.3" stroke="#78909c" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="311.4" y1="115.2" x2="304.4" y2="122.3" stroke="#78909c" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="323.4" y1="115.2" x2="316.4" y2="122.3" stroke="#78909c" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="263.4" y1="115.2" x2="263.4" y2="184.4" stroke="#c62828" stroke-width="2.8" stroke-linecap="round"/>
+<polygon points="263.4,193.2 268.0,182.2 258.8,182.2" fill="#c62828"/>
+<text x="263.4" y="214.1" font-size="17" fill="#c62828" text-anchor="middle" xml:space="preserve"><tspan font-style="italic">N</tspan><tspan> by block</tspan></text>
+<text x="263.4" y="238.8" font-size="16" fill="#263238" text-anchor="middle" xml:space="preserve" font-weight="bold"><tspan>on the floor</tspan></text>
+<circle cx="463.4" cy="151.2" r="44" fill="#bbdefb" stroke="#263238" stroke-width="2"/>
+<line x1="463.4" y1="151.2" x2="463.4" y2="82.0" stroke="#6a1b9a" stroke-width="2.8" stroke-linecap="round"/>
+<polygon points="463.4,73.2 458.8,84.2 468.0,84.2" fill="#6a1b9a"/>
+<text x="463.4" y="64.2" font-size="17" fill="#6a1b9a" text-anchor="middle" xml:space="preserve"><tspan font-style="italic">mg</tspan><tspan> by block</tspan></text>
+<text x="463.4" y="238.8" font-size="16" fill="#263238" text-anchor="middle" xml:space="preserve" font-weight="bold"><tspan>on the Earth</tspan></text>
+</svg>

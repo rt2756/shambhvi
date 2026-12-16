@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 256" width="620" height="256" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<g transform="translate(10.0,10.0)">
+<polyline points="30,75 40,185 160,185 170,75" fill="none" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="31.8,95 40,184 160,184 168.2,95" fill="#e1f5fe" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<rect x="84" y="38" width="32" height="135" rx="16" fill="#f3e2c7" stroke="#263238" stroke-width="2"/>
+<rect x="95" y="24" width="10" height="16" rx="0" fill="#f3e2c7" stroke="#263238" stroke-width="1.6"/>
+<polyline points="230,75 240,185 360,185 370,75" fill="none" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<rect x="284" y="38" width="32" height="135" rx="16" fill="#cf9a55" stroke="#263238" stroke-width="2"/>
+<rect x="295" y="24" width="10" height="16" rx="0" fill="#cf9a55" stroke="#263238" stroke-width="1.6"/>
+<polyline points="430,75 440,185 560,185 570,75" fill="none" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="431.8,95 440,184 560,184 568.2,95" fill="#ffe0b2" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<rect x="484" y="38" width="32" height="135" rx="16" fill="#8a4513" stroke="#263238" stroke-width="2"/>
+<rect x="495" y="24" width="10" height="16" rx="0" fill="#8a4513" stroke="#263238" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="100.0" y="209.9" font-size="14" fill="#263238" text-anchor="middle" font-weight="bold" xml:space="preserve"><tspan>freezing mixture</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="100.0" y="229.9" font-size="14" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>mostly N</tspan><tspan font-size="10.1" font-family="Times New Roman, Times, serif" dy="2.8">2</tspan><tspan dy="-2.8">O</tspan><tspan font-size="10.1" font-family="Times New Roman, Times, serif" dy="2.8">4</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="300.0" y="209.9" font-size="14" fill="#263238" text-anchor="middle" font-weight="bold" xml:space="preserve"><tspan>room temperature</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="300.0" y="229.9" font-size="14" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>both</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="500.0" y="209.9" font-size="14" fill="#263238" text-anchor="middle" font-weight="bold" xml:space="preserve"><tspan>hot water, 363 K</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="500.0" y="229.9" font-size="14" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>mostly NO</tspan><tspan font-size="10.1" font-family="Times New Roman, Times, serif" dy="2.8">2</tspan></text>
+</g>
+</svg>

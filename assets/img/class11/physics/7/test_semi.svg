@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 289 175" width="289" height="175" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<polyline points="276.8,133.1 276.7,127.3 276.2,121.6 275.5,115.8 274.4,110.2 273.1,104.6 271.4,99.1 269.5,93.6 267.3,88.3 264.8,83.1 262.1,78.1 259.1,73.1 255.8,68.4 252.3,63.8 248.6,59.4 244.6,55.3 240.4,51.3 236.0,47.6 231.5,44.1 226.7,40.8 221.8,37.8 216.8,35.0 211.6,32.6 206.2,30.4 200.8,28.4 195.3,26.8 189.7,25.5 184.0,24.4 178.3,23.7 172.6,23.2 166.8,23.1 161.1,23.2 155.3,23.7 149.6,24.4 143.9,25.5 138.3,26.8 132.8,28.4 127.4,30.4 122.1,32.6 116.9,35.0 111.8,37.8 106.9,40.8 102.2,44.1 97.6,47.6 93.2,51.3 89.0,55.3 85.1,59.4 81.3,63.8 77.8,68.4 74.6,73.1 71.6,78.1 68.8,83.1 66.3,88.3 64.1,93.6 62.2,99.1 60.6,104.6 59.2,110.2 58.2,115.8 57.4,121.6 57.0,127.3 56.8,133.1" fill="none" stroke="#263238" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="56.8" y1="133.1" x2="276.8" y2="133.1" stroke="#78909c" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="5 4"/>
+<circle cx="166.8" cy="133.1" r="7" fill="#ffcdd2" stroke="#263238" stroke-width="2"/>
+<text x="166.8" y="159.0" font-size="17" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan font-style="italic">m</tspan></text>
+<text x="230.8" y="28.1" font-size="17" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan font-style="italic">M</tspan></text>
+<text x="80.7" y="36.3" font-size="17" fill="#263238" text-anchor="end" xml:space="preserve"><tspan>length </tspan><tspan font-style="italic">L</tspan></text>
+</svg>

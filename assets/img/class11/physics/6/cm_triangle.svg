@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 411 306" width="411" height="306" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<line x1="71.8" y1="260.2" x2="374.6" y2="260.2" stroke="#263238" stroke-width="1.8" stroke-linecap="round"/>
+<polygon points="381.8,260.2 372.8,256.4 372.8,264.0" fill="#263238"/>
+<line x1="91.8" y1="280.2" x2="91.8" y2="42.4" stroke="#263238" stroke-width="1.8" stroke-linecap="round"/>
+<polygon points="91.8,35.2 88.0,44.2 95.6,44.2" fill="#263238"/>
+<text x="393.8" y="266.1" font-size="17" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan font-style="italic">x</tspan></text>
+<text x="91.8" y="28.1" font-size="17" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan font-style="italic">y</tspan></text>
+<polygon points="91.8,260.2 311.8,260.2 201.8,69.7" fill="#ffffff" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="91.8" cy="260.2" r="9" fill="#ffe0b2" stroke="#263238" stroke-width="2"/>
+<text x="43.8" y="284.1" font-size="17" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan font-style="italic">O</tspan><tspan>, 100 g</tspan></text>
+<circle cx="311.8" cy="260.2" r="9" fill="#ffe0b2" stroke="#263238" stroke-width="2"/>
+<text x="329.8" y="290.1" font-size="17" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan font-style="italic">A</tspan><tspan>, 150 g</tspan></text>
+<circle cx="201.8" cy="69.7" r="9" fill="#ffe0b2" stroke="#263238" stroke-width="2"/>
+<text x="201.8" y="51.7" font-size="17" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan font-style="italic">B</tspan><tspan>, 200 g</tspan></text>
+<line x1="214.0" y1="260.2" x2="214.0" y2="175.5" stroke="#78909c" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="4 4"/>
+<line x1="91.8" y1="175.5" x2="214.0" y2="175.5" stroke="#78909c" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="4 4"/>
+<circle cx="214.0" cy="175.5" r="3.6" fill="#c62828"/>
+<text x="230.0" y="173.4" font-size="17" fill="#c62828" text-anchor="middle" xml:space="preserve" font-weight="bold"><tspan>C</tspan></text>
+<text x="210.0" y="281.8" font-size="16" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>0.28 m</tspan></text>
+<text x="83.8" y="181.1" font-size="16" fill="#263238" text-anchor="end" xml:space="preserve"><tspan>0.19 m</tspan></text>
+</svg>

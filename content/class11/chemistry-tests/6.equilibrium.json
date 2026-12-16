@@ -1,0 +1,374 @@
+{
+ "title": "6. Equilibrium",
+ "tests": [
+  {
+   "q": [
+    {
+     "t": "A saturated sugar solution stands over sugar crystals at constant temperature. What is true?",
+     "o": [
+      "Sugar dissolves and crystallises at equal rates",
+      "No molecule leaves the crystals any more",
+      "The mass of the crystals slowly falls",
+      "The solution slowly gets stronger"
+     ],
+     "e": "Equilibrium is dynamic. Both changes go on at equal rates, so the mass of crystals and the concentration stay the same."
+    },
+    {
+     "t": "For which reaction is $K_p = K_c$?",
+     "o": [
+      "$\\ce{H2(g) + Br2(g) <=> 2HBr(g)}$",
+      "$\\ce{2NO2(g) <=> N2O4(g)}$",
+      "$\\ce{CO(g) + 2H2(g) <=> CH3OH(g)}$",
+      "$\\ce{CaCO3(s) <=> CaO(s) + CO2(g)}$"
+     ],
+     "e": "$K_p = K_c(RT)^{\\Delta n_{\\text{g}}}$, so $\\Delta n_{\\text{g}}$ must be 0. Two moles of gas give two moles of HBr. In the others $\\Delta n_{\\text{g}}$ is −1, −2 and +1."
+    },
+    {
+     "t": "$K_c = 16$ for $2\\text{A}\\rightleftharpoons\\text{B}$. Find $K_c$ for $\\frac12\\text{B}\\rightleftharpoons\\text{A}$.",
+     "n": 0.25,
+     "k": "F(1,4)",
+     "e": "Reverse: $\\dfrac1{16}$. Halve: take the square root, $\\dfrac1{\\sqrt{16}} = 0.25$."
+    },
+    {
+     "t": "What is the conjugate base of $\\ce{H2PO4-}$?",
+     "o": [
+      "$\\ce{HPO4^2-}$",
+      "$\\ce{H3PO4}$",
+      "$\\ce{PO4^3-}$",
+      "$\\ce{OH-}$"
+     ],
+     "e": "Take away one $\\ce{H+}$: one H less, and the charge goes down by one, to 2−. $\\ce{H3PO4}$ is the conjugate <em>acid</em>."
+    },
+    {
+     "t": "Find the pH of 0.0010 M $\\ce{Ba(OH)2}$ at 298 K. ($\\log2 = 0.30$)",
+     "n": 11.3,
+     "k": "14-3+F('0.30')",
+     "e": "Each $\\ce{Ba(OH)2}$ gives two $\\ce{OH-}$: $[\\ce{OH-}] = 2\\times10^{-3}\\ \\text{M}$. $\\text{pOH} = 3-0.30 = 2.70$ and $\\text{pH} = 14-2.70 = 11.30$.",
+     "tol": 0.02
+    },
+    {
+     "t": "A catalyst is added to a gas mixture at equilibrium. What happens?",
+     "o": [
+      "Both rates grow by the same factor, and the mixture doesn't change",
+      "Only the forward rate grows, so more product forms",
+      "$K$ grows",
+      "$K$ falls, because equilibrium comes sooner"
+     ],
+     "e": "A catalyst offers an easier path that is used both ways. $Q$ and $K$ stay equal, so nothing shifts."
+    },
+    {
+     "t": "Which salt gives a basic solution in water?",
+     "o": [
+      "HCOONa",
+      "$\\ce{NH4NO3}$",
+      "$\\ce{KNO3}$",
+      "$\\ce{FeCl3}$"
+     ],
+     "e": "Formic acid is weak, so $\\ce{HCOO-}$ takes protons from water and leaves $\\ce{OH-}$. $\\ce{NH4+}$ and $\\ce{Fe^3+}$ make the solution acidic. $\\ce{KNO3}$ has two strong partners: neutral."
+    },
+    {
+     "t": "The solubility of $\\text{M}_3\\text{X}_2$ is $S$ (in $\\text{mol L}^{-1}$), and its ions don't react with water. What is $K_{\\text{sp}}$?",
+     "o": [
+      "$108S^5$",
+      "$36S^5$",
+      "$6S^5$",
+      "$S^5$"
+     ],
+     "e": "$[\\text{M}] = 3S$ and $[\\text{X}] = 2S$. $K_{\\text{sp}} = (3S)^3(2S)^2 = 27S^3\\times4S^2 = 108S^5$."
+    },
+    {
+     "t": "Which is a Lewis acid, although it has no proton to give?",
+     "o": [
+      "$\\ce{BCl3}$",
+      "HCl",
+      "$\\ce{NH3}$",
+      "$\\ce{OH-}$"
+     ],
+     "e": "Boron in $\\ce{BCl3}$ has only six outer electrons and takes an electron pair. $\\ce{NH3}$ and $\\ce{OH-}$ give a pair: Lewis bases."
+    },
+    {
+     "t": "What is $K_p$ for $\\ce{2NaHCO3(s) <=> Na2CO3(s) + CO2(g) + H2O(g)}$?",
+     "o": [
+      "$p(\\ce{CO2})\\,p(\\ce{H2O})$",
+      "$\\dfrac{p(\\ce{CO2})\\,p(\\ce{H2O})}{[\\ce{NaHCO3}]^2}$",
+      "$p(\\ce{CO2})+p(\\ce{H2O})$",
+      "$\\dfrac{1}{p(\\ce{CO2})\\,p(\\ce{H2O})}$"
+     ],
+     "e": "Pure solids are left out, and the two gases are <b>multiplied</b>, each with power 1."
+    }
+   ]
+  },
+  {
+   "q": [
+    {
+     "t": "The graph shows $\\text{A(g)}\\rightleftharpoons2\\text{B(g)}$ at constant temperature. Find $K_c$.",
+     "n": 3.6,
+     "k": "F(12,10)**2/F(4,10)",
+     "e": "Read the flat parts: $[\\text{A}] = 0.4$ and $[\\text{B}] = 1.2\\ \\text{M}$. (A fell by 0.6 and B rose by twice that.) $K_c = \\dfrac{1.2^2}{0.4} = 3.6$.",
+     "tol": 0.05,
+     "img": "assets/img/class11/chemistry/6/t_conc.svg",
+     "alt": "Concentration against time. A starts at 1.0 and levels off at 0.4 mol per litre; B starts at 0 and levels off at 1.2 mol per litre"
+    },
+    {
+     "t": "$\\ce{2NO2(g) <=> N2O4(g)}$ has $K_c = 170$ at 298 K. Find $K_p$ (pressures in bar, $R = 0.0831\\ \\text{L bar K}^{-1}\\,\\text{mol}^{-1}$).",
+     "n": 6.9,
+     "k": "170/(F('0.0831')*298)",
+     "e": "$\\Delta n_{\\text{g}} = 1-2 = -1$, so $K_p = \\dfrac{K_c}{RT} = \\dfrac{170}{0.0831\\times298} = 6.9$.",
+     "tol": 0.1
+    },
+    {
+     "t": "$\\text{A(g)}\\rightleftharpoons2\\text{B(g)}$ is at equilibrium at a total pressure of 2.0 bar, and 40% of A has split. Find $K_p$.",
+     "n": 1.52,
+     "k": "4*F(16,100)*2/(1-F(16,100))",
+     "e": "From 1 mol: $0.6$ mol A and $0.8$ mol B, in all 1.4. $p_{\\text{A}} = \\dfrac{0.6}{1.4}\\times2.0 = 0.857$ and $p_{\\text{B}} = \\dfrac{0.8}{1.4}\\times2.0 = 1.143\\ \\text{bar}$. $K_p = \\dfrac{1.143^2}{0.857} = 1.52$.",
+     "tol": 0.03
+    },
+    {
+     "t": "40 mL of 0.10 M HCl is mixed with 60 mL of 0.050 M NaOH. Find the pH.",
+     "n": 2,
+     "k": "-math.log10((40*0.10-60*0.050)/100)",
+     "e": "$\\ce{H+}$: 4.0 mmol. $\\ce{OH-}$: 3.0 mmol. Left: 1.0 mmol $\\ce{H+}$ in 100 mL, so $[\\ce{H+}] = 0.010\\ \\text{M}$ and the pH is 2.0.",
+     "tol": 0.02
+    },
+    {
+     "t": "Find the pH of a solution with 0.30 M $\\ce{NH3}$ and 0.10 M $\\ce{NH4Cl}$. ($\\text{p}K_{\\text{b}} = 4.75$, $\\log3 = 0.48$)",
+     "n": 9.73,
+     "k": "14-F('4.75')+F('0.48')",
+     "e": "$\\text{p}K_{\\text{a}}(\\ce{NH4+}) = 14-4.75 = 9.25$. $\\text{pH} = 9.25+\\log\\dfrac{0.30}{0.10} = 9.25+0.48 = 9.73$. More base than salt, so above 9.25.",
+     "tol": 0.03
+    },
+    {
+     "t": "Find the pH of 0.20 M sodium benzoate at 298 K. ($\\text{p}K_{\\text{a}}$ of benzoic acid is 4.19, $\\log2 = 0.30$)",
+     "n": 8.75,
+     "k": "7+(F('4.19')-F('0.70'))/2",
+     "e": "Benzoate is a weak base. $\\log0.20 = -0.70$. $\\text{pH} = 7+\\frac12(4.19-0.70) = 8.75$.",
+     "tol": 0.03
+    },
+    {
+     "t": "$K_{\\text{sp}}$ of $\\ce{PbI2}$ is $7.1\\times10^{-9}$. Its solubility in water is $x\\times10^{-3}\\ \\text{M}$. Find $x$.",
+     "n": 1.21,
+     "k": "(7.1/4)**(1/3)",
+     "e": "$4S^3 = 7.1\\times10^{-9}$, so $S^3 = 1.775\\times10^{-9}$ and $S = 1.21\\times10^{-3}\\ \\text{M}$.",
+     "tol": 0.02
+    },
+    {
+     "t": "Which 0.1 M solution has the highest pH? ($K_{\\text{a}}$: HF $3.5\\times10^{-4}$, HCN $4.9\\times10^{-10}$)",
+     "o": [
+      "NaCN",
+      "NaF",
+      "NaCl",
+      "$\\ce{NH4Cl}$"
+     ],
+     "e": "The weaker the acid, the stronger its conjugate base. HCN is the weaker acid, so $\\ce{CN-}$ makes more $\\ce{OH-}$ than $\\ce{F-}$. NaCl is neutral and $\\ce{NH4Cl}$ acidic."
+    },
+    {
+     "t": "Neon is pumped into a rigid vessel where $\\ce{PCl5(g) <=> PCl3(g) + Cl2(g)}$ is at equilibrium, at constant temperature. What happens?",
+     "o": [
+      "The total pressure rises, and nothing shifts",
+      "The total pressure rises, and more $\\ce{PCl5}$ forms",
+      "The total pressure stays the same, and more $\\ce{PCl5}$ splits",
+      "$K_p$ falls"
+     ],
+     "e": "The volume is fixed, so the partial pressures of the three reacting gases don't change. So $Q_p$ is still equal to $K_p$. Only the total pressure grows, by the pressure of neon."
+    },
+    {
+     "t": "$\\ce{2SO2(g) + O2(g) <=> 2SO3(g)}$ is exothermic. Which conditions give the largest <b>share</b> of $\\ce{SO3}$ at equilibrium?",
+     "o": [
+      "low temperature, high pressure",
+      "high temperature, high pressure",
+      "low temperature, low pressure",
+      "high temperature, low pressure"
+     ],
+     "e": "Exothermic: $K$ is larger when it is cold. 3 moles of gas become 2, so high pressure helps. (In practice it must not be too cold, or the reaction is far too slow.)"
+    }
+   ]
+  },
+  {
+   "q": [
+    {
+     "t": "The graph shows $\\text{A(g)}\\rightleftharpoons2\\text{B(g)}$ at equilibrium. At time $t_1$ something was changed, at constant temperature. What was it?",
+     "o": [
+      "The volume was halved",
+      "The volume was doubled",
+      "More B was added",
+      "An inert gas was added at constant volume"
+     ],
+     "e": "At $t_1$ <b>both</b> concentrations double at once. That happens when the volume is halved. Then B falls and A rises: the mixture shifts to the side with fewer moles of gas. Adding B would make only B jump.",
+     "img": "assets/img/class11/chemistry/6/t_shift.svg",
+     "alt": "Concentrations of A and B against time. At t1 both jump to twice their values; after that B falls and A rises to new constant values"
+    },
+    {
+     "t": "20 mL of a 0.10 M weak acid HA is mixed with 5.0 mL of 0.10 M NaOH. The pH is 5.00. Find $\\text{p}K_{\\text{a}}$ of HA. ($\\log3 = 0.48$)",
+     "n": 5.48,
+     "k": "5+F('0.48')",
+     "e": "HA: $2.0-0.5 = 1.5$ mmol. $\\ce{A-}$: 0.5 mmol. $5.00 = \\text{p}K_{\\text{a}}+\\log\\dfrac{0.5}{1.5} = \\text{p}K_{\\text{a}}-0.48$, so $\\text{p}K_{\\text{a}} = 5.48$.",
+     "tol": 0.03
+    },
+    {
+     "t": "$\\text{A}+\\text{B}\\rightleftharpoons\\text{C}+\\text{D}$ has $K_c = 9.0$. 1.0 mol of A and 2.0 mol of B are mixed. How many moles of C are there at equilibrium?",
+     "n": 0.91,
+     "k": "(27-math.sqrt(27**2-4*8*18))/16",
+     "e": "$\\dfrac{x^2}{(1-x)(2-x)} = 9$ gives $8x^2-27x+18 = 0$, so $x = \\dfrac{27\\pm\\sqrt{153}}{16}$. The roots are 2.46 and 0.91. Only <b>0.91</b> is possible, because there is just 1 mol of A.",
+     "u": "mol",
+     "tol": 0.02
+    },
+    {
+     "t": "How many mL of 0.20 M HCl must be added to 100 mL of 0.10 M sodium acetate to make a buffer of pH 4.46? ($\\text{p}K_{\\text{a}} = 4.76$, $10^{-0.30} = 0.50$)",
+     "n": 33.3,
+     "k": "F(10)/F(3,2)/F(2,10)",
+     "e": "$\\log\\dfrac{[\\ce{A-}]}{[\\ce{HA}]} = 4.46-4.76 = -0.30$, so the ratio is 0.50. HCl turns $x$ mmol of the 10 mmol acetate into acid: $\\dfrac{10-x}{x} = 0.50$, so $x = 6.67$ mmol. Volume: $\\dfrac{6.67}{0.20} = 33.3\\ \\text{mL}$.",
+     "u": "mL",
+     "tol": 0.4
+    },
+    {
+     "t": "A saturated solution of $\\ce{M(OH)2}$ in water has pH 10.30. Its $K_{\\text{sp}}$ is $x\\times10^{-12}$. Find $x$. ($10^{0.30} = 2.0$)",
+     "n": 4,
+     "k": "2.0**3/2",
+     "e": "$\\text{pOH} = 3.70$, so $[\\ce{OH-}] = 2.0\\times10^{-4}\\ \\text{M}$. The $[\\text{M}^{2+}]$ is half of it: $1.0\\times10^{-4}\\ \\text{M}$. $K_{\\text{sp}} = 1.0\\times10^{-4}\\times(2.0\\times10^{-4})^2 = 4.0\\times10^{-12}$.",
+     "tol": 0.1
+    },
+    {
+     "t": "Put the solubility of AgBr in these in falling order: (1) water, (2) 0.01 M $\\ce{AgNO3}$, (3) 0.01 M $\\ce{CaBr2}$, (4) 0.01 M $\\ce{NH3}$.",
+     "o": [
+      "4 > 1 > 2 > 3",
+      "1 > 4 > 2 > 3",
+      "4 > 1 > 3 > 2",
+      "3 > 2 > 1 > 4"
+     ],
+     "e": "$\\ce{NH3}$ locks up $\\ce{Ag+}$ as a complex, so more dissolves than in water. Both salts have a common ion, so less dissolves: $[\\ce{Ag+}] = 0.01\\ \\text{M}$ in (2), but $[\\ce{Br-}] = 0.02\\ \\text{M}$ in (3), which holds it back twice as much."
+    },
+    {
+     "t": "At some temperature $\\ce{2H2O(g) <=> 2H2(g) + O2(g)}$ has $K = 4.0\\times10^{-22}$ and $\\ce{2CO2(g) <=> 2CO(g) + O2(g)}$ has $K = 1.6\\times10^{-20}$. Find $K$ for $\\ce{CO(g) + H2O(g) <=> CO2(g) + H2(g)}$.",
+     "n": 0.158,
+     "k": "math.sqrt(4.0/160)",
+     "e": "The wanted equation is half of (first − second). Subtracting means dividing, halving means a square root: $\\sqrt{\\dfrac{4.0\\times10^{-22}}{1.6\\times10^{-20}}} = \\sqrt{0.025} = 0.158$.",
+     "tol": 0.005
+    },
+    {
+     "t": "$\\ce{HSO4-}$ has $K_{\\text{a}} = 1.2\\times10^{-2}$. Find the pH of 0.020 M $\\ce{NaHSO4}$.",
+     "n": 1.97,
+     "k": "-math.log10((-0.012+math.sqrt(0.012**2+4*0.012*0.020))/2)",
+     "e": "$K_{\\text{a}}$ isn't small beside 0.020, so solve $\\dfrac{x^2}{0.020-x} = 0.012$: $x = \\dfrac{-0.012+\\sqrt{0.012^2+0.00096}}{2} = 0.0106\\ \\text{M}$. $\\text{pH} = 1.97$. The short formula $\\sqrt{K_{\\text{a}}c}$ would give 1.81, with 77% ionised: not allowed.",
+     "tol": 0.03
+    },
+    {
+     "t": "Pure water is heated from 298 K to 350 K. Which statements are right?",
+     "o": [
+      "Its pH falls",
+      "It stays neutral",
+      "$K_{\\text{w}}$ grows",
+      "pH + pOH stays 14"
+     ],
+     "e": "Splitting water costs energy, so $K_{\\text{w}}$ grows. $[\\ce{H+}]$ grows, so the pH falls. But $[\\ce{OH-}]$ grows just as much, so the water is neutral. $\\text{pH}+\\text{pOH} = \\text{p}K_{\\text{w}}$, which is now below 14.",
+     "m": 3
+    },
+    {
+     "t": "Pure HI is heated in a closed vessel until 22% of it has split: $\\ce{2HI(g) <=> H2(g) + I2(g)}$. Then $K_c = x\\times10^{-3}$. Find $x$.",
+     "n": 19.9,
+     "k": "F(11,78)**2*1000",
+     "e": "From 1 mol HI: 0.78 mol is left, with 0.11 mol each of $\\ce{H2}$ and $\\ce{I2}$. The volume cancels. $K_c = \\dfrac{0.11^2}{0.78^2} = 0.0199 = 19.9\\times10^{-3}$.",
+     "tol": 0.3
+    }
+   ]
+  },
+  {
+   "q": [
+    {
+     "t": "$\\text{A(g)}\\rightleftharpoons\\text{B(g)}+\\text{C(g)}$: 1 mol of A is 50% split at a total pressure of 1 bar. Now 1 mol of argon is added, while the temperature and the <b>total</b> pressure are kept constant. What percentage of A is split at the new equilibrium?",
+     "n": 59.3,
+     "k": "100*(-1+math.sqrt(33))/8",
+     "e": "First $K_p$: the moles are 0.5, 0.5, 0.5, so each pressure is $\\frac13$ bar and $K_p = \\frac13$. With argon the total is $(1+\\alpha)+1 = 2+\\alpha$ mol at 1 bar: $K_p = \\dfrac{\\alpha^2}{(1-\\alpha)(2+\\alpha)} = \\dfrac13$. So $4\\alpha^2+\\alpha-2 = 0$ and $\\alpha = \\dfrac{-1+\\sqrt{33}}{8} = 0.593$. The vessel grew, so more A splits.",
+     "u": "%",
+     "tol": 0.6
+    },
+    {
+     "t": "A closed vessel holds $\\ce{CaCO3}$, CaO and carbon, all solid and all in good supply, at a fixed temperature. There was no gas at the start. $\\ce{CaCO3(s) <=> CaO(s) + CO2(g)}$ has $K_p = 0.25$, and $\\ce{C(s) + CO2(g) <=> 2CO(g)}$ has $K_p = 4.0$ (pressures in bar). Which statements are right at equilibrium?",
+     "o": [
+      "The total pressure is 1.25 bar",
+      "Two thirds of the $\\ce{CO2}$ set free by the $\\ce{CaCO3}$ has turned into CO",
+      "If the volume is halved, the total pressure ends at 1.25 bar again",
+      "Adding more carbon raises the pressure of CO"
+     ],
+     "e": "$p(\\ce{CO2}) = 0.25$ bar from the first. Then $p(\\ce{CO})^2 = 4.0\\times0.25 = 1.0$, so $p(\\ce{CO}) = 1.0$ bar: total 1.25. The 1.0 bar of CO was made from 0.50 bar of $\\ce{CO2}$, so $0.50$ of $0.75$ has reacted, two thirds. Both pressures are fixed by the two constants alone, so they come back after squeezing: gas turns into solid. More of a solid changes nothing.",
+     "m": 3
+    },
+    {
+     "t": "Solid ammonium carbamate is put into an empty vessel: $\\ce{NH2COONH4(s) <=> 2NH3(g) + CO2(g)}$. At equilibrium the <b>total</b> pressure is 0.120 bar at 300 K and 0.240 bar at 310 K. Find $\\Delta_rS^\\circ$, in $\\text{J K}^{-1}\\,\\text{mol}^{-1}$. ($R = 8.314\\ \\text{J K}^{-1}\\,\\text{mol}^{-1}$, $\\ln2 = 0.693$, $\\ln(2.56\\times10^{-4}) = -8.27$. Take $\\Delta_rH^\\circ$ as constant.)",
+     "n": 467,
+     "k": "(F('8.314')*3*math.log(2)/(1/300-1/310)+8.314*300*math.log(4*0.12**3/27))/300",
+     "e": "<b>Pressure to constant:</b> of the total $P$, $\\frac23$ is $\\ce{NH3}$ and $\\frac13$ is $\\ce{CO2}$, so $K_p = \\left(\\dfrac{2P}{3}\\right)^2\\dfrac P3 = \\dfrac{4P^3}{27}$. At 300 K, $K_p = 2.56\\times10^{-4}$. <b>Enthalpy:</b> $P$ doubles, so $K_p$ grows $2^3 = 8$ times, and $\\Delta_rH^\\circ = \\dfrac{8.314\\times\\ln8}{\\frac1{300}-\\frac1{310}} = 1.608\\times10^5\\ \\text{J mol}^{-1}$. <b>Entropy:</b> $\\Delta_rG^\\circ = -8.314\\times300\\times(-8.27) = 2.063\\times10^4\\ \\text{J mol}^{-1}$, so $\\Delta_rS^\\circ = \\dfrac{1.608\\times10^5-2.063\\times10^4}{300} = 467$. If you use the ratio of the pressures for the ratio of the constants, the enthalpy comes out three times too small.",
+     "u": "J K⁻¹ mol⁻¹",
+     "tol": 4
+    },
+    {
+     "t": "Find the pH after 120 mL of NaOH. ($\\log2 = 0.30$)",
+     "n": 7.4,
+     "k": "8+math.log10(2/8)",
+     "e": "Acid: 10 mmol. NaOH: 12 mmol. The first 10 mmol turns all $\\text{H}_2\\text{A}$ into $\\text{HA}^-$. The other 2 mmol makes 2 mmol $\\text{A}^{2-}$ and leaves 8 mmol $\\text{HA}^-$. This is a buffer of the <b>second</b> step: $\\text{pH} = 8.00+\\log\\dfrac28 = 8.00-0.60 = 7.40$.",
+     "tol": 0.03,
+     "p": "100 mL of a 0.10 M solution of a weak acid $\\text{H}_2\\text{A}$ is titrated with 0.10 M NaOH at 298 K. The graph shows the curve, with its two equivalence points X and Y. $\\text{p}K_{\\text{a1}} = 4.00$ and $\\text{p}K_{\\text{a2}} = 8.00$.",
+     "pn": 3,
+     "pimg": "assets/img/class11/chemistry/6/t_diprotic.svg",
+     "palt": "Titration curve with two steps. X is the first equivalence point at 100 millilitres, Y the second at 200 millilitres. The pH axis has no numbers"
+    },
+    {
+     "t": "To a fresh 100 mL of the same 0.10 M $\\text{H}_2\\text{A}$, 50 mL of 0.10 M $\\text{Na}_2\\text{A}$ is added first. How many mL of 0.10 M NaOH must then be added to bring the pH to 8.00?",
+     "n": 125,
+     "k": "(2*7.5+7.5-2*5)/0.10",
+     "e": "At pH 8.00 $=\\text{p}K_{\\text{a2}}$ there is as much $\\text{HA}^-$ as $\\text{A}^{2-}$, and almost no $\\text{H}_2\\text{A}$. <b>Count A:</b> $10+5 = 15\\ \\text{mmol}$, so 7.5 mmol of each. <b>After mixing:</b> $\\text{H}_2\\text{A}+\\text{A}^{2-}\\to2\\text{HA}^-$ uses up the 5 mmol of $\\text{A}^{2-}$. It leaves 5 mmol $\\text{H}_2\\text{A}$ and 10 mmol $\\text{HA}^-$. <b>NaOH:</b> 5 mmol turns the $\\text{H}_2\\text{A}$ into $\\text{HA}^-$ (now 15 mmol), and 7.5 mmol turns half of that into $\\text{A}^{2-}$. Together 12.5 mmol, or 125 mL.",
+     "u": "mL",
+     "tol": 1
+    },
+    {
+     "t": "Go back to the titration in the graph. Which statements are right?",
+     "o": [
+      "The pH at X is close to 6.0",
+      "At X, $[\\text{H}_2\\text{A}]$ and $[\\text{A}^{2-}]$ are nearly equal",
+      "At X about 98% of the acid is in the form $\\text{HA}^-$",
+      "Phenolphthalein, which changes at pH 8.2–10, shows X"
+     ],
+     "e": "At X there is only NaHA, so $\\text{pH}\\approx\\frac12(4+8) = 6$. Then $\\dfrac{[\\text{H}_2\\text{A}]}{[\\text{HA}^-]} = \\dfrac{10^{-6}}{10^{-4}} = 0.01$ and $\\dfrac{[\\text{A}^{2-}]}{[\\text{HA}^-]} = \\dfrac{10^{-8}}{10^{-6}} = 0.01$. The share of $\\text{HA}^-$ is $\\dfrac{1}{1.02}$, 98%. An indicator for X must change near pH 6.",
+     "m": 3
+    },
+    {
+     "t": "$\\ce{BaSO4}$ can be turned into $\\ce{BaCO3}$ by shaking it with $\\ce{Na2CO3}$ solution. What is the smallest starting concentration of $\\ce{Na2CO3}$, in M, that turns <b>all</b> of 0.010 mol $\\ce{BaSO4}$ in 1.0 L? ($K_{\\text{sp}}$: $\\ce{BaSO4}$ $1.1\\times10^{-10}$, $\\ce{BaCO3}$ $5.1\\times10^{-9}$. Ignore the reaction of carbonate with water.)",
+     "n": 0.474,
+     "k": "0.010+0.010*5.1e-9/1.1e-10",
+     "e": "$\\ce{BaSO4(s) + CO3^2- <=> BaCO3(s) + SO4^2-}$ has $K = \\dfrac{1.1\\times10^{-10}}{5.1\\times10^{-9}} = 0.02157$. When the last $\\ce{BaSO4}$ has just gone, $[\\ce{SO4^2-}] = 0.010\\ \\text{M}$, so $[\\ce{CO3^2-}] = \\dfrac{0.010}{0.02157} = 0.464\\ \\text{M}$ must still be there. Another 0.010 M has been used: $0.464+0.010 = 0.474\\ \\text{M}$.",
+     "u": "M",
+     "tol": 0.01
+    },
+    {
+     "t": "A solution has 0.010 M $\\ce{Zn^2+}$, 0.010 M $\\ce{Mn^2+}$, 0.10 M acetic acid and 0.10 M sodium acetate. $\\ce{H2S}$ is passed in until nothing more happens, and $[\\ce{H2S}]$ is kept at 0.10 M. Which statements are right? ($K_{\\text{sp}}$: ZnS $1.6\\times10^{-24}$, MnS $2.5\\times10^{-13}$. $\\ce{H2S}$: $K_{\\text{a1}}K_{\\text{a2}} = 1.1\\times10^{-20}$. Acetic acid: $K_{\\text{a}} = 1.74\\times10^{-5}$. $\\log1.5 = 0.18$)",
+     "o": [
+      "The precipitation lowers the pH by about 0.18",
+      "MnS does not precipitate",
+      "About $10^{-12}$ M of $\\ce{Zn^2+}$ is left at the end",
+      "Without the buffer, no ZnS would precipitate"
+     ],
+     "e": "<b>The precipitation makes acid:</b> $\\ce{Zn^2+ + H2S -> ZnS + 2H+}$ gives 0.020 M $\\ce{H+}$, and the acetate catches it. Acetic acid becomes 0.12 M and acetate 0.08 M, so $[\\ce{H+}] = 1.74\\times10^{-5}\\times\\dfrac{0.12}{0.08} = 2.6\\times10^{-5}\\ \\text{M}$. The ratio was 1, so the pH falls by $\\log1.5 = 0.18$. <b>Sulphide:</b> $[\\ce{S^2-}] = \\dfrac{1.1\\times10^{-20}\\times0.10}{(2.6\\times10^{-5})^2} = 1.6\\times10^{-12}\\ \\text{M}$. <b>Mn:</b> $Q = 0.010\\times1.6\\times10^{-12} = 1.6\\times10^{-14}$, below $K_{\\text{sp}}$. <b>Zn:</b> $\\dfrac{1.6\\times10^{-24}}{1.6\\times10^{-12}} = 1.0\\times10^{-12}\\ \\text{M}$ is left. <b>No buffer:</b> even with $[\\ce{H+}] = 0.020\\ \\text{M}$, $[\\ce{S^2-}]$ is $2.8\\times10^{-18}\\ \\text{M}$, and $0.010\\times2.8\\times10^{-18}$ is still far above $K_{\\text{sp}}$ of ZnS, so nearly all of it precipitates.",
+     "m": 3
+    },
+    {
+     "t": "A solution of a weak acid HA has $[\\ce{H+}] = 1.0\\times10^{-3}\\ \\text{M}$. After dilution to 10 times its volume, $[\\ce{H+}] = 2.5\\times10^{-4}\\ \\text{M}$. What percentage of the acid was ionised in the <b>first</b> solution?",
+     "n": 20,
+     "k": "100*1e-3/((1e-6*2.5e-4-6.25e-8*1e-3)/(1e-7-6.25e-8))",
+     "e": "The short formula would give $[\\ce{H+}]$ a fall by $\\sqrt{10} = 3.2$ times. It fell 4 times, so $\\alpha$ isn't small. Use the exact form twice, with $c$ the first concentration: $\\dfrac{(10^{-3})^2}{c-10^{-3}} = \\dfrac{(2.5\\times10^{-4})^2}{0.1c-2.5\\times10^{-4}}$. This gives $c = 5.0\\times10^{-3}\\ \\text{M}$ (and $K_{\\text{a}} = 2.5\\times10^{-4}$). $\\alpha = \\dfrac{1.0\\times10^{-3}}{5.0\\times10^{-3}} = 0.20$.",
+     "u": "%",
+     "tol": 0.5
+    },
+    {
+     "t": "$\\ce{N2(g) + 3H2(g) <=> 2NH3(g)}$ is at equilibrium. A little $\\ce{N2}$ is added at constant temperature. Which statements are right?",
+     "o": [
+      "At constant volume, it always goes forward",
+      "At constant total pressure, if 25% of the molecules were $\\ce{N2}$, it goes forward",
+      "At constant total pressure, if 60% of the molecules were $\\ce{N2}$, it goes <b>backward</b>",
+      "At constant total pressure, $K_p$ becomes smaller"
+     ],
+     "e": "At constant volume only $[\\ce{N2}]$ changes, and $Q$ falls: forward. At constant pressure the vessel grows, which thins the other gases. With $n$ the total moles, $Q_p = \\dfrac{n(\\ce{NH3})^2\\,n^2}{n(\\ce{N2})\\,n(\\ce{H2})^3P^2}$. Add a fraction: $n^2$ rises by $\\dfrac{2\\,\\Delta n}{n}$ and $n(\\ce{N2})$ by $\\dfrac{\\Delta n}{n(\\ce{N2})}$. So $Q_p$ rises when $\\dfrac2n>\\dfrac1{n(\\ce{N2})}$, which means more than half $\\ce{N2}$. Trust $Q$, not the slogan. $K_p$ depends only on temperature.",
+     "m": 3
+    }
+   ]
+  }
+ ]
+}

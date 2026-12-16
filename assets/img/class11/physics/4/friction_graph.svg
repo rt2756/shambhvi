@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 481 263" width="481" height="263" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<line x1="53.6" y1="241.2" x2="382.4" y2="241.2" stroke="#263238" stroke-width="1.8" stroke-linecap="round"/>
+<polygon points="389.6,241.2 380.6,237.4 380.6,245.0" fill="#263238"/>
+<line x1="53.6" y1="241.2" x2="53.6" y2="42.4" stroke="#263238" stroke-width="1.8" stroke-linecap="round"/>
+<polygon points="53.6,35.2 49.9,44.2 57.4,44.2" fill="#263238"/>
+<text x="395.6" y="247.1" font-size="17" fill="#263238" text-anchor="start" xml:space="preserve"><tspan>applied </tspan><tspan font-style="italic">F</tspan></text>
+<text x="53.6" y="28.1" font-size="17" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>friction </tspan><tspan font-style="italic">f</tspan></text>
+<polyline points="53.6,241.2 55.6,239.3 57.6,237.4 59.6,235.5 61.6,233.5 63.6,231.6 65.7,229.7 67.7,227.8 69.7,225.9 71.7,224.0 73.7,222.0 75.7,220.1 77.7,218.2 79.7,216.3 81.7,214.4 83.7,212.5 85.7,210.6 87.7,208.6 89.7,206.7 91.7,204.8 93.7,202.9 95.7,201.0 97.7,199.1 99.7,197.1 101.7,195.2 103.7,193.3 105.7,191.4 107.7,189.5 109.7,187.6 111.7,185.7 113.7,183.7 115.7,181.8 117.7,179.9 119.7,178.0 121.7,176.1 123.7,174.2 125.7,172.2 127.7,170.3 129.7,168.4 131.7,166.5 133.7,164.6 135.7,162.7 137.7,160.8 139.7,158.8 141.7,156.9 143.7,155.0 145.7,153.1 147.7,151.2 149.7,149.3 151.7,147.3 153.7,145.4 155.7,143.5 157.7,141.6 159.7,139.7 161.7,137.8 163.7,135.9 165.7,133.9 167.7,132.0 169.7,130.1 171.7,128.2 173.7,126.3 175.7,124.4 177.7,122.4 179.7,120.5 181.7,118.6 183.7,116.7 185.7,114.8 187.7,112.9 189.7,111.0 191.7,109.0 193.7,107.1 195.7,105.2 197.7,103.3 199.7,101.4 201.7,99.5 203.7,97.6 205.7,95.6 207.7,93.7 209.7,91.8 211.7,89.9 213.7,88.0" fill="none" stroke="#c62828" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="213.7" y1="88.0" x2="213.7" y2="124.7" stroke="#c62828" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="3 4"/>
+<line x1="213.7" y1="124.7" x2="367.2" y2="124.7" stroke="#c62828" stroke-width="3" stroke-linecap="round"/>
+<line x1="53.6" y1="88.0" x2="213.7" y2="88.0" stroke="#78909c" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="5 4"/>
+<line x1="213.7" y1="241.2" x2="213.7" y2="124.7" stroke="#78909c" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="5 4"/>
+<line x1="49.6" y1="88.0" x2="57.6" y2="88.0" stroke="#263238" stroke-width="1.6" stroke-linecap="round"/>
+<text x="44.6" y="94.0" font-size="17" fill="#263238" text-anchor="end" xml:space="preserve"><tspan>μ</tspan><tspan dy="4.2" font-size="12.2">s</tspan><tspan dy="-4.2" font-style="italic">N</tspan></text>
+<line x1="53.6" y1="124.7" x2="213.7" y2="124.7" stroke="#78909c" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="5 4"/>
+<line x1="49.6" y1="124.7" x2="57.6" y2="124.7" stroke="#263238" stroke-width="1.6" stroke-linecap="round"/>
+<text x="44.6" y="130.7" font-size="17" fill="#263238" text-anchor="end" xml:space="preserve"><tspan>μ</tspan><tspan dy="4.2" font-size="12.2">k</tspan><tspan dy="-4.2" font-style="italic">N</tspan></text>
+<text x="130.4" y="213.1" font-size="16" fill="#263238" text-anchor="start" xml:space="preserve"><tspan>at rest</tspan></text>
+<text x="293.6" y="170.2" font-size="16" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>sliding</tspan></text>
+<text x="236.0" y="78.3" font-size="16" fill="#263238" text-anchor="start" xml:space="preserve"><tspan>about to slip</tspan></text>
+</svg>

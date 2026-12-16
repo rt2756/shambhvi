@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 208" width="390" height="208" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<polygon points="12.0,196.0 377.9,196.0 252.1,46.0" fill="#eceff1" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<path d="M46.0,196.0 A34,34 0 0 0 40.8,178.0" fill="none" stroke="#263238" stroke-width="1.8"/>
+<text x="59.1" y="187.8" font-size="15" fill="#263238" text-anchor="middle"></text>
+<path d="M356.1,170.0 A34,34 0 0 0 343.9,196.0" fill="none" stroke="#263238" stroke-width="1.8"/>
+<text x="333.5" y="180.6" font-size="15" fill="#263238" text-anchor="middle"></text>
+<text x="63.9" y="187.0" font-size="17" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>θ</tspan><tspan dy="4.2" font-size="12.2">1</tspan></text>
+<text x="332.6" y="180.8" font-size="17" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>θ</tspan><tspan dy="4.2" font-size="12.2">2</tspan></text>
+<line x1="252.1" y1="46.0" x2="252.1" y2="26.0" stroke="#263238" stroke-width="3" stroke-linecap="round"/>
+<polyline points="244.6,14.1 154.2,70.6" fill="none" stroke="#6d4c41" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="129.9,122.3 170.6,96.9 152.6,68.0 111.9,93.5" fill="#ffe0b2" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="262.8,17.0 315.0,79.3" fill="none" stroke="#6d4c41" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="294.5,96.6 325.3,133.3 351.4,111.5 320.5,74.7" fill="#ffe0b2" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="252.1" cy="26.0" r="14" fill="#eceff1" stroke="#263238" stroke-width="2"/>
+<circle cx="252.1" cy="26.0" r="3.6" fill="#263238"/>
+<text x="141.3" y="101.2" font-size="17" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan font-style="italic">A</tspan></text>
+<text x="322.9" y="110.0" font-size="17" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan font-style="italic">B</tspan></text>
+<text x="135.4" y="148.0" font-size="16" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>rough</tspan></text>
+<text x="284.0" y="148.8" font-size="16" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>smooth</tspan></text>
+</svg>

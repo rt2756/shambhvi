@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 290" width="620" height="290" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<g transform="translate(10.0,10.0)">
+<line x1="150" y1="210" x2="150" y2="18" stroke="#263238" stroke-width="2" stroke-linecap="round"/>
+<line x1="143" y1="210" x2="157" y2="210" stroke="#263238" stroke-width="2" stroke-linecap="round"/>
+<line x1="143" y1="162" x2="157" y2="162" stroke="#263238" stroke-width="2" stroke-linecap="round"/>
+<line x1="143" y1="114" x2="157" y2="114" stroke="#263238" stroke-width="2" stroke-linecap="round"/>
+<line x1="143" y1="66" x2="157" y2="66" stroke="#263238" stroke-width="2" stroke-linecap="round"/>
+<line x1="143" y1="18" x2="157" y2="18" stroke="#263238" stroke-width="2" stroke-linecap="round"/>
+<line x1="330" y1="210" x2="330" y2="18" stroke="#c62828" stroke-width="2.6" stroke-linecap="round"/>
+<polygon points="330,18 326.7,25.3 333.3,25.3" fill="#c62828"/>
+<line x1="462" y1="18" x2="462" y2="210" stroke="#1565c0" stroke-width="2.6" stroke-linecap="round"/>
+<polygon points="462,210 465.3,202.7 458.7,202.7" fill="#1565c0"/>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="131.0" y="215.2" font-size="15" fill="#263238" text-anchor="end" font-weight="bold" xml:space="preserve"><tspan>−2</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="171.0" y="215.2" font-size="15" fill="#263238" text-anchor="start" xml:space="preserve"><tspan>H</tspan><tspan font-size="10.8" font-family="Times New Roman, Times, serif" dy="3.0">2</tspan><tspan dy="-3.0">S</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="131.0" y="167.2" font-size="15" fill="#263238" text-anchor="end" font-weight="bold" xml:space="preserve"><tspan>0</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="171.0" y="167.2" font-size="15" fill="#263238" text-anchor="start" xml:space="preserve"><tspan>S</tspan><tspan font-size="10.8" font-family="Times New Roman, Times, serif" dy="3.0">8</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="131.0" y="119.2" font-size="15" fill="#263238" text-anchor="end" font-weight="bold" xml:space="preserve"><tspan>+2</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="171.0" y="119.2" font-size="15" fill="#263238" text-anchor="start" xml:space="preserve"><tspan>Na</tspan><tspan font-size="10.8" font-family="Times New Roman, Times, serif" dy="3.0">2</tspan><tspan dy="-3.0">S</tspan><tspan font-size="10.8" font-family="Times New Roman, Times, serif" dy="3.0">2</tspan><tspan dy="-3.0">O</tspan><tspan font-size="10.8" font-family="Times New Roman, Times, serif" dy="3.0">3</tspan><tspan dy="-3.0"> (average)</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="131.0" y="71.2" font-size="15" fill="#263238" text-anchor="end" font-weight="bold" xml:space="preserve"><tspan>+4</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="171.0" y="71.2" font-size="15" fill="#263238" text-anchor="start" xml:space="preserve"><tspan>SO</tspan><tspan font-size="10.8" font-family="Times New Roman, Times, serif" dy="3.0">2</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="131.0" y="23.2" font-size="15" fill="#263238" text-anchor="end" font-weight="bold" xml:space="preserve"><tspan>+6</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="171.0" y="23.2" font-size="15" fill="#263238" text-anchor="start" xml:space="preserve"><tspan>H</tspan><tspan font-size="10.8" font-family="Times New Roman, Times, serif" dy="3.0">2</tspan><tspan dy="-3.0">SO</tspan><tspan font-size="10.8" font-family="Times New Roman, Times, serif" dy="3.0">4</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="345.0" y="108.9" font-size="14" fill="#c62828" text-anchor="start" xml:space="preserve"><tspan>oxidation: up</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="345.0" y="128.9" font-size="14" fill="#c62828" text-anchor="start" xml:space="preserve"><tspan>loses electrons</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="477.0" y="108.9" font-size="14" fill="#1565c0" text-anchor="start" xml:space="preserve"><tspan>reduction: down</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="477.0" y="128.9" font-size="14" fill="#1565c0" text-anchor="start" xml:space="preserve"><tspan>gains electrons</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="300.0" y="252.6" font-size="13" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>highest: can only go down. lowest: can only go up. between: both</tspan></text>
+</g>
+</svg>

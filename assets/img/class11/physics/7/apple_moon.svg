@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 587 291" width="587" height="291" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<circle cx="121.3" cy="145.4" r="46" fill="#bbdefb" stroke="#263238" stroke-width="2"/>
+<circle cx="121.3" cy="145.4" r="3.6" fill="#263238"/>
+<circle cx="121.3" cy="92.4" r="7" fill="#ef9a9a" stroke="#263238" stroke-width="2"/>
+<polyline points="487.8,278.8 488.9,275.6 490.1,272.4 491.1,269.1 492.2,265.9 493.2,262.7 494.3,259.4 495.2,256.2 496.2,252.9 497.1,249.6 498.0,246.3 498.9,243.0 499.7,239.7 500.5,236.4 501.3,233.1 502.1,229.8 502.8,226.5 503.5,223.1 504.1,219.8 504.8,216.5 505.4,213.1 506.0,209.8 506.5,206.4 507.0,203.0 507.5,199.7 508.0,196.3 508.4,192.9 508.8,189.5 509.2,186.2 509.5,182.8 509.8,179.4 510.1,176.0 510.3,172.6 510.6,169.2 510.8,165.8 510.9,162.4 511.1,159.0 511.2,155.6 511.2,152.2 511.3,148.8 511.3,145.4 511.3,142.0 511.2,138.6 511.2,135.2 511.1,131.8 510.9,128.4 510.8,125.0 510.6,121.6 510.3,118.2 510.1,114.8 509.8,111.4 509.5,108.0 509.2,104.6 508.8,101.2 508.4,97.9 508.0,94.5 507.5,91.1 507.0,87.7 506.5,84.4 506.0,81.0 505.4,77.7 504.8,74.3 504.1,71.0 503.5,67.6 502.8,64.3 502.1,61.0 501.3,57.7 500.5,54.3 499.7,51.0 498.9,47.7 498.0,44.4 497.1,41.2 496.2,37.9 495.2,34.6 494.3,31.4 493.2,28.1 492.2,24.9 491.1,21.6 490.1,18.4 488.9,15.2 487.8,12.0" fill="none" stroke="#78909c" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 5"/>
+<circle cx="511.3" cy="145.4" r="13" fill="#eceff1" stroke="#263238" stroke-width="2"/>
+<line x1="155.3" y1="51.4" x2="155.3" y2="87.4" stroke="#c62828" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="150.6" y1="78.6" x2="155.3" y2="87.4" stroke="#c62828" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="160.0" y1="78.6" x2="155.3" y2="87.4" stroke="#c62828" stroke-width="2.2" stroke-linecap="round"/>
+<text x="167.3" y="71.4" font-size="17" fill="#c62828" text-anchor="start" xml:space="preserve"><tspan font-style="italic">g</tspan><tspan> = 9.8 m/s²</tspan></text>
+<text x="107.3" y="89.4" font-size="17" fill="#263238" text-anchor="end" xml:space="preserve"><tspan>apple</tspan></text>
+<line x1="498.3" y1="145.4" x2="440.1" y2="145.4" stroke="#c62828" stroke-width="2.8" stroke-linecap="round"/>
+<polygon points="431.3,145.4 442.3,150.0 442.3,140.8" fill="#c62828"/>
+<text x="443.3" y="129.3" font-size="17" fill="#c62828" text-anchor="middle" xml:space="preserve"><tspan font-style="italic">g</tspan><tspan>/3600</tspan></text>
+<text x="531.3" y="127.4" font-size="17" fill="#263238" text-anchor="start" xml:space="preserve"><tspan>Moon</tspan></text>
+<line x1="121.3" y1="145.4" x2="121.3" y2="99.4" stroke="#78909c" stroke-width="1.4" stroke-linecap="round"/>
+<text x="135.3" y="128.7" font-size="15" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan font-style="italic">R</tspan><tspan dy="3.8" font-size="10.8">E</tspan></text>
+<line x1="121.3" y1="215.4" x2="505.7" y2="215.4" stroke="#78909c" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="511.3,215.4 504.3,212.4 504.3,218.3" fill="#78909c"/>
+<line x1="511.3" y1="215.4" x2="126.9" y2="215.4" stroke="#78909c" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="121.3,215.4 128.3,218.3 128.3,212.4" fill="#78909c"/>
+<text x="316.3" y="237.3" font-size="17" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>60 </tspan><tspan font-style="italic">R</tspan><tspan dy="4.2" font-size="12.2">E</tspan><tspan dy="-4.2">  (not to scale)</tspan></text>
+<text x="61.3" y="171.3" font-size="17" fill="#263238" text-anchor="end" xml:space="preserve"><tspan>Earth</tspan></text>
+</svg>

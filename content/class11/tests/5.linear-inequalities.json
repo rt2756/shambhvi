@@ -1,0 +1,382 @@
+{
+ "title": "5. Linear Inequalities",
+ "tests": [
+  {
+   "q": [
+    {
+     "t": "What is the solution set of $7 - 2x \\ge 1$?",
+     "o": [
+      "$(-\\infty, 3]$",
+      "$[3, \\infty)$",
+      "$(-\\infty, 3)$",
+      "$(-\\infty, -3]$"
+     ],
+     "e": "Subtract $7$: $-2x \\ge -6$. Divide by $-2$ and <b>reverse</b> the sign: $x \\le 3$. Check with $x = 0$: $7 \\ge 1$ is true, so $0$ must be in the set."
+    },
+    {
+     "t": "What is the greatest <b>integer</b> $x$ with $6x < 45$?",
+     "n": 7,
+     "k": "max([x for x in range(-50, 50) if 6*x < 45])",
+     "e": "$x < \\frac{45}{6} = 7.5$, and the greatest integer below $7.5$ is $7$."
+    },
+    {
+     "t": "The number line shows the solutions of one of these. Which one?",
+     "o": [
+      "$-5 \\le 2x - 1 < 5$",
+      "$-5 < 2x - 1 \\le 5$",
+      "$-3 \\le 2x + 1 < 5$",
+      "$-2 < x < 3$"
+     ],
+     "img": "assets/img/class11/math/5/test_line.svg",
+     "alt": "A number line with a filled dot at -2, a hollow dot at 3 and a thick line between them.",
+     "e": "The set is $-2 \\le x < 3$: filled at $-2$ (included), hollow at $3$ (left out). Multiply by $2$ and subtract $1$: $-5 \\le 2x - 1 < 5$. ($-3 \\le 2x + 1 < 5$ gives $-2 \\le x < 2$.)"
+    },
+    {
+     "t": "$a < b$ and $c < 0$. Which statement is always true?",
+     "o": [
+      "$ac > bc$",
+      "$ac < bc$",
+      "$a + c > b + c$",
+      "$a - c > b - c$"
+     ],
+     "e": "Multiplying by the negative number $c$ reverses the sign, so $ac > bc$. Adding or subtracting $c$ never changes the sign, even if $c$ is negative."
+    },
+    {
+     "t": "How many natural numbers satisfy $5x - 4 < 3x + 8$?",
+     "n": 5,
+     "k": "len([x for x in range(1, 100) if 5*x - 4 < 3*x + 8])",
+     "e": "$2x < 12$, so $x < 6$. The natural numbers are $1, 2, 3, 4, 5$. ($6$ is not included, because the sign is strict.)"
+    },
+    {
+     "t": "What is the solution set of $-3 < 2x + 1 \\le 9$?",
+     "o": [
+      "$(-2, 4]$",
+      "$[-2, 4)$",
+      "$(-1, 5]$",
+      "$(-2, 5]$"
+     ],
+     "e": "Subtract $1$ from all three parts: $-4 < 2x \\le 8$. Divide by $2$: $-2 < x \\le 4$."
+    },
+    {
+     "t": "A student has $64$ and $71$ marks in two tests. What is the least mark in the third test that gives an average of at least $70$?",
+     "n": 75,
+     "u": "marks",
+     "k": "3*70 - 64 - 71",
+     "e": "$\\frac{64 + 71 + x}{3} \\ge 70$, so $135 + x \\ge 210$ and $x \\ge 75$."
+    },
+    {
+     "t": "A hall can hold at most $240$ people. $35$ are already inside and $x$ more come in. Which inequality says that the hall is not overfull?",
+     "o": [
+      "$x + 35 \\le 240$",
+      "$x + 35 < 240$",
+      "$x + 35 \\ge 240$",
+      "$x \\le 240$"
+     ],
+     "e": "The total is $x + 35$. \"At most $240$\" allows exactly $240$, so the sign is $\\le$."
+    },
+    {
+     "t": "Which of these is a <b>linear</b> inequality in <b>one</b> variable?",
+     "o": [
+      "$4 - 3x \\le 7$",
+      "$x^2 - 4 > 0$",
+      "$2x + 3y < 6$",
+      "$5x - 2 = 8$"
+     ],
+     "e": "$4 - 3x \\le 7$ has only $x$, to the first power. $x^2 - 4 > 0$ is quadratic, $2x + 3y < 6$ has two variables, and $5x - 2 = 8$ is an equation."
+    },
+    {
+     "t": "What is the solution set of the system $2x > 6$, $\\ x - 1 \\le 7$?",
+     "o": [
+      "$(3, 8]$",
+      "$[3, 8)$",
+      "$(3, 6]$",
+      "$(-\\infty, 3) \\cup [8, \\infty)$"
+     ],
+     "e": "The first gives $x > 3$ and the second $x \\le 8$. Both must hold, so take the overlap: $(3, 8]$."
+    }
+   ]
+  },
+  {
+   "q": [
+    {
+     "t": "What is the solution set of $|3x - 2| \\le 7$?",
+     "o": [
+      "$\\left[-\\frac{5}{3}, 3\\right]$",
+      "$(-\\infty, 3]$",
+      "$\\left[-3, \\frac{5}{3}\\right]$",
+      "$\\left(-\\infty, -\\frac{5}{3}\\right] \\cup [3, \\infty)$"
+     ],
+     "e": "$-7 \\le 3x - 2 \\le 7$. Add $2$: $-5 \\le 3x \\le 9$. Divide by $3$: $-\\frac{5}{3} \\le x \\le 3$."
+    },
+    {
+     "t": "How many integers satisfy $\\frac{x - 2}{x + 5} \\le 0$?",
+     "n": 7,
+     "k": "len([x for x in range(-60, 60) if x != -5 and F(x - 2, x + 5) <= 0])",
+     "e": "The fraction is negative between the marks $-5$ and $2$. The top may be $0$, so $2$ is in. The bottom may not, so $-5$ is out. The integers are $-4, -3, \\dots, 2$: there are $7$."
+    },
+    {
+     "t": "What is the sum of all integers $x$ with $x^2 - x < 12$?",
+     "n": 3,
+     "k": "sum([x for x in range(-60, 60) if x*x - x < 12])",
+     "e": "$x^2 - x - 12 = (x - 4)(x + 3) < 0$ gives $-3 < x < 4$. The integers are $-2, -1, 0, 1, 2, 3$, and their sum is $3$."
+    },
+    {
+     "t": "There are $500$ litres of a $10\\%$ salt solution. $x$ litres of a $40\\%$ solution are added, and the mixture has more than $16\\%$ but less than $25\\%$ salt. What are the possible values of $x$?",
+     "o": [
+      "$125 < x < 500$",
+      "$100 < x < 500$",
+      "$125 < x < 750$",
+      "$80 < x < 300$"
+     ],
+     "e": "The salt is $50 + 0.4x$ litres in $500 + x$. More than $16\\%$: $50 + 0.4x > 80 + 0.16x$, so $0.24x > 30$ and $x > 125$. Less than $25\\%$: $50 + 0.4x < 125 + 0.25x$, so $0.15x < 75$ and $x < 500$."
+    },
+    {
+     "t": "What is the solution set of $\\frac{1}{x} < \\frac{1}{3}$?",
+     "o": [
+      "$(-\\infty, 0) \\cup (3, \\infty)$",
+      "$(3, \\infty)$",
+      "$(0, 3)$",
+      "$(-\\infty, 3)$"
+     ],
+     "e": "$\\frac{1}{x} - \\frac{1}{3} = \\frac{3 - x}{3x} < 0$, so $\\frac{x - 3}{x} > 0$, which gives $x < 0$ or $x > 3$. Turning both fractions upside down gives only $x > 3$: it forgets that every negative $x$ makes the left side negative."
+    },
+    {
+     "t": "What is the solution set of $2 < |x - 1| \\le 5$?",
+     "o": [
+      "$[-4, -1) \\cup (3, 6]$",
+      "$(3, 6]$",
+      "$[-4, 6]$",
+      "$[-6, -3) \\cup (1, 4]$"
+     ],
+     "e": "The distance of $x$ from $1$ is more than $2$ and at most $5$. To the right of $1$: $3 < x \\le 6$. To the left: $-4 \\le x < -1$."
+    },
+    {
+     "t": "$-2 < x < 3$ and $1 < y < 4$, where $x$ and $y$ are independent of each other. What is the set of all values of $x - y$?",
+     "o": [
+      "$(-6, 2)$",
+      "$(-3, -1)$",
+      "$(-1, 7)$",
+      "$(-6, -1)$"
+     ],
+     "e": "Don't subtract the ends. Turn $y$ round first: $-4 < -y < -1$. Now add: $-6 < x - y < 2$. ($(-3, -1)$ comes from $-2 - 1$ and $3 - 4$.)"
+    },
+    {
+     "t": "The shaded half-plane is the solution of which inequality? The edge is dashed and passes through $(-3, 0)$ and $(0, 2)$.",
+     "o": [
+      "$2x - 3y > -6$",
+      "$2x - 3y < -6$",
+      "$2x - 3y \\ge -6$",
+      "$3x - 2y > -6$"
+     ],
+     "img": "assets/img/class11/math/5/test_half.svg",
+     "alt": "A dashed slanted line through -3 on the x-axis and 2 on the y-axis. The side below the line, which contains the origin, is shaded.",
+     "e": "The line is $2x - 3y = -6$: both points fit. At the origin, which is shaded, $2x - 3y = 0 > -6$. The edge is dashed, so it is left out and the sign is strict."
+    },
+    {
+     "t": "Taxi company A charges ₹400 plus ₹12 per km. Company B charges ₹150 plus ₹17 per km. What is the least whole number of kilometres for which A is cheaper?",
+     "n": 51,
+     "u": "km",
+     "k": "min([x for x in range(0, 500) if 400 + 12*x < 150 + 17*x])",
+     "e": "$400 + 12x < 150 + 17x$ gives $250 < 5x$, so $x > 50$. At exactly $50$ km they cost the same, so the least whole number is $51$."
+    },
+    {
+     "t": "What is the solution set of $(x - 3)^2(x + 1) \\le 0$?",
+     "o": [
+      "$(-\\infty, -1] \\cup \\{3\\}$",
+      "$(-\\infty, -1]$",
+      "$[-1, 3]$",
+      "$(-\\infty, -1] \\cup [3, \\infty)$"
+     ],
+     "e": "$(x - 3)^2$ is never negative, so the product is negative only when $x + 1 < 0$. It is $0$ at $x = -1$ and also at $x = 3$. That lonely point belongs to the answer."
+    }
+   ]
+  },
+  {
+   "q": [
+    {
+     "t": "How many integers satisfy $|x - 2| + |x + 3| \\le 9$?",
+     "n": 10,
+     "k": "len([x for x in range(-60, 60) if abs(x - 2) + abs(x + 3) <= 9])",
+     "e": "The points $-3$ and $2$ are $5$ apart, so between them the sum is $5$. Going $d$ beyond either end adds $2d$. We may add $4$, so $d \\le 2$: the solution is $-5 \\le x \\le 4$. That is $10$ integers."
+    },
+    {
+     "t": "What is the solution set of $\\sqrt{2x + 5} > x + 1$?",
+     "o": [
+      "$\\left[-\\frac{5}{2}, 2\\right)$",
+      "$(-2, 2)$",
+      "$[-1, 2)$",
+      "$(-\\infty, 2)$"
+     ],
+     "e": "The root needs $x \\ge -\\frac{5}{2}$. If $x < -1$, the right side is negative and the inequality is true. If $x \\ge -1$, square: $2x + 5 > x^2 + 2x + 1$, so $x^2 < 4$ and $-1 \\le x < 2$. Join: $-\\frac{5}{2} \\le x < 2$. ($(-2, 2)$ comes from squaring without looking at signs.)"
+    },
+    {
+     "t": "$a$ is an integer, and $2x - a < 3$ has exactly four solutions in natural numbers. What is the sum of all such $a$?",
+     "n": 13,
+     "k": "sum([a for a in range(-60, 60) if len([x for x in range(1, 200) if 2*x - a < 3]) == 4])",
+     "e": "$x < \\frac{a + 3}{2}$, and the solutions must be $1, 2, 3, 4$. So $4 < \\frac{a + 3}{2} \\le 5$, which gives $5 < a \\le 7$. The sum is $6 + 7 = 13$."
+    },
+    {
+     "t": "What is the solution set of $\\frac{x - 1}{x^2 - x - 6} \\ge 0$?",
+     "o": [
+      "$(-2, 1] \\cup (3, \\infty)$",
+      "$[-2, 1] \\cup [3, \\infty)$",
+      "$(-\\infty, -2) \\cup [1, 3)$",
+      "$[1, \\infty)$"
+     ],
+     "e": "The bottom is $(x - 3)(x + 2)$. Marks: $-2, 1, 3$, with signs $-, +, -, +$ from left to right. The top may be $0$, the bottom may not: $(-2, 1] \\cup (3, \\infty)$."
+    },
+    {
+     "t": "$2 \\le x + y \\le 6$ and $-1 \\le x - y \\le 3$. What is the greatest value of $5x - y$?",
+     "n": 21,
+     "k": "max([5*F(s + d, 2) - F(s - d, 2) for s in range(2, 7) for d in range(-1, 4)])",
+     "e": "Write $5x - y = 2(x + y) + 3(x - y)$. The greatest value is $2 \\times 6 + 3 \\times 3 = 21$, reached at $x = 4.5$, $y = 1.5$. (Separate ranges give $x \\le 4.5$ and $y \\ge -0.5$, and so $23$. But $x = 4.5$ with $y = -0.5$ has $x - y = 5$, which is not allowed.)"
+    },
+    {
+     "t": "The shaded triangle is the solution of $x \\ge 0$, $\\ y \\ge x$, $\\ x + 2y \\le 12$. For which real $a$ does $ax + y$ take its greatest value on the triangle at the corner $(4, 4)$ <b>and nowhere else</b>?",
+     "o": [
+      "$a > \\frac{1}{2}$",
+      "$a > -1$",
+      "$a \\ge \\frac{1}{2}$",
+      "$0 < a < \\frac{1}{2}$"
+     ],
+     "img": "assets/img/class11/math/5/test_tri.svg",
+     "alt": "A shaded triangle between the y-axis, the line y = x and the line x + 2y = 12, which meets the y-axis at 6.",
+     "e": "The greatest value of $ax + y$ on a triangle is at a corner. The corners give $0$ at $(0, 0)$, $6$ at $(0, 6)$ and $4a + 4$ at $(4, 4)$. So $4a + 4 > 6$, which is $a > \\frac{1}{2}$, and then $4a + 4 > 0$ as well. At $a = \\frac{1}{2}$ the corners $(0, 6)$ and $(4, 4)$ give the same value, and so does the whole edge between them. ($a > -1$ only makes $(4, 4)$ better than $(0, 0)$.)"
+    },
+    {
+     "t": "What is the solution set of $\\log_{0.2} (x - 1) > \\log_{0.2} (5 - x)$?",
+     "o": [
+      "$(1, 3)$",
+      "$(3, 5)$",
+      "$(-\\infty, 3)$",
+      "$(1, 5)$"
+     ],
+     "e": "The base is less than $1$, so the log falls and the sign turns round: $0 < x - 1 < 5 - x$. So $x > 1$ and $2x < 6$, which gives $1 < x < 3$. ($5 - x > 0$ is then true as well.)"
+    },
+    {
+     "t": "For how many integers $k$ is $kx + 5 > 0$ for <b>every</b> $x$ in $[-2, 3]$?",
+     "n": 4,
+     "k": "len([k for k in range(-60, 60) if all([k*F(x, 10) + 5 > 0 for x in range(-20, 31)])])",
+     "e": "The graph is a straight line, so it is enough to check the ends. $x = -2$: $5 - 2k > 0$, so $k < 2.5$. $x = 3$: $3k + 5 > 0$, so $k > -\\frac{5}{3}$. The integers are $-1, 0, 1, 2$."
+    },
+    {
+     "t": "What is the solution set of $|2x - 1| > |x + 4|$?",
+     "o": [
+      "$(-\\infty, -1) \\cup (5, \\infty)$",
+      "$(5, \\infty)$",
+      "$(-1, 5)$",
+      "$(-\\infty, -5) \\cup (1, \\infty)$"
+     ],
+     "e": "Both sides are $\\ge 0$, so square: $(2x - 1)^2 - (x + 4)^2 > 0$, so $(x - 5)(3x + 3) > 0$. That is true outside the roots $-1$ and $5$."
+    },
+    {
+     "t": "The sides of a triangle are $x + 1$, $x + 4$ and $3x - 2$. How many <b>integer</b> values can $x$ take?",
+     "n": 5,
+     "k": "len([x for x in range(-60, 60) if 2*max(x + 1, x + 4, 3*x - 2) < 5*x + 3])",
+     "e": "Each side must be less than the sum of the other two. $3x - 2 < 2x + 5$ gives $x < 7$. $x + 4 < 4x - 1$ gives $x > \\frac{5}{3}$. $x + 1 < 4x + 2$ gives $x > -\\frac{1}{3}$. So $x = 2, 3, 4, 5, 6$."
+    }
+   ]
+  },
+  {
+   "q": [
+    {
+     "t": "$a$, $b$, $c$ are real numbers and $f(x) = ax^2 + bx + c$. It is known only that $|f(-1)| \\le 1$, $\\ |f(0)| \\le 1$ and $|f(1)| \\le 1$. Which statements must be true?",
+     "o": [
+      "The greatest possible value of $f(2)$ is $7$",
+      "$|a| + |b| + |c| \\le 3$",
+      "The greatest possible value of $2a + b$ is $5$",
+      "$|f(x)| \\le 1$ for every $x$ in $[-1, 1]$"
+     ],
+     "m": 2,
+     "e": "Let $p = f(-1)$, $q = f(0)$, $r = f(1)$. They can be chosen freely in $[-1, 1]$, and $c = q$, $\\ a = \\frac{p + r}{2} - q$, $\\ b = \\frac{r - p}{2}$. <b>$f(2)$:</b> $4a + 2b + c = p - 3q + 3r \\le 1 + 3 + 3 = 7$, reached by $p = r = 1$, $q = -1$, which is $f(x) = 2x^2 - 1$. <b>The sum:</b> $|a| + |b|$ is the larger of $|a + b| = |r - q|$ and $|a - b| = |p - q|$, so it is at most $2$. With $|c| \\le 1$ the sum is at most $3$. <b>$2a + b$:</b> this is $\\frac{p}{2} - 2q + \\frac{3r}{2} \\le \\frac{1}{2} + 2 + \\frac{3}{2} = 4$. The value $5$ comes from the separate ranges $|a| \\le 2$ and $|b| \\le 1$, whose ends can't be reached together. <b>On all of $[-1, 1]$:</b> false. $f(x) = 1 + x - x^2$ has $f(-1) = -1$, $f(0) = f(1) = 1$, but $f\\left(\\frac{1}{2}\\right) = \\frac{5}{4}$."
+    },
+    {
+     "t": "What is the area of $R$?",
+     "n": 20,
+     "u": "square units",
+     "k": "F(10*4, 2)",
+     "p": "$R$ is the set of all points $(x, y)$ with $|x| + |y| \\le 5$ and $|x - y| \\le 2$. It is shaded in the picture. The dashed square is $|x| + |y| = 5$.",
+     "pn": 3,
+     "pimg": "assets/img/class11/math/5/test_rect.svg",
+     "palt": "A dashed square with corners 5 units from the origin on each axis. Inside it, a shaded rectangle lies along the direction of y = x.",
+     "e": "$|x| + |y|$ is the larger of $|x + y|$ and $|x - y|$. (If $x$ and $y$ have the same sign it is $|x + y|$, and if not it is $|x - y|$.) So $R$ is $|x + y| \\le 5$ and $|x - y| \\le 2$: a rectangle between two pairs of parallel lines. Its sides are the distances between the lines, $\\frac{10}{\\sqrt{2}}$ and $\\frac{4}{\\sqrt{2}}$, so the area is $\\frac{40}{2} = 20$."
+    },
+    {
+     "t": "How many points of $R$ have <b>integer</b> coordinates?",
+     "n": 27,
+     "k": "len([(x, y) for x in range(-9, 10) for y in range(-9, 10) if abs(x) + abs(y) <= 5 and abs(x - y) <= 2])",
+     "e": "Let $s = x + y$ and $d = x - y$. For integers $x, y$ both are integers, and they are both even or both odd, as $s - d = 2y$. Every such pair gives a point. $d$ even: $-2, 0, 2$, with $s = -4, -2, 0, 2, 4$: $3 \\times 5 = 15$. $d$ odd: $-1, 1$, with $s = -5, -3, -1, 1, 3, 5$: $2 \\times 6 = 12$. Together $27$."
+    },
+    {
+     "t": "$(x, y)$ is a point of $R$. Which statements are true?",
+     "o": [
+      "The greatest value of $x^2 + xy + y^2$ is $\\frac{79}{4}$",
+      "The greatest value of $2x + y$ is $\\frac{17}{2}$",
+      "Every point within $\\sqrt{2}$ of the origin is in $R$",
+      "The greatest value of $x^2 + y^2$ is $25$"
+     ],
+     "m": 3,
+     "e": "With $s = x + y$ and $d = x - y$: $x^2 + xy + y^2 = \\frac{3s^2 + d^2}{4} \\le \\frac{75 + 4}{4} = \\frac{79}{4}$. $2x + y = \\frac{3s + d}{2} \\le \\frac{15 + 2}{2} = \\frac{17}{2}$. Both are reached at $\\left(\\frac{7}{2}, \\frac{3}{2}\\right)$, where $s = 5$ and $d = 2$. The nearest edges are $|x - y| = 2$, at distance $\\frac{2}{\\sqrt{2}} = \\sqrt{2}$ from $O$, so the circle of radius $\\sqrt{2}$ just fits. $x^2 + y^2 = \\frac{s^2 + d^2}{2} \\le \\frac{29}{2}$, not $25$: the point $(5, 0)$ is not in $R$."
+    },
+    {
+     "t": "What is the set of all real $x$ with $(x^2 - 3x + 3)^{2x^2 - 11x + 12} < 1$?",
+     "o": [
+      "$\\left(1, \\frac{3}{2}\\right) \\cup (2, 4)$",
+      "$\\left(\\frac{3}{2}, 4\\right)$",
+      "$(1, 2)$",
+      "$\\left(\\frac{3}{2}, 2\\right) \\cup (4, \\infty)$"
+     ],
+     "e": "The base $x^2 - 3x + 3$ has $D < 0$, so it is always positive. It is less than $1$ when $(x - 1)(x - 2) < 0$. The power is $(2x - 3)(x - 4)$. <b>Base less than $1$</b> ($1 < x < 2$): the power must be positive, so $x < \\frac{3}{2}$, which keeps $\\left(1, \\frac{3}{2}\\right)$. <b>Base more than $1$</b> ($x < 1$ or $x > 2$): the power must be negative, so $\\frac{3}{2} < x < 4$, which keeps $(2, 4)$. At $x = 1$ and $x = 2$ the base is $1$ and the value is exactly $1$."
+    },
+    {
+     "t": "For which real $k$ does the system $x^2 - 7x + 6 \\le 0$, $\\ |x - k| \\le 2$ have <b>exactly two</b> integer solutions?",
+     "o": [
+      "$0 \\le k < 1$ or $6 < k \\le 7$",
+      "$0 < k \\le 1$ or $6 \\le k < 7$",
+      "$0 \\le k \\le 1$ or $6 \\le k \\le 7$",
+      "$0 \\le k < 1$ only"
+     ],
+     "e": "The first gives $1 \\le x \\le 6$, the second $k - 2 \\le x \\le k + 2$. An interval of length $4$ always holds at least $4$ integers, so two can be left only if it sticks out of $[1, 6]$ at one end. <b>Left end:</b> the solutions are $1, 2$, so $2 \\le k + 2 < 3$ and $0 \\le k < 1$. <b>Right end:</b> they are $5, 6$, so $4 < k - 2 \\le 5$ and $6 < k \\le 7$."
+    },
+    {
+     "t": "$a$ is a positive number, and the solution set of $\\sqrt{x + a} \\ge x$ is an interval of length $9$. Find $a$.",
+     "n": 6,
+     "k": "[a for a in range(1, 50) if abs(a + (1 + math.sqrt(1 + 4*a))/2 - 9) < 1e-9][0]",
+     "e": "The root needs $x \\ge -a$. For $-a \\le x < 0$ the inequality is true, because the right side is negative. For $x \\ge 0$, square: $x^2 - x - a \\le 0$, so $x \\le \\frac{1 + \\sqrt{1 + 4a}}{2}$. So the length is $a + \\frac{1 + \\sqrt{1 + 4a}}{2}$. It grows with $a$, so there is only one solution: $a = 6$ gives $6 + \\frac{1 + 5}{2} = 9$."
+    },
+    {
+     "t": "For which real $x$ is $3x - 1 > m(x^2 - 1)$ true for <b>every</b> $m$ in $[-1, 1]$?",
+     "o": [
+      "$\\left(\\frac{-3 + \\sqrt{17}}{2}, 3\\right)$",
+      "$(0, 3)$",
+      "$\\left(\\frac{1}{3}, 3\\right)$",
+      "$\\left(\\frac{-3 + \\sqrt{17}}{2}, \\infty\\right)$"
+     ],
+     "e": "Read it as an inequality in $m$: $3x - 1 - m(x^2 - 1) > 0$ is <b>linear</b> in $m$, so it holds on $[-1, 1]$ exactly when it holds at both ends. $m = 1$: $x^2 - 3x < 0$, so $0 < x < 3$. $m = -1$: $x^2 + 3x - 2 > 0$, so $x < \\frac{-3 - \\sqrt{17}}{2}$ or $x > \\frac{-3 + \\sqrt{17}}{2} \\approx 0.56$. Both: $\\left(\\frac{-3 + \\sqrt{17}}{2}, 3\\right)$."
+    },
+    {
+     "t": "The shaded triangle is the solution of $x \\ge 0$, $\\ y \\ge 1$, $\\ x + y \\le 5$. What is the set of all values that $\\frac{y + 1}{x + 1} + \\frac{x + 1}{y + 1}$ takes on it?",
+     "o": [
+      "$\\left[2, \\frac{37}{6}\\right]$",
+      "$\\left[\\frac{5}{2}, \\frac{37}{6}\\right]$",
+      "$\\left[2, \\frac{29}{10}\\right]$",
+      "$\\left[\\frac{5}{2}, \\frac{29}{10}\\right]$"
+     ],
+     "img": "assets/img/class11/math/5/test_ratio.svg",
+     "alt": "A shaded triangle with corners (0, 1), (4, 1) and (0, 5).",
+     "e": "Let $t = \\frac{y + 1}{x + 1}$. As $x + 1 > 0$, the inequality $t \\le k$ means $y + 1 - k(x + 1) \\le 0$, which is linear in $x$ and $y$. So it holds on the whole triangle if it holds at the three corners, and the same is true for $t \\ge k$. The corners $(0, 1)$, $(4, 1)$, $(0, 5)$ give $t = 2, \\frac{2}{5}, 6$. So $\\frac{2}{5} \\le t \\le 6$, and $t$ takes every value in between. Now $t + \\frac{1}{t} - 2 = \\frac{(t - 1)^2}{t} \\ge 0$, so the least value is $2$, at $t = 1$, for example at $(1, 1)$. Away from $t = 1$ the sum grows on both sides. The ends give $\\frac{2}{5} + \\frac{5}{2} = \\frac{29}{10}$ and $6 + \\frac{1}{6} = \\frac{37}{6}$, so the greatest is $\\frac{37}{6}$. (The sum itself is not linear, so trying only the corners misses the value $2$.)"
+    },
+    {
+     "t": "Match each statement with the set of all real $a$ for which it is true.<br>(P) $|x - 1| + |x + 2| > a$ for <b>every</b> real $x$<br>(Q) $|x - 1| - |x + 2| \\ge a$ for <b>at least one</b> real $x$<br>(R) $x^2 - 2ax + a + 6 > 0$ for <b>every</b> $x \\ge 0$<br>(S) $x^2 - (a + 1)x + a < 0$ for <b>every</b> $x$ with $1 < x < 3$<br>(1) $(-\\infty, 3)$<br>(2) $(-\\infty, 3]$<br>(3) $(-6, 3)$<br>(4) $[3, \\infty)$",
+     "o": [
+      "P–1, Q–2, R–3, S–4",
+      "P–2, Q–1, R–3, S–4",
+      "P–3, Q–2, R–1, S–4",
+      "P–1, Q–4, R–3, S–2"
+     ],
+     "e": "<b>P:</b> the sum of the distances to $1$ and $-2$ is least between them, where it is $3$. It must be more than $a$, so $a < 3$. <b>Q:</b> the difference of these distances is never more than $3$, and it is exactly $3$ for $x \\le -2$. One $x$ is enough, so $a \\le 3$. <b>R:</b> the parabola is lowest at $x = a$. If $a \\le 0$, the least value for $x \\ge 0$ is at $x = 0$: $a + 6 > 0$, so $-6 < a \\le 0$. If $a > 0$, it is at $x = a$: $6 + a - a^2 > 0$, so $(a - 3)(a + 2) < 0$ and $0 < a < 3$. Together $(-6, 3)$. <b>S:</b> $(x - 1)(x - a) < 0$. For $x > 1$ this says $x < a$, and it must hold for all $x$ up to $3$, with $3$ itself left out. So $a \\ge 3$."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 389 260" width="389" height="260" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<polygon points="12.0,248.4 377.4,248.4 377.4,85.7" fill="#eceff1" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<path d="M46.0,248.4 A34,34 0 0 0 43.1,234.5" fill="none" stroke="#263238" stroke-width="1.8"/>
+<text x="68.7" y="241.6" font-size="15" fill="#263238" text-anchor="middle">θ</text>
+<polygon points="230.3,151.2 287.0,125.9 269.9,87.6 213.3,112.8" fill="#ffe0b2" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<line x1="250.1" y1="119.4" x2="216.5" y2="43.9" stroke="#c62828" stroke-width="2.8" stroke-linecap="round"/>
+<polygon points="213.0,35.9 213.2,47.8 221.7,44.1" fill="#c62828"/>
+<text x="206.9" y="28.1" font-size="17" fill="#c62828" text-anchor="middle" xml:space="preserve"><tspan font-style="italic">N</tspan></text>
+<line x1="250.1" y1="119.4" x2="250.1" y2="210.6" stroke="#6a1b9a" stroke-width="2.8" stroke-linecap="round"/>
+<polygon points="250.1,219.4 254.7,208.4 245.5,208.4" fill="#6a1b9a"/>
+<text x="250.1" y="240.3" font-size="17" fill="#6a1b9a" text-anchor="middle" xml:space="preserve"><tspan font-style="italic">mg</tspan></text>
+<line x1="278.4" y1="106.8" x2="307.6" y2="93.8" stroke="#e65100" stroke-width="2.8" stroke-linecap="round"/>
+<polygon points="315.6,90.2 303.7,90.5 307.4,98.9" fill="#e65100"/>
+<text x="331.1" y="89.2" font-size="17" fill="#e65100" text-anchor="middle" xml:space="preserve"><tspan font-style="italic">f</tspan><tspan dy="4.2" font-size="12.2">s</tspan></text>
+<line x1="250.1" y1="119.4" x2="283.7" y2="194.8" stroke="#1565c0" stroke-width="2" stroke-linecap="round"/>
+<polygon points="287.3,202.8 287.0,190.9 278.6,194.6" fill="#1565c0"/>
+<line x1="250.1" y1="119.4" x2="221.0" y2="132.3" stroke="#1565c0" stroke-width="2" stroke-linecap="round"/>
+<polygon points="213.0,135.9 224.9,135.6 221.1,127.2" fill="#1565c0"/>
+<text x="299.3" y="216.8" font-size="17" fill="#1565c0" text-anchor="start" xml:space="preserve"><tspan font-style="italic">mg</tspan><tspan> cos θ</tspan></text>
+<text x="205.0" y="127.9" font-size="17" fill="#1565c0" text-anchor="end" xml:space="preserve"><tspan font-style="italic">mg</tspan><tspan> sin θ</tspan></text>
+<path d="M250.1,167.4 A48,48 0 0 0 269.6,163.2" fill="none" stroke="#263238" stroke-width="1.8"/>
+<text x="263.2" y="186.2" font-size="15" fill="#263238" text-anchor="middle"></text>
+<text x="263.0" y="185.6" font-size="16" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>θ</tspan></text>
+</svg>

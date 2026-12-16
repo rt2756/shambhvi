@@ -14,7 +14,7 @@ first unticked item under *Progress*. Tick it when done, with the date, and add 
 | D. Full run: the other 84 chapters, in rounds | 🔄 round 1 started 2026-12-15 |
 | E. Mock papers (about 5 Main, 3 Advanced) | ⬜ later |
 
-Chapters finished: **12 of 87** (74 NCERT + 13 JEE-only).
+Chapters finished: **19 of 87** (74 NCERT + 13 JEE-only). Two more are written but not reviewed: Physics 7, Chemistry ★10.
 
 ### B. Site setup
 - [x] Copy brought up to date with `main` (71 commits)
@@ -41,7 +41,7 @@ A session takes about three chapters, so one usage limit doesn't cut off too muc
 | Round | Maths | Physics | Chemistry | State |
 |---|---|---|---|---|
 | 1 | Class 11: 1, 2, 4 | Class 11: 1, 2, 3 | Class 11: 1, 2, 5 | ✅ 2026-12-16. All 9 blind-reviewed (360 of 360 test answers match; reports in `tmp/jee-progress/reviews/`), fixed, rechecked and committed; sessions archived |
-| 2 | Class 11: 5, 6, 7 | Class 11: 4, 6, 7 | Class 11: 6, 7, ★10 | ⬜ Briefs ready below; three proposal cards are up. **The app lets only the user start new sessions from a scheduled run: wait for the user's word** |
+| 2 | Class 11: 5, 6, 7 | Class 11: 4, 6, 7 | Class 11: 6, 7, ★10 | ⏳ 2026-12-16: all 9 written, every script check passes, all figures looked at. **Reviewed (280 of 280 test answers match), fixed and rechecked:** Maths 5, 6, 7; Physics 4, 6; Chemistry 6, 7. **Still to review:** Physics 7, Chemistry ★10 (make the papers with `tools/jee_blind.py`; `tmp/jee-progress/reviews/REVIEWER.md`). All three sessions are archived, so the orchestrator (or a fresh session) makes those fixes. Committed 2026-12-16. **Paused: the user continues after the weekly limit resets (Friday 18 Dec, 08:30). Start with these two reviews; no round 3 before the user says so** |
 
 **Round 2, points for each chapter** (besides §9):
 - **Physics 4 Laws of Motion:** pulleys and constraints, friction (two-block problems), level and banked roads, pseudo forces. Every free-body
@@ -350,19 +350,19 @@ Numbers are NCERT chapter numbers; ★ = JEE-only chapter. When a chapter is fin
 
 | Subject | Block | Class 11 | Class 12 |
 |---|---|---|---|
-| Maths | Algebra | 1 ✅, 2 ✅, 4 ✅, 5, 6, 7, 8 | 1, 3, 4, 12 |
+| Maths | Algebra | 1 ✅, 2 ✅, 4 ✅, 5 ✅, 6 ✅, 7 ✅, 8 | 1, 3, 4, 12 |
 | Maths | Trigonometry | 3 | 2 |
 | Maths | Coordinate geometry | 9, 10 ✅ | none |
 | Maths | Calculus | 12 | 5, 6, 7, 8, 9 |
 | Maths | Vectors and 3D | 11 | 10, 11 |
 | Maths | Statistics and probability | 13, 14 | 13 |
-| Physics | Mechanics | 1 ✅, 2 ✅, 3 ✅, 4, 5 ✅, 6, 7, 8, 9, ★15 | none |
+| Physics | Mechanics | 1 ✅, 2 ✅, 3 ✅, 4 ✅, 5 ✅, 6 ✅, 7, 8, 9, ★15 | none |
 | Physics | Heat | 10, 11, 12 | none |
 | Physics | Oscillations and waves | 13, 14 | none |
 | Physics | Electricity and magnetism | none | 1, 2, 3, 4, 5, 6, 7, 8 |
 | Physics | Optics | none | 9, 10 |
 | Physics | Modern physics | none | 11, 12, 13, 14, ★15 |
-| Chemistry | Physical | 1 ✅, 2 ✅, 5 ✅, 6, 7, ★10 | 1, 2, 3, ★13, ★14 |
+| Chemistry | Physical | 1 ✅, 2 ✅, 5 ✅, 6 ✅, 7 ✅, ★10 | 1, 2, 3, ★13, ★14 |
 | Chemistry | Inorganic | 3, 4, ★11, ★12, ★13 | 4, 5, ★11, ★15 |
 | Chemistry | Organic | 8, 9 | 6 ✅, 7, 8, 9, 10, ★12, ★16, ★17 |
 
@@ -498,9 +498,14 @@ already running on port 8000 and leave it running. Anything you can't settle goe
 - Archive finished child sessions as soon as their chapters are committed (Remote Control off first), even while other sessions
   share the folder: tried 2026-12-15, and the shared folder stays. While sessions are writing, commit only the finished chapters' files.
 - The user wants the work to restart by itself after each 5-hour limit resets (2026-12-15). The orchestrator schedules a one-shot restart
-  at the start of each run, for just after the next reset. It starts nothing new above about 85% usage. It still never commits without approval.
+  at the start of each run, for just after the next reset. **Switched off on 2026-12-16**: the user wants some weekly usage kept in store, so nothing restarts until they ask. It still never commits without approval.
 - `check_tests.py` now refuses explanations that point at an option by its place ("the last one is false").
 - 2026-12-16: class 11 Maths Ch 2 points ahead to class 12 Maths Ch 1 for one-one, onto, composition, inverse and equivalence relations. That
   chapter must teach them, and also how to count one-one functions, onto functions and equivalence relations.
 - Every replaced question is solved again by the orchestrator before a round counts as finished (round 1: 36 of 36 right).
 - A reviewer agent can stop at a permission prompt (moving a file in `/tmp`). Tell reviewers to write only in their own folder and not to move files.
+- Round 2 reviews, mistakes to look for: a rule without its limits (rolling on a moving surface, Le Chatelier at constant pressure, "a free element
+  can't stay at 0"); ranked rules that clash with one that must always hold; alt texts that name an arrow the figure lacks; a direction slip
+  (acid "raises" pH); one letter with two meanings; a book value that our own worked example contradicts (lime water).
+- Easier than the rest of Level 4, worth replacing some day: Maths 7 Q6, Chemistry 7 Q5 and Q10.
+- Unused figures to delete with their drawing lines: `class11/physics/2/test_vx.svg`, `class11/math/5/test_fg.svg`.

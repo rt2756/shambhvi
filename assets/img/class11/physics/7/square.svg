@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 240" width="256" height="240" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<polygon points="43.2,200.2 213.2,200.2 213.2,30.2 43.2,30.2" fill="#ffffff" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<line x1="43.2" y1="200.2" x2="213.2" y2="30.2" stroke="#78909c" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="5 4"/>
+<line x1="213.2" y1="200.2" x2="43.2" y2="30.2" stroke="#78909c" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="5 4"/>
+<circle cx="43.2" cy="200.2" r="10" fill="#ffe0b2" stroke="#263238" stroke-width="2"/>
+<text x="19.2" y="214.1" font-size="17" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan font-style="italic">m</tspan></text>
+<circle cx="213.2" cy="200.2" r="10" fill="#ffe0b2" stroke="#263238" stroke-width="2"/>
+<text x="237.2" y="214.1" font-size="17" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan font-style="italic">m</tspan></text>
+<circle cx="213.2" cy="30.2" r="10" fill="#ffe0b2" stroke="#263238" stroke-width="2"/>
+<text x="237.2" y="28.1" font-size="17" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan font-style="italic">m</tspan></text>
+<circle cx="43.2" cy="30.2" r="10" fill="#ffe0b2" stroke="#263238" stroke-width="2"/>
+<text x="19.2" y="28.1" font-size="17" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan font-style="italic">m</tspan></text>
+<circle cx="128.2" cy="115.2" r="3.6" fill="#c62828"/>
+<text x="128.2" y="224.1" font-size="17" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan font-style="italic">l</tspan></text>
+<text x="158.7" y="68.7" font-size="17" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan font-style="italic">r</tspan></text>
+</svg>

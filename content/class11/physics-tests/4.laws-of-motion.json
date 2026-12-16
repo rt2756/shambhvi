@@ -1,0 +1,360 @@
+{
+ "title": "4. Laws of Motion",
+ "tests": [
+  {
+   "q": [
+    {
+     "t": "A $2\\ \\text{g}$ raindrop falls at a constant speed. The net force on it is (take $g = 10\\ \\text{m s}^{-2}$)",
+     "o": [
+      "zero",
+      "$0.02\\ \\text{N}$ downward",
+      "$0.02\\ \\text{N}$ upward",
+      "more than $0.02\\ \\text{N}$ downward"
+     ],
+     "e": "Constant velocity means zero acceleration, so the net force is zero. Air resistance balances the weight of $0.02\\ \\text{N}$."
+    },
+    {
+     "t": "A net force of $12\\ \\text{N}$ acts on a $4\\ \\text{kg}$ body at rest. How fast is it moving after $5\\ \\text{s}$?",
+     "n": 15,
+     "u": "m/s",
+     "k": "12/4*5",
+     "e": "$a = \\dfrac{12}{4} = 3\\ \\text{m s}^{-2}$, so $v = 3\\times5 = 15\\ \\text{m s}^{-1}$."
+    },
+    {
+     "t": "A lamp hangs from the ceiling by a cord. The third-law partner of the lamp's weight is",
+     "o": [
+      "the pull of the lamp on the Earth",
+      "the pull of the cord on the lamp",
+      "the pull of the lamp on the cord",
+      "the pull of the ceiling on the cord"
+     ],
+     "e": "The weight is the pull of the Earth on the lamp. Its partner is the pull of the lamp on the Earth. The cord's pull on the lamp is equal to the weight here, but it acts on the same body and is a different kind of force."
+    },
+    {
+     "t": "A $0.2\\ \\text{kg}$ ball hits a wall straight on at $10\\ \\text{m s}^{-1}$ and comes straight back at $6\\ \\text{m s}^{-1}$. Find the size of the impulse on it.",
+     "n": 3.2,
+     "u": "N s",
+     "k": "0.2*(10+6)",
+     "e": "The velocity changes from $+10$ to $-6$, a change of $16\\ \\text{m s}^{-1}$. $J = 0.2\\times16 = 3.2\\ \\text{N s}$. Subtracting the speeds would give $0.8$, which is wrong."
+    },
+    {
+     "t": "A standing passenger falls forward when a bus brakes suddenly. The best reason is",
+     "o": [
+      "the upper body keeps its velocity while the feet are slowed",
+      "the brakes push the passenger forward",
+      "the friction of the floor pushes the passenger forward",
+      "the passenger's weight becomes larger"
+     ],
+     "e": "The feet slow down with the floor. The upper body keeps its forward velocity because of inertia. No body pushes the passenger forward."
+    },
+    {
+     "t": "A box of mass $5\\ \\text{kg}$ lies on a level floor with $\\mu_s = 0.6$. It is pushed with a level force of $18\\ \\text{N}$. How big is the friction on it? Take $g = 10\\ \\text{m s}^{-2}$.",
+     "n": 18,
+     "u": "N",
+     "k": "min(18,0.6*5*10)",
+     "e": "The limit is $0.6\\times50 = 30\\ \\text{N}$, more than $18\\ \\text{N}$. So the box stays at rest, and static friction just matches the push: $18\\ \\text{N}$, not $30\\ \\text{N}$."
+    },
+    {
+     "t": "A $60\\ \\text{kg}$ skater pushes a $40\\ \\text{kg}$ skater. Both were at rest on smooth ice. The lighter one moves off at $3\\ \\text{m s}^{-1}$. Find the speed of the heavier one.",
+     "n": 2,
+     "u": "m/s",
+     "k": "40*3/60",
+     "e": "Total momentum stays zero: $60v = 40\\times3$, so $v = 2\\ \\text{m s}^{-1}$, the other way."
+    },
+    {
+     "t": "A $1200\\ \\text{kg}$ car goes round a level bend of radius $60\\ \\text{m}$ at a steady $15\\ \\text{m s}^{-1}$. How big is the sideways friction of the road?",
+     "n": 4500,
+     "u": "N",
+     "k": "1200*15**2/60",
+     "e": "Friction is the only force towards the centre: $f = \\dfrac{mv^2}{r} = \\dfrac{1200\\times225}{60} = 4500\\ \\text{N}$."
+    },
+    {
+     "t": "A stone is dropped from a train that moves forward with acceleration $2\\ \\text{m s}^{-2}$. Ignore the air. Just after it is let go, the stone's acceleration relative to the ground is",
+     "o": [
+      "$g$, straight down",
+      "$2\\ \\text{m s}^{-2}$, forward",
+      "$\\sqrt{g^2+2^2}$, forward and down",
+      "$2\\ \\text{m s}^{-2}$, backward"
+     ],
+     "e": "Once it is free, only gravity acts on it. So its acceleration is $g$, straight down. It keeps the train's velocity, but not its acceleration."
+    },
+    {
+     "t": "A block just starts to slide down a board when the board is tilted to $45^\\circ$. The coefficient of static friction is",
+     "n": 1,
+     "k": "math.tan(math.radians(45))",
+     "e": "At the limit $mg\\sin\\theta = \\mu_smg\\cos\\theta$, so $\\mu_s = \\tan45^\\circ = 1$. It may be 1 or more: it is the ratio of two forces, and nothing limits that to 1."
+    }
+   ]
+  },
+  {
+   "q": [
+    {
+     "t": "Three blocks of $2$, $3$ and $5\\ \\text{kg}$ touch each other in this order on a smooth floor. A level force of $40\\ \\text{N}$ pushes the $2\\ \\text{kg}$ block towards the others. Find the force between the $3\\ \\text{kg}$ and the $5\\ \\text{kg}$ block.",
+     "n": 20,
+     "u": "N",
+     "k": "5*40/(2+3+5)",
+     "e": "Together: $a = \\dfrac{40}{10} = 4\\ \\text{m s}^{-2}$. The force between the last two has to accelerate only the $5\\ \\text{kg}$ block: $5\\times4 = 20\\ \\text{N}$."
+    },
+    {
+     "t": "The graph shows the force on a $0.15\\ \\text{kg}$ ball at rest when it is hit. With what speed does it leave?",
+     "n": 12,
+     "u": "m/s",
+     "k": "0.5*6e-3*600/0.15",
+     "e": "The impulse is the area of the triangle: $\\tfrac{1}{2}\\times6\\times10^{-3}\\times600 = 1.8\\ \\text{N s}$. So $v = \\dfrac{1.8}{0.15} = 12\\ \\text{m s}^{-1}$. Change milliseconds to seconds.",
+     "img": "assets/img/class11/physics/4/test_blow.svg",
+     "alt": "Force against time: a straight line from 0 up to 600 N at 2 ms, then a straight line down to 0 at 6 ms"
+    },
+    {
+     "t": "A $60\\ \\text{kg}$ person stands on a scale in a lift that is moving up and slowing down at $2\\ \\text{m s}^{-2}$. What force does the scale show? Take $g = 10\\ \\text{m s}^{-2}$.",
+     "n": 480,
+     "u": "N",
+     "k": "60*(10-2)",
+     "e": "Moving up and slowing down means that the acceleration points down. $600-N = 60\\times2$, so $N = 480\\ \\text{N}$. The direction of the velocity doesn't matter."
+    },
+    {
+     "t": "The masses in the figure are let go. The pulley is smooth and light. Find the tension in the string. Take $g = 10\\ \\text{m s}^{-2}$.",
+     "n": 24,
+     "u": "N",
+     "k": "2*(10+2)",
+     "e": "$a = \\dfrac{(3-2)10}{5} = 2\\ \\text{m s}^{-2}$. For the lighter mass: $T-20 = 2\\times2$, so $T = 24\\ \\text{N}$. It lies between the two weights.",
+     "img": "assets/img/class11/physics/4/test_atwood.svg",
+     "alt": "Masses of 2 kg and 3 kg hang from the two ends of a string over a fixed pulley"
+    },
+    {
+     "t": "A uniform rope of mass $5\\ \\text{kg}$ and length $10\\ \\text{m}$ is pulled along a smooth floor by a level force of $20\\ \\text{N}$ at one end. Find the tension at a point $3\\ \\text{m}$ from the pulled end.",
+     "n": 14,
+     "u": "N",
+     "k": "5*(10-3)/10*20/5",
+     "e": "$a = \\dfrac{20}{5} = 4\\ \\text{m s}^{-2}$. The tension there has to pull only the $7\\ \\text{m}$ behind it, which has a mass of $3.5\\ \\text{kg}$: $T = 3.5\\times4 = 14\\ \\text{N}$."
+    },
+    {
+     "t": "A gun fires $8$ bullets each second. Each has a mass of $25\\ \\text{g}$ and leaves at $500\\ \\text{m s}^{-1}$. What average force is needed to hold the gun still?",
+     "n": 100,
+     "u": "N",
+     "k": "8*0.025*500",
+     "e": "Each second the bullets are given the momentum $8\\times0.025\\times500 = 100\\ \\text{kg m s}^{-1}$. Force is momentum given per second, so $F = 100\\ \\text{N}$."
+    },
+    {
+     "t": "A block slides down a slope of $37^\\circ$ with $\\mu_k = 0.25$. Find its acceleration. Take $\\sin37^\\circ = 0.6$, $\\cos37^\\circ = 0.8$ and $g = 10\\ \\text{m s}^{-2}$.",
+     "n": 4,
+     "u": "m/s²",
+     "k": "10*(0.6-0.25*0.8)",
+     "e": "$a = g(\\sin\\theta-\\mu_k\\cos\\theta) = 10(0.6-0.25\\times0.8) = 4\\ \\text{m s}^{-2}$."
+    },
+    {
+     "t": "A car can take a level bend of radius $r$ at no more than $12\\ \\text{m s}^{-1}$. On a wet day the coefficient of friction falls to one quarter of its value. The greatest speed is then",
+     "o": [
+      "$6\\ \\text{m s}^{-1}$",
+      "$3\\ \\text{m s}^{-1}$",
+      "$8.5\\ \\text{m s}^{-1}$",
+      "$9\\ \\text{m s}^{-1}$"
+     ],
+     "k": "12*math.sqrt(1/4)",
+     "e": "$v_{\\max} = \\sqrt{\\mu_srg}$, so $v\\propto\\sqrt{\\mu_s}$. One quarter of $\\mu_s$ gives one half of the speed: $6\\ \\text{m s}^{-1}$."
+    },
+    {
+     "t": "A $2\\ \\text{kg}$ block is held at rest against a vertical wall by a level push of $80\\ \\text{N}$. $\\mu_s = 0.5$. Take $g = 10\\ \\text{m s}^{-2}$. The friction of the wall on the block is",
+     "o": [
+      "$20\\ \\text{N}$ upward",
+      "$40\\ \\text{N}$ upward",
+      "$10\\ \\text{N}$ upward",
+      "$80\\ \\text{N}$ upward"
+     ],
+     "k": "2*10",
+     "e": "The block is at rest, so friction equals its weight: $20\\ \\text{N}$, upward. The limit is $0.5\\times80 = 40\\ \\text{N}$, but friction takes only what is needed."
+    },
+    {
+     "t": "A $0.5\\ \\text{kg}$ body has the velocity $\\vec{v} = (3t^2\\,\\hat{i}+8t\\,\\hat{j})\\ \\text{m s}^{-1}$. How big is the net force on it at $t = 1\\ \\text{s}$?",
+     "n": 5,
+     "u": "N",
+     "k": "0.5*math.hypot(6,8)",
+     "e": "$\\vec{a} = 6t\\,\\hat{i}+8\\,\\hat{j}$, which is $6\\hat{i}+8\\hat{j}$ at $t = 1$. Its size is $10\\ \\text{m s}^{-2}$, so $F = 5\\ \\text{N}$."
+    }
+   ]
+  },
+  {
+   "q": [
+    {
+     "t": "A $5\\ \\text{kg}$ block on a slope ($\\mu_s = 0.5$) is tied over a smooth pulley to a light bucket that holds $2\\ \\text{kg}$ of sand. Sand is now let in gently at $0.2\\ \\text{kg}$ each second. After how long does the block start to move? Take $\\sin37^\\circ = 0.6$, $\\cos37^\\circ = 0.8$ and $g = 10\\ \\text{m s}^{-2}$.",
+     "n": 15,
+     "u": "s",
+     "k": "(5*(0.6+0.5*0.8)-2)/0.2",
+     "e": "Gravity pulls the block down the slope with $30\\ \\text{N}$. The greatest friction is $0.5\\times40 = 20\\ \\text{N}$. At first the bucket pulls with $20\\ \\text{N}$, and friction helps with $10\\ \\text{N}$ up the slope. Friction falls to zero, turns round, and reaches its limit when $Mg = 30+20$, so $M = 5\\ \\text{kg}$. Then $t = \\dfrac{5-2}{0.2} = 15\\ \\text{s}$.",
+     "img": "assets/img/class11/physics/4/test_bucket.svg",
+     "alt": "A 5 kg block on a slope of 37 degrees tied by a string over a pulley at the top to a hanging bucket"
+    },
+    {
+     "t": "A block lies on a wedge of angle $37^\\circ$ that accelerates horizontally, pushing the block along with it. $\\mu_s = 0.5$. What is the greatest acceleration at which the block doesn't slide up the wedge? Take $\\sin37^\\circ = 0.6$, $\\cos37^\\circ = 0.8$ and $g = 10\\ \\text{m s}^{-2}$.",
+     "n": 20,
+     "u": "m/s²",
+     "k": "10*(0.6+0.5*0.8)/(0.8-0.5*0.6)",
+     "e": "The block is about to slide up, so friction acts down the slope. Vertical: $N(0.8)-0.5N(0.6) = mg$, so $N = 2mg$. Horizontal: $N(0.6)+0.5N(0.8) = N = ma$. So $a = 2g = 20\\ \\text{m s}^{-2}$."
+    },
+    {
+     "t": "A cart of mass $10\\ \\text{kg}$ is at rest on a smooth level track. From $t = 0$ a steady force of $20\\ \\text{N}$ pulls it, and sand falls straight down into it at $0.5\\ \\text{kg}$ each second. Find its acceleration at $t = 20\\ \\text{s}$.",
+     "n": 0.5,
+     "u": "m/s²",
+     "k": "(20-0.5*20*20/(10+0.5*20))/(10+0.5*20)",
+     "e": "Momentum: $(10+0.5t)v = 20t$, because the sand brings no horizontal momentum. At $20\\ \\text{s}$: $20v = 400$, so $v = 20\\ \\text{m s}^{-1}$. Each second $0.5\\ \\text{kg}$ must be brought up to this speed, which uses $0.5\\times20 = 10\\ \\text{N}$. The other $10\\ \\text{N}$ accelerates $20\\ \\text{kg}$: $a = 0.5\\ \\text{m s}^{-2}$. Dividing $20\\ \\text{N}$ by $20\\ \\text{kg}$ forgets the new sand."
+    },
+    {
+     "t": "A light smooth pulley hangs from a spring balance. Masses of $1\\ \\text{kg}$ and $3\\ \\text{kg}$ hang over it on a light string. They are let go. What does the balance read while they move? Take $g = 10\\ \\text{m s}^{-2}$.",
+     "n": 30,
+     "u": "N",
+     "k": "2*2*1*3*10/4",
+     "e": "$T = \\dfrac{2\\times1\\times3\\times10}{4} = 15\\ \\text{N}$. The balance carries two strings: $30\\ \\text{N}$. That is less than the $40\\ \\text{N}$ of weight, because on the whole the masses accelerate downward."
+    },
+    {
+     "t": "A bend of radius $50\\ \\text{m}$ is banked at $37^\\circ$. A $1000\\ \\text{kg}$ car goes round it at $10\\ \\text{m s}^{-1}$ without slipping. Take $\\sin37^\\circ = 0.6$, $\\cos37^\\circ = 0.8$ and $g = 10\\ \\text{m s}^{-2}$. The friction on the car along the slope is",
+     "o": [
+      "$4400\\ \\text{N}$ up the slope",
+      "$4400\\ \\text{N}$ down the slope",
+      "$6000\\ \\text{N}$ up the slope",
+      "$7600\\ \\text{N}$ up the slope"
+     ],
+     "k": "1000*(10*0.6-10**2/50*0.8)",
+     "e": "The optimum speed is $\\sqrt{50\\times10\\times0.75} = 19.4\\ \\text{m s}^{-1}$, so this car is slow and friction acts up the slope. The acceleration is $\\dfrac{v^2}{r} = 2\\ \\text{m s}^{-2}$, level, with the part $2\\times0.8$ down the slope. Along the slope: $mg\\sin\\theta-f = m(2)(0.8)$, so $f = 6000-1600 = 4400\\ \\text{N}$."
+    },
+    {
+     "t": "The coefficient of static friction between a box of weight $100\\ \\text{N}$ and the floor is $0.75$. What is the least force, at the best angle, that can start the box?",
+     "n": 60,
+     "u": "N",
+     "k": "0.75*100/math.sqrt(1+0.75**2)",
+     "e": "$F_{\\min} = \\dfrac{\\mu_smg}{\\sqrt{1+\\mu_s^2}} = \\dfrac{75}{1.25} = 60\\ \\text{N}$, at $\\tan^{-1}0.75 = 37^\\circ$ above the floor. A level pull would need $75\\ \\text{N}$."
+    },
+    {
+     "t": "A jet of water brings $2\\ \\text{kg}$ each second to a wall at $15\\ \\text{m s}^{-1}$, at right angles. The water comes straight back at $5\\ \\text{m s}^{-1}$. Find the force on the wall.",
+     "n": 40,
+     "u": "N",
+     "k": "2*(15+5)",
+     "e": "Each second $2\\ \\text{kg}$ changes its velocity from $+15$ to $-5$: $F = 2\\times20 = 40\\ \\text{N}$. The water pushes the wall as hard as the wall pushes the water."
+    },
+    {
+     "t": "A $3\\ \\text{kg}$ body moving at $10\\,\\hat{i}\\ \\text{m s}^{-1}$ breaks into pieces of $1\\ \\text{kg}$ and $2\\ \\text{kg}$. Just after, the $1\\ \\text{kg}$ piece moves at $30\\,\\hat{j}\\ \\text{m s}^{-1}$. Find the speed of the other piece. Give one decimal place.",
+     "n": 21.2,
+     "tol": 0.1,
+     "u": "m/s",
+     "k": "math.hypot(30,30)/2",
+     "e": "Momentum is conserved along each axis: $30\\hat{i} = 30\\hat{j}+2\\vec{v}$, so $\\vec{v} = 15\\hat{i}-15\\hat{j}$ and $v = 15\\sqrt{2} \\approx 21.2\\ \\text{m s}^{-1}$."
+    },
+    {
+     "t": "A small block lies against the inner wall of a vertical cylinder of radius $2\\ \\text{m}$ that spins about its axis. $\\mu_s = 0.2$. Find the least angular speed for which it doesn't fall. Take $g = 10\\ \\text{m s}^{-2}$.",
+     "n": 5,
+     "u": "rad/s",
+     "k": "math.sqrt(10/(0.2*2))",
+     "e": "The wall gives $N = m\\omega^2r$, and friction carries the weight: $mg = \\mu_sm\\omega^2r$. So $\\omega = \\sqrt{\\dfrac{10}{0.2\\times2}} = 5\\ \\text{rad s}^{-1}$."
+    },
+    {
+     "t": "The graph shows the friction on a $2\\ \\text{kg}$ block on a level floor as the level pull on it is slowly increased. What is the block's acceleration when the pull is $12\\ \\text{N}$?",
+     "n": 3,
+     "u": "m/s²",
+     "k": "(12-6)/2",
+     "e": "Above $8\\ \\text{N}$ the block slides, and friction is the kinetic value, $6\\ \\text{N}$. $a = \\dfrac{12-6}{2} = 3\\ \\text{m s}^{-2}$. Using the static limit of $8\\ \\text{N}$ would give $2$.",
+     "img": "assets/img/class11/physics/4/test_friction_graph.svg",
+     "alt": "Friction against applied force: a straight line up to 8 N at an applied force of 8 N, then a drop to a level line at 6 N"
+    }
+   ]
+  },
+  {
+   "q": [
+    {
+     "t": "A smooth wedge of mass $M = 1\\ \\text{kg}$ and angle $45^\\circ$ is free to slide on a smooth floor. A block of mass $m = 2\\ \\text{kg}$ is let go on it. Which are true while the block slides down? Take $g = 10\\ \\text{m s}^{-2}$.",
+     "o": [
+      "The wedge accelerates at $5\\ \\text{m s}^{-2}$",
+      "The block presses the wedge with half of the force it would on a fixed wedge",
+      "The floor pushes the wedge up with $15\\ \\text{N}$",
+      "The block's acceleration relative to the ground is along the slope"
+     ],
+     "m": 3,
+     "e": "Let the wedge move back with $A$ and the block slide with $b$ along the slope, relative to the wedge. Wedge: $N\\sin45^\\circ = MA$. Block, at right angles to the slope: $mg\\cos45^\\circ-N = mA\\sin45^\\circ$. Put the first into the second: $14.1-1.41A = 1.41A$, so $A = 5\\ \\text{m s}^{-2}$ and $N = 7.1\\ \\text{N}$, half of $mg\\cos45^\\circ$. The floor holds the wedge with $Mg+N\\cos45^\\circ = 10+5 = 15\\ \\text{N}$. Relative to the ground the block also has the wedge's backward acceleration, so its path is steeper than the slope.",
+     "img": "assets/img/class11/physics/4/test_wedge_free.svg",
+     "alt": "A block of mass m on the 45 degree slope of a wedge of mass M that stands on a level floor"
+    },
+    {
+     "t": "In the figure block $A$ lies on a long plank, and the plank lies on a <b>smooth</b> table. Between $A$ and the plank $\\mu_s = \\mu_k = 0.1$. The pulleys are light and smooth. The bodies start from rest. How far has $B$ fallen when $A$ has slid $2\\ \\text{m}$ along the plank? Take $g = 10\\ \\text{m s}^{-2}$.",
+     "n": 1.5,
+     "u": "m",
+     "k": "0.5*((80-2*4)/(8+16))*(2*2/(2*(80-2*4)/(8+16)-4/2))",
+     "e": "The string gives $a_A = 2a_B$. First test whether $A$ and the plank go together: $T = 6(2a_B)$ and $80-2T = 8a_B$ give $a_A = 5\\ \\text{m s}^{-2}$. The plank would need $2\\times5 = 10\\ \\text{N}$ of friction, but the limit is $0.1\\times40 = 4\\ \\text{N}$. So $A$ slips. Plank: $\\dfrac{4}{2} = 2\\ \\text{m s}^{-2}$. $A$: $T-4 = 4(2a_B)$. With $80-2T = 8a_B$ this gives $a_B = 3$ and $a_A = 6\\ \\text{m s}^{-2}$. Relative to the plank $A$ has $6-2 = 4\\ \\text{m s}^{-2}$, so $2 = \\tfrac{1}{2}(4)t^2$ and $t = 1\\ \\text{s}$. $B$ falls $\\tfrac{1}{2}(3)(1)^2 = 1.5\\ \\text{m}$.",
+     "img": "assets/img/class11/physics/4/test_movable.svg",
+     "alt": "Block A of 4 kg on a plank of 2 kg on a smooth table; a string from A goes over a fixed pulley, down round a moving pulley that carries block B of 8 kg, and up to a fixed support"
+    },
+    {
+     "t": "When does $A$ begin to slip on $B$?",
+     "p": "Block $A$ ($2\\ \\text{kg}$) lies on a long plank $B$ ($2\\ \\text{kg}$), which lies on a smooth floor. Between $A$ and $B$, $\\mu_s = \\mu_k = 0.3$. Everything is at rest at $t = 0$. Then a level force $F = 3t$ (in N, with $t$ in s) pulls $A$ along the plank. The front edge of $A$ is $2\\ \\text{m}$ from the front end of the plank. Take $g = 10\\ \\text{m s}^{-2}$.",
+     "pn": 3,
+     "n": 4,
+     "u": "s",
+     "k": "(2+2)*(0.3*2*10/2)/3",
+     "e": "Only friction moves $B$, at most $0.3\\times20 = 6\\ \\text{N}$. So $B$ can have at most $3\\ \\text{m s}^{-2}$. Together at this acceleration, $F = 4\\times3 = 12\\ \\text{N}$. So $3t = 12$ and $t = 4\\ \\text{s}$. (Slipping doesn't begin when $F$ passes $6\\ \\text{N}$, because $A$ needs some of the force itself.)",
+     "pimg": "assets/img/class11/physics/4/test_pile.svg",
+     "palt": "Block A of 2 kg near the left end of a long plank B of 2 kg on a smooth floor, pulled to the right by F = 3t; its front edge is 2 m from the right end of the plank"
+    },
+    {
+     "t": "What is the total impulse of the friction on the plank from $t = 0$ to $t = 5\\ \\text{s}$?",
+     "n": 18,
+     "u": "N s",
+     "k": "2*(1.5*4**2/4+3*(5-4))",
+     "e": "The impulse equals the plank's momentum. Up to $4\\ \\text{s}$ both move together: $4v = \\int_0^43t\\,dt = 24$, so $v = 6\\ \\text{m s}^{-1}$. In the next second the plank has $3\\ \\text{m s}^{-2}$ and reaches $9\\ \\text{m s}^{-1}$. $J = 2\\times9 = 18\\ \\text{N s}$. Taking $6\\ \\text{N}$ for all $5\\ \\text{s}$ is wrong, because before $4\\ \\text{s}$ friction is smaller than its limit."
+    },
+    {
+     "t": "At what time does the front edge of $A$ reach the front end of the plank?",
+     "n": 6,
+     "u": "s",
+     "k": "4+(2/0.25)**(1/3)",
+     "e": "From $4\\ \\text{s}$ on let $\\tau = t-4$. $a_A = \\dfrac{3t-6}{2}$ and $a_B = 3$, so the relative acceleration is $\\dfrac{3t-12}{2} = 1.5\\tau$. Integrate twice from rest: relative speed $0.75\\tau^2$, relative distance $0.25\\tau^3$. $0.25\\tau^3 = 2$ gives $\\tau = 2$, so $t = 6\\ \\text{s}$."
+    },
+    {
+     "t": "A small ball is tied by two light strings of $0.5\\ \\text{m}$ to points $0.8\\ \\text{m}$ apart on a vertical rod, and the rod turns at a steady angular speed $\\omega$. Which are true? Take $g = 10\\ \\text{m s}^{-2}$.",
+     "o": [
+      "The lower string is slack when $\\omega$ is less than $5\\ \\text{rad s}^{-1}$",
+      "At $\\omega = 10\\ \\text{rad s}^{-1}$ the tensions are in the ratio $5:3$",
+      "While both strings are tight, the difference of the tensions doesn't depend on $\\omega$",
+      "At high speed the lower string pulls harder than the upper one"
+     ],
+     "m": 3,
+     "e": "The ball's circle has $r = 0.3\\ \\text{m}$ when both strings are tight, and each makes an angle with $\\cos\\theta = 0.8$ to the rod. Vertical: $(T_1-T_2)(0.8) = mg$. Towards the rod: $(T_1+T_2)(0.6) = m\\omega^2(0.3)$. With $T_2 = 0$: $\\omega^2 = \\dfrac{g\\tan\\theta}{r} = 25$, so below $5\\ \\text{rad s}^{-1}$ the lower string is slack. At $10\\ \\text{rad s}^{-1}$: $T_1+T_2 = 50m$ and $T_1-T_2 = 12.5m$, so $T_1:T_2 = 31.25:18.75 = 5:3$. The difference is always $\\dfrac{mg}{0.8}$ while both are tight. It doesn't grow.",
+     "img": "assets/img/class11/physics/4/test_two_strings.svg",
+     "alt": "A vertical rod with two strings of 0.5 m tied to it at points 0.8 m apart; their other ends meet at a small ball, and the rod turns with angular speed omega"
+    },
+    {
+     "t": "A $2\\ \\text{kg}$ block is put at rest on the slope of a wedge, with $\\mu_s = 0.5$ and $\\mu_k = 0.4$. Match the motion of the wedge with the friction on the block. Take $\\sin37^\\circ = 0.6$, $\\cos37^\\circ = 0.8$ and $g = 10\\ \\text{m s}^{-2}$.<br>(I) The wedge stands in a lift that accelerates up at $5\\ \\text{m s}^{-2}$.<br>(II) The wedge accelerates to the left, as in the figure, at $5\\ \\text{m s}^{-2}$.<br>(III) The wedge accelerates to the left at $15\\ \\text{m s}^{-2}$.<br>(IV) The wedge is in a lift that accelerates down at $5\\ \\text{m s}^{-2}$.<br>(P) $3.2\\ \\text{N}$ up the slope (Q) $4\\ \\text{N}$ up the slope (R) $9.6\\ \\text{N}$ up the slope (S) $12\\ \\text{N}$ down the slope",
+     "o": [
+      "I–R, II–Q, III–S, IV–P",
+      "I–Q, II–R, III–S, IV–P",
+      "I–R, II–S, III–Q, IV–P",
+      "I–R, II–P, III–S, IV–Q"
+     ],
+     "e": "Go into the frame of the wedge and add the pseudo force. It changes both the pull along the slope and $N$. (I) Gravity acts like $15\\ \\text{m s}^{-2}$: the pull down the slope is $18\\ \\text{N}$, $N = 24\\ \\text{N}$, limit $12\\ \\text{N}$. It slips: $0.4\\times24 = 9.6\\ \\text{N}$ up, R. (II) The pseudo force of $10\\ \\text{N}$ to the right has $8\\ \\text{N}$ up the slope and $6\\ \\text{N}$ into it. The pull down the slope is $12-8 = 4\\ \\text{N}$, $N = 22\\ \\text{N}$, limit $11\\ \\text{N}$. It stays: $4\\ \\text{N}$ up, Q. (III) Now $30\\ \\text{N}$ gives $24\\ \\text{N}$ up the slope and $18\\ \\text{N}$ into it. The net pull is $12\\ \\text{N}$ <b>up</b> the slope, $N = 34\\ \\text{N}$, limit $17\\ \\text{N}$. It stays: $12\\ \\text{N}$ down, S. (IV) Gravity acts like $5\\ \\text{m s}^{-2}$: pull $6\\ \\text{N}$, $N = 8\\ \\text{N}$, limit $4\\ \\text{N}$. It slips: $3.2\\ \\text{N}$ up, P. In a lift the slipping doesn't depend on $a$, as long as the block still presses the slope, because $\\tan37^\\circ>\\mu_s$.",
+     "img": "assets/img/class11/physics/4/test_wedge_cases.svg",
+     "alt": "A block of 2 kg on the 37 degree slope of a wedge that rises to the right; an arrow a shows the acceleration of the wedge to the left"
+    },
+    {
+     "t": "A light rope runs over a smooth light pulley. A $30\\ \\text{kg}$ block hangs from one end. A $20\\ \\text{kg}$ monkey holds the other end, with both at rest. The block is let go just as the monkey begins to climb, with a steady acceleration of $2\\ \\text{m s}^{-2}$ relative to the rope. How far has the monkey risen above its starting point after $1\\ \\text{s}$? Take $g = 10\\ \\text{m s}^{-2}$.",
+     "n": 1.6,
+     "u": "m",
+     "k": "0.5*((300-200-40)/50+2)*1**2",
+     "e": "Let the block go down with $a$. Then the monkey's side of the rope goes up with $a$, and the monkey goes up with $a+2$. The rope pulls both with $T$: $T-200 = 20(a+2)$ and $300-T = 30a$. Add: $100 = 50a+40$, so $a = 1.2\\ \\text{m s}^{-2}$. The monkey has $3.2\\ \\text{m s}^{-2}$ and rises $\\tfrac{1}{2}(3.2)(1)^2 = 1.6\\ \\text{m}$."
+    },
+    {
+     "t": "Two blocks $A$ and $B$ of $1\\ \\text{kg}$ each lie on a turntable on the same radius, $10\\ \\text{cm}$ and $15\\ \\text{cm}$ from the centre. A light string, just tight, joins them. $\\mu_s = 0.2$ for both. The turntable is very slowly made to turn faster. Find the tension in the string just before the blocks slip. Take $g = 10\\ \\text{m s}^{-2}$.",
+     "n": 0.4,
+     "u": "N",
+     "k": "0.15*(4/0.25)-2",
+     "e": "Each block gets at most $2\\ \\text{N}$ of friction. $B$ needs more force, so it reaches its limit first, and the string then begins to pull it in. $A$ is pulled out by the same $T$. Both slip when both are at the limit: $2+T = 0.15\\omega^2$ and $2-T = 0.10\\omega^2$. Add: $\\omega^2 = 16$. So $T = 2.4-2 = 0.4\\ \\text{N}$.",
+     "img": "assets/img/class11/physics/4/test_turntable.svg",
+     "alt": "A turntable with block A 10 cm and block B 15 cm from the centre on the same radius, joined by a string"
+    },
+    {
+     "t": "Blocks $A$ and $B$ have equal masses. A light string joins them over a smooth pulley fixed to the cart. $A$ lies on top of the cart, and $B$ touches its front face. $\\mu_s = 0.25$ at both places. What is the least forward acceleration of the cart for which the blocks don't move relative to it? Take $g = 10\\ \\text{m s}^{-2}$.",
+     "n": 6,
+     "u": "m/s²",
+     "k": "10*(1-0.25)/(1+0.25)",
+     "e": "At the least acceleration $B$ is about to slide down and $A$ is about to slide forward. $B$: the face pushes it with $N = ma$, so friction holds it up with $0.25ma$, and $T+0.25ma = mg$. $A$: friction points backward, so $T-0.25mg = ma$. Remove $T$: $mg-0.25ma-0.25mg = ma$, so $a = \\dfrac{0.75}{1.25}g = 6\\ \\text{m s}^{-2}$. Without friction it would be $10$.",
+     "img": "assets/img/class11/physics/4/test_cart.svg",
+     "alt": "A cart accelerating to the right; block A on its flat top is joined by a string over a pulley at the front edge to block B, which touches the front face of the cart"
+    }
+   ]
+  }
+ ]
+}

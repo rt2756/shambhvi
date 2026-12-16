@@ -1,0 +1,397 @@
+{
+ "title": "7. Gravitation",
+ "tests": [
+  {
+   "q": [
+    {
+     "t": "A planet goes round the Sun $S$ on the ellipse in the figure. Where is it fastest?",
+     "o": [
+      "at 1",
+      "at 2",
+      "at 3",
+      "at 4"
+     ],
+     "e": "Its angular momentum about the Sun is constant, so the line from the Sun sweeps equal areas in equal times. Point 1 is nearest to the Sun, so the planet must move fastest there. At point 3, the farthest, it is slowest.",
+     "img": "assets/img/class11/physics/7/test_orbit.svg",
+     "alt": "An elliptical orbit with the Sun S near its left end and four numbered points on the orbit"
+    },
+    {
+     "t": "Two point masses attract each other with $12\\ \\text{N}$. Both masses are doubled, and the distance is doubled too. What is the force now?",
+     "n": 12,
+     "u": "N",
+     "k": "12*2*2/2**2",
+     "e": "$F = \\dfrac{Gm_1m_2}{r^2}$. The product of the masses grows $4$ times, and $r^2$ also grows $4$ times. So the force stays $12\\ \\text{N}$."
+    },
+    {
+     "t": "A planet has twice the mass and twice the radius of the Earth. What is the acceleration due to gravity at its surface? Take $g = 9.8\\ \\text{m s}^{-2}$ at the surface of the Earth.",
+     "n": 4.9,
+     "u": "m/s²",
+     "k": "9.8*2/2**2",
+     "e": "$g\\propto\\dfrac{M}{R^2}$, so it is $\\dfrac{2}{4} = \\tfrac{1}{2}$ of $9.8$, which is $4.9\\ \\text{m s}^{-2}$."
+    },
+    {
+     "t": "At the height $2R$ above the surface of a planet of radius $R$, the acceleration due to gravity is (with $g$ the value at the surface)",
+     "o": [
+      "$\\dfrac{g}{9}$",
+      "$\\dfrac{g}{4}$",
+      "$\\dfrac{g}{3}$",
+      "$\\dfrac{g}{2}$"
+     ],
+     "e": "The distance from the <b>centre</b> is $R+2R = 3R$. So it is $\\dfrac{g}{3^2} = \\dfrac{g}{9}$. The value $\\dfrac{g}{4}$ comes from taking the height in place of the distance from the centre."
+    },
+    {
+     "t": "What are the dimensions of the gravitational constant $G$?",
+     "o": [
+      "$[\\text{M}^{-1}\\text{L}^3\\text{T}^{-2}]$",
+      "$[\\text{M}\\,\\text{L}^3\\text{T}^{-2}]$",
+      "$[\\text{M}^{-1}\\text{L}^2\\text{T}^{-1}]$",
+      "$[\\text{L T}^{-2}]$"
+     ],
+     "e": "$G = \\dfrac{Fr^2}{m_1m_2}$ has the dimensions $\\dfrac{[\\text{M L T}^{-2}][\\text{L}^2]}{[\\text{M}^2]} = [\\text{M}^{-1}\\text{L}^3\\text{T}^{-2}]$."
+    },
+    {
+     "t": "Which of these does the escape speed from a planet's surface depend on? Tick all. (The planet is a uniform sphere without air.)",
+     "o": [
+      "the mass of the planet",
+      "the radius of the planet",
+      "the mass of the body",
+      "the angle at which the body is shot (above the ground)"
+     ],
+     "m": 2,
+     "e": "$v_e = \\sqrt{\\dfrac{2GM}{R}}$ has only the mass and the radius of the planet in it. The mass of the body cancels, and energy has no direction."
+    },
+    {
+     "t": "The Earth is taken as a uniform sphere of radius $R$. What is the acceleration due to gravity at the depth $\\dfrac{R}{4}$? Take $g = 9.8\\ \\text{m s}^{-2}$ at the surface of the Earth.",
+     "n": 7.35,
+     "tol": 0.01,
+     "u": "m/s²",
+     "k": "9.8*(1-1/4)",
+     "e": "$g(d) = g\\left(1-\\dfrac{d}{R}\\right) = 9.8\\times\\dfrac{3}{4} = 7.35\\ \\text{m s}^{-2}$. Only the sphere below that point pulls."
+    },
+    {
+     "t": "Satellite $B$ has an orbit of $4$ times the radius of the orbit of satellite $A$, round the same planet. How many times longer is its period?",
+     "n": 8,
+     "u": "times",
+     "k": "4**1.5",
+     "e": "$T^2\\propto r^3$, so $\\dfrac{T_B}{T_A} = 4^{3/2} = 8$."
+    },
+    {
+     "t": "The potential energy of two masses is taken as zero when they are infinitely far apart. At a finite distance it is",
+     "o": [
+      "negative, and grows with the distance",
+      "positive, and falls with the distance",
+      "negative, and falls with the distance",
+      "zero as long as they don't move"
+     ],
+     "e": "When they come nearer from infinity, gravity does positive work, so the potential energy falls below zero: $U = -\\dfrac{Gm_1m_2}{r}$. It gets larger, up to zero, when the distance grows."
+    },
+    {
+     "t": "An astronaut floats inside a space station that is in orbit round the Earth. Why?",
+     "o": [
+      "The astronaut and the station fall round the Earth with the same acceleration.",
+      "The gravity of the Earth is zero at that height.",
+      "The pull of the Moon cancels the pull of the Earth.",
+      "There is no air that could press the astronaut down."
+     ],
+     "e": "Gravity is still almost as strong there as on the ground, and it bends the path into a circle. The station and the astronaut fall with the same acceleration, so the floor doesn't press on the astronaut."
+    }
+   ]
+  },
+  {
+   "q": [
+    {
+     "t": "A body weighs $72\\ \\text{N}$ on the surface of the Earth. What is the pull of the Earth on it at a height of one fifth of the Earth's radius?",
+     "n": 50,
+     "u": "N",
+     "k": "72/(1+1/5)**2",
+     "e": "The distance from the centre is $\\tfrac{6}{5}R$, so the pull is $72\\times\\left(\\tfrac{5}{6}\\right)^2 = 72\\times\\tfrac{25}{36} = 50\\ \\text{N}$. The short formula $1-\\dfrac{2h}{R}$ would give $43.2\\ \\text{N}$: the height is too large for it."
+    },
+    {
+     "t": "Going down to the small depth $d$ changes $g$ by as much as going up to the small height $h$. (Uniform Earth, $h$ and $d$ much smaller than $R$.) Then",
+     "o": [
+      "$d = 2h$",
+      "$d = h$",
+      "$d = \\dfrac{h}{2}$",
+      "$d = 4h$"
+     ],
+     "e": "Going up, $g$ gets smaller by $\\dfrac{2gh}{R}$, going down by $\\dfrac{gd}{R}$. These are equal when $d = 2h$."
+    },
+    {
+     "t": "The greatest distance of a comet from the Sun is $3$ times its least distance. How many times larger is its greatest kinetic energy than its least?",
+     "n": 9,
+     "u": "times",
+     "k": "3**2",
+     "e": "At both points $\\vec{v}$ is at right angles to $\\vec{r}$, so $r_Pv_P = r_Av_A$ and $v_P = 3v_A$. The kinetic energy goes with $v^2$: $9$ times."
+    },
+    {
+     "t": "The total energy of a satellite in a circular orbit is $-4\\times10^9\\ \\text{J}$ (zero at infinity). Its potential energy is",
+     "o": [
+      "$-8\\times10^9\\ \\text{J}$",
+      "$+4\\times10^9\\ \\text{J}$",
+      "$-2\\times10^9\\ \\text{J}$",
+      "$-4\\times10^9\\ \\text{J}$"
+     ],
+     "e": "In a circular orbit $E = \\tfrac{1}{2}U$, so $U = 2E = -8\\times10^9\\ \\text{J}$. The kinetic energy is $+4\\times10^9\\ \\text{J}$."
+    },
+    {
+     "t": "An asteroid moves round the Sun between the distances $5$ and $13$, where the Earth's distance is $1$. What is its period?",
+     "n": 27,
+     "u": "years",
+     "k": "((5+13)/2)**1.5",
+     "e": "$a = \\dfrac{5+13}{2} = 9$ Earth distances. $T^2 = a^3$ in these units, so $T = 9^{3/2} = 27$ years."
+    },
+    {
+     "t": "The figure shows the potential energy $U$ of a body against its distance $r$ from the centre of a planet of radius $R$, and its total energy $E$. The body is shot straight up from the surface. What greatest <b>height</b> above the surface does it reach?",
+     "o": [
+      "$2R$",
+      "$3R$",
+      "$\\dfrac{R}{3}$",
+      "It never turns back."
+     ],
+     "e": "On the way up the speed is zero where all the energy is potential: $U = E = -20\\ \\text{MJ}$. $U = -60\\ \\text{MJ}\\times\\dfrac{R}{r}$, so this is at $r = 3R$. The height is $3R-R = 2R$.",
+     "img": "assets/img/class11/physics/7/test_bound.svg",
+     "alt": "Graph of energy in megajoules against r: the curve U starts at minus 60 at r = R and rises towards zero; the level line E is at minus 20"
+    },
+    {
+     "t": "A mass $m$ and a mass $4m$ are fixed $60\\ \\text{cm}$ apart. How far from $m$, between them, is the point where the gravitational field is zero?",
+     "n": 20,
+     "u": "cm",
+     "k": "60/(1+2)",
+     "e": "$\\dfrac{Gm}{x^2} = \\dfrac{4Gm}{(60-x)^2}$, so $60-x = 2x$ and $x = 20\\ \\text{cm}$. It is nearer to the lighter mass."
+    },
+    {
+     "t": "The escape speed from the Earth is $11.2\\ \\text{km s}^{-1}$. What is it for a planet with $9$ times the mass and $4$ times the radius of the Earth?",
+     "n": 16.8,
+     "u": "km/s",
+     "k": "11.2*(9/4)**.5",
+     "e": "$v_e = \\sqrt{\\dfrac{2GM}{R}}\\propto\\sqrt{\\dfrac{M}{R}}$. The factor is $\\sqrt{\\tfrac{9}{4}} = 1.5$, so $v_e = 16.8\\ \\text{km s}^{-1}$."
+    },
+    {
+     "t": "A small uniform ball of mass $m$ is at rest inside a thin uniform shell of mass $M$, away from its centre. No other bodies are near. Which are true? Tick all.",
+     "o": [
+      "The shell exerts no force on the ball.",
+      "The ball exerts no net force on the shell.",
+      "The potential of the shell is zero inside it.",
+      "The ball is pulled to the centre of the shell."
+     ],
+     "m": 2,
+     "e": "Inside a uniform shell the field is zero everywhere, so there is no force on the ball, and by the third law none on the shell. The potential there is $-\\dfrac{GM}{R}$, with $R$ the radius of the shell. It is the same everywhere inside, but not zero. So moving the ball about costs no energy."
+    },
+    {
+     "t": "How much work is needed to lift a body of mass $m$ from the surface of the Earth (radius $R$) to the height $3R$? It is at rest at the start and at the end.",
+     "o": [
+      "$\\tfrac{3}{4}mgR$",
+      "$3mgR$",
+      "$\\tfrac{2}{3}mgR$",
+      "$\\tfrac{1}{4}mgR$"
+     ],
+     "e": "$r$ goes from $R$ to $4R$: $W = GMm\\left(\\dfrac{1}{R}-\\dfrac{1}{4R}\\right) = \\dfrac{3GMm}{4R} = \\tfrac{3}{4}mgR$. Taking $mgh$ gives $3mgR$, which is far too much."
+    }
+   ]
+  },
+  {
+   "q": [
+    {
+     "t": "A body is shot straight up from the Earth with <b>half</b> the escape speed. What greatest height does it reach? Take $R_E = 6390\\ \\text{km}$ and ignore the air.",
+     "n": 2130,
+     "u": "km",
+     "k": "6390*(1/(1-1/4)-1)",
+     "e": "Its kinetic energy is $\\tfrac{1}{4}$ of the one needed to escape, so $E = -\\tfrac{3}{4}\\dfrac{GMm}{R}$. At the top $-\\dfrac{GMm}{r} = -\\tfrac{3}{4}\\dfrac{GMm}{R}$, so $r = \\tfrac{4}{3}R$. The height is $\\tfrac{1}{3}R = 2130\\ \\text{km}$."
+    },
+    {
+     "t": "The spin of the Earth makes $g$ at the equator smaller by $0.034\\ \\text{m s}^{-2}$ than it would be without spin. If the Earth turned <b>twice</b> as fast, by how much would $g$ at the equator be smaller than it is <b>now</b>? Give two decimal places.",
+     "n": 0.1,
+     "tol": 0.005,
+     "u": "m/s²",
+     "k": "0.034*(4-1)",
+     "e": "The change is $\\omega^2R$. With $2\\omega$ it is $4\\times0.034 = 0.136\\ \\text{m s}^{-2}$. Compared with now, the extra is $3\\times0.034 = 0.10\\ \\text{m s}^{-2}$."
+    },
+    {
+     "t": "A satellite of mass $m$ stands on the surface of a planet of radius $R$. What is the least energy to put it into a circular orbit at the height $2R$? Ignore the spin of the planet and the air.",
+     "o": [
+      "$\\tfrac{5}{6}mgR$",
+      "$\\tfrac{2}{3}mgR$",
+      "$\\tfrac{1}{6}mgR$",
+      "$\\tfrac{3}{4}mgR$"
+     ],
+     "e": "At the start $E_1 = -\\dfrac{GMm}{R}$. In orbit at $r = 3R$, $E_2 = -\\dfrac{GMm}{6R}$. The difference is $\\dfrac{5GMm}{6R} = \\tfrac{5}{6}mgR$. Lifting alone needs $\\tfrac{2}{3}mgR$, and the orbital speed needs $\\tfrac{1}{6}mgR$ more."
+    },
+    {
+     "t": "A round hole of radius $\\dfrac{R}{2}$ is cut out of a uniform solid sphere of mass $M$ (before the cut) and radius $R$. The hole just touches the surface and passes through the centre $O$. The field at $O$ is now",
+     "o": [
+      "$\\dfrac{GM}{2R^2}$",
+      "zero",
+      "$\\dfrac{GM}{4R^2}$",
+      "$\\dfrac{GM}{R^2}$"
+     ],
+     "e": "The full sphere has no field at its centre. The piece that was taken out had the mass $\\dfrac{M}{8}$, with its centre at $\\dfrac{R}{2}$ from $O$. It gave $\\dfrac{G(M/8)}{(R/2)^2} = \\dfrac{GM}{2R^2}$ at $O$. So what is left gives the same size, in the opposite direction."
+    },
+    {
+     "t": "Two stars, with $1$ and $3$ times the mass of the Sun, go round each other on circles. Their distance from each other is $4$ times the Earth-Sun distance. What is the period?",
+     "n": 4,
+     "u": "years",
+     "k": "(4**3/(1+3))**.5",
+     "e": "Compare with the Earth and the Sun: $T^2\\propto\\dfrac{D^3}{m_1+m_2}$, where $D$ is the distance between the two. So $T^2 = \\dfrac{4^3}{1+3} = 16$ and $T = 4$ years."
+    },
+    {
+     "t": "A thin uniform wire of mass $M$ and length $L$ is bent to a half circle. What is the gravitational force on a point mass $m$ at the centre of the circle?",
+     "o": [
+      "$\\dfrac{2\\pi GMm}{L^2}$",
+      "$\\dfrac{\\pi^2GMm}{L^2}$",
+      "$\\dfrac{2GMm}{L^2}$",
+      "zero"
+     ],
+     "e": "The radius is $r = \\dfrac{L}{\\pi}$. A piece $d\\theta$ has the mass $\\dfrac{M}{\\pi}d\\theta$ and pulls with $\\dfrac{GMm}{\\pi r^2}d\\theta$. Across the line of symmetry the parts cancel. Along it: $\\dfrac{GMm}{\\pi r^2}\\displaystyle\\int_0^\\pi\\sin\\theta\\,d\\theta = \\dfrac{2GMm}{\\pi r^2} = \\dfrac{2\\pi GMm}{L^2}$. The value $\\dfrac{\\pi^2GMm}{L^2}$ would be right if all the mass were at one point of the wire.",
+     "img": "assets/img/class11/physics/7/test_semi.svg",
+     "alt": "A half circle of wire of mass M and length L, with a point mass m at the centre of the circle"
+    },
+    {
+     "t": "Very thin air slowly lowers a satellite. Its orbit stays nearly a circle, and the radius becomes $1\\%$ smaller. Which are true? Tick all.",
+     "o": [
+      "Its speed becomes about $0.5\\%$ larger.",
+      "Its period becomes about $1.5\\%$ shorter.",
+      "Its total energy becomes larger.",
+      "Its angular momentum stays the same."
+     ],
+     "m": 2,
+     "e": "$v\\propto r^{-1/2}$, so $v$ grows by $0.5\\%$. $T\\propto r^{3/2}$, so $T$ falls by $1.5\\%$. $E = -\\dfrac{GMm}{2r}$ becomes about $1\\%$ more negative. $L\\propto\\sqrt{r}$ falls by $0.5\\%$: the drag has a torque."
+    },
+    {
+     "t": "A satellite just above the Earth's surface has the period $84\\ \\text{min}$. What is the period of a satellite just above the surface of a small planet whose <b>density</b> is $4$ times the Earth's and whose radius is $\\tfrac{1}{3}$ of the Earth's?",
+     "n": 42,
+     "u": "min",
+     "k": "84*((1/3)**3/(4*(1/3)**3))**.5",
+     "e": "$T = 2\\pi\\sqrt{\\dfrac{R^3}{GM}}$ and $M = \\tfrac{4}{3}\\pi R^3\\rho$. So $T = \\sqrt{\\dfrac{3\\pi}{G\\rho}}$: the radius drops out. With $4$ times the density $T$ is half as long, $42\\ \\text{min}$."
+    },
+    {
+     "t": "A thick uniform spherical shell has the inner radius $a$ and the outer radius $2a$. Which graph shows its field $g$ against the distance $r$ from the centre?",
+     "o": [
+      "P",
+      "Q",
+      "R",
+      "S"
+     ],
+     "e": "In the hollow no mass is nearer to the centre, so $g = 0$ for $r<a$. In the material $g = \\tfrac{4}{3}\\pi G\\rho\\left(r-\\dfrac{a^3}{r^2}\\right)$. It grows from zero without a jump, first fast and then more slowly. Outside it falls as $\\dfrac{1}{r^2}$. Graph R is for a thin shell of radius $2a$, and graph Q for a solid sphere.",
+     "img": "assets/img/class11/physics/7/test_thick.svg",
+     "alt": "Four graphs of g against r with the marks a and 2a. P: zero up to a, then rising to 2a, then falling. Q: a straight rise from the origin to 2a, then falling. R: zero up to 2a, a jump, then falling. S: level up to 2a, then falling"
+    },
+    {
+     "t": "A planet moves on an ellipse of eccentricity $0.6$. How many times faster is it at the nearest point than at an <b>end of the short axis</b>?",
+     "n": 2,
+     "u": "times",
+     "k": "(2/(1-0.6)-1)**.5",
+     "e": "$v^2 = GM\\left(\\dfrac{2}{r}-\\dfrac{1}{a}\\right)$. At the end of the short axis $r = a$, so $v^2 = \\dfrac{GM}{a}$. At the nearest point $r = 0.4a$, so $v^2 = \\dfrac{GM}{a}(5-1) = \\dfrac{4GM}{a}$. The ratio of the speeds is $2$."
+    }
+   ]
+  },
+  {
+   "q": [
+    {
+     "t": "<b>(Advanced)</b> A satellite moves in a circle of radius $2R$ round a planet of mass $M$ and radius $R$. A sudden explosion splits it into two <b>equal</b> parts. Just after it, one part is at rest. Which are true? Tick all. (No air. Ignore the pull of the parts on each other.)",
+     "o": [
+      "The moving part leaves the planet for ever.",
+      "Far away the moving part still has the speed $\\sqrt{\\dfrac{GM}{R}}$.",
+      "The part that was at rest hits the surface with $\\sqrt{\\dfrac{GM}{R}}$.",
+      "The explosion doesn't change the total mechanical energy of the two parts."
+     ],
+     "m": 3,
+     "e": "Before: $v_0^2 = \\dfrac{GM}{2R}$. Momentum: the other part has $2v_0$. This is more than the escape speed there, $\\sqrt{2}\\,v_0$. Far away: $v_\\infty^2 = 4v_0^2-\\dfrac{2GM}{2R} = \\dfrac{2GM}{R}-\\dfrac{GM}{R} = \\dfrac{GM}{R}$. The part at rest falls from $2R$ to $R$: $v^2 = 2GM\\left(\\dfrac{1}{R}-\\dfrac{1}{2R}\\right) = \\dfrac{GM}{R}$, the same. The energy isn't conserved in the explosion: the kinetic energy goes from $\\tfrac{1}{2}mv_0^2$ to $\\tfrac{1}{2}\\cdot\\dfrac{m}{2}(2v_0)^2 = mv_0^2$."
+    },
+    {
+     "t": "<b>(Advanced)</b> A uniform solid sphere of radius $R$ has a round hole of radius $\\dfrac{R}{2}$, which passes through the centre $O$ and just touches the surface at $S$. The rest is held fixed. A tiny body is let go <b>inside the hole</b> at $S$. After what time does it reach $O$? Here $g$ is the acceleration due to gravity at the surface of the <b>full</b> sphere.",
+     "o": [
+      "$2\\sqrt{\\dfrac{R}{g}}$",
+      "$\\sqrt{\\dfrac{2R}{g}}$",
+      "$\\dfrac{\\pi}{2}\\sqrt{\\dfrac{R}{g}}$",
+      "$\\sqrt{\\dfrac{R}{g}}$"
+     ],
+     "e": "Full sphere plus a small sphere of density $-\\rho$. In the hole $\\vec{g} = -\\tfrac{4}{3}\\pi G\\rho(\\vec{r}-\\vec{r}^{\\,\\prime})$, which is the same everywhere: $\\tfrac{4}{3}\\pi G\\rho\\cdot\\dfrac{R}{2}$, towards $O$. For the full sphere $g = \\tfrac{4}{3}\\pi G\\rho R$, so the field in the hole is $\\dfrac{g}{2}$. It is uniform, so $R = \\tfrac{1}{2}\\cdot\\dfrac{g}{2}t^2$ and $t = 2\\sqrt{\\dfrac{R}{g}}$.",
+     "img": "assets/img/class11/physics/7/test_cavity.svg",
+     "alt": "A sphere with centre O, radius R and density rho; a round hole on its right side reaches from O to the surface at S, and a tiny body is in the hole at S"
+    },
+    {
+     "t": "<b>(Advanced)</b> A body is shot from the surface of the Earth with the speed $\\sqrt{gR}$, at $60^\\circ$ to the <b>vertical</b>. What greatest height does it reach? Take $R = 6400\\ \\text{km}$. Ignore the air and the Earth's spin.",
+     "n": 3200,
+     "u": "km",
+     "k": "6400*(1+(1-math.sin(math.radians(60))**2)**.5)-6400",
+     "e": "Energy: $v^2 = \\dfrac{GM}{R}$ and $E = -\\dfrac{GMm}{2R}$. At the top the velocity $u$ is level and <b>not</b> zero. Angular momentum: $ur = vR\\sin60^\\circ$. So $\\tfrac{1}{2}\\cdot\\dfrac{GM}{R}\\cdot\\dfrac{3R^2}{4r^2}-\\dfrac{GM}{r} = -\\dfrac{GM}{2R}$. With $x = \\dfrac{r}{R}$: $x^2-2x+\\tfrac{3}{4} = 0$, so $x = 1.5$ or $0.5$. The farthest point is at $1.5R$, and the height is $0.5R = 3200\\ \\text{km}$.",
+     "img": "assets/img/class11/physics/7/test_angle.svg",
+     "alt": "The Earth with centre O; from a point on its surface an arrow v starts at 60 degrees to the dashed vertical line through O"
+    },
+    {
+     "t": "<b>(Advanced)</b> Two stars, which we treat as points, go round each other on circles with the period $34$ days. Suddenly both are <b>stopped</b>. After how many days do they collide? Give one decimal place.",
+     "n": 6.0,
+     "tol": 0.05,
+     "u": "days",
+     "k": "34/2*0.5**1.5",
+     "e": "With $D$ the distance, $T = 2\\pi\\sqrt{\\dfrac{D^3}{G(m_1+m_2)}}$. The motion of one star seen from the other is like that of a light body round a fixed mass $m_1+m_2$, because the relative acceleration is $\\dfrac{G(m_1+m_2)}{r^2}$. The straight fall is half of a very thin ellipse with $2a = D$. Its full period is $T\\left(\\tfrac{1}{2}\\right)^{3/2}$. So the fall takes $\\dfrac{T}{2\\times2^{3/2}} = \\dfrac{T}{4\\sqrt{2}} = \\dfrac{34}{5.657} = 6.0$ days. The masses don't matter."
+    },
+    {
+     "t": "<b>(Advanced)</b> What is the acceleration due to gravity at the <b>bottom</b> of the shaft, as a multiple of $g_s$?",
+     "p": "A planet of radius $R$ has a core of radius $\\dfrac{R}{2}$ and density $9\\rho$. The rest has the density $\\rho$. A narrow shaft goes straight down from the surface to the core. The planet doesn't turn, and there is no air. $g_s$ is the acceleration due to gravity at the surface.",
+     "pn": 2,
+     "n": 2.25,
+     "tol": 0.01,
+     "u": "× gₛ",
+     "k": "(0.5+1/0.5**2)/(1+1)",
+     "e": "Let $k = \\tfrac{4}{3}\\pi G\\rho R$. Think of a full planet of density $\\rho$ plus an extra core of density $8\\rho$. The extra core has $8\\times\\tfrac{1}{8} = 1$ times the mass of the planet of density $\\rho$. So at $r = xR$ in the outer part $g = k\\left(x+\\dfrac{1}{x^2}\\right)$. Surface: $g_s = 2k$. Bottom, $x = \\tfrac{1}{2}$: $g = k(0.5+4) = 4.5k = 2.25g_s$. Here $g$ <b>grows</b> on the way down, because the core is so dense.",
+     "pimg": "assets/img/class11/physics/7/test_core.svg",
+     "palt": "A planet cut through: a core of radius R/2 and density 9 rho, an outer part of density rho up to the radius R, and a narrow shaft from the surface down to the core"
+    },
+    {
+     "t": "<b>(Advanced)</b> A stone is dropped into the shaft at the surface. With what speed does it hit the core?",
+     "o": [
+      "$\\sqrt{\\tfrac{11}{8}g_sR}$",
+      "$\\sqrt{g_sR}$",
+      "$\\sqrt{\\tfrac{9}{4}g_sR}$",
+      "$\\sqrt{\\tfrac{3}{4}g_sR}$"
+     ],
+     "e": "In the outer part $g = \\dfrac{g_s}{2}\\left(x+\\dfrac{1}{x^2}\\right)$ with $r = xR$. Energy: $\\tfrac{1}{2}v^2 = R\\displaystyle\\int_{1/2}^{1}g\\,dx = \\dfrac{g_sR}{2}\\left[\\dfrac{x^2}{2}-\\dfrac{1}{x}\\right]_{1/2}^{1} = \\dfrac{g_sR}{2}\\left(-\\tfrac{1}{2}+\\tfrac{15}{8}\\right) = \\tfrac{11}{16}g_sR$. So $v = \\sqrt{\\tfrac{11}{8}g_sR} = 1.17\\sqrt{g_sR}$. With constant $g_s$ it would be $\\sqrt{g_sR}$, and with the value $2.25g_s$ of the bottom all the way $1.5\\sqrt{g_sR}$. The answer must lie between them."
+    },
+    {
+     "t": "<b>(Advanced)</b> Stars move in circles of radius $r$ <b>inside</b> a huge ball of thin gas, whose density $\\rho$ depends on $r$. Only the gas pulls on them, and it doesn't slow them. Match the density with the way in which the period $T$ depends on $r$.<br>(I) $\\rho$ is constant<br>(II) $\\rho\\propto\\dfrac{1}{r}$<br>(III) $\\rho\\propto\\dfrac{1}{r^2}$<br>(IV) all the mass is in a tiny core<br>(P) $T\\propto r^{3/2}$ (Q) $T\\propto r$ (R) $T\\propto r^{1/2}$ (S) $T$ is the same for all",
+     "o": [
+      "I-S, II-R, III-Q, IV-P",
+      "I-P, II-Q, III-R, IV-S",
+      "I-S, II-Q, III-R, IV-P",
+      "I-R, II-S, III-Q, IV-P"
+     ],
+     "e": "Only the mass $M_r$ inside the orbit pulls, and $T^2\\propto\\dfrac{r^3}{M_r}$. With $M_r = \\displaystyle\\int4\\pi r^2\\rho\\,dr$: (I) $M_r\\propto r^3$, so $T$ is the same for all. (II) $M_r\\propto r^2$, so $T\\propto r^{1/2}$. (III) $M_r\\propto r$, so $T\\propto r$: all stars have the same <b>speed</b>. (IV) $M_r$ is constant, so $T\\propto r^{3/2}$, Kepler's law."
+    },
+    {
+     "t": "<b>(Advanced)</b> A satellite moves in a circle of radius $2R$ above the equator, in the <b>same</b> sense as the Earth's spin. A person stands on the equator. For how many <b>minutes</b> is the satellite above the person's horizon on each pass? Give a whole number. Take $84.6\\ \\text{min}$ for the period of a satellite of orbital radius $R$, and $1440\\ \\text{min}$ for a day.",
+     "n": 96,
+     "tol": 0.6,
+     "u": "min",
+     "k": "(1/3)/(1/(84.6*2**1.5)-1/1440)",
+     "e": "Period: $T = 2^{3/2}\\times84.6 = 239.3\\ \\text{min}$. The horizon is the tangent at the person. It cuts the orbit where $\\cos\\theta = \\dfrac{R}{2R}$, at $\\theta = 60^\\circ$ on both sides. So the satellite must gain $120^\\circ$ on the person. The person also turns, so the relative rate is $\\dfrac{360^\\circ}{239.3}-\\dfrac{360^\\circ}{1440} = 1.504^\\circ-0.250^\\circ = 1.254^\\circ$ per minute. $t = \\dfrac{120}{1.254} = 96\\ \\text{min}$. Without the Earth's spin it would be $80\\ \\text{min}$.",
+     "img": "assets/img/class11/physics/7/test_horizon.svg",
+     "alt": "A person on top of the Earth, of radius R; the line of the horizon touches the Earth at the person and cuts the dashed orbit of radius 2R at two places; a satellite is on the orbit above the horizon"
+    },
+    {
+     "t": "<b>(Advanced)</b> A thin ring of mass $M$ and radius $R$ and a small ball of the <b>same</b> mass $M$ float at rest in free space. The ball is on the axis of the ring, at $\\sqrt{3}\\,R$ from its centre. <b>Both</b> are let go. With what speed, seen from space, does the ball pass through the centre of the ring?",
+     "o": [
+      "$\\sqrt{\\dfrac{GM}{2R}}$",
+      "$\\sqrt{\\dfrac{GM}{R}}$",
+      "$\\sqrt{\\dfrac{2GM}{R}}$",
+      "$\\sqrt{\\dfrac{GM}{4R}}$"
+     ],
+     "e": "All points of the ring are at $\\sqrt{R^2+3R^2} = 2R$ from the ball at the start, and at $R$ when the ball is at the centre. So the pair loses $\\dfrac{GM^2}{R}-\\dfrac{GM^2}{2R} = \\dfrac{GM^2}{2R}$ of potential energy. Momentum stays zero, and the masses are equal, so both have the same speed $v$: $2\\times\\tfrac{1}{2}Mv^2 = \\dfrac{GM^2}{2R}$. So $v = \\sqrt{\\dfrac{GM}{2R}}$. The value $\\sqrt{\\dfrac{GM}{R}}$ is for a ring that is held fixed."
+    },
+    {
+     "t": "<b>(Advanced)</b> A satellite moves in a circle of radius $r_0$ with the speed $v_0$. A short, strong push gives it an <b>extra</b> velocity $\\dfrac{v_0}{2}$, straight <b>away</b> from the planet. The radius of the planet is $\\dfrac{r_0}{4}$. Which are true? Tick all.",
+     "o": [
+      "Its angular momentum about the planet doesn't change.",
+      "Its farthest distance becomes $2r_0$.",
+      "Its nearest distance becomes $\\tfrac{2}{3}r_0$.",
+      "Its period doesn't change."
+     ],
+     "m": 3,
+     "e": "The push is along $\\vec{r}$, so it has no torque about the planet, and $L = mr_0v_0$ stays. $v^2 = \\tfrac{5}{4}v_0^2$ and $v_0^2 = \\dfrac{GM}{r_0}$, so $E = \\dfrac{GMm}{r_0}\\left(\\tfrac{5}{8}-1\\right) = -\\dfrac{3GMm}{8r_0}$: still bound. At the nearest and the farthest point $v = \\dfrac{r_0v_0}{r}$. With $x = \\dfrac{r}{r_0}$: $\\dfrac{1}{2x^2}-\\dfrac{1}{x} = -\\tfrac{3}{8}$, or $3x^2-8x+4 = 0$. So $x = 2$ or $\\tfrac{2}{3}$. It doesn't hit the planet. $a = \\tfrac{4}{3}r_0$ is larger than $r_0$, so the period is longer, $\\left(\\tfrac{4}{3}\\right)^{3/2} = 1.54$ times.",
+     "img": "assets/img/class11/physics/7/test_kick.svg",
+     "alt": "A planet with a dashed circular orbit of radius r 0; the satellite has the velocity v 0 along the circle, and an arrow marked push points away from the planet"
+    }
+   ]
+  }
+ ]
+}
