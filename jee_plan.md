@@ -4,6 +4,40 @@
 first unticked item under *Progress*. Tick it when done, with the date, and add anything a later session must know to
 *Learnings*. `PLAN.md` covers classes 2–10 only.
 
+## Resume here (written 2026-12-16, for a new main session)
+
+**State.** Rounds 1 and 2 are written, committed and on `main`. Nothing is running and nothing is scheduled.
+
+**Next, in this order**
+1. Blind-review the two unreviewed chapters, class 11 **Physics 7 Gravitation** and class 11 **Chemistry ★10 States of Matter**. Make the corrections,
+   tick them in §6 and set round 2 to ✅.
+2. Propose round 3 (next block in the order of §6, about three chapters for each subject), write its "points for each chapter", and **wait for the
+   user's go-ahead**. Then run it as below.
+
+**How a round runs.** You are the orchestrator.
+1. *Before:* call `get_usage`. Work in a worktree of an up-to-date `main`. Run `preview_start` with the name `static` (port 8000).
+   Make the Python environment for `tools/verify/` if it is missing: `python3 -m venv .venv && .venv/bin/pip install rdkit sympy`.
+2. *Start:* three child sessions, one per subject, with `start_session`: "fresh", `use_worktree: false`, so that they share this worktree. The brief names the
+   chapters, points to §9 and the approved sample, and gives the chapter points. Switch Remote Control on for each and confirm "on".
+   The app refuses new sessions on a scheduled turn. Then put up cards and wait for the user's word.
+3. *While they write:* a child finishes one chapter with its Done note before the next. Review finished chapters straight away, at most **three
+   reviewer agents at once**. Children do review fixes between chapters.
+4. *Review a chapter:* `python3 tools/jee_blind.py class11/physics/7.gravitation OUTDIR` makes the question paper and the key. Move the key to `OUTDIR/keys/`,
+   copy `tools/jee_reviewer.md` there as `REVIEWER.md`, and start one general-purpose agent. Tell it the TAG, the folder, the repo root, the two file
+   names, and what to look at hardest in that chapter. Save the report in `tmp/jee-progress/reviews/`.
+5. *Look at the figures yourself:* `tools/fig-sheet.html?dir=class11/physics/7&s=0` (then s=1, 2, ...), desktop size only.
+6. *Fix:* send the findings to the session that wrote the chapter, or make small corrections yourself, which costs less. Check each finding first; a
+   reviewer can be wrong. **Solve every replaced test question yourself.**
+7. *Finish:* all checks of §9, whole class in `render-check.html?only=class11/`, tick this plan, stage, show the list and **ask before commit and push, each time**.
+   Then switch Remote Control off and archive the children.
+
+**Usage (Pro plan).** One round, writing and reviews, took about 25-40 points of the weekly limit and two or three 5-hour windows. A limit stops all sessions at
+once, but what is on disk is safe: send each one a message that says what is on disk and what is left. Restart after a 5-hour reset with a one-shot `CronCreate` in the
+main session, **only if the user asks for it again**; keep the laptop awake and the app open.
+
+**Where things are.** Done notes and review reports are not in git. Copies are in the main checkout: `/Users/ranjeet/Downloads/shambhvi/tmp/jee-progress/`.
+The books are in `/Users/ranjeet/Downloads/shambhvi/ncert_books/`.
+
 ## Progress
 
 | Stage | State |
@@ -11,7 +45,7 @@ first unticked item under *Progress*. Tick it when done, with the date, and add 
 | A. Plan, decisions, source books | ✅ done 2026-12-15 |
 | B. Site setup | ✅ done 2026-12-15 |
 | C. Three sample chapters, then the user's approval | ✅ done 2026-12-15 |
-| D. Full run: the other 84 chapters, in rounds | 🔄 round 1 started 2026-12-15 |
+| D. Full run: the other 84 chapters, in rounds | 🔄 round 1 done, round 2 written (2 reviews left), 2026-12-16 |
 | E. Mock papers (about 5 Main, 3 Advanced) | ⬜ later |
 
 Chapters finished: **19 of 87** (74 NCERT + 13 JEE-only). Two more are written but not reviewed: Physics 7, Chemistry ★10.
@@ -41,7 +75,7 @@ A session takes about three chapters, so one usage limit doesn't cut off too muc
 | Round | Maths | Physics | Chemistry | State |
 |---|---|---|---|---|
 | 1 | Class 11: 1, 2, 4 | Class 11: 1, 2, 3 | Class 11: 1, 2, 5 | ✅ 2026-12-16. All 9 blind-reviewed (360 of 360 test answers match; reports in `tmp/jee-progress/reviews/`), fixed, rechecked and committed; sessions archived |
-| 2 | Class 11: 5, 6, 7 | Class 11: 4, 6, 7 | Class 11: 6, 7, ★10 | ⏳ 2026-12-16: all 9 written, every script check passes, all figures looked at. **Reviewed (280 of 280 test answers match), fixed and rechecked:** Maths 5, 6, 7; Physics 4, 6; Chemistry 6, 7. **Still to review:** Physics 7, Chemistry ★10 (make the papers with `tools/jee_blind.py`; `tmp/jee-progress/reviews/REVIEWER.md`). All three sessions are archived, so the orchestrator (or a fresh session) makes those fixes. Committed 2026-12-16. **Paused: the user continues after the weekly limit resets (Friday 18 Dec, 08:30). Start with these two reviews; no round 3 before the user says so** |
+| 2 | Class 11: 5, 6, 7 | Class 11: 4, 6, 7 | Class 11: 6, 7, ★10 | ⏳ 2026-12-16: all 9 written, every script check passes, all figures looked at. **Reviewed (280 of 280 test answers match), fixed and rechecked:** Maths 5, 6, 7; Physics 4, 6; Chemistry 6, 7. **Still to review:** Physics 7, Chemistry ★10 (make the papers with `tools/jee_blind.py`; `tools/jee_reviewer.md`). All three sessions are archived, so the orchestrator (or a fresh session) makes those fixes. Committed 2026-12-16. **Paused: the user continues after the weekly limit resets (Friday 18 Dec, 08:30). Start with these two reviews; no round 3 before the user says so** |
 
 **Round 2, points for each chapter** (besides §9):
 - **Physics 4 Laws of Motion:** pulleys and constraints, friction (two-block problems), level and banked roads, pseudo forces. Every free-body
