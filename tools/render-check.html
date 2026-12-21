@@ -50,7 +50,7 @@
     // anything that sticks out of the column makes the whole page scroll sideways
     if (stage.scrollWidth > stage.clientWidth + 2) {
       var edge = stage.getBoundingClientRect().right + 2, out = Array.from(stage.querySelectorAll("*")).filter(function (x) {
-        return x.getBoundingClientRect().right > edge && !x.closest("table, .tex-block, pre");
+        return x.getBoundingClientRect().right > edge && !x.closest("table, .tex-block, pre, svg, math");
       })[0];
       R.errors.push(where + ": page too wide (" + stage.scrollWidth + " px): " +
         (out ? (out.closest(".tex-done") || out).textContent.slice(0, 80) : "something inside a table or formula"));

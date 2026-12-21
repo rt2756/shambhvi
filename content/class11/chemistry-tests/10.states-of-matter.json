@@ -147,7 +147,7 @@
      "tol": 2
     },
     {
-     "t": "For one mole of a real gas at low pressure, the volume $V$ is so large that $b$ can be neglected. What is the compressibility factor then?",
+     "t": "For one mole of a real gas at low pressure, attraction matters much more than the size of the molecules, so $b$ can be neglected. What is the compressibility factor then?",
      "o": [
       "$1-\\dfrac{a}{VRT}$",
       "$1+\\dfrac{a}{VRT}$",
@@ -294,7 +294,7 @@
      "t": "A mixture of methane ($M = 16$) and a gas X has the density 1.411 g/L at 300 K and 1.00 bar. It leaks through a pinhole, and the first gas that comes out has 3 mol of methane for each mole of X. X is heavier than methane. Find the molar mass of X. (It is a whole number.)",
      "n": 64,
      "k": "64",
-     "e": "<b>Density:</b> mean $M = \\dfrac{1.411\\times0.08314\\times300}{1.00} = 35.2$. <b>Effusion:</b> let the vessel hold $y$ mol of methane for each mole of X. Then $y\\sqrt{\\dfrac{M}{16}} = 3$. Write $M = 16k^2$, so $y = \\dfrac3k$. <b>Mean:</b> $\\dfrac{16y+16k^2}{y+1} = 35.2$. Multiply by $k(y+1) = 3+k$: $48+16k^3 = 35.2(3+k)$, so $k^3-2.2k-3.6 = 0$. $k = 2$ fits ($8-4.4-3.6 = 0$), and there is no other positive root. $M = 16\\times4 = 64$, for example $\\ce{SO2}$.",
+     "e": "<b>Density:</b> mean molar mass $= \\dfrac{1.411\\times0.08314\\times300}{1.00} = 35.2$. <b>Effusion:</b> let the vessel hold $y$ mol of methane for each mole of X. Then $y\\sqrt{\\dfrac{M_{\\text{X}}}{16}} = 3$. Write $M_{\\text{X}} = 16k^2$, so $y = \\dfrac3k$. <b>Mean:</b> $\\dfrac{16y+16k^2}{y+1} = 35.2$. Multiply by $k(y+1) = 3+k$: $48+16k^3 = 35.2(3+k)$, so $k^3-2.2k-3.6 = 0$. $k = 2$ fits ($8-4.4-3.6 = 0$), and there is no other positive root. $M_{\\text{X}} = 16\\times4 = 64$, for example $\\ce{SO2}$.",
      "u": "g/mol",
      "tol": 1
     },
@@ -317,12 +317,12 @@
      "tol": 0.06
     },
     {
-     "t": "At 300 K the vapour is compressed slowly from a very large volume. At what volume does the first drop of liquid appear?",
-     "n": 16.6,
-     "k": "0.100*0.08314*300/0.150",
-     "e": "Liquid appears when the pressure of the vapour reaches the vapour pressure. All of X is still vapour at that moment: $V = \\dfrac{nRT}{P} = \\dfrac{0.100\\times0.08314\\times300}{0.150} = 16.6\\ \\text{L}$.",
-     "u": "L",
-     "tol": 0.1,
+     "t": "At 300 K the volume is slowly reduced from 20.0 L to 10.0 L. By how many kilojoules does the enthalpy of X fall? ($R = 8.314\\ \\text{J K}^{-1}\\,\\text{mol}^{-1}$)",
+     "n": 1.17,
+     "k": "(0.100-0.150*10.0/(0.08314*300))*8.314*math.log(4)/(1/300-1/340)/1000",
+     "e": "<b>Is there liquid?</b> The first drop comes when the vapour reaches 0.150 bar, at $V = \\dfrac{0.100\\times0.08314\\times300}{0.150} = 16.6\\ \\text{L}$. So at 20.0 L all is vapour, and at 10.0 L some is liquid. <b>How much?</b> The vapour stays at 0.150 bar: $n = \\dfrac{0.150\\times10.0}{0.08314\\times300} = 0.0601\\ \\text{mol}$. Liquid: $0.100-0.0601 = 0.0399\\ \\text{mol}$. <b>Enthalpy of vaporisation</b> from the two vapour pressures: $\\Delta_{\\text{vap}}H = \\dfrac{8.314\\times\\ln4}{1/300-1/340} = 2.94\\times10^4\\ \\text{J mol}^{-1}$. <b>Together:</b> the enthalpy of an ideal vapour doesn't change at constant temperature, so only condensing counts: $0.0399\\times29.4 = 1.17\\ \\text{kJ}$.",
+     "u": "kJ",
+     "tol": 0.02,
      "p": "A cylinder with a piston holds 0.100 mol of a pure substance X and nothing else. X can be liquid or vapour. Its vapour pressure is 0.150 bar at 300 K and 0.600 bar at 340 K. The vapour is ideal, the volume of the liquid can be neglected, and the enthalpy of vaporisation is constant. $R = 0.08314\\ \\text{L bar K}^{-1}\\,\\text{mol}^{-1}$.",
      "pn": 3
     },
@@ -350,7 +350,7 @@
      "tol": 0.02
     },
     {
-     "t": "The curves show the speeds of three noble gases P, Q and R at 400 K. The top of Q is at $\\sqrt2$ times the speed of the top of P. Which statements are right? <b>Tick all that apply.</b>",
+     "t": "The curves show the speeds of three gases P, Q and R, each made of single atoms, at 400 K. The top of Q is at $\\sqrt2$ times the speed of the top of P. Which statements are right? <b>Tick all that apply.</b>",
      "o": [
       "The molar mass of Q is half that of P",
       "At 800 K the curve of P would be exactly the one that Q has now",

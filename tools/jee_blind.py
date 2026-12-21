@@ -2,13 +2,13 @@
 
     python3 tools/jee_blind.py class11/math/1.sets OUTDIR
 
-Writes OUTDIR/<class>_<subject>_<ch>_questions.md and _key.json (the test keys, for the orchestrator)."""
+Writes OUTDIR/<class>_<subject>_<ch>_questions.md and OUTDIR/keys/..._key.json (the test keys, opened only in phase 2)."""
 import json, os, random, re, sys
 rel, O = sys.argv[1], sys.argv[2]
 cls, sub, name = rel.split("/")
 tag = f"{cls}_{sub}_{name.split('.')[0]}"
 n, t = f"content/{rel}.md", f"content/{cls}/{'tests' if sub == 'math' else sub + '-tests'}/{name}.json"
-os.makedirs(O, exist_ok=True)
+os.makedirs(f'{O}/keys', exist_ok=True)
 if True:
     rnd=random.Random(7); out=[f'# {tag}: questions only\n\n## PART A: tests\n']; key=[]
     for ti,T in enumerate(json.load(open(t))['tests'],1):
@@ -36,5 +36,5 @@ if True:
         elif skip and not l.startswith('>'): skip=False
         if keep and not skip: out.append(l)
     open(f'{O}/{tag}_questions.md','w').write(re.sub(r'\n{3,}','\n\n','\n'.join(out)))
-    json.dump(key,open(f'{O}/{tag}_key.json','w'))
+    json.dump(key,open(f'{O}/keys/{tag}_key.json','w'))
     txt=open(f'{O}/{tag}_questions.md').read(); print(tag,len(txt.split()),'words; leaks:',txt.count('Answer:'))

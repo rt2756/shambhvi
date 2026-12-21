@@ -4,15 +4,13 @@
 first unticked item under *Progress*. Tick it when done, with the date, and add anything a later session must know to
 *Learnings*. `PLAN.md` covers classes 2–10 only.
 
-## Resume here (written 2026-12-16, for a new main session)
+## Resume here (written 2026-12-22, for a new main session)
 
-**State.** Rounds 1 and 2 are written, committed and on `main`. Nothing is running and nothing is scheduled.
+**State.** Rounds 1 and 2 are written, reviewed and corrected. Nothing is running and nothing is scheduled.
 
-**Next, in this order**
-1. Blind-review the two unreviewed chapters, class 11 **Physics 7 Gravitation** and class 11 **Chemistry ★10 States of Matter**. Make the corrections,
-   tick them in §6 and set round 2 to ✅.
-2. Propose round 3 (next block in the order of §6, about three chapters for each subject), write its "points for each chapter", and **wait for the
-   user's go-ahead**. Then run it as below.
+**Next**
+1. Round 3 is **proposed** below (table and points in *D. Full run*). **Wait for the user's go-ahead**, then run it as described here.
+2. After round 3: propose round 4 in the same way.
 
 **How a round runs.** You are the orchestrator.
 1. *Before:* call `get_usage`. Work in a worktree of an up-to-date `main`. Run `preview_start` with the name `static` (port 8000).
@@ -22,8 +20,8 @@ first unticked item under *Progress*. Tick it when done, with the date, and add 
    The app refuses new sessions on a scheduled turn. Then put up cards and wait for the user's word.
 3. *While they write:* a child finishes one chapter with its Done note before the next. Review finished chapters straight away, at most **three
    reviewer agents at once**. Children do review fixes between chapters.
-4. *Review a chapter:* `python3 tools/jee_blind.py class11/physics/7.gravitation OUTDIR` makes the question paper and the key. Move the key to `OUTDIR/keys/`,
-   copy `tools/jee_reviewer.md` there as `REVIEWER.md`, and start one general-purpose agent. Tell it the TAG, the folder, the repo root, the two file
+4. *Review a chapter:* `python3 tools/jee_blind.py class11/physics/7.gravitation OUTDIR` makes the question paper, and the key in `OUTDIR/keys/`.
+   Copy `tools/jee_reviewer.md` there as `REVIEWER.md`, and start one general-purpose agent. Tell it the TAG, the folder, the repo root, the two file
    names, and what to look at hardest in that chapter. Save the report in `tmp/jee-progress/reviews/`.
 5. *Look at the figures yourself:* `tools/fig-sheet.html?dir=class11/physics/7&s=0` (then s=1, 2, ...), desktop size only.
 6. *Fix:* send the findings to the session that wrote the chapter, or make small corrections yourself, which costs less. Check each finding first; a
@@ -45,10 +43,10 @@ The books are in `/Users/ranjeet/Downloads/shambhvi/ncert_books/`.
 | A. Plan, decisions, source books | ✅ done 2026-12-15 |
 | B. Site setup | ✅ done 2026-12-15 |
 | C. Three sample chapters, then the user's approval | ✅ done 2026-12-15 |
-| D. Full run: the other 84 chapters, in rounds | 🔄 round 1 done, round 2 written (2 reviews left), 2026-12-16 |
+| D. Full run: the other 84 chapters, in rounds | 🔄 rounds 1 and 2 done, 2026-12-22; round 3 proposed |
 | E. Mock papers (about 5 Main, 3 Advanced) | ⬜ later |
 
-Chapters finished: **19 of 87** (74 NCERT + 13 JEE-only). Two more are written but not reviewed: Physics 7, Chemistry ★10.
+Chapters finished: **21 of 87** (74 NCERT + 13 JEE-only).
 
 ### B. Site setup
 - [x] Copy brought up to date with `main` (71 commits)
@@ -75,7 +73,26 @@ A session takes about three chapters, so one usage limit doesn't cut off too muc
 | Round | Maths | Physics | Chemistry | State |
 |---|---|---|---|---|
 | 1 | Class 11: 1, 2, 4 | Class 11: 1, 2, 3 | Class 11: 1, 2, 5 | ✅ 2026-12-16. All 9 blind-reviewed (360 of 360 test answers match; reports in `tmp/jee-progress/reviews/`), fixed, rechecked and committed; sessions archived |
-| 2 | Class 11: 5, 6, 7 | Class 11: 4, 6, 7 | Class 11: 6, 7, ★10 | ⏳ 2026-12-16: all 9 written, every script check passes, all figures looked at. **Reviewed (280 of 280 test answers match), fixed and rechecked:** Maths 5, 6, 7; Physics 4, 6; Chemistry 6, 7. **Still to review:** Physics 7, Chemistry ★10 (make the papers with `tools/jee_blind.py`; `tools/jee_reviewer.md`). All three sessions are archived, so the orchestrator (or a fresh session) makes those fixes. Committed 2026-12-16. **Paused: the user continues after the weekly limit resets (Friday 18 Dec, 08:30). Start with these two reviews; no round 3 before the user says so** |
+| 2 | Class 11: 5, 6, 7 | Class 11: 4, 6, 7 | Class 11: 6, 7, ★10 | ✅ 2026-12-22. All 9 blind-reviewed (360 of 360 test answers match), fixed and rechecked; sessions archived |
+| 3 | Class 11: 8; class 12: 1, 3 | Class 11: 8, 9, 10 | Class 12: 1, 2, 3 | ⬜ **proposed 2026-12-22, waits for the user's go-ahead** |
+
+**Round 3, points for each chapter** (besides §9). Physics ★15 waits until Waves and Heat are written, because its experiments use them.
+- **Maths 8 Sequences and Series (class 11):** AM ≥ GM with proof and its equality case; sums of n, n², n³ (Advanced names them), telescoping and
+  arithmetic-geometric series. Infinite GP only for |r| < 1, and say why.
+- **Maths 1 Relations and Functions (class 12):** class 11 Ch 2 points here, so teach one-one, onto, composition, inverse and equivalence relations, and how to
+  count one-one functions, onto functions and equivalence relations. Don't repeat class 11 Ch 2.
+- **Maths 3 Matrices (class 12):** elementary row and column operations are Advanced. AB ≠ BA and AB = O without A or B zero, each with an example. Leave
+  determinants to Ch 4.
+- **Physics 8 Mechanical Properties of Solids:** true limits of Hooke's law; stress is not a vector; energy in a stretched wire; a wire under its own weight.
+- **Physics 9 Mechanical Properties of Fluids:** state the conditions of Bernoulli's equation each time (steady, no viscosity, along a streamline). Gauge and
+  absolute pressure. Drop, bubble and capillary rise. Advanced leaves out Poiseuille's equation.
+- **Physics 10 Thermal Properties of Matter:** Kirchhoff's, Wien's and Stefan's laws are Advanced. Newton's cooling only for small differences. Keep kelvin and
+  Celsius differences apart. Series and parallel conduction.
+- **Chemistry 1 Solutions (class 12):** molality against molarity on heating; van 't Hoff factor with its degree of dissociation or association; Raoult's law and
+  deviations explained by forces. Vapour pressure must match class 11 ★10.
+- **Chemistry 2 Electrochemistry (class 12):** one sign convention (reduction potentials), n in the Nernst equation checked against the equation. Match ΔG and K in
+  class 11 Ch 5 and 6, and don't repeat the electrode part of class 11 Ch 7. Units of conductivity.
+- **Chemistry 3 Chemical Kinetics (class 12):** rate of reaction against rate of one substance (which k is meant); order is found by experiment; pseudo-first order.
 
 **Round 2, points for each chapter** (besides §9):
 - **Physics 4 Laws of Motion:** pulleys and constraints, friction (two-block problems), level and banked roads, pseudo forces. Every free-body
@@ -390,13 +407,13 @@ Numbers are NCERT chapter numbers; ★ = JEE-only chapter. When a chapter is fin
 | Maths | Calculus | 12 | 5, 6, 7, 8, 9 |
 | Maths | Vectors and 3D | 11 | 10, 11 |
 | Maths | Statistics and probability | 13, 14 | 13 |
-| Physics | Mechanics | 1 ✅, 2 ✅, 3 ✅, 4 ✅, 5 ✅, 6 ✅, 7, 8, 9, ★15 | none |
+| Physics | Mechanics | 1 ✅, 2 ✅, 3 ✅, 4 ✅, 5 ✅, 6 ✅, 7 ✅, 8, 9, ★15 | none |
 | Physics | Heat | 10, 11, 12 | none |
 | Physics | Oscillations and waves | 13, 14 | none |
 | Physics | Electricity and magnetism | none | 1, 2, 3, 4, 5, 6, 7, 8 |
 | Physics | Optics | none | 9, 10 |
 | Physics | Modern physics | none | 11, 12, 13, 14, ★15 |
-| Chemistry | Physical | 1 ✅, 2 ✅, 5 ✅, 6 ✅, 7 ✅, ★10 | 1, 2, 3, ★13, ★14 |
+| Chemistry | Physical | 1 ✅, 2 ✅, 5 ✅, 6 ✅, 7 ✅, ★10 ✅ | 1, 2, 3, ★13, ★14 |
 | Chemistry | Inorganic | 3, 4, ★11, ★12, ★13 | 4, 5, ★11, ★15 |
 | Chemistry | Organic | 8, 9 | 6 ✅, 7, 8, 9, 10, ★12, ★16, ★17 |
 
@@ -543,3 +560,9 @@ already running on port 8000 and leave it running. Anything you can't settle goe
   (acid "raises" pH); one letter with two meanings; a book value that our own worked example contradicts (lime water).
 - Easier than the rest of Level 4, worth replacing some day: Maths 7 Q6, Chemistry 7 Q5 and Q10.
 - Unused figures to delete with their drawing lines: `class11/physics/2/test_vx.svg`, `class11/math/5/test_fg.svg`.
+- 2026-12-22, last two reviews of round 2. Mistakes to look for: a right result with a false reason ("V is large, so b can be dropped": both corrections shrink
+  alike); an everyday example that has another cause (air currents, not diffusion, carry a smell); "the energy would become positive" when a conserved quantity
+  forbids it (slowly falling G); a statement for circles used for every orbit; energy and force mixed up (1/r⁶ is the energy).
+- `render-check.html` "page too wide" used to name a clipped root sign instead of the culprit. Fixed: it now skips svg and MathML. A long inline formula after a
+  long sentence is the usual cause; split the sentence.
+- Differs from the book, Physics 7: with slowly falling G the Earth's orbit grows but the Earth never leaves (the Exemplar key says that it does).
