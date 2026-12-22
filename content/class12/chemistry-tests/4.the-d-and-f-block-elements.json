@@ -1,0 +1,411 @@
+{
+ "title": "4. The d- and f-Block Elements",
+ "tests": [
+  {
+   "q": [
+    {
+     "t": "Which of these d-block elements is <b>not</b> a transition element?",
+     "o": [
+      "cadmium",
+      "silver",
+      "scandium",
+      "copper"
+     ],
+     "e": "Cadmium is $4\\text{d}^{10}\\,5\\text{s}^2$, and $\\ce{Cd^2+}$ is still $4\\text{d}^{10}$: the d subshell is never incomplete. Scandium has one d electron as an atom. $\\ce{Cu^2+}$ and $\\ce{Ag^2+}$ are $\\text{d}^9$."
+    },
+    {
+     "t": "What is the configuration of $\\ce{Fe^2+}$?",
+     "o": [
+      "$[\\text{Ar}]\\,3\\text{d}^6$",
+      "$[\\text{Ar}]\\,3\\text{d}^4\\,4\\text{s}^2$",
+      "$[\\text{Ar}]\\,3\\text{d}^5\\,4\\text{s}^1$",
+      "$[\\text{Ar}]\\,3\\text{d}^5$"
+     ],
+     "e": "The atom is $3\\text{d}^6\\,4\\text{s}^2$. The 4s electrons are the outer ones and leave first. $3\\text{d}^5$ is $\\ce{Fe^3+}$."
+    },
+    {
+     "t": "What is the spin-only magnetic moment of $\\ce{Ni^2+}$ ($Z=28$)?",
+     "n": 2.83,
+     "k": "math.sqrt(2*4)",
+     "e": "$28-18-2 = 8$ d electrons in five orbitals: three pairs and 2 unpaired. $\\mu = \\sqrt{2\\times4} = 2.83\\ \\text{BM}$.",
+     "u": "BM",
+     "tol": 0.02
+    },
+    {
+     "t": "Which element of the 3d series shows the largest number of oxidation states?",
+     "o": [
+      "manganese",
+      "scandium",
+      "zinc",
+      "copper"
+     ],
+     "e": "Mn is $3\\text{d}^5\\,4\\text{s}^2$: seven electrons that can be lost or shared one by one, +2 to +7. Scandium has only +3, zinc only +2, copper +1 and +2."
+    },
+    {
+     "t": "A solution of $\\ce{K2Cr2O7}$ is made alkaline. What do you see, and why?",
+     "o": [
+      "Orange turns yellow, because $\\ce{CrO4^2-}$ forms.",
+      "Orange turns green, because $\\ce{Cr^3+}$ forms.",
+      "Yellow turns orange, because $\\ce{Cr2O7^2-}$ forms.",
+      "Nothing changes, because no electrons are moved."
+     ],
+     "e": "$\\ce{Cr2O7^2- + 2OH- -> 2CrO4^2- + H2O}$. The oxidation state stays +6. Green $\\ce{Cr^3+}$ would need a reducing agent."
+    },
+    {
+     "t": "How many electrons does one $\\ce{MnO4-}$ ion take up in <b>acidic</b> solution?",
+     "n": 5,
+     "k": "7-2",
+     "e": "Mn goes from +7 to +2 in $\\ce{Mn^2+}$: 5 electrons. $\\ce{MnO4- + 8H+ + 5e- -> Mn^2+ + 4H2O}$."
+    },
+    {
+     "t": "What is the most common oxidation state of the lanthanoids?",
+     "o": [
+      "+3",
+      "+2",
+      "+4",
+      "+1"
+     ],
+     "e": "All lanthanoids lose the two 6s electrons and one more. +2 (Eu, Yb) and +4 (Ce) are exceptions, and these ions tend to go back to +3."
+    },
+    {
+     "t": "Why do zirconium and hafnium have nearly the same atomic radius?",
+     "o": [
+      "The 4f electrons before Hf shield badly, and this contraction cancels the extra shell.",
+      "They stand in the same period.",
+      "Hafnium has fewer electrons than zirconium.",
+      "Both have full d subshells."
+     ],
+     "e": "This is the lanthanoid contraction. Zr is in the 4d row, Hf in the 5d row. Normally the extra shell would make Hf larger."
+    },
+    {
+     "t": "Which ion is colourless in water?",
+     "o": [
+      "$\\ce{Zn^2+}$",
+      "$\\ce{Ni^2+}$",
+      "$\\ce{Cu^2+}$",
+      "$\\ce{Co^2+}$"
+     ],
+     "e": "$\\ce{Zn^2+}$ is $3\\text{d}^{10}$: no free place for a jump between d orbitals. $\\ce{Ni^2+}$ is green, $\\ce{Cu^2+}$ blue, $\\ce{Co^2+}$ pink."
+    },
+    {
+     "t": "What is the catalyst of the contact process for sulphuric acid?",
+     "o": [
+      "$\\ce{V2O5}$",
+      "finely divided iron",
+      "nickel",
+      "$\\ce{TiCl4}$ with $\\ce{Al(CH3)3}$"
+     ],
+     "e": "$\\ce{V2O5}$ helps to oxidise $\\ce{SO2}$ to $\\ce{SO3}$. Iron is used for ammonia, nickel for hydrogenation, and the titanium system for polythene."
+    }
+   ]
+  },
+  {
+   "q": [
+    {
+     "t": "In the 3d series, where does the <b>second</b> ionisation enthalpy have peaks above the general trend?",
+     "o": [
+      "at Cr and Cu",
+      "at Mn and Zn",
+      "at Fe and Zn",
+      "at Sc and Mn"
+     ],
+     "e": "$\\ce{Cr+}$ is $3\\text{d}^5$ and $\\ce{Cu+}$ is $3\\text{d}^{10}$: the second electron must come from this 3d subshell. In Mn and Zn it still comes from 4s. They peak in the <b>third</b> value."
+    },
+    {
+     "t": "Copper doesn't dissolve in dilute sulphuric acid. Which statement explains this best?",
+     "o": [
+      "Atomisation and ionisation cost more than the hydration of $\\ce{Cu^2+}$ can pay back.",
+      "The hydration enthalpy of $\\ce{Cu^2+}$ is close to zero.",
+      "$E^\\circ(\\ce{Cu^2+}/\\ce{Cu})$ is negative.",
+      "Copper is covered by a dense oxide layer that no acid can attack."
+     ],
+     "e": "$339+745+1958 = 3042$ against $-2121\\ \\text{kJ mol}^{-1}$: a large sum is left to pay, and $E^\\circ = +0.34$ V. The hydration enthalpy is in fact among the most negative of the row."
+    },
+    {
+     "t": "Which equation shows a disproportionation?",
+     "o": [
+      "$\\ce{3MnO4^2- + 4H+ -> 2MnO4- + MnO2 + 2H2O}$",
+      "$\\ce{2CrO4^2- + 2H+ -> Cr2O7^2- + H2O}$",
+      "$\\ce{MnO2 + 4HCl -> MnCl2 + Cl2 + 2H2O}$",
+      "$\\ce{2Fe^3+ + 2I- -> 2Fe^2+ + I2}$"
+     ],
+     "e": "Mn(VI) goes to +7 <b>and</b> to +4. In the chromate equation Cr stays +6. In the other two, one element is reduced and a different one is oxidised."
+    },
+    {
+     "t": "How many moles of $\\ce{K2Cr2O7}$ oxidise 0.90 mol of $\\ce{Sn^2+}$ to $\\ce{Sn^4+}$ in acid?",
+     "n": 0.3,
+     "k": "0.90*2/6",
+     "e": "$0.90\\times2 = 1.80$ mol of electrons are given. Each $\\ce{Cr2O7^2-}$ takes 6: $\\dfrac{1.80}{6} = 0.30$ mol.",
+     "u": "mol",
+     "tol": 0.005
+    },
+    {
+     "t": "The graph shows the third ionisation enthalpies of six neighbours P to U in the 3d series. Which element is Q?",
+     "o": [
+      "Mn",
+      "Cr",
+      "Fe",
+      "Cu"
+     ],
+     "e": "The third value rises along the row with one peak in the middle, followed by a drop. Taking an electron from $\\text{d}^5$ ($\\ce{Mn^2+}$) costs exchange energy. From $\\text{d}^6$ ($\\ce{Fe^2+}$) it is easier. So Q = Mn and R = Fe.",
+     "img": "assets/img/class12/chemistry/4/t_third.svg",
+     "alt": "Third ionisation enthalpies of P to U: rise from P to Q, drop to R, then a steady rise to U"
+    },
+    {
+     "t": "Why is $\\ce{KMnO4}$ purple, although Mn(VII) has no d electrons?",
+     "o": [
+      "Light moves an electron from oxygen to manganese.",
+      "An electron jumps between two d orbitals of manganese.",
+      "An electron jumps between 4f orbitals.",
+      "The $\\ce{K+}$ ion takes in green light."
+     ],
+     "e": "This is charge transfer. Without a d electron no d–d jump is possible. $\\ce{K+}$ is colourless, as KCl shows."
+    },
+    {
+     "t": "Which acid is used for titrations with $\\ce{KMnO4}$, and why?",
+     "o": [
+      "dilute $\\ce{H2SO4}$, because it is neither oxidised by $\\ce{KMnO4}$ nor oxidises the sample",
+      "dilute HCl, because chloride speeds up the reaction",
+      "dilute $\\ce{HNO3}$, because it helps to oxidise the sample",
+      "no acid, because $\\ce{Mn^2+}$ forms best in alkali"
+     ],
+     "e": "Permanganate oxidises $\\ce{Cl-}$ to $\\ce{Cl2}$. Nitric acid is itself an oxidant. In alkaline or neutral solution $\\ce{MnO4^2-}$ or $\\ce{MnO2}$ forms, not $\\ce{Mn^2+}$."
+    },
+    {
+     "t": "Tick <b>all</b> correct statements about interstitial compounds of transition metals.",
+     "o": [
+      "They are harder than the pure metal.",
+      "They conduct electricity.",
+      "They melt higher than the pure metal.",
+      "They are chemically very reactive."
+     ],
+     "e": "Small atoms in the gaps add bonds and block the sliding layers, so the solid gets harder and melts higher. The mobile electrons stay. Chemically these compounds are inert.",
+     "m": 3
+    },
+    {
+     "t": "Which pair of ions has the same number of unpaired electrons as free ions?",
+     "o": [
+      "$\\ce{Cr^3+}$ and $\\ce{Co^2+}$",
+      "$\\ce{Fe^2+}$ and $\\ce{Fe^3+}$",
+      "$\\ce{Mn^2+}$ and $\\ce{Cr^2+}$",
+      "$\\ce{Ti^3+}$ and $\\ce{V^3+}$"
+     ],
+     "e": "$\\ce{Cr^3+}$ is $\\text{d}^3$ and $\\ce{Co^2+}$ is $\\text{d}^7$: both have 3 unpaired. The others: 4 and 5; 5 and 4; 1 and 2."
+    },
+    {
+     "t": "Which oxide of chromium dissolves both in acids and in alkalis?",
+     "o": [
+      "$\\ce{Cr2O3}$",
+      "CrO",
+      "$\\ce{CrO3}$",
+      "none of them"
+     ],
+     "e": "With a rising oxidation state the oxides go from basic (CrO, +2) over amphoteric ($\\ce{Cr2O3}$, +3) to acidic ($\\ce{CrO3}$, +6)."
+    }
+   ]
+  },
+  {
+   "q": [
+    {
+     "t": "25.0 mL of an oxalic acid solution needs 20.0 mL of 0.0200 M $\\ce{KMnO4}$ in acid. What is its concentration?",
+     "n": 0.04,
+     "k": "20.0*0.0200*5/2/25.0",
+     "e": "$20.0\\times0.0200 = 0.400$ mmol of $\\ce{MnO4-}$ takes $5\\times0.400 = 2.00$ mmol of electrons. Each oxalic acid gives 2: 1.00 mmol in 25.0 mL is 0.0400 mol/L.",
+     "u": "mol/L",
+     "tol": 0.0005
+    },
+    {
+     "t": "From $E^\\circ(\\ce{Mn^2+}/\\ce{Mn}) = -1.18$ V and $E^\\circ(\\ce{Mn^3+}/\\ce{Mn^2+}) = +1.57$ V, find $E^\\circ(\\ce{Mn^3+}/\\ce{Mn})$.",
+     "n": -0.26,
+     "k": "(2*(-1.18)+1.57)/3",
+     "e": "Add $nE^\\circ$: $2\\times(-1.18)+1\\times1.57 = -0.79$. Divide by 3 electrons: $-0.26$ V. Adding the $E^\\circ$ values themselves would be wrong.",
+     "u": "V",
+     "tol": 0.01
+    },
+    {
+     "t": "A solid gives a red-brown vapour with $\\ce{K2Cr2O7}$ and concentrated $\\ce{H2SO4}$. In NaOH the vapour gives a yellow solution. What does this prove?",
+     "o": [
+      "The solid contains chloride.",
+      "The solid contains bromide.",
+      "The solid contains iodide.",
+      "The solid contains nitrate."
+     ],
+     "e": "The vapour is chromyl chloride, $\\ce{CrO2Cl2}$, and NaOH turns it into yellow $\\ce{CrO4^2-}$. Bromide would give $\\ce{Br2}$: also a red-brown vapour, but it leaves an almost colourless solution in NaOH. Iodide gives violet $\\ce{I2}$, and nitrate no chromium compound."
+    },
+    {
+     "t": "Tick <b>all</b> ions with the configuration $4\\text{f}^7$.",
+     "o": [
+      "$\\ce{Eu^2+}$",
+      "$\\ce{Gd^3+}$",
+      "$\\ce{Tb^4+}$",
+      "$\\ce{Eu^3+}$"
+     ],
+     "e": "Count from xenon (54): Eu 63: $63-54-2 = 7$. Gd 64: $64-54-3 = 7$. Tb 65: $65-54-4 = 7$. $\\ce{Eu^3+}$ has 6.",
+     "m": 3
+    },
+    {
+     "t": "1 mol of $\\ce{KMnO4}$ is reduced by just enough sodium sulphite in neutral solution. The brown solid is filtered off, washed and dissolved in dilute sulphuric acid with just enough oxalic acid. In which ratio were sulphite and oxalic acid used (in moles)?",
+     "o": [
+      "3 : 2",
+      "5 : 2",
+      "1 : 1",
+      "2 : 3"
+     ],
+     "e": "Neutral: Mn(VII) becomes $\\ce{MnO2}$ and takes 3 electrons. Each $\\ce{SO3^2-}$ gives 2, so 1.5 mol. Acid: $\\ce{MnO2}$ becomes $\\ce{Mn^2+}$ and takes 2 more. Each oxalic acid gives 2, so 1 mol. $1.5:1 = 3:2$. Together the two steps make up the 5 electrons that permanganate takes in acid at once."
+    },
+    {
+     "t": "Why is $\\ce{Ce^4+}$ a good oxidant in water, although it has the configuration of xenon?",
+     "o": [
+      "The change to $\\ce{Ce^3+}$ is favoured by the sum of all enthalpies, whatever the configuration.",
+      "$\\ce{Ce^4+}$ has an unpaired electron that it wants to pair.",
+      "$\\ce{Ce^3+}$ is $4\\text{f}^7$.",
+      "$\\ce{Ce^4+}$ is much larger than $\\ce{Ce^3+}$."
+     ],
+     "e": "A noble gas configuration makes +4 <b>possible</b>. But the fourth ionisation enthalpy is high, and in water +3 is the best state of the lanthanoids. $\\ce{Ce^4+}$ has no unpaired electron, $\\ce{Ce^3+}$ is $4\\text{f}^1$, and the ion with the higher charge is the smaller one."
+    },
+    {
+     "t": "How many grams of $\\ce{K2Cr2O7}$ ($M=294$ g/mol) set free 0.0300 mol of $\\ce{I2}$ from acidified KI?",
+     "n": 2.94,
+     "k": "0.0300*2/6*294",
+     "e": "$\\ce{Cr2O7^2- + 14H+ + 6I- -> 2Cr^3+ + 3I2 + 7H2O}$: 3 mol of $\\ce{I2}$ for each mole. $\\dfrac{0.0300}{3} = 0.0100$ mol, and $0.0100\\times294 = 2.94$ g.",
+     "u": "g",
+     "tol": 0.03
+    },
+    {
+     "t": "What is the correct order of oxidising power in acid?",
+     "o": [
+      "$\\ce{MoO4^2-}<\\ce{Cr2O7^2-}<\\ce{MnO4-}$",
+      "$\\ce{Cr2O7^2-}<\\ce{MoO4^2-}<\\ce{MnO4-}$",
+      "$\\ce{MnO4-}<\\ce{Cr2O7^2-}<\\ce{MoO4^2-}$",
+      "$\\ce{MoO4^2-}<\\ce{MnO4-}<\\ce{Cr2O7^2-}$"
+     ],
+     "e": "Down a d-group the highest state gets more stable, so Mo(VI) oxidises less than Cr(VI). Along the period the highest state gets less stable: 1.33 V for dichromate, 1.52 V for permanganate."
+    },
+    {
+     "t": "For which of these ions is the measured magnetic moment clearly <b>larger</b> than the spin-only value?",
+     "o": [
+      "$\\ce{Co^2+}$",
+      "$\\ce{Cr^3+}$",
+      "$\\ce{Mn^2+}$",
+      "$\\ce{Zn^2+}$"
+     ],
+     "e": "In $\\ce{Co^2+}$ in water a part of the orbital motion survives: 4.4 to 5.2 BM against 3.87. $\\text{d}^3$ in an octahedron and $\\text{d}^5$ have one electron in each orbital of a set, so there is no orbital part. $\\ce{Zn^2+}$ has no unpaired electron at all."
+    },
+    {
+     "t": "$\\ce{K2MnO4}$ is dissolved in water, and $\\ce{CO2}$ is passed through. What happens?",
+     "o": [
+      "The green solution turns purple and a brown solid forms.",
+      "The green solution turns colourless.",
+      "The purple solution turns green.",
+      "Nothing: carbon dioxide isn't an oxidant."
+     ],
+     "e": "$\\ce{CO2}$ makes the solution slightly acidic. That is enough: $\\ce{3MnO4^2- + 4H+ -> 2MnO4- + MnO2 + 2H2O}$. No oxidant is needed, because manganate oxidises itself. Colourless $\\ce{Mn^2+}$ would need a reducing agent."
+    }
+   ]
+  },
+  {
+   "q": [
+    {
+     "t": "What is $E^\\circ(\\ce{M^3+}/\\ce{M^2+})$?",
+     "n": -0.6,
+     "k": "-1.6-(-1.0)",
+     "e": "Slope from 2 to 3: $\\dfrac{-1.6-(-1.0)}{3-2} = -0.6$ V.",
+     "u": "V",
+     "tol": 0.01,
+     "p": "The diagram shows $nE^\\circ$ for an <b>imagined</b> metal M in acid (pH 0). Here $n$ is the oxidation number, and $nE^\\circ$ belongs to the change between the metal and that state. The slope between two points is the $E^\\circ$ of that couple. For comparison: $E^\\circ(\\ce{O2}/\\ce{H2O}) = 1.23$ V.",
+     "pn": 3,
+     "pimg": "assets/img/class12/chemistry/4/t_frost.svg",
+     "palt": "Diagram for a metal M: oxidation number 0 at 0.0, 2 at minus 1.0, 3 at minus 1.6, 4 at 0.6 and 5 at 1.4 volts"
+    },
+    {
+     "t": "Tick <b>all</b> correct statements about M at pH 0 (standard conditions).",
+     "o": [
+      "$\\ce{M^2+}$ frees hydrogen from the acid.",
+      "M(IV) disproportionates into M(III) and M(V).",
+      "$\\ce{M^3+}$ is the most stable state.",
+      "$\\ce{M^2+}$ disproportionates into M and $\\ce{M^3+}$."
+     ],
+     "e": "$E^\\circ(\\ce{M^3+}/\\ce{M^2+}) = -0.6$ V is below 0, so $\\ce{H+}$ oxidises $\\ce{M^2+}$. The middle of the line from M(III) to M(V) is $\\dfrac{-1.6+1.4}{2} = -0.1$. M(IV) lies above it at 0.6: it disproportionates. The lowest point is $\\ce{M^3+}$. The line from M to $\\ce{M^3+}$ has the height $\\dfrac23\\times(-1.6) = -1.07$ at 2. $\\ce{M^2+}$ lies at −1.0, slightly above. So it disproportionates as well: <b>all four</b> are correct.",
+     "m": 4
+    },
+    {
+     "t": "Which statement about M(IV) and M(V) at pH 0 is correct?",
+     "o": [
+      "M(IV) can oxidise water, M(V) turning into M(IV) can't.",
+      "M(V) turning into M(IV) can oxidise water, M(IV) can't.",
+      "Both can oxidise water when they lose one step.",
+      "Neither can oxidise water when it loses one step."
+     ],
+     "e": "M(IV) to $\\ce{M^3+}$: slope $0.6-(-1.6) = 2.2$ V, more than 1.23 V. M(V) to M(IV): $1.4-0.6 = 0.8$ V, less than 1.23 V. So the higher state isn't always the stronger oxidant in its first step. (Whether it goes fast is a question of kinetics.)"
+    },
+    {
+     "t": "$\\ce{K2MnO4}$ and $\\ce{K2CrO4}$ form mixed crystals. A sample contains 0.0900 mol of the two anions in all. The paramagnetism of the sample is proportional to the average of $\\mu^2$ over all the anions. This average is found to be 1.20 $\\text{BM}^2$. The crystals are dissolved, and $\\ce{CO2}$ is passed in until all the manganate has reacted. How many moles of $\\ce{MnO2}$ form? (Use spin-only moments.)",
+     "n": 0.012,
+     "k": "1.20/3*0.0900/3",
+     "e": "$\\ce{CrO4^2-}$ is $\\text{d}^0$: $\\mu^2 = 0$. $\\ce{MnO4^2-}$ is $\\text{d}^1$: $\\mu^2 = 1\\times3 = 3$. If the share of manganate is $x$, then $3x = 1.20$ and $x = 0.40$: 0.0360 mol. In $\\ce{3MnO4^2- + 4H+ -> 2MnO4- + MnO2 + 2H2O}$ one third of the manganese becomes $\\ce{MnO2}$: 0.0120 mol. Chromium stays +6 and gives no solid.",
+     "u": "mol",
+     "tol": 0.0003
+    },
+    {
+     "t": "The 3d metal A dissolves in dilute HCl without air to a blue solution. Air turns it green. An excess of NaOH and then warm $\\ce{H2O2}$ turns it yellow. The $\\ce{H2O2}$ left over is boiled off. Tick <b>all</b> correct statements.",
+     "o": [
+      "The blue ion is a stronger reducing agent than $\\ce{Fe^2+}$.",
+      "The blue and the green ion have 4 and 3 unpaired electrons.",
+      "If the yellow solution is made acidic, it turns orange before anything is reduced.",
+      "The metal in the yellow ion has one d electron."
+     ],
+     "e": "A = chromium: $\\ce{Cr^2+}$ (blue, $\\text{d}^4$), $\\ce{Cr^3+}$ (green, $\\text{d}^3$), $\\ce{CrO4^2-}$ (yellow, $\\text{d}^0$). In water $\\ce{Cr^2+}$ is high-spin with 4 unpaired electrons. $E^\\circ$ is −0.41 V against +0.77 V for iron, so $\\ce{Cr^2+}$ reduces better. Acid gives orange $\\ce{Cr2O7^2-}$.",
+     "m": 3
+    },
+    {
+     "t": "Use enthalpies only: estimate $E^\\circ(\\ce{X^2+}/\\ce{X})$ for a metal X with the atomisation enthalpy 380, the ionisation enthalpies 700 and 1600 and the hydration enthalpy −1950 (all in $\\text{kJ mol}^{-1}$). One mole of electrons taken from the standard hydrogen electrode into the gas costs 428 $\\text{kJ}$. Take $F = 96500$ C/mol.",
+     "n": -0.65,
+     "k": "((380+700+1600-1950)-2*428)*1000/(2*96500)",
+     "e": "$\\ce{X(s) -> X^2+(aq) + 2e-(g)}$ costs $380+700+1600-1950 = 730$. The two electrons then reduce $\\ce{H+}$ and give back $2\\times428 = 856$. So $\\ce{X + 2H+ -> X^2+ + H2}$ has $\\Delta H = -126\\ \\text{kJ mol}^{-1}$. $E^\\circ_{\\text{cell}} \\approx \\dfrac{126000}{2\\times96500} = 0.65$ V. X is the anode, so $E^\\circ(\\ce{X^2+}/\\ce{X}) \\approx -0.65$ V.",
+     "u": "V",
+     "tol": 0.02
+    },
+    {
+     "t": "$\\ce{[Fe(H2O)6]^2+}$, $\\ce{Eu^2+}$ and $\\ce{MnO4^2-}$ have something in common in the way they react. Tick <b>all</b> correct statements.",
+     "o": [
+      "Each of the three can lose one electron to a strong oxidant such as $\\ce{Cl2}$.",
+      "Only $\\ce{MnO4^2-}$ disproportionates when acid is added.",
+      "$\\ce{Eu^2+}$ has the largest spin-only moment of the three.",
+      "The oxidation of each gives an ion with a half-filled subshell."
+     ],
+     "e": "$\\ce{Fe^2+}$ gives $\\ce{Fe^3+}$ (0.77 V), $\\ce{Eu^2+}$ gives $\\ce{Eu^3+}$ (−0.35 V), $\\ce{MnO4^2-}$ gives $\\ce{MnO4-}$ (0.56 V): all lie below chlorine (1.36 V). Unpaired electrons: 4, 7 and 1. Half-filled results only for $\\ce{Fe^3+}$ ($3\\text{d}^5$). $\\ce{Eu^3+}$ is $4\\text{f}^6$, and $\\ce{MnO4-}$ is $\\text{d}^0$. $\\ce{Fe^2+}$ and $\\ce{Eu^2+}$ would need the metal as the second product, which lies far too high.",
+     "m": 3
+    },
+    {
+     "t": "A solution of $\\ce{KMnO4}$ and $\\ce{K2MnO4}$ is divided into two equal halves. The first half is made weakly acidic with $\\ce{CO2}$. When all the manganate has reacted, 0.435 g of dry $\\ce{MnO2}$ ($M = 87.0$ g/mol) is filtered off. The second half is treated with an excess of oxalic acid in warm dilute sulphuric acid: 0.110 mol of $\\ce{CO2}$ comes from the oxalic acid, and all manganese ends as $\\ce{Mn^2+}$. How many millimoles of $\\ce{MnO4-}$ does the filtrate of the <b>first</b> half contain?",
+     "n": 20,
+     "k": "(110-4*3*0.435/87.0*1000)/5+2*0.435/87.0*1000",
+     "e": "First half: 5.00 mmol of $\\ce{MnO2}$ come from 15.0 mmol of $\\ce{MnO4^2-}$ ($\\ce{3MnO4^2- + 4H+ -> 2MnO4- + MnO2 + 2H2O}$), and 10.0 mmol of new $\\ce{MnO4-}$ form. Second half: oxalic acid gives one electron for each $\\ce{CO2}$, so 110 mmol of electrons. Mn(VI) takes 4 each: $15.0\\times4 = 60$. The other 50 go to Mn(VII), 5 each: 10.0 mmol. The filtrate holds $10.0+10.0 = 20.0$ mmol.",
+     "u": "mmol",
+     "tol": 0.3
+    },
+    {
+     "t": "Compare the couples $\\ce{Eu^3+}/\\ce{Eu^2+}$ and $\\ce{Mn^3+}/\\ce{Mn^2+}$. In both, the 2+ ion is half-filled. Yet $E^\\circ$ is −0.35 V for Eu and +1.57 V for Mn. Which reason fits the data? (Third ionisation enthalpies: Eu 2404, Mn 3260 $\\text{kJ mol}^{-1}$.)",
+     "o": [
+      "The third ionisation enthalpy of Eu is much lower, and the smaller hydration enthalpy of the larger $\\ce{Eu^3+}$ doesn't make up for it.",
+      "$\\ce{Eu^2+}$ has fewer exchange pairs than $\\ce{Mn^2+}$.",
+      "$\\ce{Eu^3+}$ is smaller than $\\ce{Mn^3+}$ and is hydrated more strongly.",
+      "$\\ce{Eu^3+}$ is $4\\text{f}^7$ and therefore more stable."
+     ],
+     "e": "Oxidising $\\ce{Mn^2+}$ costs 856 $\\text{kJ mol}^{-1}$ more in the gas. $\\ce{Mn^3+}$ (65 pm) is smaller than $\\ce{Eu^3+}$ (95 pm) and wins some of it back by hydration, but not all: the potential is still 1.92 V higher, about 185 $\\text{kJ mol}^{-1}$. $4\\text{f}^7$ has 21 exchange pairs, $3\\text{d}^5$ has 10. $\\ce{Eu^3+}$ is $4\\text{f}^6$."
+    },
+    {
+     "t": "An orange solution contains $\\ce{Cr2O7^2-}$ and $\\ce{CrO4^2-}$ in equilibrium at a fixed pH: $\\ce{2CrO4^2- + 2H+ <=> Cr2O7^2- + H2O}$. It is diluted with a buffer of the <b>same</b> pH to ten times its volume. Leave $\\ce{HCrO4-}$ out of account. Tick <b>all</b> correct statements.",
+     "o": [
+      "The share of chromium present as $\\ce{CrO4^2-}$ rises.",
+      "The ratio $[\\ce{Cr2O7^2-}]/[\\ce{CrO4^2-}]^2$ stays the same.",
+      "The total number of electrons that the chromium can take up in acid stays the same.",
+      "The ratio $[\\ce{Cr2O7^2-}]/[\\ce{CrO4^2-}]$ stays the same."
+     ],
+     "e": "At fixed pH, $\\dfrac{[\\ce{Cr2O7^2-}]}{[\\ce{CrO4^2-}]^2} = K[\\ce{H+}]^2$ is constant. If $[\\ce{CrO4^2-}]$ falls on dilution, then $\\dfrac{[\\ce{Cr2O7^2-}]}{[\\ce{CrO4^2-}]} = K[\\ce{H+}]^2[\\ce{CrO4^2-}]$ falls too: some dichromate splits, because two particles are made from one. Every Cr is +6 before and after and takes 3 electrons.",
+     "m": 3
+    }
+   ]
+  }
+ ]
+}

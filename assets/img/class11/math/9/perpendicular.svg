@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 501 283" width="501" height="283" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<g transform="translate(10.0,10.0)">
+<line x1="0.0" y1="218.4" x2="459.2" y2="218.4" stroke="#263238" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="459.2,218.4 451.9,215.1 451.9,221.7" fill="#263238"/>
+<line x1="155.7" y1="250.5" x2="431.0" y2="57.8" stroke="#1565c0" stroke-width="2.8" stroke-linecap="round"/>
+<line x1="230.5" y1="259.7" x2="63.5" y2="21.1" stroke="#c62828" stroke-width="2.8" stroke-linecap="round"/>
+<path d="M253.6,218.4 A52,52 0 0 0 244.2,188.6" fill="none" stroke="#1565c0" stroke-width="1.7"/>
+<path d="M285.6,218.4 A84,84 0 0 0 153.4,149.6" fill="none" stroke="#c62828" stroke-width="1.7"/>
+<polyline points="209.8,212.7 204.1,204.5 195.9,210.2" fill="none" stroke="#263238" stroke-width="1.4"/>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="459.2" y="240.0" font-size="15" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan font-family="Times New Roman, Times, serif" font-size="16.8" font-style="italic">x</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="262.6" y="204.4" font-size="15" fill="#1565c0" text-anchor="middle" xml:space="preserve"><tspan font-family="Times New Roman, Times, serif" font-size="16.8" font-style="italic">α</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="253.3" y="124.3" font-size="15" fill="#c62828" text-anchor="middle" xml:space="preserve"><tspan font-family="Times New Roman, Times, serif" font-size="16.8" font-style="italic">α</tspan><tspan font-family="Times New Roman, Times, serif" font-size="16.8"> + 90°</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="417.9" y="89.0" font-size="15" fill="#1565c0" text-anchor="start" xml:space="preserve"><tspan>slope </tspan><tspan font-family="Times New Roman, Times, serif" font-size="16.8" font-style="italic">m</tspan><tspan font-size="10.8" font-family="Times New Roman, Times, serif" dy="3.0">1</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="86.5" y="49.4" font-size="15" fill="#c62828" text-anchor="start" xml:space="preserve"><tspan>slope </tspan><tspan font-family="Times New Roman, Times, serif" font-size="16.8" font-style="italic">m</tspan><tspan font-size="10.8" font-family="Times New Roman, Times, serif" dy="3.0">2</tspan></text>
+</g>
+</svg>

@@ -4,13 +4,13 @@
 first unticked item under *Progress*. Tick it when done, with the date, and add anything a later session must know to
 *Learnings*. `PLAN.md` covers classes 2–10 only.
 
-## Resume here (written 2026-12-22, for a new main session)
+## Resume here (written 2026-12-23, for a new main session)
 
-**State.** Rounds 1 to 4 are written, reviewed and corrected. Nothing is running and nothing is scheduled.
+**State.** Rounds 1 to 5 are written, reviewed and corrected. Nothing is running and nothing is scheduled.
 
 **Next**
-1. Round 5 is **proposed** below (table and points in *D. Full run*). **Wait for the user's go-ahead**, then run it as described here.
-2. After round 5: propose round 6 in the same way.
+1. Round 6 is **proposed** below (table and points in *D. Full run*). **Wait for the user's go-ahead**, then run it as described here.
+2. After round 6: propose round 7 in the same way.
 
 **How a round runs.** You are the orchestrator.
 1. *Before:* call `get_usage`. Work in a worktree of an up-to-date `main`. Run `preview_start` with the name `static` (port 8000).
@@ -18,6 +18,8 @@ first unticked item under *Progress*. Tick it when done, with the date, and add 
 2. *Start:* three child sessions, one per subject, with `start_session`: "fresh", `use_worktree: false`, so that they share this worktree. The brief names the
    chapters, points to §9 and the approved sample, and gives the chapter points. Switch Remote Control on for each and confirm "on".
    The app refuses new sessions on a scheduled turn. Then put up cards and wait for the user's word.
+   It also refuses them from a project thread (round 5). There the project's coordinator starts the three writing threads, and only it can wake them: tell it each time a
+   fixes file is ready. Give the writers a common brief file and marker files (`tmp/jee-progress/ready/READY_TAG.md` when a chapter is written, `FIXED_TAG.md` when it is corrected).
 3. *While they write:* a child finishes one chapter with its Done note before the next. Review finished chapters straight away, at most **three
    reviewer agents at once**. Children do review fixes between chapters.
 4. *Review a chapter:* `python3 tools/jee_blind.py class11/physics/7.gravitation OUTDIR` makes the question paper, and the key in `OUTDIR/keys/`.
@@ -44,10 +46,10 @@ The books are in `/Users/ranjeet/Downloads/shambhvi/ncert_books/`.
 | A. Plan, decisions, source books | ✅ done 2026-12-15 |
 | B. Site setup | ✅ done 2026-12-15 |
 | C. Three sample chapters, then the user's approval | ✅ done 2026-12-15 |
-| D. Full run: the other 84 chapters, in rounds | 🔄 rounds 1 to 4 done, 2026-12-22; round 5 proposed |
+| D. Full run: the other 84 chapters, in rounds | 🔄 rounds 1 to 5 done, 2026-12-23; round 6 proposed |
 | E. Mock papers (about 5 Main, 3 Advanced) | ⬜ later |
 
-Chapters finished: **39 of 87** (74 NCERT + 13 JEE-only).
+Chapters finished: **48 of 87** (74 NCERT + 13 JEE-only).
 
 ### B. Site setup
 - [x] Copy brought up to date with `main` (71 commits)
@@ -77,7 +79,25 @@ A session takes about three chapters, so one usage limit doesn't cut off too muc
 | 2 | Class 11: 5, 6, 7 | Class 11: 4, 6, 7 | Class 11: 6, 7, ★10 | ✅ 2026-12-22. All 9 blind-reviewed (360 of 360 test answers match), fixed and rechecked; sessions archived |
 | 3 | Class 11: 8; class 12: 1, 3 | Class 11: 8, 9, 10 | Class 12: 1, 2, 3 | ✅ 2026-12-22. All 9 blind-reviewed (360 of 360 test answers match), fixed and rechecked |
 | 4 | Class 11: 3; class 12: 4, 12 | Class 11: 11, 12, 13 | Class 11: 3; class 12: ★13, ★14 | ✅ 2026-12-22. All 9 blind-reviewed (360 of 360 test answers match), fixed and rechecked |
-| 5 | Class 11: 9, 11; class 12: 2 | Class 11: 14, ★15; class 12: 1 | Class 11: 4; class 12: 4, 5 | ⬜ **proposed 2026-12-22, waits for the user's go-ahead** |
+| 5 | Class 11: 9, 11; class 12: 2 | Class 11: 14, ★15; class 12: 1 | Class 11: 4; class 12: 4, 5 | ✅ 2026-12-23. All 9 blind-reviewed (360 of 360 test answers match), fixed and rechecked |
+| 6 | Class 11: 12; class 12: 5, 6 | Class 12: 2, 3, 4 | Class 11: ★11, ★12; class 12: ★11 | ⬜ **proposed 2026-12-23, waits for the user's go-ahead** |
+
+**Round 6, points for each chapter** (besides §9). It starts Calculus, goes on with Electricity and magnetism, and does the main-group elements.
+- **Before the round:** look on jeeadv.ac.in for the JEE Advanced 2027 syllabus. All three Chemistry chapters depend on it. If it is out, save it in `ncert_books/jee/` and compare it with §3.
+- **Maths 12 Limits and Derivatives (class 11):** left and right limits first; proofs of sin x / x and of the exponential and logarithm limits, with their conditions. Derivative from first
+  principles. L'Hospital's rule is Advanced and belongs to class 12: point ahead, don't use it.
+- **Maths 5 Continuity and Differentiability (class 12):** continuous but not differentiable, with figures. Inverse trigonometric derivatives must use the branches of class 12 Ch 2.
+  Check both PDFs for the intermediate value property, Rolle's and Lagrange's theorems and L'Hospital's rule before labelling them. State the conditions each time.
+- **Maths 6 Application of Derivatives (class 12):** the test for the greatest value includes end points and points with no derivative. "Increasing" with f′ = 0 at single points. Tangents and
+  normals: check whether the current book still has them.
+- **Physics 2 Electrostatic Potential and Capacitance:** match signs and dipole direction with Ch 1. Say each time whether the battery stays connected. Lost energy when charge is shared.
+  Work done by the outer agent against work done by the field.
+- **Physics 3 Current Electricity:** one sign rule for Kirchhoff's laws, kept in every example. Drift speed against signal speed. Meter bridge and potentiometer: theory here if the syllabus names it,
+  the experiments in class 12 ★15.
+- **Physics 4 Moving Charges and Magnetism:** directions of every cross product asserted in the figure script. Ampere's law only with the symmetry stated. Cyclotron: check both PDFs.
+- **Chemistry ★11 Hydrogen and ★12 s-Block Elements (class 11):** JEE Advanced only, no NCERT chapter; the Exemplar units give the exercises. A source for every value. Match class 11 Ch 3 and 4.
+- **Chemistry ★11 p-Block Elements (class 12):** the largest chapter of the round. Main needs general trends, Advanced also preparation, properties and uses of named compounds. Write it last.
+  Structures of oxoacids and xenon compounds drawn by script, every equation balanced, match class 11 Ch 4 and class 12 Ch 4.
 
 **Round 5, points for each chapter** (besides §9). It finishes Trigonometry, Coordinate geometry, Mechanics, and Oscillations and waves.
 - **Maths 2 Inverse Trigonometric Functions (class 12):** principal value branches, each with its reason; when sin⁻¹(sin x) = x fails; conditions of every sum formula.
@@ -436,19 +456,19 @@ Numbers are NCERT chapter numbers; ★ = JEE-only chapter. When a chapter is fin
 | Subject | Block | Class 11 | Class 12 |
 |---|---|---|---|
 | Maths | Algebra | 1 ✅, 2 ✅, 4 ✅, 5 ✅, 6 ✅, 7 ✅, 8 ✅ | 1 ✅, 3 ✅, 4 ✅, 12 ✅ |
-| Maths | Trigonometry | 3 ✅ | 2 |
-| Maths | Coordinate geometry | 9, 10 ✅ | none |
+| Maths | Trigonometry | 3 ✅ | 2 ✅ |
+| Maths | Coordinate geometry | 9 ✅, 10 ✅ | none |
 | Maths | Calculus | 12 | 5, 6, 7, 8, 9 |
-| Maths | Vectors and 3D | 11 | 10, 11 |
+| Maths | Vectors and 3D | 11 ✅ | 10, 11 |
 | Maths | Statistics and probability | 13, 14 | 13 |
-| Physics | Mechanics | 1 ✅, 2 ✅, 3 ✅, 4 ✅, 5 ✅, 6 ✅, 7 ✅, 8 ✅, 9 ✅, ★15 | none |
+| Physics | Mechanics | 1 ✅, 2 ✅, 3 ✅, 4 ✅, 5 ✅, 6 ✅, 7 ✅, 8 ✅, 9 ✅, ★15 ✅ | none |
 | Physics | Heat | 10 ✅, 11 ✅, 12 ✅ | none |
-| Physics | Oscillations and waves | 13 ✅, 14 | none |
-| Physics | Electricity and magnetism | none | 1, 2, 3, 4, 5, 6, 7, 8 |
+| Physics | Oscillations and waves | 13 ✅, 14 ✅ | none |
+| Physics | Electricity and magnetism | none | 1 ✅, 2, 3, 4, 5, 6, 7, 8 |
 | Physics | Optics | none | 9, 10 |
 | Physics | Modern physics | none | 11, 12, 13, 14, ★15 |
 | Chemistry | Physical | 1 ✅, 2 ✅, 5 ✅, 6 ✅, 7 ✅, ★10 ✅ | 1 ✅, 2 ✅, 3 ✅, ★13 ✅, ★14 ✅ |
-| Chemistry | Inorganic | 3 ✅, 4, ★11, ★12, ★13 | 4, 5, ★11, ★15 |
+| Chemistry | Inorganic | 3 ✅, 4 ✅, ★11, ★12, ★13 | 4 ✅, 5 ✅, ★11, ★15 |
 | Chemistry | Organic | 8, 9 | 6 ✅, 7, 8, 9, 10, ★12, ★16, ★17 |
 
 ### Later — mock papers
@@ -622,3 +642,14 @@ already running on port 8000 and leave it running. Never call
 - Bond lengths Br-Br 228 pm and C-Br 194 pm in class 11 Chemistry Ch 3 have no source yet; the notes say "about".
 - Round 4, answers that differ from a book key are listed with reasons in each Done note. Examples: refrigerator 4.5 kJ/s (book 19); Exemplar Linear Programming 16, 17, 22, 31;
   Exemplar Oscillations: hand taken away 3.5 Hz (key 2.8), platform 885 N lowest and 95 N highest (key reversed), V-tube with sin 45°.
+- 2026-12-23, round 5. All 360 test answers matched, and every changed test question was solved again by the orchestrator. Mistakes to look for:
+  an **operator that loses answers** (taking the tangent of both sides loses angles of 90°); an estimate that can't tell two roots apart near the end of a range; "whole-number coordinates" when
+  negative ones count (write "integer"); a condition that four points on one line also pass; four equal sides in space without "flat"; "equal intercepts" when the line through the origin fits too;
+  one sentence that says a d electron shields badly and another that says it shields well; a "high" value that the chapter's own table shows as low (copper); the visible band taken for the splitting
+  when the ion has several d electrons; a right result for equal masses whose reason fails for unequal ones; a test for the answer that the right answer fails (field near a shell).
+- Figures of instruments: check how the thing works, not only whether it looks right. The small jaws of the vernier were drawn the wrong way round, and a force arrow was hidden behind a ball.
+- Level 4 and Level 3 still attract known questions with new numbers: round 5 replaced about 15. Search the distinctive questions of Level 2 and 3 too, not only Level 4.
+- Left for class 12 Physics ★15: Main experiments 10 to 18, and for Advanced the u-v method, Ohm's law, meter bridge and post office box.
+- Round 5, answers that differ from a book key are listed with reasons in each Done note. Examples: Physics 1 (class 12) exercises 1.17 and 1.18 have their keys swapped, 1.22 is 0.1 µC/m
+  (key 10), 1.23 is 1.9 × 10⁻¹⁰ N/C (key 1.9); Chemistry 4 (class 12) densities of Sc and Ti and the melting point of samarium; Chemistry 5, in-text 5.3 has no geometrical isomers;
+  Maths 11, equal opposite sides don't prove a parallelogram in space.

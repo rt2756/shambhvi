@@ -287,5 +287,14 @@
   "class11/math/3.trigonometric-functions.md": {"check": 51, "exercises": 52, "book": "3.1: 7, 3.2: 10, 3.3: 25, misc: 10"},
   "class11/chemistry/3.classification-of-elements-and-periodicity-in-properties.md": {"check": 63, "exercises": 40, "book": "40 end-of-chapter questions, all of them (parts kept together); 63 practice, with the Exemplar unit's questions"},
   "class11/physics/13.oscillations.md": {"check": 40, "exercises": 18, "book": "18 exercises = 18 answers; 29 board + 11 JEE practice"},
-  "class12/math/12.linear-programming.md": {"check": 51, "exercises": 10, "book": "12.1: 10"}
+  "class12/math/12.linear-programming.md": {"check": 51, "exercises": 10, "book": "12.1: 10"},
+  "class11/physics/14.waves.md": {"check": 38, "exercises": 19, "book": "28 board practice + 10 JEE practice; 19 end-of-chapter exercises"},
+  "class12/math/2.inverse-trigonometric-functions.md": {"check": 43, "exercises": 43, "book": "2.1: 14, 2.2: 15, misc: 14"},
+  "class11/chemistry/4.chemical-bonding-and-molecular-structure.md": {"check": 68, "exercises": 40, "book": "40 end-of-chapter exercises 4.1-4.40, all; 68 practice questions, 51 board (they cover the second problem set) and 17 JEE"},
+  "class11/physics/15.experimental-skills-1.md": {"check": 35, "exercises": 15, "book": "no school-book chapter: 35 practice questions and 15 exercises, all own"},
+  "class11/math/9.straight-lines.md": {"check": 45, "exercises": 70, "book": "9.1: 11, 9.2: 19, 9.3: 17, misc: 23"},
+  "class12/chemistry/4.the-d-and-f-block-elements.md": {"check": 78, "exercises": 38, "book": "practice questions (board and JEE) and 38 end-of-chapter exercises"},
+  "class12/physics/1.electric-charges-and-fields.md": {"check": 40, "exercises": 23, "book": "Exemplar 31 questions restated as practice (31 of 40), 23 exercises (PDF pp 58-60)"},
+  "class12/chemistry/5.coordination-compounds.md": {"check": 57, "exercises": 31, "book": "31 exercises; practice questions: in-text questions and the second question set, adapted, and own ones"},
+  "class11/math/11.introduction-to-three-dimensional-geometry.md": {"check": 35, "exercises": 34, "book": "11.1: 4, 11.2: 5, misc: 4, more practice: 21"}
 }

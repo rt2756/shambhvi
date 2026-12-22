@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 538 230" width="538" height="230" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<circle cx="104.0" cy="121.2" r="92.0" fill="none" stroke="#e65100" stroke-width="2.2" stroke-dasharray="7 5"/>
+<text x="30.5" y="53.3" font-size="16" fill="#e65100" text-anchor="middle" xml:space="preserve"><tspan>2</tspan></text>
+<circle cx="104.0" cy="121.2" r="34.0" fill="none" stroke="#e65100" stroke-width="2.2" stroke-dasharray="7 5"/>
+<text x="89.9" y="112.7" font-size="16" fill="#e65100" text-anchor="middle" xml:space="preserve"><tspan>1</tspan></text>
+<circle cx="104.0" cy="121.2" r="58.0" fill="none" stroke="#263238" stroke-width="3"/>
+<text x="171.0" y="126.1" font-size="14" fill="#c62828" text-anchor="middle" xml:space="preserve" font-weight="bold"><tspan>+</tspan></text>
+<text x="162.0" y="92.6" font-size="14" fill="#c62828" text-anchor="middle" xml:space="preserve" font-weight="bold"><tspan>+</tspan></text>
+<text x="137.5" y="68.1" font-size="14" fill="#c62828" text-anchor="middle" xml:space="preserve" font-weight="bold"><tspan>+</tspan></text>
+<text x="104.0" y="59.1" font-size="14" fill="#c62828" text-anchor="middle" xml:space="preserve" font-weight="bold"><tspan>+</tspan></text>
+<text x="70.5" y="68.1" font-size="14" fill="#c62828" text-anchor="middle" xml:space="preserve" font-weight="bold"><tspan>+</tspan></text>
+<text x="46.0" y="92.6" font-size="14" fill="#c62828" text-anchor="middle" xml:space="preserve" font-weight="bold"><tspan>+</tspan></text>
+<text x="37.0" y="126.1" font-size="14" fill="#c62828" text-anchor="middle" xml:space="preserve" font-weight="bold"><tspan>+</tspan></text>
+<text x="46.0" y="159.6" font-size="14" fill="#c62828" text-anchor="middle" xml:space="preserve" font-weight="bold"><tspan>+</tspan></text>
+<text x="70.5" y="184.1" font-size="14" fill="#c62828" text-anchor="middle" xml:space="preserve" font-weight="bold"><tspan>+</tspan></text>
+<text x="104.0" y="193.1" font-size="14" fill="#c62828" text-anchor="middle" xml:space="preserve" font-weight="bold"><tspan>+</tspan></text>
+<text x="137.5" y="184.1" font-size="14" fill="#c62828" text-anchor="middle" xml:space="preserve" font-weight="bold"><tspan>+</tspan></text>
+<text x="162.0" y="159.6" font-size="14" fill="#c62828" text-anchor="middle" xml:space="preserve" font-weight="bold"><tspan>+</tspan></text>
+<line x1="274.0" y1="191.2" x2="502.8" y2="191.2" stroke="#263238" stroke-width="1.8" stroke-linecap="round"/>
+<polygon points="510.0,191.2 501.0,187.4 501.0,195.0" fill="#263238"/>
+<line x1="274.0" y1="191.2" x2="274.0" y2="42.4" stroke="#263238" stroke-width="1.8" stroke-linecap="round"/>
+<polygon points="274.0,35.2 270.2,44.2 277.8,44.2" fill="#263238"/>
+<text x="516.0" y="197.1" font-size="17" fill="#263238" text-anchor="start" xml:space="preserve"><tspan font-style="italic">r</tspan></text>
+<text x="274.0" y="28.1" font-size="17" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan font-style="italic">E</tspan></text>
+<polyline points="329.0,63.9 331.1,73.0 333.1,81.1 335.2,88.4 337.2,95.0 339.3,100.9 341.4,106.4 343.4,111.4 345.5,115.9 347.6,120.1 349.6,123.9 351.7,127.4 353.8,130.7 355.8,133.7 357.9,136.5 359.9,139.1 362.0,141.5 364.1,143.7 366.1,145.8 368.2,147.8 370.2,149.6 372.3,151.4 374.4,153.0 376.4,154.5 378.5,155.9 380.6,157.3 382.6,158.6 384.7,159.8 386.8,160.9 388.8,162.0 390.9,163.0 392.9,164.0 395.0,164.9 397.1,165.8 399.1,166.6 401.2,167.4 403.2,168.2 405.3,168.9 407.4,169.6 409.4,170.2 411.5,170.8 413.6,171.4 415.6,172.0 417.7,172.6 419.8,173.1 421.8,173.6 423.9,174.1 425.9,174.5 428.0,175.0 430.1,175.4 432.1,175.8 434.2,176.2 436.2,176.6 438.3,176.9 440.4,177.3 442.4,177.6 444.5,178.0 446.6,178.3 448.6,178.6 450.7,178.9 452.8,179.2 454.8,179.4 456.9,179.7 458.9,179.9 461.0,180.2 463.1,180.4 465.1,180.7 467.2,180.9 469.2,181.1 471.3,181.3 473.4,181.5 475.4,181.7 477.5,181.9 479.6,182.1 481.6,182.3 483.7,182.4 485.8,182.6 487.8,182.8 489.9,182.9 491.9,183.1 494.0,183.2" fill="none" stroke="#1565c0" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="274.0,191.2 329.0,191.2" fill="none" stroke="#1565c0" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="329.0" y1="191.2" x2="329.0" y2="63.9" stroke="#78909c" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="5 4"/>
+<line x1="329.0" y1="195.2" x2="329.0" y2="187.2" stroke="#263238" stroke-width="1.6" stroke-linecap="round"/>
+<text x="329.0" y="214.1" font-size="17" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan font-style="italic">R</tspan></text>
+<text x="417.0" y="133.2" font-size="16" fill="#1565c0" text-anchor="middle" xml:space="preserve"><tspan>∝ 1/</tspan><tspan font-style="italic">r</tspan><tspan dy="-6.1" font-size="11.5">2</tspan></text>
+<text x="301.5" y="184.1" font-size="16" fill="#1565c0" text-anchor="middle" xml:space="preserve"><tspan>0</tspan></text>
+</svg>

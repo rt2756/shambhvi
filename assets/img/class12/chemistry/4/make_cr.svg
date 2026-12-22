@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 220" width="680" height="220" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<g transform="translate(10.0,10.0)">
+<rect x="11.8" y="24" width="116.4" height="52" rx="0" fill="#d7ccc8" stroke="#263238" stroke-width="1.3"/>
+<rect x="292.3" y="24" width="75.4" height="52" rx="0" fill="#fff59d" stroke="#263238" stroke-width="1.3"/>
+<rect x="528.2" y="24" width="83.6" height="52" rx="0" fill="#ffcc80" stroke="#263238" stroke-width="1.3"/>
+<rect x="499.5" y="139" width="141" height="52" rx="0" fill="#ffb74d" stroke="#263238" stroke-width="1.3"/>
+<line x1="130" y1="50" x2="283" y2="50" stroke="#263238" stroke-width="2" stroke-linecap="round"/>
+<polygon points="283,50 275.7,46.7 275.7,53.3" fill="#263238"/>
+<line x1="377" y1="50" x2="518" y2="50" stroke="#263238" stroke-width="2" stroke-linecap="round"/>
+<polygon points="518,50 510.7,46.7 510.7,53.3" fill="#263238"/>
+<line x1="570" y1="78" x2="570" y2="137" stroke="#263238" stroke-width="2" stroke-linecap="round"/>
+<polygon points="570,137 573.3,129.7 566.7,129.7" fill="#263238"/>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="70.0" y="44.2" font-size="15" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>FeCr</tspan><tspan font-size="10.8" font-family="Times New Roman, Times, serif" dy="3.0">2</tspan><tspan dy="-3.0">O</tspan><tspan font-size="10.8" font-family="Times New Roman, Times, serif" dy="3.0">4</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="70.0" y="66.2" font-size="15" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>chromite ore</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="330.0" y="44.2" font-size="15" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>Na</tspan><tspan font-size="10.8" font-family="Times New Roman, Times, serif" dy="3.0">2</tspan><tspan dy="-3.0">CrO</tspan><tspan font-size="10.8" font-family="Times New Roman, Times, serif" dy="3.0">4</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="330.0" y="66.2" font-size="15" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>yellow</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="570.0" y="44.2" font-size="15" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>Na</tspan><tspan font-size="10.8" font-family="Times New Roman, Times, serif" dy="3.0">2</tspan><tspan dy="-3.0">Cr</tspan><tspan font-size="10.8" font-family="Times New Roman, Times, serif" dy="3.0">2</tspan><tspan dy="-3.0">O</tspan><tspan font-size="10.8" font-family="Times New Roman, Times, serif" dy="3.0">7</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="570.0" y="66.2" font-size="15" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>orange</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="570.0" y="159.2" font-size="15" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>K</tspan><tspan font-size="10.8" font-family="Times New Roman, Times, serif" dy="3.0">2</tspan><tspan dy="-3.0">Cr</tspan><tspan font-size="10.8" font-family="Times New Roman, Times, serif" dy="3.0">2</tspan><tspan dy="-3.0">O</tspan><tspan font-size="10.8" font-family="Times New Roman, Times, serif" dy="3.0">7</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="570.0" y="181.2" font-size="15" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>orange crystals</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="206.5" y="24.4" font-size="13" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>melt with Na</tspan><tspan font-size="9.4" font-family="Times New Roman, Times, serif" dy="2.6">2</tspan><tspan dy="-2.6">CO</tspan><tspan font-size="9.4" font-family="Times New Roman, Times, serif" dy="2.6">3</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="206.5" y="41.4" font-size="13" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>in air</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="447.5" y="41.4" font-size="13" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>add H</tspan><tspan font-size="9.4" font-family="Times New Roman, Times, serif" dy="2.6">2</tspan><tspan dy="-2.6">SO</tspan><tspan font-size="9.4" font-family="Times New Roman, Times, serif" dy="2.6">4</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="562.0" y="112.0" font-size="13" fill="#263238" text-anchor="end" xml:space="preserve"><tspan>add KCl</tspan></text>
+</g>
+</svg>

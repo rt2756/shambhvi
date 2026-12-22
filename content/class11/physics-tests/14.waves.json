@@ -1,0 +1,354 @@
+{
+ "title": "14. Waves",
+ "tests": [
+  {
+   "q": [
+    {
+     "t": "A wave has the frequency $5\\ \\text{Hz}$ and the wavelength $0.6\\ \\text{m}$. What is its speed in $\\text{m s}^{-1}$?",
+     "n": 3,
+     "u": "m/s",
+     "k": "5*0.6",
+     "e": "In one period the wave moves on by one wavelength, and there are $5$ periods in a second: $v = \\nu\\lambda = 5\\times0.6 = 3\\ \\text{m s}^{-1}$."
+    },
+    {
+     "t": "Which of these is a longitudinal wave?",
+     "o": [
+      "Sound in air",
+      "A wave on a guitar string",
+      "Light from a lamp",
+      "A sideways kink that runs along a stretched rope"
+     ],
+     "e": "In sound the layers of air move to and fro along the direction of the wave. In a string and a rope the parts move at right angles to it. Light is a transverse electromagnetic wave."
+    },
+    {
+     "t": "A wave is $y = 4\\sin(2x-10t)$ with $x$, $y$ in metres and $t$ in seconds. What is the speed of the wave in $\\text{m s}^{-1}$?",
+     "n": 5,
+     "u": "m/s",
+     "k": "10/2",
+     "e": "$k = 2\\ \\text{rad m}^{-1}$ and $\\omega = 10\\ \\text{rad s}^{-1}$. $v = \\dfrac\\omega k = 5\\ \\text{m s}^{-1}$. The amplitude $4\\ \\text{m}$ has nothing to do with it."
+    },
+    {
+     "t": "In which direction does the wave $y = a\\sin(kx+\\omega t)$ travel? ($k$ and $\\omega$ are positive.)",
+     "o": [
+      "In the $-x$ direction",
+      "In the $+x$ direction",
+      "It is a standing wave",
+      "That depends on the amplitude"
+     ],
+     "e": "A crest keeps its phase $kx+\\omega t$. When $t$ grows, $x$ must get smaller. So the wave goes to $-x$. For a standing wave $x$ and $t$ would stand in separate factors."
+    },
+    {
+     "t": "A string has $\\mu = 0.010\\ \\text{kg m}^{-1}$ and the tension $64\\ \\text{N}$. How fast do transverse waves run on it, in $\\text{m s}^{-1}$?",
+     "n": 80,
+     "u": "m/s",
+     "k": "math.sqrt(64/0.010)",
+     "e": "$v = \\sqrt{\\dfrac F\\mu} = \\sqrt{\\dfrac{64}{0.010}} = \\sqrt{6400} = 80\\ \\text{m s}^{-1}$."
+    },
+    {
+     "t": "In a standing wave neighbouring nodes are $15\\ \\text{cm}$ apart. What is the wavelength in centimetres?",
+     "n": 30,
+     "u": "cm",
+     "k": "2*15",
+     "e": "From node to node is half a wavelength. So $\\lambda = 2\\times15 = 30\\ \\text{cm}$."
+    },
+    {
+     "t": "Two forks of $256\\ \\text{Hz}$ and $260\\ \\text{Hz}$ sound together. How many beats are there in a second?",
+     "n": 4,
+     "k": "260-256",
+     "e": "The second fork gains $260-256 = 4$ whole swings in each second. Each time they are in step again the sound is loud: $4$ beats."
+    },
+    {
+     "t": "Waves run with $100\\ \\text{m s}^{-1}$ on a string of length $0.50\\ \\text{m}$, fixed at both ends. What is its fundamental frequency in hertz?",
+     "n": 100,
+     "u": "Hz",
+     "k": "100/(2*0.50)",
+     "e": "One loop fills the string: $\\lambda = 2L = 1.0\\ \\text{m}$. $\\nu = \\dfrac v\\lambda = 100\\ \\text{Hz}$."
+    },
+    {
+     "t": "A pulse on a string is reflected at an end that is fixed to a wall. How does it come back?",
+     "o": [
+      "Upside down",
+      "Upright",
+      "Upright and twice as high",
+      "It doesn't come back"
+     ],
+     "e": "The end can't move, so the reflected pulse must cancel the incoming one there. It is upside down. At a free end it would come back upright."
+    },
+    {
+     "t": "Which harmonics can a pipe have that is closed at one end?",
+     "o": [
+      "Only the odd ones",
+      "Only the even ones",
+      "All of them",
+      "Only the first one"
+     ],
+     "e": "There is a node at the closed end and an antinode at the open end. So the length is an odd number of quarter waves: $\\nu_1, 3\\nu_1, 5\\nu_1,\\dots$"
+    }
+   ]
+  },
+  {
+   "q": [
+    {
+     "t": "A wave has $\\lambda = 0.40\\ \\text{m}$. What is the phase difference, in degrees, between two points that are $0.10\\ \\text{m}$ apart along the wave?",
+     "n": 90,
+     "u": "°",
+     "k": "360*0.10/0.40",
+     "e": "A full wavelength is $360^\\circ$. $0.10\\ \\text{m}$ is a quarter of it: $90^\\circ$."
+    },
+    {
+     "t": "A wave on a string is $y = 0.020\\sin(5x-60t)$ in SI units. What is the greatest speed of a point of the string, in $\\text{m s}^{-1}$? Give one decimal place.",
+     "n": 1.2,
+     "u": "m/s",
+     "k": "0.020*60",
+     "e": "Each point moves in SHM with the greatest speed $a\\omega = 0.020\\times60 = 1.2\\ \\text{m s}^{-1}$. The speed of the wave is something else: $\\dfrac{60}{5} = 12\\ \\text{m s}^{-1}$.",
+     "tol": 0.01
+    },
+    {
+     "t": "The tension of a string is raised by $44\\%$. By how many percent does its fundamental frequency rise? (The length and $\\mu$ stay practically the same.)",
+     "n": 20,
+     "u": "%",
+     "k": "100*(math.sqrt(1.44)-1)",
+     "e": "$\\nu\\propto\\sqrt F$, and $\\sqrt{1.44} = 1.20$. So it rises by $20\\%$."
+    },
+    {
+     "t": "Air has the temperature $300\\ \\text{K}$. To which temperature, in kelvin, must it be heated, so that sound becomes $10\\%$ faster?",
+     "n": 363,
+     "u": "K",
+     "k": "300*1.1**2",
+     "e": "$v\\propto\\sqrt T$, so $T$ must grow by the factor $1.1^2 = 1.21$: $300\\times1.21 = 363\\ \\text{K}$."
+    },
+    {
+     "t": "An open pipe is $60\\ \\text{cm}$ long. How long, in centimetres, is a pipe closed at one end whose fundamental frequency equals the <b>second</b> harmonic of the open pipe? Leave out end corrections.",
+     "n": 15,
+     "u": "cm",
+     "k": "60/4",
+     "e": "Second harmonic of the open pipe: two half waves, so $\\lambda = 60\\ \\text{cm}$. The closed pipe needs a quarter of this: $15\\ \\text{cm}$."
+    },
+    {
+     "t": "Two waves with the same frequency and direction have the amplitude $5\\ \\text{mm}$ each and the phase difference $120^\\circ$. What is the amplitude of their sum, in millimetres?",
+     "n": 5,
+     "u": "mm",
+     "k": "2*5*math.cos(math.radians(60))",
+     "e": "$2a\\cos\\dfrac\\varphi2 = 2\\times5\\times\\cos60^\\circ = 5\\ \\text{mm}$. The two arrows and their sum make a triangle with three equal sides."
+    },
+    {
+     "t": "The air gets damper, while its temperature and pressure stay the same. What happens to the speed of sound?",
+     "o": [
+      "It gets a little larger",
+      "It gets a little smaller",
+      "It stays exactly the same",
+      "Sound can't pass through damp air as a longitudinal wave"
+     ],
+     "e": "Water molecules ($18$) take the place of heavier ones ($28$ and $32$). The mean molar mass $M$ falls, and $v = \\sqrt{\\dfrac{\\gamma RT}{M}}$ grows a little."
+    },
+    {
+     "t": "A $512\\ \\text{Hz}$ fork and a string give $4$ beats per second. The tension of the string is raised a little, and there are $2$ beats per second. What was the frequency of the string <b>before</b>, in hertz? (The string stays on the same side of $512\\ \\text{Hz}$.)",
+     "n": 508,
+     "u": "Hz",
+     "k": "512-4",
+     "e": "The string had $508$ or $516\\ \\text{Hz}$. More tension makes it higher. The beats got fewer, so it came nearer to $512$ from below: $508\\ \\text{Hz}$ before, $510\\ \\text{Hz}$ after."
+    },
+    {
+     "t": "A metal rod of length $1.25\\ \\text{m}$ is clamped in the middle and rubbed along its length. Sound has $5000\\ \\text{m s}^{-1}$ in the rod. What is its fundamental frequency in hertz?",
+     "n": 2000,
+     "u": "Hz",
+     "k": "5000/(2*1.25)",
+     "e": "Node at the clamp, antinodes at the free ends: the rod is half a wave long, $\\lambda = 2.5\\ \\text{m}$. $\\nu = \\dfrac{5000}{2.5} = 2000\\ \\text{Hz}$."
+    },
+    {
+     "t": "The wave in the picture travels to the right. Which marked point of the string moves upwards at this moment?",
+     "o": [
+      "Point R",
+      "Point P",
+      "Point Q",
+      "Point S"
+     ],
+     "e": "Draw the wave a moment later, shifted a little to the right. At R the new curve lies higher, so R moves up. At P it lies lower, so P moves down. Q (at a crest) and S (at a trough) are at rest for a moment.",
+     "img": "assets/img/class11/physics/14/test_points.svg",
+     "alt": "A sine wave with an arrow to the right. P is on the axis where the curve rises to the right, Q on a crest, R on the axis where the curve falls to the right, S in a trough"
+    }
+   ]
+  },
+  {
+   "q": [
+    {
+     "t": "With a $500\\ \\text{Hz}$ fork over a resonance tube the sound is loudest at the lengths $16.2\\ \\text{cm}$ and $50.6\\ \\text{cm}$ of the air column, and nowhere in between. What is the speed of sound in $\\text{m s}^{-1}$?",
+     "n": 344,
+     "u": "m/s",
+     "k": "2*500*(0.506-0.162)",
+     "e": "The end correction drops out of the difference: $\\dfrac\\lambda2 = 50.6-16.2 = 34.4\\ \\text{cm}$. $v = 2\\times500\\times0.344 = 344\\ \\text{m s}^{-1}$. The first length alone would give only $324$."
+    },
+    {
+     "t": "Over a tube closed by water a $425\\ \\text{Hz}$ fork is loudest for the first time at an air column of $19.1\\ \\text{cm}$. Sound has $340\\ \\text{m s}^{-1}$. What is the radius of the tube in centimetres? The antinode lies $0.6$ times the radius outside the tube. Give one decimal place.",
+     "n": 1.5,
+     "u": "cm",
+     "k": "(100*340/425/4-19.1)/0.6",
+     "e": "$\\lambda = \\dfrac{340}{425} = 0.80\\ \\text{m}$, so a quarter wave is $20.0\\ \\text{cm}$. The air column is $0.9\\ \\text{cm}$ shorter: this is the end correction $0.6\\,r$. $r = \\dfrac{0.9}{0.6} = 1.5\\ \\text{cm}$.",
+     "tol": 0.05
+    },
+    {
+     "t": "A uniform rope of length $4.9\\ \\text{m}$ hangs from a ceiling. A short pulse starts at the lower end. After how many seconds has it reached the <b>middle</b> of the rope? Give one decimal place. ($g = 9.8\\ \\text{m s}^{-2}$)",
+     "n": 1.0,
+     "u": "s",
+     "k": "2*math.sqrt(2.45/9.8)",
+     "e": "At the height $x$ the tension is $\\mu xg$, so $v = \\sqrt{gx}$. This is a motion from rest with the acceleration $\\dfrac g2$: $x = \\tfrac14gt^2$, and $t = 2\\sqrt{\\dfrac xg} = 2\\sqrt{\\dfrac{2.45}{9.8}} = 1.0\\ \\text{s}$. The upper half takes less, because the pulse gets faster.",
+     "tol": 0.02
+    },
+    {
+     "t": "<b>(Advanced)</b> An ambulance drives at $20\\ \\text{m s}^{-1}$ towards a cyclist, who comes towards it at $10\\ \\text{m s}^{-1}$. Its siren has $640\\ \\text{Hz}$. Which frequency does the cyclist hear, in hertz? ($v = 340\\ \\text{m s}^{-1}$, no wind)",
+     "n": 700,
+     "u": "Hz",
+     "k": "640*(340+10)/(340-20)",
+     "e": "Both move towards each other, so both make the note higher: $\\nu' = 640\\times\\dfrac{340+10}{340-20} = 640\\times\\dfrac{350}{320} = 700\\ \\text{Hz}$."
+    },
+    {
+     "t": "A steel wire has the fundamental frequency $200\\ \\text{Hz}$. A second steel wire of the same length is <b>twice</b> as thick (double diameter) and has $9$ times the tension. What is its fundamental frequency in hertz?",
+     "n": 300,
+     "u": "Hz",
+     "k": "200*math.sqrt(9/2**2)",
+     "e": "Double diameter: $4$ times the cross-section, so $4$ times $\\mu$. $\\nu\\propto\\sqrt{\\dfrac F\\mu} = \\sqrt{\\dfrac94} = 1.5$. $\\nu = 300\\ \\text{Hz}$."
+    },
+    {
+     "t": "The end of a long string is shaken with twice the amplitude and twice the frequency. The tension stays the same. The mean power that the wave carries becomes",
+     "o": [
+      "16 times as large",
+      "8 times as large",
+      "4 times as large",
+      "32 times as large"
+     ],
+     "e": "$P = \\tfrac12\\mu\\omega^2a^2v$. $\\omega^2$ and $a^2$ both grow by the factor $4$. The speed $v = \\sqrt{F/\\mu}$ doesn't depend on the frequency. So $4\\times4 = 16$."
+    },
+    {
+     "t": "A string swings with $y = 0.040\\sin(5\\pi x)\\cos(200\\pi t)$ in SI units. What is the amplitude, in millimetres, of the point at $x = \\tfrac{1}{30}\\ \\text{m}$?",
+     "n": 20,
+     "u": "mm",
+     "k": "40*math.sin(math.pi/6)",
+     "e": "In a standing wave the amplitude depends on the place: $0.040\\left|\\sin(5\\pi x)\\right|$. Here $5\\pi x = \\dfrac\\pi6$, and $\\sin30^\\circ = \\tfrac12$: $20\\ \\text{mm}$."
+    },
+    {
+     "t": "Two loudspeakers get the same signal, but the wires of one are swapped, so that they swing exactly <b>opposite</b> to each other. A listener is $0.85\\ \\text{m}$ farther from one than from the other. What is the lowest frequency, above zero, at which the two waves reach the listener exactly out of step, in hertz? ($v = 340\\ \\text{m s}^{-1}$)",
+     "n": 400,
+     "u": "Hz",
+     "k": "340/0.85",
+     "e": "The swap already gives half a cycle. To cancel, the path must add whole cycles: $\\Delta r = \\lambda$. $\\nu = \\dfrac{340}{0.85} = 400\\ \\text{Hz}$. (At $200\\ \\text{Hz}$ it is loud.)"
+    },
+    {
+     "t": "Pipe X is open at both ends and has the length $L$. Pipe Y is closed at one end and has the length $\\dfrac L2$. Which are true? Tick all. (No end corrections)",
+     "o": [
+      "Both have the same fundamental frequency",
+      "The second harmonic of X is not a frequency of Y",
+      "The third harmonic of X is also a frequency of Y",
+      "Y has twice as many harmonics as X in the same range of frequencies"
+     ],
+     "m": 3,
+     "e": "X: $\\dfrac{nv}{2L}$. Y: $\\dfrac{(2n-1)v}{4\\times L/2} = \\dfrac{(2n-1)v}{2L}$. The fundamental frequencies are equal, $\\dfrac{v}{2L}$. Y has only the odd multiples, so the second is missing and the third is there. Y has <b>half</b> as many as X, not twice as many."
+    },
+    {
+     "t": "Match the vibration with the length $L$ of the string or pipe. P: string fixed at both ends, two loops. Q: pipe closed at one end, first overtone. R: open pipe, fundamental. S: pipe closed at one end, fundamental. Lengths: (1) $\\dfrac\\lambda4$ (2) $\\dfrac\\lambda2$ (3) $\\dfrac{3\\lambda}{4}$ (4) $\\lambda$",
+     "o": [
+      "P–4, Q–3, R–2, S–1",
+      "P–2, Q–3, R–4, S–1",
+      "P–4, Q–2, R–3, S–1",
+      "P–4, Q–1, R–2, S–3"
+     ],
+     "e": "Count quarter waves between N and A. P: two loops are $2\\times\\dfrac\\lambda2 = \\lambda$. Q: the first overtone of a closed pipe is its third harmonic, three quarters. R: antinode to antinode, $\\dfrac\\lambda2$. S: node to antinode, $\\dfrac\\lambda4$."
+    }
+   ]
+  },
+  {
+   "q": [
+    {
+     "t": "<b>(Advanced)</b> A light wire runs level from a wall to a small smooth pulley, and from there down to a small heavy bob, which swings like a pendulum. Its largest angle is $37^\\circ$ on each side ($\\cos37^\\circ = 0.80$). The level part of the wire is plucked again and again. What is the ratio of its highest to its lowest fundamental frequency? Give two decimal places.",
+     "n": 1.32,
+     "k": "math.sqrt((3-2*0.80)/0.80)",
+     "e": "The tension is the same along the whole light wire, and the bob sets it. <b>At the ends</b> the bob is at rest, and nothing is needed for a circle: $F = mg\\cos37^\\circ = 0.80\\,mg$. <b>At the lowest point</b> energy gives $v^2 = 2gl(1-\\cos37^\\circ)$, so $F = mg+\\dfrac{mv^2}{l} = mg(3-2\\cos37^\\circ) = 1.40\\,mg$. <b>The pitch</b> goes with $\\sqrt F$: $\\sqrt{\\dfrac{1.40}{0.80}} = 1.32$.",
+     "tol": 0.01,
+     "img": "assets/img/class11/physics/14/test_pend.svg",
+     "alt": "A level wire from a wall to a pulley. From the pulley it goes down to a bob that is drawn at 37 degrees from the vertical and, dashed, at its lowest point"
+    },
+    {
+     "t": "<b>(Advanced)</b> One end of a string is fixed, the other is tied to a light ring that slides on a smooth rod. The string is $1.2\\ \\text{m}$ long and vibrates at $60\\ \\text{Hz}$ as in the picture. Which are true? Tick all.",
+     "o": [
+      "The waves on the string have the wavelength $1.6\\ \\text{m}$",
+      "The ring has the same amplitude as the point $0.40\\ \\text{m}$ from the fixed end",
+      "The ring and the point $0.40\\ \\text{m}$ from the fixed end always move in opposite directions",
+      "If the ring is now clamped at the height of the fixed end, the string can still vibrate at $60\\ \\text{Hz}$"
+     ],
+     "m": 3,
+     "e": "<b>Ends:</b> node at the wall, antinode at the free ring. The picture shows three quarter waves: $1.2 = \\dfrac{3\\lambda}{4}$, so $\\lambda = 1.6\\ \\text{m}$. <b>Places:</b> $0.40\\ \\text{m} = \\dfrac\\lambda4$ is an antinode too, so it has the same amplitude as the ring. Between them, at $0.80\\ \\text{m}$, lies one node, so they move oppositely. <b>Clamped:</b> $v = 60\\times1.6 = 96\\ \\text{m s}^{-1}$. With two fixed ends only $\\dfrac{n\\times96}{2.4} = 40, 80, 120,\\dots\\ \\text{Hz}$ are possible. $60\\ \\text{Hz}$ isn't among them.",
+     "img": "assets/img/class11/physics/14/test_ring.svg",
+     "alt": "A string of length 1.2 m from a wall to a ring on a rod. It shows one full loop next to the wall and half a loop next to the ring"
+    },
+    {
+     "t": "<b>(Advanced)</b> By how many hertz is the frequency of the echo at the sonar higher than $60.0\\ \\text{kHz}$? Give a whole number.",
+     "n": 976,
+     "u": "Hz",
+     "k": "60000*(1500/1476-1)",
+     "tol": 1,
+     "p": "A sonar at rest under water sends out sound of $60.0\\ \\text{kHz}$ in short pulses. Each pulse lasts $0.100\\ \\text{s}$. A submarine comes straight towards the sonar at the steady speed $12.0\\ \\text{m s}^{-1}$ and reflects the pulses. Sound has $1488\\ \\text{m s}^{-1}$ in this water, and there is no current.",
+     "pn": 3,
+     "e": "<b>Two steps.</b> The submarine is a listener that comes nearer: factor $\\dfrac{1488+12}{1488}$. Then it is a source that comes nearer: factor $\\dfrac{1488}{1488-12}$. Together $\\dfrac{1500}{1476} = 1.01626$. $60\\,000\\times0.01626 = 976\\ \\text{Hz}$."
+    },
+    {
+     "t": "<b>(Advanced)</b> How long does the echo of one pulse last at the sonar, in milliseconds? Give one decimal place.",
+     "n": 98.4,
+     "u": "ms",
+     "k": "100*1476/1500",
+     "tol": 0.05,
+     "e": "No wave gets lost: the pulse has $60\\,000\\times0.100 = 6000$ waves, and so has the echo. They arrive with the higher frequency: $\\dfrac{6000}{60\\,976} = 0.0984\\ \\text{s} = 98.4\\ \\text{ms}$. Another way: the end of the pulse has a shorter way than its beginning, because the submarine has come nearer."
+    },
+    {
+     "t": "<b>(Advanced)</b> The echo begins to arrive $1.80\\ \\text{s}$ after the beginning of the pulse was sent. How far away is the submarine <b>at this moment</b>, in metres? Give one decimal place.",
+     "n": 1328.4,
+     "u": "m",
+     "k": "1488*0.90-12*0.90",
+     "tol": 0.5,
+     "e": "The sound goes out and back over the same distance with the same speed, so it was reflected after $0.90\\ \\text{s}$, at $1488\\times0.90 = 1339.2\\ \\text{m}$. While the echo came back, for another $0.90\\ \\text{s}$, the submarine moved on by $12\\times0.90 = 10.8\\ \\text{m}$. Now it is at $1339.2-10.8 = 1328.4\\ \\text{m}$."
+    },
+    {
+     "t": "<b>(Advanced)</b> Sound of $1000\\ \\text{Hz}$ is divided into two equal parts. They run through two tubes, each $1.70\\ \\text{m}$ long, and meet again. At first the air in both has $300\\ \\text{K}$, and sound has $340\\ \\text{m s}^{-1}$ there. Then the air in <b>one</b> tube is heated slowly. At which temperature, in kelvin, does the sound behind the tubes vanish for the first time? Give a whole number.",
+     "n": 370,
+     "u": "K",
+     "k": "300/(1-0.0005*340/1.70)**2",
+     "tol": 1,
+     "e": "<b>Time, not length, makes the difference.</b> Both ways are equally long, but sound is faster in the hot tube. At $300\\ \\text{K}$ it needs $\\dfrac{1.70}{340} = 5.0\\ \\text{ms}$. To cancel, one part must be half a period ahead: $0.5\\ \\text{ms}$. So it needs $4.5\\ \\text{ms}$ in the hot tube. <b>Speed:</b> it is $\\dfrac{5.0}{4.5} = 1.11$ times as fast. <b>Temperature:</b> $v\\propto\\sqrt T$, so $T = 300\\times1.11^2 = 370\\ \\text{K}$. (Taking the wavelength of the cold air for both tubes would be wrong.)"
+    },
+    {
+     "t": "<b>(Advanced)</b> A steel wire is stretched between two rigid supports. When it is plucked sideways, its fundamental frequency is $50\\ \\text{Hz}$. When it is rubbed along its length, the fundamental frequency of the longitudinal vibration is $2500\\ \\text{Hz}$. By how many kelvin must the wire be warmed, until its tension is gone? Give a whole number. ($\\alpha = 1.2\\times10^{-5}\\ \\text{K}^{-1}$)",
+     "n": 33,
+     "u": "K",
+     "k": "(50/2500)**2/1.2e-5",
+     "tol": 0.5,
+     "e": "Both ends are nodes in both cases, so $\\lambda = 2L$ is the same, and the frequencies are as the speeds. <b>Speeds:</b> $v_t = \\sqrt{\\dfrac{F}{\\rho S}}$ and $v_l = \\sqrt{\\dfrac Y\\rho}$ ($S$: cross-section). So $\\left(\\dfrac{v_t}{v_l}\\right)^2 = \\dfrac{F}{SY}$. <b>This is the strain:</b> $\\left(\\dfrac{50}{2500}\\right)^2 = 4.0\\times10^{-4}$. <b>Heat:</b> the tension is gone when the wire has expanded by just this part: $\\alpha\\,\\Delta T = 4.0\\times10^{-4}$, so $\\Delta T = 33\\ \\text{K}$."
+    },
+    {
+     "t": "<b>(Advanced)</b> A steady sine wave runs along string 1 to the joint J with a long string 2, and a part is reflected. The tension is the same in both. On string 1 the amplitude is not the same everywhere: it goes from $8\\ \\text{mm}$ at some points to $2\\ \\text{mm}$ at others. J itself is one of the points with $2\\ \\text{mm}$. What is $\\dfrac{\\mu_2}{\\mu_1}$? (On string 2 the wave only runs away from J.)",
+     "n": 16,
+     "k": "(8/2)**2",
+     "e": "<b>Superposition:</b> where incoming and reflected wave are in step, the amplitude is $a_i+|a_r| = 8$. Where they are opposite, it is $a_i-|a_r| = 2$. So $a_i = 5$ and $|a_r| = 3\\ \\text{mm}$. <b>At J</b> they are opposite: the wave is reflected upside down, $a_r = -3\\ \\text{mm}$. So string 2 is the heavier one. <b>Joint:</b> $\\dfrac{v_2-v_1}{v_2+v_1} = -\\dfrac35$ gives $v_2 = \\dfrac{v_1}{4}$. With equal tension $\\mu\\propto\\dfrac{1}{v^2}$: $\\dfrac{\\mu_2}{\\mu_1} = 16$.",
+     "img": "assets/img/class11/physics/14/test_swr.svg",
+     "alt": "The range of the motion along the strings. On string 1 it is wide at some points and narrow at others, and narrow at the joint J. On string 2 it is the same everywhere"
+    },
+    {
+     "t": "<b>(Advanced)</b> A pipe that is open at both ends and filled with argon has the fundamental frequency $200\\ \\text{Hz}$. Now it is closed at one end and filled with a mixture of helium and oxygen, with <b>equal numbers</b> of molecules, at the same temperature. What is the frequency of its <b>second overtone</b>, in hertz? Give a whole number. (Molar masses in $\\text{g mol}^{-1}$: Ar $40$, He $4$, $\\ce{O2}$ $32$. The oxygen molecules are rigid. No end corrections)",
+     "n": 707,
+     "u": "Hz",
+     "k": "200/2*5*math.sqrt((1.5/18)/((5/3)/40))",
+     "tol": 1,
+     "e": "<b>The mixture:</b> mean $M = \\dfrac{4+32}{2} = 18$. $C_v = \\dfrac{\\tfrac32R+\\tfrac52R}{2} = 2R$, so $\\gamma = \\dfrac{2R+R}{2R} = 1.5$. <b>Speeds</b> go with $\\sqrt{\\dfrac\\gamma M}$ at equal $T$: $\\dfrac{v_{\\text{mix}}}{v_{\\text{Ar}}} = \\sqrt{\\dfrac{1.5/18}{(5/3)/40}} = \\sqrt2$. <b>The pipe:</b> closing one end halves the fundamental, $\\dfrac{v}{4L}$ instead of $\\dfrac{v}{2L}$: $100\\sqrt2 = 141\\ \\text{Hz}$ with the mixture. A closed pipe has the harmonics $1, 3, 5$, so the second overtone is the fifth: $5\\times141 = 707\\ \\text{Hz}$."
+    },
+    {
+     "t": "<b>(Advanced)</b> A string of length $L$ is fixed at both ends and swings in two modes at once: $y = \\left(3.0\\sin\\dfrac{\\pi x}{L}\\cos\\omega t+2.0\\sin\\dfrac{2\\pi x}{L}\\cos2\\omega t\\right)\\ \\text{mm}$. Which are true? Tick all.",
+     "o": [
+      "The whole shape comes back after the time $\\dfrac{2\\pi}{\\omega}$",
+      "The midpoint moves in SHM with the angular frequency $\\omega$",
+      "If a finger now touches the midpoint lightly, only the second mode goes on",
+      "The first mode has more energy than the second, because its amplitude is larger"
+     ],
+     "m": 3,
+     "e": "<b>Repeat:</b> after $\\dfrac{2\\pi}{\\omega}$ the first mode has made one swing and the second exactly two. <b>Midpoint:</b> $\\sin\\pi = 0$, so the second mode has a node there, and only the first moves it. <b>Finger:</b> it stops the first mode, which needs to move at the midpoint. The second has a node there and isn't disturbed. <b>Energy</b> goes with $\\omega^2a^2$, not with $a$ alone: $1^2\\times3.0^2 = 9$ against $2^2\\times2.0^2 = 16$. The second mode has more."
+    }
+   ]
+  }
+ ]
+}

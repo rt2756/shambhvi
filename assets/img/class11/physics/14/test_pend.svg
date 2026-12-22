@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 252" width="340" height="252" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<line x1="19.1" y1="109.1" x2="19.1" y2="19.1" stroke="#263238" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="19.1" y1="99.1" x2="12.0" y2="106.1" stroke="#78909c" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="19.1" y1="87.1" x2="12.0" y2="94.1" stroke="#78909c" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="19.1" y1="75.1" x2="12.0" y2="82.1" stroke="#78909c" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="19.1" y1="63.1" x2="12.0" y2="70.1" stroke="#78909c" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="19.1" y1="51.1" x2="12.0" y2="58.1" stroke="#78909c" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="19.1" y1="39.1" x2="12.0" y2="46.1" stroke="#78909c" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="19.1" y1="27.1" x2="12.0" y2="34.1" stroke="#78909c" stroke-width="1.2" stroke-linecap="round"/>
+<circle cx="209.1" cy="79.1" r="18" fill="#eceff1" stroke="#263238" stroke-width="2"/>
+<circle cx="209.1" cy="79.1" r="3.6" fill="#263238"/>
+<line x1="19.1" y1="61.1" x2="209.1" y2="61.1" stroke="#1565c0" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="209.1" y1="79.1" x2="209.1" y2="19.1" stroke="#263238" stroke-width="3" stroke-linecap="round"/>
+<line x1="179.1" y1="19.1" x2="239.1" y2="19.1" stroke="#263238" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="189.1" y1="19.1" x2="182.0" y2="12.0" stroke="#78909c" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="201.1" y1="19.1" x2="194.0" y2="12.0" stroke="#78909c" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="213.1" y1="19.1" x2="206.0" y2="12.0" stroke="#78909c" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="225.1" y1="19.1" x2="218.0" y2="12.0" stroke="#78909c" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="237.1" y1="19.1" x2="230.0" y2="12.0" stroke="#78909c" stroke-width="1.2" stroke-linecap="round"/>
+<text x="109.1" y="48.7" font-size="16" fill="#1565c0" text-anchor="middle" xml:space="preserve"><tspan>wire</tspan></text>
+<polyline points="227.1,79.1 317.3,198.9" fill="none" stroke="#6d4c41" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="317.3" cy="198.9" r="11" fill="#ffe0b2" stroke="#263238" stroke-width="2"/>
+<line x1="227.1" y1="79.1" x2="227.1" y2="229.1" stroke="#78909c" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="5 4"/>
+<circle cx="227.1" cy="229.1" r="11" fill="#ffffff" stroke="#78909c" stroke-width="2"/>
+<path d="M227.1,129.1 A50,50 0 0 0 257.2,119.0" fill="none" stroke="#1565c0" stroke-width="1.8"/>
+<text x="247.7" y="145.9" font-size="15" fill="#1565c0" text-anchor="middle"></text>
+<text x="249.9" y="150.9" font-size="16" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>37°</tspan></text>
+</svg>

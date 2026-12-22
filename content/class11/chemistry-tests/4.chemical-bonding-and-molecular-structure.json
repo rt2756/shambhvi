@@ -1,0 +1,396 @@
+{
+ "title": "4. Chemical Bonding and Molecular Structure",
+ "tests": [
+  {
+   "q": [
+    {
+     "t": "What is the formal charge of N in $\\ce{NH4+}$?",
+     "o": [
+      "+1",
+      "0",
+      "−1",
+      "+4"
+     ],
+     "e": "N has 5 valence electrons as a free atom. In $\\ce{NH4+}$ it has no lone pair and 8 electrons in bonds: $5-0-\\frac12(8) = +1$."
+    },
+    {
+     "t": "How many valence electrons must the Lewis structure of $\\ce{SO4^2-}$ show?",
+     "n": 32,
+     "k": "6+4*6+2",
+     "e": "S brings 6, each of the four O atoms 6, and the charge 2− adds two more: $6+24+2 = 32$.",
+     "u": "electrons"
+    },
+    {
+     "t": "Which molecule obeys the octet rule?",
+     "o": [
+      "$\\ce{NF3}$",
+      "$\\ce{BF3}$",
+      "NO",
+      "$\\ce{SF6}$"
+     ],
+     "e": "In $\\ce{NF3}$ nitrogen has three bond pairs and one lone pair: eight electrons. In $\\ce{BF3}$ boron has only six. NO has an odd number of electrons. In $\\ce{SF6}$ sulphur is counted with twelve."
+    },
+    {
+     "t": "What is the shape of $\\ce{PF3}$?",
+     "o": [
+      "trigonal pyramid",
+      "flat triangle",
+      "T-shape",
+      "tetrahedron"
+     ],
+     "e": "P has 5 valence electrons. Three go into bonds and two stay as a lone pair. Four groups point to the corners of a tetrahedron. Without the lone pair, the atoms form a trigonal pyramid."
+    },
+    {
+     "t": "In which of these is the bond between C and O the shortest?",
+     "o": [
+      "CO",
+      "$\\ce{CO2}$",
+      "$\\ce{CO3^2-}$",
+      "$\\ce{CH3OH}$"
+     ],
+     "e": "The bond orders are 3 in CO, 2 in $\\ce{CO2}$, 1.33 in $\\ce{CO3^2-}$ and 1 in $\\ce{CH3OH}$. The highest bond order gives the shortest bond."
+    },
+    {
+     "t": "Which molecule has no dipole moment?",
+     "o": [
+      "$\\ce{SiF4}$",
+      "$\\ce{PF3}$",
+      "$\\ce{H2S}$",
+      "HCl"
+     ],
+     "e": "$\\ce{SiF4}$ is a regular tetrahedron, so its four equal bond moments cancel. $\\ce{PF3}$ is a pyramid and $\\ce{H2S}$ is bent, so theirs don't. HCl has only one polar bond, and nothing can cancel it."
+    },
+    {
+     "t": "How many σ bonds are there in propyne, $\\ce{CH3-C#CH}$?",
+     "n": 6,
+     "k": "4+2",
+     "e": "Four C–H bonds (three in $\\ce{CH3}$, one at the end) and two C–C links, each with one σ bond: $4+2 = 6$. The triple bond also has two π bonds, which are not asked for.",
+     "u": "σ bonds"
+    },
+    {
+     "t": "Which hybrid orbitals does boron use in $\\ce{BF4-}$?",
+     "o": [
+      "$\\text{sp}^3$",
+      "$\\text{sp}^2$",
+      "sp",
+      "$\\text{sp}^3\\text{d}$"
+     ],
+     "e": "Boron has four bond pairs and no lone pair: four groups, so $\\text{sp}^3$. In $\\ce{BF3}$, with three groups, it is $\\text{sp}^2$."
+    },
+    {
+     "t": "What is the bond order of the ion $\\ce{Be2+}$?",
+     "n": 0.5,
+     "k": "(4-3)/2",
+     "e": "$\\ce{Be2+}$ has 7 electrons: $\\sigma_{1\\text{s}}^2\\,\\sigma^{*2}_{1\\text{s}}\\,\\sigma_{2\\text{s}}^2\\,\\sigma^{*1}_{2\\text{s}}$. So $\\frac12(4-3) = 0.5$."
+    },
+    {
+     "t": "Which substance has hydrogen bonds between its molecules?",
+     "o": [
+      "$\\ce{CH3NH2}$",
+      "$\\ce{(CH3)3N}$",
+      "$\\ce{CH3F}$",
+      "$\\ce{CH3SH}$"
+     ],
+     "e": "A hydrogen atom must be bonded to F, O or N. Only $\\ce{CH3NH2}$ has one (N–H). In $\\ce{(CH3)3N}$ and $\\ce{CH3F}$ all H atoms are on carbon. In $\\ce{CH3SH}$ one is on sulphur, which is too large and too weakly electronegative."
+    }
+   ]
+  },
+  {
+   "q": [
+    {
+     "t": "Which solid has the largest lattice enthalpy?",
+     "o": [
+      "BeO",
+      "SrO",
+      "LiF",
+      "NaCl"
+     ],
+     "e": "First look at the charges: BeO and SrO have 2+ and 2−, the other two only 1+ and 1−. Then at the size: $\\ce{Be^2+}$ is much smaller than $\\ce{Sr^2+}$, so BeO wins."
+    },
+    {
+     "t": "How does the hybridisation of phosphorus change in $\\ce{PCl3 + Cl2 -> PCl5}$?",
+     "o": [
+      "from $\\text{sp}^3$ to $\\text{sp}^3\\text{d}$",
+      "from $\\text{sp}^2$ to $\\text{sp}^3\\text{d}$",
+      "from $\\text{sp}^3$ to $\\text{sp}^3\\text{d}^2$",
+      "not at all"
+     ],
+     "e": "$\\ce{PCl3}$: three bond pairs and one lone pair, four groups: $\\text{sp}^3$. $\\ce{PCl5}$: five bond pairs, five groups: $\\text{sp}^3\\text{d}$. Forgetting the lone pair of $\\ce{PCl3}$ would give $\\text{sp}^2$."
+    },
+    {
+     "t": "Tick <b>all</b> linear species.",
+     "o": [
+      "$\\ce{I3-}$",
+      "$\\ce{N3-}$",
+      "$\\ce{XeF2}$",
+      "$\\ce{ClO2-}$"
+     ],
+     "e": "$\\ce{I3-}$ and $\\ce{XeF2}$: two bond pairs, three lone pairs in the equatorial places. The atoms are in a line. $\\ce{N3-}$: the middle N has two groups and no lone pair. $\\ce{ClO2-}$ has two lone pairs on Cl and is bent.",
+     "m": 3
+    },
+    {
+     "t": "In a molecule $\\ce{AB2}$ each A–B bond has the moment 1.30 D (lone pairs included). The angle B–A–B is 100°. What is the dipole moment of the molecule?",
+     "n": 1.67,
+     "k": "2*1.30*math.cos(math.radians(50))",
+     "e": "$\\mu = 2\\times1.30\\times\\cos50^\\circ = 1.67\\ \\text{D}$. Take <b>half</b> the angle.",
+     "u": "D",
+     "tol": 0.01
+    },
+    {
+     "t": "How many lone pairs are on the xenon atom in $\\ce{XeOF4}$?",
+     "n": 1,
+     "k": "(8-2-4)/2",
+     "e": "Xe has 8 valence electrons. It uses 2 for the double bond to O and 4 for the bonds to F. $8-6 = 2$ are left: one lone pair. The shape is a square pyramid.",
+     "u": "lone pair(s)"
+    },
+    {
+     "t": "Which chloride has the most covalent character?",
+     "o": [
+      "$\\ce{SnCl4}$",
+      "$\\ce{SnCl2}$",
+      "$\\ce{PbCl2}$",
+      "$\\ce{BaCl2}$"
+     ],
+     "e": "Fajans: a small cation with a high charge polarises the most. $\\ce{Sn^4+}$ has the highest charge and the smallest radius. $\\ce{SnCl4}$ is even a liquid at room temperature."
+    },
+    {
+     "t": "In $\\ce{SO4^2-}$ all four O atoms are alike. In every Lewis structure with formal charge 0 on sulphur, what is the <b>average</b> formal charge of an O atom?",
+     "n": -0.5,
+     "k": "-2/4",
+     "e": "The formal charges add up to the charge of the ion, −2. Sulphur has 0, so the four O atoms share −2: $\\dfrac{-2}{4} = -0.5$."
+    },
+    {
+     "t": "In which process does the bond get <b>stronger</b>?",
+     "o": [
+      "$\\ce{NO -> NO+ + e-}$",
+      "$\\ce{N2 -> N2+ + e-}$",
+      "$\\ce{C2 -> C2+ + e-}$",
+      "$\\ce{CN- -> CN + e-}$"
+     ],
+     "e": "NO loses its π* electron, which is antibonding: the bond order goes from 2.5 to 3. In $\\ce{N2}$, $\\ce{C2}$ and $\\ce{CN-}$ the electron comes from a bonding orbital, so their bond orders fall."
+    },
+    {
+     "t": "Which order of boiling points is correct?",
+     "o": [
+      "$\\ce{C2H5OH}>\\ce{CH3OCH3}>\\ce{C3H8}$",
+      "$\\ce{CH3OCH3}>\\ce{C2H5OH}>\\ce{C3H8}$",
+      "$\\ce{C3H8}>\\ce{CH3OCH3}>\\ce{C2H5OH}$",
+      "$\\ce{C2H5OH}>\\ce{C3H8}>\\ce{CH3OCH3}$"
+     ],
+     "e": "The three molecules have nearly the same mass. Ethanol has O–H and forms hydrogen bonds between its molecules (351 K). Dimethyl ether is polar but has no O–H (248 K). Propane is almost non-polar (231 K)."
+    },
+    {
+     "t": "Which order of bond angles O–N–O is correct?",
+     "o": [
+      "$\\ce{NO2+}>\\ce{NO2}>\\ce{NO2-}$",
+      "$\\ce{NO2-}>\\ce{NO2}>\\ce{NO2+}$",
+      "$\\ce{NO2}>\\ce{NO2+}>\\ce{NO2-}$",
+      "$\\ce{NO2+}>\\ce{NO2-}>\\ce{NO2}$"
+     ],
+     "e": "$\\ce{NO2+}$ has nothing but two bonds on N: 180°. $\\ce{NO2}$ has one single electron there, which pushes less than a pair: 134°. $\\ce{NO2-}$ has a full lone pair: 115°."
+    }
+   ]
+  },
+  {
+   "q": [
+    {
+     "t": "Find the lattice enthalpy of KF. Data in $\\text{kJ mol}^{-1}$: $\\Delta_fH$ −567; sublimation of K 89; ionization of K 419; bond enthalpy of $\\ce{F2}$ 158; electron gain enthalpy of F −328.",
+     "n": 826,
+     "k": "567+89+419+158/2-328",
+     "e": "$567+89+419+\\dfrac{158}{2}-328 = 826\\ \\text{kJ mol}^{-1}$. Only <b>half</b> of the F–F bond enthalpy is needed for one F atom.",
+     "u": "kJ/mol",
+     "tol": 1
+    },
+    {
+     "t": "A KF molecule in the vapour has the dipole moment 8.60 D and the bond length 217 pm. How large is its ionic character? (One electron charge at 1 Å gives 4.80 D.)",
+     "n": 82.6,
+     "k": "8.60/(4.80*2.17)*100",
+     "e": "Fully ionic: $4.80\\times2.17 = 10.42\\ \\text{D}$. $\\dfrac{8.60}{10.42}\\times100 = 82.6\\%$.",
+     "u": "%",
+     "tol": 0.5
+    },
+    {
+     "t": "Tick <b>all</b> species with the bond order 2.5.",
+     "o": [
+      "NO",
+      "$\\ce{O2+}$",
+      "CN",
+      "$\\ce{O2-}$"
+     ],
+     "e": "NO and $\\ce{O2+}$ have 15 electrons: 10 bonding, 5 antibonding. CN has 13: 9 bonding, 4 antibonding. All three give 2.5. $\\ce{O2-}$ has 17 electrons: $\\frac12(10-7) = 1.5$.",
+     "m": 3
+    },
+    {
+     "t": "Two equal hybrid orbitals of an atom make an angle of 100°. How much s character has each, in per cent?",
+     "n": 14.8,
+     "k": "100*math.cos(math.radians(100))/(math.cos(math.radians(100))-1)",
+     "e": "$\\cos\\theta = \\dfrac{s}{s-1}$ gives $s = \\dfrac{\\cos\\theta}{\\cos\\theta-1} = \\dfrac{-0.1736}{-1.1736} = 0.148$, or 14.8%. This is less than in $\\text{sp}^3$ (25%), because the angle is smaller than 109.5°.",
+     "u": "%",
+     "tol": 0.2
+    },
+    {
+     "t": "The curves P, Q and R belong to $\\ce{H2}$, $\\ce{Cl2}$ and $\\ce{I2}$. $\\ce{F2}$ has the bond length 143 pm and the bond enthalpy 159 $\\text{kJ mol}^{-1}$. Where is the lowest point of its curve?",
+     "o": [
+      "to the left of the lowest point of Q, but higher up",
+      "to the left of the lowest point of Q, and deeper",
+      "to the right of the lowest point of Q, and higher up",
+      "at the same distance as the lowest point of Q, but deeper"
+     ],
+     "e": "Q is $\\ce{Cl2}$: lowest point near 199 pm and −242. $\\ce{F2}$ is shorter (143 pm), so its point lies to the left. But its bond is weaker (159), so the curve is less deep. The lone pairs of the small F atoms repel each other. A shorter bond is not always a stronger one, when the atoms differ.",
+     "img": "assets/img/class11/chemistry/4/t_pes.svg",
+     "alt": "Three curves of energy against distance. P has its lowest point at 74 pm and minus 436, Q at 199 pm and minus 242, R at 267 pm and minus 151"
+    },
+    {
+     "t": "How many σ bonds has hexa-1,3-dien-5-yne, $\\ce{CH2=CH-CH=CH-C#CH}$?",
+     "n": 11,
+     "k": "6+5",
+     "e": "C–H bonds: $2+1+1+1+1 = 6$. Links between the six C atoms: 5, each with one σ bond. $6+5 = 11$. (The π bonds are $1+1+2 = 4$.)",
+     "u": "σ bonds"
+    },
+    {
+     "t": "The picture shows the filled molecular orbitals from the 2s and 2p electrons of a diatomic species. Which one can it be?",
+     "o": [
+      "$\\ce{N2+}$",
+      "$\\ce{O2+}$",
+      "$\\ce{C2+}$",
+      "$\\ce{B2}$"
+     ],
+     "e": "Count the electrons: $2+2+4+1 = 9$. $\\ce{N2+}$ has $2\\times5-1 = 9$. $\\ce{O2+}$ has 11, $\\ce{C2+}$ 7 and $\\ce{B2}$ 6. The single σ level above the pair of π levels also fits nitrogen.",
+     "img": "assets/img/class11/chemistry/4/t_lev.svg",
+     "alt": "Six rows of energy levels from the bottom: one level with two electrons, one level with two electrons, two equal levels with two electrons each, one level with one electron, two equal empty levels, one empty level"
+    },
+    {
+     "t": "2-Hydroxybenzaldehyde boils at a lower temperature than 4-hydroxybenzaldehyde. Why?",
+     "o": [
+      "Its hydrogen bond lies inside the molecule, so the molecules hold each other less.",
+      "Its molecules are lighter.",
+      "It has no hydrogen bonds at all.",
+      "Its hydrogen bonds between the molecules are stronger."
+     ],
+     "e": "In the 2-isomer the OH group is next to the CHO group and bonds to it. Then it isn't free for neighbours. In the 4-isomer the groups are too far apart, so they link <b>different</b> molecules, and these are harder to separate. Both isomers have the same mass."
+    },
+    {
+     "t": "Which list has only molecules without a dipole moment?",
+     "o": [
+      "$\\ce{CS2}$, $\\ce{SO3}$, $\\ce{XeF4}$",
+      "$\\ce{CO2}$, $\\ce{SO2}$, $\\ce{BF3}$",
+      "$\\ce{CCl4}$, $\\ce{SF4}$, $\\ce{SF6}$",
+      "$\\ce{BCl3}$, $\\ce{CHCl3}$, $\\ce{CO2}$"
+     ],
+     "e": "$\\ce{CS2}$ is linear, $\\ce{SO3}$ a flat triangle, $\\ce{XeF4}$ a flat square: all symmetrical. In the other lists $\\ce{SO2}$ (bent), $\\ce{SF4}$ (see-saw) and $\\ce{CHCl3}$ (unequal partners) are polar."
+    },
+    {
+     "t": "$\\ce{CH3PF4}$ is a trigonal bipyramid. Where is the $\\ce{CH3}$ group, and why?",
+     "o": [
+      "equatorial: carbon is less electronegative than fluorine, and the equatorial hybrids have more s character",
+      "axial: there it is furthest from the F atoms",
+      "axial: carbon is less electronegative, and the axial hybrids have more s character",
+      "either place with equal chance, because all five places are alike"
+     ],
+     "e": "Bent's rule: the atom gives more s character to the bond with the <b>less</b> electronegative partner. The axial bonds are mostly p, the equatorial ones have more s. So $\\ce{CH3}$ goes to an equatorial place and the very electronegative F atoms take the axial ones. An axial group would also have three neighbours at 90°, not two."
+    }
+   ]
+  },
+  {
+   "q": [
+    {
+     "t": "What is the bond enthalpy of $\\ce{O2-}$?",
+     "n": 400,
+     "k": "498+43-141",
+     "e": "Take the electron away from $\\ce{O2-}$ (+43), split $\\ce{O2}$ (+498), and give the electron to one O atom (−141): $43+498-141 = 400\\ \\text{kJ mol}^{-1}$. This is less than 498: the electron sits in π*.",
+     "u": "kJ/mol",
+     "tol": 1,
+     "p": "The bond enthalpy of an ion can be found by a cycle. For $\\ce{X2-}$ we mean the change $\\ce{X2-(g) -> X(g) + X-(g)}$. Let $A$ be the energy <b>given out</b> when a gaseous particle takes up one electron. Data in $\\text{kJ mol}^{-1}$: <br>bond enthalpies: $\\ce{O2}$ 498, $\\ce{F2}$ 159, $\\ce{C2}$ 620; <br>$A$ of the molecules: $\\ce{O2}$ 43, $\\ce{F2}$ 297, $\\ce{C2}$ 315; <br>$A$ of the atoms: O 141, F 328, C 122.",
+     "pn": 3
+    },
+    {
+     "t": "Tick <b>all</b> correct statements about $\\ce{O2-}$ and $\\ce{F2-}$.",
+     "o": [
+      "In both ions the added electron is in an antibonding orbital.",
+      "Both ions have one unpaired electron.",
+      "$\\ce{F2-}$ has a weaker bond than $\\ce{F2}$.",
+      "The bond orders of $\\ce{O2-}$ and $\\ce{F2-}$ are equal."
+     ],
+     "e": "In $\\ce{O2-}$ the electron enters π*, in $\\ce{F2-}$ it enters the empty σ* from 2p. The orders are $\\frac12(10-7) = 1.5$ and $\\frac12(10-9) = 0.5$: not equal. Both ions have an odd number of electrons and one is unpaired. The cycle gives $159+297-328 = 128$ for $\\ce{F2-}$, less than 159.",
+     "m": 3
+    },
+    {
+     "t": "Which statement about $\\ce{C2-}$ is correct?",
+     "o": [
+      "Its bond enthalpy is 813, higher than that of $\\ce{C2}$, because the electron enters $\\sigma_{2\\text{p}_z}$.",
+      "Its bond enthalpy is 813, higher than that of $\\ce{C2}$, because the electron enters $\\pi_{2\\text{p}}$.",
+      "Its bond enthalpy is 427, lower than that of $\\ce{C2}$, because the electron enters $\\pi^*_{2\\text{p}}$.",
+      "Its bond enthalpy is 813, and it is diamagnetic."
+     ],
+     "e": "$620+315-122 = 813\\ \\text{kJ mol}^{-1}$. In $\\ce{C2}$ both π orbitals are already full. The next orbital is $\\sigma_{2\\text{p}_z}$, which is bonding: the order goes from 2 to 2.5. It holds a single electron, so the ion is paramagnetic."
+    },
+    {
+     "t": "The picture shows three ways to arrange the atoms of $\\ce{ClO2F2-}$ (the Cl–O bonds are drawn as single lines). Tick <b>all</b> correct statements.",
+     "o": [
+      "Arrangement I is the one that is found.",
+      "The ion found has a dipole moment that lies in the equatorial plane.",
+      "The hybrids of Cl towards O have more s character than those towards F.",
+      "In the ion found, the two F atoms and Cl make an angle of about 120°."
+     ],
+     "e": "Cl has $7+1 = 8$ electrons. Two double bonds to O and two bonds to F use 6: one lone pair is left, so there are five groups. The lone pair takes an equatorial place, the more electronegative F atoms take the axial places (Bent's rule), and the O atoms the other equatorial ones: arrangement I. The axial F atoms are opposite each other, about 180°, and their moments nearly cancel. What is left lies in the equatorial plane. Equatorial hybrids have more s character.",
+     "m": 3,
+     "img": "assets/img/class11/chemistry/4/t_iso.svg",
+     "alt": "Three trigonal bipyramids around chlorine. I: lone pair equatorial, both oxygen atoms equatorial, both fluorine atoms axial. II: lone pair equatorial, one oxygen axial and one equatorial. III: lone pair axial, both oxygen atoms equatorial"
+    },
+    {
+     "t": "In a molecule $\\ce{H2X}$ each bonding hybrid of X has 4.0% s character. Each bond has the moment 0.60 D (lone pairs included). What is the dipole moment of the molecule?",
+     "n": 0.83,
+     "k": "0.60*math.sqrt(2+2*0.04/(0.04-1))",
+     "e": "The angle: $\\cos\\theta = \\dfrac{0.04}{0.04-1} = -0.0417$, so $\\theta = 92.4^\\circ$. The sum of two equal vectors: $\\mu = 0.60\\sqrt{2+2\\cos\\theta} = 0.60\\sqrt{1.917} = 0.83\\ \\text{D}$.",
+     "u": "D",
+     "tol": 0.01
+    },
+    {
+     "t": "How large would the lattice enthalpy of an imagined solid $\\ce{KF2}$ (with $\\ce{K^2+}$) have to be at least, so that it does <b>not</b> fall apart into KF and $\\ce{F2}$? Compare enthalpies only. Data in $\\text{kJ mol}^{-1}$: sublimation of K 89; ionization of K 419 and 3052; bond enthalpy of $\\ce{F2}$ 158; electron gain enthalpy of F −328; $\\Delta_fH$ of KF −567.",
+     "n": 3629,
+     "k": "89+419+3052+158-2*328+567",
+     "e": "For $\\ce{KF2 -> KF + 1/2F2}$ to cost energy, $\\Delta_fH(\\ce{KF2})$ must be below −567. Without the lattice, the steps cost $89+419+3052+158-2\\times328 = 3062$. So $3062-U<-567$, and $U>3629$. $\\ce{CaF2}$, with ions of about this size, has only about 2630. The second electron of K comes from a full inner shell: that is why $\\ce{KF2}$ doesn't exist.",
+     "u": "kJ/mol",
+     "tol": 5
+    },
+    {
+     "t": "Potassium hydrogendifluoride is a crystal of $\\ce{K+}$ and $\\ce{HF2-}$ ions. When $\\ce{F-}$ and HF join in the gas, the very strong hydrogen bond gives out 182 $\\text{kJ mol}^{-1}$. What is the lattice enthalpy of $\\ce{KHF2}$? Data in $\\text{kJ mol}^{-1}$: $\\Delta_fH$ of KF(s) −567, HF(g) −273, $\\ce{KHF2(s)}$ −931; lattice enthalpy of KF 821.",
+     "n": 730,
+     "k": "821-182+(931-567-273)",
+     "e": "For $\\ce{KF(s) + HF(g) -> KHF2(s)}$: $\\Delta H = -931+567+273 = -91$. The same change in steps: take the KF lattice apart (+821), let $\\ce{F-}$ and HF join (−182), build the new lattice ($-U$). So $821-182-U = -91$ and $U = 730\\ \\text{kJ mol}^{-1}$. It is smaller than for KF, because $\\ce{HF2-}$ is larger than $\\ce{F-}$. The hydrogen bond more than pays for this loss: that is why the solid takes up HF.",
+     "u": "kJ/mol",
+     "tol": 5
+    },
+    {
+     "t": "$\\ce{ClF3}$ gives a fluoride ion to $\\ce{BF3}$. The solid product consists of $\\ce{ClF2+}$ and $\\ce{BF4-}$. Compare the ions with the molecules they come from. Tick <b>all</b> correct statements.",
+     "o": [
+      "The B–F bonds get longer.",
+      "Chlorine keeps two lone pairs.",
+      "The hybridisation of Cl changes from $\\text{sp}^3\\text{d}$ to $\\text{sp}^3$.",
+      "$\\ce{ClF2+}$ is linear, like $\\ce{ICl2-}$."
+     ],
+     "e": "<b>Boron:</b> in $\\ce{BF3}$ its empty p orbital takes electrons back from F, so the bonds are short. In $\\ce{BF4-}$ this orbital holds the new bond, the back-bonding is gone and B–F is longer. <b>Chlorine:</b> $\\ce{ClF3}$ has 3 bonds and 2 lone pairs, five groups. $\\ce{ClF2+}$ has $7-1 = 6$ electrons, 2 of them in bonds: 2 bonds and 2 lone pairs, four groups. So it is bent, like water. $\\ce{ICl2-}$ has 3 lone pairs and is linear.",
+     "m": 3
+    },
+    {
+     "t": "$\\ce{N2O}$ has the skeleton N–N–O. Take only its two best canonical forms, $\\ce{N#N-O}$ and $\\ce{N=N=O}$ (full octets). Suppose that the N–N bond length is the weighted average of 110 pm (triple) and 125 pm (double). It is measured as 113 pm. What is then the average formal charge on O?",
+     "n": -0.8,
+     "k": "-(125-113)/(125-110)",
+     "e": "Share $x$ of the form with the triple bond: $110x+125(1-x) = 113$, so $x = \\dfrac{12}{15} = 0.8$. In this form O has one bond and three lone pairs: $6-6-1 = -1$. In $\\ce{N=N=O}$ it has two bonds and two lone pairs: 0. Average: $0.8\\times(-1) = -0.8$. The rest of the minus charge (−0.2) sits on the end N, and the middle N has +1.",
+     "tol": 0.01
+    },
+    {
+     "t": "X and Y are elements of the second period. $\\ce{X2}$ is diamagnetic, and $\\ce{X2+}$ has a shorter bond than $\\ce{X2}$. $\\ce{Y2}$ has a bond order greater than 1, and both $\\ce{Y2+}$ and $\\ce{Y2-}$ have longer bonds than $\\ce{Y2}$. Tick <b>all</b> correct statements about $\\ce{YX3}$ and its relatives.",
+     "o": [
+      "$\\ce{YX3}$ is a trigonal pyramid.",
+      "The bond angle in $\\ce{YX3}$ is smaller than in $\\ce{YH3}$.",
+      "The dipole moment of $\\ce{YX3}$ is smaller than that of $\\ce{YH3}$.",
+      "Y also forms $\\ce{YX5}$, as phosphorus does."
+     ],
+     "e": "<b>X:</b> the lost electron was antibonding. That fits $\\ce{O2}$ and $\\ce{F2}$, but only $\\ce{F2}$ is diamagnetic: X = F. <b>Y:</b> losing an electron weakens the bond (a bonding one goes), gaining one weakens it too (it enters an antibonding orbital). With an order above 1 this is only $\\ce{N2}$: in $\\ce{C2}$ the added electron is bonding, in $\\ce{B2}$ too, and $\\ce{O2+}$ has a shorter bond. <b>$\\ce{NF3}$:</b> 3 bonds and 1 lone pair, a pyramid. F draws the bond pairs away from N, so the angle (102°) is smaller than in $\\ce{NH3}$ (107°). The N–F moments point against the lone pair: 0.23 D against 1.47 D. $\\ce{NF5}$ doesn't exist: N has only four valence orbitals and is too small.",
+     "m": 3
+    }
+   ]
+  }
+ ]
+}

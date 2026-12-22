@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 958 217" width="958" height="217" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<g transform="translate(10.0,10.0)">
+<line x1="98.5" y1="85.0" x2="133.0" y2="85.0" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="71.5" y1="85.0" x2="37.0" y2="85.0" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<circle cx="85" cy="85" r="13" fill="#ffe0b2" stroke="#263238" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="140.0" y="90.2" font-size="15" fill="#263238" text-anchor="start" xml:space="preserve"><tspan>L</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="30.0" y="90.2" font-size="15" fill="#263238" text-anchor="end" xml:space="preserve"><tspan>L</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="85.0" y="89.9" font-size="14" fill="#263238" text-anchor="middle" font-weight="bold" xml:space="preserve"><tspan>M</tspan></text>
+</g>
+<text x="95.0" y="205.2" font-size="14" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>2: linear</tspan></text>
+<g transform="translate(202.0,10.0)">
+<line x1="73.1" y1="93.1" x2="75.0" y2="95.3" stroke="#263238" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="71.7" y1="93.3" x2="74.5" y2="96.6" stroke="#263238" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="70.4" y1="93.5" x2="74.1" y2="97.9" stroke="#263238" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="69.0" y1="93.7" x2="73.6" y2="99.2" stroke="#263238" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="67.6" y1="94.0" x2="73.2" y2="100.5" stroke="#263238" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="95.1" y1="76.0" x2="120.5" y2="53.3" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<circle cx="85" cy="85" r="13" fill="#ffe0b2" stroke="#263238" stroke-width="1.2"/>
+<polygon points="90.4,97.4 105.0,121.1 97.7,124.3" fill="#263238" stroke="#263238" stroke-width="0.5" stroke-linejoin="round"/>
+<polygon points="73.3,78.3 48.0,68.4 52.0,61.4" fill="#263238" stroke="#263238" stroke-width="0.5" stroke-linejoin="round"/>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="64.1" y="105.3" font-size="15" fill="#263238" text-anchor="end" xml:space="preserve"><tspan>L</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="126.5" y="56.0" font-size="15" fill="#263238" text-anchor="start" xml:space="preserve"><tspan>L</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="85.0" y="89.9" font-size="14" fill="#263238" text-anchor="middle" font-weight="bold" xml:space="preserve"><tspan>M</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="102.9" y="144.0" font-size="15" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>L</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="43.5" y="68.2" font-size="15" fill="#263238" text-anchor="end" xml:space="preserve"><tspan>L</tspan></text>
+</g>
+<text x="287.0" y="205.2" font-size="14" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>4: tetrahedral</tspan></text>
+<g transform="translate(394.0,10.0)">
+<line x1="100.5" y1="80.3" x2="99.3" y2="77.5" stroke="#263238" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="104.2" y1="79.5" x2="102.5" y2="75.5" stroke="#263238" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="107.9" y1="78.8" x2="105.7" y2="73.4" stroke="#263238" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="111.6" y1="78.0" x2="108.9" y2="71.4" stroke="#263238" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="115.3" y1="77.3" x2="112.1" y2="69.3" stroke="#263238" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="69.2" y1="78.9" x2="68.4" y2="81.8" stroke="#263238" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="64.8" y1="76.9" x2="63.6" y2="81.1" stroke="#263238" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="60.4" y1="74.9" x2="58.8" y2="80.5" stroke="#263238" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="56.0" y1="72.9" x2="54.0" y2="79.8" stroke="#263238" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="51.6" y1="70.9" x2="49.2" y2="79.2" stroke="#263238" stroke-width="1.4" stroke-linecap="round"/>
+<circle cx="85" cy="85" r="13" fill="#ffe0b2" stroke="#263238" stroke-width="1.2"/>
+<polygon points="98.0,88.7 122.1,91.5 119.9,99.2" fill="#263238" stroke="#263238" stroke-width="0.5" stroke-linejoin="round"/>
+<polygon points="72.5,90.1 56.8,100.8 53.8,93.4" fill="#263238" stroke="#263238" stroke-width="0.5" stroke-linejoin="round"/>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="121.4" y="76.7" font-size="15" fill="#263238" text-anchor="start" xml:space="preserve"><tspan>L</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="42.2" y="78.8" font-size="15" fill="#263238" text-anchor="end" xml:space="preserve"><tspan>L</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="85.0" y="89.9" font-size="14" fill="#263238" text-anchor="middle" font-weight="bold" xml:space="preserve"><tspan>M</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="127.8" y="101.7" font-size="15" fill="#263238" text-anchor="start" xml:space="preserve"><tspan>L</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="48.6" y="103.8" font-size="15" fill="#263238" text-anchor="end" xml:space="preserve"><tspan>L</tspan></text>
+</g>
+<text x="479.0" y="205.2" font-size="14" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>4: square planar</tspan></text>
+<g transform="translate(586.0,10.0)">
+<line x1="99.8" y1="79.4" x2="98.5" y2="76.8" stroke="#263238" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="102.9" y1="78.7" x2="101.0" y2="74.8" stroke="#263238" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="106.0" y1="78.0" x2="103.5" y2="72.8" stroke="#263238" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="109.1" y1="77.2" x2="106.0" y2="70.8" stroke="#263238" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="112.3" y1="76.5" x2="108.5" y2="68.7" stroke="#263238" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="85.0" y1="98.5" x2="85.0" y2="129.9" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="71.5" y1="84.6" x2="37.2" y2="83.6" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<circle cx="85" cy="85" r="13" fill="#ffe0b2" stroke="#263238" stroke-width="1.2"/>
+<line x1="85.0" y1="71.5" x2="85.0" y2="40.1" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<polygon points="95.9,93.0 106.1,95.5 101.4,102.0" fill="#263238" stroke="#263238" stroke-width="0.5" stroke-linejoin="round"/>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="117.8" y="75.7" font-size="15" fill="#263238" text-anchor="start" xml:space="preserve"><tspan>L</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="85.0" y="151.5" font-size="15" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>L</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="30.2" y="88.7" font-size="15" fill="#263238" text-anchor="end" xml:space="preserve"><tspan>L</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="85.0" y="89.9" font-size="14" fill="#263238" text-anchor="middle" font-weight="bold" xml:space="preserve"><tspan>M</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="85.0" y="29.0" font-size="15" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>L</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="110.0" y="106.3" font-size="15" fill="#263238" text-anchor="start" xml:space="preserve"><tspan>L</tspan></text>
+</g>
+<text x="671.0" y="205.2" font-size="14" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>5: trigonal bipyramidal</tspan></text>
+<g transform="translate(778.0,10.0)">
+<line x1="100.2" y1="80.0" x2="99.0" y2="77.2" stroke="#263238" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="103.7" y1="79.2" x2="101.9" y2="75.2" stroke="#263238" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="107.2" y1="78.5" x2="104.8" y2="73.2" stroke="#263238" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="110.6" y1="77.7" x2="107.8" y2="71.1" stroke="#263238" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="114.1" y1="76.9" x2="110.7" y2="69.1" stroke="#263238" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="69.0" y1="79.2" x2="68.2" y2="82.1" stroke="#263238" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="64.3" y1="77.2" x2="63.2" y2="81.4" stroke="#263238" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="59.7" y1="75.2" x2="58.2" y2="80.8" stroke="#263238" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="55.1" y1="73.3" x2="53.2" y2="80.2" stroke="#263238" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="50.4" y1="71.3" x2="48.2" y2="79.6" stroke="#263238" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="85.0" y1="98.5" x2="85.0" y2="129.9" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<circle cx="85" cy="85" r="13" fill="#ffe0b2" stroke="#263238" stroke-width="1.2"/>
+<line x1="85.0" y1="71.5" x2="85.0" y2="40.1" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<polygon points="98.0,88.5 123.1,91.1 121.1,98.8" fill="#263238" stroke="#263238" stroke-width="0.5" stroke-linejoin="round"/>
+<polygon points="72.6,90.4 58.3,101.1 55.0,93.7" fill="#263238" stroke="#263238" stroke-width="0.5" stroke-linejoin="round"/>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="120.0" y="76.2" font-size="15" fill="#263238" text-anchor="start" xml:space="preserve"><tspan>L</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="41.0" y="79.3" font-size="15" fill="#263238" text-anchor="end" xml:space="preserve"><tspan>L</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="85.0" y="151.5" font-size="15" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>L</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="85.0" y="89.9" font-size="14" fill="#263238" text-anchor="middle" font-weight="bold" xml:space="preserve"><tspan>M</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="85.0" y="29.0" font-size="15" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>L</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="129.0" y="101.2" font-size="15" fill="#263238" text-anchor="start" xml:space="preserve"><tspan>L</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="50.0" y="104.2" font-size="15" fill="#263238" text-anchor="end" xml:space="preserve"><tspan>L</tspan></text>
+</g>
+<text x="863.0" y="205.2" font-size="14" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>6: octahedral</tspan></text>
+</svg>

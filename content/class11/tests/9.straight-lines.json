@@ -1,0 +1,358 @@
+{
+ "title": "9. Straight Lines",
+ "tests": [
+  {
+   "q": [
+    {
+     "t": "What is the slope of the line through $(-2, 7)$ and $(4, -5)$?",
+     "o": [
+      "$-2$",
+      "$2$",
+      "$-\\frac{1}{2}$",
+      "$-6$"
+     ],
+     "e": "Rise over run: $\\frac{-5 - 7}{4 - (-2)} = \\frac{-12}{6} = -2$. The value $-\\frac{1}{2}$ is run over rise."
+    },
+    {
+     "t": "What is the distance between $(-3, 2)$ and $(5, 17)$?",
+     "n": 17,
+     "k": "math.hypot(5+3,17-2)",
+     "e": "The steps are $5 - (-3) = 8$ across and $17 - 2 = 15$ up. They are the legs of a right triangle, so the distance is $\\sqrt{64 + 225} = \\sqrt{289} = 17$."
+    },
+    {
+     "t": "What is the inclination of the line $x - \\sqrt{3}y + 7 = 0$?",
+     "o": [
+      "$30°$",
+      "$60°$",
+      "$120°$",
+      "$150°$"
+     ],
+     "e": "The slope is $-\\frac{A}{B} = \\frac{1}{\\sqrt{3}}$, and $\\tan 30° = \\frac{1}{\\sqrt{3}}$. The slope is positive, so the angle is acute."
+    },
+    {
+     "t": "Which is the equation of the line through $(4, -3)$ parallel to the $y$-axis?",
+     "o": [
+      "$x = 4$",
+      "$y = -3$",
+      "$x = -3$",
+      "$y = 4x$"
+     ],
+     "e": "The line is upright, so $x$ is the same at every point: $x = 4$. The line $y = -3$ also passes through the point, but it is parallel to the $x$-axis."
+    },
+    {
+     "t": "A line has slope $-\\frac{2}{3}$ and $y$-intercept $5$. Which is its equation?",
+     "o": [
+      "$2x + 3y = 15$",
+      "$2x + 3y = 5$",
+      "$2x - 3y = 15$",
+      "$3x + 2y = 10$"
+     ],
+     "e": "$y = -\\frac{2}{3}x + 5$. Multiply by $3$: $3y = -2x + 15$, so $2x + 3y = 15$. In $2x + 3y = 5$ the number on the right was not multiplied by $3$."
+    },
+    {
+     "t": "How far is $(3, 1)$ from the line $8x - 6y + 12 = 0$?",
+     "n": 3,
+     "k": "abs(8*3-6*1+12)/math.hypot(8,6)",
+     "e": "$\\frac{|24 - 6 + 12|}{\\sqrt{64 + 36}} = \\frac{30}{10} = 3$."
+    },
+    {
+     "t": "What is the slope of a line perpendicular to $5x - 2y + 1 = 0$?",
+     "o": [
+      "$-\\frac{2}{5}$",
+      "$\\frac{5}{2}$",
+      "$-\\frac{5}{2}$",
+      "$\\frac{2}{5}$"
+     ],
+     "e": "The given line has slope $\\frac{5}{2}$. Perpendicular slopes have the product $-1$, so the other slope is $-\\frac{2}{5}$. A line with slope $\\frac{5}{2}$ would be parallel."
+    },
+    {
+     "t": "What is the area of the triangle that the line $3x + 5y = 30$ makes with the axes?",
+     "n": 30,
+     "k": "30/3*30/5/2",
+     "e": "The intercepts are $\\frac{30}{3} = 10$ and $\\frac{30}{5} = 6$. They are the legs of a right triangle, so the area is $\\frac{1}{2} \\times 10 \\times 6 = 30$."
+    },
+    {
+     "t": "Which point is on one line with $(1, 2)$ and $(3, 8)$?",
+     "o": [
+      "$(-1, -4)$",
+      "$(-1, 4)$",
+      "$(2, 6)$",
+      "$(5, 10)$"
+     ],
+     "e": "The slope is $\\frac{8 - 2}{3 - 1} = 3$. From $(1, 2)$ go $2$ to the left: the height falls by $6$, which gives $(-1, -4)$. At $x = 2$ the line has $y = 5$, and at $x = 5$ it has $y = 14$."
+    },
+    {
+     "t": "What is the distance between $5x + 12y = 7$ and $5x + 12y + 32 = 0$?",
+     "o": [
+      "$3$",
+      "$\\frac{25}{13}$",
+      "$39$",
+      "$\\frac{39}{17}$"
+     ],
+     "e": "Write both with $0$ on the right: the last numbers are $-7$ and $32$. The distance is $\\frac{\\lvert -7 - 32\\rvert}{\\sqrt{25 + 144}} = \\frac{39}{13} = 3$. The value $\\frac{25}{13}$ comes from forgetting to move the $7$."
+    }
+   ]
+  },
+  {
+   "q": [
+    {
+     "t": "For which $k$ are the lines $kx - (k + 2)y = 4$ and $3x + ky = 1$ perpendicular?",
+     "o": [
+      "$k = 0$ and $k = 1$",
+      "only $k = 1$",
+      "$k = -2$ and $k = 0$",
+      "only $k = -5$"
+     ],
+     "e": "Use $A_1A_2 + B_1B_2 = 0$, which needs no slopes: $3k - k(k + 2) = 0$, so $k(1 - k) = 0$. For $k = 0$ the lines are $y = -2$ (level) and $x = \\frac{1}{3}$ (upright), so they are perpendicular too. If you work with slopes and cancel $k$, you lose this value."
+    },
+    {
+     "t": "What is the foot of the perpendicular from $(5, 1)$ to the line $2x + y = 1$?",
+     "o": [
+      "$(1, -1)$",
+      "$(-3, -3)$",
+      "$(3, 0)$",
+      "$(0, 1)$"
+     ],
+     "e": "$L = 2x + y - 1$ is $10$ at the point, and $A^2 + B^2 = 5$, so $t = -2$. The foot is $(5 - 2 \\times 2, 1 - 2 \\times 1) = (1, -1)$. Going twice as far gives the mirror image $(-3, -3)$. $(0, 1)$ is on the line, but the step to it is not perpendicular."
+    },
+    {
+     "t": "A line makes a triangle with the axes. The centroid of the triangle is $(2, 3)$. Which is the line?",
+     "o": [
+      "$3x + 2y = 18$",
+      "$3x + 2y = 12$",
+      "$2x + 3y = 13$",
+      "$2x + 3y = 18$"
+     ],
+     "e": "The corners are $(0, 0)$, $(a, 0)$ and $(0, b)$, so the centroid is $\\left(\\frac{a}{3}, \\frac{b}{3}\\right)$. So $a = 6$ and $b = 9$: $\\frac{x}{6} + \\frac{y}{9} = 1$, that is $3x + 2y = 18$. For $3x + 2y = 12$ the point $(2, 3)$ is the midpoint of the part between the axes."
+    },
+    {
+     "t": "The lines $2x + 3y = 12$, $x - y = 1$ and $kx + 4y = 23$ pass through one point. What is $k$?",
+     "n": 5,
+     "k": "(23-4*2)/3",
+     "e": "From $x = y + 1$: $2y + 2 + 3y = 12$, so $y = 2$ and $x = 3$. The third line must pass through $(3, 2)$: $3k + 8 = 23$, so $k = 5$."
+    },
+    {
+     "t": "$\\varphi$ is the acute angle between $2x + y = 4$ and $x - 3y = 6$. What is $\\tan\\varphi$?",
+     "n": 7,
+     "k": "abs((-2-1/3)/(1-2/3))",
+     "e": "The slopes are $-2$ and $\\frac{1}{3}$. $\\tan\\varphi = \\left|\\frac{-2 - \\frac{1}{3}}{1 - \\frac{2}{3}}\\right| = \\frac{7}{3} \\div \\frac{1}{3} = 7$."
+    },
+    {
+     "t": "From $(1, 2)$ you walk upwards along the line with slope $\\frac{4}{3}$ until you reach the line $x + y = 17$. How far do you walk?",
+     "n": 10,
+     "k": "(17-1-2)/(3/5+4/5)",
+     "e": "Slope $\\frac{4}{3}$ means $\\cos\\theta = \\frac{3}{5}$ and $\\sin\\theta = \\frac{4}{5}$. After the distance $r$ you are at $\\left(1 + \\frac{3r}{5}, 2 + \\frac{4r}{5}\\right)$. This is on the line when $3 + \\frac{7r}{5} = 17$, so $r = 10$."
+    },
+    {
+     "t": "What is the area of the triangle made by the lines $y = x$, $y = 3x$ and $x = 4$?",
+     "n": 16,
+     "k": "(3*4-4)*4/2",
+     "e": "The corners are $(0, 0)$, $(4, 4)$ and $(4, 12)$. The side on $x = 4$ has length $8$, and its distance from the origin is $4$. The area is $\\frac{1}{2} \\times 8 \\times 4 = 16$."
+    },
+    {
+     "t": "What is the circumcentre of the triangle with corners $(1, 1)$, $(7, 3)$ and $(5, 9)$?",
+     "o": [
+      "$(3, 5)$",
+      "$(7, 3)$",
+      "$\\left(\\frac{13}{3}, \\frac{13}{3}\\right)$",
+      "$(4, 2)$"
+     ],
+     "e": "The slopes $\\frac{1}{3}$ and $-3$ of the sides that meet at $(7, 3)$ have the product $-1$. So there is a right angle at $(7, 3)$, and the circumcentre is the midpoint of the longest side, from $(1, 1)$ to $(5, 9)$: $(3, 5)$. The corner $(7, 3)$ is the orthocentre and $\\left(\\frac{13}{3}, \\frac{13}{3}\\right)$ is the centroid."
+    },
+    {
+     "t": "The picture shows four lines through the origin, drawn with equal units on both axes. Which order puts their slopes from smallest to largest?",
+     "o": [
+      "S, R, Q, P",
+      "R, S, Q, P",
+      "P, Q, R, S",
+      "S, P, R, Q"
+     ],
+     "e": "Lines that fall to the right have negative slopes. S falls more steeply than R, so its slope is the smaller one (further below $0$). Q and P rise, and P is steeper. So the order is S, R, Q, P. If you put R before S, you compare the sizes and forget the minus signs.",
+     "img": "assets/img/class11/math/9/test_slopes.svg",
+     "alt": "Four lines through the origin. P rises steeply, Q rises gently, R falls gently and S falls steeply."
+    },
+    {
+     "t": "The distance of $(k, 2)$ from $4x - 3y + 1 = 0$ is $3$. What is the sum of all possible values of $k$?",
+     "n": 2.5,
+     "k": "(15+5)/4+(-15+5)/4",
+     "e": "$\\frac{|4k - 6 + 1|}{5} = 3$, so $4k - 5 = 15$ or $4k - 5 = -15$. This gives $k = 5$ and $k = -\\frac{5}{2}$, one on each side of the line. The sum is $\\frac{5}{2}$."
+    }
+   ]
+  },
+  {
+   "q": [
+    {
+     "t": "$A$ is $(-2, 3)$ and $B$ is $(4, k)$. The line $x + y = 5$ divides $AB$ internally in the ratio $2 : 3$, counted from $A$. What is $k$?",
+     "n": 7,
+     "k": "-(3*(-2+3-5)/2)+5-4",
+     "e": "$L = x + y - 5$ is $-4$ at $A$ and $k - 1$ at $B$. The ratio is $-L(A) : L(B) = 4 : (k - 1) = 2 : 3$, so $k - 1 = 6$ and $k = 7$. Check: the point of division is $\\left(\\frac{2}{5}, \\frac{23}{5}\\right)$, and its coordinates add up to $5$."
+    },
+    {
+     "t": "What is the orthocentre of the triangle with corners $(1, 5)$, $(-1, 1)$ and $(7, 1)$?",
+     "o": [
+      "$(1, 4)$",
+      "$\\left(\\frac{7}{3}, \\frac{7}{3}\\right)$",
+      "$\\left(3, \\frac{3}{2}\\right)$",
+      "$(1, 1)$"
+     ],
+     "e": "The side from $(-1, 1)$ to $(7, 1)$ is level, so the altitude from $(1, 5)$ is $x = 1$. The side from $(1, 5)$ to $(7, 1)$ has slope $-\\frac{2}{3}$, so the altitude from $(-1, 1)$ is $y - 1 = \\frac{3}{2}(x + 1)$. At $x = 1$ this gives $y = 4$. $\\left(\\frac{7}{3}, \\frac{7}{3}\\right)$ is the centroid, $\\left(3, \\frac{3}{2}\\right)$ is the circumcentre, and $(1, 1)$ is only the foot of one altitude."
+    },
+    {
+     "t": "The line $3x + 4y = 24$ makes a triangle with the axes. Which statements are true?",
+     "o": [
+      "The perimeter of the triangle is $24$.",
+      "The distance of the line from the origin is $\\frac{24}{5}$.",
+      "The point $(4, 3)$ is equally far from all three corners.",
+      "The point $(3, 3)$ is equally far from all three sides."
+     ],
+     "e": "The intercepts are $8$ and $6$, and the longest side is $10$, so the perimeter is $24$. The distance of the origin is $\\frac{24}{5}$. The triangle is right-angled, so its circumcentre is the midpoint $(4, 3)$ of the longest side. The distance of $(3, 3)$ from the line is only $\\frac{|9 + 12 - 24|}{5} = \\frac{3}{5}$, not $3$. The incentre is $(2, 2)$.",
+     "m": 3
+    },
+    {
+     "t": "$A$ is $(1, 6)$ and $B$ is $(3, 5)$. $P$ moves on the line $y = x$. What is the least value of $PA + PB$?",
+     "n": 5,
+     "k": "math.hypot(6-3,1-5)",
+     "e": "Both points are above the line $y = x$, so reflect one: the image of $A$ is $A'(6, 1)$. Since $PA = PA'$, the least sum is the straight distance $A'B = \\sqrt{(6-3)^2 + (1-5)^2} = 5$. The segment $AB$ itself doesn't meet the line, so its length is no use."
+    },
+    {
+     "t": "$A$ is $(1, 3)$ and $B$ is $(5, -1)$. $P$ moves so that $PA^2 - PB^2 = 16$. What is the locus of $P$?",
+     "o": [
+      "the line $x - y = 4$",
+      "the line $x - y = 2$",
+      "the line $x + y = 4$",
+      "a circle"
+     ],
+     "e": "$(x-1)^2 + (y-3)^2 - (x-5)^2 - (y+1)^2 = 16$. The squares cancel: $8x - 8y - 16 = 16$, so $x - y = 4$. It is a line perpendicular to $AB$. The line $x - y = 2$ is the perpendicular bisector, which belongs to $PA^2 - PB^2 = 0$."
+    },
+    {
+     "t": "The line $(3k + 2)x + (1 - k)y = k + 9$ passes through the same point for every $k$. Which point?",
+     "o": [
+      "$(2, 5)$",
+      "$(5, 2)$",
+      "$(1, 2)$",
+      "$(3, 1)$"
+     ],
+     "e": "Collect the terms with $k$: $(2x + y - 9) + k(3x - y - 1) = 0$. This holds for every $k$ only if both brackets are $0$. Add $2x + y = 9$ and $3x - y = 1$: $5x = 10$, so $x = 2$ and $y = 5$."
+    },
+    {
+     "t": "For how many integers $a$ does the point $(a, a + 1)$ lie strictly between the lines $2x + 3y = 20$ and $2x + 3y + 12 = 0$?",
+     "n": 6,
+     "k": "sum(-12<2*a+3*(a+1)<20 for a in range(-50,50))",
+     "e": "Between these parallel lines $2x + 3y$ lies between $-12$ and $20$. For the point it is $5a + 3$, so $-15 < 5a < 17$ and $-3 < a < 3.4$. The value $a = -3$ is on a line, not between them. So $a = -2, -1, 0, 1, 2, 3$: six values."
+    },
+    {
+     "t": "Two points of the $y$-axis are equally far from the lines $4x + 3y = 12$ and $3x + 4y = 9$. How far apart are these two points?",
+     "n": 6,
+     "k": "abs((12+9)/7-(9-12))",
+     "e": "For $(0, y)$ both distances have the bottom $5$, so $|3y - 12| = |4y - 9|$. Either $3y - 12 = 4y - 9$, so $y = -3$, or $3y - 12 = 9 - 4y$, so $y = 3$. One point is on each bisector. They are $6$ apart."
+    },
+    {
+     "t": "The centre of a square is $(2, -1)$ and one side lies on $3x - 4y + 5 = 0$. On which line does the opposite side lie, and what is the area of the square?",
+     "o": [
+      "$3x - 4y - 25 = 0$, area $36$",
+      "$3x - 4y - 25 = 0$, area $9$",
+      "$3x - 4y - 10 = 0$, area $9$",
+      "$3x - 4y - 5 = 0$, area $4$"
+     ],
+     "e": "The centre is at the distance $\\frac{|6 + 4 + 5|}{5} = 3$ from the side, which is <b>half</b> the side length. So the side is $6$ and the area is $36$. $3x - 4y$ is $-5$ on the given side and $10$ at the centre, so it is $25$ on the opposite side. $3x - 4y - 10 = 0$ is the parallel line through the centre."
+    },
+    {
+     "t": "In the picture $CD$ halves the angle at $C$. What are the coordinates of $D$?",
+     "o": [
+      "$(6, 2)$",
+      "$(7, 4)$",
+      "$\\left(\\frac{13}{2}, 3\\right)$",
+      "$\\left(\\frac{13}{3}, 2\\right)$"
+     ],
+     "e": "The bisector divides the opposite side in the ratio of the two other sides: $AD : DB = CA : CB = 10 : 5 = 2 : 1$. So $D = \\left(\\frac{2 \\times 5 + 8}{3}, \\frac{2 \\times 0 + 6}{3}\\right) = (6, 2)$. It is nearer to $B$, because $CB$ is the shorter side. $\\left(\\frac{13}{2}, 3\\right)$ is the midpoint of $AB$, which belongs to the median.",
+     "img": "assets/img/class11/math/9/test_bisector.svg",
+     "alt": "Triangle with C(0, 0), B(5, 0) and A(8, 6). The segment CD cuts the angle at C into two equal parts, with D on AB."
+    }
+   ]
+  },
+  {
+   "q": [
+    {
+     "t": "You walk from $P(10, 1)$ to a point $Q$ of the line $y = 0$, then to a point $R$ of the line $y = x$, and then to $S(14, 2)$. You choose $Q$ and $R$. What is the least length of the whole walk?",
+     "n": 17,
+     "k": "math.hypot(10-2,-1-14)",
+     "e": "Unfold the walk with two mirrors. Reflect $P$ in $y = 0$: $P' = (10, -1)$, so $PQ = P'Q$. Reflect $S$ in $y = x$: $S' = (2, 14)$, so $RS = RS'$. The length is $P'Q + QR + RS'$, a path from $P'$ to $S'$, so it is at least $P'S' = \\sqrt{8^2 + 15^2} = 17$. It can be reached: the straight line from $P'$ to $S'$ meets $y = 0$ first, at $x = \\frac{142}{15}$, and then $y = x$, at $x = \\frac{142}{23}$. So it visits the two lines in the right order."
+    },
+    {
+     "t": "Triangle $ABC$ has $A(5, 0)$, $B(-3, 4)$ and $C(-4, -3)$. Which statements are true?",
+     "o": [
+      "The orthocentre is $(-2, 1)$.",
+      "The angle at $A$ is $45°$.",
+      "The mirror image of the orthocentre in the line $BC$ is $5$ units from the origin.",
+      "One angle of the triangle is obtuse."
+     ],
+     "e": "All three corners are $5$ units from the origin, so the circumcentre is $(0, 0)$ and the orthocentre is $A + B + C = (-2, 1)$. $OB$ and $OC$ are perpendicular, because $(-3)(-4) + 4(-3) = 0$. The angle at the centre is $90°$, so the angle at $A$ is half of it, $45°$. The line $BC$ is $7x - y + 25 = 0$. At the orthocentre the left side is $10$, so $2t = -\\frac{2}{5}$ and the image is $\\left(-\\frac{24}{5}, \\frac{7}{5}\\right)$, whose distance from the origin is $\\sqrt{\\frac{576 + 49}{25}} = 5$. The squares of the sides are $80$, $50$ and $90$, and $90 < 80 + 50$, so no angle is obtuse.",
+     "m": 3
+    },
+    {
+     "t": "Which of these lines contain infinitely many points of the set $F$?",
+     "o": [
+      "$7x - y = 50$",
+      "$x + 7y = 50$",
+      "$x + 7y = -50$",
+      "$7x + y = 50$"
+     ],
+     "e": "The condition is $\\frac{|3x - 4y|}{5} + \\frac{|4x + 3y|}{5} = 10$, so $|3x - 4y| + |4x + 3y| = 50$. The four choices of signs give four lines: $7x - y = \\pm 50$ (equal signs) and $x + 7y = \\pm 50$ (different signs). Each one carries one side of the figure. The line $7x + y = 50$ is not among them, so it meets each side in at most one point.",
+     "m": 3,
+     "p": "In questions 3 to 5, $F$ is the set of all points $(x, y)$ for which the distance from the line $3x - 4y = 0$ and the distance from the line $4x + 3y = 0$ add up to $10$.",
+     "pn": 3
+    },
+    {
+     "t": "What is the area enclosed by $F$?",
+     "n": 200,
+     "k": "2*10**2",
+     "e": "The two lines are perpendicular, because $3 \\times 4 - 4 \\times 3 = 0$. So use them as axes: with the distances $u$ and $v$, the set is $|u| + |v| = 10$. This is a square whose diagonals lie along the two lines and have length $20$. Its area is $\\frac{1}{2} \\times 20 \\times 20 = 200$."
+    },
+    {
+     "t": "How many points of $F$ have integer coordinates (negative numbers and $0$ are allowed)?",
+     "n": 8,
+     "k": "sum(abs(3*x-4*y)+abs(4*x+3*y)==50 for x in range(-30,31) for y in range(-30,31))",
+     "e": "The corners of the square are on the two lines, $10$ units from the origin: $(8, 6)$, $(-6, 8)$, $(-8, -6)$ and $(6, -8)$. From $(6, -8)$ to $(8, 6)$ the step is $(2, 14)$, which is twice the step $(1, 7)$. So between these corners there is exactly one more point with integer coordinates, $(7, -1)$. The other sides are the same after a quarter turn. That makes $4 + 4 = 8$ points."
+    },
+    {
+     "t": "$B$ is $(-3, 0)$ and $C$ is $(3, 0)$. $A$ moves on the line $y = 6$. What is the locus of the orthocentre of triangle $ABC$?",
+     "o": [
+      "the parabola $x^2 + 6y = 9$",
+      "the parabola $x^2 - 6y = 9$",
+      "the circle $x^2 + y^2 = 9$",
+      "the line $y = 2$"
+     ],
+     "e": "Let $A = (t, 6)$. The altitude from $A$ is $x = t$. The altitude from $B$ is perpendicular to $AC$, whose step is $(3 - t, -6)$. So for the orthocentre $(t, y)$: $(t + 3)(3 - t) - 6y = 0$. This gives $9 - t^2 = 6y$, and with $x = t$ the locus is $x^2 + 6y = 9$, a parabola that opens downwards. The test with steps also covers $t = 3$, where $AC$ is upright. The line $y = 2$ is the locus of the <b>centroid</b>."
+    },
+    {
+     "t": "How many lines through $P(3, 1)$ form an isosceles triangle with the lines $y = 0$ and $y = x$?",
+     "n": 4,
+     "k": "len({22.5,90,135,112.5})",
+     "e": "The two lines make $45°$. Let the third line have the inclination $\\theta$. For $0° < \\theta < 45°$ the triangle has the angles $\\theta$, $45° - \\theta$ and $135°$: isosceles only for $\\theta = 22.5°$. For $45° < \\theta < 180°$ the angles are $45°$, $\\theta - 45°$ and $180° - \\theta$. Two of them are equal for $\\theta = 90°$, $\\theta = 135°$ and $\\theta = 112.5°$. None of these four lines passes through the origin, because $OP$ has the slope $\\frac{1}{3}$ and $\\tan 22.5° = \\sqrt{2} - 1$. So there are $4$ lines, and one of them is the <b>upright</b> line $x = 3$."
+    },
+    {
+     "t": "A line meets the positive $x$-axis at $(a, 0)$ and the positive $y$-axis at $(0, b)$, where $a$ and $b$ are whole numbers. It is $6$ units away from the point $(6, 6)$. How many such lines are there?",
+     "n": 14,
+     "k": "sum(abs(abs(6*a+6*b-a*b)-6*math.hypot(a,b))<1e-9 for a in range(1,200) for b in range(1,200))",
+     "e": "The line is $bx + ay - ab = 0$, so the distance condition is $|6a + 6b - ab| = 6\\sqrt{a^2 + b^2}$. Square it: $36(a + b)^2 - 12ab(a + b) + a^2b^2 = 36(a^2 + b^2)$. So $72ab - 12ab(a + b) + a^2b^2 = 0$. Divide by $ab$: $ab - 12a - 12b + 72 = 0$, that is $(a - 12)(b - 12) = 72$. Every solution also satisfies the first equation, because both sides there are $\\ge 0$. <b>Both factors positive:</b> $72$ has $12$ positive divisors, so there are $12$ lines. The point $(6, 6)$ is then the incentre of the triangle. <b>Both factors negative:</b> $a > 0$ and $b > 0$ allow only factors from $-11$ to $-1$. $(-8)(-9)$ and $(-9)(-8)$ fit, so $(a, b) = (4, 3)$ or $(3, 4)$. Here the line runs between the origin and the point. Check: $\\frac{|18 + 24 - 12|}{5} = 6$. Together $12 + 2 = 14$."
+    },
+    {
+     "t": "$P(5, 12)$ is reflected in the line $x - \\sqrt{3}y = 0$, and the result is $P_1$. Then $P_1$ is reflected in the line $\\sqrt{3}x - y = 0$, and the result is $P_2$. What is the distance $PP_2$?",
+     "n": 13,
+     "k": "2*math.hypot(5,12)*math.sin(math.radians(30))",
+     "e": "The lines pass through the origin with the inclinations $30°$ and $60°$. If $OP$ has the direction $\\alpha$, the first reflection turns it into $60° - \\alpha$ and the second into $120° - (60° - \\alpha) = \\alpha + 60°$. Distances from the origin don't change. So together the two reflections turn $P$ by $60°$ about the origin. Triangle $OPP_2$ has two sides of $13$ with $60°$ between them, so it is equilateral and $PP_2 = 13$."
+    },
+    {
+     "t": "All lines at the distance $5$ from the origin are considered. Match each extra condition with the number of these lines that satisfy it.<br>(P) The line passes through $(7, 1)$.<br>(Q) The line makes a triangle of area $25$ with the axes.<br>(R) The line is equally far from $(9, 2)$ and $(1, -2)$.<br>(S) The line is $10$ units away from $(3, 4)$.<br>(1) $1$ &nbsp; (2) $2$ &nbsp; (3) $3$ &nbsp; (4) $4$",
+     "o": [
+      "P–2, Q–4, R–3, S–1",
+      "P–1, Q–4, R–3, S–2",
+      "P–2, Q–4, R–1, S–3",
+      "P–4, Q–2, R–3, S–1"
+     ],
+     "e": "Each of these lines is $x\\cos\\omega + y\\sin\\omega = 5$ with exactly one $\\omega$ from $0°$ up to $360°$. <b>P:</b> $(7, 1)$ is $\\sqrt{50} > 5$ from the origin, so there are $2$ lines through it. <b>Q:</b> the intercepts are $\\frac{5}{\\cos\\omega}$ and $\\frac{5}{\\sin\\omega}$, so the area is $\\frac{25}{2|\\sin\\omega\\cos\\omega|} = \\frac{25}{|\\sin 2\\omega|}$. It is $25$ for $|\\sin 2\\omega| = 1$, that is $\\omega = 45°, 135°, 225°, 315°$: $4$ lines. <b>R:</b> such a line is parallel to the segment between the points, or it passes through the midpoint $(5, 0)$. Parallel: $2$ lines, one on each side of the origin. Through $(5, 0)$, which is exactly $5$ from the origin: only $x = 5$. That one is not parallel to the segment, so there are $3$. <b>S:</b> the point is $5$ from the origin in a direction $\\alpha$. The condition is $|5\\cos(\\omega - \\alpha) - 5| = 10$, so $\\cos(\\omega - \\alpha) = -1$: only $1$ line, $3x + 4y + 25 = 0$."
+    }
+   ]
+  }
+ ]
+}

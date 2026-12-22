@@ -1,0 +1,370 @@
+{
+ "title": "11. Introduction to Three-Dimensional Geometry",
+ "tests": [
+  {
+   "q": [
+    {
+     "t": "How far is $(-3, 4, -2)$ from the XY-plane?",
+     "o": [
+      "$2$",
+      "$3$",
+      "$4$",
+      "$5$"
+     ],
+     "e": "The XY-plane is the floor $z = 0$, so the distance is the size of the $z$-coordinate: $|-2| = 2$. The point is $2$ units below the floor. The value $5 = \\sqrt{9 + 16}$ is the distance from the $z$-axis."
+    },
+    {
+     "t": "In which octant is $(-5, 2, -1)$?",
+     "o": [
+      "VI",
+      "II",
+      "VII",
+      "V"
+     ],
+     "e": "$(-5, 2)$ is in quadrant II. $z$ is negative, so add $4$: octant VI. Octant II is the one above it."
+    },
+    {
+     "t": "What is the distance between $(1, -1, 2)$ and $(5, 6, 6)$?",
+     "n": 9,
+     "k": "math.sqrt(4**2+7**2+4**2)",
+     "e": "The steps are $4$, $7$ and $4$. The distance is $\\sqrt{16 + 49 + 16} = \\sqrt{81} = 9$."
+    },
+    {
+     "t": "What do the equations $x = 0$ and $y = 0$ together describe in space?",
+     "o": [
+      "the $z$-axis",
+      "the origin only",
+      "the XY-plane",
+      "the $x$-axis and the $y$-axis"
+     ],
+     "e": "$x$ and $y$ are fixed at $0$, and $z$ is free. The points $(0, 0, z)$ make the $z$-axis. For the origin alone you need a third equation, $z = 0$."
+    },
+    {
+     "t": "What is the foot of the perpendicular from $(4, -1, 6)$ to the ZX-plane?",
+     "o": [
+      "$(4, 0, 6)$",
+      "$(0, -1, 0)$",
+      "$(4, -1, 0)$",
+      "$(0, -1, 6)$"
+     ],
+     "e": "In the ZX-plane $y = 0$. The perpendicular keeps $x$ and $z$ and changes only $y$: $(4, 0, 6)$. The point $(0, -1, 0)$ is the foot on the $y$-axis."
+    },
+    {
+     "t": "What is the midpoint of the segment from $(3, -4, 1)$ to $(7, 2, -5)$?",
+     "o": [
+      "$(5, -1, -2)$",
+      "$(2, 3, -3)$",
+      "$(5, -3, -2)$",
+      "$(10, -2, -4)$"
+     ],
+     "e": "Take the mean in each coordinate: $\\frac{3 + 7}{2} = 5$, $\\frac{-4 + 2}{2} = -1$ and $\\frac{1 - 5}{2} = -2$. The point $(2, 3, -3)$ is half of the <b>step</b>, not the midpoint."
+    },
+    {
+     "t": "What is the centroid of the triangle with corners $(1, 0, 4)$, $(2, 5, -1)$ and $(3, -2, 3)$?",
+     "o": [
+      "$(2, 1, 2)$",
+      "$(6, 3, 6)$",
+      "$(3, \\frac{3}{2}, 3)$",
+      "$(2, 1, 3)$"
+     ],
+     "e": "The centroid is the mean of the corners: $\\frac{1 + 2 + 3}{3} = 2$, $\\frac{0 + 5 - 2}{3} = 1$ and $\\frac{4 - 1 + 3}{3} = 2$."
+    },
+    {
+     "t": "How far is $(7, -5, 12)$ from the $x$-axis?",
+     "n": 13,
+     "k": "math.hypot(-5,12)",
+     "e": "The foot on the $x$-axis is $(7, 0, 0)$. The steps from there are $0$, $-5$ and $12$, so the distance is $\\sqrt{25 + 144} = 13$. The $x$-coordinate plays no part."
+    },
+    {
+     "t": "The box has edges along the axes with the lengths in the picture. What are the coordinates of $K$?",
+     "o": [
+      "$(4, 0, 3)$",
+      "$(4, 6, 3)$",
+      "$(0, 6, 3)$",
+      "$(6, 0, 3)$"
+     ],
+     "e": "Walk from $O$ along the $x$-axis to $E$: that is $4$. Go straight up from $E$ to $K$: that is $3$. There is no step parallel to the $y$-axis. So $K = (4, 0, 3)$. The corner $N$ is $(4, 6, 3)$.",
+     "img": "assets/img/class11/math/11/test_box.svg",
+     "alt": "A box with one corner at the origin O. E is on the x-axis, F on the y-axis and G on the z-axis. H is the corner of the floor opposite to O. K is above E, L above F and N above H. The edges measure 4 along x, 6 along y and 3 along z."
+    },
+    {
+     "t": "Which equation describes the sphere with centre $(1, -2, 0)$ and radius $3$?",
+     "o": [
+      "$(x - 1)^2 + (y + 2)^2 + z^2 = 9$",
+      "$(x + 1)^2 + (y - 2)^2 + z^2 = 9$",
+      "$(x - 1)^2 + (y + 2)^2 + z^2 = 3$",
+      "$(x - 1)^2 + (y + 2)^2 = 9$"
+     ],
+     "e": "The squared distance from the centre must be $3^2 = 9$. The steps from the centre are $x - 1$, $y - (-2) = y + 2$ and $z - 0 = z$. Without the term $z^2$ the equation describes a cylinder."
+    }
+   ]
+  },
+  {
+   "q": [
+    {
+     "t": "In what ratio, and where, does the ZX-plane divide the segment from $(2, -3, 5)$ to $(8, 6, -1)$?",
+     "o": [
+      "$1 : 2$, at $(4, 0, 3)$",
+      "$2 : 1$, at $(6, 3, 1)$",
+      "$1 : 2$, at $(6, 0, 1)$",
+      "$2 : 1$, at $(4, 0, 3)$"
+     ],
+     "e": "The $y$-coordinates of the ends are $-3$ and $6$: they are $3$ and $6$ away from the plane, on opposite sides. So the ratio is $3 : 6 = 1 : 2$. One third of the step $(6, 9, -6)$ is $(2, 3, -2)$, which leads from $(2, -3, 5)$ to $(4, 0, 3)$."
+    },
+    {
+     "t": "The points $(1, 2, 3)$, $(3, 5, k)$ and $(7, 11, 15)$ are on one line. What is $k$?",
+     "n": 7,
+     "k": "3+(15-3)*(3-1)/(7-1)",
+     "e": "The whole step is $(6, 9, 12)$, and the step to the middle point is $(2, 3, k - 3)$. That is one third, so $k - 3 = 4$ and $k = 7$."
+    },
+    {
+     "t": "Which point of the $x$-axis is equally far from $(1, 3, 2)$ and $(5, 1, 2)$?",
+     "o": [
+      "$(2, 0, 0)$",
+      "$(3, 0, 0)$",
+      "$(-2, 0, 0)$",
+      "$(4, 0, 0)$"
+     ],
+     "e": "For $(x, 0, 0)$: $(x - 1)^2 + 9 + 4 = (x - 5)^2 + 1 + 4$. So $x^2 - 2x + 14 = x^2 - 10x + 30$, $8x = 16$ and $x = 2$. The value $3$ is the mean of $1$ and $5$, which forgets the other coordinates."
+    },
+    {
+     "t": "$A(2, 0, 1)$, $B(3, 4, -2)$ and $C(-1, 5, 6)$ are corners of the parallelogram $ABCD$. Which point is $D$?",
+     "o": [
+      "$(-2, 1, 9)$",
+      "$(0, 9, 3)$",
+      "$(6, -1, -7)$",
+      "$(1, 5, 7)$"
+     ],
+     "e": "$B$ is opposite to $D$, so $D = A + C - B = (2 - 1 - 3, 0 + 5 - 4, 1 + 6 + 2) = (-2, 1, 9)$. The point $(0, 9, 3)$ is $B + C - A$, the fourth corner of the parallelogram $ABDC$."
+    },
+    {
+     "t": "What are the direction cosines of the line <b>from</b> $(4, 1, -2)$ <b>to</b> $(2, 7, 1)$?",
+     "o": [
+      "$-\\frac{2}{7}, \\frac{6}{7}, \\frac{3}{7}$",
+      "$\\frac{2}{7}, -\\frac{6}{7}, -\\frac{3}{7}$",
+      "$-2, 6, 3$",
+      "$-\\frac{2}{11}, \\frac{6}{11}, \\frac{3}{11}$"
+     ],
+     "e": "The steps are $2 - 4 = -2$, $7 - 1 = 6$ and $1 + 2 = 3$, and the length is $\\sqrt{4 + 36 + 9} = 7$. Divide each step by $7$. The numbers $-2, 6, 3$ are only direction <b>ratios</b>: their squares add up to $49$, not to $1$. With the other signs you go from the second point to the first."
+    },
+    {
+     "t": "A line makes $45°$ with the $x$-axis and $60°$ with the $y$-axis. How many degrees is the <b>acute</b> angle that it makes with the $z$-axis?",
+     "n": 60,
+     "k": "math.degrees(math.acos(math.sqrt(1-0.5-0.25)))",
+     "e": "$\\cos^2\\gamma = 1 - \\frac{1}{2} - \\frac{1}{4} = \\frac{1}{4}$. For the acute angle $\\cos\\gamma = \\frac{1}{2}$, so it is $60°$. (The three angles don't add up to $180°$.)"
+    },
+    {
+     "t": "What kind of triangle do $(4, 1, 1)$, $(2, 3, 1)$ and $(2, 1, 3)$ make?",
+     "o": [
+      "equilateral",
+      "right-angled and isosceles",
+      "isosceles, but not equilateral",
+      "none, the points are on one line"
+     ],
+     "e": "The steps are $(-2, 2, 0)$, $(0, -2, 2)$ and $(2, 0, -2)$. Each has the length $\\sqrt{8}$, so all three sides are equal."
+    },
+    {
+     "t": "Two lines have the direction ratios $(2, -1, 1)$ and $(1, 1, 2)$. How many degrees is the acute angle between them?",
+     "n": 60,
+     "k": "math.degrees(math.acos((2-1+2)/6))",
+     "e": "$\\cos\\theta = \\frac{2 - 1 + 2}{\\sqrt{6}\\sqrt{6}} = \\frac{3}{6} = \\frac{1}{2}$, so the angle is $60°$."
+    },
+    {
+     "t": "Which figure do the points with $x^2 + y^2 = 4$ and $z = 1$ make?",
+     "o": [
+      "a circle with radius $2$ around $(0, 0, 1)$",
+      "a cylinder with radius $2$ around the $z$-axis",
+      "a sphere with radius $2$ around $(0, 0, 1)$",
+      "a circle with radius $4$ around $(0, 0, 1)$"
+     ],
+     "e": "$x^2 + y^2 = 4$ alone is a cylinder, because $z$ is free. The second equation fixes the height $1$ and cuts one circle out of it. Its radius is $\\sqrt{4} = 2$."
+    },
+    {
+     "t": "Which statements about the set $y = 3$ in space are true?",
+     "o": [
+      "It is parallel to the ZX-plane.",
+      "Its nearest point to the origin is $(0, 3, 0)$.",
+      "It contains a line parallel to the $z$-axis.",
+      "It is a line parallel to the $x$-axis."
+     ],
+     "e": "$x$ and $z$ are free, so the set is a <b>plane</b>, not a line. It is parallel to the ZX-plane $y = 0$. The distance from the origin is $\\sqrt{x^2 + 9 + z^2}$, which is least for $x = z = 0$. The points $(1, 3, z)$ make a line parallel to the $z$-axis inside the plane.",
+     "m": 3
+    }
+   ]
+  },
+  {
+   "q": [
+    {
+     "t": "How far is $P(3, 0, 3)$ from the line through $O(0, 0, 0)$ and $A(2, 2, 1)$?",
+     "n": 3,
+     "k": "math.sqrt(18-((3*2+0*2+3*1)/3)**2)",
+     "e": "The projection of $OP$ on the line has the length $\\frac{3 \\times 2 + 0 \\times 2 + 3 \\times 1}{3} = 3$. $OP^2 = 18$. By Pythagoras the distance is $\\sqrt{18 - 9} = 3$."
+    },
+    {
+     "t": "$A(2, 1, 3)$, $B(t, 2, 4)$ and $C(3, 1, 2)$ make a triangle. For which $t$ is the angle at $A$ exactly $120°$?",
+     "o": [
+      "only for $t = 2$",
+      "only for $t = 6$",
+      "for $t = 2$ and for $t = 6$",
+      "for no $t$"
+     ],
+     "e": "$A \\to B$ is $(t - 2, 1, 1)$ and $A \\to C$ is $(1, 0, -1)$. The sum of the products is $t - 3$, so $\\cos 120° = -\\frac{1}{2} = \\frac{t - 3}{\\sqrt{(t - 2)^2 + 2}\\sqrt{2}}$. Squared: $4(t - 3)^2 = 2(t - 2)^2 + 4$, so $t^2 - 8t + 12 = 0$ and $t = 2$ or $t = 6$. But squaring loses the sign. The cosine is negative, so $t - 3$ must be negative: only $t = 2$. For $t = 6$ the angle is $60°$."
+    },
+    {
+     "t": "A line is perpendicular to both directions $(2, 1, -1)$ and $(1, -1, 3)$. Which are its direction ratios?",
+     "o": [
+      "$(2, -7, -3)$",
+      "$(2, 7, -3)$",
+      "$(3, 0, 2)$",
+      "$(2, -1, -3)$"
+     ],
+     "e": "$2a + b - c = 0$ and $a - b + 3c = 0$. Add: $3a + 2c = 0$, so take $a = 2$ and $c = -3$. Then $b = c - 2a = -7$. Check with the second direction: $2 + 7 - 9 = 0$. The numbers $(3, 0, 2)$ are the sum of the two directions."
+    },
+    {
+     "t": "What is the greatest distance of a point of the sphere $x^2 + y^2 + z^2 - 4x - 8y + 8z + 32 = 0$ from the origin?",
+     "n": 8,
+     "k": "math.sqrt(4+16+16)+math.sqrt(36-32)",
+     "e": "Complete the squares: $(x - 2)^2 + (y - 4)^2 + (z + 4)^2 = 36 - 32 = 4$. The centre is $\\sqrt{4 + 16 + 16} = 6$ from the origin and the radius is $2$. The farthest point is on the line through the centre: $6 + 2 = 8$."
+    },
+    {
+     "t": "$A$ is $(1, 0, 3)$ and $B$ is $(3, 4, -1)$. For which number $S$ is there exactly <b>one</b> point $P$ in space with $PA^2 + PB^2 = S$?",
+     "n": 18,
+     "k": "(4+16+16)/2",
+     "e": "With the midpoint $M$ of $AB$: $PA^2 + PB^2 = 2PM^2 + \\frac{AB^2}{2}$. Here $AB^2 = 4 + 16 + 16 = 36$. The least value is $18$, and it is reached only for $P = M$. For a larger $S$ the points make a sphere, for a smaller $S$ there are none."
+    },
+    {
+     "t": "$A(0, 0, 0)$, $B(1, 2, 2)$ and $C(2, -2, 1)$ are the corners of a triangle. Which statements are true?",
+     "o": [
+      "With $D(3, 0, 3)$, $ABDC$ is a square.",
+      "The point of $BC$ nearest to $A$ is $\\left(\\frac{3}{2}, 0, \\frac{3}{2}\\right)$.",
+      "The point $\\left(\\frac{5}{2}, \\frac{1}{2}, \\frac{1}{2}\\right)$ is equally far from $A$, $B$ and $C$.",
+      "Exactly one point of space is equally far from $A$, $B$ and $C$."
+     ],
+     "e": "$A \\to B$ and $A \\to C$ have the length $3$, and $1 \\times 2 - 2 \\times 2 + 2 \\times 1 = 0$: a right angle at $A$ with equal sides. $D = B + C - A = (3, 0, 3)$ completes the parallelogram $ABDC$, so it is a square. Because $AB = AC$, the foot of the perpendicular from $A$ to $BC$ is the midpoint $\\left(\\frac{3}{2}, 0, \\frac{3}{2}\\right)$, and the foot is the nearest point. From $\\left(\\frac{5}{2}, \\frac{1}{2}, \\frac{1}{2}\\right)$ the squares of the distances to $A$, $B$ and $C$ are all $\\frac{27}{4}$. The midpoint of $BC$ is also equally far from all three, because the angle at $A$ is a right angle. So there is more than one such point: together they fill a whole line, perpendicular to the plane of the triangle.",
+     "m": 3
+    },
+    {
+     "t": "A spider sits in a corner of a closed box with the edges $2$, $4$ and $8$. It walks on the six inner faces (walls, floor and ceiling) to the opposite corner. How long is the shortest way?",
+     "n": 10,
+     "k": "min(math.hypot(2+4,8),math.hypot(2+8,4),math.hypot(4+8,2))",
+     "e": "Unfold two faces into one rectangle. There are three ways: $\\sqrt{(2 + 4)^2 + 8^2} = 10$, $\\sqrt{(2 + 8)^2 + 4^2} = \\sqrt{116}$ and $\\sqrt{(4 + 8)^2 + 2^2} = \\sqrt{148}$. The shortest is $10$."
+    },
+    {
+     "t": "$P(2, -3, 4)$ is reflected in the $z$-axis, and the result is reflected in the XY-plane. Which single step does the same to every point?",
+     "o": [
+      "reflection in the origin",
+      "reflection in the $x$-axis",
+      "reflection in the YZ-plane",
+      "reflection in the $y$-axis"
+     ],
+     "e": "The $z$-axis changes the signs of $x$ and $y$: $(-2, 3, 4)$. The XY-plane then changes the sign of $z$: $(-2, 3, -4)$. All three signs have changed. That is the reflection in the origin, and it works the same way for every $(x, y, z)$."
+    },
+    {
+     "t": "$A(1, 1, 1)$, $B(3, 2, 3)$ and $C(5, -1, 5)$ make a triangle. The bisector of the angle at $A$ meets $BC$ at $D$. Which point is $D$?",
+     "o": [
+      "$\\left(\\frac{11}{3}, 1, \\frac{11}{3}\\right)$",
+      "$\\left(4, \\frac{1}{2}, 4\\right)$",
+      "$\\left(\\frac{13}{3}, 0, \\frac{13}{3}\\right)$",
+      "$\\left(3, \\frac{2}{3}, 3\\right)$"
+     ],
+     "e": "$AB = \\sqrt{4 + 1 + 4} = 3$ and $AC = \\sqrt{16 + 4 + 16} = 6$. A triangle is flat, so the bisector theorem of the plane holds: $BD : DC = AB : AC = 3 : 6 = 1 : 2$, and $D = \\frac{2B + C}{3} = \\left(\\frac{6 + 5}{3}, \\frac{4 - 1}{3}, \\frac{6 + 5}{3}\\right) = \\left(\\frac{11}{3}, 1, \\frac{11}{3}\\right)$. $\\left(4, \\frac{1}{2}, 4\\right)$ is the midpoint of $BC$."
+    },
+    {
+     "t": "How many points with integer coordinates (negative numbers and $0$ are allowed) are exactly $5$ units from the $x$-axis <b>and</b> exactly $5$ units from the $y$-axis?",
+     "n": 22,
+     "k": "sum(y*y+z*z==25 and x*x+z*z==25 for x in range(-5,6) for y in range(-5,6) for z in range(-5,6))",
+     "e": "The distance from the $x$-axis is $\\sqrt{y^2 + z^2}$, and from the $y$-axis it is $\\sqrt{x^2 + z^2}$. So $y^2 + z^2 = 25$ and $x^2 + z^2 = 25$, which gives $x^2 = y^2 = 25 - z^2$. This must be a square number. $z = 0$: $x$ and $y$ are $\\pm 5$, $4$ points. $z = \\pm 3$: $x$ and $y$ are $\\pm 4$, $2 \\times 4 = 8$ points. $z = \\pm 4$: $x$ and $y$ are $\\pm 3$, $8$ points. $z = \\pm 5$: $x = y = 0$, $2$ points. Together $4 + 8 + 8 + 2 = 22$."
+    }
+   ]
+  },
+  {
+   "q": [
+    {
+     "t": "$A$, $B$, $C$ and $D$ are four different points in space with $AB = BC = CD = DA = 5$ and $BD = 6$. How many whole numbers can be the length $AC$?",
+     "n": 8,
+     "k": "math.floor(2*math.sqrt(25-9))",
+     "e": "$A$ is $5$ units from $B$ and from $D$. So $A$ is in the plane that halves $BD$ at a right angle at its midpoint $M$, and $MA = \\sqrt{25 - 9} = 4$. The same is true for $C$. So $A$ and $C$ are on one circle with centre $M$ and radius $4$, and they can be anywhere on it. $AC$ takes every value up to the diameter $8$, and it is not $0$, because the points are different. The whole numbers are $1$ to $8$. Only $AC = 8$ gives a flat rhombus."
+    },
+    {
+     "t": "How many points with integer coordinates (negative numbers and $0$ are allowed) are $\\sqrt{14}$ units from the origin <b>and</b> equally far from $(4, 3, 1)$ and $(0, -1, 5)$?",
+     "n": 12,
+     "k": "sum(x*x+y*y+z*z==14 and (x-4)**2+(y-3)**2+(z-1)**2==x*x+(y+1)**2+(z-5)**2 for x in range(-4,5) for y in range(-4,5) for z in range(-4,5))",
+     "e": "Equally far: $-8x - 6y - 2z + 26 = 2y - 10z + 26$, so $-8x - 8y + 8z = 0$, that is $z = x + y$. The only way to write $14$ as a sum of three squares is $9 + 4 + 1$, so the sizes of the coordinates are $1$, $2$, $3$ in some order. In $z = x + y$ the number of size $3$ must be balanced by the other two. If $|z| = 3$: $x$ and $y$ are $1, 2$ or $-1, -2$ in either order, $4$ points. If $|x| = 3$: $x = z - y$, so $z$ and $-y$ are $1, 2$ or $-1, -2$ in either order, again $4$. The same for $|y| = 3$. Together $12$."
+    },
+    {
+     "t": "Where is the shadow of $P(4, 3, 2)$?",
+     "o": [
+      "$\\left(5, \\frac{5}{2}, 0\\right)$",
+      "$(4, 3, 0)$",
+      "$(6, 2, 0)$",
+      "$\\left(\\frac{10}{3}, \\frac{10}{3}, 0\\right)$"
+     ],
+     "e": "The step from the lamp to $P$ is $(2, -1, -4)$. The ray must fall by $6$ in all, which is $\\frac{6}{4} = \\frac{3}{2}$ of this step. So the shadow is $\\left(2 + 3, 4 - \\frac{3}{2}, 0\\right) = \\left(5, \\frac{5}{2}, 0\\right)$. $(4, 3, 0)$ is the foot of the perpendicular: that would be the shadow of a sun straight above.",
+     "p": "In questions 3 to 5 a small lamp is at $(2, 4, 6)$, and the XY-plane is the floor. The <b>shadow</b> of a point is the place where the ray from the lamp through the point meets the floor.",
+     "pn": 3,
+     "img": "assets/img/class11/math/11/test_lamp.svg",
+     "alt": "A lamp above the floor and a lower point P in the air. The ray goes from the lamp through P and on towards the floor. Dashed upright lines go down from the lamp and from P."
+    },
+    {
+     "t": "$P$ moves at the height $3$, and its shadow is always $10$ units away from the <b>lamp</b>. On which curve does $P$ move?",
+     "o": [
+      "on a circle with centre $(2, 4, 3)$ and radius $4$",
+      "on a circle with centre $(2, 4, 3)$ and radius $5$",
+      "on a circle with centre $(2, 4, 3)$ and radius $8$",
+      "on a circle with centre $(0, 0, 3)$ and radius $4$"
+     ],
+     "e": "The lamp is $6$ above the floor, so the shadow is $\\sqrt{100 - 36} = 8$ units from $(2, 4, 0)$: it moves on a circle with radius $8$. $P$ has half the height of the lamp, so it is the midpoint of the lamp and the shadow. All horizontal steps are halved: $P$ is $4$ units from $(2, 4, 3)$. The value $5$ is the distance of $P$ from the lamp."
+    },
+    {
+     "t": "A thin straight rod has the ends $A(3, 4, 2)$ and $B(2, 6, 4)$, and $M$ is its midpoint. $A'$, $B'$ and $M'$ are the shadows. What is $A'M' : M'B'$?",
+     "o": [
+      "$1 : 2$",
+      "$1 : 1$",
+      "$2 : 1$",
+      "$1 : 3$"
+     ],
+     "e": "$A$: the ray falls by $4$ up to $A$, so take the step $(1, 0, -4)$ times $\\frac{3}{2}$. This gives $A' = \\left(\\frac{7}{2}, 4, 0\\right)$. $B$: the step $(0, 2, -2)$ times $3$ gives $B' = (2, 10, 0)$. $M = \\left(\\frac{5}{2}, 5, 3\\right)$: the step $\\left(\\frac{1}{2}, 1, -3\\right)$ times $2$ gives $M' = (3, 6, 0)$. The first coordinates $\\frac{7}{2}$, $3$, $2$ have the steps $\\frac{1}{2}$ and $1$, so the ratio is $1 : 2$. Light from a lamp doesn't keep midpoints. Only parallel rays do, as in the proof of the section formula."
+    },
+    {
+     "t": "A line passes through the origin. The angles that it makes with the three axes (acute or right angles) are all $30°$, $45°$, $60°$ or $90°$. How many such lines are there?",
+     "n": 30,
+     "k": "sum(abs(a*a+b*b+c*c-1)<1e-9 for a in V for b in V for c in V)//2 if (V:=[0]+[s*math.sqrt(q)/2 for q in (1,2,3) for s in (1,-1)]) else 0",
+     "e": "The squares of the direction cosines are $\\frac{3}{4}$, $\\frac{1}{2}$, $\\frac{1}{4}$ or $0$, and they must add up to $1$. There are three ways. <b>(a)</b> $\\frac{1}{2} + \\frac{1}{4} + \\frac{1}{4}$: $3$ orders and $2^3 = 8$ choices of signs. Opposite directions are the same line, so $\\frac{3 \\times 8}{2} = 12$ lines. <b>(b)</b> $\\frac{3}{4} + \\frac{1}{4} + 0$: $6$ orders and $4$ choices of signs, so $\\frac{6 \\times 4}{2} = 12$. <b>(c)</b> $\\frac{1}{2} + \\frac{1}{2} + 0$: $3$ orders, so $\\frac{3 \\times 4}{2} = 6$. Together $30$."
+    },
+    {
+     "t": "$P(x, y, z)$ is $5$ units from the origin and $3$ units above the XY-plane. What is the greatest value of $3x + 4y + 5z$?",
+     "n": 35,
+     "k": "5*math.sqrt(25-9)+15",
+     "e": "$z = 3$ is fixed, so $5z = 15$, and $x^2 + y^2 = 25 - 9 = 16$: $P$ moves on a circle with radius $4$. On it $3x + 4y$ is $4 \\times 5 \\times \\cos\\theta$, where $\\theta$ is the angle between $(x, y)$ and the direction $(3, 4)$ of length $5$. The greatest value is $20$, for $(x, y) = \\left(\\frac{12}{5}, \\frac{16}{5}\\right)$. So the answer is $20 + 15 = 35$. On the whole sphere $5\\sqrt{50}$ would be possible, but not at this height."
+    },
+    {
+     "t": "$A(a, 0, 0)$, $B(0, b, 0)$ and $C(0, 0, c)$ with $a, b, c > 0$. Which statements are true for <b>all</b> such $a$, $b$, $c$?",
+     "o": [
+      "All three angles of triangle $ABC$ are acute.",
+      "The centroid of triangle $ABC$ is at the distance $\\frac{1}{3}\\sqrt{a^2 + b^2 + c^2}$ from $O$.",
+      "The square of the area of $ABC$ is the sum of the squares of the areas of $OAB$, $OBC$ and $OCA$.",
+      "If $a = b$, the triangle is equilateral."
+     ],
+     "e": "At $A$ the steps are $(-a, b, 0)$ and $(-a, 0, c)$, and the sum of the products is $a^2 > 0$. So the angle is acute, and in the same way at $B$ and $C$. The centroid is $\\left(\\frac{a}{3}, \\frac{b}{3}, \\frac{c}{3}\\right)$, which gives the distance. Area: $\\sin^2 A = 1 - \\cos^2 A$ gives $4 \\times \\text{area}^2 = AB^2 \\cdot AC^2 - (a^2)^2 = (a^2 + b^2)(a^2 + c^2) - a^4 = a^2b^2 + b^2c^2 + c^2a^2$, and the three right triangles have the areas $\\frac{ab}{2}$, $\\frac{bc}{2}$, $\\frac{ca}{2}$. For $a = b$ only $AC = BC$ is certain, so the triangle is isosceles.",
+     "m": 3
+    },
+    {
+     "t": "$A$ is $(9, 1, 5)$ and $B$ is $(1, 5, -1)$. How many points $P$ on the three coordinate axes make the angle $APB$ a right angle?",
+     "n": 3,
+     "k": "sum(len({(-s+q*math.sqrt(s*s-36))/2 for q in (1,-1)}) for s in (10,6,4) if s*s>=36)",
+     "e": "On the $x$-axis: $P = (x, 0, 0)$, and the steps to $A$ and $B$ are perpendicular when $(9 - x)(1 - x) + 1 \\times 5 + 5 \\times (-1) = 0$. This is $x^2 - 10x + 9 = 0$, so $x = 1$ or $x = 9$: two points. On the $y$-axis: $9 + (1 - y)(5 - y) - 5 = 0$, so $y^2 - 6y + 9 = 0$ and $y = 3$: one point. On the $z$-axis: $9 + 5 + (5 - z)(-1 - z) = 0$, so $z^2 - 4z + 9 = 0$, which has no real root. Together $3$. The points with a right angle make the sphere with diameter $AB$. It cuts the $x$-axis, touches the $y$-axis and misses the $z$-axis."
+    },
+    {
+     "t": "$A$ is $(-4, 0, 0)$ and $B$ is $(4, 0, 0)$. Match each condition for a point $P$ in space with the set of all such points.<br>(P) $PA = 3PB$ &nbsp; (Q) $PA + PB = 8$ &nbsp; (R) $PA - PB = 8$ &nbsp; (S) $PA^2 + PB^2 = 32$<br>(1) a sphere &nbsp; (2) a half-line &nbsp; (3) a segment &nbsp; (4) a single point",
+     "o": [
+      "P–1, Q–3, R–2, S–4",
+      "P–1, Q–2, R–3, S–4",
+      "P–4, Q–3, R–2, S–1",
+      "P–3, Q–1, R–2, S–4"
+     ],
+     "e": "$AB = 8$. <b>P:</b> $(x + 4)^2 + y^2 + z^2 = 9\\left[(x - 4)^2 + y^2 + z^2\\right]$ gives $x^2 + y^2 + z^2 - 10x + 16 = 0$, a sphere with centre $(5, 0, 0)$ and radius $3$. <b>Q:</b> two sides of a triangle are together longer than the third, so $PA + PB = AB$ only for $P$ on the segment $AB$. <b>R:</b> the difference of two sides is less than the third side, so $PA - PB = AB$ only on the line $AB$, from $B$ on and away from $A$: a half-line. <b>S:</b> $PA^2 + PB^2 = 2PO^2 + 32$, because $O$ is the midpoint. So $PO = 0$: only the origin."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 230" width="500" height="230" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<circle cx="86.0" cy="121.2" r="74" fill="#bbdefb" stroke="#263238" stroke-width="2"/>
+<circle cx="86.0" cy="121.2" r="8" fill="#ffcdd2" stroke="#263238" stroke-width="2"/>
+<text x="86.0" y="126.8" font-size="16" fill="#c62828" text-anchor="middle" xml:space="preserve" font-weight="bold"><tspan>+</tspan></text>
+<text x="86.0" y="106.8" font-size="16" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>+</tspan><tspan font-style="italic">Ze</tspan></text>
+<text x="86.0" y="174.4" font-size="15" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>charge –</tspan><tspan font-style="italic">Ze</tspan></text>
+<line x1="86.0" y1="121.2" x2="150.1" y2="158.2" stroke="#78909c" stroke-width="1.5" stroke-linecap="round"/>
+<text x="124.9" y="142.5" font-size="16" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan font-style="italic">R</tspan></text>
+<line x1="236.0" y1="191.2" x2="464.8" y2="191.2" stroke="#263238" stroke-width="1.8" stroke-linecap="round"/>
+<polygon points="472.0,191.2 463.0,187.4 463.0,195.0" fill="#263238"/>
+<line x1="236.0" y1="191.2" x2="236.0" y2="42.4" stroke="#263238" stroke-width="1.8" stroke-linecap="round"/>
+<polygon points="236.0,35.2 232.2,44.2 239.8,44.2" fill="#263238"/>
+<text x="478.0" y="197.1" font-size="17" fill="#263238" text-anchor="start" xml:space="preserve"><tspan font-style="italic">r</tspan></text>
+<text x="236.0" y="28.1" font-size="17" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan font-style="italic">E</tspan></text>
+<polyline points="286.8,51.2 288.0,58.0 289.2,64.4 290.4,70.3 291.6,75.9 292.8,81.1 294.0,86.1 295.2,90.7 296.4,95.1 297.6,99.2 298.8,103.1 300.0,106.8 301.2,110.3 302.4,113.6 303.6,116.8 304.7,119.8 305.9,122.6 307.1,125.3 308.3,127.9 309.5,130.4 310.7,132.7 311.9,135.0 313.1,137.1 314.3,139.2 315.5,141.2 316.7,143.1 317.9,144.9 319.1,146.7 320.3,148.3 321.5,149.9 322.7,151.5 323.9,153.0 325.1,154.4 326.3,155.8 327.5,157.2 328.7,158.5 329.9,159.7 331.1,160.9 332.3,162.1 333.5,163.3 334.7,164.3 335.9,165.4 337.1,166.4 338.3,167.4 339.5,168.4 340.7,169.4 341.9,170.3 343.1,171.2 344.3,172.0 345.5,172.9 346.7,173.7 347.9,174.5 349.1,175.3 350.3,176.0 351.5,176.8 352.7,177.5 353.9,178.2 355.1,178.9 356.3,179.5 357.5,180.2 358.7,180.8 359.9,181.5 361.1,182.1 362.3,182.7 363.5,183.2 364.7,183.8 365.9,184.4 367.1,184.9 368.3,185.5 369.5,186.0 370.7,186.5 371.9,187.0 373.1,187.5 374.3,188.0 375.5,188.5 376.7,189.0 377.9,189.4 379.1,189.9 380.3,190.3 381.5,190.8 382.7,191.2" fill="none" stroke="#1565c0" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="382.7,191.2 448.7,191.2" fill="none" stroke="#1565c0" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="382.7" y1="195.2" x2="382.7" y2="187.2" stroke="#263238" stroke-width="1.6" stroke-linecap="round"/>
+<text x="382.7" y="214.1" font-size="17" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan font-style="italic">R</tspan></text>
+</svg>

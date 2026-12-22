@@ -1,0 +1,365 @@
+{
+ "title": "1. Electric Charges and Fields",
+ "tests": [
+  {
+   "q": [
+    {
+     "t": "A small ball on a thread is <b>repelled</b> by a glass rod that was rubbed with silk. What do you know about the ball?",
+     "o": [
+      "It is positively charged",
+      "It is negatively charged",
+      "It is neutral",
+      "It is positive or neutral"
+     ],
+     "e": "Glass rubbed with silk is positive. Only like charges repel, so the ball is positive. Attraction would prove less: a neutral ball is attracted too, because the rod shifts the charges inside it."
+    },
+    {
+     "t": "A plastic ruler has the charge $-4.8\\ \\mu\\text{C}$. How many extra electrons does it have? Give the number in units of $10^{13}$. ($e = 1.6\\times10^{-19}\\ \\text{C}$)",
+     "n": 3,
+     "u": "× 10¹³",
+     "k": "4.8e-6/1.6e-19/1e13",
+     "e": "$n = \\dfrac{4.8\\times10^{-6}}{1.6\\times10^{-19}} = 3.0\\times10^{13}$."
+    },
+    {
+     "t": "Two small balls carry $3.0\\ \\mu\\text{C}$ and $5.0\\ \\mu\\text{C}$. Their centres are $30\\ \\text{cm}$ apart in air. What is the force between them in newtons? ($k = 9\\times10^9\\ \\text{N m}^2\\,\\text{C}^{-2}$)",
+     "n": 1.5,
+     "u": "N",
+     "k": "9e9*3e-6*5e-6/0.30**2",
+     "e": "$F = \\dfrac{9\\times10^9\\times3.0\\times10^{-6}\\times5.0\\times10^{-6}}{0.30^2} = 1.5\\ \\text{N}$, a repulsion. The distance must be in metres, and it is squared."
+    },
+    {
+     "t": "Two point charges act on each other with the force $F$. Now both charges are doubled, and the distance is made three times as large. What is the force?",
+     "o": [
+      "$\\dfrac49F$",
+      "$\\dfrac43F$",
+      "$\\dfrac29F$",
+      "$\\dfrac23F$"
+     ],
+     "e": "The product of the charges grows by $2\\times2 = 4$. The distance goes in squared: $\\dfrac{1}{3^2} = \\dfrac19$. Together $\\dfrac49F$."
+    },
+    {
+     "t": "A uniform electric field points to the right. An electron is let go in it from rest. What does it do?",
+     "o": [
+      "It moves to the left, faster and faster",
+      "It moves to the right, faster and faster",
+      "It moves to the left with a constant speed",
+      "It stays at rest, because it is so light"
+     ],
+     "e": "$\\vec F = q\\vec E$ with a negative $q$: the force is against the field, to the left. A constant force gives a constant <b>acceleration</b>, not a constant speed."
+    },
+    {
+     "t": "What is the electric field $3.0\\ \\text{cm}$ from a point charge of $2.0\\ \\text{nC}$? Give the answer in units of $10^4\\ \\text{N C}^{-1}$. ($k = 9\\times10^9\\ \\text{N m}^2\\,\\text{C}^{-2}$)",
+     "n": 2,
+     "u": "× 10⁴ N/C",
+     "k": "9e9*2e-9/0.03**2/1e4",
+     "e": "$E = \\dfrac{kQ}{r^2} = \\dfrac{9\\times10^9\\times2.0\\times10^{-9}}{(0.030)^2} = \\dfrac{18}{9.0\\times10^{-4}} = 2.0\\times10^4\\ \\text{N C}^{-1}$."
+    },
+    {
+     "t": "Which statements about the field lines of charges at rest are true? Tick all.",
+     "o": [
+      "Two field lines never cross",
+      "Where the lines are dense, the field is strong",
+      "A field line never forms a closed loop",
+      "A charge let go from rest always moves along the field line through its starting point"
+     ],
+     "m": 3,
+     "e": "<b>Never cross:</b> at a crossing the field would have two directions. <b>Dense lines</b> mean a strong field. <b>No loops:</b> a charge led round a loop would gain energy from nothing. <b>Not true</b> is that a charge always follows the line: a line gives the direction of the force. On a bent line the velocity carries the charge off the line."
+    },
+    {
+     "t": "A flat square of side $0.20\\ \\text{m}$ is in a uniform field of $500\\ \\text{N C}^{-1}$. The field makes an angle of $30^\\circ$ with the <b>plane</b> of the square. What is the flux through it in $\\text{N m}^2\\,\\text{C}^{-1}$?",
+     "n": 10,
+     "u": "N m²/C",
+     "k": "500*0.20**2*math.cos(math.radians(60))",
+     "e": "The angle in $\\phi = EA\\cos\\theta$ is measured from the <b>normal</b>: $\\theta = 90^\\circ-30^\\circ = 60^\\circ$. $\\phi = 500\\times0.040\\times0.5 = 10\\ \\text{N m}^2\\,\\text{C}^{-1}$."
+    },
+    {
+     "t": "Inside a closed surface are the charges $+7.0\\ \\text{nC}$ and $-4.0\\ \\text{nC}$. Outside, close to it, is $+5.0\\ \\text{nC}$. What is the flux out of the surface in $\\text{N m}^2\\,\\text{C}^{-1}$? Give a whole number. ($\\varepsilon_0 = 8.85\\times10^{-12}\\ \\text{C}^2\\,\\text{N}^{-1}\\,\\text{m}^{-2}$)",
+     "n": 339,
+     "u": "N m²/C",
+     "k": "3e-9/8.85e-12",
+     "tol": 1,
+     "e": "Only the net charge <b>inside</b> counts: $+3.0\\ \\text{nC}$. $\\phi = \\dfrac{3.0\\times10^{-9}}{8.85\\times10^{-12}} = 339\\ \\text{N m}^2\\,\\text{C}^{-1}$. The outer charge changes the field on the surface, but not the total flux."
+    },
+    {
+     "t": "A dipole is in a uniform field, and $\\vec p$ makes $50^\\circ$ with $\\vec E$. What acts on it?",
+     "o": [
+      "A torque, but no net force",
+      "A net force, but no torque",
+      "A net force and a torque",
+      "Neither a net force nor a torque"
+     ],
+     "e": "The forces $+q\\vec E$ and $-q\\vec E$ are equal and opposite, so the net force is zero. They act at different points, so they turn the dipole: $\\tau = pE\\sin50^\\circ$."
+    }
+   ]
+  },
+  {
+   "q": [
+    {
+     "t": "Two equal metal balls carry $+8.0\\ \\text{nC}$ and $-2.0\\ \\text{nC}$. They touch and are put back to their old distance, which is much larger than the balls. How many times as large as before is the force now (its size)? Give two decimal places.",
+     "n": 0.56,
+     "k": "3*3/(8*2)",
+     "tol": 0.005,
+     "e": "Together they have $+6.0\\ \\text{nC}$. By symmetry each gets $+3.0\\ \\text{nC}$. The force goes with the product of the charges: $\\dfrac{3\\times3}{8\\times2} = \\dfrac{9}{16} = 0.56$. Before it was an attraction, now it is a repulsion."
+    },
+    {
+     "t": "An electron starts from rest in a uniform field of $1.0\\times10^3\\ \\text{N C}^{-1}$. What is its speed after $2.0\\ \\text{cm}$? Give the answer in units of $10^6\\ \\text{m s}^{-1}$ with two decimal places. ($e = 1.6\\times10^{-19}\\ \\text{C}$, $m = 9.11\\times10^{-31}\\ \\text{kg}$)",
+     "n": 2.65,
+     "u": "× 10⁶ m/s",
+     "k": "math.sqrt(2*1.6e-19*1e3/9.11e-31*0.02)/1e6",
+     "tol": 0.01,
+     "e": "$a = \\dfrac{eE}{m} = 1.76\\times10^{14}\\ \\text{m s}^{-2}$. $v = \\sqrt{2as} = \\sqrt{2\\times1.76\\times10^{14}\\times0.020} = 2.65\\times10^6\\ \\text{m s}^{-1}$."
+    },
+    {
+     "t": "$+4.0\\ \\text{nC}$ and $+1.0\\ \\text{nC}$ are $20\\ \\text{cm}$ apart. What is the size of the field halfway between them, in $\\text{N C}^{-1}$? ($k = 9\\times10^9\\ \\text{N m}^2\\,\\text{C}^{-2}$)",
+     "n": 2700,
+     "u": "N/C",
+     "k": "9e9*(4e-9-1e-9)/0.10**2",
+     "e": "Between two like charges the fields are <b>opposite</b>. At $10\\ \\text{cm}$ they are $3600$ and $900\\ \\text{N C}^{-1}$. The difference is $2700\\ \\text{N C}^{-1}$, away from the larger charge."
+    },
+    {
+     "t": "On the axis of a small dipole, $20\\ \\text{cm}$ from it, the field is $500\\ \\text{N C}^{-1}$. What is it in the middle plane at $40\\ \\text{cm}$, in $\\text{N C}^{-1}$? Give a whole number.",
+     "n": 31,
+     "u": "N/C",
+     "k": "500/2/2**3",
+     "tol": 0.5,
+     "e": "At the same distance the middle plane has half the field of the axis: $250$. Twice the distance divides it by $2^3 = 8$: $31\\ \\text{N C}^{-1}$."
+    },
+    {
+     "t": "How does the field change with the distance $r$? Match. P: long charged wire. Q: large charged sheet. R: point charge. S: small dipole, far away. Laws: (1) constant (2) $\\dfrac1r$ (3) $\\dfrac{1}{r^2}$ (4) $\\dfrac{1}{r^3}$",
+     "o": [
+      "P–2, Q–1, R–3, S–4",
+      "P–3, Q–1, R–2, S–4",
+      "P–2, Q–3, R–4, S–1",
+      "P–1, Q–2, R–3, S–4"
+     ],
+     "e": "The lines of a point charge spread in all directions, $\\dfrac{1}{r^2}$. Those of a wire spread only sideways, $\\dfrac1r$. Those of a sheet don't spread at all: constant. In a dipole the two charges nearly cancel, so the field falls faster: $\\dfrac{1}{r^3}$."
+    },
+    {
+     "t": "A dipole of $6.0\\times10^{-9}\\ \\text{C m}$ is in a uniform field of $2.0\\times10^5\\ \\text{N C}^{-1}$, at $45^\\circ$ to it. What is the torque in units of $10^{-4}\\ \\text{N m}$? Give one decimal place.",
+     "n": 8.5,
+     "u": "× 10⁻⁴ N m",
+     "k": "6e-9*2e5*math.sin(math.radians(45))/1e-4",
+     "tol": 0.05,
+     "e": "$\\tau = pE\\sin\\theta = 6.0\\times10^{-9}\\times2.0\\times10^5\\times0.707 = 8.5\\times10^{-4}\\ \\text{N m}$."
+    },
+    {
+     "t": "The picture shows the field lines of two charges P and Q. $16$ lines leave P, and $8$ of them end at Q. What is $\\dfrac{q_Q}{q_P}$?",
+     "img": "assets/img/class12/physics/1/test_lines.svg",
+     "alt": "Field lines leave the charge P. Half of them end at the charge Q on its right, the others go far away",
+     "o": [
+      "$-\\dfrac12$",
+      "$+\\dfrac12$",
+      "$-2$",
+      "$-1$"
+     ],
+     "e": "Lines start at positive and end at negative charges, so P is positive and Q negative. The number of lines goes with the size of the charge: $\\dfrac{8}{16} = \\dfrac12$. So the ratio is $-\\dfrac12$."
+    },
+    {
+     "t": "A very long straight wire carries $3.0\\ \\text{nC}$ on each metre. What is the field $4.0\\ \\text{cm}$ from it, in $\\text{N C}^{-1}$? ($k = 9\\times10^9\\ \\text{N m}^2\\,\\text{C}^{-2}$)",
+     "n": 1350,
+     "u": "N/C",
+     "k": "2*9e9*3e-9/0.04",
+     "e": "By the symmetry of the wire and Gauss's law $E = \\dfrac{2k\\lambda}{r} = \\dfrac{2\\times9\\times10^9\\times3.0\\times10^{-9}}{0.040} = 1350\\ \\text{N C}^{-1}$."
+    },
+    {
+     "t": "A thin shell of radius $R$ carries the charge $Q$, spread evenly. There is no other charge. Which are true? Tick all.",
+     "o": [
+      "At $\\dfrac R2$ from the centre the field is zero",
+      "At $2R$ from the centre the field is a quarter of the field just outside the shell",
+      "The flux through a closed surface around the whole shell doesn't depend on its shape",
+      "The field grows from the centre to the surface in proportion to $r$"
+     ],
+     "m": 3,
+     "e": "<b>Inside</b> a Gaussian sphere holds no charge, so by symmetry $E = 0$. <b>Outside</b> $E = \\dfrac{kQ}{r^2}$: twice the distance, a quarter. <b>Flux:</b> $\\dfrac{Q}{\\varepsilon_0}$ for every closed surface around it. A field that grows with $r$ belongs to a <b>solid</b> ball with charge in its volume."
+    },
+    {
+     "t": "A large flat insulating sheet carries $17.7\\ \\text{nC}$ on each square metre. What is the field near its middle, in $\\text{N C}^{-1}$? ($\\varepsilon_0 = 8.85\\times10^{-12}\\ \\text{C}^2\\,\\text{N}^{-1}\\,\\text{m}^{-2}$)",
+     "n": 1000,
+     "u": "N/C",
+     "k": "17.7e-9/(2*8.85e-12)",
+     "e": "$E = \\dfrac{\\sigma}{2\\varepsilon_0} = \\dfrac{17.7\\times10^{-9}}{2\\times8.85\\times10^{-12}} = 1000\\ \\text{N C}^{-1}$ on both sides. The $2$ is there because the lines leave the sheet on two sides."
+    }
+   ]
+  },
+  {
+   "q": [
+    {
+     "t": "Four charges of equal size $q$ sit at the corners of a square of side $s$, with signs as in the picture. The force on the charge at A is $C\\times\\dfrac{kq^2}{s^2}$. What is $C$? Give two decimal places.",
+     "img": "assets/img/class12/physics/1/test_square.svg",
+     "alt": "A square with plus charges at A and C, which are opposite corners, and minus charges at B and D",
+     "n": 0.91,
+     "k": "math.sqrt(2)-0.5",
+     "tol": 0.006,
+     "e": "B and D pull A with $1$ unit each, at right angles: together $\\sqrt2$ along the diagonal, towards C. C pushes A away along the same diagonal, from the distance $s\\sqrt2$: $\\dfrac12$ unit. Net: $1.414-0.5 = 0.91$, towards the centre."
+    },
+    {
+     "t": "Two free charges of $+8.0\\ \\mu\\text{C}$ are $1\\ \\text{m}$ apart. A third charge is put exactly in the middle, so that <b>all three</b> stay at rest. What is it in $\\mu\\text{C}$? Give the sign.",
+     "n": -2,
+     "u": "µC",
+     "k": "-8/4",
+     "e": "In the middle the third charge is always in equilibrium. For an outer one: the push of the other, $\\dfrac{8}{1^2}$, must be balanced by a pull of the middle one, $\\dfrac{|q|}{0.5^2} = 4|q|$. So $|q| = 2.0\\ \\mu\\text{C}$, and it must be negative. (This equilibrium is unstable.)"
+    },
+    {
+     "t": "$+16\\ \\mu\\text{C}$ and $-25\\ \\mu\\text{C}$ are $10\\ \\text{cm}$ apart. How many centimetres from the $+16\\ \\mu\\text{C}$ is the field zero?",
+     "n": 40,
+     "u": "cm",
+     "k": "10*4/(5-4)",
+     "e": "Unlike charges: the point is outside, on the side of the <b>smaller</b> charge, $+16$. At the distance $x$ from it: $\\dfrac{16}{x^2} = \\dfrac{25}{(x+10)^2}$, so $\\dfrac{x+10}{x} = \\dfrac54$ and $x = 40\\ \\text{cm}$."
+    },
+    {
+     "t": "Two balls of equal mass $2.0\\ \\text{g}$ hang from one point on equal threads. One carries $Q$, the other $3Q$. At rest they are $30\\ \\text{cm}$ apart, and each thread makes $45^\\circ$ with the vertical. What is $Q$ in $\\mu\\text{C}$? Give two decimal places. ($g = 9.8\\ \\text{m s}^{-2}$, $k = 9\\times10^9\\ \\text{N m}^2\\,\\text{C}^{-2}$)",
+     "n": 0.26,
+     "u": "µC",
+     "k": "1e6*0.30*math.sqrt(0.002*9.8/(3*9e9))",
+     "tol": 0.005,
+     "e": "Both feel the <b>same</b> push (third law), so both angles are equal though the charges differ. $F = mg\\tan45^\\circ = 0.0196\\ \\text{N}$. $\\dfrac{k\\times3Q^2}{r^2} = F$, so $Q = 0.30\\times\\sqrt{\\dfrac{0.0196}{2.7\\times10^{10}}} = 2.6\\times10^{-7}\\ \\text{C}$."
+    },
+    {
+     "t": "On the axis of an evenly charged ring of radius $R$ the field is largest at $\\dfrac{R}{\\sqrt2}$ from the centre. How many times this largest value is the field at the distance $R$? Give two decimal places.",
+     "n": 0.92,
+     "k": "(1/2**1.5)/((1/math.sqrt(2))/1.5**1.5)",
+     "tol": 0.005,
+     "e": "$E = \\dfrac{kQz}{(z^2+R^2)^{3/2}}$. In units of $\\dfrac{kQ}{R^2}$: at $R$ it is $\\dfrac{1}{2^{3/2}} = 0.354$. At $\\dfrac{R}{\\sqrt2}$ it is $\\dfrac{0.707}{1.5^{3/2}} = 0.385$. The ratio is $0.92$: the maximum is quite flat."
+    },
+    {
+     "t": "A cube has a charge $q$ at its centre and an equal charge $q$ at one corner. $\\phi_1$ is the flux out through a face that doesn't touch this corner, $\\phi_2$ through a face that does. What is $\\dfrac{\\phi_1}{\\phi_2}$? Give two decimal places.",
+     "n": 1.25,
+     "k": "(1/6+1/24)/(1/6)",
+     "tol": 0.005,
+     "e": "Fluxes add. <b>Centre charge:</b> $\\dfrac{q}{6\\varepsilon_0}$ through each face. <b>Corner charge:</b> the cube gets one eighth of its lines. None of them goes through the three faces that touch the corner, because there the field is parallel to the face. So each of the other three gets $\\dfrac{q}{24\\varepsilon_0}$. $\\dfrac{\\phi_1}{\\phi_2} = \\dfrac{1/6+1/24}{1/6} = 1.25$."
+    },
+    {
+     "t": "A solid insulating ball of radius $R$ is charged evenly through its volume. Halfway between its centre and its surface the field is $600\\ \\text{N C}^{-1}$. What is it at $3R$ from the centre, in $\\text{N C}^{-1}$? Give a whole number.",
+     "n": 133,
+     "u": "N/C",
+     "k": "600*2/9",
+     "tol": 1,
+     "e": "Inside $E\\propto r$, so at the surface it is $1200\\ \\text{N C}^{-1}$. Outside $E\\propto\\dfrac{1}{r^2}$: at $3R$ it is $\\dfrac{1200}{9} = 133\\ \\text{N C}^{-1}$."
+    },
+    {
+     "t": "Two large parallel sheets carry $+3\\sigma$ (left) and $+\\sigma$ (right). What is the field between them and to the right of both?",
+     "o": [
+      "Between: $\\dfrac{\\sigma}{\\varepsilon_0}$ to the right. Right of both: $\\dfrac{2\\sigma}{\\varepsilon_0}$ to the right",
+      "Between: $\\dfrac{2\\sigma}{\\varepsilon_0}$ to the right. Right of both: $\\dfrac{\\sigma}{\\varepsilon_0}$ to the right",
+      "Between: $\\dfrac{\\sigma}{\\varepsilon_0}$ to the right. Right of both: $0$",
+      "Between: $\\dfrac{4\\sigma}{\\varepsilon_0}$ to the right. Right of both: $\\dfrac{2\\sigma}{\\varepsilon_0}$ to the right"
+     ],
+     "e": "The left sheet gives $\\dfrac{3\\sigma}{2\\varepsilon_0}$ and the right one $\\dfrac{\\sigma}{2\\varepsilon_0}$, always away from the sheet. <b>Between</b> they are opposite: $\\dfrac{3\\sigma-\\sigma}{2\\varepsilon_0} = \\dfrac{\\sigma}{\\varepsilon_0}$ to the right. <b>Right of both</b> they add: $\\dfrac{3\\sigma+\\sigma}{2\\varepsilon_0} = \\dfrac{2\\sigma}{\\varepsilon_0}$."
+    },
+    {
+     "t": "A very long straight wire carries $+8.0\\ \\text{nC m}^{-1}$. It is the axis of a very long, thin insulating pipe of radius $2.0\\ \\text{cm}$, which is charged evenly. At $5.0\\ \\text{cm}$ from the wire the field is $1800\\ \\text{N C}^{-1}$, directed outwards. What is the surface charge density of the pipe in $\\text{nC m}^{-2}$? Give the sign and one decimal place. ($k = 9\\times10^9\\ \\text{N m}^2\\,\\text{C}^{-2}$)",
+     "n": -23.9,
+     "u": "nC/m²",
+     "k": "(1800*0.05/(2*9e9)-8e-9)/(2*math.pi*0.02)*1e9",
+     "tol": 0.2,
+     "e": "<b>Symmetry:</b> wire and pipe are long and have the same axis, so $\\vec E$ points straight away from the axis and depends only on $r$. <b>Gauss</b> with a cylinder of radius $5.0\\ \\text{cm}$ gives $E = \\dfrac{2k\\lambda_{\\text{in}}}{r}$, so $\\lambda_{\\text{in}} = \\dfrac{1800\\times0.050}{2\\times9\\times10^9} = 5.0\\ \\text{nC m}^{-1}$. This is wire and pipe together, so the pipe has $5.0-8.0 = -3.0\\ \\text{nC m}^{-1}$. One metre of the pipe has the area $2\\pi\\times0.020 = 0.1257\\ \\text{m}^2$: $\\sigma = \\dfrac{-3.0}{0.1257} = -23.9\\ \\text{nC m}^{-2}$."
+    },
+    {
+     "t": "A point charge $+q$ is at the centre of a Gaussian sphere. A second charge $+q$ is brought from far away to a point just <b>outside</b> the sphere. Which are true? Tick all.",
+     "o": [
+      "The flux through the whole sphere stays the same",
+      "The field at most points of the sphere changes",
+      "The flux through the half of the sphere that faces the second charge gets smaller",
+      "The flux through the whole sphere doubles"
+     ],
+     "m": 3,
+     "e": "The net charge inside is still $q$, so the <b>total</b> flux stays $\\dfrac{q}{\\varepsilon_0}$. But the field on the surface is that of <b>both</b> charges. Lines of the second charge go <b>in</b> through the near half (negative flux) and come out through the far half. So the near half loses as much flux as the far half gains."
+    }
+   ]
+  },
+  {
+   "q": [
+    {
+     "t": "<b>(Advanced)</b> A thin ring of radius $R$ lies level and carries positive charge, spread evenly. A small positive bead can slide without friction on a vertical thread through the centre of the ring. Its weight is <b>half</b> of the largest electric force that it can feel on this thread. Which are true? Tick all.",
+     "o": [
+      "Above the ring there are exactly two points where the bead can be at rest",
+      "At the rest point nearest to the centre of the ring, a small push upwards makes the bead go on upwards",
+      "At the rest point farthest from the centre of the ring, the bead comes back after a small push up or down",
+      "Below the ring there is a point where the bead can be at rest"
+     ],
+     "m": 3,
+     "e": "The force $F = \\dfrac{kQqz}{(z^2+R^2)^{3/2}}$ points up above the ring. It grows from $0$ to its maximum at $z = \\dfrac{R}{\\sqrt2}$ and then falls to $0$. So it is equal to half of the maximum <b>twice</b>. <b>Point nearest to the centre:</b> $F$ grows with $z$. A bit higher $F>mg$, and the bead goes on: unstable. <b>Point farthest from it:</b> $F$ falls with $z$. A bit higher $F<mg$, a bit lower $F>mg$: it comes back, stable. <b>Below the ring</b> the electric force points down, like the weight: no equilibrium."
+    },
+    {
+     "t": "<b>(Advanced)</b> A large insulating ball carries $\\rho = 2.655\\times10^{-6}\\ \\text{C m}^{-3}$ evenly. In it is an empty round hole of radius $3.0\\ \\text{cm}$, with its centre $8.0\\ \\text{cm}$ from the centre of the ball. In the hole a light rod of length $2.0\\ \\text{cm}$ can turn freely about its middle. At its ends sit two tiny balls of $0.20\\ \\text{g}$ each, with $+40\\ \\text{nC}$ and $-40\\ \\text{nC}$. Find the period of small swings in seconds. Give two decimal places. (No gravity, $\\varepsilon_0 = 8.85\\times10^{-12}\\ \\text{C}^2\\,\\text{N}^{-1}\\,\\text{m}^{-2}$)",
+     "n": 0.5,
+     "u": "s",
+     "k": "2*math.pi*math.sqrt(2*2e-4*0.01**2/(4e-8*0.02*2.655e-6*0.08/(3*8.85e-12)))",
+     "tol": 0.005,
+     "e": "<b>Field:</b> full ball minus the ball that is missing. In the hole $\\vec E = \\dfrac{\\rho\\vec d}{3\\varepsilon_0}$, the same everywhere: $\\dfrac{2.655\\times10^{-6}\\times0.080}{3\\times8.85\\times10^{-12}} = 8000\\ \\text{N C}^{-1}$. The radius of the hole doesn't matter. <b>Dipole:</b> $p = 4.0\\times10^{-8}\\times0.020 = 8.0\\times10^{-10}\\ \\text{C m}$, so $pE = 6.4\\times10^{-6}\\ \\text{N m}$. The torque $-pE\\sin\\theta\\approx-pE\\,\\theta$ turns it back: angular SHM. <b>Inertia:</b> $I = 2\\times2.0\\times10^{-4}\\times0.010^2 = 4.0\\times10^{-8}\\ \\text{kg m}^2$. $T = 2\\pi\\sqrt{\\dfrac{I}{pE}} = 2\\pi\\sqrt{6.25\\times10^{-3}} = 0.50\\ \\text{s}$."
+    },
+    {
+     "t": "<b>(Advanced)</b> What is the size of the field outside the slab, close to its middle, in $\\text{N C}^{-1}$?",
+     "img": "assets/img/class12/physics/1/test_slab.svg",
+     "alt": "A slab 2.0 centimetres thick with charge in its volume, cut across. The x-axis goes through it at right angles, with O in the middle plane",
+     "n": 2000,
+     "u": "N/C",
+     "k": "1.77e-6*0.01/8.85e-12",
+     "tol": 5,
+     "p": "A very large flat slab, $2.0\\ \\text{cm}$ thick, carries the charge density $\\rho = 1.77\\times10^{-6}\\ \\text{C m}^{-3}$ evenly through its volume. The $x$-axis is at right angles to it, with $x = 0$ in its middle plane. A small bead can slide without friction on a thin insulating thread along the $x$-axis, through a narrow hole in the slab. The bead is negative, and the size of its charge is $5.0\\times10^{-3}\\ \\text{C}$ for each kilogram of its mass. The axis is horizontal. ($\\varepsilon_0 = 8.85\\times10^{-12}\\ \\text{C}^2\\,\\text{N}^{-1}\\,\\text{m}^{-2}$)",
+     "pn": 3,
+     "e": "<b>Symmetry:</b> the slab is very large, so $\\vec E$ is along $x$, and it is equal and opposite on the two sides of the middle plane. <b>Gauss:</b> take a closed cylinder with ends of area $A$ at $+x$ and $-x$, outside the slab. $2EA = \\dfrac{\\rho A\\times0.020}{\\varepsilon_0}$. So $E = \\dfrac{1.77\\times10^{-6}\\times0.010}{8.85\\times10^{-12}} = 2000\\ \\text{N C}^{-1}$, at every distance."
+    },
+    {
+     "t": "<b>(Advanced)</b> The bead is let go from rest at $x = 0.80\\ \\text{cm}$, inside the slab. What is the period of its motion in seconds? Give three decimal places.",
+     "n": 0.199,
+     "u": "s",
+     "k": "2*math.pi/math.sqrt(1.77e-6/8.85e-12*5e-3)",
+     "tol": 0.001,
+     "e": "<b>Inside:</b> the cylinder from $-x$ to $+x$ holds only $\\rho A\\times2x$, so $E = \\dfrac{\\rho x}{\\varepsilon_0}$, proportional to $x$. The force on the negative bead points back to the middle: SHM. $\\omega^2 = \\dfrac{\\rho}{\\varepsilon_0}\\times\\dfrac{|q|}{m} = 2.0\\times10^5\\times5.0\\times10^{-3} = 1000\\ \\text{s}^{-2}$. $T = \\dfrac{2\\pi}{31.6} = 0.199\\ \\text{s}$. The starting point doesn't matter as long as it is inside."
+    },
+    {
+     "t": "<b>(Advanced)</b> Now the bead is let go from rest at $x = 2.0\\ \\text{cm}$, outside the slab. What is the period now, in seconds? Give three decimal places.",
+     "n": 0.257,
+     "u": "s",
+     "k": "4*(math.sqrt(2*0.01/10)+math.atan(math.sqrt(1000)*0.01/math.sqrt(0.2))/math.sqrt(1000))",
+     "tol": 0.001,
+     "e": "A quarter of the period has two parts. <b>Outside:</b> constant acceleration $2000\\times5.0\\times10^{-3} = 10\\ \\text{m s}^{-2}$ over $1.0\\ \\text{cm}$: $t_1 = \\sqrt{\\dfrac{0.020}{10}} = 0.0447\\ \\text{s}$, with $v^2 = 0.20\\ \\text{m}^2\\,\\text{s}^{-2}$ at the surface. <b>Inside:</b> SHM with $\\omega = 31.6\\ \\text{s}^{-1}$. Its amplitude would be $\\sqrt{0.010^2+\\dfrac{v^2}{\\omega^2}} = 0.0173\\ \\text{m}$. From $x = 0.010$ to $0$ the time is $\\dfrac1\\omega\\sin^{-1}\\dfrac{0.010}{0.0173} = 0.0195\\ \\text{s}$. Together $4\\times(0.0447+0.0195) = 0.257\\ \\text{s}$."
+    },
+    {
+     "t": "<b>(Advanced)</b> A very long straight wire carries $-50\\ \\text{nC m}^{-1}$. A tiny ball with $+90\\ \\text{nC}$ can run round it on a circle, and it needs the speed $v_0$, whatever the radius. Now two such balls, equal in charge and mass, run on one circle around the wire, always exactly opposite each other. Their speed is $\\dfrac{v_0}{2}$. What is the radius of this circle in centimetres? (No gravity)",
+     "n": 30,
+     "u": "cm",
+     "k": "90/(6*50)*100",
+     "tol": 0.2,
+     "e": "<b>One ball</b> (Gauss, long wire, $\\lambda$ is the size of the charge per length): $\\dfrac{mv_0^2}{r} = \\dfrac{2k\\lambda q}{r}$, so $mv_0^2 = 2k\\lambda q$ on every circle. <b>Two balls:</b> the other ball is at the distance $2r$ and pushes outwards: $\\dfrac{mv^2}{r} = \\dfrac{2k\\lambda q}{r}-\\dfrac{kq^2}{4r^2}$. With $v = \\dfrac{v_0}{2}$ the left side is $\\dfrac14\\times\\dfrac{2k\\lambda q}{r}$. So $\\dfrac{kq^2}{4r^2} = \\dfrac34\\times\\dfrac{2k\\lambda q}{r}$ and $r = \\dfrac{q}{6\\lambda} = \\dfrac{90}{6\\times50} = 0.30\\ \\text{m}$. Mass and $k$ drop out."
+    },
+    {
+     "t": "<b>(Advanced)</b> A tiny neutral ball hangs in the air below a very long, level, charged wire. Nothing holds it but the electric force. The field gives the ball a dipole moment $\\vec p = \\alpha\\vec E$, with a constant $\\alpha>0$. It is exactly in balance $2.0\\ \\text{cm}$ below the wire. Now the charge per length of the wire is made three times as large. At which distance below the wire, in centimetres, is the ball in balance now? Give one decimal place.",
+     "n": 4.2,
+     "u": "cm",
+     "k": "2*9**(1/3)",
+     "tol": 0.05,
+     "e": "<b>Field (Gauss, long wire):</b> $E = \\dfrac{2k\\lambda}{r}$. <b>Force on a small dipole along the field:</b> its size is $p\\left|\\dfrac{dE}{dr}\\right| = \\alpha\\times\\dfrac{2k\\lambda}{r}\\times\\dfrac{2k\\lambda}{r^2} = \\dfrac{4\\alpha k^2\\lambda^2}{r^3}$, towards the stronger field, so upwards. <b>Balance:</b> it equals the weight, which doesn't change. So $\\dfrac{\\lambda^2}{r^3}$ stays the same. $r^3$ becomes $9$ times as large: $r = 2.0\\times9^{1/3} = 4.2\\ \\text{cm}$. The sign of $\\lambda$ doesn't matter. (The balance is unstable: a bit higher, the pull is larger than the weight.)"
+    },
+    {
+     "t": "<b>(Advanced)</b> Four thin straight rods of length $8.0\\ \\text{cm}$ form a square with the centre O. Three of them carry $+2.0\\ \\text{nC m}^{-1}$, the bottom one $-2.0\\ \\text{nC m}^{-1}$, as in the picture. The charges can't move. What is the size of the field at O in $\\text{N C}^{-1}$? Give a whole number. ($k = 9\\times10^9\\ \\text{N m}^2\\,\\text{C}^{-2}$)",
+     "img": "assets/img/class12/physics/1/test_sq_wire.svg",
+     "alt": "A square of four rods. The top, left and right rods carry plus lambda, the bottom rod minus lambda. O is at the distance d from each rod",
+     "n": 1273,
+     "u": "N/C",
+     "k": "2*2*9e9*2e-9/0.04*math.sin(math.radians(45))",
+     "tol": 5,
+     "e": "<b>Left and right</b> rods: equal and opposite fields, they cancel. <b>Top:</b> pushes down. <b>Bottom:</b> pulls down. So these two add. <b>One rod:</b> $d = 4.0\\ \\text{cm}$, both ends are seen at $45^\\circ$: $E_1 = \\dfrac{k\\lambda}{d}(\\sin45^\\circ+\\sin45^\\circ) = 450\\times1.414 = 636\\ \\text{N C}^{-1}$. Together $1273\\ \\text{N C}^{-1}$, downwards. The formula of the infinite wire would give $1800$, which is far too much."
+    },
+    {
+     "t": "<b>(Advanced)</b> $r$ is much larger than the distances inside each set-up. How does the field fall with $r$? Match. P: two very long parallel wires close together with $+\\lambda$ and $-\\lambda$ ($r$ at right angles to them). Q: the charges $+q$, $-2q$, $+q$ in a row at equal small distances ($r$ along the row). R: a ring with the charge $+Q$ and a charge $-2Q$ at its centre ($r$ along the axis). S: the charges $+q$ and $-q$ close together. Laws: (1) $\\dfrac{1}{r^2}$ (2) $\\dfrac{1}{r^3}$ (3) $\\dfrac{1}{r^4}$",
+     "o": [
+      "P–1, Q–3, R–1, S–2",
+      "P–2, Q–3, R–1, S–2",
+      "P–1, Q–2, R–1, S–2",
+      "P–1, Q–3, R–3, S–2"
+     ],
+     "e": "<b>P:</b> each wire has $\\dfrac1r$. The difference of two nearly equal terms $\\dfrac{1}{r-a}-\\dfrac{1}{r+a}$ is about $\\dfrac{2a}{r^2}$. <b>S:</b> a dipole, in the same way one power more than a point charge: $\\dfrac{1}{r^3}$. <b>Q:</b> two dipoles in opposite directions, close together. Their fields nearly cancel, one more power: $\\dfrac{1}{r^4}$. <b>R:</b> the total charge is $-Q$, not zero. From far away it is a point charge: $\\dfrac{1}{r^2}$."
+    },
+    {
+     "t": "<b>(Advanced)</b> A solid insulating ball of radius $R$ carries $-Q$ evenly through its volume. A thin shell of radius $2R$ around the same centre carries $-2Q$ evenly. A small charge $+q$ makes small swings through the centre of the ball in a narrow hole, with the period $T_1$. The same charge can also run on a circle of radius $3R$ around the centre, with the period $T_2$. What is $\\dfrac{T_2}{T_1}$?",
+     "n": 3,
+     "k": "math.sqrt(27/3)",
+     "tol": 0.01,
+     "e": "<b>Inside the ball</b> the shell gives no field. The ball gives $E = \\dfrac{kQr}{R^3}$, proportional to $r$: SHM with $\\omega_1^2 = \\dfrac{kQq}{mR^3}$. <b>Outside</b> ball and shell act like $-3Q$ at the centre. On the circle $m\\omega_2^2\\times3R = \\dfrac{k\\times3Qq}{(3R)^2}$, so $\\omega_2^2 = \\dfrac{kQq}{9mR^3}$. $\\dfrac{T_2}{T_1} = \\dfrac{\\omega_1}{\\omega_2} = 3$."
+    }
+   ]
+  }
+ ]
+}

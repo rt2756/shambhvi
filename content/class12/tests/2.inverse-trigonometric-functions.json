@@ -1,0 +1,385 @@
+{
+ "title": "2. Inverse Trigonometric Functions",
+ "tests": [
+  {
+   "q": [
+    {
+     "t": "What is the principal value of $\\sec^{-1}\\left(-\\frac{2}{\\sqrt{3}}\\right)$?",
+     "o": [
+      "$\\frac{5\\pi}{6}$",
+      "$-\\frac{\\pi}{6}$",
+      "$\\frac{7\\pi}{6}$",
+      "$\\frac{2\\pi}{3}$"
+     ],
+     "e": "We need an angle in $[0, \\pi]$ with the cosine $-\\frac{\\sqrt{3}}{2}$. It is $\\pi - \\frac{\\pi}{6} = \\frac{5\\pi}{6}$. The angle $\\frac{7\\pi}{6}$ has the same cosine, but it is outside the range, and $-\\frac{\\pi}{6}$ has a positive cosine."
+    },
+    {
+     "t": "How many integers $x$ are in the domain of $\\cos^{-1}\\frac{x - 1}{3}$?",
+     "n": 7,
+     "k": "sum(1 for x in range(-20,21) if abs(x-1)<=3)",
+     "e": "The input must be between $-1$ and $1$. So $-3 \\le x - 1 \\le 3$, which means $-2 \\le x \\le 4$. These are $7$ integers: $-2, -1, 0, 1, 2, 3, 4$."
+    },
+    {
+     "t": "What is $\\cos^{-1}\\left(\\cos\\frac{9\\pi}{5}\\right)$?",
+     "o": [
+      "$\\frac{\\pi}{5}$",
+      "$\\frac{9\\pi}{5}$",
+      "$-\\frac{\\pi}{5}$",
+      "$\\frac{4\\pi}{5}$"
+     ],
+     "e": "$\\frac{9\\pi}{5}$ is not in $[0, \\pi]$, so the two don't simply cancel. $\\cos\\frac{9\\pi}{5} = \\cos\\left(2\\pi - \\frac{9\\pi}{5}\\right) = \\cos\\frac{\\pi}{5}$, and $\\frac{\\pi}{5}$ is in the range. $-\\frac{\\pi}{5}$ has the same cosine too, but an inverse cosine is never negative."
+    },
+    {
+     "t": "What is $\\sin\\left(\\cos^{-1}\\left(-\\frac{5}{13}\\right)\\right)$?",
+     "o": [
+      "$\\frac{12}{13}$",
+      "$-\\frac{12}{13}$",
+      "$\\frac{12}{5}$",
+      "$-\\frac{5}{12}$"
+     ],
+     "e": "Let $\\theta = \\cos^{-1}\\left(-\\frac{5}{13}\\right)$. It lies between $\\frac{\\pi}{2}$ and $\\pi$, where the sine is positive. So $\\sin\\theta = \\sqrt{1 - \\frac{25}{169}} = \\frac{12}{13}$. The minus sign belongs to the cosine only."
+    },
+    {
+     "t": "$\\tan^{-1}\\frac{3}{7} + \\tan^{-1}\\frac{2}{5}$ is an angle. How many degrees is it?",
+     "n": 45,
+     "k": "math.degrees(math.atan(3/7)+math.atan(2/5))",
+     "u": "degrees",
+     "e": "The product $\\frac{3}{7} \\cdot \\frac{2}{5} = \\frac{6}{35}$ is less than $1$, so the simple sum formula holds. $\\frac{3}{7} + \\frac{2}{5} = \\frac{29}{35}$ and $1 - \\frac{6}{35} = \\frac{29}{35}$. The quotient is $1$, so the sum is $\\tan^{-1} 1 = 45°$."
+    },
+    {
+     "t": "Which of these does <b>not</b> exist?",
+     "o": [
+      "$\\sec^{-1} 0.9$",
+      "$\\operatorname{cosec}^{-1}(-3)$",
+      "$\\cot^{-1} 0$",
+      "$\\sin^{-1}(-1)$"
+     ],
+     "e": "A secant is never between $-1$ and $1$, because it is $1$ divided by a cosine. So $\\sec^{-1} 0.9$ does not exist. $-3$ is a possible cosecant, $\\cot^{-1} 0 = \\frac{\\pi}{2}$, and $\\sin^{-1}(-1) = -\\frac{\\pi}{2}$."
+    },
+    {
+     "t": "$\\sin^{-1} x = \\frac{\\pi}{5}$. What is $\\cos^{-1} x$?",
+     "o": [
+      "$\\frac{3\\pi}{10}$",
+      "$\\frac{4\\pi}{5}$",
+      "$\\frac{5}{\\pi}$",
+      "$-\\frac{\\pi}{5}$"
+     ],
+     "e": "For the same $x$ the two angles add up to $\\frac{\\pi}{2}$, because they are the two acute angles of one right triangle. So $\\cos^{-1} x = \\frac{\\pi}{2} - \\frac{\\pi}{5} = \\frac{3\\pi}{10}$. $\\frac{4\\pi}{5}$ would come from the wrong sum $\\pi$."
+    },
+    {
+     "t": "$\\cos^{-1} x = 0.7$ (in radians). What is $\\cos^{-1}(-x)$?",
+     "o": [
+      "$\\pi - 0.7$",
+      "$-0.7$",
+      "$0.7$",
+      "$\\pi + 0.7$"
+     ],
+     "e": "$\\cos(\\pi - 0.7) = -\\cos 0.7 = -x$, and $\\pi - 0.7$ is in $[0, \\pi]$. $-0.7$ is not in the range of $\\cos^{-1}$. And its cosine is $x$, not $-x$."
+    },
+    {
+     "t": "A straight kite string is $50$ m long. The kite is $40$ m above the hand that holds the string. Which angle does the string make with the level line through the hand?",
+     "o": [
+      "$\\sin^{-1}\\frac{4}{5}$",
+      "$\\cos^{-1}\\frac{4}{5}$",
+      "$\\tan^{-1}\\frac{4}{5}$",
+      "$\\sin^{-1}\\frac{5}{4}$"
+     ],
+     "e": "The string is the longest side of a right triangle, and the height is the side opposite the angle. So the sine of the angle is $\\frac{40}{50} = \\frac{4}{5}$. ($\\sin^{-1}\\frac{5}{4}$ does not even exist.)"
+    },
+    {
+     "t": "Which of these numbers is the largest?",
+     "o": [
+      "$\\cos^{-1}(-0.2)$",
+      "$\\sin^{-1}(-0.2)$",
+      "$\\tan^{-1} 50$",
+      "$\\cos^{-1} 0.2$"
+     ],
+     "e": "The inverse cosine of a negative number is more than $\\frac{\\pi}{2}$. $\\tan^{-1} 50$ is close to $\\frac{\\pi}{2}$, but always below it. $\\cos^{-1} 0.2$ is below $\\frac{\\pi}{2}$ too, and $\\sin^{-1}(-0.2)$ is negative."
+    }
+   ]
+  },
+  {
+   "q": [
+    {
+     "t": "Which function has this graph?",
+     "o": [
+      "$y = \\cos^{-1}(-x)$",
+      "$y = \\cos^{-1} x$",
+      "$y = -\\cos^{-1} x$",
+      "$y = \\sin^{-1} x$"
+     ],
+     "img": "assets/img/class12/math/2/test_graph.svg",
+     "alt": "A rising curve from the point (-1, 0) through (0, pi/2) to the point (1, pi)",
+     "e": "At $x = -1$ the height is $0$, and at $x = 1$ it is $\\pi$. $\\cos^{-1}(-x)$ gives $\\cos^{-1} 1 = 0$ and $\\cos^{-1}(-1) = \\pi$. The curve of $\\cos^{-1} x$ falls from $\\pi$ to $0$, $-\\cos^{-1} x$ is never above the $x$-axis, and $\\sin^{-1} x$ goes through the origin."
+    },
+    {
+     "t": "$\\sin^{-1}\\left(\\sin\\frac{8\\pi}{7}\\right) + \\cos^{-1}\\left(\\cos\\frac{8\\pi}{7}\\right) = \\frac{k\\pi}{7}$. What is $k$?",
+     "n": 5,
+     "k": "round((math.asin(math.sin(8*math.pi/7))+math.acos(math.cos(8*math.pi/7)))*7/math.pi,9)",
+     "e": "$\\frac{8\\pi}{7} = \\pi + \\frac{\\pi}{7}$. Its sine is $-\\sin\\frac{\\pi}{7}$, so the first term is $-\\frac{\\pi}{7}$. Its cosine is $-\\cos\\frac{\\pi}{7} = \\cos\\frac{6\\pi}{7}$, so the second term is $\\frac{6\\pi}{7}$. The sum is $\\frac{5\\pi}{7}$."
+    },
+    {
+     "t": "For which $x$ is $\\cos^{-1} x > \\frac{2\\pi}{3}$?",
+     "o": [
+      "$-1 \\le x < -\\frac{1}{2}$",
+      "$x < -\\frac{1}{2}$",
+      "$-\\frac{1}{2} < x \\le 1$",
+      "$-1 < x < -\\frac{1}{2}$"
+     ],
+     "e": "The inverse cosine falls, so a larger angle belongs to a smaller $x$: $x < \\cos\\frac{2\\pi}{3} = -\\frac{1}{2}$. The domain cuts this off at $-1$, and $x = -1$ itself fits, because $\\cos^{-1}(-1) = \\pi$."
+    },
+    {
+     "t": "What is $\\tan\\left(2\\tan^{-1}\\frac{2}{3}\\right)$?",
+     "n": 2.4,
+     "k": "F(4,3)/(1-F(4,9))",
+     "e": "Let $\\theta = \\tan^{-1}\\frac{2}{3}$. Then $\\tan 2\\theta = \\frac{2 \\cdot \\frac{2}{3}}{1 - \\frac{4}{9}} = \\frac{4}{3} \\cdot \\frac{9}{5} = \\frac{12}{5} = 2.4$."
+    },
+    {
+     "t": "$5\\sin^{-1} x + 2\\cos^{-1} x = 2\\pi$. What is $x$?",
+     "o": [
+      "$\\frac{\\sqrt{3}}{2}$",
+      "$\\frac{1}{2}$",
+      "$\\frac{1}{\\sqrt{2}}$",
+      "$1$"
+     ],
+     "e": "Split off two pairs: $2(\\sin^{-1} x + \\cos^{-1} x) = \\pi$. So $3\\sin^{-1} x = \\pi$, $\\sin^{-1} x = \\frac{\\pi}{3}$ and $x = \\frac{\\sqrt{3}}{2}$."
+    },
+    {
+     "t": "What is the domain of $\\sin^{-1}(x^2 - 3)$?",
+     "o": [
+      "$[-2, -\\sqrt{2}] \\cup [\\sqrt{2}, 2]$",
+      "$[\\sqrt{2}, 2]$",
+      "$[-2, 2]$",
+      "$[2, 4]$"
+     ],
+     "e": "We need $-1 \\le x^2 - 3 \\le 1$, so $2 \\le x^2 \\le 4$. For positive $x$ this is $\\sqrt{2} \\le x \\le 2$. The square is the same for $-x$, so the mirror image belongs to the domain too. At $x = 0$ the input would be $-3$. And $[2, 4]$ is the interval for $x^2$, not for $x$."
+    },
+    {
+     "t": "$ABCD$ is a square with the side $3$. $BM = 1$ and $DN = 1$. What is the angle $\\theta$?",
+     "o": [
+      "$\\tan^{-1}\\frac{4}{3}$",
+      "$\\tan^{-1}\\frac{3}{4}$",
+      "$2\\tan^{-1}\\frac{1}{3}$",
+      "$\\frac{\\pi}{4}$"
+     ],
+     "img": "assets/img/class12/math/2/test_square.svg",
+     "alt": "A square ABCD. M is on the side BC near B, and N is on the side CD near D. The lines AM and AN enclose the angle theta at A.",
+     "e": "The angles $BAM$ and $DAN$ are both $\\tan^{-1}\\frac{1}{3}$. Together they are $\\tan^{-1}\\frac{\\frac{2}{3}}{1 - \\frac{1}{9}} = \\tan^{-1}\\frac{3}{4}$. The angle at $A$ is $\\frac{\\pi}{2}$, so $\\theta = \\frac{\\pi}{2} - \\tan^{-1}\\frac{3}{4} = \\cot^{-1}\\frac{3}{4} = \\tan^{-1}\\frac{4}{3}$."
+    },
+    {
+     "t": "What is $\\tan^{-1}(-5) + \\tan^{-1}\\left(-\\frac{1}{5}\\right)$?",
+     "o": [
+      "$-\\frac{\\pi}{2}$",
+      "$\\frac{\\pi}{2}$",
+      "$0$",
+      "$-\\pi$"
+     ],
+     "e": "$\\tan^{-1} 5$ and $\\tan^{-1}\\frac{1}{5}$ are the two acute angles of a right triangle with the legs $1$ and $5$, so they add up to $\\frac{\\pi}{2}$. The inverse tangent changes its sign with the input. So here the sum is $-\\frac{\\pi}{2}$."
+    },
+    {
+     "t": "Which of these are equal to $\\sin^{-1}\\frac{5}{13}$?",
+     "o": [
+      "$\\tan^{-1}\\frac{5}{12}$",
+      "$\\cos^{-1}\\frac{12}{13}$",
+      "$2\\tan^{-1}\\frac{1}{5}$",
+      "$\\cot^{-1}\\frac{5}{12}$"
+     ],
+     "m": 3,
+     "e": "Draw a right triangle with the sides $5$, $12$ and $13$. The angle opposite $5$ has the sine $\\frac{5}{13}$, the tangent $\\frac{5}{12}$ and the cosine $\\frac{12}{13}$. Its cotangent is $\\frac{12}{5}$, so $\\cot^{-1}\\frac{5}{12}$ is the other acute angle. And $2\\tan^{-1}\\frac{1}{5}$ has the tangent $\\frac{\\frac{2}{5}}{1 - \\frac{1}{25}} = \\frac{5}{12}$ and is acute, so it is the same angle."
+    },
+    {
+     "t": "What is $\\sin\\left(\\frac{1}{2}\\cos^{-1}\\frac{1}{9}\\right)$?",
+     "o": [
+      "$\\frac{2}{3}$",
+      "$\\frac{\\sqrt{5}}{3}$",
+      "$\\frac{4}{9}$",
+      "$\\frac{1}{18}$"
+     ],
+     "e": "Let $\\theta = \\cos^{-1}\\frac{1}{9}$. From $\\cos\\theta = 1 - 2\\sin^2\\frac{\\theta}{2}$ we get $\\sin^2\\frac{\\theta}{2} = \\frac{1 - \\frac{1}{9}}{2} = \\frac{4}{9}$. The half angle is between $0$ and $\\frac{\\pi}{2}$, so its sine is positive: $\\frac{2}{3}$. ($\\frac{\\sqrt{5}}{3}$ is the cosine of the half angle.)"
+    }
+   ]
+  },
+  {
+   "q": [
+    {
+     "t": "The picture shows $y = \\cos^{-1}(\\cos x)$ from $0$ to $4\\pi$. How many solutions has $\\cos^{-1}(\\cos x) = \\frac{x}{8}$ for $0 \\le x \\le 4\\pi$?",
+     "n": 4,
+     "k": "1+sum(1 for v,a,b in ((F(16,9),1,2),(F(16,7),2,3),(F(32,9),3,4)) if a<=v<=b)",
+     "img": "assets/img/class12/math/2/test_cosfold.svg",
+     "alt": "A zigzag line that starts at the origin, reaches the height pi at x = pi and 3 pi, and comes back to 0 at 2 pi and 4 pi",
+     "e": "The line $y = \\frac{x}{8}$ starts at the origin and reaches the height $\\frac{\\pi}{2}$ at $x = 4\\pi$. Go through the four pieces. $x = \\frac{x}{8}$ gives $x = 0$. $2\\pi - x = \\frac{x}{8}$ gives $x = \\frac{16\\pi}{9}$. $x - 2\\pi = \\frac{x}{8}$ gives $x = \\frac{16\\pi}{7}$. $4\\pi - x = \\frac{x}{8}$ gives $x = \\frac{32\\pi}{9}$. Each one lies on its own piece, so there are $4$ solutions."
+    },
+    {
+     "t": "For which real $k$ has the equation $\\sin^{-1} x = \\tan^{-1}(kx)$ exactly three solutions?",
+     "o": [
+      "$k > 1$",
+      "$k \\ge 1$",
+      "$0 < k < 1$",
+      "$|k| > 1$"
+     ],
+     "e": "$x = 0$ is always a solution. For $0 < |x| < 1$ the tangent of the left side is $\\frac{x}{\\sqrt{1 - x^2}}$. So $\\frac{x}{\\sqrt{1 - x^2}} = kx$, and $\\sqrt{1 - x^2} = \\frac{1}{k}$. The root lies strictly between $0$ and $1$, so this needs $k > 1$, and then it gives two values $\\pm x$. Both sides are angles between $-\\frac{\\pi}{2}$ and $\\frac{\\pi}{2}$, so equal tangents mean equal angles. At $x = \\pm 1$ the left side is $\\pm\\frac{\\pi}{2}$, which $\\tan^{-1}$ never reaches. For $k = 1$ only $x = 0$ is left, and for a negative $k$ the two sides have different signs."
+    },
+    {
+     "t": "What is the range of $f(x) = \\cot^{-1}(x^2 - 2x + 2)$ for real $x$?",
+     "o": [
+      "$\\left(0, \\frac{\\pi}{4}\\right]$",
+      "$\\left[0, \\frac{\\pi}{4}\\right]$",
+      "$\\left[\\frac{\\pi}{4}, \\frac{\\pi}{2}\\right)$",
+      "$\\left(0, \\frac{\\pi}{2}\\right)$"
+     ],
+     "e": "$x^2 - 2x + 2 = (x - 1)^2 + 1$ takes every value from $1$ upwards. The inverse cotangent falls. So its greatest value is $\\cot^{-1} 1 = \\frac{\\pi}{4}$, at $x = 1$. For large inputs it comes as close to $0$ as you like, but never reaches it."
+    },
+    {
+     "t": "$S_n = \\displaystyle\\sum_{k=1}^{n}\\tan^{-1}\\frac{2k + 1}{1 + k^2(k + 1)^2}$. What is the smallest $n$ with $\\tan S_n > 0.9$?",
+     "n": 4,
+     "k": "min(m for m in range(1,50) if F((m+1)**2-1,(m+1)**2+1)>F(9,10))",
+     "e": "$2k + 1 = (k + 1)^2 - k^2$. So each term is $\\tan^{-1}\\left((k + 1)^2\\right) - \\tan^{-1}\\left(k^2\\right)$, and the middle cancels: $S_n = \\tan^{-1}\\left((n + 1)^2\\right) - \\tan^{-1} 1$. With $m = (n + 1)^2$ we get $\\tan S_n = \\frac{m - 1}{m + 1}$. This is more than $\\frac{9}{10}$ if $10m - 10 > 9m + 9$, so $m > 19$. The first square above $19$ is $25 = (4 + 1)^2$. So $n = 4$."
+    },
+    {
+     "t": "The points $(x, y)$ with $\\sin^{-1} x + \\sin^{-1} y = \\frac{\\pi}{2}$ form a curve. How long is it?",
+     "o": [
+      "$\\frac{\\pi}{2}$",
+      "$2\\pi$",
+      "$\\pi$",
+      "$\\sqrt{2}$"
+     ],
+     "e": "Each angle is at most $\\frac{\\pi}{2}$, so neither of them can be negative: $x \\ge 0$ and $y \\ge 0$. Then $x = \\sin\\left(\\frac{\\pi}{2} - \\sin^{-1} y\\right) = \\cos(\\sin^{-1} y) = \\sqrt{1 - y^2}$, so $x^2 + y^2 = 1$. The curve is the quarter of the unit circle in the first quadrant. Its length is $\\frac{2\\pi}{4} = \\frac{\\pi}{2}$. The full circle would come from squaring without looking at the signs."
+    },
+    {
+     "t": "$f(x) = \\sin^{-1}\\frac{2x}{1 + x^2}$. What is $f(\\sqrt{3}) + f\\left(-\\frac{1}{\\sqrt{3}}\\right) + f(2 + \\sqrt{3})$?",
+     "o": [
+      "$\\frac{\\pi}{6}$",
+      "$\\frac{5\\pi}{6}$",
+      "$\\frac{7\\pi}{6}$",
+      "$\\frac{\\pi}{2}$"
+     ],
+     "e": "Put $x = \\tan\\theta$; then $f(x) = \\sin^{-1}(\\sin 2\\theta)$. For $x = \\sqrt{3}$: $\\theta = \\frac{\\pi}{3}$ and $2\\theta = \\frac{2\\pi}{3}$ is folded to $\\frac{\\pi}{3}$. For $x = -\\frac{1}{\\sqrt{3}}$: $2\\theta = -\\frac{\\pi}{3}$ stays. For $x = 2 + \\sqrt{3} = \\tan\\frac{5\\pi}{12}$: $2\\theta = \\frac{5\\pi}{6}$ is folded to $\\frac{\\pi}{6}$. The sum is $\\frac{\\pi}{3} - \\frac{\\pi}{3} + \\frac{\\pi}{6} = \\frac{\\pi}{6}$. Without folding you would get $\\frac{7\\pi}{6}$."
+    },
+    {
+     "t": "Solve $12(\\cos^{-1} x)^2 - 7\\pi\\cos^{-1} x + \\pi^2 \\le 0$.",
+     "o": [
+      "$\\frac{1}{2} \\le x \\le \\frac{1}{\\sqrt{2}}$",
+      "$\\frac{\\pi}{4} \\le x \\le \\frac{\\pi}{3}$",
+      "$\\frac{1}{\\sqrt{2}} \\le x \\le \\frac{\\sqrt{3}}{2}$",
+      "$-1 \\le x \\le \\frac{1}{2}$ or $\\frac{1}{\\sqrt{2}} \\le x \\le 1$"
+     ],
+     "e": "Let $u = \\cos^{-1} x$. The left side is $(3u - \\pi)(4u - \\pi)$. A product is not positive between its zeros: $\\frac{\\pi}{4} \\le u \\le \\frac{\\pi}{3}$. That is a condition for the angle, not for $x$. The cosine falls on $[0, \\pi]$, so $\\cos\\frac{\\pi}{3} \\le x \\le \\cos\\frac{\\pi}{4}$: $\\frac{1}{2} \\le x \\le \\frac{1}{\\sqrt{2}}$."
+    },
+    {
+     "t": "$2\\cos^{-1}\\frac{1}{3} + \\cos^{-1} z = \\pi$. What is $z$?",
+     "o": [
+      "$\\frac{7}{9}$",
+      "$-1$",
+      "$-\\frac{7}{9}$",
+      "$\\frac{1}{3}$"
+     ],
+     "e": "Let $a = \\cos^{-1}\\frac{1}{3}$. Then $\\cos^{-1} z = \\pi - 2a$, so $z = -\\cos 2a = 1 - 2 \\cdot \\frac{1}{9} = \\frac{7}{9}$. Here $2a \\approx 2.46$ is less than $\\pi$, so $\\pi - 2a$ is in the range. The rule $x^2 + y^2 + z^2 + 2xyz = 1$ also offers $z = -1$. But then the third angle alone would be $\\pi$."
+    },
+    {
+     "t": "For how many integers $x$ is $\\sin^{-1}(\\sin x) = x - 2\\pi$?",
+     "n": 3,
+     "k": "sum(1 for x in range(-50,51) if abs(math.asin(math.sin(x))-x+2*math.pi)<1e-9)",
+     "e": "The left side is in $\\left[-\\frac{\\pi}{2}, \\frac{\\pi}{2}\\right]$, so $x$ must be in $\\left[\\frac{3\\pi}{2}, \\frac{5\\pi}{2}\\right]$, about $[4.71, 7.85]$. There $\\sin(x - 2\\pi) = \\sin x$, and $x - 2\\pi$ is in the range, so every such $x$ fits. The integers are $5$, $6$ and $7$."
+    },
+    {
+     "t": "Which statements are true for <b>every</b> $x$ in $[-1, 1]$?",
+     "o": [
+      "$\\sin(\\cos^{-1} x) = \\cos(\\sin^{-1} x)$",
+      "$\\cos^{-1}(-x) - \\sin^{-1} x = \\frac{\\pi}{2}$",
+      "$\\cos^{-1}(2x^2 - 1) = 2\\cos^{-1} x$",
+      "$\\sin^{-1}\\sqrt{1 - x^2} = \\cos^{-1} x$"
+     ],
+     "m": 2,
+     "e": "$\\sin(\\cos^{-1} x)$ and $\\cos(\\sin^{-1} x)$ are both $\\sqrt{1 - x^2}$, because each angle lies where this function is not negative. $\\cos^{-1}(-x) - \\sin^{-1} x = \\pi - \\cos^{-1} x - \\sin^{-1} x = \\pi - \\frac{\\pi}{2} = \\frac{\\pi}{2}$. Now try $x = -1$ in the rest. $\\cos^{-1}(2x^2 - 1) = \\cos^{-1} 1 = 0$, but $2\\cos^{-1}(-1) = 2\\pi$. $\\sin^{-1} 0 = 0$, but $\\cos^{-1}(-1) = \\pi$. These two hold only for $x \\ge 0$."
+    }
+   ]
+  },
+  {
+   "q": [
+    {
+     "t": "For how many integers $n$ from $1$ to $20$ is $\\cos^{-1}(\\cos n) = |\\sin^{-1}(\\sin n)|$?",
+     "n": 11,
+     "k": "sum(1 for x in range(1,21) if abs(math.acos(math.cos(x))-abs(math.asin(math.sin(x))))<1e-9)",
+     "e": "$\\cos^{-1}(\\cos n)$ is the distance from $n$ to the nearest <b>even</b> multiple of $\\pi$. $|\\sin^{-1}(\\sin n)|$ is the distance to the nearest multiple of $\\pi$ of any kind. They are equal exactly when the nearest multiple is an even one, that is when $n$ is at most $\\frac{\\pi}{2}$ away from $0$, $2\\pi$, $4\\pi$ or $6\\pi$. Near $0$: up to $1.57$, so $1$. Near $2\\pi$: from $4.71$ to $7.85$, so $5, 6, 7$. Near $4\\pi$: from $10.996$ to $14.14$, so $11, 12, 13, 14$. Near $6\\pi$: from $17.28$ to $20.42$, so $18, 19, 20$. Together $1 + 3 + 4 + 3 = 11$."
+    },
+    {
+     "t": "$f(x) = 3\\sin^{-1} x + \\sin^{-1}(3x - 4x^3)$ for $-1 \\le x \\le 1$. For which $k > 0$ has the equation $f(x) = kx$ exactly five solutions?",
+     "o": [
+      "$6 < k < 2\\pi$",
+      "$\\pi \\le k \\le 6$",
+      "$k > 2\\pi$",
+      "$\\pi < k < 2\\pi$"
+     ],
+     "e": "Let $u = \\sin^{-1} x$. Then $f = 3u + \\sin^{-1}(\\sin 3u)$. For $0 \\le x \\le \\frac{1}{2}$ this is $6\\sin^{-1} x$, and for $\\frac{1}{2} \\le x \\le 1$ it is $3u + (\\pi - 3u) = \\pi$. $f$ is odd, so count the solutions with $x > 0$, double them, and add $x = 0$. <b>Level part:</b> $kx = \\pi$ gives $x = \\frac{\\pi}{k}$, which is in $\\left[\\frac{1}{2}, 1\\right]$ for $\\pi \\le k \\le 2\\pi$. <b>Curved part:</b> $\\sin^{-1} x$ gets steeper as $x$ grows, so $\\frac{6\\sin^{-1} x}{x}$ rises, from near $6$ at $x = 0$ to $2\\pi$ at $x = \\frac{1}{2}$. So there is one solution with $0 < x \\le \\frac{1}{2}$ for $6 < k \\le 2\\pi$. Five solutions need one on each part, and they must be different: $6 < k < 2\\pi$. For $k = 2\\pi$ both are the corner $x = \\frac{1}{2}$, so there are only three. For $\\pi \\le k \\le 6$ there are three too, and for $k > 2\\pi$ only $x = 0$."
+    },
+    {
+     "t": "For how many integers $m$ from $2$ to $20$ has $\\tan^{-1}\\frac{1}{x} + \\tan^{-1}\\frac{1}{y} = \\tan^{-1}\\frac{1}{m}$ exactly $4$ ordered pairs $(x, y)$ of non-zero integers?",
+     "n": 7,
+     "k": "sum(sum(1 for d in range(1,m*m+2) if (m*m+1)%d==0 for s in (1,-1) if abs(math.atan(1/(m+s*d))+math.atan(1/(m+s*(m*m+1)//d))-math.atan(1/m))<1e-12)==4 for m in range(2,21))",
+     "e": "First $xy = 1$: then $x = y = 1$ or $x = y = -1$, and the left side is $\\frac{\\pi}{2}$ or $-\\frac{\\pi}{2}$, which doesn't fit. For $xy \\ne 1$ take the tangent: $\\frac{x + y}{xy - 1} = \\frac{1}{m}$, so $(x - m)(y - m) = m^2 + 1$. Each divisor $d$ of $m^2 + 1$, positive or negative, gives one candidate $x = m + d$. All of them are allowed: $x = 0$ would need $m$ to divide $m^2 + 1$, which is impossible for $m \\ge 2$. Both terms on the left are at most $\\frac{\\pi}{4}$ in size and $xy \\ne 1$, so the left side is strictly between $-\\frac{\\pi}{2}$ and $\\frac{\\pi}{2}$, where equal tangents mean equal angles. So the number of pairs is twice the number of positive divisors. It is $4$ exactly when $m^2 + 1$ has two positive divisors, that is when it is <b>prime</b>. An odd $m > 1$ makes $m^2 + 1$ even and greater than $2$, so it is not prime. For the even $m$: $5, 17, 37, 101, 197, 257, 401$ are prime ($m = 2, 4, 6, 10, 14, 16, 20$), and $65$, $145$ and $325$ are not ($m = 8, 12, 18$). That makes $7$."
+    },
+    {
+     "t": "The area between the graphs of $f$ and $g$ from $x = 0$ to $x = 2\\pi$ is $k\\pi^2$. What is $k$?",
+     "n": 1,
+     "k": "F(1,4)+F(1,2)+F(1,4)",
+     "p": "In questions 4 to 6, $f(x) = \\cos^{-1}(\\cos x)$ and $g(x) = \\sin^{-1}(\\sin x)$ for $0 \\le x \\le 2\\pi$.",
+     "pn": 3,
+     "e": "Look at the height $f - g$ on the four pieces. From $0$ to $\\frac{\\pi}{2}$ both are $x$: the height is $0$. From $\\frac{\\pi}{2}$ to $\\pi$ it is $x - (\\pi - x) = 2x - \\pi$, which grows from $0$ to $\\pi$. From $\\pi$ to $\\frac{3\\pi}{2}$ it is $(2\\pi - x) - (\\pi - x) = \\pi$. From $\\frac{3\\pi}{2}$ to $2\\pi$ it is $(2\\pi - x) - (x - 2\\pi) = 4\\pi - 2x$, which falls from $\\pi$ to $0$. So the area is a rectangle and two triangles, each $\\frac{\\pi}{2}$ wide and $\\pi$ high: $\\frac{\\pi^2}{2} + 2 \\cdot \\frac{\\pi^2}{4} = \\pi^2$."
+    },
+    {
+     "t": "Which statements are true?",
+     "o": [
+      "$f(x) + g(x) = \\pi$ for every $x$ in $\\left[\\frac{\\pi}{2}, \\pi\\right]$",
+      "$f(x) + g(x) = 0$ for every $x$ in $\\left[\\frac{3\\pi}{2}, 2\\pi\\right]$",
+      "The range of $f + g$ is $[0, \\pi]$",
+      "$f(x) + g(x) = 2f(x)$ for every $x$ in $[0, 2\\pi]$"
+     ],
+     "m": 3,
+     "e": "From $\\frac{\\pi}{2}$ to $\\pi$: $x + (\\pi - x) = \\pi$. From $\\frac{3\\pi}{2}$ to $2\\pi$: $(2\\pi - x) + (x - 2\\pi) = 0$. On $\\left[0, \\frac{\\pi}{2}\\right]$ the sum is $2x$, which climbs from $0$ to $\\pi$, and on $\\left[\\pi, \\frac{3\\pi}{2}\\right]$ it is $3\\pi - 2x$, which falls from $\\pi$ to $0$. So the range is $[0, \\pi]$. $f + g = 2f$ would mean $f = g$, and this fails at $x = \\pi$, where $f = \\pi$ and $g = 0$."
+    },
+    {
+     "t": "The values of $x$ with $f(x) > 2g(x)$ fill a part of $[0, 2\\pi]$. What is the total length of this part?",
+     "o": [
+      "$\\frac{4\\pi}{3}$",
+      "$\\pi$",
+      "$\\frac{5\\pi}{3}$",
+      "$\\frac{3\\pi}{2}$"
+     ],
+     "e": "From $0$ to $\\frac{\\pi}{2}$ we would need $x > 2x$: never. From $\\frac{\\pi}{2}$ to $\\pi$ we need $x > 2(\\pi - x)$, so $x > \\frac{2\\pi}{3}$. Between $\\pi$ and $2\\pi$ the function $g$ is negative and $f$ is positive, so the condition always holds. The part goes from $\\frac{2\\pi}{3}$ to $2\\pi$ (the ends don't change the length). Its length is $\\frac{4\\pi}{3}$."
+    },
+    {
+     "t": "For how many integers $n$ has the equation $\\sin^{-1} x \\cdot \\cos^{-1} x = \\frac{n\\pi^2}{200}$ exactly two solutions?",
+     "n": 13,
+     "k": "sum(1 for m in range(-300,13) if 25+(625-50*m)**.5<=50+1e-9)",
+     "e": "Let $u = \\sin^{-1} x$. The left side is $u\\left(\\frac{\\pi}{2} - u\\right) = \\frac{\\pi^2}{16} - \\left(u - \\frac{\\pi}{4}\\right)^2$ with $-\\frac{\\pi}{2} \\le u \\le \\frac{\\pi}{2}$. The graph is a parabola with its top at $u = \\frac{\\pi}{4}$, and the value there is $\\frac{\\pi^2}{16}$. A second solution is the mirror image $\\frac{\\pi}{2} - u$ of the first. Both must be at most $\\frac{\\pi}{2}$, so both must be at least $0$. So the value must be at least $0$ and less than $\\frac{\\pi^2}{16}$: $0 \\le \\frac{n}{200} < \\frac{1}{16}$, which means $0 \\le n < 12.5$. These are $13$ integers. Each $x$ belongs to one $u$, so counting $u$ is enough."
+    },
+    {
+     "t": "$x^3 - 7x^2 + 14x - 7 = 0$ has three real roots $\\alpha$, $\\beta$ and $\\gamma$. What is $\\cot^{-1}\\alpha + \\cot^{-1}\\beta + \\cot^{-1}\\gamma$?",
+     "o": [
+      "$\\frac{\\pi}{2}$",
+      "$\\frac{3\\pi}{2}$",
+      "$-\\frac{\\pi}{2}$",
+      "$\\cot^{-1} 7$"
+     ],
+     "e": "For $x \\le 0$ the left side is negative, so all three roots are positive. (The signs at $0, 1, 2, 3, 4$ are $-, +, +, -, +$, so there is a root in $(0, 1)$, in $(2, 3)$ and in $(3, 4)$.) The sum of the roots is $7$, the sum of the products in pairs is $14$, and the product is $7$. Let $a, b, c$ be the three angles. All are between $0$ and $\\frac{\\pi}{2}$, and $\\sin(a + b + c) = \\sin a\\sin b\\sin c\\,(\\alpha\\beta + \\beta\\gamma + \\gamma\\alpha - 1)$, $\\cos(a + b + c) = \\sin a\\sin b\\sin c\\,(\\alpha\\beta\\gamma - \\alpha - \\beta - \\gamma)$. The last bracket is $7 - 7 = 0$, so the cosine is $0$. The bracket of the sine is $13$, so the sine is positive. The sum lies between $0$ and $\\frac{3\\pi}{2}$, so it is $\\frac{\\pi}{2}$."
+    },
+    {
+     "t": "$a_1 = \\sqrt{3}$ and $a_{n+1} = \\sqrt{1 + a_n^2} - a_n$ for $n = 1, 2, 3, \\dots$. Then $\\tan^{-1} a_6 = \\frac{k\\pi}{192}$. What is $k$?",
+     "n": 31,
+     "k": "192*(F(1,6)+F(1,6)*F(-1,2)**5)",
+     "e": "Put $a_n = \\tan\\theta_n$ with $0 < \\theta_n < \\frac{\\pi}{2}$. Then $a_{n+1} = \\frac{1 - \\sin\\theta_n}{\\cos\\theta_n} = \\tan\\left(\\frac{\\pi}{4} - \\frac{\\theta_n}{2}\\right)$. So $\\theta_{n+1} = \\frac{\\pi}{4} - \\frac{\\theta_n}{2}$, and this is again between $0$ and $\\frac{\\pi}{2}$. The angle $\\frac{\\pi}{6}$ stays the same in this rule. So look at the distance from it: $\\theta_{n+1} - \\frac{\\pi}{6} = -\\frac{1}{2}\\left(\\theta_n - \\frac{\\pi}{6}\\right)$. From $\\theta_1 = \\frac{\\pi}{3}$ the distance is $\\frac{\\pi}{6}$ at first, and after five steps $-\\frac{1}{32} \\cdot \\frac{\\pi}{6} = -\\frac{\\pi}{192}$. So $\\theta_6 = \\frac{32\\pi}{192} - \\frac{\\pi}{192} = \\frac{31\\pi}{192}$."
+    },
+    {
+     "t": "$h(x) = \\cos^{-1}\\frac{1 - x^2}{1 + x^2} + \\tan^{-1}\\frac{2x}{1 - x^2}$ for real $x \\ne \\pm 1$. The equation $h(x) = 1$ has the smallest solution $a$ and the greatest solution $b$. Match each item with its value.<br>(P) the number of solutions of $h(x) = 1$<br>(Q) $b - a - ab$<br>(R) the number of integers $x$ with $|x| \\le 5$ and $h(x) = \\pi$<br>(S) $\\frac{1}{r^2}$, where $r$ is the smallest solution of $h(x) = \\frac{2\\pi}{3}$<br>(1) $1$ &nbsp; (2) $2$ &nbsp; (3) $3$ &nbsp; (4) $4$",
+     "o": [
+      "P–2, Q–1, R–4, S–3",
+      "P–1, Q–2, R–4, S–3",
+      "P–2, Q–3, R–4, S–1",
+      "P–4, Q–1, R–2, S–3"
+     ],
+     "e": "Put $x = \\tan\\theta$ with $-\\frac{\\pi}{2} < \\theta < \\frac{\\pi}{2}$. The first term is $|2\\theta|$. The second is $2\\theta$ for $|x| < 1$, $2\\theta - \\pi$ for $x > 1$ and $2\\theta + \\pi$ for $x < -1$. So $h = \\pi$ for $x < -1$, $h = 0$ for $-1 < x \\le 0$, $h = 4\\theta$ for $0 \\le x < 1$ and $h = 4\\theta - \\pi$ for $x > 1$. On $0 \\le x < 1$ and on $x > 1$ the function rises from $0$ towards $\\pi$. <b>P:</b> one solution on each of these parts, so $2$. <b>Q:</b> $a = \\tan\\frac{1}{4}$ and $b = \\tan\\left(\\frac{1}{4} + \\frac{\\pi}{4}\\right) = \\frac{1 + a}{1 - a}$. So $b - ab = 1 + a$, and $b - a - ab = 1$. <b>R:</b> the value $\\pi$ is taken only for $x < -1$: $-5, -4, -3, -2$, so $4$. <b>S:</b> $4\\theta = \\frac{2\\pi}{3}$ gives $r = \\tan\\frac{\\pi}{6} = \\frac{1}{\\sqrt{3}}$, so $\\frac{1}{r^2} = 3$."
+    }
+   ]
+  }
+ ]
+}

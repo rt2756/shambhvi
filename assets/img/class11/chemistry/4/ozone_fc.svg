@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 116" width="320" height="116" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<g transform="translate(10.0,10.0)">
+<line x1="139.1" y1="37.2" x2="108.4" y2="56.0" stroke="#263238" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="142.2" y1="42.3" x2="111.5" y2="61.1" stroke="#263238" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="159.4" y1="39.7" x2="190.1" y2="58.6" stroke="#263238" stroke-width="1.8" stroke-linecap="round"/>
+<circle cx="153.4" cy="17.5" r="1.9" fill="#1565c0" stroke="#1565c0" stroke-width="0.5"/>
+<circle cx="146.6" cy="17.5" r="1.9" fill="#1565c0" stroke="#1565c0" stroke-width="0.5"/>
+<circle cx="87.7" cy="53.4" r="1.9" fill="#1565c0" stroke="#1565c0" stroke-width="0.5"/>
+<circle cx="84.4" cy="59.4" r="1.9" fill="#1565c0" stroke="#1565c0" stroke-width="0.5"/>
+<circle cx="97.6" cy="80.9" r="1.9" fill="#1565c0" stroke="#1565c0" stroke-width="0.5"/>
+<circle cx="104.4" cy="80.7" r="1.9" fill="#1565c0" stroke="#1565c0" stroke-width="0.5"/>
+<circle cx="187.9" cy="76.6" r="1.9" fill="#1565c0" stroke="#1565c0" stroke-width="0.5"/>
+<circle cx="193.7" cy="80.1" r="1.9" fill="#1565c0" stroke="#1565c0" stroke-width="0.5"/>
+<circle cx="211.7" cy="75.8" r="1.9" fill="#1565c0" stroke="#1565c0" stroke-width="0.5"/>
+<circle cx="215.3" cy="70.0" r="1.9" fill="#1565c0" stroke="#1565c0" stroke-width="0.5"/>
+<circle cx="211.0" cy="52.0" r="1.9" fill="#1565c0" stroke="#1565c0" stroke-width="0.5"/>
+<circle cx="205.2" cy="48.5" r="1.9" fill="#1565c0" stroke="#1565c0" stroke-width="0.5"/>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="150.0" y="40.3" font-size="18" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>O</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="170.8" y="26.6" font-size="13" fill="#c62828" text-anchor="middle" xml:space="preserve"><tspan>+1</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="100.5" y="70.6" font-size="18" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>O</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="199.5" y="70.6" font-size="18" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>O</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="222.6" y="62.6" font-size="13" fill="#c62828" text-anchor="middle" xml:space="preserve"><tspan>−1</tspan></text>
+</g>
+</svg>

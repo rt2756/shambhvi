@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 284 159" width="284" height="159" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<line x1="22.0" y1="79.6" x2="262.0" y2="79.6" stroke="#78909c" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="4 4"/>
+<line x1="134.0" y1="45.6" x2="262.0" y2="45.6" stroke="#78909c" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="4 4"/>
+<line x1="254.0" y1="79.6" x2="254.0" y2="51.2" stroke="#78909c" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="254.0,45.6 251.1,52.6 256.9,52.6" fill="#78909c"/>
+<line x1="254.0" y1="45.6" x2="254.0" y2="74.0" stroke="#78909c" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="254.0,79.6 256.9,72.6 251.1,72.6" fill="#78909c"/>
+<text x="267.0" y="68.5" font-size="17" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan font-style="italic">x</tspan></text>
+<line x1="122.0" y1="45.6" x2="83.7" y2="58.6" stroke="#1565c0" stroke-width="2" stroke-linecap="round"/>
+<polygon points="75.3,61.5 87.2,62.3 84.3,53.6" fill="#1565c0"/>
+<line x1="122.0" y1="45.6" x2="160.3" y2="58.6" stroke="#1565c0" stroke-width="2" stroke-linecap="round"/>
+<polygon points="168.7,61.5 159.7,53.6 156.8,62.3" fill="#1565c0"/>
+<line x1="122.0" y1="45.6" x2="122.0" y2="68.5" stroke="#c62828" stroke-width="2.8" stroke-linecap="round"/>
+<polygon points="122.0,77.3 126.6,66.3 117.4,66.3" fill="#c62828"/>
+<line x1="122.0" y1="45.6" x2="22.0" y2="79.6" stroke="#78909c" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="3 4"/>
+<circle cx="22.0" cy="79.6" r="10" fill="#bbdefb" stroke="#263238" stroke-width="2"/>
+<text x="22.0" y="85.2" font-size="16" fill="#1565c0" text-anchor="middle" xml:space="preserve" font-weight="bold"><tspan>−</tspan></text>
+<text x="22.0" y="109.2" font-size="16" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>–</tspan><tspan font-style="italic">q</tspan></text>
+<line x1="122.0" y1="45.6" x2="222.0" y2="79.6" stroke="#78909c" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="3 4"/>
+<circle cx="222.0" cy="79.6" r="10" fill="#bbdefb" stroke="#263238" stroke-width="2"/>
+<text x="222.0" y="85.2" font-size="16" fill="#1565c0" text-anchor="middle" xml:space="preserve" font-weight="bold"><tspan>−</tspan></text>
+<text x="222.0" y="109.2" font-size="16" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>–</tspan><tspan font-style="italic">q</tspan></text>
+<circle cx="122.0" cy="45.6" r="10" fill="#ffcdd2" stroke="#263238" stroke-width="2"/>
+<text x="122.0" y="51.2" font-size="16" fill="#c62828" text-anchor="middle" xml:space="preserve" font-weight="bold"><tspan>+</tspan></text>
+<text x="122.0" y="27.2" font-size="16" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>+</tspan><tspan font-style="italic">q</tspan><tspan>, </tspan><tspan font-style="italic">m</tspan></text>
+<line x1="22.0" y1="123.6" x2="116.4" y2="123.6" stroke="#78909c" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="122.0,123.6 115.0,120.7 115.0,126.5" fill="#78909c"/>
+<line x1="122.0" y1="123.6" x2="27.6" y2="123.6" stroke="#78909c" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="22.0,123.6 29.0,126.5 29.0,120.7" fill="#78909c"/>
+<text x="72.0" y="142.5" font-size="17" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan font-style="italic">d</tspan></text>
+<line x1="122.0" y1="123.6" x2="216.4" y2="123.6" stroke="#78909c" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="222.0,123.6 215.0,120.7 215.0,126.5" fill="#78909c"/>
+<line x1="222.0" y1="123.6" x2="127.6" y2="123.6" stroke="#78909c" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="122.0,123.6 129.0,126.5 129.0,120.7" fill="#78909c"/>
+<text x="172.0" y="142.5" font-size="17" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan font-style="italic">d</tspan></text>
+<text x="109.0" y="74.2" font-size="16" fill="#c62828" text-anchor="middle" xml:space="preserve"><tspan font-style="italic">F</tspan></text>
+</svg>

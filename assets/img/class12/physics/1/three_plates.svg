@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 253 197" width="253" height="197" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<polygon points="16.3,157.6 26.3,157.6 26.3,37.6 16.3,37.6" fill="#bbdefb" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="21.3" y="27.2" font-size="16" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan font-style="italic">α</tspan></text>
+<text x="21.3" y="181.2" font-size="16" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>–</tspan><tspan font-style="italic">Q</tspan></text>
+<polygon points="106.3,157.6 116.3,157.6 116.3,37.6 106.3,37.6" fill="#ffcdd2" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="111.3" y="27.2" font-size="16" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan font-style="italic">β</tspan></text>
+<text x="111.3" y="181.2" font-size="16" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>+</tspan><tspan font-style="italic">q</tspan></text>
+<polygon points="226.3,157.6 236.3,157.6 236.3,37.6 226.3,37.6" fill="#ffcdd2" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="231.3" y="27.2" font-size="16" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan font-style="italic">γ</tspan></text>
+<text x="231.3" y="181.2" font-size="16" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>+</tspan><tspan font-style="italic">Q</tspan></text>
+<line x1="117.3" y1="97.6" x2="219.7" y2="97.6" stroke="#78909c" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="225.3,97.6 218.3,94.7 218.3,100.5" fill="#78909c"/>
+<line x1="225.3" y1="97.6" x2="122.9" y2="97.6" stroke="#78909c" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="117.3,97.6 124.3,100.5 124.3,94.7" fill="#78909c"/>
+<text x="171.3" y="90.5" font-size="17" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan font-style="italic">d</tspan></text>
+</svg>
