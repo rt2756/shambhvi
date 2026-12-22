@@ -136,12 +136,12 @@
      "e": "In the cis form with two rings there is no mirror plane. The trans form has one (it holds the metal and both Cl and lies between the rings). cis-$\\ce{[CrCl2(NH3)4]+}$ has a mirror plane through the metal and both Cl."
     },
     {
-     "t": "The splitting for a metal ion with six ligands L is 13 500 $\\text{cm}^{-1}$. Estimate it for a tetrahedral complex of the same ion with four L at the same distance.",
-     "n": 6000,
-     "k": "13500*4/9",
-     "e": "$\\Delta_t = \\dfrac{4}{9}\\Delta_o = \\dfrac{4}{9}\\times13500 = 6000\\ \\text{cm}^{-1}$.",
-     "u": "1/cm",
-     "tol": 50
+     "t": "In an octahedral complex with a single d electron, the $t_{2g}$ level lies 7600 $\\text{cm}^{-1}$ below the average energy of the five d orbitals. At which wavelength does the d–d band lie? (A photon of the wavenumber $\\tilde\\nu$ has the wavelength $1/\\tilde\\nu$. 1 cm = $10^{7}$ nm)",
+     "n": 526,
+     "k": "1e7/(7600/0.4)",
+     "e": "$t_{2g}$ lies $0.4\\,\\Delta_o$ below the average, because three orbitals go down and two go up. So $\\Delta_o = \\dfrac{7600}{0.4} = 19000\\ \\text{cm}^{-1}$. The electron jumps over the <b>whole</b> gap, from $t_{2g}$ to $e_g$: $\\lambda = \\dfrac{10^{7}}{19000} = 526$ nm.",
+     "u": "nm",
+     "tol": 3
     },
     {
      "t": "$\\ce{[Zn(NH3)4]^2+}$ is colourless, $\\ce{[Cu(NH3)4]^2+}$ deep blue. Why?",
@@ -236,14 +236,14 @@
      "tol": 100
     },
     {
-     "t": "In which of these octahedral carbonyls is the bond between metal and carbon the <b>strongest</b>?",
+     "t": "Three CO of $\\ce{[Cr(CO)6]}$ are replaced by three $\\ce{NH3}$. This gives $\\ce{[Cr(CO)3(NH3)3]}$. What happens to the electron number (EAN) of chromium and to the C–O bonds that are left?",
      "o": [
-      "$\\ce{[Ti(CO)6]^2-}$",
-      "$\\ce{[V(CO)6]-}$",
-      "$\\ce{[Cr(CO)6]}$",
-      "$\\ce{[Mn(CO)6]+}$"
+      "The EAN stays 36, and the C–O bonds get weaker.",
+      "The EAN stays 36, and the C–O bonds get stronger.",
+      "The EAN falls to 30, and the C–O bonds get weaker.",
+      "The EAN falls to 30, and the C–O bonds get stronger."
      ],
-     "e": "All four metals have 6 d electrons. The more negative the complex, the more easily the metal gives electrons back into $\\pi^*$ of CO. This strengthens M–C and weakens C–O. $2-$ is the most negative charge."
+     "e": "$\\ce{NH3}$ gives one electron pair, just as CO does: $24+6\\times2 = 36$ in both. But $\\ce{NH3}$ has no empty $\\pi^*$ orbital of low energy, so it takes nothing back. Chromium now gives its d electrons to only three CO instead of six. Each CO gets more electrons into $\\pi^*$, and its C–O bond gets weaker."
     },
     {
      "t": "A 3d metal forms a neutral carbonyl with <b>one</b> metal atom in the molecule. The metal reaches the electron number of krypton (36). When 4.40 g of the carbonyl is heated, all CO leaves and 1.04 g of metal remains. What is the atomic number of the metal? ($M$: CO 28.0 g/mol)",

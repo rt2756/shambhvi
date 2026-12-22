@@ -649,6 +649,7 @@ already running on port 8000 and leave it running. Never call
   when the ion has several d electrons; a right result for equal masses whose reason fails for unequal ones; a test for the answer that the right answer fails (field near a shell).
 - Figures of instruments: check how the thing works, not only whether it looks right. The small jaws of the vernier were drawn the wrong way round, and a force arrow was hidden behind a ball.
 - Level 4 and Level 3 still attract known questions with new numbers: round 5 replaced about 15. Search the distinctive questions of Level 2 and 3 too, not only Level 4.
+  Compare every test question with the Exemplar unit as well: two were Exemplar questions turned round or with new numbers, and no script or reviewer noticed.
 - Left for class 12 Physics ★15: Main experiments 10 to 18, and for Advanced the u-v method, Ohm's law, meter bridge and post office box.
 - Round 5, answers that differ from a book key are listed with reasons in each Done note. Examples: Physics 1 (class 12) exercises 1.17 and 1.18 have their keys swapped, 1.22 is 0.1 µC/m
   (key 10), 1.23 is 1.9 × 10⁻¹⁰ N/C (key 1.9); Chemistry 4 (class 12) densities of Sc and Ti and the melting point of samarium; Chemistry 5, in-text 5.3 has no geometrical isomers;

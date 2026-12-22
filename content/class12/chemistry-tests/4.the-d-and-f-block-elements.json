@@ -172,15 +172,12 @@
      "e": "Permanganate oxidises $\\ce{Cl-}$ to $\\ce{Cl2}$. Nitric acid is itself an oxidant. In alkaline or neutral solution $\\ce{MnO4^2-}$ or $\\ce{MnO2}$ forms, not $\\ce{Mn^2+}$."
     },
     {
-     "t": "Tick <b>all</b> correct statements about interstitial compounds of transition metals.",
-     "o": [
-      "They are harder than the pure metal.",
-      "They conduct electricity.",
-      "They melt higher than the pure metal.",
-      "They are chemically very reactive."
-     ],
-     "e": "Small atoms in the gaps add bonds and block the sliding layers, so the solid gets harder and melts higher. The mobile electrons stay. Chemically these compounds are inert.",
-     "m": 3
+     "t": "In titanium hydride the H atoms sit in small gaps between the metal atoms. There are two such gaps for each Ti atom. 4.79 g of titanium takes up 1.90 L of $\\ce{H2}$, measured where one mole fills 22.4 L. What percentage of the gaps is filled? ($M$: Ti 47.9 g/mol)",
+     "n": 84.8,
+     "k": "1.90/22.4*2/(4.79/47.9*2)*100",
+     "e": "Titanium: $\\dfrac{4.79}{47.9} = 0.100$ mol, so there is 0.200 mol of gaps. Hydrogen: $\\dfrac{1.90}{22.4} = 0.0848$ mol of $\\ce{H2}$, which is 0.170 mol of H atoms. $\\dfrac{0.1696}{0.200} = 0.848$, so 84.8% are filled. The formula is about $\\ce{TiH_{1.7}}$. It isn't a whole number, because the gaps needn't all be filled: the H atoms aren't there to balance fixed charges.",
+     "u": "%",
+     "tol": 0.8
     },
     {
      "t": "Which pair of ions has the same number of unpaired electrons as free ions?",
@@ -233,15 +230,14 @@
      "e": "The vapour is chromyl chloride, $\\ce{CrO2Cl2}$, and NaOH turns it into yellow $\\ce{CrO4^2-}$. Bromide would give $\\ce{Br2}$: also a red-brown vapour, but it leaves an almost colourless solution in NaOH. Iodide gives violet $\\ce{I2}$, and nitrate no chromium compound."
     },
     {
-     "t": "Tick <b>all</b> ions with the configuration $4\\text{f}^7$.",
+     "t": "A solution contains $\\ce{Eu^3+}$ and $\\ce{Gd^3+}$. Without air it is shaken with an excess of zinc and filtered. Then dilute $\\ce{Na2SO4}$ is added. What happens? ($E^\\circ$: $\\ce{Eu^3+}/\\ce{Eu^2+}$ −0.35 V, $\\ce{Zn^2+}/\\ce{Zn}$ −0.76 V, $\\ce{Gd^3+}/\\ce{Gd}$ −2.28 V, $\\ce{Eu^2+}/\\ce{Eu}$ −2.8 V. Radii: $\\ce{Eu^2+}$ 117 pm, $\\ce{Sr^2+}$ 118 pm. $\\ce{SrSO4}$ is hardly soluble, the sulphates of the $\\ce{Ln^3+}$ ions dissolve.)",
      "o": [
-      "$\\ce{Eu^2+}$",
-      "$\\ce{Gd^3+}$",
-      "$\\ce{Tb^4+}$",
-      "$\\ce{Eu^3+}$"
+      "A sulphate of europium settles, and gadolinium stays dissolved.",
+      "A sulphate of gadolinium settles, and europium stays dissolved.",
+      "Nothing settles, because both ions keep the state +3.",
+      "Nothing settles, because zinc has already removed both as metals."
      ],
-     "e": "Count from xenon (54): Eu 63: $63-54-2 = 7$. Gd 64: $64-54-3 = 7$. Tb 65: $65-54-4 = 7$. $\\ce{Eu^3+}$ has 6.",
-     "m": 3
+     "e": "Zinc (−0.76 V) can reduce $\\ce{Eu^3+}$ to $\\ce{Eu^2+}$ (−0.35 V), but not to the metal, and it can't reduce $\\ce{Gd^3+}$ (−2.28 V). $\\ce{Eu^2+}$ has the charge and nearly the size of $\\ce{Sr^2+}$, so its sulphate is hardly soluble too: $\\ce{EuSO4}$ settles. $\\ce{Eu^2+}$ can be reached because it is $4\\text{f}^7$. $\\ce{Gd^3+}$ has this configuration already in the state +3. This separates two neighbours that are otherwise very much alike."
     },
     {
      "t": "1 mol of $\\ce{KMnO4}$ is reduced by just enough sodium sulphite in neutral solution. The brown solid is filtered off, washed and dissolved in dilute sulphuric acid with just enough oxalic acid. In which ratio were sulphite and oxalic acid used (in moles)?",

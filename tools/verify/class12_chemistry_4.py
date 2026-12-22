@@ -34,7 +34,7 @@ def test_values():
     half = lambda a, b: (b / 3 * 87 - .435, 5 * a + 4 * b - .110)          # a mol Mn(VII), b mol Mn(VI) in one half
     b = bis(lambda b: half(0, b)[0], 0, 1); a = bis(lambda a: half(a, b)[1], 0, 1); x = (a + 2 * b / 3) * 1000
     share = bis(lambda s: s * mu("Mn", 6) ** 2 + (1 - s) * mu("Cr", 6) ** 2 - 1.2, 0, 1)
-    return {(1, 3): mu("Ni", 2), (1, 6): 7 - 2, (2, 4): .9 * 2 / 6, (3, 1): 20 * .02 * 5 / 2 / 25, (3, 2): couple((2, -1.18), (1, 1.57)), (3, 7): .03 / 3 * 294, (4, 1): -1.6 + 1.0, (4, 4): share * .09 / 3, (4, 6): bis(lambda E: 730 - 2 * 428 - 2 * 96.5 * E, -3, 3), (4, 8): x}
+    return {(1, 3): mu("Ni", 2), (1, 6): 7 - 2, (2, 4): .9 * 2 / 6, (2, 8): bis(lambda y: y * 4.79 / 47.9 / 2 - 1.90 / 22.4, 0, 3) / 2 * 100, (3, 1): 20 * .02 * 5 / 2 / 25, (3, 2): couple((2, -1.18), (1, 1.57)), (3, 7): .03 / 3 * 294, (4, 1): -1.6 + 1.0, (4, 4): share * .09 / 3, (4, 6): bis(lambda E: 730 - 2 * 428 - 2 * 96.5 * E, -3, 3), (4, 8): x}
 
 
 def tables(N):
@@ -88,7 +88,7 @@ def facts(B):
     mn = {0: 0, 2: -2.36, 3: -.79, 7: -2.36 + 5 * 1.52}; mn[4] = mn[7] - 3 * 1.69; mn[6] = mn[7] - .56; t = {0: 0, 2: -1, 3: -1.6, 4: .6, 5: 1.4}
     ok(above(mn, 2, 3, 4) and above(mn, 4, 6, 7) and not above(mn, 2, 4, 7) and min(mn, key=mn.get) == 2, "Mn diagram"); ok(above(t, 3, 4, 5) and above(t, 0, 2, 3) and min(t, key=t.get) == 3 and t[4] - t[3] > 1.23 > t[5] - t[4] and t[3] < t[2], "test 4 Q2, Q3")
     # test keys that follow from data
-    key = lambda a, b: B.tests[a - 1]["q"][b - 1]; ok(ion("Eu", 2) == ion("Gd", 3) == ion("Tb", 4) == 7 and ion("Eu", 3) == 6 and key(3, 4)["m"] == 3, "4f7"); ok(mu("Cr", 3) == mu("Co", 2) and mu("Ti", 3) != mu("V", 3) and "Co^2+" in key(2, 9)["o"][0], "equal moments"); ok((7 - 4) / 2 / ((4 - 2) / 2) == 1.5 and key(3, 5)["o"][0] == "3 : 2", "3 to 2")
+    key = lambda a, b: B.tests[a - 1]["q"][b - 1]; ok(ion("Eu", 2) == ion("Gd", 3) == 7 and -2.28 < -.76 < -.35 and -2.8 < -.76 and "europium settles" in key(3, 4)["o"][0], "zinc, Eu and Gd"); ok(mu("Cr", 3) == mu("Co", 2) and mu("Ti", 3) != mu("V", 3) and "Co^2+" in key(2, 9)["o"][0], "equal moments"); ok((7 - 4) / 2 / ((4 - 2) / 2) == 1.5 and key(3, 5)["o"][0] == "3 : 2", "3 to 2")
     ok(abs((1.57 + .35) * 96.5 - 185) < 1 and 3260 - 2404 == 856 and ion("Fe", 2) == 6 and mu("Eu", 2) > mu("Fe", 2) > 1.8, "test 4 Q7, Q9")
     c = lambda D: bis(lambda y: y + 2 * y * y * 100 - D, 0, D); ok(c(.01) / .01 > c(.1) / .1, "dilution raises the share of chromate")
     return n + run_figures("class12_chemistry_4.py")
@@ -102,7 +102,7 @@ def main():
         self_test(B, want, [(bold, r"\mathbf{921}", r"\mathbf{912}"), (bold, r"\mathbf{2.255}", r"\mathbf{2.525}"), (bold, r"\mathbf{1.41}", r"\mathbf{1.14}"), (chain, r"\dfrac{2.53}{2} = \mathbf{1.265}", r"\dfrac{2.35}{2} = \mathbf{1.265}"),
             (eq, r"\ce{2MnO2 + 4KOH + O2 -> 2K2MnO4 + 2H2O}", r"\ce{2MnO2 + 2KOH + O2 -> 2K2MnO4 + 2H2O}"), (eq, r"\ce{4FeCr2O4 + 8Na2CO3 + 7O2", r"\ce{4FeCr2O4 + 8Na2CO3 + 5O2"), (f, "| 1592 | 1509 |", "| 1509 | 1592 |"), (f, "| −1998 |", "| −1989 |"),
             (f, r"| $5\text{f}^3 6\text{d}^1 7\text{s}^2$ |", r"| $5\text{f}^4 6\text{d}^1 7\text{s}^2$ |"), (f, r"| $\ce{Co^2+}$ | 7 | $t_{2g}^5\,e_g^2$ |", r"| $\ce{Co^2+}$ | 7 | $t_{2g}^6\,e_g^1$ |"), (f, r"5\text{f}^{14}\,6\text{d}^7\,7\text{s}^2$ |", r"5\text{f}^{14}\,6\text{d}^6\,7\text{s}^2$ |"),
-            (lambda: B.check_numbers({**tv, (4, 4): .036}), None, "a wrong answer to a test question")])
+            (lambda: B.check_numbers({**tv, (4, 4): .036}), None, "a wrong answer to a test question"), (lambda: B.check_numbers({**tv, (2, 8): 42.4}), None, "a wrong answer to test 2 Q8")])
 
 
 if __name__ == "__main__": main()

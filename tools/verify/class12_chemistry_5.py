@@ -59,7 +59,7 @@ def test_values():
     hs = 6 / mu("Fe", 2) ** 2; T = bis(lambda T: log(hs / (1 - hs)) + 18000 / 8.314 * (1 / 180 - 1 / T), 181, 400)
     E7 = lambda low, D: (lambda t, e, u: (.6 * e - .4 * t) * D + (7 - u) / 2 * 17000)(*fill(7, low))
     carb = [36 - 2 * n for n in range(1, 9) for z, m in ((22, 47.9), (23, 50.9), (24, 52.0), (25, 54.9), (26, 55.8), (27, 58.9), (28, 58.7)) if z == 36 - 2 * n and abs(1.04 / ((4.40 - 1.04) / 28 / n) - m) < .5]; assert len(carb) == 1
-    return {(1, 1): 6, (1, 2): 2, (1, 9): fill(d("V", 3), False)[2], (2, 1): 4 - 1, (2, 3): mu("Co", 2, False, 2), (2, 4): C["rh"][0], (2, 6): 13500 * 4 / 9, (3, 1): ag[0], (3, 3): C["ox2en"][2], (3, 5): KJ(400) - KJ(500), (3, 6): bis(lambda D: E7(True, D) - E7(False, D) + 3000, 1000, 60000), (3, 8): carb[0],
+    return {(1, 1): 6, (1, 2): 2, (1, 9): fill(d("V", 3), False)[2], (2, 1): 4 - 1, (2, 3): mu("Co", 2, False, 2), (2, 4): C["rh"][0], (2, 6): 1e7 / bis(lambda D: .4 * D - 7600, 1000, 60000), (3, 1): ag[0], (3, 3): C["ox2en"][2], (3, 5): KJ(400) - KJ(500), (3, 6): bis(lambda D: E7(True, D) - E7(False, D) + 3000, 1000, 60000), (3, 8): carb[0],
         (4, 1): C["enX2"][2] + C["enXY"][2], (4, 4): T, (4, 6): C["gly2en"][2], (4, 7): .8 - .0591 * 17, (4, 8): nil}
 
 
@@ -92,7 +92,7 @@ def facts(B):
     ok(abs(KJ(498) - 240) < 1 and KJ(400) > KJ(500), "energy of light"); ok("−2121" in T and abs(4.67 / 233.4 - .02) < 1e-4, "data")
     ok(C["ox1"] == (1, 1, 2) and C["gly2en"] == (3, 3, 6), "tests 4 Q3 and Q6"); ok(abs(187.8 * .01 - 1.88) < .01 and abs(143.5 * 2 - 287) < .1 and abs(143.5 + 187.8 - 331.3) < .01, "silver halides")
     r = lambda f: 10 ** (18 - 9) * (4e-3 * f) ** 3 / (2 * f) ** 6; ok(abs(r(1) - 1) < 1e-9 and r(.5) > 1 > r(2) and B.tests[3]["q"][9]["m"] == 3, "test 4 Q10")
-    ok(all(28 + 8 == v for v in (36, 26 + 10, 24 + 12, 25 + 10 + 1)), "krypton"); ok(2 * (19000 - 14000) == 10000 and 2 * (19000 - 26000) == -14000, "spin states")
+    ok(all(28 + 8 == v for v in (36, 26 + 10, 24 + 12, 25 + 10 + 1)), "krypton"); ok(24 + 3 * 2 + 3 * 2 == 36 and "stays 36" in B.tests[2]["q"][6]["o"][0], "test 3 Q7"); ok(2 * (19000 - 14000) == 10000 and 2 * (19000 - 26000) == -14000, "spin states")
     return n + run_figures("class12_chemistry_5.py")
 
 
@@ -104,7 +104,7 @@ def main():
         self_test(B, want, [(bold, r"\mathbf{240}", r"\mathbf{204}"), (bold, r"\mathbf{1120}", r"\mathbf{1210}"), (bold, r"\mathbf{0.030}", r"\mathbf{0.035}"), (bold, r"= \mathbf{6}$ stereoisomers", r"= \mathbf{5}$ stereoisomers"), (bold, r"\mathbf{-55.2}", r"\mathbf{-52.5}"),
             (chain, r"3.99\times10^{-19}$ J", r"3.79\times10^{-19}$ J"), (eq, r"\ce{4Au + 8CN- + O2 + 2H2O", r"\ce{4Au + 8CN- + O2 + 4H2O"), (eq, r"\ce{AgBr + 2S2O3^2- -> [Ag(S2O3)2]^3-", r"\ce{AgBr + 2S2O3^2- -> [Ag(S2O3)2]^2-"),
             (f, r"| $\text{d}^6$ | $t_{2g}^4\,e_g^2$ | 4 |", r"| $\text{d}^6$ | $t_{2g}^5\,e_g^1$ | 4 |"), (f, r"\ce{[Fe(C2O4)3]^3-}", r"\ce{[Fe(C2O4)3]^2+}"), (f, "x = +2$\n> 4.", "x = +4$\n> 4."), (f, "one form | 1.73 |", "one form | 5.92 |"),
-            (lambda: B.check_numbers({**tv, (4, 6): 4}), None, "a wrong answer to a test question")])
+            (lambda: B.check_numbers({**tv, (4, 6): 4}), None, "a wrong answer to a test question"), (lambda: B.check_numbers({**tv, (2, 6): 1316}), None, "a wrong answer to test 2 Q6")])
 
 
 if __name__ == "__main__": main()
