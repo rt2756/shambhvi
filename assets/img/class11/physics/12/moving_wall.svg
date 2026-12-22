@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 559 166" width="559" height="166" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<polygon points="151.0,122.0 169.0,122.0 169.0,12.0 151.0,12.0" fill="#d7ccc8" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="21.0" cy="44.0" r="9" fill="#ffcc80" stroke="#263238" stroke-width="2"/>
+<line x1="35.0" y1="44.0" x2="86.2" y2="44.0" stroke="#1565c0" stroke-width="2.8" stroke-linecap="round"/>
+<polygon points="95.0,44.0 84.0,39.4 84.0,48.6" fill="#1565c0"/>
+<text x="65.0" y="33.6" font-size="16" fill="#1565c0" text-anchor="middle" xml:space="preserve"><tspan font-style="italic">u</tspan></text>
+<circle cx="121.0" cy="92.0" r="9" fill="#ffcc80" stroke="#263238" stroke-width="2"/>
+<line x1="107.0" y1="92.0" x2="55.8" y2="92.0" stroke="#c62828" stroke-width="2.8" stroke-linecap="round"/>
+<polygon points="47.0,92.0 58.0,96.6 58.0,87.4" fill="#c62828"/>
+<text x="77.0" y="113.6" font-size="16" fill="#c62828" text-anchor="middle" xml:space="preserve"><tspan font-style="italic">u</tspan></text>
+<text x="81.0" y="149.6" font-size="16" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>(a) wall at rest</tspan></text>
+<polygon points="481.0,122.0 499.0,122.0 499.0,12.0 481.0,12.0" fill="#d7ccc8" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="351.0" cy="44.0" r="9" fill="#ffcc80" stroke="#263238" stroke-width="2"/>
+<line x1="365.0" y1="44.0" x2="416.2" y2="44.0" stroke="#1565c0" stroke-width="2.8" stroke-linecap="round"/>
+<polygon points="425.0,44.0 414.0,39.4 414.0,48.6" fill="#1565c0"/>
+<text x="395.0" y="33.6" font-size="16" fill="#1565c0" text-anchor="middle" xml:space="preserve"><tspan font-style="italic">u</tspan></text>
+<circle cx="451.0" cy="92.0" r="9" fill="#ffcc80" stroke="#263238" stroke-width="2"/>
+<line x1="437.0" y1="92.0" x2="345.8" y2="92.0" stroke="#c62828" stroke-width="2.8" stroke-linecap="round"/>
+<polygon points="337.0,92.0 348.0,96.6 348.0,87.4" fill="#c62828"/>
+<text x="387.0" y="113.6" font-size="16" fill="#c62828" text-anchor="middle" xml:space="preserve"><tspan font-style="italic">u</tspan><tspan> + 2</tspan><tspan font-style="italic">w</tspan></text>
+<line x1="529.0" y1="67.0" x2="511.8" y2="67.0" stroke="#2e7d32" stroke-width="2.8" stroke-linecap="round"/>
+<polygon points="503.0,67.0 514.0,71.6 514.0,62.4" fill="#2e7d32"/>
+<text x="533.0" y="72.6" font-size="16" fill="#2e7d32" text-anchor="start" xml:space="preserve"><tspan font-style="italic">w</tspan></text>
+<text x="411.0" y="149.6" font-size="16" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>(b) wall moves towards the ball</tspan></text>
+</svg>

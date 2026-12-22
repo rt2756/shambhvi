@@ -278,5 +278,14 @@
   "class12/chemistry/2.electrochemistry.md": {"check": 47, "exercises": 18, "book": "18 end-of-chapter questions, all of them, and 15 in-text questions as practice"},
   "class12/math/3.matrices.md": {"check": 44, "exercises": 56, "book": "3.1: 10, 3.2: 22, 3.3: 12, 3.4: 1, misc: 11"},
   "class11/physics/10.thermal-properties-of-matter.md": {"check": 38, "exercises": 28, "book": "20 exercises; 4 has parts (a)-(d), 5 has (a)-(b), 19 has (a)-(e)"},
-  "class12/chemistry/3.chemical-kinetics.md": {"check": 38, "exercises": 30, "book": "30 end-of-chapter questions, all of them, and 9 in-text questions as practice"}
+  "class12/chemistry/3.chemical-kinetics.md": {"check": 38, "exercises": 30, "book": "30 end-of-chapter questions, all of them, and 9 in-text questions as practice"},
+  "class11/physics/11.thermodynamics.md": {"check": 36, "exercises": 14, "book": "8 exercises: 3 and 6 have 4 parts each = 14 answers; 26 board + 10 JEE practice"},
+  "class12/chemistry/13.solid-state.md": {"check": 44, "exercises": 77, "book": "44 practice; 77 Exemplar Unit 1 questions (no NCERT chapter)"},
+  "class12/math/4.determinants.md": {"check": 48, "exercises": 61, "book": "4.1: 8, 4.2: 5, 4.3: 5, 4.4: 18, 4.5: 16, misc: 9"},
+  "class12/chemistry/14.surface-chemistry.md": {"check": 37, "exercises": 81, "book": "37 practice; 81 Exemplar Unit 5 questions (no NCERT chapter)"},
+  "class11/physics/12.kinetic-theory.md": {"check": 38, "exercises": 13, "book": "10 exercises: 3 has 4 parts = 13 answers; 30 board + 8 JEE practice"},
+  "class11/math/3.trigonometric-functions.md": {"check": 51, "exercises": 52, "book": "3.1: 7, 3.2: 10, 3.3: 25, misc: 10"},
+  "class11/chemistry/3.classification-of-elements-and-periodicity-in-properties.md": {"check": 63, "exercises": 40, "book": "40 end-of-chapter questions, all of them (parts kept together); 63 practice, with the Exemplar unit's questions"},
+  "class11/physics/13.oscillations.md": {"check": 40, "exercises": 18, "book": "18 exercises = 18 answers; 29 board + 11 JEE practice"},
+  "class12/math/12.linear-programming.md": {"check": 51, "exercises": 10, "book": "12.1: 10"}
 }

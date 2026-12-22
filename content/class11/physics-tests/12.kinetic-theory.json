@@ -1,0 +1,365 @@
+{
+ "title": "12. Kinetic Theory",
+ "tests": [
+  {
+   "q": [
+    {
+     "t": "The temperature of an ideal gas is a measure of",
+     "o": [
+      "the average kinetic energy of its molecules",
+      "the number of its molecules",
+      "the energy of its fastest molecule",
+      "the attraction between its molecules"
+     ],
+     "e": "$\\tfrac12m\\overline{v^2} = \\tfrac32k_BT$: the average kinetic energy of flying depends only on $T$. It is an average, so single molecules may have much more or much less. How many molecules there are doesn't matter."
+    },
+    {
+     "t": "How many molecules are there in $0.25\\ \\text{mol}$ of a gas? Give the answer in units of $10^{23}$, with one decimal place. ($N_A = 6.02\\times10^{23}\\ \\text{mol}^{-1}$)",
+     "n": 1.5,
+     "u": "× 10²³",
+     "k": "0.25*6.02",
+     "e": "$N = \\mu N_A = 0.25\\times6.02\\times10^{23} = 1.5\\times10^{23}$. It is the same for every gas.",
+     "tol": 0.02
+    },
+    {
+     "t": "Hydrogen and carbon dioxide are at the same temperature. Compare the average translational kinetic energy of their molecules.",
+     "o": [
+      "It is the same for both",
+      "It is larger for carbon dioxide, because its molecules are heavier",
+      "It is larger for hydrogen, because its molecules are faster",
+      "It can't be compared without the pressures"
+     ],
+     "e": "It is $\\tfrac32k_BT$ for every gas. The heavy carbon dioxide molecules are slower, and mass and speed balance so that the energy is the same."
+    },
+    {
+     "t": "The rms speed of a gas is $300\\ \\text{m s}^{-1}$ at $250\\ \\text{K}$. At which temperature is it $900\\ \\text{m s}^{-1}$?",
+     "n": 2250,
+     "u": "K",
+     "k": "250*(900/300)**2",
+     "e": "$v_{\\text{rms}}\\propto\\sqrt T$, so $T\\propto v_{\\text{rms}}^2$. Three times the speed needs $3^2 = 9$ times the temperature: $9\\times250 = 2250\\ \\text{K}$."
+    },
+    {
+     "t": "How many degrees of freedom does a nitrogen molecule have at room temperature? (Its vibration is frozen.)",
+     "n": 5,
+     "k": "3+2",
+     "e": "Three for flying and two for turning: $5$. Turning about the line through both atoms doesn't count, because the moment of inertia about it is far too small."
+    },
+    {
+     "t": "A vessel holds $2\\ \\text{mol}$ of helium and $3\\ \\text{mol}$ of nitrogen. The total pressure is $100\\ \\text{kPa}$. What is the partial pressure of helium?",
+     "n": 40,
+     "u": "kPa",
+     "k": "100*2/(2+3)",
+     "e": "At the same $V$ and $T$ the pressures go with the numbers of molecules. Helium has $\\tfrac25$ of the molecules: $\\tfrac25\\times100 = 40\\ \\text{kPa}$. The masses don't matter."
+    },
+    {
+     "t": "When does a real gas behave most like an ideal gas?",
+     "o": [
+      "At low pressure and high temperature",
+      "At high pressure and low temperature",
+      "At high pressure and high temperature",
+      "At low pressure and low temperature"
+     ],
+     "e": "At low pressure the molecules are far apart, and at high temperature they are so fast that the attraction hardly bends their paths. Then size and forces don't matter, as the ideal model assumes."
+    },
+    {
+     "t": "The number of molecules in each cubic metre of a gas is doubled. The mean free path becomes",
+     "o": [
+      "half as long",
+      "twice as long",
+      "a quarter as long",
+      "$\\sqrt2$ times as long"
+     ],
+     "e": "$\\lambda = \\dfrac{1}{\\sqrt2\\,\\pi d^2n}$. With twice as many molecules in the way, a molecule meets the next one after half the distance."
+    },
+    {
+     "t": "The molecules of a gas have $6$ degrees of freedom. Its $C_v$ is how many times $R$?",
+     "n": 3,
+     "k": "6/2",
+     "e": "$C_v = \\tfrac f2R = \\tfrac62R = 3R$. Each degree of freedom holds $\\tfrac12RT$ for a mole."
+    },
+    {
+     "t": "Why does a gas press on the walls of its vessel?",
+     "o": [
+      "Its molecules hit the walls and give them momentum",
+      "Its molecules repel each other and push outwards",
+      "Its molecules expand when they are warm",
+      "Its molecules stick to the walls and pull on them"
+     ],
+     "e": "Each molecule that bounces off gives momentum to the wall. Many hits each second make a steady force. Repulsion between the molecules isn't needed: in an ideal gas there is none."
+    }
+   ]
+  },
+  {
+   "q": [
+    {
+     "t": "Find the rms speed of carbon dioxide molecules at $320\\ \\text{K}$. Give a whole number. ($M_0 = 44\\ \\text{g mol}^{-1}$, $R = 8.31\\ \\text{J mol}^{-1}\\ \\text{K}^{-1}$)",
+     "n": 426,
+     "u": "m/s",
+     "k": "math.sqrt(3*8.31*320/0.044)",
+     "e": "$v_{\\text{rms}} = \\sqrt{\\dfrac{3\\times8.31\\times320}{0.044}} = \\sqrt{1.81\\times10^5} = 426\\ \\text{m s}^{-1}$. The molar mass must be in $\\text{kg mol}^{-1}$.",
+     "tol": 1.5
+    },
+    {
+     "t": "What is the average <b>total</b> energy (flying and turning) of a nitrogen molecule at $290\\ \\text{K}$? Give it in units of $10^{-20}\\ \\text{J}$, with two decimal places. ($k_B = 1.38\\times10^{-23}\\ \\text{J K}^{-1}$)",
+     "n": 1.0,
+     "u": "× 10⁻²⁰ J",
+     "k": "2.5*1.38e-23*290/1e-20",
+     "e": "Five square terms: $\\tfrac52k_BT = 2.5\\times1.38\\times10^{-23}\\times290 = 1.00\\times10^{-20}\\ \\text{J}$. Flying alone would be $0.60\\times10^{-20}\\ \\text{J}$.",
+     "tol": 0.01
+    },
+    {
+     "t": "The curves A and B show the speeds of the molecules of the <b>same</b> gas at two temperatures. The top of B lies at twice the speed of the top of A. How large is $T_B$ compared with $T_A$?",
+     "o": [
+      "4 times",
+      "2 times",
+      "$\\sqrt2$ times",
+      "8 times"
+     ],
+     "e": "The top is at $v_{\\text{mp}} = \\sqrt{\\dfrac{2RT}{M_0}}$, so $v\\propto\\sqrt T$. Twice the speed needs $2^2 = 4$ times the temperature.",
+     "img": "assets/img/class11/physics/12/test_curves.svg",
+     "alt": "Two speed curves of one gas: A is tall and narrow with its top at v0, B is low and wide with its top at 2 v0"
+    },
+    {
+     "t": "The gas in a rigid bottle has a true pressure of $5.0\\ \\text{atm}$. Gas leaks out until the pressure is $2.0\\ \\text{atm}$ at the same temperature. Which percentage of the molecules has left?",
+     "n": 60,
+     "u": "%",
+     "k": "100*(1-2.0/5.0)",
+     "e": "At constant $V$ and $T$, $P\\propto N$. $\\dfrac{2.0}{5.0} = 40\\%$ are still there, so $60\\%$ have left."
+    },
+    {
+     "t": "A gas in an insulated cylinder pushes a piston slowly outwards. Why does the gas get colder?",
+     "o": [
+      "Molecules come back more slowly from the piston that moves away",
+      "Molecules lose energy when they hit each other",
+      "Molecules slow down because they have to fly farther",
+      "Fewer molecules hit each square centimetre of the walls"
+     ],
+     "e": "A molecule that hits a wall head-on while the wall moves away with speed $w$ comes back with a speed that is $2w$ lower. (In a slanting hit only the part along the normal changes.) So hits on the piston take energy from the molecules. Collisions between molecules share the energy, but don't change its total."
+    },
+    {
+     "t": "A gas has the density $0.90\\ \\text{kg m}^{-3}$ at a pressure of $1.2\\times10^5\\ \\text{Pa}$. Find the rms speed of its molecules. Give a whole number.",
+     "n": 632,
+     "u": "m/s",
+     "k": "math.sqrt(3*1.2e5/0.90)",
+     "e": "$P = \\tfrac13\\rho\\,\\overline{v^2}$, so $\\overline{v^2} = \\dfrac{3\\times1.2\\times10^5}{0.90} = 4.0\\times10^5\\ \\text{m}^2\\ \\text{s}^{-2}$ and $v_{\\text{rms}} = 632\\ \\text{m s}^{-1}$. You need neither the temperature nor the kind of gas.",
+     "tol": 1.5
+    },
+    {
+     "t": "An ideal gas is heated in a closed rigid vessel. What happens to the mean free path $\\lambda$ and to the number of collisions that a molecule has each second?",
+     "o": [
+      "$\\lambda$ stays the same, and collisions come more often",
+      "Both grow",
+      "$\\lambda$ grows, and collisions come less often",
+      "Both stay the same"
+     ],
+     "e": "$n$ is fixed, so $\\lambda = \\dfrac{1}{\\sqrt2\\,\\pi d^2n}$ stays the same. The molecules fly the same distance faster, so collisions come more often. ($\\lambda\\propto\\dfrac TP$ says the same: $T$ and $P$ grow by the same factor.)"
+    },
+    {
+     "t": "$2.0\\ \\text{mol}$ of nitrogen is warmed by $30\\ \\text{K}$ at constant volume. How much heat does it need? Give a whole number. (Leave out vibrations. $R = 8.31\\ \\text{J mol}^{-1}\\ \\text{K}^{-1}$)",
+     "n": 1247,
+     "u": "J",
+     "k": "2.0*2.5*8.31*30",
+     "e": "$f = 5$, so $C_v = \\tfrac52R$. $Q = 2.0\\times2.5\\times8.31\\times30 = 1247\\ \\text{J}$.",
+     "tol": 2
+    },
+    {
+     "t": "The molar heat capacity of diamond at room temperature is only about a quarter of $3R$. The reason is that",
+     "o": [
+      "the energy steps of its fast vibrations are larger than $k_BT$",
+      "its atoms can vibrate in one direction only",
+      "a mole of diamond has fewer atoms than a mole of copper",
+      "diamond expands strongly and uses the heat for work"
+     ],
+     "e": "Light atoms with stiff bonds vibrate very fast. The energy step of a fast vibration is large, and $k_BT$ is too small for it, so most vibrations are frozen. A mole of diamond has as many atoms as a mole of copper, and each of them can vibrate in three directions."
+    },
+    {
+     "t": "What is the translational kinetic energy of all the molecules in $40\\ \\text{m}^3$ of air at $1.0\\times10^5\\ \\text{Pa}$? Give it in megajoules, with one decimal place.",
+     "n": 6.0,
+     "u": "MJ",
+     "k": "1.5*1.0e5*40/1e6",
+     "e": "$PV = \\tfrac23E$, so $E = \\tfrac32PV = 1.5\\times1.0\\times10^5\\times40 = 6.0\\times10^6\\ \\text{J}$. The temperature isn't needed."
+    }
+   ]
+  },
+  {
+   "q": [
+    {
+     "t": "$1\\ \\text{mol}$ of helium at $500\\ \\text{K}$ and $2\\ \\text{mol}$ of nitrogen at $300\\ \\text{K}$ mix in a rigid insulated container. What is the final temperature? Give a whole number. (Leave out vibrations.)",
+     "n": 346,
+     "u": "K",
+     "k": "(1.5*500+5*300)/6.5",
+     "e": "No heat and no work: the internal energy stays the same. In units of $R$: $\\tfrac32\\times500+2\\times\\tfrac52\\times300 = 750+1500 = 2250$. In the end $\\left(\\tfrac32+5\\right)T = 6.5\\,T$. So $T = 346\\ \\text{K}$. Averaging by moles would give $367\\ \\text{K}$, which forgets that nitrogen also turns.",
+     "tol": 1
+    },
+    {
+     "t": "A steady heater warms an unknown ideal gas in a closed rigid vessel by $1.20\\ \\text{K}$ each second. The same heater warms the same amount of this gas at constant pressure by $0.90\\ \\text{K}$ each second. How many degrees of freedom do its molecules have? (Only the gas takes up heat.)",
+     "n": 6,
+     "k": "2/(1.20/0.90-1)",
+     "e": "Equal heat each second: $C_v\\times1.20 = C_p\\times0.90$. So $\\gamma = \\dfrac{C_p}{C_v} = \\dfrac{1.20}{0.90} = \\tfrac43$. From $\\gamma = 1+\\dfrac2f$: $f = 6$."
+    },
+    {
+     "t": "Hydrogen ($M_0 = 2$) and oxygen ($M_0 = 32$) are at the same temperature, and each has the same number of molecules in a cubic metre. Which are true? Tick all.",
+     "o": [
+      "The average translational kinetic energy of a molecule is the same.",
+      "The rms speed of hydrogen is 4 times that of oxygen.",
+      "The product of mass and rms speed is 4 times as large for oxygen.",
+      "Oxygen has the higher pressure, because its molecules hit harder."
+     ],
+     "e": "Same $T$: equal average kinetic energy of flying. $v_{\\text{rms}}\\propto\\dfrac{1}{\\sqrt m}$: hydrogen is $\\sqrt{16} = 4$ times as fast. Momentum: $m\\,v_{\\text{rms}}\\propto\\sqrt m$, so oxygen has $4$ times as much. The pressure $P = nk_BT$ is <b>equal</b>: the oxygen molecules hit harder, the hydrogen molecules more often.",
+     "m": 3
+    },
+    {
+     "t": "The mean free path in a gas is $70\\ \\text{nm}$ at $1.0\\ \\text{atm}$ and $300\\ \\text{K}$. What is it at $0.50\\ \\text{atm}$ and $450\\ \\text{K}$?",
+     "n": 210,
+     "u": "nm",
+     "k": "70*(450/300)*(1.0/0.50)",
+     "e": "$\\lambda = \\dfrac{k_BT}{\\sqrt2\\,\\pi d^2P}\\propto\\dfrac TP$. $T$ gives the factor $1.5$, $P$ the factor $2$: $70\\times1.5\\times2 = 210\\ \\text{nm}$."
+    },
+    {
+     "t": "A gas $\\text{X}_2$ is heated in a closed rigid vessel from $600\\ \\text{K}$ to $1200\\ \\text{K}$. Its pressure rises from $1.0\\ \\text{atm}$ to $2.6\\ \\text{atm}$, because some molecules break up into single atoms. Which percentage of the molecules has broken up?",
+     "n": 30,
+     "u": "%",
+     "k": "100*(2.6/(1200/600)-1)",
+     "e": "$P\\propto NT$. The temperature gives the factor $2$. The rest, $\\dfrac{2.6}{2} = 1.3$, comes from more particles. Each molecule that breaks up adds one particle, so $30\\%$ have broken up."
+    },
+    {
+     "t": "In a small sample, three molecules have the speed $200\\ \\text{m s}^{-1}$ and one has $600\\ \\text{m s}^{-1}$. What is their rms speed? Give a whole number.",
+     "n": 346,
+     "u": "m/s",
+     "k": "math.sqrt((3*200**2+600**2)/4)",
+     "e": "$\\overline{v^2} = \\dfrac{3\\times200^2+600^2}{4} = 1.2\\times10^5\\ \\text{m}^2\\ \\text{s}^{-2}$, so $v_{\\text{rms}} = 346\\ \\text{m s}^{-1}$. The average speed is only $300\\ \\text{m s}^{-1}$.",
+     "tol": 1
+    },
+    {
+     "t": "Helium in an insulated cylinder expands slowly to $8$ times its volume. The rms speed of its atoms becomes",
+     "o": [
+      "half as large",
+      "a quarter as large",
+      "one eighth as large",
+      "$\\tfrac{1}{\\sqrt2}$ times as large"
+     ],
+     "e": "Adiabatic with $\\gamma = \\tfrac53$: $T\\propto V^{-(\\gamma-1)} = V^{-2/3}$, so $T$ falls to $8^{-2/3} = \\tfrac14$. $v_{\\text{rms}}\\propto\\sqrt T$ falls to $\\tfrac12$."
+    },
+    {
+     "t": "A beam of molecules hits a wall. $2.0\\times10^{22}$ molecules arrive each second with $500\\ \\text{m s}^{-1}$, at $60^\\circ$ to the line at right angles to the wall (the normal). Each has a mass of $4.65\\times10^{-26}\\ \\text{kg}$ and bounces off elastically. What is the force on the wall, in newtons? Give two decimal places.",
+     "n": 0.47,
+     "u": "N",
+     "k": "2.0e22*2*4.65e-26*500*0.5",
+     "e": "Only the velocity along the normal turns round: $v\\cos60^\\circ = 250\\ \\text{m s}^{-1}$. Each molecule gives $2mv\\cos60^\\circ = 2.3\\times10^{-23}\\ \\text{kg m s}^{-1}$. Times $2.0\\times10^{22}$ each second: $0.47\\ \\text{N}$.",
+     "tol": 0.01
+    },
+    {
+     "t": "A hot gas has $\\gamma = \\tfrac97$, as equipartition gives it for one kind of molecule. Which kind?",
+     "o": [
+      "Two atoms, with the vibration fully awake",
+      "Two atoms, with the vibration frozen",
+      "Three atoms, not in a line, with all vibrations frozen",
+      "Single atoms"
+     ],
+     "e": "$\\gamma = 1+\\dfrac2f = \\tfrac97$ gives $f = 7$. That is $3$ for flying, $2$ for turning and $2$ for one vibration that is fully awake, which counts twice. Without the vibration a two-atom molecule has $\\tfrac75$, a bent one $\\tfrac43$, a single atom $\\tfrac53$."
+    },
+    {
+     "t": "Find $\\gamma$ of a mixture of $2\\ \\text{mol}$ of helium and $1\\ \\text{mol}$ of oxygen. Give two decimal places. (Leave out vibrations.)",
+     "n": 1.55,
+     "k": "1+3/(2*1.5+2.5)",
+     "e": "Add energies, not ratios: $C_v = \\dfrac{2\\times1.5+1\\times2.5}{3}R = 1.833\\,R$. $C_p = 2.833\\,R$. $\\gamma = \\dfrac{2.833}{1.833} = 1.55$. (Averaging $\\gamma$ would give $1.58$.)",
+     "tol": 0.01
+    }
+   ]
+  },
+  {
+   "q": [
+    {
+     "t": "<b>(Advanced)</b> Helium at $300\\ \\text{K}$ is in an insulated container with a piston that is locked. The container flies through space at $400\\ \\text{m s}^{-1}$ and is stopped suddenly. When the gas is in equilibrium again, the piston is released, and the gas expands slowly, without heat, until it has $300\\ \\text{K}$ again. By how many percent has its volume grown? Give a whole number. ($M_0 = 4.0\\ \\text{g mol}^{-1}$, $R = 8.31\\ \\text{J mol}^{-1}\\ \\text{K}^{-1}$; the walls take up no heat.)",
+     "n": 13,
+     "u": "%",
+     "k": "100*((1+0.004*400**2/(3*8.31)/300)**1.5-1)",
+     "e": "<b>Stopping:</b> the common motion turns into random motion at constant volume. For one mole $\\tfrac12M_0v^2 = \\tfrac32R\\,\\Delta T$, so $\\Delta T = \\dfrac{0.0040\\times400^2}{3\\times8.31} = 25.7\\ \\text{K}$, and $T = 325.7\\ \\text{K}$. <b>Expansion:</b> $TV^{2/3}$ is constant, so $\\dfrac{V_2}{V_1} = \\left(\\dfrac{325.7}{300}\\right)^{3/2} = 1.13$. The volume has grown by $13\\%$.",
+     "tol": 0.3
+    },
+    {
+     "t": "<b>(Advanced)</b> A fixed amount of helium goes through a slow process in which every atom always has the same number of collisions each second. Which are true? Tick all.",
+     "o": [
+      "The pressure is proportional to the volume.",
+      "The molar heat capacity in this process is $2R$.",
+      "When the volume doubles, the rms speed doubles as well.",
+      "When the volume doubles, the internal energy doubles as well."
+     ],
+     "e": "Collisions per second: $\\dfrac{v_{\\text{av}}}{\\lambda}\\propto\\dfrac{\\sqrt T}{V}$. If this is constant, $T\\propto V^2$. Then $P\\propto\\dfrac TV\\propto V$. On a $P$–$V$ graph this is a line through the origin, and the work for one mole is $\\tfrac12(P_2V_2-P_1V_1) = \\tfrac12R\\,\\Delta T$. So $C = \\tfrac32R+\\tfrac12R = 2R$. When $V$ doubles, $\\lambda$ doubles and so must the speed. The internal energy goes with $T$: it grows <b>4</b> times.",
+     "m": 3
+    },
+    {
+     "t": "<b>(Advanced)</b> There is only helium in the vessel. After how many seconds has half of it left? Give a whole number.",
+     "n": 44,
+     "u": "s",
+     "k": "math.log(2)*4*2.0e-3/(math.sqrt(8*8.31*300/(math.pi*0.0040))*1.0e-7)",
+     "e": "Average speed: $v_{\\text{av}} = \\sqrt{\\dfrac{8\\times8.31\\times300}{\\pi\\times0.0040}} = 1260\\ \\text{m s}^{-1}$. Atoms that leave each second: $\\tfrac14\\dfrac NVv_{\\text{av}}A$. So $N$ falls exponentially with the constant $\\dfrac{v_{\\text{av}}A}{4V} = \\dfrac{1260\\times1.0\\times10^{-7}}{4\\times2.0\\times10^{-3}} = 0.0157\\ \\text{s}^{-1}$. Half is gone after $\\dfrac{\\ln2}{0.0157} = 44\\ \\text{s}$. How much there was at first doesn't matter.",
+     "tol": 0.6,
+     "p": "A vessel of $2.0\\ \\text{L}$ is kept at $300\\ \\text{K}$. It holds a very thin gas, and there is a vacuum outside. The wall has a hole with the area $0.10\\ \\text{mm}^2$. The hole is so small that the atoms pass it one by one: each second $\\tfrac14nv_{\\text{av}}A$ of them get out, with $v_{\\text{av}} = \\sqrt{\\dfrac{8RT}{\\pi M_0}}$. ($R = 8.31\\ \\text{J mol}^{-1}\\ \\text{K}^{-1}$, $M_0$: helium $4.0$, argon $40\\ \\text{g mol}^{-1}$, $\\ln2 = 0.693$)",
+     "pn": 3
+    },
+    {
+     "t": "<b>(Advanced)</b> Now the vessel holds equal numbers of helium and argon atoms at first. At the moment when half of the helium has left, which percentage of the atoms in the vessel is argon? Give a whole number. ($2^{-0.316} = 0.803$)",
+     "n": 62,
+     "u": "%",
+     "k": "100*2**-math.sqrt(0.1)/(2**-math.sqrt(0.1)+0.5)",
+     "e": "Each gas leaves as if it were alone. Argon atoms are $\\sqrt{10}$ times slower, so their exponential constant is $\\dfrac{1}{\\sqrt{10}} = 0.316$ times that of helium. While helium falls to $2^{-1} = 0.5$, argon falls to $2^{-0.316} = 0.803$. Share of argon: $\\dfrac{0.803}{0.803+0.5} = 0.616$, about $62\\%$.",
+     "tol": 0.6
+    },
+    {
+     "t": "<b>(Advanced)</b> Fast atoms reach the hole more often than slow ones. So the atoms that get out have the average kinetic energy $2k_BT$. The vessel holds $1.0\\times10^{-6}\\ \\text{mol}$ of helium at first. How much heat must it get to stay at $300\\ \\text{K}$ until half of the helium has left? Give it in millijoules, with two decimal places.",
+     "n": 0.62,
+     "u": "mJ",
+     "k": "0.5e-6*0.5*8.31*300*1000",
+     "e": "$0.50\\times10^{-6}\\ \\text{mol}$ leave and carry away $2RT$ for each mole. The gas inside loses only $\\tfrac32RT$ of internal energy for each mole that is missing, because its temperature stays the same. The difference, $\\tfrac12RT$ for each mole that left, must come in as heat: $0.50\\times10^{-6}\\times\\tfrac12\\times8.31\\times300 = 6.2\\times10^{-4}\\ \\text{J} = 0.62\\ \\text{mJ}$. Without it the gas would cool, as in evaporation.",
+     "tol": 0.01
+    },
+    {
+     "t": "<b>(Advanced)</b> A flat piece of very thin foil (area $1.0\\ \\text{mm}^2$, mass $1.0\\times10^{-9}\\ \\text{kg}$) lies level in a slow stream of nitrogen that flows upwards. The gas has $300\\ \\text{K}$ and a pressure of only $1.0\\ \\text{Pa}$, so its molecules hit the foil one by one. Take this model: half of the molecules move straight up and half straight down, all with $c = \\sqrt{\\dfrac{RT}{M_0}}$ relative to the gas, and they bounce off the foil elastically. How fast must the gas stream so that the foil hovers? Give two decimal places in $\\text{m s}^{-1}$. ($M_0 = 28\\ \\text{g mol}^{-1}$, $g = 9.8\\ \\text{m s}^{-2}$, $R = 8.31\\ \\text{J mol}^{-1}\\ \\text{K}^{-1}$)",
+     "n": 0.73,
+     "u": "m/s",
+     "k": "1.0e-9*9.8/(4*(1.0*0.028/(8.31*300))*1.0e-6*math.sqrt(8.31*300/0.028))",
+     "e": "Let the gas stream up with $w$. From below molecules arrive at the foil with $c+w$: $\\tfrac12n(c+w)A$ hits each second, each giving $2m(c+w)$. So the push up is $\\rho A(c+w)^2$. From above it is $\\rho A(c-w)^2$. The difference is $4\\rho Acw$. Density: $\\rho = \\dfrac{PM_0}{RT} = 1.12\\times10^{-5}\\ \\text{kg m}^{-3}$. Speed: $c = 298\\ \\text{m s}^{-1}$. Weight: $9.8\\times10^{-9}\\ \\text{N}$. So $w = \\dfrac{9.8\\times10^{-9}}{4\\times1.12\\times10^{-5}\\times1.0\\times10^{-6}\\times298} = 0.73\\ \\text{m s}^{-1}$. It is much smaller than $c$: the tiny difference between two large drummings carries the foil.",
+     "tol": 0.01
+    },
+    {
+     "t": "<b>(Advanced)</b> A thin plate of $50\\ \\text{cm}^2$ hangs in a gas with the pressure $0.020\\ \\text{Pa}$ and the temperature $300\\ \\text{K}$. The gas is so thin that the mean free path is much longer than the plate: molecules near the plate don't hit each other. A heater keeps its left side at $432\\ \\text{K}$, its right side stays at $300\\ \\text{K}$. Molecules that hit a side stick to it for a moment. Then they leave it like the molecules of a gas that has the temperature of this side. As many leave each second as arrive. Find the net force on the plate, in micronewtons ($1\\ \\mu\\text{N} = 10^{-6}\\ \\text{N}$).",
+     "n": 10,
+     "u": "μN",
+     "k": "0.5*0.020*(math.sqrt(432/300)-1)*50e-4*1e6",
+     "e": "The pressure of a gas at rest comes in two equal halves: one from stopping the molecules that arrive, one from the kick when they leave. The arriving molecules give $\\tfrac12P$ on both sides. The leaving half goes with their number (the same) times their typical speed, which is $\\propto\\sqrt T$. On the left it is $\\tfrac12P\\sqrt{\\dfrac{432}{300}} = \\tfrac12P\\times1.2$, on the right $\\tfrac12P$. The difference is $0.1P = 0.0020\\ \\text{Pa}$. Force: $0.0020\\times50\\times10^{-4} = 1.0\\times10^{-5}\\ \\text{N} = 10\\ \\mu\\text{N}$, away from the hot side.",
+     "tol": 0.1,
+     "img": "assets/img/class11/physics/12/test_plate.svg",
+     "alt": "A thin upright plate, hot on the left at 432 K and cool on the right at 300 K, in a gas at 300 K. Molecules leave the hot side faster than they arrive"
+    },
+    {
+     "t": "<b>(Advanced)</b> An insulated rigid box holds $5\\ \\text{mol}$ of argon at $300\\ \\text{K}$. A piece of copper with $1\\ \\text{mol}$ of atoms at $500\\ \\text{K}$ is put in, and equilibrium is reached. The classical picture holds for copper. The box takes up no heat, and the volume of the copper is negligible. Which are true? Tick all.",
+     "o": [
+      "A copper atom has the same average kinetic energy as an argon atom in the end.",
+      "A copper atom has on average twice as much energy (kinetic and potential) as an argon atom in the end.",
+      "The pressure of the argon has risen by about $19\\%$.",
+      "The final temperature is $400\\ \\text{K}$, the mean of the two."
+     ],
+     "e": "A copper atom has six square terms: $3$ of kinetic and $3$ of potential energy. So $C = 3R$, while argon has $\\tfrac32R$. Energy: $3\\times500+5\\times1.5\\times300 = (3+7.5)T$, so $T = \\dfrac{3750}{10.5} = 357\\ \\text{K}$ and not $400\\ \\text{K}$. The kinetic energy of a copper atom has three terms, like that of argon: $\\tfrac32k_BT$ each. With the potential energy, copper has $3k_BT$, twice as much. Pressure at constant $V$ and $N$: $\\dfrac{357}{300} = 1.19$.",
+     "m": 3
+    },
+    {
+     "t": "<b>(Advanced)</b> In a cube with a side of $30\\ \\text{cm}$ is a thin gas at $300\\ \\text{K}$. Its molecules have the diameter $3.0\\times10^{-10}\\ \\text{m}$. At which pressure do its molecules hit the walls exactly as often as they hit each other? (Compare the number of all hits on the six walls each second with the number of all collisions between two molecules each second. Hits on an area $A$: $\\tfrac14nv_{\\text{av}}A$ each second.) Give the pressure in pascals, with three decimal places. ($k_B = 1.38\\times10^{-23}\\ \\text{J K}^{-1}$)",
+     "n": 0.104,
+     "u": "Pa",
+     "k": "1.38e-23*300/(math.sqrt(2)*math.pi*9.0e-20*0.10)",
+     "e": "Walls: $\\tfrac14nv_{\\text{av}}\\times6L^2$. Each molecule has $\\dfrac{v_{\\text{av}}}{\\lambda}$ collisions each second. There are $nL^3$ molecules, but each collision belongs to <b>two</b> of them: $\\tfrac12nL^3\\dfrac{v_{\\text{av}}}{\\lambda}$. Set them equal: $\\lambda = \\dfrac L3 = 0.10\\ \\text{m}$. The speed cancels. Then $P = \\dfrac{k_BT}{\\sqrt2\\,\\pi d^2\\lambda} = \\dfrac{4.14\\times10^{-21}}{\\sqrt2\\,\\pi\\times9.0\\times10^{-20}\\times0.10} = 0.104\\ \\text{Pa}$, a millionth of an atmosphere. In ordinary air collisions between molecules win by far.",
+     "tol": 0.001
+    },
+    {
+     "t": "<b>(Advanced)</b> A tiny mirror hangs on a very fine fibre in air at $300\\ \\text{K}$. When it is turned by the angle $\\theta$, the fibre stores the energy $\\tfrac12\\kappa\\theta^2$ with $\\kappa = 1.0\\times10^{-15}\\ \\text{N m}$. The molecules of the air knock it to and fro all the time. A narrow beam of light meets the mirror nearly head-on, in the plane at right angles to the fibre, and is reflected to a screen $2.0\\ \\text{m}$ away. What is the rms distance of the light spot from its middle position, in millimetres? Give one decimal place. (Small angles. $k_B = 1.38\\times10^{-23}\\ \\text{J K}^{-1}$)",
+     "n": 8.1,
+     "u": "mm",
+     "k": "2.0*2*math.sqrt(1.38e-23*300/1.0e-15)*1000",
+     "e": "The energy of the fibre is one square term. So equipartition holds for it as for a molecule: $\\tfrac12\\kappa\\overline{\\theta^2} = \\tfrac12k_BT$. $\\theta_{\\text{rms}} = \\sqrt{\\dfrac{4.14\\times10^{-21}}{1.0\\times10^{-15}}} = 2.03\\times10^{-3}\\ \\text{rad}$. A mirror that turns by $\\theta$ turns the reflected beam by $2\\theta$. Spot: $2.0\\times2\\times2.03\\times10^{-3} = 8.1\\times10^{-3}\\ \\text{m} = 8.1\\ \\text{mm}$. In this way $k_B$, and with it $N_A$, can be measured with a lamp and a ruler.",
+     "tol": 0.06
+    }
+   ]
+  }
+ ]
+}

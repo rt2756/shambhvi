@@ -1,0 +1,364 @@
+{
+ "title": "11. Thermodynamics",
+ "tests": [
+  {
+   "q": [
+    {
+     "t": "In an adiabatic process, which quantity is zero?",
+     "o": [
+      "The heat exchanged with the surroundings",
+      "The change in temperature",
+      "The work done by the gas",
+      "The change in internal energy"
+     ],
+     "e": "Adiabatic means that no heat crosses the boundary: $Q = 0$. Work can still be done, so $U$ and $T$ can change. $\\Delta T = 0$ belongs to an isothermal process."
+    },
+    {
+     "t": "A gas takes in $450\\ \\text{J}$ of heat and does $170\\ \\text{J}$ of work on its surroundings. By how much does its internal energy rise?",
+     "n": 280,
+     "u": "J",
+     "k": "450-170",
+     "e": "First law: $\\Delta U = Q-W = 450-170 = 280\\ \\text{J}$. The work leaves the gas, so it is taken away."
+    },
+    {
+     "t": "Which of these is an extensive variable?",
+     "o": [
+      "Internal energy",
+      "Pressure",
+      "Temperature",
+      "Density"
+     ],
+     "e": "Cut the system into two equal halves. Each half has half the internal energy, so it is extensive. Pressure, temperature and density are the same in each half as before."
+    },
+    {
+     "t": "A gas expands from $2.0\\ \\text{L}$ to $6.0\\ \\text{L}$ at the constant pressure $1.5\\times10^5\\ \\text{Pa}$. How much work does it do?",
+     "n": 600,
+     "u": "J",
+     "k": "1.5e5*(6.0-2.0)*1e-3",
+     "e": "$W = P\\,\\Delta V = 1.5\\times10^5\\times4.0\\times10^{-3} = 600\\ \\text{J}$. Litres must be changed to cubic metres."
+    },
+    {
+     "t": "For one mole of an ideal gas, $C_p$ is larger than $C_v$. The difference $C_p-C_v = R$ is",
+     "o": [
+      "the work that the gas does when it is warmed by 1 K at constant pressure",
+      "the extra internal energy that the gas gets at constant pressure",
+      "the heat that is lost through the walls",
+      "the energy of attraction between the molecules"
+     ],
+     "e": "At constant pressure the gas expands when it is warmed. For one mole and $1\\ \\text{K}$, the work is $P\\,\\Delta V = R\\,\\Delta T = R$. The internal energy rises by the same amount in both cases, so it can't be the difference."
+    },
+    {
+     "t": "An engine takes in $800\\ \\text{J}$ of heat in each cycle and gives $520\\ \\text{J}$ to the cold reservoir. What is its efficiency, in percent?",
+     "n": 35,
+     "u": "%",
+     "k": "100*(800-520)/800",
+     "e": "$W = Q_1-Q_2 = 800-520 = 280\\ \\text{J}$. So $\\eta = \\dfrac{W}{Q_1} = \\dfrac{280}{800} = 0.35 = 35\\%$."
+    },
+    {
+     "t": "An ideal gas in an insulated box expands freely into an empty part of the box. Its temperature in the end is",
+     "o": [
+      "the same as before",
+      "lower, because the gas has expanded",
+      "higher, because the molecules speed up in a vacuum",
+      "half as high, because the volume has doubled"
+     ],
+     "e": "It pushes against nothing, so $W = 0$, and the box is insulated, so $Q = 0$. Then $\\Delta U = 0$, and for an ideal gas $U$ depends only on $T$. The rule $TV^{\\gamma-1}$ = constant may not be used here, because the process is not quasi-static."
+    },
+    {
+     "t": "A Carnot engine works between $400\\ \\text{K}$ and $280\\ \\text{K}$. What is its efficiency, in percent?",
+     "n": 30,
+     "u": "%",
+     "k": "100*(1-280/400)",
+     "e": "$\\eta = 1-\\dfrac{T_2}{T_1} = 1-\\dfrac{280}{400} = 0.30 = 30\\%$."
+    },
+    {
+     "t": "The zeroth law of thermodynamics is the reason why we can speak of",
+     "o": [
+      "temperature",
+      "conservation of energy",
+      "the greatest possible efficiency of an engine",
+      "an ideal gas"
+     ],
+     "e": "Two bodies in equilibrium with a third one are in equilibrium with each other. So all bodies in thermal equilibrium share one quantity: the temperature. Energy conservation is the first law, and the limit for engines is the second law."
+    },
+    {
+     "t": "A refrigerator has the coefficient of performance $3$. Its motor does $200\\ \\text{J}$ of work. How much heat does it give to the kitchen?",
+     "n": 800,
+     "u": "J",
+     "k": "3*200+200",
+     "e": "It takes $Q_2 = 3\\times200 = 600\\ \\text{J}$ out of the food. It gives out this heat <b>and</b> the work: $Q_1 = 600+200 = 800\\ \\text{J}$."
+    }
+   ]
+  },
+  {
+   "q": [
+    {
+     "t": "The graph shows how a gas expands from $1\\ \\text{L}$ to $6\\ \\text{L}$. How much work does it do?",
+     "n": 1550,
+     "u": "J",
+     "k": "4e5*2e-3+(4e5+1e5)/2*3e-3",
+     "e": "The work is the area under the graph. Level part: $4\\times10^5\\times2\\times10^{-3} = 800\\ \\text{J}$. Slanting part, a trapezium: $\\dfrac{4+1}{2}\\times10^5\\times3\\times10^{-3} = 750\\ \\text{J}$. Together $1550\\ \\text{J}$.",
+     "img": "assets/img/class11/physics/11/test_trapezium.svg",
+     "alt": "Pressure against volume: level at 4 units of 100000 pascal from 1 to 3 litres, then a straight line down to 1 unit at 6 litres"
+    },
+    {
+     "t": "Helium ($\\gamma = \\tfrac{5}{3}$) is heated at constant pressure. Which part of the heat becomes work?",
+     "o": [
+      "$\\tfrac{2}{5}$",
+      "$\\tfrac{3}{5}$",
+      "$\\tfrac{2}{7}$",
+      "$\\tfrac{2}{3}$"
+     ],
+     "e": "$W = \\mu R\\,\\Delta T$ and $Q = \\mu C_p\\,\\Delta T = \\tfrac{5}{2}\\mu R\\,\\Delta T$, so $\\dfrac{W}{Q} = \\dfrac{2}{5}$. The rest, $\\tfrac{3}{5}$, raises the internal energy. $\\tfrac{2}{7}$ would be right for a gas with two atoms in a molecule."
+    },
+    {
+     "t": "Argon ($\\gamma = \\tfrac{5}{3}$) at $270\\ \\text{K}$ is compressed adiabatically and quasi-statically to $\\tfrac{1}{8}$ of its volume. What is its final temperature?",
+     "n": 1080,
+     "u": "K",
+     "k": "270*8**(2/3)",
+     "e": "$TV^{\\gamma-1}$ is constant: $T_2 = 270\\times8^{2/3} = 270\\times4 = 1080\\ \\text{K}$. The exponent is $\\gamma-1$, not $\\gamma$."
+    },
+    {
+     "t": "An isotherm and an adiabat of the same ideal gas cross at one point of a $P$–$V$ graph. There, the slope of the adiabat is",
+     "o": [
+      "$\\gamma$ times that of the isotherm",
+      "$\\dfrac{1}{\\gamma}$ times that of the isotherm",
+      "$(\\gamma-1)$ times that of the isotherm",
+      "equal to that of the isotherm"
+     ],
+     "e": "$PV$ = constant gives $\\dfrac{dP}{dV} = -\\dfrac{P}{V}$, and $PV^\\gamma$ = constant gives $-\\gamma\\,\\dfrac{P}{V}$. So the adiabat is $\\gamma$ times as steep: when the gas expands without heat it also cools, and its pressure falls faster."
+    },
+    {
+     "t": "On path 1 from state A to state B a gas takes in $60\\ \\text{J}$ of heat and does $20\\ \\text{J}$ of work. On path 2 from A to B it takes in $52\\ \\text{J}$. How much work does it do on path 2?",
+     "n": 12,
+     "u": "J",
+     "k": "52-(60-20)",
+     "e": "$\\Delta U = 60-20 = 40\\ \\text{J}$ is the same for both paths. On path 2, $W = Q-\\Delta U = 52-40 = 12\\ \\text{J}$."
+    },
+    {
+     "t": "$2.0\\ \\text{mol}$ of an ideal gas at $250\\ \\text{K}$ expand isothermally and quasi-statically to $3$ times their volume. How much heat do they take in, in kJ? Give two decimal places. ($R = 8.31\\ \\text{J mol}^{-1}\\ \\text{K}^{-1}$, $\\ln3 = 1.10$)",
+     "n": 4.57,
+     "u": "kJ",
+     "k": "2.0*8.31*250*math.log(3)/1000",
+     "e": "$\\Delta U = 0$, so $Q = W = \\mu RT\\ln\\dfrac{V_2}{V_1} = 2.0\\times8.31\\times250\\times1.10 = 4.57\\times10^3\\ \\text{J}$.",
+     "tol": 0.03
+    },
+    {
+     "t": "Which of these would break the second law of thermodynamics?",
+     "o": [
+      "A ship whose engine runs in cycles on heat taken only from the sea",
+      "A gas that turns all the heat it gets into work in one isothermal expansion",
+      "A refrigerator that gives out more heat than the work it uses",
+      "An engine that takes in heat at 600 K and gives some of it out at 300 K"
+     ],
+     "e": "An engine in a cycle must give some heat to a colder reservoir. With one reservoir only, all the heat would become work, which Kelvin and Planck forbid. An isothermal expansion is allowed, because the gas ends up in a different state. A refrigerator uses work."
+    },
+    {
+     "t": "$0.50\\ \\text{mol}$ of nitrogen ($C_p = \\tfrac{7}{2}R$) is warmed by $40\\ \\text{K}$ at constant pressure. How much heat does it need? Give a whole number. ($R = 8.31\\ \\text{J mol}^{-1}\\ \\text{K}^{-1}$)",
+     "n": 582,
+     "u": "J",
+     "k": "0.50*3.5*8.31*40",
+     "e": "$Q = \\mu C_p\\,\\Delta T = 0.50\\times3.5\\times8.31\\times40 = 582\\ \\text{J}$.",
+     "tol": 1
+    },
+    {
+     "t": "Two equal samples of a gas in the same state are compressed to half their volume, X slowly in a copper cylinder that stands in a large water bath, Y quickly in an insulated cylinder. In the end",
+     "o": [
+      "Y has the higher temperature and the higher pressure",
+      "both have the same pressure, because both have the same volume",
+      "X has the higher pressure",
+      "both have the same temperature, but Y has the higher pressure"
+     ],
+     "e": "X stays at the temperature of the bath. Y gets no chance to give away heat, so the work done on it warms it. At the same volume, the hotter gas has the higher pressure."
+    },
+    {
+     "t": "What is the greatest possible coefficient of performance of a freezer that keeps $-13\\ ^\\circ\\text{C}$ in a room at $27\\ ^\\circ\\text{C}$? Give one decimal place.",
+     "n": 6.5,
+     "k": "260/(300-260)",
+     "e": "In kelvin: $T_2 = 260$, $T_1 = 300$. The best is the Carnot refrigerator: $\\alpha = \\dfrac{T_2}{T_1-T_2} = \\dfrac{260}{40} = 6.5$."
+    }
+   ]
+  },
+  {
+   "q": [
+    {
+     "t": "$1\\ \\text{mol}$ of helium ($C_v = \\tfrac{3}{2}R$) at temperature $T_0$ first expands isothermally to $8$ times its volume. Then it is compressed adiabatically to its first volume. Both steps are quasi-static. The net work done <b>on</b> the gas is $x\\,RT_0$. Find $x$ to two decimal places. ($\\ln2 = 0.693$)",
+     "n": 2.42,
+     "k": "1.5*(8**(2/3)-1)-math.log(8)",
+     "e": "Isothermal: the gas does $RT_0\\ln8 = 3\\times0.693\\,RT_0 = 2.08\\,RT_0$. Adiabatic compression to $\\tfrac{1}{8}$ of the volume: $T = T_0\\times8^{2/3} = 4T_0$, so the work done on it is $\\tfrac{3}{2}R(4T_0-T_0) = 4.5\\,RT_0$. Net work on the gas: $4.5-2.08 = 2.42$. The gas is back at its first volume, but not in its first state.",
+     "tol": 0.02
+    },
+    {
+     "t": "A gas goes round the closed path KLMNK in the figure. KL and MN are straight lines that cross at $3\\ \\text{L}$. Find the net work that the gas does.",
+     "n": 600,
+     "u": "J",
+     "k": "0.5*4e5*4e-3-0.5*2e5*2e-3",
+     "e": "The path has two loops. The <b>right</b> loop runs clockwise: $+\\tfrac{1}{2}\\times(5-1)\\times10^5\\times(7-3)\\times10^{-3} = +800\\ \\text{J}$. The <b>left</b> loop runs anticlockwise: $-\\tfrac{1}{2}\\times(3-1)\\times10^5\\times(3-1)\\times10^{-3} = -200\\ \\text{J}$. Together $600\\ \\text{J}$. Adding the two areas would give $1000\\ \\text{J}$, which is wrong.",
+     "img": "assets/img/class11/physics/11/test_eight.svg",
+     "alt": "Pressure in units of 100000 pascal against volume in litres: K (1, 1) to L (7, 5) to M (7, 1) to N (1, 3) and back to K; the lines KL and MN cross at 3 litres"
+    },
+    {
+     "t": "$1.0\\ \\text{mol}$ of argon ($C_v = \\tfrac{3}{2}R$) at $300\\ \\text{K}$ expands so that its pressure is always proportional to its volume, until its volume has doubled. How much heat does it take in, in kJ? Give one decimal place. ($R = 8.31\\ \\text{J mol}^{-1}\\ \\text{K}^{-1}$)",
+     "n": 15.0,
+     "u": "kJ",
+     "k": "2*8.31*900/1000",
+     "e": "$P\\propto V$, so $T\\propto PV\\propto V^2$: the final temperature is $1200\\ \\text{K}$. $\\Delta U = 1.5\\times8.31\\times900 = 11.2\\ \\text{kJ}$. The work is the area of a trapezium, $\\tfrac{1}{2}(P_2V_2-P_1V_1) = \\tfrac{1}{2}R\\,\\Delta T = 3.7\\ \\text{kJ}$. So $Q = 15.0\\ \\text{kJ}$. ($C = 2R$ here.)",
+     "tol": 0.06
+    },
+    {
+     "t": "One mole of helium ($C_v = \\tfrac{3}{2}R$) needs $249.3\\ \\text{J}$ of heat to get $10\\ \\text{K}$ warmer in a process $PV^x$ = constant. What is $x$? ($R = 8.31\\ \\text{J mol}^{-1}\\ \\text{K}^{-1}$)",
+     "o": [
+      "$\\tfrac{1}{3}$",
+      "$\\tfrac{2}{3}$",
+      "$0$",
+      "$-1$"
+     ],
+     "e": "$C = 24.93\\ \\text{J mol}^{-1}\\ \\text{K}^{-1} = 3R$. From $C = C_v+\\dfrac{R}{1-x}$: $\\dfrac{1}{1-x} = 1.5$, so $1-x = \\tfrac{2}{3}$ and $x = \\tfrac{1}{3}$. Check the others: $x = 0$ would give $2.5R$, $x = -1$ gives $2R$, $x = \\tfrac{2}{3}$ gives $4.5R$."
+    },
+    {
+     "t": "Helium ($\\gamma = \\tfrac{5}{3}$) at $300\\ \\text{K}$ fills a quarter of an insulated box. The rest is empty. The partition is pulled out and the gas spreads. Then a piston slowly pushes all the gas back into the first quarter. What is its final temperature? Give a whole number. ($4^{2/3} = 2.52$)",
+     "n": 756,
+     "u": "K",
+     "k": "300*4**(2/3)",
+     "e": "Free expansion: $Q = 0$ and $W = 0$, so $T$ stays $300\\ \\text{K}$ at $4$ times the volume. The slow push is adiabatic and quasi-static: $T = 300\\times4^{2/3} = 756\\ \\text{K}$. The work done by the piston stays in the gas. The free expansion can't be undone for nothing.",
+     "tol": 1
+    },
+    {
+     "t": "Reversible engine A takes in heat at $600\\ \\text{K}$ and has the efficiency $40\\%$. All its waste heat goes into reversible engine B, which has the efficiency $25\\%$. At which temperature does B give out its waste heat?",
+     "n": 270,
+     "u": "K",
+     "k": "600*(1-0.4)*(1-0.25)",
+     "e": "A gives out its heat at $T_m = 600\\times(1-0.40) = 360\\ \\text{K}$. B takes heat in at this temperature: $T_2 = 360\\times(1-0.25) = 270\\ \\text{K}$. The pair has $1-0.60\\times0.75 = 55\\%$, not $65\\%$."
+    },
+    {
+     "t": "A machine makes $2.0\\ \\text{kg}$ of ice at $0\\ ^\\circ\\text{C}$ from water at $0\\ ^\\circ\\text{C}$. It gives out its heat to a room at $27\\ ^\\circ\\text{C}$. What is the least work it needs, in kJ? Give one decimal place. ($L_f = 3.33\\times10^5\\ \\text{J kg}^{-1}$, $0\\ ^\\circ\\text{C} = 273\\ \\text{K}$)",
+     "n": 65.9,
+     "u": "kJ",
+     "k": "2.0*3.33e5*27/273/1000",
+     "e": "Heat to take out: $Q_2 = 2.0\\times3.33\\times10^5 = 666\\ \\text{kJ}$. The best machine is a Carnot refrigerator: $W = Q_2\\,\\dfrac{T_1-T_2}{T_2} = 666\\times\\dfrac{27}{273} = 65.9\\ \\text{kJ}$. All the heat is taken out at one temperature, $273\\ \\text{K}$, so the formula fits.",
+     "tol": 0.15
+    },
+    {
+     "t": "An ideal gas expands quasi-statically from one state to twice its volume: once isobarically, once isothermally, once adiabatically. Which are true? Tick all.",
+     "o": [
+      "The final temperature is highest in the isobaric expansion.",
+      "The internal energy falls in the adiabatic expansion.",
+      "The isobaric expansion takes in more heat than the isothermal one.",
+      "The adiabatic expansion does the most work."
+     ],
+     "e": "Isobaric: $T$ doubles, the highest final temperature. Adiabatic: the gas pays for the work itself, so $U$ falls. Heat: isobaric needs $\\mu C_pT_0$, which is at least $2.5\\,\\mu RT_0$, isothermal only $0.69\\,\\mu RT_0$. The work is the area under the curve. The adiabat is the lowest curve, so its work is the <b>least</b>.",
+     "m": 3
+    },
+    {
+     "t": "The pressure of air ($\\gamma = 1.4$) is raised very quickly by $1.0\\%$. By about how much does its absolute temperature rise?",
+     "o": [
+      "$0.29\\%$",
+      "$0.71\\%$",
+      "$1.0\\%$",
+      "$1.4\\%$"
+     ],
+     "e": "The change is adiabatic: $T\\propto P^{(\\gamma-1)/\\gamma} = P^{2/7}$. For small changes, $\\dfrac{\\Delta T}{T} = \\dfrac{2}{7}\\,\\dfrac{\\Delta P}{P} = 0.29\\%$. Meanwhile $V$ shrinks by $\\dfrac{1.0}{1.4} = 0.71\\%$. Check with the gas law: $1.0-0.71 = 0.29$."
+    },
+    {
+     "t": "Nitrogen ($C_p = \\tfrac{7}{2}R$) is in an upright insulated cylinder under a free piston of area $100\\ \\text{cm}^2$. The piston and the air above it keep the pressure at $2.0\\times10^5\\ \\text{Pa}$. A heater inside slowly gives the gas $1400\\ \\text{J}$. By how many centimetres does the piston rise?",
+     "n": 20,
+     "u": "cm",
+     "k": "1400*2/7/(2.0e5*0.010)*100",
+     "e": "At constant pressure $\\dfrac{W}{Q} = \\dfrac{R}{C_p} = \\dfrac{2}{7}$, so $W = 400\\ \\text{J}$. The force of the gas on the piston is $PA = 2.0\\times10^5\\times0.010 = 2000\\ \\text{N}$. So the piston rises by $\\dfrac{400}{2000} = 0.20\\ \\text{m} = 20\\ \\text{cm}$. Neither the amount of gas nor its temperature is needed."
+    }
+   ]
+  },
+  {
+   "q": [
+    {
+     "t": "<b>(Advanced)</b> An upright insulated cylinder stands in a vacuum. A heavy piston, free to move without friction, holds $1\\ \\text{mol}$ of helium ($C_v = \\tfrac{3}{2}R$) in it. A sack with the same mass as the piston is put on it at once. The piston drops and comes to rest. Then the sack is taken off at once, and the piston comes to rest again. No heat goes into the cylinder or the piston. By how many percent is the piston now higher above the bottom than at the very start?",
+     "n": 12,
+     "u": "%",
+     "k": "100*((1.5*1.4+0.5*1.4)/2.5-1)",
+     "e": "Both steps are sudden, so $PV^\\gamma$ may not be used, only the first law with the constant pressure of the load. Take $T_0 = 1$ and measure $PV$ in units of $RT_0$. <b>Sack on:</b> the pressure of the load is $2P_0$. $\\tfrac{3}{2}(T_1-1) = 2P_0(V_0-V_1) = 2-T_1$, because $2P_0V_1 = T_1$. So $T_1 = 1.4$. <b>Sack off:</b> now $P_0$. $\\tfrac{3}{2}(1.4-T_2) = P_0(V_2-V_1) = T_2-0.7$. So $T_2 = \\dfrac{2.8}{2.5} = 1.12$. The pressure is $P_0$ again, so $V$ is $1.12$ times as large: $12\\%$ higher. Where does the energy come from? The sack was put on at the height $h_0$ and taken off at $0.7\\,h_0$, so it lost $0.30\\,RT_0$ of potential energy. $0.18\\,RT_0$ of this is in the hotter gas, and $0.12\\,RT_0$ has raised the piston."
+    },
+    {
+     "t": "<b>(Advanced)</b> In a slow process the volume of $1\\ \\text{mol}$ of helium ($C_v = \\tfrac{3}{2}R$) grows by $4.0\\%$ while its absolute temperature <b>falls</b> by $1.0\\%$. Which are true? Tick all. (Treat the changes as small.)",
+     "o": [
+      "The gas takes in heat.",
+      "The pressure falls by about $5\\%$.",
+      "Heat pays for $\\tfrac{5}{8}$ of the work, and the internal energy for the rest.",
+      "Nitrogen ($C_v = \\tfrac{5}{2}R$) with the same changes of $V$ and $T$ would give out heat."
+     ],
+     "e": "Gas law: $\\dfrac{\\Delta P}{P} = -1.0\\%-4.0\\% = -5.0\\%$. In units of $RT$: $W = P\\,\\Delta V = 0.040$ and $\\Delta U = \\tfrac{3}{2}\\times(-0.010) = -0.015$. So $Q = +0.025$: heat goes <b>in</b> although the gas gets colder, and $\\dfrac{0.025}{0.040} = \\tfrac{5}{8}$ of the work is paid by it. For nitrogen, $\\Delta U = \\tfrac{5}{2}\\times(-0.010) = -0.025$ and $Q = +0.015$: still in, not out.",
+     "m": 3
+    },
+    {
+     "t": "<b>(Advanced)</b> To which depth has the vessel sunk when its gas has $350\\ \\text{K}$? Give one decimal place in metres. ($1.25^{3.5} = 2.18$)",
+     "n": 11.8,
+     "u": "m",
+     "k": "(1.25**3.5-1)*1.0e5/1.0e4",
+     "e": "<b>Gas:</b> adiabatic and quasi-static, so $T\\propto P^{(\\gamma-1)/\\gamma} = P^{2/7}$. $T$ grows by the factor $\\dfrac{350}{280} = 1.25$, so $P$ grows by $1.25^{7/2} = 2.18$. <b>Water:</b> the light piston passes on the pressure of the water, $P = P_0+\\rho gh$. So $h = \\dfrac{1.18\\times1.0\\times10^5}{1.0\\times10^4} = 11.8\\ \\text{m}$.",
+     "tol": 0.1,
+     "p": "A small vessel holds $1.0\\ \\text{mol}$ of nitrogen ($\\gamma = 1.4$, $C_p = \\tfrac72R$). A light piston that moves without friction closes it, so the gas always has the pressure of the water around it. At the surface the gas has $280\\ \\text{K}$, like all the water of the lake. <b>Step 1:</b> a weight pulls the vessel down on a rope, too fast for heat to flow, but the gas stays quasi-static. <b>Step 2:</b> it stops when the gas has reached $350\\ \\text{K}$, and waits there until the gas has $280\\ \\text{K}$ again. <b>Step 3:</b> it is pulled up to the surface as fast as it went down. <b>Step 4:</b> it waits at the surface until the gas has $280\\ \\text{K}$ again. (Pressure of the air $1.0\\times10^5\\ \\text{Pa}$, $\\rho g = 1.0\\times10^4\\ \\text{N m}^{-3}$ for the water, $R = 8.31\\ \\text{J mol}^{-1}\\ \\text{K}^{-1}$. The water pressure is the same all round the small vessel.)",
+     "pn": 3
+    },
+    {
+     "t": "<b>(Advanced)</b> The vessel and its weight hang on the rope at rest during step 2. By how many newtons does the pull in the rope grow while the gas cools? Give a whole number.",
+     "n": 27,
+     "u": "N",
+     "k": "1.0e4*8.31*70/(1.0e5*1.25**3.5)",
+     "e": "The pressure stays $2.18\\times10^5\\ \\text{Pa}$, so the gas shrinks by $\\Delta V = \\dfrac{\\mu R\\,\\Delta T}{P} = \\dfrac{8.31\\times70}{2.18\\times10^5} = 2.66\\times10^{-3}\\ \\text{m}^3$. The vessel pushes away less water, so the upthrust falls by $\\rho g\\,\\Delta V = 1.0\\times10^4\\times2.66\\times10^{-3} = 27\\ \\text{N}$. The weight is the same, so the rope must pull $27\\ \\text{N}$ more.",
+     "tol": 0.5
+    },
+    {
+     "t": "<b>(Advanced)</b> How much net work does the water (with the air above it) do on the gas in all four steps together? Give a whole number of joules.",
+     "n": 407,
+     "u": "J",
+     "k": "3.5*8.31*((350-280)-(280-280/1.25))",
+     "e": "The gas is back in its first state, so $\\Delta U = 0$: the net work done on it equals the net heat that it gives out. Heat flows only in steps 2 and 4, both at constant pressure. Step 2: $C_p\\times70 = 29.1\\times70 = 2036\\ \\text{J}$ out. In step 3 the pressure falls by the same factor $2.18$, so $T$ falls by the factor $1.25$: $280\\to224\\ \\text{K}$. Step 4: $C_p\\times56 = 1629\\ \\text{J}$ in. Net: $2036-1629 = 407\\ \\text{J}$. The lake ends up with this energy as heat, so somebody must pay for it with the rope.",
+     "tol": 2
+    },
+    {
+     "t": "<b>(Advanced)</b> The graph shows the internal energy $U$ of a fixed amount of helium ($C_v = \\tfrac{3}{2}R$) against its volume $V$ during a slow process from A to B. Which are true? Tick all. ($\\ln3 = 1.10$)",
+     "o": [
+      "The gas does about $1.6\\,U_0$ of work.",
+      "In the end the temperature is one third of what it was.",
+      "The gas takes in heat until its volume is $1.6\\,V_0$ and gives out heat after that.",
+      "In the whole process the gas takes in more heat than it gives out."
+     ],
+     "e": "For helium $U = \\tfrac{3}{2}PV$, so $P = \\dfrac{2U}{3V}$. With $v = \\dfrac{V}{V_0}$ the line is $U = (4-v)U_0$. $T\\propto U$ falls to one third. Work: $W = \\tfrac{2}{3}U_0\\displaystyle\\int_1^3\\left(\\dfrac{4}{v}-1\\right)dv = \\tfrac{2}{3}(4\\ln3-2)U_0 = 1.60\\,U_0$. Heat in all: $Q = -2U_0+1.60\\,U_0 = -0.40\\,U_0$, so on the whole heat goes <b>out</b>. For a small step $dQ = dU+P\\,dV = \\left[-1+\\tfrac{2}{3}\\left(\\dfrac{4}{v}-1\\right)\\right]U_0\\,dv$. It is positive while $\\dfrac{8}{3v}>\\dfrac{5}{3}$, that is up to $v = 1.6$.",
+     "m": 3,
+     "img": "assets/img/class11/physics/11/test_uv.svg",
+     "alt": "Internal energy against volume: a straight line from A at V0 and 3 U0 down to B at 3 V0 and U0"
+    },
+    {
+     "t": "<b>(Advanced)</b> A rigid tank with insulated walls is empty. The air outside is at $300\\ \\text{K}$ and $1.00\\ \\text{atm}$. The tap is opened until air stops rushing in, and is then closed. The tank slowly cools to $300\\ \\text{K}$ through its walls, which are not perfect. Then the tap is opened and closed again in the same way, and again the tank cools to $300\\ \\text{K}$. What is the pressure in it now, in atm? Give two decimal places. (Air: $\\gamma = 1.40$. While the tap is open no heat passes through the walls.)",
+     "n": 0.92,
+     "u": "atm",
+     "k": "1/1.4+(1-1/1.4)/1.4",
+     "e": "The air outside pushes $\\Delta\\mu$ moles in. It does the work $P_0V_{\\text{out}} = \\Delta\\mu\\,RT_0$ on them, and they bring the energy $\\Delta\\mu\\,C_vT_0$. So the tank gains $\\Delta\\mu\\,C_pT_0$. The energy of the air in a volume $V$ is $\\dfrac{PV}{\\gamma-1}$. So a rise from $P$ to $P_0$ needs $\\dfrac{(P_0-P)V}{\\gamma-1} = \\dfrac{\\gamma}{\\gamma-1}\\,\\Delta\\mu\\,RT_0$, and $\\Delta\\mu\\,RT_0 = \\dfrac{(P_0-P)V}{\\gamma}$. After cooling to $T_0$, the pressure counts the moles. First time, from $P = 0$: $\\dfrac{1}{1.40} = 0.714\\ \\text{atm}$. Second time: $0.714+\\dfrac{1-0.714}{1.40} = 0.918\\ \\text{atm}$.",
+     "tol": 0.006
+    },
+    {
+     "t": "<b>(Advanced)</b> Two rigid tanks are insulated from the surroundings and from each other. Tank X (volume $V$) holds helium ($\\gamma = \\tfrac53$) at $6.0\\ \\text{atm}$ and $360\\ \\text{K}$. Tank Y (volume $2V$) holds helium at $1.0\\ \\text{atm}$ and $240\\ \\text{K}$. A thin tube with a tap joins them. The tap is opened a little, and it is closed at the moment when the pressures are equal. The gas that stays in X expands slowly and takes no heat. The gas in Y then mixes until it has one temperature. What is this temperature? Give a whole number. ($\\left(\\tfrac49\\right)^{0.4} = 0.723$)",
+     "n": 361,
+     "u": "K",
+     "k": "(8/3*2)/(2/240+6/360-(8/3)/(360*(4/9)**0.4))",
+     "e": "<b>Energy:</b> both tanks together exchange no heat and no work, so $\\tfrac32PV$ adds up: $P(V+2V) = 6.0V+1.0\\times2V$, and $P = \\tfrac83\\ \\text{atm}$. <b>Gas that stays in X:</b> adiabatic, from $6$ to $\\tfrac83\\ \\text{atm}$: $T_X = 360\\times\\left(\\tfrac49\\right)^{0.4} = 260\\ \\text{K}$. <b>Moles</b> as $\\dfrac{PV}{T}$, in units of $\\dfrac{\\text{atm}\\cdot V}{R\\cdot\\text{K}}$: X had $\\dfrac{6}{360} = 0.01667$ and keeps $\\dfrac{8/3}{260.3} = 0.01025$. So $0.00642$ go over. Y had $\\dfrac{2}{240} = 0.00833$ and now has $0.01475$. $T_Y = \\dfrac{\\tfrac83\\times2}{0.01475} = 361\\ \\text{K}$. This is even more than X had at first: the gas in X did work to push the rest over.",
+     "tol": 2
+    },
+    {
+     "t": "<b>(Advanced)</b> A reversible refrigerator freezes $2.0\\ \\text{kg}$ of water that is already at $273\\ \\text{K}$. It gives out its heat to an insulated tank with $20\\ \\text{kg}$ of water, which is at $300\\ \\text{K}$ in the beginning. By how many kelvin does the tank warm up? Give one decimal place. ($L_f = 3.33\\times10^5\\ \\text{J kg}^{-1}$, $s = 4190\\ \\text{J kg}^{-1}\\ \\text{K}^{-1}$, $e^{0.0291} = 1.0295$)",
+     "n": 8.9,
+     "u": "K",
+     "k": "300*(math.exp(2.0*3.33e5/(273*20*4190))-1)",
+     "e": "The temperature $T$ of the tank rises, so take small steps. In each step the machine is a Carnot refrigerator between $273\\ \\text{K}$ and $T$: $\\dfrac{dQ_1}{T} = \\dfrac{dQ_2}{273}$. The tank takes $dQ_1 = ms\\,dT$. Add up all steps: $ms\\ln\\dfrac{T}{300} = \\dfrac{Q_2}{273}$. <b>Freezing:</b> $Q_2 = 2.0\\times3.33\\times10^5 = 6.66\\times10^5\\ \\text{J}$. So $\\ln\\dfrac{T}{300} = \\dfrac{6.66\\times10^5}{273\\times20\\times4190} = 0.0291$ and $T = 300\\times1.0295 = 308.9\\ \\text{K}$: the tank warms by $8.9\\ \\text{K}$. The heat of freezing alone would warm it by only $7.9\\ \\text{K}$. The rest is the work of the motor.",
+     "tol": 0.1
+    },
+    {
+     "t": "<b>(Advanced)</b> Heat reaches an engine from a furnace at $900\\ \\text{K}$ through a wall that lets through $10\\ \\text{W}$ for each kelvin of difference. Behind the wall the engine takes in this heat at the temperature $T$. It is reversible and gives out its waste heat at $400\\ \\text{K}$. $T$ can be chosen by the speed at which the engine runs. What is the greatest power the engine can have, in watts?",
+     "n": 1000,
+     "u": "W",
+     "k": "10*(900-600)*(1-400/600)",
+     "e": "Conduction: the heat current is $H = 10(900-T)$. A reversible engine turns the part $1-\\dfrac{400}{T}$ into work. So the power is $10(900-T)\\left(1-\\dfrac{400}{T}\\right) = 10\\left(1300-T-\\dfrac{900\\times400}{T}\\right)$. It is greatest when $T+\\dfrac{360000}{T}$ is least. The derivative $1-\\dfrac{360000}{T^2}$ is zero at $T = 600\\ \\text{K}$. Then $H = 3000\\ \\text{W}$, $\\eta = \\tfrac{1}{3}$ and the power is $1000\\ \\text{W}$. With $T$ near $900\\ \\text{K}$ the efficiency would be better, but hardly any heat would flow."
+    }
+   ]
+  }
+ ]
+}

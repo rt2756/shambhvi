@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 348" width="576" height="348" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<line x1="92.3" y1="49.6" x2="416.3" y2="49.6" stroke="#78909c" stroke-width="1.2" stroke-linecap="round"/>
+<circle cx="404.3" cy="49.6" r="9" fill="#ffe0b2" stroke="#263238" stroke-width="2"/>
+<text x="42.3" y="54.9" font-size="15" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan font-style="italic">t</tspan><tspan> = 0</tspan></text>
+<line x1="92.3" y1="83.6" x2="416.3" y2="83.6" stroke="#78909c" stroke-width="1.2" stroke-linecap="round"/>
+<circle cx="360.4" cy="83.6" r="9" fill="#ffe0b2" stroke="#263238" stroke-width="2"/>
+<text x="42.3" y="88.8" font-size="15" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan font-style="italic">t</tspan><tspan> = </tspan><tspan font-style="italic">T</tspan><tspan>/8</tspan></text>
+<line x1="360.4" y1="70.6" x2="332.8" y2="70.6" stroke="#2e7d32" stroke-width="2.2" stroke-linecap="round"/>
+<polygon points="326.4,70.6 334.4,74.0 334.4,67.2" fill="#2e7d32"/>
+<line x1="92.3" y1="117.6" x2="416.3" y2="117.6" stroke="#78909c" stroke-width="1.2" stroke-linecap="round"/>
+<circle cx="254.3" cy="117.6" r="9" fill="#ffe0b2" stroke="#263238" stroke-width="2"/>
+<text x="42.3" y="122.8" font-size="15" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan font-style="italic">t</tspan><tspan> = </tspan><tspan font-style="italic">T</tspan><tspan>/4</tspan></text>
+<line x1="254.3" y1="104.6" x2="212.7" y2="104.6" stroke="#2e7d32" stroke-width="2.2" stroke-linecap="round"/>
+<polygon points="206.3,104.6 214.3,108.0 214.3,101.2" fill="#2e7d32"/>
+<line x1="92.3" y1="151.6" x2="416.3" y2="151.6" stroke="#78909c" stroke-width="1.2" stroke-linecap="round"/>
+<circle cx="148.2" cy="151.6" r="9" fill="#ffe0b2" stroke="#263238" stroke-width="2"/>
+<text x="42.3" y="156.8" font-size="15" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan font-style="italic">t</tspan><tspan> = 3</tspan><tspan font-style="italic">T</tspan><tspan>/8</tspan></text>
+<line x1="148.2" y1="138.6" x2="120.7" y2="138.6" stroke="#2e7d32" stroke-width="2.2" stroke-linecap="round"/>
+<polygon points="114.3,138.6 122.3,142.0 122.3,135.2" fill="#2e7d32"/>
+<line x1="92.3" y1="185.6" x2="416.3" y2="185.6" stroke="#78909c" stroke-width="1.2" stroke-linecap="round"/>
+<circle cx="104.3" cy="185.6" r="9" fill="#ffe0b2" stroke="#263238" stroke-width="2"/>
+<text x="42.3" y="190.8" font-size="15" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan font-style="italic">t</tspan><tspan> = </tspan><tspan font-style="italic">T</tspan><tspan>/2</tspan></text>
+<line x1="92.3" y1="219.6" x2="416.3" y2="219.6" stroke="#78909c" stroke-width="1.2" stroke-linecap="round"/>
+<circle cx="148.2" cy="219.6" r="9" fill="#ffe0b2" stroke="#263238" stroke-width="2"/>
+<text x="42.3" y="224.8" font-size="15" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan font-style="italic">t</tspan><tspan> = 5</tspan><tspan font-style="italic">T</tspan><tspan>/8</tspan></text>
+<line x1="148.2" y1="206.6" x2="175.8" y2="206.6" stroke="#2e7d32" stroke-width="2.2" stroke-linecap="round"/>
+<polygon points="182.2,206.6 174.2,203.2 174.2,210.0" fill="#2e7d32"/>
+<line x1="92.3" y1="253.6" x2="416.3" y2="253.6" stroke="#78909c" stroke-width="1.2" stroke-linecap="round"/>
+<circle cx="254.3" cy="253.6" r="9" fill="#ffe0b2" stroke="#263238" stroke-width="2"/>
+<text x="42.3" y="258.9" font-size="15" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan font-style="italic">t</tspan><tspan> = 3</tspan><tspan font-style="italic">T</tspan><tspan>/4</tspan></text>
+<line x1="254.3" y1="240.6" x2="295.9" y2="240.6" stroke="#2e7d32" stroke-width="2.2" stroke-linecap="round"/>
+<polygon points="302.3,240.6 294.3,237.2 294.3,244.0" fill="#2e7d32"/>
+<line x1="92.3" y1="287.6" x2="416.3" y2="287.6" stroke="#78909c" stroke-width="1.2" stroke-linecap="round"/>
+<circle cx="360.4" cy="287.6" r="9" fill="#ffe0b2" stroke="#263238" stroke-width="2"/>
+<text x="42.3" y="292.9" font-size="15" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan font-style="italic">t</tspan><tspan> = 7</tspan><tspan font-style="italic">T</tspan><tspan>/8</tspan></text>
+<line x1="360.4" y1="274.6" x2="387.9" y2="274.6" stroke="#2e7d32" stroke-width="2.2" stroke-linecap="round"/>
+<polygon points="394.3,274.6 386.3,271.2 386.3,278.0" fill="#2e7d32"/>
+<line x1="92.3" y1="321.6" x2="416.3" y2="321.6" stroke="#78909c" stroke-width="1.2" stroke-linecap="round"/>
+<circle cx="404.3" cy="321.6" r="9" fill="#ffe0b2" stroke="#263238" stroke-width="2"/>
+<text x="42.3" y="326.9" font-size="15" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan font-style="italic">t</tspan><tspan> = </tspan><tspan font-style="italic">T</tspan></text>
+<line x1="104.3" y1="35.6" x2="104.3" y2="335.6" stroke="#78909c" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="4 5"/>
+<text x="104.3" y="27.2" font-size="16" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>–</tspan><tspan font-style="italic">A</tspan></text>
+<line x1="254.3" y1="35.6" x2="254.3" y2="335.6" stroke="#78909c" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="4 5"/>
+<text x="254.3" y="27.2" font-size="16" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>0</tspan></text>
+<line x1="404.3" y1="35.6" x2="404.3" y2="335.6" stroke="#78909c" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="4 5"/>
+<text x="404.3" y="27.2" font-size="16" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan font-style="italic">A</tspan></text>
+<text x="444.3" y="89.2" font-size="16" fill="#2e7d32" text-anchor="start" xml:space="preserve"><tspan>green: velocity</tspan></text>
+</svg>

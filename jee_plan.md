@@ -6,11 +6,11 @@ first unticked item under *Progress*. Tick it when done, with the date, and add 
 
 ## Resume here (written 2026-12-22, for a new main session)
 
-**State.** Rounds 1, 2 and 3 are written, reviewed and corrected. Nothing is running and nothing is scheduled.
+**State.** Rounds 1 to 4 are written, reviewed and corrected. Nothing is running and nothing is scheduled.
 
 **Next**
-1. Round 4 is **proposed** below (table and points in *D. Full run*). **Wait for the user's go-ahead**, then run it as described here.
-2. After round 4: propose round 5 in the same way.
+1. Round 5 is **proposed** below (table and points in *D. Full run*). **Wait for the user's go-ahead**, then run it as described here.
+2. After round 5: propose round 6 in the same way.
 
 **How a round runs.** You are the orchestrator.
 1. *Before:* call `get_usage`. Work in a worktree of an up-to-date `main`. Run `preview_start` with the name `static` (port 8000).
@@ -24,7 +24,8 @@ first unticked item under *Progress*. Tick it when done, with the date, and add 
    Copy `tools/jee_reviewer.md` there as `REVIEWER.md`, and start one general-purpose agent. Tell it the TAG, the folder, the repo root, the two file
    names, and what to look at hardest in that chapter. Save the report in `tmp/jee-progress/reviews/`.
 5. *Look at the figures yourself:* `tools/fig-sheet.html?dir=class11/physics/7&s=0` (then s=1, 2, ...), desktop size only.
-6. *Fix:* send the findings to the session that wrote the chapter, or make small corrections yourself, which costs less. Check each finding first; a
+6. *Fix:* write the checked findings to `tmp/jee-progress/fixes/fixes_TAG.md`; the children look there after each chapter. A child whose turn has ended
+   needs a message. Or make small corrections yourself, which costs less. Check each finding first; a
    reviewer can be wrong. **Solve every replaced test question yourself.**
 7. *Finish:* all checks of §9, whole class in `render-check.html?only=class11/`, tick this plan, stage, show the list and **ask before commit and push, each time**.
    Then switch Remote Control off and archive the children.
@@ -43,10 +44,10 @@ The books are in `/Users/ranjeet/Downloads/shambhvi/ncert_books/`.
 | A. Plan, decisions, source books | ✅ done 2026-12-15 |
 | B. Site setup | ✅ done 2026-12-15 |
 | C. Three sample chapters, then the user's approval | ✅ done 2026-12-15 |
-| D. Full run: the other 84 chapters, in rounds | 🔄 rounds 1, 2 and 3 done, 2026-12-22; round 4 proposed |
+| D. Full run: the other 84 chapters, in rounds | 🔄 rounds 1 to 4 done, 2026-12-22; round 5 proposed |
 | E. Mock papers (about 5 Main, 3 Advanced) | ⬜ later |
 
-Chapters finished: **30 of 87** (74 NCERT + 13 JEE-only).
+Chapters finished: **39 of 87** (74 NCERT + 13 JEE-only).
 
 ### B. Site setup
 - [x] Copy brought up to date with `main` (71 commits)
@@ -75,7 +76,23 @@ A session takes about three chapters, so one usage limit doesn't cut off too muc
 | 1 | Class 11: 1, 2, 4 | Class 11: 1, 2, 3 | Class 11: 1, 2, 5 | ✅ 2026-12-16. All 9 blind-reviewed (360 of 360 test answers match; reports in `tmp/jee-progress/reviews/`), fixed, rechecked and committed; sessions archived |
 | 2 | Class 11: 5, 6, 7 | Class 11: 4, 6, 7 | Class 11: 6, 7, ★10 | ✅ 2026-12-22. All 9 blind-reviewed (360 of 360 test answers match), fixed and rechecked; sessions archived |
 | 3 | Class 11: 8; class 12: 1, 3 | Class 11: 8, 9, 10 | Class 12: 1, 2, 3 | ✅ 2026-12-22. All 9 blind-reviewed (360 of 360 test answers match), fixed and rechecked |
-| 4 | Class 11: 3; class 12: 4, 12 | Class 11: 11, 12, 13 | Class 11: 3; class 12: ★13, ★14 | ⬜ **proposed 2026-12-22, waits for the user's go-ahead** |
+| 4 | Class 11: 3; class 12: 4, 12 | Class 11: 11, 12, 13 | Class 11: 3; class 12: ★13, ★14 | ✅ 2026-12-22. All 9 blind-reviewed (360 of 360 test answers match), fixed and rechecked |
+| 5 | Class 11: 9, 11; class 12: 2 | Class 11: 14, ★15; class 12: 1 | Class 11: 4; class 12: 4, 5 | ⬜ **proposed 2026-12-22, waits for the user's go-ahead** |
+
+**Round 5, points for each chapter** (besides §9). It finishes Trigonometry, Coordinate geometry, Mechanics, and Oscillations and waves.
+- **Maths 2 Inverse Trigonometric Functions (class 12):** principal value branches, each with its reason; when sin⁻¹(sin x) = x fails; conditions of every sum formula.
+  Link to class 12 Ch 1 (inverse functions) and class 11 Ch 3.
+- **Maths 9 Straight Lines (class 11):** the current book has less than JEE needs: check both syllabus PDFs for families of lines, bisectors, reflection and the
+  centres of a triangle. Upright lines have no slope: say so in each rule. Conic Sections (Ch 10) is already written: match its notation.
+- **Maths 11 Three-Dimensional Geometry (class 11):** short in the book. Leave lines and planes to class 12 Ch 11.
+- **Physics 14 Waves:** match the phase and sign convention of Ch 13. Beats, standing waves, end correction. The Doppler effect is named only by Advanced. Speed of sound uses γ
+  from Ch 11 and 12.
+- **Physics ★15 Experimental skills (class 11):** list the experiments of both PDFs first. Link to Ch 1 for errors, to Ch 13 (A² against t), and to Ch 8, 9, 10 and 14; don't
+  repeat them. There is no NCERT chapter, so settle the source of the exercises first.
+- **Physics 1 Electric Charges and Fields (class 12):** vectors and signs in every force; symmetry stated before each use of Gauss's law; field lines drawn to scale.
+- **Chemistry 4 Chemical Bonding (class 11):** match Ch 3 on electronegativity and radii. Shapes from VSEPR and their limits; molecular orbital order changes after N₂.
+- **Chemistry 4 d- and f-Block (class 12):** a source for every value; exceptions with reasons (Cr, Cu, Zr and Hf). Match Ch 3 on 4f and 5d shielding.
+- **Chemistry 5 Coordination Compounds (class 12):** current IUPAC names; isomers drawn and counted by script; crystal field splitting with its limits.
 
 **Round 4, points for each chapter** (besides §9). It finishes Algebra, Heat and Physical Chemistry.
 - **Maths 4 Determinants (class 12):** link to Matrices (class 12 Ch 3), which leaves determinants to this chapter. Say why each property holds. Systems of
@@ -418,20 +435,20 @@ Numbers are NCERT chapter numbers; ★ = JEE-only chapter. When a chapter is fin
 
 | Subject | Block | Class 11 | Class 12 |
 |---|---|---|---|
-| Maths | Algebra | 1 ✅, 2 ✅, 4 ✅, 5 ✅, 6 ✅, 7 ✅, 8 ✅ | 1 ✅, 3 ✅, 4, 12 |
-| Maths | Trigonometry | 3 | 2 |
+| Maths | Algebra | 1 ✅, 2 ✅, 4 ✅, 5 ✅, 6 ✅, 7 ✅, 8 ✅ | 1 ✅, 3 ✅, 4 ✅, 12 ✅ |
+| Maths | Trigonometry | 3 ✅ | 2 |
 | Maths | Coordinate geometry | 9, 10 ✅ | none |
 | Maths | Calculus | 12 | 5, 6, 7, 8, 9 |
 | Maths | Vectors and 3D | 11 | 10, 11 |
 | Maths | Statistics and probability | 13, 14 | 13 |
 | Physics | Mechanics | 1 ✅, 2 ✅, 3 ✅, 4 ✅, 5 ✅, 6 ✅, 7 ✅, 8 ✅, 9 ✅, ★15 | none |
-| Physics | Heat | 10 ✅, 11, 12 | none |
-| Physics | Oscillations and waves | 13, 14 | none |
+| Physics | Heat | 10 ✅, 11 ✅, 12 ✅ | none |
+| Physics | Oscillations and waves | 13 ✅, 14 | none |
 | Physics | Electricity and magnetism | none | 1, 2, 3, 4, 5, 6, 7, 8 |
 | Physics | Optics | none | 9, 10 |
 | Physics | Modern physics | none | 11, 12, 13, 14, ★15 |
-| Chemistry | Physical | 1 ✅, 2 ✅, 5 ✅, 6 ✅, 7 ✅, ★10 ✅ | 1 ✅, 2 ✅, 3 ✅, ★13, ★14 |
-| Chemistry | Inorganic | 3, 4, ★11, ★12, ★13 | 4, 5, ★11, ★15 |
+| Chemistry | Physical | 1 ✅, 2 ✅, 5 ✅, 6 ✅, 7 ✅, ★10 ✅ | 1 ✅, 2 ✅, 3 ✅, ★13 ✅, ★14 ✅ |
+| Chemistry | Inorganic | 3 ✅, 4, ★11, ★12, ★13 | 4, 5, ★11, ★15 |
 | Chemistry | Organic | 8, 9 | 6 ✅, 7, 8, 9, 10, ★12, ★16, ★17 |
 
 ### Later — mock papers
@@ -593,3 +610,15 @@ already running on port 8000 and leave it running. Never call
 - A child session ran `localStorage.clear()` on port 8000 and may have wiped saved answers. §9 now forbids it.
 - Values where our notes differ from the book: water's thermal conductivity is 0.6 W/(m K) (book 0.8), lead's expansion coefficient is 2.9 × 10⁻⁵ K⁻¹ (book 0.29);
   Chemistry 3 exercise 3, the unit of a zero order k is mol L⁻¹ s⁻¹; Exemplar 14, k doesn't change with concentration.
+- 2026-12-22, round 4. All 360 test answers matched, and every changed test question was solved again by the orchestrator. Mistakes to look for:
+  a trend stated for all periods that holds only in some (group 15 to 16, electron gain down a group); a test for the best case that the worst case passes too (corner of a
+  region); "bounded" or another condition missing (value of a slope over a region, elastic bounce, dialysis); a "complete" list of cases that isn't (three planes with |A| = 0);
+  a rule proved only for order 2 and 3; a right fact with a wrong reason (heat capacity of water vapour, thallium, "the bob is at large angles only for a moment");
+  a quantity in a question described loosely, so that the literal reading gives another number; worked examples that are past JEE questions.
+- `check_tests.py` now also refuses "the last system", "the last graph" and so on in explanations of option questions, because the options are shuffled.
+- A reviewer made an empty folder beside the figures, and `check_notes.py` then reported a problem. Tell reviewers to create nothing there.
+- Soft warnings that are fine: Chemistry 3 (class 11), ★13 and ★14, "answers with steps or lists". Many of their exercises are one-line choices.
+- Small fix for later: class 11 Chemistry Ch 2 gives "symmetry" as a reason for the stability of half-filled subshells; Ch 3 says that it is only a name.
+- Bond lengths Br-Br 228 pm and C-Br 194 pm in class 11 Chemistry Ch 3 have no source yet; the notes say "about".
+- Round 4, answers that differ from a book key are listed with reasons in each Done note. Examples: refrigerator 4.5 kJ/s (book 19); Exemplar Linear Programming 16, 17, 22, 31;
+  Exemplar Oscillations: hand taken away 3.5 Hz (key 2.8), platform 885 N lowest and 95 N highest (key reversed), V-tube with sin 45°.

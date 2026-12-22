@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 467 266" width="467" height="266" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<g transform="translate(115.4,35.5)">
+<polygon points="66.5,192.4 123.5,192.4 123.5,25.6 66.5,25.6" fill="#90caf9" fill-opacity="1"/>
+<polygon points="161.5,192.4 218.5,192.4 218.5,121.8 161.5,121.8" fill="#a5d6a7" fill-opacity="1"/>
+<polygon points="256.5,192.4 313.5,192.4 313.5,168.0 256.5,168.0" fill="#ef9a9a" fill-opacity="1"/>
+<line x1="0" y1="192.4" x2="342.0" y2="192.4" stroke="#263238" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="0" y1="192.4" x2="0" y2="0.0" stroke="#263238" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="-5" y1="166.4" x2="0" y2="166.4" stroke="#263238" stroke-width="1.3"/>
+<line x1="-5" y1="114.4" x2="0" y2="114.4" stroke="#263238" stroke-width="1.3"/>
+<line x1="-5" y1="62.4" x2="0" y2="62.4" stroke="#263238" stroke-width="1.3"/>
+<line x1="-5" y1="10.4" x2="0" y2="10.4" stroke="#263238" stroke-width="1.3"/>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="-8.0" y="171.0" font-size="13" fill="#263238" text-anchor="end" xml:space="preserve"><tspan>0.1</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="-8.0" y="119.0" font-size="13" fill="#263238" text-anchor="end" xml:space="preserve"><tspan>1</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="-8.0" y="67.0" font-size="13" fill="#263238" text-anchor="end" xml:space="preserve"><tspan>10</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="-8.0" y="14.9" font-size="13" fill="#263238" text-anchor="end" xml:space="preserve"><tspan>100</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="171.0" y="214.1" font-size="14" fill="#263238" text-anchor="middle" xml:space="preserve"></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="0.0" y="-9.9" font-size="14" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>millimoles needed for 1 L of sol</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="95.0" y="17.8" font-size="14" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>51</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="95.0" y="214.0" font-size="15" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>NaCl</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="190.0" y="114.0" font-size="14" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>0.72</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="190.0" y="214.0" font-size="15" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>MgCl</tspan><tspan font-size="10.8" font-family="Times New Roman, Times, serif" dy="3.0">2</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="285.0" y="160.2" font-size="14" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>0.093</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="285.0" y="214.0" font-size="15" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>AlCl</tspan><tspan font-size="10.8" font-family="Times New Roman, Times, serif" dy="3.0">3</tspan></text>
+</g>
+</svg>

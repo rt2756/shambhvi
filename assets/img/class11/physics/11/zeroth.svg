@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 633 262" width="633" height="262" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<polygon points="12.0,176.0 276.0,176.0 276.0,12.0 12.0,12.0" fill="#d7ccc8" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="24.0,84.0 136.0,84.0 136.0,24.0 24.0,24.0" fill="#e1bee7" fill-opacity="1"/>
+<polygon points="152.0,84.0 264.0,84.0 264.0,24.0 152.0,24.0" fill="#e1bee7" fill-opacity="1"/>
+<polygon points="24.0,164.0 264.0,164.0 264.0,100.0 24.0,100.0" fill="#e1bee7" fill-opacity="1"/>
+<polygon points="24.0,100.0 136.0,100.0 136.0,84.0 24.0,84.0" fill="#e1bee7" fill-opacity="1"/>
+<polygon points="152.0,100.0 264.0,100.0 264.0,84.0 152.0,84.0" fill="#e1bee7" fill-opacity="1"/>
+<polygon points="24.0,94.0 136.0,94.0 136.0,90.0 24.0,90.0" fill="#bf6b3a" fill-opacity="1"/>
+<polygon points="152.0,94.0 264.0,94.0 264.0,90.0 152.0,90.0" fill="#bf6b3a" fill-opacity="1"/>
+<text x="80.0" y="58.0" font-size="17" fill="#263238" text-anchor="middle" xml:space="preserve" font-weight="bold"><tspan>A</tspan></text>
+<text x="208.0" y="58.0" font-size="17" fill="#263238" text-anchor="middle" xml:space="preserve" font-weight="bold"><tspan>B</tspan></text>
+<text x="144.0" y="137.9" font-size="17" fill="#263238" text-anchor="middle" xml:space="preserve" font-weight="bold"><tspan>C</tspan></text>
+<text x="144.0" y="203.6" font-size="16" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>(a) A and B each touch C</tspan></text>
+<polygon points="342.0,176.0 606.0,176.0 606.0,12.0 342.0,12.0" fill="#d7ccc8" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="354.0,84.0 466.0,84.0 466.0,24.0 354.0,24.0" fill="#e1bee7" fill-opacity="1"/>
+<polygon points="482.0,84.0 594.0,84.0 594.0,24.0 482.0,24.0" fill="#e1bee7" fill-opacity="1"/>
+<polygon points="354.0,164.0 594.0,164.0 594.0,100.0 354.0,100.0" fill="#e1bee7" fill-opacity="1"/>
+<polygon points="466.0,84.0 482.0,84.0 482.0,24.0 466.0,24.0" fill="#e1bee7" fill-opacity="1"/>
+<polygon points="472.0,84.0 476.0,84.0 476.0,24.0 472.0,24.0" fill="#bf6b3a" fill-opacity="1"/>
+<text x="410.0" y="58.0" font-size="17" fill="#263238" text-anchor="middle" xml:space="preserve" font-weight="bold"><tspan>A</tspan></text>
+<text x="538.0" y="58.0" font-size="17" fill="#263238" text-anchor="middle" xml:space="preserve" font-weight="bold"><tspan>B</tspan></text>
+<text x="474.0" y="137.9" font-size="17" fill="#263238" text-anchor="middle" xml:space="preserve" font-weight="bold"><tspan>C</tspan></text>
+<text x="474.0" y="203.6" font-size="16" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>(b) now A touches B, and C is shut off</tspan></text>
+<polygon points="24.0,242.0 54.0,242.0 54.0,238.0 24.0,238.0" fill="#bf6b3a" fill-opacity="1"/>
+<text x="62.0" y="245.6" font-size="16" fill="#263238" text-anchor="start" xml:space="preserve"><tspan>diathermic wall</tspan></text>
+<polygon points="224.0,248.0 254.0,248.0 254.0,232.0 224.0,232.0" fill="#d7ccc8" fill-opacity="1"/>
+<text x="262.0" y="245.6" font-size="16" fill="#263238" text-anchor="start" xml:space="preserve"><tspan>adiabatic wall</tspan></text>
+</svg>

@@ -1,0 +1,336 @@
+{
+ "title": "12. Linear Programming",
+ "tests": [
+  {
+   "q": [
+    {
+     "t": "A shop stocks $x$ fans and $y$ lamps. There may not be more than twice as many fans as lamps. Which constraint says this?",
+     "o": [
+      "$x \\le 2y$",
+      "$y \\le 2x$",
+      "$x \\ge 2y$",
+      "$2x \\le y$"
+     ],
+     "e": "Twice the number of lamps is $2y$. The number of fans may be at most this: $x \\le 2y$. Test it: $4$ fans and $2$ lamps are allowed, and $4 \\le 4$ is true. $5$ fans and $2$ lamps are not, and $5 \\le 4$ is false."
+    },
+    {
+     "t": "Which of these is a linear programming problem?",
+     "o": [
+      "Maximise $2x - y$ subject to $x + y \\le 9$, $x \\ge 0$, $y \\ge 0$",
+      "Maximise $xy$ subject to $x + y \\le 9$, $x \\ge 0$, $y \\ge 0$",
+      "Minimise $x + y$ subject to $x^2 + y^2 \\le 9$, $x \\ge 0$, $y \\ge 0$",
+      "Minimise $x^2 + y$ subject to $x + y \\ge 9$, $x \\ge 0$, $y \\ge 0$"
+     ],
+     "e": "Both the function and all constraints must be linear. $xy$ and $x^2 + y$ are not linear functions, and $x^2 + y^2 \\le 9$ is not a linear constraint. A minus sign as in $2x - y$ does no harm."
+    },
+    {
+     "t": "Find the greatest value of $Z = 4x + 5y$ subject to $x + y \\le 6$, $\\;x \\ge 0$, $\\;y \\ge 0$.",
+     "n": 30,
+     "k": "max(0, 4*6, 5*6)",
+     "e": "The region is a triangle with the corners $(0, 0)$, $(6, 0)$, $(0, 6)$. The values of $Z$ there are $0$, $24$ and $30$. The region is bounded, so the largest one is the greatest value."
+    },
+    {
+     "t": "Which constraints, together with $x \\ge 0$ and $y \\ge 0$, give the shaded region?",
+     "o": [
+      "$x + y \\le 6$, $\\;3x + 4y \\ge 12$",
+      "$x + y \\ge 6$, $\\;3x + 4y \\ge 12$",
+      "$x + y \\le 6$, $\\;3x + 4y \\le 12$",
+      "$x + y \\le 6$, $\\;4x + 3y \\ge 12$"
+     ],
+     "img": "assets/img/class12/math/12/test_region.svg",
+     "alt": "A band in the first quarter between a line through (4, 0) and (0, 3) and a line through (6, 0) and (0, 6)",
+     "e": "The upper line goes through $(6, 0)$ and $(0, 6)$: $x + y = 6$. The lower one goes through $(4, 0)$ and $(0, 3)$: $3x + 4y = 12$. Test $(2, 3)$ in the shaded part: $5$ is below $6$, and $6 + 12 = 18$ is above $12$. The line $4x + 3y = 12$ would go through $(3, 0)$ and $(0, 4)$."
+    },
+    {
+     "t": "Which point is a feasible solution of $2x + 3y \\le 12$, $\\;x - y \\ge 1$, $\\;x \\ge 0$, $\\;y \\ge 0$?",
+     "o": [
+      "$(3, 1)$",
+      "$(1, 1)$",
+      "$(4, 2)$",
+      "$(2, 3)$"
+     ],
+     "e": "$(3, 1)$: $6 + 3 = 9 \\le 12$ and $3 - 1 = 2 \\ge 1$. Both hold. $(1, 1)$ has $x - y = 0$. $(4, 2)$ has $2x + 3y = 14$. $(2, 3)$ has $2x + 3y = 13$. A point must satisfy <b>all</b> constraints."
+    },
+    {
+     "t": "Two boundary lines of a region are $x + 2y = 14$ and $3x + y = 17$. They meet at a corner. What is the $y$-coordinate of this corner?",
+     "n": 5,
+     "k": "F(3*14-17, 5)",
+     "e": "Multiply the first equation by $3$: $3x + 6y = 42$. Subtract the second: $5y = 25$, so $y = 5$. Then $x = 14 - 10 = 4$. Check: $12 + 5 = 17$."
+    },
+    {
+     "t": "The corners of a bounded feasible region are $(0, 0)$, $(6, 0)$, $(5, 4)$ and $(0, 5)$. What is the greatest value of $Z = 2x + 7y$?",
+     "n": 38,
+     "k": "max(2*x+7*y for x,y in ((0,0),(6,0),(5,4),(0,5)))",
+     "e": "$Z$ at the corners is $0$, $12$, $10 + 28 = 38$ and $35$. On a bounded region the largest corner value is the greatest value."
+    },
+    {
+     "t": "A bounded region has more than two corners. $Z$ has its greatest value $50$ at exactly two of them, $A$ and $B$. At which points is $Z = 50$?",
+     "o": [
+      "At all points of the segment $AB$",
+      "Only at $A$ and $B$",
+      "Only at $A$, $B$ and the midpoint of $AB$",
+      "At all points of the region"
+     ],
+     "e": "Along a straight path $Z$ changes steadily. From $A$ to $B$ it starts at $50$ and ends at $50$, so it stays $50$ all the way. Nowhere else: all points with $Z = 50$ lie on one line, and the whole region lies on one side of it. It meets the region in a single segment, whose ends are corners. The only corners with $50$ are $A$ and $B$, so the segment is $AB$."
+    },
+    {
+     "t": "Which shape can <b>not</b> be a feasible region of a linear programming problem?",
+     "o": [
+      "A square with a dent in one side",
+      "A triangle",
+      "A strip between two parallel lines that ends at the $y$-axis and goes on for ever to the right",
+      "A single segment"
+     ],
+     "e": "A feasible region is convex: the segment between two of its points stays inside. A dent breaks this. The other shapes are convex. A segment can come from constraints such as $x + y \\le 2$ and $x + y \\ge 2$ together."
+    },
+    {
+     "t": "Which system has <b>no</b> feasible solution?",
+     "o": [
+      "$x + y \\le 2$, $\\;x \\ge 1$, $\\;y \\ge 2$",
+      "$x + y \\le 3$, $\\;x \\ge 1$, $\\;y \\ge 2$",
+      "$x + y \\ge 5$, $\\;x \\le 2$, $\\;y \\le 3$",
+      "$x - y \\ge 4$, $\\;x \\ge 0$, $\\;y \\ge 1$"
+     ],
+     "e": "$x \\ge 1$ and $y \\ge 2$ give $x + y \\ge 3$. That contradicts $x + y \\le 2$. With $x + y \\le 3$ the one point $(1, 2)$ is left. With $x + y \\ge 5$, $x \\le 2$, $y \\le 3$ it is the one point $(2, 3)$. And $(5, 1)$ satisfies the system with $x - y \\ge 4$."
+    }
+   ]
+  },
+  {
+   "q": [
+    {
+     "t": "Find the least value of $Z = 6x + 5y$ subject to $3x + y \\ge 9$, $\\;x + y \\ge 5$, $\\;x \\ge 0$, $\\;y \\ge 0$.",
+     "n": 27,
+     "k": "min(6*x+5*y for x,y in ((0,9),(2,3),(5,0)))",
+     "e": "The lines cross where $2x = 4$, at $(2, 3)$. The corners are $(0, 9)$, $(2, 3)$, $(5, 0)$ with $Z = 45$, $27$, $30$. The region is unbounded, so test $6x + 5y < 27$. But $6x + 5y = \\frac{1}{2}(3x + y) + \\frac{9}{2}(x + y) \\ge \\frac{9}{2} + \\frac{45}{2} = 27$. So $27$ is the least value."
+    },
+    {
+     "t": "The region is $x + y \\ge 4$, $\\;x \\ge 0$, $\\;y \\ge 0$. Which function has a least value on it?",
+     "o": [
+      "$Z = 3x + y$",
+      "$Z = x - y$",
+      "$Z = y - 2x$",
+      "$Z = -x - y$"
+     ],
+     "e": "The region goes on for ever along both axes. $3x + y$ doesn't fall along either of them: $3x + y = 2x + (x + y) \\ge 4$, with equality at $(0, 4)$. $x - y$ falls without end up the $y$-axis. $y - 2x$ and $-x - y$ fall without end along the $x$-axis."
+    },
+    {
+     "t": "A bounded region has the corners $(0, 0)$, $(6, 0)$, $(4, 4)$, $(0, 6)$. $Z = px + qy$ with $p, q > 0$ has its greatest value at both $(4, 4)$ and $(0, 6)$. Which condition holds?",
+     "o": [
+      "$q = 2p$",
+      "$p = 2q$",
+      "$q = 3p$",
+      "$p = q$"
+     ],
+     "e": "Equal values: $4p + 4q = 6q$, so $4p = 2q$ and $q = 2p$. Check that no corner is better: with $q = 2p$ the values are $0$, $6p$, $12p$, $12p$. So these two really are the best."
+    },
+    {
+     "t": "A baker needs $300$ g of flour and $20$ g of butter for a loaf, and $200$ g of flour and $60$ g of butter for a cake. There are $6$ kg of flour and $1.1$ kg of butter. The profit is ₹30 on a loaf and ₹50 on a cake. What is the greatest possible profit, in rupees?",
+     "n": 1050,
+     "k": "max(30*x+50*y for x in range(21) for y in range(19) if 3*x+2*y<=60 and x+3*y<=55)",
+     "u": "₹",
+     "e": "For $x$ loaves and $y$ cakes, in grams: $300x + 200y \\le 6000$, so $3x + 2y \\le 60$. $\\;20x + 60y \\le 1100$, so $x + 3y \\le 55$. The lines cross at $(10, 15)$. $Z = 30x + 50y$ at $(20, 0)$, $(10, 15)$, $\\left(0, \\frac{55}{3}\\right)$ is $600$, $1050$ and about $917$. The best corner has whole coordinates, so it is the best plan."
+    },
+    {
+     "t": "How many corners does the region $x + y \\le 8$, $\\;x \\le 5$, $\\;y \\le 6$, $\\;x \\ge 0$, $\\;y \\ge 0$ have?",
+     "n": 5,
+     "k": "len([(0,0),(5,0),(5,3),(2,6),(0,6)])",
+     "e": "The line $x + y = 8$ cuts one corner off the rectangle $0 \\le x \\le 5$, $0 \\le y \\le 6$, because $5 + 6 = 11$ is more than $8$. The corners are $(0, 0)$, $(5, 0)$, $(5, 3)$, $(2, 6)$, $(0, 6)$: five. The crossings $(8, 0)$ and $(0, 8)$ don't belong to the region."
+    },
+    {
+     "t": "$1 \\le x \\le 5$ and $2 \\le y \\le 6$. By how much is the greatest value of $Z = 4x - 3y$ larger than its least value?",
+     "n": 28,
+     "k": "max(4*x-3*y for x in (1,5) for y in (2,6)) - min(4*x-3*y for x in (1,5) for y in (2,6))",
+     "e": "The coefficient of $y$ is negative. So $Z$ is greatest for the largest $x$ and the <b>smallest</b> $y$: at $(5, 2)$ it is $20 - 6 = 14$. It is least at $(1, 6)$: $4 - 18 = -14$. The difference is $28$."
+    },
+    {
+     "t": "One of the constraints $x + y \\le 5$, $\\;2x + y \\le 8$, $\\;3x + 2y \\le 14$, $\\;x \\ge 0$ can be left out without changing the region. Which one?",
+     "o": [
+      "$3x + 2y \\le 14$",
+      "$x + y \\le 5$",
+      "$2x + y \\le 8$",
+      "$x \\ge 0$"
+     ],
+     "e": "Add $x + y \\le 5$ and $2x + y \\le 8$: $3x + 2y \\le 13$. So $3x + 2y \\le 14$ holds anyway. The others are needed: $(0, 7)$ breaks only $x + y \\le 5$, $(4.5, 0)$ breaks only $2x + y \\le 8$, and $(-1, 0)$ breaks only $x \\ge 0$."
+    },
+    {
+     "t": "$130$ students go on a trip. A large bus has $40$ seats and costs ₹7000. A small bus has $25$ seats and costs ₹4500. What is the least possible cost, in rupees?",
+     "n": 23000,
+     "k": "min(7000*x+4500*y for x in range(9) for y in range(9) if 40*x+25*y>=130)",
+     "u": "₹",
+     "e": "Buses come in whole numbers. For $x$ large buses take the smallest number $y$ of small ones with $40x + 25y \\ge 130$. $x = 0$: $y = 6$, ₹27000. $x = 1$: $y = 4$, ₹25000. $x = 2$: $y = 2$, ₹23000. $x = 3$: $y = 1$, ₹25500. $x = 4$: $y = 0$, ₹28000. The least is ₹23000, and all seats are used."
+    },
+    {
+     "t": "The corners of an <b>unbounded</b> region give $Z = 12$, $5$ and $20$. What is certain?",
+     "o": [
+      "If $Z$ has a greatest value, it is $20$.",
+      "The greatest value of $Z$ is $20$.",
+      "$Z$ has no greatest value.",
+      "The least value of $Z$ is $5$."
+     ],
+     "e": "If a greatest value exists, it is reached at a corner, so it is $20$. But it need not exist: $Z$ may grow without end along an endless edge. The table alone doesn't tell you. The same is true for the least value $5$."
+    },
+    {
+     "t": "Find the greatest value of $Z = x + 3y$ subject to $x + y \\ge 2$, $\\;x + 2y \\le 10$, $\\;y \\le 4$, $\\;x \\ge 0$, $\\;y \\ge 0$.",
+     "n": 14,
+     "k": "max(x+3*y for x,y in ((2,0),(10,0),(2,4),(0,4),(0,2)))",
+     "e": "$x + 2y = 10$ meets $y = 4$ at $(2, 4)$. The corners are $(2, 0)$, $(10, 0)$, $(2, 4)$, $(0, 4)$, $(0, 2)$ with $Z = 2$, $10$, $14$, $12$, $6$. The region is bounded, so $14$ is the greatest value. The crossing $(0, 5)$ breaks $y \\le 4$; its value $15$ doesn't count."
+    }
+   ]
+  },
+  {
+   "q": [
+    {
+     "t": "$a$ and $b$ are real with $1 \\le a + b \\le 4$ and $2 \\le a - b \\le 3$. What is the greatest value of $7a - b$?",
+     "n": 24,
+     "k": "3*4+4*3",
+     "e": "$7a - b = m(a + b) + n(a - b)$ needs $m + n = 7$ and $m - n = -1$: $m = 3$, $n = 4$. Both weights are positive, so $7a - b \\le 3 \\times 4 + 4 \\times 3 = 24$. It is reached for $a + b = 4$, $a - b = 3$, that is, $a = 3.5$ and $b = 0.5$. Separate ranges for $a$ and $b$ would give a larger number that is never reached."
+    },
+    {
+     "t": "How many pairs of natural numbers $(x, y)$ satisfy $2x + 3y \\le 20$?",
+     "n": 27,
+     "k": "sum(1 for x in range(1,30) for y in range(1,30) if 2*x+3*y<=20)",
+     "e": "Natural numbers start at $1$. For each $y$ the number of values of $x$ is the whole part of $\\frac{20 - 3y}{2}$: $y = 1$: $8$; $y = 2$: $7$; $y = 3$: $5$; $y = 4$: $4$; $y = 5$: $2$; $y = 6$: $1$. Together $27$."
+    },
+    {
+     "t": "For how many integers $a$ is $B$ a point with the greatest value of $Z = ax + 3y$ on the shaded region? (Other points may share this value.)",
+     "n": 5,
+     "k": "sum(1 for a in range(-50,50) if 4*a+12 >= max(0, 6*a, 18))",
+     "img": "assets/img/class12/math/12/test_edge.svg",
+     "alt": "A region with the corners O(0, 0), A(6, 0), B(4, 4) and C(0, 6)",
+     "e": "Compare $B$ with its neighbours. With $A$: $4a + 12 \\ge 6a$ gives $a \\le 6$. With $C$: $4a + 12 \\ge 18$ gives $a \\ge \\frac{3}{2}$. A corner that is not beaten by its neighbours is best. So $a = 2, 3, 4, 5, 6$: five integers. For $a = 6$ the whole edge $AB$ is best."
+    },
+    {
+     "t": "What is the least value of $x^2 + y^2$ on the region $2x + y \\ge 10$, $\\;x \\le 6$, $\\;y \\ge 1$?",
+     "n": 20,
+     "k": "F(100, 5)",
+     "e": "$x^2 + y^2$ is the squared distance from $O$. All points satisfy $2x + y \\ge 10$, and the distance from $O$ to this line is $\\frac{10}{\\sqrt{5}}$. Its square is $20$. The foot of the perpendicular is $(4, 2)$. It satisfies $x \\le 6$ and $y \\ge 1$, so it belongs to the region. So the least value is $20$, in the middle of an edge. The corners $(4.5, 1)$ and $(6, 1)$ give more: $21.25$ and $37$."
+    },
+    {
+     "t": "A triangle has the corners $(2, 0)$, $(3, 2)$ and $(0, 3)$. What is the sum of the greatest and the least value of $\\frac{y + 2}{x + 1}$ on it? (Give a fraction or a decimal with two places.)",
+     "n": 5.67,
+     "k": "F(17,3)",
+     "tol": 0.01,
+     "e": "$\\frac{y + 2}{x + 1}$ is the slope of the line from $(-1, -2)$ to $(x, y)$. The triangle lies to the right of this point, so both best values are at corners. The slopes are $\\frac{2}{3}$, $\\frac{4}{4} = 1$ and $\\frac{5}{1} = 5$. The sum is $5 + \\frac{2}{3} = \\frac{17}{3} \\approx 5.67$."
+    },
+    {
+     "t": "$(x, y)$ runs through the triangle with the corners $(0, 0)$, $(4, 1)$, $(1, 6)$. Which values does $|2x - y + 1|$ take?",
+     "o": [
+      "All values from $0$ to $8$",
+      "All values from $1$ to $8$",
+      "All values from $3$ to $8$",
+      "All values from $-3$ to $8$"
+     ],
+     "e": "$2x - y + 1$ at the corners is $1$, $8$ and $-3$. So it takes all values from $-3$ to $8$, also $0$. The modulus is never negative: it runs from $0$ to $8$. If you take the modulus at the corners only, you get $1$, $8$, $3$ and miss the values below $1$."
+    },
+    {
+     "t": "What is the largest $k$ for which $x + y \\le 7$, $\\;x - y \\ge k$, $\\;y \\ge 2$ have a common point?",
+     "n": 3,
+     "k": "7-2*2",
+     "e": "A common point exists exactly when $k$ is at most the greatest value of $x - y$ on $x + y \\le 7$, $y \\ge 2$. $x - y = (x + y) - 2y \\le 7 - 4 = 3$, and $(5, 2)$ reaches it. This region is unbounded to the left, but there $x - y$ only gets smaller. So the largest $k$ is $3$."
+    },
+    {
+     "t": "$x$ and $y$ are real numbers, and $T$ is the largest of $x + y$, $\\;6 - x$ and $9 - 2y$. What is the smallest possible value of $T$?",
+     "n": 4.2,
+     "k": "F(21,5)",
+     "e": "Find weights so that $x$ and $y$ cancel: $2(x + y) + 2(6 - x) + (9 - 2y) = 21$. Each of the three numbers is at most $T$, so $21 \\le 5T$ and $T \\ge 4.2$. All three are $4.2$ for $x = 1.8$ and $y = 2.4$. So $4.2$ is reached."
+    },
+    {
+     "t": "The region is $x + y \\ge 4$, $\\;y \\le 3x + 4$, $\\;x \\ge 0$, $\\;y \\ge 0$. For which real $b$ does $Z = x + by$ have a least value on it?",
+     "o": [
+      "Exactly for $b \\ge -\\frac{1}{3}$",
+      "Exactly for $b \\ge 0$",
+      "Exactly for $b > 1$",
+      "For every real $b$"
+     ],
+     "e": "The region has two endless edges: the $x$-axis with the step $(1, 0)$, and $y = 3x + 4$ with the step $(1, 3)$. $Z$ may not fall along either. Along the $x$-axis it changes by $1$: fine. Along the other edge it changes by $1 + 3b$, and $1 + 3b \\ge 0$ means $b \\ge -\\frac{1}{3}$. Then the least value is the smaller one of the corner values $4b$ and $4$."
+    },
+    {
+     "t": "The region is $0 \\le x \\le 6$, $\\;y \\ge 0$, $\\;x + 2y \\le 12$. The points with $x + 2y \\le c$ make up exactly half of its area. What is $c$? (The dashed line only shows the direction.)",
+     "n": 7.5,
+     "k": "(F(27,2)+9)/3",
+     "img": "assets/img/class12/math/12/test_half.svg",
+     "alt": "A trapezium between the axes, the upright line x = 6 and a slanted line from (0, 6), with a dashed line parallel to the slanted one",
+     "e": "The region is a trapezium with the parallel sides $6$ (at $x = 0$) and $3$ (at $x = 6$). Its area is $\\frac{6 + 3}{2} \\times 6 = 27$, so half is $13.5$. For $c \\le 6$ the part $x + 2y \\le c$ is a triangle with the area $\\frac{1}{2} \\times c \\times \\frac{c}{2} = \\frac{c^2}{4} \\le 9$: too small. So $6 < c \\le 12$, and the line leaves through the side $x = 6$. The part is a trapezium with the parallel sides $\\frac{c}{2}$ and $\\frac{c - 6}{2}$. Its area is $\\frac{1}{2} \\times 6 \\times (c - 3) = 3c - 9$. From $3c - 9 = 13.5$ we get $c = 7.5$."
+    }
+   ]
+  },
+  {
+   "q": [
+    {
+     "t": "For $k > 0$ let $M(k)$ be the greatest value of $x + y$ subject to $x + 2y \\le 8$, $\\;2x + y \\le k$, $\\;x \\ge 0$, $\\;y \\ge 0$. For how many integers $k$ from $1$ to $25$ is $M(k)$ an integer?",
+     "n": 17,
+     "k": "sum(1 for k in range(1,26) if (F(k) if k<=4 else F(k+8,3) if k<=16 else F(8)).denominator==1)",
+     "e": "The picture changes with $k$. For $k \\le 4$ the first constraint is redundant, and the corner $(0, k)$ is best: $M = k$. For $4 \\le k \\le 16$ the lines cross inside the first quarter. Adding the two constraints gives $3(x + y) \\le 8 + k$, with equality at the crossing: $M = \\frac{k + 8}{3}$. For $k \\ge 16$ the second constraint is redundant: $M = 8$ at $(8, 0)$. Integers: $k = 1, 2, 3, 4$; then $k = 7, 10, 13, 16$; then $k = 17$ to $25$. That is $4 + 4 + 9 = 17$."
+    },
+    {
+     "t": "The region is $3x + y \\ge 5$, $\\;2x + 3y \\ge 8$, $\\;x \\ge 0$, $\\;y \\ge 0$, and $Z = px + qy$ with real $p$ and $q$, not both $0$. Which statements are true?",
+     "o": [
+      "If $Z$ has a least value, then $p \\ge 0$ and $q \\ge 0$.",
+      "If $p > 0$ and $q > 0$, the least value of $Z$ is the smallest of the numbers $5q$, $p + 2q$ and $4p$.",
+      "If $p > 0$ and $q < 0$, then $Z$ takes every real value on the region.",
+      "If $(1, 2)$ is a point with the least value of $Z$, then $p \\le q$."
+     ],
+     "m": 3,
+     "e": "The corners are $(0, 5)$, $(1, 2)$, $(4, 0)$, and the endless edges run along the axes. Along the $x$-axis $Z$ changes by $p$ per step, along the $y$-axis by $q$. A least value needs both not negative. For positive $p, q$ it is the smallest corner value: $5q$, $p + 2q$ or $4p$. For $p > 0 > q$ the function grows without end along the $x$-axis and falls without end along the $y$-axis. The region is convex, so $Z$ takes all values between any two of its values: every real number. The statement with $p \\le q$ is false. $(1, 2)$ is best for $p + 2q \\le 5q$ and $p + 2q \\le 4p$, that is, $\\frac{2}{3}q \\le p \\le 3q$. For $p = 3$, $q = 1$ the values are $5$, $5$, $12$."
+    },
+    {
+     "t": "$x$ and $y$ are integers with $|2x + y| \\le 7$ and $|x - 3y| \\le 8$. What is the greatest value of $5x + 6y$?",
+     "n": 28,
+     "k": "max(5*x+6*y for x in range(-20,21) for y in range(-20,21) if abs(2*x+y)<=7 and abs(x-3*y)<=8)",
+     "e": "Put $u = 2x + y$ and $v = x - 3y$. Weights: $5x + 6y = 3u - v$. So the value is at most $21 + 8 = 29$, for $u = 7$, $v = -8$. But then $7x = 3u + v = 13$, and $x$ is not an integer. In general $3u + v$ must be a multiple of $7$. For $u = 7$ this leaves $v = -7, 0, 7$, and the best is $3 \\times 7 + 7 = 28$ with $x = 2$, $y = 3$. For $u \\le 6$ the value is at most $18 + 8 = 26$. So $28$ is the greatest value. (Check: $4 + 3 = 7$ and $2 - 9 = -7$.)"
+    },
+    {
+     "t": "For one $t$ in $[0, 2\\pi)$ the greatest value $G(t)$ is reached at every point of the side $BC$. What is $G(t)$ then?",
+     "n": 3.8,
+     "k": "F(3,5)*5+F(4,5)",
+     "p": "The triangle $D$ has the corners $A(1, 1)$, $B(5, 1)$, $C(1, 4)$. For a real number $t$ let $Z_t = x\\cos t + y\\sin t$. Let $G(t)$ be the greatest and $L(t)$ the least value of $Z_t$ on $D$, and $W(t) = G(t) - L(t)$.",
+     "pn": 3,
+     "pimg": "assets/img/class12/math/12/test_turn.svg",
+     "palt": "A right triangle with the corners A(1, 1), B(5, 1), C(1, 4), and next to it an arrow that makes the angle t with the direction of the x-axis",
+     "e": "$Z_t$ must have the same value at $B$ and $C$: $5\\cos t + \\sin t = \\cos t + 4\\sin t$, so $4\\cos t = 3\\sin t$. So $\\cos t = \\frac{3}{5}$, $\\sin t = \\frac{4}{5}$, or both with a minus sign. With plus signs $Z_t$ is $\\frac{19}{5}$ at $B$ and $C$ and $\\frac{7}{5}$ at $A$: the side $BC$ is the greatest. With minus signs it is the least. So $G(t) = \\frac{19}{5} = 3.8$."
+    },
+    {
+     "t": "What is the smallest value of $W(t)$?",
+     "n": 2.4,
+     "k": "F(12,5)",
+     "e": "$W(t)$ is the largest difference of $Z_t$ between two corners. The points with $Z_t = k$ form a line at the distance $|k|$ from $O$, perpendicular to the direction $t$. So $W(t)$ is the width of the narrowest strip in this direction that holds $D$. In the narrowest strip of all, one edge of the strip contains a side: if both edges only touched corners, a small turn one way would make the strip narrower. So $W$ is smallest at one of the three heights of the triangle. The sides are $4$, $3$ and $5$ with a right angle at $A$. The heights are $3$, $4$ and $\\frac{4 \\times 3}{5} = 2.4$. The smallest is $2.4$."
+    },
+    {
+     "t": "For how many $t$ in $[0, 2\\pi)$ is $W(t) = 4$?",
+     "n": 4,
+     "k": "4",
+     "e": "The differences of $Z_t$ between the corners are $4\\cos t$ (from $A$ to $B$), $3\\sin t$ (from $A$ to $C$) and $4\\cos t - 3\\sin t = 5\\cos(t + \\varphi)$ (from $C$ to $B$), where $\\cos\\varphi = \\frac{4}{5}$, $\\sin\\varphi = \\frac{3}{5}$. $W(t)$ is the largest of their sizes. $|3\\sin t|$ is at most $3$. $|4\\cos t| = 4$ holds for $t = 0$ and $t = \\pi$; the size of the third difference is $4$ there too, so $W = 4$. $|5\\cos(t + \\varphi)| = 4$ means $\\cos(t + \\varphi) = \\pm\\cos\\varphi$: $t = 0$, $t = \\pi$, $t = 2\\pi - 2\\varphi$ and $t = \\pi - 2\\varphi$. At the last two $|\\cos t| = \\cos 2\\varphi = \\frac{7}{25}$, so the other differences are smaller than $4$, and $W = 4$. Together $4$ values."
+    },
+    {
+     "t": "What is the largest possible radius of a circle that lies in the region $x \\ge 0$, $\\;y \\ge 0$, $\\;3x + 4y \\le 24$, $\\;12x + 5y \\le 48$?",
+     "n": 1.6,
+     "k": "F(48,30)",
+     "e": "A circle with the centre $(a, b)$ and radius $r$ fits if the centre has at least the distance $r$ from each line: $a \\ge r$, $\\;b \\ge r$, $\\;\\frac{24 - 3a - 4b}{5} \\ge r$, $\\;\\frac{48 - 12a - 5b}{13} \\ge r$. These are linear constraints in $a, b, r$. The last one gives $48 \\ge 12a + 5b + 13r \\ge 30r$, so $r \\le 1.6$. With $a = b = r = 1.6$ the third one holds too: $3a + 4b + 5r = 19.2 \\le 24$. So $1.6$ is reached. The line $3x + 4y = 24$ alone would allow $r = 2$, but that circle crosses $12x + 5y = 48$."
+    },
+    {
+     "t": "$R$ is a bounded feasible region of a linear programming problem and is not empty. Which statements are true for <b>every</b> such $R$?",
+     "o": [
+      "The greatest value of $x^2 + y^2$ on $R$ is reached at a corner.",
+      "The greatest value of $|x - 2y + 1|$ on $R$ is reached at a corner.",
+      "The least value of $x^2 + y^2$ on $R$ is reached at a corner.",
+      "The greatest value of $xy$ on $R$ is reached at a corner."
+     ],
+     "m": 2,
+     "e": "Along any segment $x^2 + y^2$ is a quadratic that opens upwards, so its greatest value is at an end. So you can walk to a corner without making it smaller. The same holds for the modulus of a linear expression: its greatest value is the size of the greatest or of the least value of the expression, and both are reached at corners. For the other two take $x + y \\le 4$, $x + y \\ge 2$, $x \\ge 0$, $y \\ge 0$. The point nearest to $O$ is $(1, 1)$, not a corner. And $xy$ is $0$ at all four corners, but $4$ at $(2, 2)$."
+    },
+    {
+     "t": "$f(x) = ax^2 + bx + c$ with real $a, b, c$ and $a > 0$. It is known that $0 \\le f(0) \\le 1$, $\\;1 \\le f(1) \\le 2$ and $2 \\le f(2) \\le 5$. How many integers can be the value of $f(4)$?",
+     "n": 22,
+     "k": "25-4+1",
+     "e": "Let $p = f(0)$, $q = f(1)$, $r = f(2)$. Then $2a = p - 2q + r$, and $f(4) = 3p - 8q + 6r$ (check with $f = 1$, $x$ and $x^2$: $1$, $4$, $16$). Greatest value: $p = 1$, $q = 1$, $r = 5$ gives $3 - 8 + 30 = 25$, and there $2a = 4 > 0$. For the least value use $a > 0$: $f(4) = 4(p - 2q + r) - p + 2r = 8a - p + 2r > 0 - 1 + 4 = 3$. Values just above $3$ do occur: $p = 1$, $r = 2$ and $q$ a little below $\\frac{3}{2}$. The allowed $(p, q, r)$ form a convex set, so all values between are taken. The integers are $4, 5, \\ldots, 25$: that is $22$. Without $a > 0$ you would start at $0 - 16 + 12 = -4$."
+    },
+    {
+     "t": "The region is $x \\ge -3$, $\\;y \\ge -2$, $\\;y \\le x + 4$. For how many pairs $(a, b)$ of integers does $ax + by \\le 12$ hold at every point $(x, y)$ of the region?",
+     "n": 25,
+     "k": "sum(1 for a in range(-30,31) for b in range(-30,31) if a<=0 and a+b<=0 and -3*a-2*b<=12 and -3*a+b<=12)",
+     "e": "The region has the corners $(-3, -2)$ and $(-3, 1)$ and two endless edges, with the steps $(1, 0)$ and $(1, 1)$. You reach every point of the region from a point of the side between the corners by steps $(1, 0)$ and $(1, 1)$, forwards only. So the condition holds everywhere exactly when $ax + by$ is at most $12$ at both corners and doesn't grow along either edge: $-3a - 2b \\le 12$, $\\;-3a + b \\le 12$, $\\;a \\le 0$, $\\;a + b \\le 0$. Now $a$ and $b$ are the unknowns. Put $m = -a$: $\\;m \\ge 0$, $\\;b \\le m$, $\\;b \\le 12 - 3m$, $\\;2b \\ge 3m - 12$. This is a region with the corners $(0, 0)$, $(3, 3)$, $(4, 0)$, $(0, -6)$ for $(m, b)$. Count row by row. $m = 0$: $b$ from $-6$ to $0$, $7$ values. $m = 1$: from $-4$ to $1$, $6$. $m = 2$: from $-3$ to $2$, $6$. $m = 3$: from $-1$ to $3$, $5$. $m = 4$: only $0$, $1$. Together $25$. The two corners alone are not enough: $a = 1$, $b = 0$ passes there, but $x$ grows without end."
+    }
+   ]
+  }
+ ]
+}

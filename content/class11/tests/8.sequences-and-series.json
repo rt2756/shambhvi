@@ -141,7 +141,7 @@
       "$\\frac{1}{a}, \\frac{1}{b}, \\frac{1}{c}$",
       "$2^a, 2^b, 2^c$"
      ],
-     "e": "$b^2 = ac$ gives $2\\log b = \\log a + \\log c$, which is the AP condition. The squares and the reciprocals form GPs again. For $1, 2, 4$ the last list is $2, 4, 16$, which is not an AP."
+     "e": "$b^2 = ac$ gives $2\\log b = \\log a + \\log c$, which is the AP condition. The squares and the reciprocals form GPs again. For $a, b, c = 1, 2, 4$ the powers $2^a, 2^b, 2^c$ are $2, 4, 16$, which is not an AP."
     },
     {
      "t": "Four numbers are put between $3$ and $96$, so that all six numbers form a GP. What is the sum of the four numbers?",

@@ -1,0 +1,342 @@
+{
+ "title": "3. Trigonometric Functions",
+ "tests": [
+  {
+   "q": [
+    {
+     "t": "Write $108^\\circ$ in radians.",
+     "o": [
+      "$\\frac{3\\pi}{5}$",
+      "$\\frac{5\\pi}{3}$",
+      "$\\frac{3\\pi}{10}$",
+      "$\\frac{6\\pi}{5}$"
+     ],
+     "e": "$180^\\circ$ is $\\pi$, so multiply by $\\frac{\\pi}{180}$: $108 \\times \\frac{\\pi}{180} = \\frac{3\\pi}{5}$. The value $\\frac{6\\pi}{5}$ comes from taking $180^\\circ$ as $2\\pi$."
+    },
+    {
+     "t": "A circle has the radius $28$ cm. How long is the arc for an angle of $45^\\circ$ at the centre? Use $\\pi \\approx \\frac{22}{7}$.",
+     "n": 22,
+     "k": "28*F(45,180)*F(22,7)",
+     "tol": 0.05,
+     "u": "cm",
+     "e": "The formula $l = r\\theta$ needs radians: $45^\\circ = \\frac{\\pi}{4}$. So $l = 28 \\times \\frac{\\pi}{4} = 7\\pi \\approx 22$."
+    },
+    {
+     "t": "$\\cos x = -\\frac{8}{17}$ and $x$ lies in quadrant III. Find $\\tan x$.",
+     "o": [
+      "$\\frac{15}{8}$",
+      "$-\\frac{15}{8}$",
+      "$\\frac{8}{15}$",
+      "$-\\frac{15}{17}$"
+     ],
+     "e": "$\\sin^2 x = 1 - \\frac{64}{289} = \\frac{225}{289}$. In III the sine is negative: $\\sin x = -\\frac{15}{17}$. Divide by the cosine: minus by minus is plus, $\\tan x = \\frac{15}{8}$."
+    },
+    {
+     "t": "Find $\\sin\\left(-\\frac{25\\pi}{6}\\right)$ as a decimal.",
+     "n": -0.5,
+     "k": "math.sin(-25*math.pi/6)",
+     "tol": 0.001,
+     "e": "Add two full turns: $-\\frac{25\\pi}{6} + 4\\pi = -\\frac{\\pi}{6}$. The sine is odd, so the value is $-\\sin\\frac{\\pi}{6} = -0.5$."
+    },
+    {
+     "t": "The figure shows the unit circle. The walk of length $x$ from $(1, 0)$ ends at $P(-0.6, 0.8)$. Find $\\sin(\\pi + x)$.",
+     "n": -0.8,
+     "k": "-0.8",
+     "tol": 0.001,
+     "img": "assets/img/class11/math/3/test_circle.svg",
+     "alt": "Unit circle with the point P in the second quadrant, first coordinate minus 0.6, second coordinate 0.8",
+     "e": "$\\sin x$ is the second coordinate of $P$, so $0.8$. Half a turn more takes $P$ to the opposite point $(0.6, -0.8)$. Its second coordinate is $-0.8$."
+    },
+    {
+     "t": "Find $\\sin 50^\\circ\\cos 20^\\circ - \\cos 50^\\circ\\sin 20^\\circ$.",
+     "o": [
+      "$\\frac{1}{2}$",
+      "$\\frac{\\sqrt{3}}{2}$",
+      "$\\sin 70^\\circ$",
+      "$\\sin 30^\\circ\\cos 30^\\circ$"
+     ],
+     "e": "This is the formula for $\\sin(x - y)$ read backwards: $\\sin(50^\\circ - 20^\\circ) = \\sin 30^\\circ = \\frac{1}{2}$. With a plus between the products it would be $\\sin 70^\\circ$."
+    },
+    {
+     "t": "Which of these is positive?",
+     "o": [
+      "$\\tan 200^\\circ$",
+      "$\\sin 200^\\circ$",
+      "$\\cos 200^\\circ$",
+      "$\\sec 200^\\circ$"
+     ],
+     "e": "$200^\\circ$ lies in quadrant III, where both coordinates are negative. So sine and cosine are negative, and $\\sec$ has the sign of the cosine. The tangent is minus divided by minus, so it is positive."
+    },
+    {
+     "t": "Find $\\cos 105^\\circ$.",
+     "o": [
+      "$\\frac{\\sqrt{2} - \\sqrt{6}}{4}$",
+      "$\\frac{\\sqrt{6} - \\sqrt{2}}{4}$",
+      "$\\frac{\\sqrt{6} + \\sqrt{2}}{4}$",
+      "$\\frac{1 - \\sqrt{2}}{2}$"
+     ],
+     "e": "$\\cos(60^\\circ + 45^\\circ) = \\frac{1}{2} \\times \\frac{1}{\\sqrt{2}} - \\frac{\\sqrt{3}}{2} \\times \\frac{1}{\\sqrt{2}} = \\frac{1 - \\sqrt{3}}{2\\sqrt{2}} = \\frac{\\sqrt{2} - \\sqrt{6}}{4}$. It must be negative, because $105^\\circ$ lies in quadrant II. Adding $\\cos 60^\\circ$ and $\\cos 45^\\circ$ is not allowed."
+    },
+    {
+     "t": "What is the range of $y = \\sec x$?",
+     "o": [
+      "all real $y$ with $y \\le -1$ or $y \\ge 1$",
+      "all real $y$ with $-1 \\le y \\le 1$",
+      "all real $y$",
+      "all real $y$ except $0$"
+     ],
+     "e": "$\\sec x = \\frac{1}{\\cos x}$, and $\\cos x$ has a size between $0$ and $1$. The reciprocal of such a number has a size of at least $1$. The value $0$ is impossible, and so is everything else between $-1$ and $1$."
+    },
+    {
+     "t": "$\\tan x = \\frac{1}{3}$. Find $\\tan 2x$ as a decimal.",
+     "n": 0.75,
+     "k": "2*F(1,3)/(1-F(1,9))",
+     "tol": 0.001,
+     "e": "$\\tan 2x = \\frac{2\\tan x}{1 - \\tan^2 x} = \\frac{2}{3} \\div \\frac{8}{9} = \\frac{3}{4}$. It is not simply $\\frac{2}{3}$."
+    }
+   ]
+  },
+  {
+   "q": [
+    {
+     "t": "Which equation fits the graph for $0 \\le x \\le 2\\pi$?",
+     "o": [
+      "$y = 1 - 2\\sin 2x$",
+      "$y = 1 + 2\\sin 2x$",
+      "$y = 1 - 2\\sin x$",
+      "$y = 1 - 2\\cos 2x$"
+     ],
+     "img": "assets/img/class11/math/3/test_wave.svg",
+     "alt": "A wave between the heights minus 1 and 3; it starts at height 1, goes down first and makes two full waves up to 2 pi",
+     "e": "The wave swings by $2$ around the height $1$ and has two full waves in $2\\pi$, so the angle is $2x$. At $x = 0$ it is at its middle height, so it is a sine and not a cosine. It goes down first, so the sign is minus."
+    },
+    {
+     "t": "$\\sin x + \\cos x = \\frac{1}{5}$. Find $\\sin 2x$ as a decimal.",
+     "n": -0.96,
+     "k": "F(1,25)-1",
+     "tol": 0.001,
+     "e": "Square: $1 + 2\\sin x\\cos x = \\frac{1}{25}$. The middle term is $\\sin 2x$, so $\\sin 2x = \\frac{1}{25} - 1 = -0.96$."
+    },
+    {
+     "t": "Find the greatest value of $5\\cos x - 12\\sin x + 3$ for real $x$.",
+     "n": 16,
+     "k": "3+math.sqrt(5**2+12**2)",
+     "e": "Both waves have the same angle, so they make one wave with the height $\\sqrt{25 + 144} = 13$. The greatest value is $13 + 3 = 16$. The minus sign doesn't matter, because it is squared."
+    },
+    {
+     "t": "Find $\\cos\\frac{\\pi}{7}\\cos\\frac{2\\pi}{7}\\cos\\frac{4\\pi}{7}$ as a decimal.",
+     "n": -0.125,
+     "k": "math.cos(math.pi/7)*math.cos(2*math.pi/7)*math.cos(4*math.pi/7)",
+     "tol": 0.001,
+     "e": "A chain of doubles: $\\frac{\\sin\\frac{8\\pi}{7}}{8\\sin\\frac{\\pi}{7}}$. Now $\\frac{8\\pi}{7} = \\pi + \\frac{\\pi}{7}$, so its sine is $-\\sin\\frac{\\pi}{7}$. The product is $-\\frac{1}{8}$. A quick check of the sign: only the third factor is negative."
+    },
+    {
+     "t": "$A - B = 45^\\circ$, and $\\tan A$ and $\\tan B$ exist. Find $(1 + \\tan A)(1 - \\tan B)$.",
+     "n": 2,
+     "k": "(1+math.tan(1.2))*(1-math.tan(1.2-math.pi/4))",
+     "e": "$1 = \\tan(A - B) = \\frac{\\tan A - \\tan B}{1 + \\tan A\\tan B}$, so $\\tan A - \\tan B - \\tan A\\tan B = 1$. Multiply out: $1 + \\tan A - \\tan B - \\tan A\\tan B = 1 + 1 = 2$."
+    },
+    {
+     "t": "What is the smallest positive period of $\\sin 6x + \\cos 10x$?",
+     "o": [
+      "$\\pi$",
+      "$\\frac{\\pi}{2}$",
+      "$\\frac{\\pi}{3}$",
+      "$\\frac{\\pi}{5}$"
+     ],
+     "e": "$\\sin 6x$ repeats after $\\frac{\\pi}{3}$ and $\\cos 10x$ after $\\frac{\\pi}{5}$. The smallest common multiple is $\\pi$. A move by $\\frac{\\pi}{3}$ keeps the first term but changes the second, and $\\frac{\\pi}{5}$ does the opposite. A move by $\\frac{\\pi}{2}$ adds $3\\pi$ to $6x$ and $5\\pi$ to $10x$, so it changes the sign of both terms. Nothing smaller than $\\pi$ works: the two waves have different speeds, so a change in one can't make up for a change in the other at every $x$. A period of the sum must be a period of both terms."
+    },
+    {
+     "t": "How many solutions has $2\\sin^2 x - 3\\sin x + 1 = 0$ in $[0, 2\\pi]$?",
+     "n": 3,
+     "k": "2+1",
+     "e": "$(2\\sin x - 1)(\\sin x - 1) = 0$. $\\sin x = \\frac{1}{2}$ gives $\\frac{\\pi}{6}$ and $\\frac{5\\pi}{6}$. $\\sin x = 1$ gives only $\\frac{\\pi}{2}$. Together three."
+    },
+    {
+     "t": "$\\sin x = \\frac{3}{5}$ and $\\frac{\\pi}{2} < x < \\pi$. Find $\\tan\\frac{x}{2}$.",
+     "n": 3,
+     "k": "(1+F(4,5))/F(3,5)",
+     "e": "In II the cosine is $-\\frac{4}{5}$. $\\tan\\frac{x}{2} = \\frac{1 - \\cos x}{\\sin x} = \\frac{9}{5} \\div \\frac{3}{5} = 3$. If you forget the minus sign, you get $\\frac{1}{3}$."
+    },
+    {
+     "t": "Simplify $\\frac{\\sin 5x + \\sin x}{\\cos 5x + \\cos x}$ where it exists.",
+     "o": [
+      "$\\tan 3x$",
+      "$\\tan 2x$",
+      "$\\tan 6x$",
+      "$\\cot 3x$"
+     ],
+     "e": "Turn both sums into products: $\\frac{2\\sin 3x\\cos 2x}{2\\cos 3x\\cos 2x}$. The half differences cancel, and $\\tan 3x$ is left."
+    },
+    {
+     "t": "$A$, $B$, $C$ are the angles of a triangle. What is $\\cos A\\cos B - \\sin A\\sin B + \\cos C$?",
+     "o": [
+      "$0$",
+      "$1$",
+      "$2\\cos C$",
+      "$\\sin C$"
+     ],
+     "e": "$\\cos A\\cos B - \\sin A\\sin B$ is $\\cos(A + B)$. Since $A + B = \\pi - C$, this is $-\\cos C$. With $+\\cos C$ the sum is $0$."
+    }
+   ]
+  },
+  {
+   "q": [
+    {
+     "t": "$\\pi < x < \\frac{3\\pi}{2}$. Which is equal to $\\sqrt{\\frac{1 - \\cos x}{1 + \\cos x}}$?",
+     "o": [
+      "$-\\tan\\frac{x}{2}$",
+      "$\\tan\\frac{x}{2}$",
+      "$\\cot\\frac{x}{2}$",
+      "$-\\cot\\frac{x}{2}$"
+     ],
+     "e": "Under the root stands $\\tan^2\\frac{x}{2}$, so the root is $\\left|\\tan\\frac{x}{2}\\right|$. Here $\\frac{\\pi}{2} < \\frac{x}{2} < \\frac{3\\pi}{4}$, where the tangent is negative. So the bars change the sign."
+    },
+    {
+     "t": "Find $\\cos^2\\frac{\\pi}{12} + \\cos^2\\frac{2\\pi}{12} + \\cos^2\\frac{3\\pi}{12} + \\ldots + \\cos^2\\frac{12\\pi}{12}$, twelve terms in all.",
+     "n": 6,
+     "k": "sum(math.cos(k*math.pi/12)**2 for k in range(1,13))",
+     "e": "Each square is $\\frac{1}{2} + \\frac{1}{2}\\cos\\frac{k\\pi}{6}$. The halves give $6$. The twelve angles $\\frac{k\\pi}{6}$ go once around the circle in equal steps, so their cosines add up to $0$: opposite points cancel."
+    },
+    {
+     "t": "Find the smallest value of $4\\sin^2 x + 9\\operatorname{cosec}^2 x$.",
+     "n": 13,
+     "k": "4+9",
+     "e": "Put $s = \\sin^2 x$ with $0 < s \\le 1$. The rule that the sum is at least $2\\sqrt{4 \\times 9} = 12$ needs $4s = \\frac{9}{s}$, so $s = \\frac{3}{2}$: impossible. For $s < \\frac{3}{2}$ the sum $4s + \\frac{9}{s}$ falls, so the smallest value is at $s = 1$: $4 + 9 = 13$."
+    },
+    {
+     "t": "How many solutions has $\\sin x + \\sin 3x = \\cos x$ in $[0, 2\\pi]$?",
+     "n": 6,
+     "k": "2+4",
+     "e": "$2\\sin 2x\\cos x = \\cos x$, so $\\cos x(2\\sin 2x - 1) = 0$. $\\cos x = 0$ gives $2$ solutions. $\\sin 2x = \\frac{1}{2}$ gives $2$ in each of the two turns of $2x$, so $4$. At $\\frac{\\pi}{2}$ and $\\frac{3\\pi}{2}$ we have $\\sin 2x = 0$, so nothing is counted twice. Dividing by $\\cos x$ would lose two."
+    },
+    {
+     "t": "The figure shows $y = \\cos x$. How many real solutions has $100\\cos x = x^2$?",
+     "n": 6,
+     "k": "2*(1+2)",
+     "img": "assets/img/class11/math/3/test_cos.svg",
+     "alt": "The graph of y = cos x from about minus 11 to 11",
+     "e": "Draw $y = \\frac{x^2}{100}$ into the figure. It is at most $1$ only for $-10 \\le x \\le 10$. For $x > 0$ it meets the falling part of the first arch once. At $x = 2\\pi$ it is at about $0.39$, below the top of the next arch, so it cuts that arch twice. The arch at $4\\pi \\approx 12.6$ is too far away. That is $3$, and both curves are symmetric in the $y$-axis: $6$."
+    },
+    {
+     "t": "$\\tan A$ and $\\tan B$ are the two roots of $x^2 - 6x + 7 = 0$. Let $S = A + B$. Find $\\sin^2 S - 6\\sin S\\cos S + 7\\cos^2 S$.",
+     "n": 7,
+     "k": "(6/(1-7))**2*F(1,2)-6*(6/(1-7))*F(1,2)-0*7+7*F(1,2)",
+     "e": "The sum of the roots is $6$, the product $7$. So $\\tan S = \\frac{6}{1 - 7} = -1$. Then $\\cos^2 S = \\frac{1}{1 + \\tan^2 S} = \\frac{1}{2}$. Take $\\cos^2 S$ out: $\\frac{1}{2}(\\tan^2 S - 6\\tan S + 7) = \\frac{1}{2}(1 + 6 + 7) = 7$."
+    },
+    {
+     "t": "$\\sin x + \\sin y = 1.2$ and $\\cos x + \\cos y = 0.4$. Find $\\cos(x + y)$ as a decimal.",
+     "n": -0.8,
+     "k": "(1-9)/(1+9)",
+     "tol": 0.001,
+     "e": "Divide the two sums as products: $\\tan\\frac{x + y}{2} = \\frac{1.2}{0.4} = 3$. The common factor $2\\cos\\frac{x - y}{2}$ is not $0$, because the sums are not $0$. Then $\\cos(x + y) = \\frac{1 - 3^2}{1 + 3^2} = -0.8$."
+    },
+    {
+     "t": "Find the greatest value of $5\\sin^2 x + 6\\sin x\\cos x - 3\\cos^2 x$.",
+     "n": 6,
+     "k": "1+math.sqrt(3**2+4**2)",
+     "e": "Go to $2x$: $\\frac{5}{2}(1 - \\cos 2x) + 3\\sin 2x - \\frac{3}{2}(1 + \\cos 2x) = 1 + 3\\sin 2x - 4\\cos 2x$. The wave part has the height $5$, so the greatest value is $6$."
+    },
+    {
+     "t": "The numbers $x$ in $[0, 2\\pi]$ with $|\\sin x| > \\frac{1}{2}$ fill some intervals. What is their total length?",
+     "o": [
+      "$\\frac{4\\pi}{3}$",
+      "$\\frac{2\\pi}{3}$",
+      "$\\pi$",
+      "$\\frac{5\\pi}{3}$"
+     ],
+     "e": "$\\sin x > \\frac{1}{2}$ holds between $\\frac{\\pi}{6}$ and $\\frac{5\\pi}{6}$: length $\\frac{2\\pi}{3}$. $\\sin x < -\\frac{1}{2}$ holds between $\\frac{7\\pi}{6}$ and $\\frac{11\\pi}{6}$: again $\\frac{2\\pi}{3}$. Together $\\frac{4\\pi}{3}$."
+    },
+    {
+     "t": "Which formula gives all solutions of $\\tan x + \\cot x = 4$? ($n$ is any integer.)",
+     "o": [
+      "$x = \\frac{n\\pi}{2} + (-1)^n\\frac{\\pi}{12}$",
+      "$x = n\\pi + (-1)^n\\frac{\\pi}{12}$",
+      "$x = n\\pi \\pm \\frac{\\pi}{12}$",
+      "$x = \\frac{n\\pi}{2} \\pm \\frac{\\pi}{12}$"
+     ],
+     "e": "$\\tan x + \\cot x = \\frac{1}{\\sin x\\cos x} = \\frac{2}{\\sin 2x}$, so $\\sin 2x = \\frac{1}{2}$. Then $2x = n\\pi + (-1)^n\\frac{\\pi}{6}$; divide <b>everything</b> by $2$. With $\\pm$ you would also get $x = -\\frac{\\pi}{12}$, where $\\sin 2x = -\\frac{1}{2}$. With $n\\pi$ in place of $\\frac{n\\pi}{2}$ you miss, for example, $x = \\frac{5\\pi}{12}$."
+    }
+   ]
+  },
+  {
+   "q": [
+    {
+     "t": "How many solutions has $4\\cos x\\cos 2x\\cos 4x = \\cos x$ in $[0, 2\\pi]$?",
+     "n": 14,
+     "k": "2+(7-3)+(10-2)",
+     "e": "Don't divide by $\\cos x$: $\\cos x = 0$ gives $2$ solutions. The other factor is $4\\cos 2x\\cos 4x = 1$. Multiply by $\\sin 2x$ and use $\\sin 2y = 2\\sin y\\cos y$ twice: $\\sin 8x = \\sin 2x$. This multiplying brings in the places with $\\sin 2x = 0$, where $4\\cos 2x\\cos 4x$ is $4$ or $-4$; they must go out again. $8x = 2x + 2k\\pi$ gives $x = \\frac{k\\pi}{3}$: seven values, minus $0, \\pi, 2\\pi$, so $4$. $8x = \\pi - 2x + 2k\\pi$ gives $x = \\frac{(2k + 1)\\pi}{10}$: ten values, minus $\\frac{\\pi}{2}$ and $\\frac{3\\pi}{2}$, so $8$. The lists share nothing, because $10k$ is even and $3(2m + 1)$ is odd. Together $2 + 4 + 8 = 14$."
+    },
+    {
+     "t": "In a triangle $C = 60^\\circ$. How many integers are values of $8\\cos A\\cos B$?",
+     "n": 6,
+     "k": "len([m for m in range(-20,20) if -4 < m <= 2])",
+     "e": "Product to sum: $8\\cos A\\cos B = 4\\cos(A + B) + 4\\cos(A - B) = -2 + 4\\cos(A - B)$, because $A + B = 120^\\circ$. The difference $A - B$ takes every value strictly between $-120^\\circ$ and $120^\\circ$. So its cosine runs from $-\\frac{1}{2}$ (not reached) to $1$ (reached for $A = B$). The expression is greater than $-4$ and at most $2$. The integers are $-3, -2, -1, 0, 1, 2$."
+    },
+    {
+     "t": "Which formulas give <b>only</b> solutions of $\\sin x + \\cos x = \\sqrt{2}\\cos 3x$, for every integer $n$? Tick all.",
+     "o": [
+      "$x = n\\pi - \\frac{\\pi}{8}$",
+      "$x = \\frac{n\\pi}{2} + \\frac{\\pi}{16}$",
+      "$x = n\\pi + \\frac{\\pi}{16}$",
+      "$x = \\frac{n\\pi}{2} - \\frac{\\pi}{8}$"
+     ],
+     "m": 3,
+     "e": "The left side is $\\sqrt{2}\\cos\\left(x - \\frac{\\pi}{4}\\right)$. So $3x = 2n\\pi \\pm \\left(x - \\frac{\\pi}{4}\\right)$. Plus: $2x = 2n\\pi - \\frac{\\pi}{4}$, so $x = n\\pi - \\frac{\\pi}{8}$. Minus: $4x = 2n\\pi + \\frac{\\pi}{4}$, so $x = \\frac{n\\pi}{2} + \\frac{\\pi}{16}$. The formula $n\\pi + \\frac{\\pi}{16}$ takes every second one of these: it is not complete, but all its values are solutions. $\\frac{n\\pi}{2} - \\frac{\\pi}{8}$ fails for $n = 1$: at $x = \\frac{3\\pi}{8}$ the left side is positive, and $\\cos\\frac{9\\pi}{8}$ is negative."
+    },
+    {
+     "t": "For how many real $c$ does $f(x) = c$ have solutions, with the same distance between every two neighbouring solutions?",
+     "n": 3,
+     "k": "1+1+1",
+     "p": "Let $f(x) = |\\sin x| + |\\cos x|$ for real $x$.",
+     "pn": 3,
+     "e": "Square: $f(x)^2 = 1 + 2|\\sin x\\cos x| = 1 + |\\sin 2x|$. So solutions exist only for $1 \\le c \\le \\sqrt{2}$. Put $s = c^2 - 1$ and solve $|\\sin 2x| = s$. For $s = 0$ the solutions are $x = \\frac{k\\pi}{2}$: equal steps. For $s = 1$ they are $x = \\frac{\\pi}{4} + \\frac{k\\pi}{2}$: equal steps. For $0 < s < 1$ let $2x = u$ be the first solution, with $0 < u < \\frac{\\pi}{2}$. In each arch $2x$ takes the values $u$ and $\\pi - u$, and the next arch starts $\\pi$ later. So the steps of $2x$ are in turn $\\pi - 2u$ and $2u$. They are equal only for $u = \\frac{\\pi}{4}$, which gives $s = \\frac{1}{\\sqrt{2}}$. So three values: $c = 1$, $c = \\sqrt{2}$ and $c = \\sqrt{1 + \\frac{1}{\\sqrt{2}}}$."
+    },
+    {
+     "t": "Which statements about $f$ are true? Tick all.",
+     "o": [
+      "$f\\left(x + \\frac{\\pi}{2}\\right) = f(x)$ for every $x$",
+      "$f\\left(\\frac{\\pi}{2} - x\\right) = f(x)$ for every $x$",
+      "$1 \\le f(x) \\le \\sqrt{2}$ for every $x$",
+      "The smallest positive period of $f$ is $\\pi$"
+     ],
+     "m": 3,
+     "e": "A quarter turn changes $|\\sin x|$ into $|\\cos x|$ and the other way round, so the sum stays the same. The same exchange happens for $\\frac{\\pi}{2} - x$. From $f(x)^2 = 1 + |\\sin 2x|$ and $0 \\le |\\sin 2x| \\le 1$ we get the bounds $1$ and $\\sqrt{2}$. The period $\\pi$ is one, but not the smallest: $\\frac{\\pi}{2}$ already works."
+    },
+    {
+     "t": "How many solutions has $f(x) = \\cos 4x$ in $[0, 2\\pi]$?",
+     "n": 5,
+     "k": "len(range(0,5))",
+     "e": "$f(x) \\ge 1$ and $\\cos 4x \\le 1$, so both must be $1$. $f(x) = 1$ means $\\sin 2x = 0$, so $x = \\frac{k\\pi}{2}$. There $\\cos 4x = \\cos 2k\\pi = 1$, so every one of them fits. In $[0, 2\\pi]$ these are $k = 0, 1, 2, 3, 4$."
+    },
+    {
+     "t": "$\\tan 3\\alpha = 2$. Find $\\frac{1}{1 + \\tan\\alpha} + \\frac{1}{1 + \\tan(\\alpha + 60^\\circ)} + \\frac{1}{1 + \\tan(\\alpha + 120^\\circ)}$.",
+     "n": 6,
+     "k": "(3+2*6-3)/(1+6-3-2)",
+     "e": "All three angles have the same $\\tan$ of the triple angle, because $3 \\times 60^\\circ = 180^\\circ$. So the three tangents are the roots of $\\frac{3t - t^3}{1 - 3t^2} = 2$, that is $t^3 - 6t^2 - 3t + 2 = 0$. They are different, because the angles are less than $180^\\circ$ apart. Now put $u = 1 + t$, so $t = u - 1$: the equation becomes $u^3 - 9u^2 + 12u - 2 = 0$. The sum of the reciprocals of its roots is the sum of the products in pairs divided by the product of all three: $\\frac{12}{2} = 6$."
+    },
+    {
+     "t": "$OAB$ is a sector with the radius $10$ and the angle $45^\\circ$. A rectangle has one side on $OA$, one corner on $OB$ and one corner $P$ on the arc. Its greatest area is $k(\\sqrt{2} - 1)$. Find $k$.",
+     "n": 50,
+     "k": "max((100*math.sin(t/5000)*math.cos(t/5000)-100*math.sin(t/5000)**2) for t in range(1,3927))/(math.sqrt(2)-1)",
+     "tol": 0.01,
+     "img": "assets/img/class11/math/3/test_sector.svg",
+     "alt": "Sector with centre O, corners A and B, angle 45 degrees; a rectangle stands on OA, its upper left corner lies on OB, its upper right corner P on the arc",
+     "e": "Let $\\theta$ be the angle $AOP$. The height is $10\\sin\\theta$. On $OB$ the two coordinates are equal, so the left side stands at the distance $10\\sin\\theta$ from $O$, and the width is $10\\cos\\theta - 10\\sin\\theta$. The area is $100\\sin\\theta\\cos\\theta - 100\\sin^2\\theta = 50\\sin 2\\theta + 50\\cos 2\\theta - 50$. One wave with the height $50\\sqrt{2}$, reached at $\\theta = 22.5^\\circ$, which is allowed. The greatest area is $50(\\sqrt{2} - 1)$."
+    },
+    {
+     "t": "For how many natural numbers $n \\le 100$ is $\\cos\\frac{\\pi}{10} + \\cos\\frac{2\\pi}{10} + \\ldots + \\cos\\frac{n\\pi}{10} = 0$?",
+     "n": 10,
+     "k": "len([m for m in range(1,101) if abs(sum(math.cos(k*math.pi/10) for k in range(1,m+1)))<1e-9])",
+     "e": "The sum of the terms is $\\frac{\\sin\\frac{n\\pi}{20}\\cos\\frac{(n + 1)\\pi}{20}}{\\sin\\frac{\\pi}{20}}$. The sine is $0$ for $n = 20, 40, 60, 80, 100$. The cosine is $0$ if $n + 1$ is an odd multiple of $10$: $n = 9, 29, 49, 69, 89$. No number is in both lists: $10$."
+    },
+    {
+     "t": "For real $a$ the equation $\\cos 2x - (2a + 1)\\cos x + a + 1 = 0$ has exactly three solutions in $[0, 2\\pi]$. Find $a$.",
+     "n": -1,
+     "k": "-1",
+     "e": "With $c = \\cos x$: $2c^2 - (2a + 1)c + a = (2c - 1)(c - a) = 0$. $c = \\frac{1}{2}$ always gives two solutions, $\\frac{\\pi}{3}$ and $\\frac{5\\pi}{3}$. So $\\cos x = a$ must give exactly one more. A value strictly between $-1$ and $1$ is taken twice. The value $1$ is taken twice too, at $0$ and at $2\\pi$, because both ends belong to the interval. Only $-1$ is taken once, at $x = \\pi$."
+    }
+   ]
+  }
+ ]
+}

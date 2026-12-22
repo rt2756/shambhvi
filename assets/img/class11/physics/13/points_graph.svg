@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 491 202" width="491" height="202" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<line x1="16.9" y1="111.2" x2="455.7" y2="111.2" stroke="#263238" stroke-width="1.8" stroke-linecap="round"/>
+<polygon points="462.9,111.2 453.9,107.4 453.9,115.0" fill="#263238"/>
+<line x1="16.9" y1="171.2" x2="16.9" y2="42.4" stroke="#263238" stroke-width="1.8" stroke-linecap="round"/>
+<polygon points="16.9,35.2 13.1,44.2 20.7,44.2" fill="#263238"/>
+<text x="468.9" y="117.2" font-size="17" fill="#263238" text-anchor="start" xml:space="preserve"><tspan font-style="italic">t</tspan></text>
+<text x="16.9" y="28.1" font-size="17" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan font-style="italic">x</tspan></text>
+<polyline points="16.9,59.0 22.2,59.6 27.4,61.2 32.6,63.9 37.9,67.6 43.1,72.2 48.3,77.6 53.6,83.8 58.8,90.5 64.0,97.6 69.3,105.1 74.5,112.6 79.7,120.2 85.0,127.5 90.2,134.5 95.4,141.0 100.7,146.9 105.9,152.0 111.1,156.3 116.4,159.6 121.6,161.9 126.8,163.2 132.1,163.3 137.3,162.3 142.5,160.3 147.8,157.2 153.0,153.2 158.2,148.2 163.5,142.5 168.7,136.2 173.9,129.3 179.2,122.0 184.4,114.5 189.6,106.9 194.9,99.4 200.1,92.2 205.3,85.3 210.6,79.1 215.8,73.4 221.0,68.6 226.3,64.7 231.5,61.8 236.7,59.9 242.0,59.1 247.2,59.3 252.4,60.7 257.7,63.2 262.9,66.6 268.1,71.0 273.4,76.2 278.6,82.2 283.8,88.8 289.1,95.9 294.3,103.2 299.5,110.8 304.8,118.3 310.0,125.8 315.2,132.9 320.5,139.5 325.7,145.5 330.9,150.9 336.2,155.4 341.4,158.9 346.6,161.5 351.9,163.0 357.1,163.4 362.3,162.7 367.6,160.9 372.8,158.1 378.0,154.2 383.3,149.5 388.5,144.0 393.7,137.8 399.0,131.0 404.2,123.8 409.4,116.3 414.7,108.7 419.9,101.2 425.1,93.9 430.4,87.0 435.6,80.5" fill="none" stroke="#1565c0" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="16.9" cy="59.0" r="3.6" fill="#c62828"/>
+<text x="28.9" y="50.0" font-size="17" fill="#c62828" text-anchor="middle" xml:space="preserve"><tspan>A</tspan></text>
+<circle cx="73.5" cy="111.2" r="3.6" fill="#c62828"/>
+<text x="88.5" y="105.2" font-size="17" fill="#c62828" text-anchor="middle" xml:space="preserve"><tspan>B</tspan></text>
+<circle cx="130.1" cy="163.4" r="3.6" fill="#c62828"/>
+<text x="130.1" y="185.3" font-size="17" fill="#c62828" text-anchor="middle" xml:space="preserve"><tspan>C</tspan></text>
+<circle cx="186.7" cy="111.2" r="3.6" fill="#c62828"/>
+<text x="201.7" y="131.2" font-size="17" fill="#c62828" text-anchor="middle" xml:space="preserve"><tspan>D</tspan></text>
+<circle cx="243.2" cy="59.0" r="3.6" fill="#c62828"/>
+<text x="243.2" y="50.0" font-size="17" fill="#c62828" text-anchor="middle" xml:space="preserve"><tspan>E</tspan></text>
+<circle cx="299.8" cy="111.2" r="3.6" fill="#c62828"/>
+<text x="314.8" y="105.2" font-size="17" fill="#c62828" text-anchor="middle" xml:space="preserve"><tspan>F</tspan></text>
+<circle cx="356.4" cy="163.4" r="3.6" fill="#c62828"/>
+<text x="356.4" y="185.3" font-size="17" fill="#c62828" text-anchor="middle" xml:space="preserve"><tspan>G</tspan></text>
+<circle cx="413.0" cy="111.2" r="3.6" fill="#c62828"/>
+<text x="428.0" y="131.2" font-size="17" fill="#c62828" text-anchor="middle" xml:space="preserve"><tspan>H</tspan></text>
+</svg>

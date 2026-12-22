@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 351 367" width="351" height="367" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<circle cx="152.0" cy="175.2" r="110.0" fill="none" stroke="#8a969c" stroke-width="1.6"/>
+<line x1="12.0" y1="175.2" x2="289.8" y2="175.2" stroke="#263238" stroke-width="1.8" stroke-linecap="round"/>
+<polygon points="297.0,175.2 288.0,171.4 288.0,179.0" fill="#263238"/>
+<line x1="152.0" y1="305.2" x2="152.0" y2="42.4" stroke="#263238" stroke-width="1.8" stroke-linecap="round"/>
+<polygon points="152.0,35.2 148.2,44.2 155.8,44.2" fill="#263238"/>
+<text x="310.0" y="181.1" font-size="17" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan font-style="italic">x</tspan></text>
+<text x="152.0" y="28.1" font-size="17" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan font-style="italic">y</tspan></text>
+<line x1="152.0" y1="175.2" x2="222.7" y2="90.9" stroke="#1565c0" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="222.7" y1="90.9" x2="222.7" y2="175.2" stroke="#78909c" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="5 4"/>
+<circle cx="222.7" cy="90.9" r="7" fill="#ffe0b2" stroke="#263238" stroke-width="2"/>
+<circle cx="222.7" cy="175.2" r="3.6" fill="#c62828"/>
+<line x1="152.0" y1="175.2" x2="258.3" y2="146.7" stroke="#78909c" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="238.7" y="84.5" font-size="16" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>P</tspan></text>
+<text x="226.7" y="197.8" font-size="16" fill="#c62828" text-anchor="middle" xml:space="preserve"><tspan>P′</tspan></text>
+<text x="179.2" y="125.1" font-size="16" fill="#1565c0" text-anchor="middle" xml:space="preserve"><tspan font-style="italic">A</tspan></text>
+<text x="302.7" y="140.4" font-size="16" fill="#78909c" text-anchor="middle" xml:space="preserve"><tspan>P at </tspan><tspan font-style="italic">t</tspan><tspan> = 0</tspan></text>
+<path d="M196.0,175.2 A44,44 0 0 0 194.5,163.8" fill="none" stroke="#6a1b9a" stroke-width="1.8"/>
+<text x="211.5" y="172.7" font-size="15" fill="#6a1b9a" text-anchor="middle">φ</text>
+<path d="M184.8,166.4 A34,34 0 0 0 173.9,149.2" fill="none" stroke="#c62828" stroke-width="1.8"/>
+<text x="197.5" y="151.4" font-size="15" fill="#c62828" text-anchor="middle" font-weight="bold">ωt</text>
+<polyline points="210.2,65.7 208.6,64.8 206.9,64.0 205.2,63.2 203.5,62.4 201.8,61.6 200.1,60.9 198.3,60.2 196.6,59.5 194.8,58.8 193.1,58.2 191.3,57.6 189.5,57.0 187.7,56.5 185.9,55.9 184.1,55.4 182.3,55.0 180.5,54.5 178.6,54.1 176.8,53.7 175.0,53.3 173.1,53.0 171.3,52.7 169.4,52.4 167.5,52.2 165.7,52.0 163.8,51.8 161.9,51.6 160.1,51.5 158.2,51.4" fill="none" stroke="#c62828" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="168.3" y1="51.7" x2="162.1" y2="51.5" stroke="#c62828" stroke-width="2.4" stroke-linecap="round"/>
+<polygon points="156.3,51.3 163.4,54.5 163.6,48.5" fill="#c62828"/>
+<text x="185.9" y="45.0" font-size="16" fill="#c62828" text-anchor="middle" xml:space="preserve"><tspan font-style="italic">ω</tspan></text>
+<line x1="152.0" y1="325.2" x2="213.9" y2="325.2" stroke="#c62828" stroke-width="2.4" stroke-linecap="round"/>
+<polygon points="222.7,325.2 211.7,320.6 211.7,329.8" fill="#c62828"/>
+<line x1="152.0" y1="315.2" x2="152.0" y2="333.2" stroke="#263238" stroke-width="1.4" stroke-linecap="round"/>
+<text x="187.4" y="350.8" font-size="16" fill="#c62828" text-anchor="middle" xml:space="preserve"><tspan font-style="italic">x</tspan><tspan> = </tspan><tspan font-style="italic">A</tspan><tspan> cos(</tspan><tspan font-style="italic">ωt</tspan><tspan> + </tspan><tspan font-style="italic">φ</tspan><tspan>)</tspan></text>
+</svg>

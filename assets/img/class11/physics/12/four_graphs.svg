@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 735 215" width="735" height="215" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<line x1="16.9" y1="145.2" x2="129.7" y2="145.2" stroke="#263238" stroke-width="1.8" stroke-linecap="round"/>
+<polygon points="136.9,145.2 127.9,141.4 127.9,149.0" fill="#263238"/>
+<line x1="16.9" y1="145.2" x2="16.9" y2="42.4" stroke="#263238" stroke-width="1.8" stroke-linecap="round"/>
+<polygon points="16.9,35.2 13.1,44.2 20.7,44.2" fill="#263238"/>
+<text x="142.9" y="151.1" font-size="17" fill="#263238" text-anchor="start" xml:space="preserve"><tspan font-style="italic">T</tspan></text>
+<text x="16.9" y="28.1" font-size="17" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan font-style="italic">V</tspan></text>
+<line x1="16.9" y1="145.2" x2="110.4" y2="60.2" stroke="#1565c0" stroke-width="2.8" stroke-linecap="round"/>
+<text x="74.9" y="174.8" font-size="16" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan font-style="italic">P</tspan><tspan> constant</tspan></text>
+<text x="74.9" y="198.8" font-size="16" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>(a)</tspan></text>
+<line x1="206.9" y1="145.2" x2="319.7" y2="145.2" stroke="#263238" stroke-width="1.8" stroke-linecap="round"/>
+<polygon points="326.9,145.2 317.9,141.4 317.9,149.0" fill="#263238"/>
+<line x1="206.9" y1="145.2" x2="206.9" y2="42.4" stroke="#263238" stroke-width="1.8" stroke-linecap="round"/>
+<polygon points="206.9,35.2 203.2,44.2 210.7,44.2" fill="#263238"/>
+<text x="332.9" y="151.1" font-size="17" fill="#263238" text-anchor="start" xml:space="preserve"><tspan font-style="italic">V</tspan></text>
+<text x="206.9" y="28.1" font-size="17" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan font-style="italic">P</tspan></text>
+<line x1="215.7" y1="57.2" x2="303.7" y2="137.2" stroke="#1565c0" stroke-width="2.8" stroke-linecap="round"/>
+<text x="264.9" y="174.8" font-size="16" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan font-style="italic">T</tspan><tspan> constant</tspan></text>
+<text x="264.9" y="198.8" font-size="16" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>(b)</tspan></text>
+<line x1="396.9" y1="145.2" x2="509.7" y2="145.2" stroke="#263238" stroke-width="1.8" stroke-linecap="round"/>
+<polygon points="516.9,145.2 507.9,141.4 507.9,149.0" fill="#263238"/>
+<line x1="396.9" y1="145.2" x2="396.9" y2="42.4" stroke="#263238" stroke-width="1.8" stroke-linecap="round"/>
+<polygon points="396.9,35.2 393.2,44.2 400.7,44.2" fill="#263238"/>
+<text x="522.9" y="151.1" font-size="17" fill="#263238" text-anchor="start" xml:space="preserve"><tspan font-style="italic">T</tspan></text>
+<text x="396.9" y="28.1" font-size="17" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan font-style="italic">P</tspan></text>
+<line x1="396.9" y1="145.2" x2="490.4" y2="60.2" stroke="#1565c0" stroke-width="2.8" stroke-linecap="round"/>
+<text x="454.9" y="174.8" font-size="16" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan font-style="italic">V</tspan><tspan> constant</tspan></text>
+<text x="454.9" y="198.8" font-size="16" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>(c)</tspan></text>
+<line x1="586.9" y1="145.2" x2="699.7" y2="145.2" stroke="#263238" stroke-width="1.8" stroke-linecap="round"/>
+<polygon points="706.9,145.2 697.9,141.4 697.9,149.0" fill="#263238"/>
+<line x1="586.9" y1="145.2" x2="586.9" y2="42.4" stroke="#263238" stroke-width="1.8" stroke-linecap="round"/>
+<polygon points="586.9,35.2 583.1,44.2 590.7,44.2" fill="#263238"/>
+<text x="712.9" y="151.1" font-size="17" fill="#263238" text-anchor="start" xml:space="preserve"><tspan font-style="italic">T</tspan></text>
+<text x="586.9" y="28.1" font-size="17" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan font-style="italic">PV</tspan></text>
+<line x1="586.9" y1="85.2" x2="685.9" y2="85.2" stroke="#1565c0" stroke-width="2.8" stroke-linecap="round"/>
+<text x="644.9" y="174.8" font-size="16" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>fixed amount</tspan></text>
+<text x="644.9" y="198.8" font-size="16" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>(d)</tspan></text>
+</svg>

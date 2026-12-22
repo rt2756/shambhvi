@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 702 285" width="702" height="285" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<line x1="70.6" y1="27.6" x2="150.6" y2="27.6" stroke="#263238" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="80.6" y1="27.6" x2="73.5" y2="20.5" stroke="#78909c" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="92.6" y1="27.6" x2="85.5" y2="20.5" stroke="#78909c" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="104.6" y1="27.6" x2="97.5" y2="20.5" stroke="#78909c" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="116.6" y1="27.6" x2="109.5" y2="20.5" stroke="#78909c" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="128.6" y1="27.6" x2="121.5" y2="20.5" stroke="#78909c" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="140.6" y1="27.6" x2="133.5" y2="20.5" stroke="#78909c" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="110.6" y1="27.6" x2="110.6" y2="251.6" stroke="#78909c" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="5 4"/>
+<polyline points="110.6,27.6 199.3,217.9" fill="none" stroke="#6d4c41" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="12.0,213.0 18.5,216.3 25.2,219.4 31.9,222.3 38.8,224.9 45.7,227.3 52.7,229.5 59.8,231.4 66.9,233.0 74.1,234.4 81.4,235.6 88.6,236.4 95.9,237.1 103.3,237.5 110.6,237.6 117.9,237.5 125.2,237.1 132.5,236.4 139.8,235.6 147.1,234.4 154.3,233.0 161.4,231.4 168.5,229.5 175.5,227.3 182.4,224.9 189.3,222.3 196.0,219.4 202.6,216.3 209.2,213.0 215.6,209.5" fill="none" stroke="#78909c" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4 5"/>
+<path d="M110.6,71.6 A44,44 0 0 0 129.2,67.5" fill="none" stroke="#1565c0" stroke-width="1.8"/>
+<text x="124.0" y="93.3" font-size="15" fill="#1565c0" text-anchor="middle">θ</text>
+<text x="175.0" y="122.4" font-size="16" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan font-style="italic">L</tspan></text>
+<circle cx="199.3" cy="217.9" r="10" fill="#ffe0b2" stroke="#263238" stroke-width="2"/>
+<text x="96.6" y="269.2" font-size="16" fill="#78909c" text-anchor="middle" xml:space="preserve"><tspan>centre</tspan></text>
+<text x="154.0" y="221.8" font-size="15" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan font-style="italic">s</tspan><tspan> = </tspan><tspan font-style="italic">Lθ</tspan></text>
+<line x1="442.9" y1="228.2" x2="392.1" y2="119.5" stroke="#78909c" stroke-width="1.3" stroke-linecap="round" stroke-dasharray="4 4"/>
+<line x1="400.6" y1="137.6" x2="373.7" y2="79.9" stroke="#2e7d32" stroke-width="2.8" stroke-linecap="round"/>
+<polygon points="369.9,71.9 370.4,83.8 378.8,79.9" fill="#2e7d32"/>
+<text x="363.6" y="64.2" font-size="17" fill="#2e7d32" text-anchor="middle" xml:space="preserve"><tspan font-style="italic">T</tspan></text>
+<line x1="400.6" y1="137.6" x2="400.6" y2="208.8" stroke="#1565c0" stroke-width="2.8" stroke-linecap="round"/>
+<polygon points="400.6,217.6 405.2,206.6 396.0,206.6" fill="#1565c0"/>
+<text x="400.6" y="238.5" font-size="17" fill="#1565c0" text-anchor="middle" xml:space="preserve"><tspan font-style="italic">mg</tspan></text>
+<path d="M400.6,171.6 A34,34 0 0 0 415.0,168.4" fill="none" stroke="#1565c0" stroke-width="1.8"/>
+<text x="411.4" y="191.7" font-size="15" fill="#1565c0" text-anchor="middle">θ</text>
+<circle cx="400.6" cy="137.6" r="3.6" fill="#263238"/>
+<text x="400.6" y="27.2" font-size="16" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>forces on the bob</tspan></text>
+<line x1="580.6" y1="137.6" x2="580.6" y2="208.8" stroke="#1565c0" stroke-width="2.8" stroke-linecap="round"/>
+<polygon points="580.6,217.6 585.2,206.6 576.0,206.6" fill="#1565c0"/>
+<line x1="580.6" y1="137.6" x2="607.5" y2="195.3" stroke="#6a1b9a" stroke-width="2.2" stroke-linecap="round"/>
+<polygon points="611.2,203.3 610.8,191.4 602.4,195.3" fill="#6a1b9a"/>
+<line x1="580.6" y1="137.6" x2="557.9" y2="148.2" stroke="#c62828" stroke-width="2.8" stroke-linecap="round"/>
+<polygon points="549.9,151.9 561.9,151.4 558.0,143.1" fill="#c62828"/>
+<line x1="611.2" y1="203.3" x2="580.6" y2="217.6" stroke="#78909c" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="3 4"/>
+<line x1="549.9" y1="151.9" x2="580.6" y2="217.6" stroke="#78909c" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="3 4"/>
+<circle cx="580.6" cy="137.6" r="3.6" fill="#263238"/>
+<text x="580.6" y="238.2" font-size="16" fill="#1565c0" text-anchor="middle" xml:space="preserve"><tspan font-style="italic">mg</tspan></text>
+<text x="655.2" y="212.9" font-size="16" fill="#6a1b9a" text-anchor="middle" xml:space="preserve"><tspan font-style="italic">mg</tspan><tspan> cos </tspan><tspan font-style="italic">θ</tspan></text>
+<text x="509.9" y="157.5" font-size="16" fill="#c62828" text-anchor="middle" xml:space="preserve"><tspan font-style="italic">mg</tspan><tspan> sin </tspan><tspan font-style="italic">θ</tspan></text>
+<text x="580.6" y="27.2" font-size="16" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>the weight in two parts</tspan></text>
+</svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 532 277" width="532" height="277" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<line x1="137.6" y1="115.2" x2="179.2" y2="42.8" stroke="#2e7d32" stroke-width="2.8" stroke-linecap="round"/>
+<polygon points="183.6,35.2 174.1,42.4 182.1,47.0" fill="#2e7d32"/>
+<text x="191.0" y="28.1" font-size="17" fill="#2e7d32" text-anchor="middle" xml:space="preserve"><tspan font-style="italic">T</tspan></text>
+<line x1="137.6" y1="115.2" x2="137.6" y2="186.4" stroke="#1565c0" stroke-width="2.8" stroke-linecap="round"/>
+<polygon points="137.6,195.2 142.2,184.2 132.9,184.2" fill="#1565c0"/>
+<text x="137.6" y="216.1" font-size="17" fill="#1565c0" text-anchor="middle" xml:space="preserve"><tspan font-style="italic">Mg</tspan></text>
+<circle cx="137.6" cy="115.2" r="3.6" fill="#263238"/>
+<text x="137.6" y="240.8" font-size="16" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>seen from the road:</tspan></text>
+<text x="137.6" y="260.8" font-size="16" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>net force </tspan><tspan font-style="italic">Mv</tspan><tspan dy="-6.1" font-size="11.5">2</tspan><tspan dy="6.1">/</tspan><tspan font-style="italic">R</tspan><tspan>, to the centre</tspan></text>
+<line x1="197.6" y1="145.2" x2="243.6" y2="145.2" stroke="#2e7d32" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="234.7" y1="149.9" x2="243.6" y2="145.2" stroke="#2e7d32" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="234.7" y1="140.5" x2="243.6" y2="145.2" stroke="#2e7d32" stroke-width="2.2" stroke-linecap="round"/>
+<text x="225.6" y="168.8" font-size="16" fill="#2e7d32" text-anchor="middle" xml:space="preserve"><tspan font-style="italic">v</tspan><tspan dy="-6.1" font-size="11.5">2</tspan><tspan dy="6.1">/</tspan><tspan font-style="italic">R</tspan></text>
+<line x1="467.6" y1="115.2" x2="467.6" y2="186.4" stroke="#1565c0" stroke-width="2.8" stroke-linecap="round"/>
+<polygon points="467.6,195.2 472.2,184.2 462.9,184.2" fill="#1565c0"/>
+<line x1="467.6" y1="115.2" x2="430.4" y2="115.2" stroke="#6a1b9a" stroke-width="2.8" stroke-linecap="round"/>
+<polygon points="421.6,115.2 432.6,119.8 432.6,110.6" fill="#6a1b9a"/>
+<line x1="467.6" y1="115.2" x2="426.0" y2="187.6" stroke="#c62828" stroke-width="2.8" stroke-linecap="round"/>
+<polygon points="421.6,195.2 431.1,188.0 423.0,183.4" fill="#c62828"/>
+<line x1="421.6" y1="115.2" x2="421.6" y2="195.2" stroke="#78909c" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="4 4"/>
+<line x1="467.6" y1="195.2" x2="421.6" y2="195.2" stroke="#78909c" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="4 4"/>
+<text x="483.6" y="200.8" font-size="16" fill="#1565c0" text-anchor="middle" xml:space="preserve"><tspan font-style="italic">g</tspan></text>
+<text x="395.6" y="116.8" font-size="16" fill="#6a1b9a" text-anchor="middle" xml:space="preserve"><tspan font-style="italic">v</tspan><tspan dy="-6.1" font-size="11.5">2</tspan><tspan dy="6.1">/</tspan><tspan font-style="italic">R</tspan></text>
+<text x="399.6" y="200.8" font-size="16" fill="#c62828" text-anchor="middle" xml:space="preserve"><tspan font-style="italic">g</tspan><tspan dy="4.0" font-size="11.5">eff</tspan></text>
+<text x="457.6" y="240.8" font-size="16" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>inside the car:</tspan></text>
+<text x="457.6" y="260.8" font-size="16" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>a new “weight”</tspan></text>
+</svg>

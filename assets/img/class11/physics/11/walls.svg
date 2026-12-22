@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 618 180" width="618" height="180" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<polygon points="12.0,136.0 276.0,136.0 276.0,12.0 12.0,12.0" fill="#d7ccc8" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="24.0,124.0 136.0,124.0 136.0,24.0 24.0,24.0" fill="#ffccbc" fill-opacity="1"/>
+<polygon points="152.0,124.0 264.0,124.0 264.0,24.0 152.0,24.0" fill="#bbdefb" fill-opacity="1"/>
+<text x="38.0" y="45.6" font-size="16" fill="#263238" text-anchor="start" xml:space="preserve" font-weight="bold"><tspan>A</tspan></text>
+<text x="250.0" y="45.6" font-size="16" fill="#263238" text-anchor="end" xml:space="preserve" font-weight="bold"><tspan>B</tspan></text>
+<text x="80.0" y="87.6" font-size="16" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan font-style="italic">P</tspan><tspan dy="4.0" font-size="11.5">A</tspan><tspan dy="-4.0">, </tspan><tspan font-style="italic">V</tspan><tspan dy="4.0" font-size="11.5">A</tspan></text>
+<text x="208.0" y="87.6" font-size="16" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan font-style="italic">P</tspan><tspan dy="4.0" font-size="11.5">B</tspan><tspan dy="-4.0">, </tspan><tspan font-style="italic">V</tspan><tspan dy="4.0" font-size="11.5">B</tspan></text>
+<text x="144.0" y="163.6" font-size="16" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>(a) adiabatic wall</tspan></text>
+<polygon points="342.0,136.0 606.0,136.0 606.0,12.0 342.0,12.0" fill="#d7ccc8" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="354.0,124.0 472.0,124.0 472.0,24.0 354.0,24.0" fill="#e1bee7" fill-opacity="1"/>
+<polygon points="476.0,124.0 594.0,124.0 594.0,24.0 476.0,24.0" fill="#e1bee7" fill-opacity="1"/>
+<polygon points="472.0,124.0 476.0,124.0 476.0,24.0 472.0,24.0" fill="#bf6b3a" fill-opacity="1"/>
+<text x="368.0" y="45.6" font-size="16" fill="#263238" text-anchor="start" xml:space="preserve" font-weight="bold"><tspan>A</tspan></text>
+<text x="580.0" y="45.6" font-size="16" fill="#263238" text-anchor="end" xml:space="preserve" font-weight="bold"><tspan>B</tspan></text>
+<text x="413.0" y="87.6" font-size="16" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan font-style="italic">T</tspan></text>
+<text x="535.0" y="87.6" font-size="16" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan font-style="italic">T</tspan></text>
+<text x="474.0" y="163.6" font-size="16" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>(b) diathermic wall, in the end</tspan></text>
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 584 234" width="584" height="234" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<polygon points="32.0,162.0 142.0,162.0 142.0,82.0 32.0,82.0" fill="#bbdefb" fill-opacity="1"/>
+<polyline points="32.0,12.0 32.0,162.0 142.0,162.0 142.0,12.0" fill="none" stroke="#263238" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="33.0,82.0 141.0,82.0 141.0,70.0 33.0,70.0" fill="#cfd8dc" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="12.0,186.0 162.0,186.0 162.0,166.0 12.0,166.0" fill="#ffab91" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="87.0" y="181.6" font-size="16" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>hot plate</tspan></text>
+<line x1="87.0" y1="158.0" x2="87.0" y2="126.8" stroke="#c62828" stroke-width="4" stroke-linecap="round"/>
+<polygon points="87.0,118.0 82.4,129.0 91.6,129.0" fill="#c62828"/>
+<text x="102.0" y="137.9" font-size="17" fill="#c62828" text-anchor="start" xml:space="preserve"><tspan font-style="italic">Q</tspan></text>
+<text x="87.0" y="105.6" font-size="16" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>gas</tspan></text>
+<text x="87.0" y="217.6" font-size="16" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>(a) by heat</tspan></text>
+<polygon points="278.0,176.0 416.0,176.0 416.0,12.0 402.0,12.0 402.0,162.0 292.0,162.0 292.0,12.0 278.0,12.0" fill="#d7ccc8" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="292.0,162.0 402.0,162.0 402.0,100.0 292.0,100.0" fill="#bbdefb" fill-opacity="1"/>
+<polygon points="293.0,100.0 401.0,100.0 401.0,88.0 293.0,88.0" fill="#cfd8dc" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="327.0,88.0 367.0,88.0 367.0,48.0 327.0,48.0" fill="#90a4ae" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<line x1="426.0" y1="40.0" x2="426.0" y2="81.2" stroke="#2e7d32" stroke-width="4" stroke-linecap="round"/>
+<polygon points="426.0,90.0 430.6,79.0 421.4,79.0" fill="#2e7d32"/>
+<text x="438.0" y="67.6" font-size="16" fill="#2e7d32" text-anchor="start" xml:space="preserve"><tspan>the weight sinks</tspan></text>
+<text x="347.0" y="135.6" font-size="16" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>gas</tspan></text>
+<text x="426.0" y="159.6" font-size="16" fill="#263238" text-anchor="start" xml:space="preserve"><tspan>insulated</tspan></text>
+<text x="347.0" y="217.6" font-size="16" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>(b) by work</tspan></text>
+</svg>

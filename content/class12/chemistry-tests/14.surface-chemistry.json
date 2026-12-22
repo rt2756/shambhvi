@@ -1,0 +1,383 @@
+{
+ "title": "14. Surface Chemistry",
+ "tests": [
+  {
+   "q": [
+    {
+     "t": "Which is adsorption, not absorption?",
+     "o": [
+      "water vapour held by silica gel",
+      "water taken up by a sponge",
+      "ammonia gas dissolving in water",
+      "water vapour turning $\\ce{CaCl2}$ into a hydrate"
+     ],
+     "e": "Silica gel holds the water on the walls of its pores. In the others the substance spreads through the whole material."
+    },
+    {
+     "t": "How does the amount of a physisorbed gas change when it gets warmer at constant pressure?",
+     "o": [
+      "It falls.",
+      "It rises.",
+      "It rises first and then falls.",
+      "It stays the same."
+     ],
+     "e": "Physisorption gives out heat and is quickly at equilibrium. Heating pushes the equilibrium back towards the free gas."
+    },
+    {
+     "t": "A gas is adsorbed by a solid. Which signs are usual?",
+     "o": [
+      "$\\Delta H<0$, $\\Delta S<0$, $\\Delta G<0$",
+      "$\\Delta H>0$, $\\Delta S>0$, $\\Delta G<0$",
+      "$\\Delta H<0$, $\\Delta S>0$, $\\Delta G<0$",
+      "$\\Delta H<0$, $\\Delta S<0$, $\\Delta G>0$"
+     ],
+     "e": "The molecules lose their freedom ($\\Delta S<0$), and it happens by itself ($\\Delta G<0$). Then $\\Delta H = \\Delta G+T\\Delta S$ must be negative."
+    },
+    {
+     "t": "Critical temperatures: $\\ce{NH3}$ 405 K, $\\ce{CO}$ 133 K, $\\ce{N2}$ 126 K, $\\ce{He}$ 5 K. Which gas does charcoal hold best?",
+     "o": [
+      "$\\ce{NH3}$",
+      "$\\ce{CO}$",
+      "$\\ce{N2}$",
+      "$\\ce{He}$"
+     ],
+     "e": "A high critical temperature shows strong forces between the molecules. The same forces hold the gas on the charcoal."
+    },
+    {
+     "t": "What kind of colloid is milk?",
+     "o": [
+      "an emulsion: liquid in liquid",
+      "a gel: liquid in solid",
+      "a sol: solid in liquid",
+      "a foam: gas in liquid"
+     ],
+     "e": "Milk is fat in fine drops spread in water. Both are liquid."
+    },
+    {
+     "t": "A beam of light can be seen from the side in a gold sol, but not in salt water. Why?",
+     "o": [
+      "The gold particles are large enough to scatter light.",
+      "Gold particles give out light.",
+      "Salt water absorbs the light.",
+      "The gold particles are all charged."
+     ],
+     "e": "Particles that are not much smaller than the wavelength of light scatter it to all sides: the Tyndall effect. Single ions are far too small."
+    },
+    {
+     "t": "2.0 g of charcoal has adsorbed 0.50 g of a gas. What is $\\dfrac xm$?",
+     "n": 0.25,
+     "k": "0.50/2.0",
+     "e": "$x$ is the mass of the gas and $m$ that of the adsorbent: $\\dfrac{0.50}{2.0} = 0.25$ gram of gas for each gram.",
+     "tol": 0.005
+    },
+    {
+     "t": "Colloid P has the gold number 0.01, Q has 0.3, R has 25. Which one protects a gold sol best?",
+     "o": [
+      "P",
+      "Q",
+      "R",
+      "all the same"
+     ],
+     "e": "The gold number says how many milligrams are needed. P does the job with the smallest amount."
+    },
+    {
+     "t": "Which ion does the work when a negative sol coagulates?",
+     "o": [
+      "the cation of the added salt",
+      "the anion of the added salt",
+      "both ions equally",
+      "water molecules"
+     ],
+     "e": "The ion with the opposite charge gathers around the particles and hides their charge. For a negative sol this is the cation."
+    },
+    {
+     "t": "What happens above the critical micelle concentration of a soap?",
+     "o": [
+      "Soap ions gather to balls with their tails inside.",
+      "All soap falls out as a solid.",
+      "Soap ions break up into smaller ions.",
+      "The tails turn towards the water."
+     ],
+     "e": "The surface is full. Now the tails hide from the water inside micelles, and the charged heads look outwards."
+    }
+   ]
+  },
+  {
+   "q": [
+    {
+     "t": "The pressure of a gas over a solid is made 16 times larger. The amount held becomes twice as large. Find $n$ in the Freundlich equation $\\dfrac xm = kp^{1/n}$.",
+     "n": 4,
+     "k": "math.log(16)/math.log(2)",
+     "e": "$2 = 16^{1/n}$. Since $2^4 = 16$, $n = 4$."
+    },
+    {
+     "t": "A plot of $\\log\\frac xm$ against $\\log p$ ($p$ in bar) cuts the vertical axis at 0.48. What is $\\frac xm$ at 1.0 bar?",
+     "n": 3.0,
+     "k": "10**0.48",
+     "e": "At 1.0 bar $\\log p = 0$, so $\\log\\frac xm = \\log k = 0.48$. $\\dfrac xm = k = 10^{0.48} = 3.0$. The slope is not needed.",
+     "tol": 0.05
+    },
+    {
+     "t": "A little $\\ce{AgNO3}$ solution is dropped into much NaCl solution. What charge do the AgCl particles get, and why?",
+     "o": [
+      "negative, because they adsorb $\\ce{Cl-}$",
+      "negative, because they adsorb $\\ce{NO3-}$",
+      "positive, because they adsorb $\\ce{Na+}$",
+      "positive, because they adsorb $\\ce{Ag+}$"
+     ],
+     "e": "A particle takes up the ion that belongs to its own crystal and is in excess. Here $\\ce{Cl-}$ is left over. $\\ce{Na+}$ and $\\ce{NO3-}$ don't fit into the crystal."
+    },
+    {
+     "t": "Which order of coagulating power is right for a negative $\\ce{As2S3}$ sol?",
+     "o": [
+      "$\\ce{AlCl3}>\\ce{BaCl2}>\\ce{NaCl}$",
+      "$\\ce{NaCl}>\\ce{BaCl2}>\\ce{AlCl3}$",
+      "$\\ce{Na3PO4}>\\ce{Na2SO4}>\\ce{NaCl}$",
+      "$\\ce{BaCl2}>\\ce{AlCl3}>\\ce{NaCl}$"
+     ],
+     "e": "For a negative sol the cation works, and the higher its charge, the stronger: $\\ce{Al^3+}>\\ce{Ba^2+}>\\ce{Na+}$. In the three sodium salts the cation is the same."
+    },
+    {
+     "t": "100 mL of a sol just coagulates with 4.0 mL of $0.50\\ \\text{M}$ NaCl. What is the coagulation value of NaCl?",
+     "n": 20,
+     "k": "4.0*0.50/0.100",
+     "e": "$4.0\\times0.50 = 2.0\\ \\text{mmol}$ of NaCl for 0.100 L of sol. For 1 L that is 20 mmol.",
+     "u": "mmol/L",
+     "tol": 0.3
+    },
+    {
+     "t": "Cubes with an edge of 1.0 mm are ground to cubes with an edge of 1.0 µm. How many times larger does the total surface become?",
+     "n": 1000,
+     "k": "1e-3/1e-6",
+     "e": "The total volume stays. The surface of a given volume grows as the edge gets shorter: $\\dfrac{10^{-3}}{10^{-6}} = 1000$ times.",
+     "u": "times"
+    },
+    {
+     "t": "Fresh $\\ce{Fe(OH)3}$ precipitate is shaken with a little $\\ce{FeCl3}$ solution and becomes a red-brown sol. Why?",
+     "o": [
+      "The grains adsorb $\\ce{Fe^3+}$ and repel each other.",
+      "The $\\ce{Fe(OH)3}$ dissolves as single ions.",
+      "The grains adsorb $\\ce{Cl-}$ and attract each other.",
+      "$\\ce{FeCl3}$ forms a coat of water around the grains."
+     ],
+     "e": "This is peptisation. The grains take up the ion they have in common with the electrolyte. All get the same charge and push each other apart."
+    },
+    {
+     "t": "3.00 g of charcoal is shaken with 150 mL of $0.200\\ \\text{M}$ acetic acid ($M = 60\\ \\text{g mol}^{-1}$). The concentration falls to $0.160\\ \\text{M}$. How many milligrams of acid does 1 g of charcoal hold?",
+     "n": 120,
+     "k": "(0.200-0.160)*150*60/3.00",
+     "e": "Gone from the solution: $0.040\\times150 = 6.0\\ \\text{mmol}$, or 360 mg. It is on 3.00 g of charcoal: $\\dfrac{360}{3.00} = 120\\ \\text{mg}$ per gram.",
+     "u": "mg",
+     "tol": 1
+    },
+    {
+     "t": "A drop of water spreads evenly in a cream and only makes it thinner. What does this show?",
+     "o": [
+      "The cream is an oil-in-water emulsion.",
+      "The cream is a water-in-oil emulsion.",
+      "The cream is a true solution.",
+      "The cream has no emulsifier."
+     ],
+     "e": "You can dilute an emulsion with its medium in any amount. Here water is the medium. In a water-in-oil emulsion added water would form a separate layer."
+    },
+    {
+     "t": "The amount of hydrogen that is chemisorbed on a metal powder rises when it is warmed from 150 K to 250 K. What is the reason?",
+     "o": [
+      "More molecules get over the activation hill.",
+      "Chemisorption takes in heat at low temperature.",
+      "Warm hydrogen has stronger van der Waals forces.",
+      "The surface of the metal grows when it is warmed."
+     ],
+     "e": "At 150 K the process is so slow that equilibrium isn't reached. Warming speeds it up. Once at equilibrium, more heat lowers the amount, because chemisorption is exothermic."
+    }
+   ]
+  },
+  {
+   "q": [
+    {
+     "t": "The line shows the adsorption of a gas ($p$ in bar). What is $\\frac xm$ at a pressure of 100 bar, if the line goes on?",
+     "n": 15.8,
+     "k": "10**(0.2+0.5*2)",
+     "e": "Intercept: $\\log k = 0.2$. Slope: $\\dfrac{0.7-0.2}{1-0} = 0.5$. At 100 bar $\\log p = 2$: $\\log\\frac xm = 0.2+0.5\\times2 = 1.2$, so $\\frac xm = 10^{1.2} = 15.8$. (At so high a pressure a real surface may be full before that.)",
+     "tol": 0.2,
+     "img": "assets/img/class12/chemistry/14/t_iso.svg",
+     "alt": "Logarithm of x over m against logarithm of p: a straight line through 0.2 at zero and 0.7 at one"
+    },
+    {
+     "t": "A surface has equal places, and each holds one molecule. At 0.50 bar 25% of the places are filled. What percentage is filled at 4.5 bar and the same temperature?",
+     "n": 75,
+     "k": "100*3/4",
+     "e": "The molecules leave in proportion to the filled part and arrive in proportion to the pressure and the empty part: $\\dfrac{\\theta}{1-\\theta} = Kp$. At 0.50 bar it is $\\dfrac{0.25}{0.75} = \\dfrac13$. At nine times the pressure it is 3, so $\\theta = \\dfrac34$.",
+     "u": "%",
+     "tol": 0.5
+    },
+    {
+     "t": "In a sulphur sol each particle consists of 2000 $\\ce{S8}$ molecules. One litre contains 1.28 g of sulphur ($\\ce{S}$ = 32). What is the osmotic pressure at 300 K? ($R = 8.314\\ \\text{J K}^{-1}\\,\\text{mol}^{-1}$)",
+     "n": 6.2,
+     "k": "1.28/(2000*256)*1000*8.314*300",
+     "e": "Molar mass of the particles: $2000\\times256 = 5.12\\times10^5\\ \\text{g mol}^{-1}$. $C = \\dfrac{1.28}{5.12\\times10^5} = 2.50\\times10^{-6}\\ \\text{mol L}^{-1} = 2.50\\times10^{-3}\\ \\text{mol m}^{-3}$. $\\Pi = 2.50\\times10^{-3}\\times8.314\\times300 = 6.2\\ \\text{Pa}$.",
+     "u": "Pa",
+     "tol": 0.1
+    },
+    {
+     "t": "Which statements about lyophobic sols are right? <b>Tick all that apply.</b>",
+     "o": [
+      "Too long dialysis can make them coagulate.",
+      "Gelatin can protect them against salt.",
+      "Mixing with a sol of opposite charge can make both coagulate.",
+      "After drying you get the sol back by adding water."
+     ],
+     "e": "The last traces of electrolyte give the particles their charge. Gelatin covers them with a lyophilic coat. Opposite charges cancel. But the particles join for good when they dry: lyophobic sols are irreversible.",
+     "m": 3
+    },
+    {
+     "t": "1.50 g of a solid takes up 120 mg of a dye ($M = 320\\ \\text{g mol}^{-1}$) in one full layer. Each molecule covers $1.20\\ \\text{nm}^2$. How large is the surface of 1 g of the solid? ($N_{\\text{A}} = 6.022\\times10^{23}\\ \\text{mol}^{-1}$)",
+     "n": 181,
+     "k": "0.120/320*6.022e23*1.20e-18/1.50",
+     "e": "$\\dfrac{0.120}{320} = 3.75\\times10^{-4}\\ \\text{mol}$, or $2.258\\times10^{20}$ molecules. They cover $2.258\\times10^{20}\\times1.20\\times10^{-18} = 271\\ \\text{m}^2$ on 1.50 g. For 1 g: $181\\ \\text{m}^2$.",
+     "u": "m²",
+     "tol": 2
+    },
+    {
+     "t": "A solid holds the same amount of a gas at 290 K and 0.20 bar as at 310 K and 0.50 bar. How much heat is given out when 1 mol is adsorbed? ($R = 8.314\\ \\text{J K}^{-1}\\,\\text{mol}^{-1}$)",
+     "n": 34.2,
+     "k": "8.314e-3*math.log(2.5)/(1/290-1/310)",
+     "e": "Free gas and adsorbed gas are in equilibrium, as with a vapour pressure: $\\ln\\dfrac{p_2}{p_1} = \\dfrac{q}{R}\\left(\\dfrac1{T_1}-\\dfrac1{T_2}\\right)$. $\\ln2.5 = 0.916$, and the bracket is $2.225\\times10^{-4}\\ \\text{K}^{-1}$. $q = \\dfrac{0.916\\times8.314}{2.225\\times10^{-4}} = 3.42\\times10^4\\ \\text{J}$.",
+     "u": "kJ",
+     "tol": 0.4
+    },
+    {
+     "t": "A solution of sodium lauryl sulphate contains $0.0500\\ \\text{mol L}^{-1}$. The CMC is $0.0080\\ \\text{mol L}^{-1}$, and a micelle has 70 anions. Find the concentration of micelles in units of $10^{-4}\\ \\text{mol L}^{-1}$.",
+     "n": 6.0,
+     "k": "1e4*(0.0500-0.0080)/70",
+     "e": "Single anions stay at the CMC. In micelles: $0.0500-0.0080 = 0.0420\\ \\text{mol L}^{-1}$. $\\dfrac{0.0420}{70} = 6.0\\times10^{-4}\\ \\text{mol L}^{-1}$.",
+     "u": "×10⁻⁴ mol/L",
+     "tol": 0.05
+    },
+    {
+     "t": "The decomposition of a gas on hot platinum is zero order at 1 bar. What is the best explanation?",
+     "o": [
+      "The surface is full, so more gas doesn't put more molecules on it.",
+      "The gas doesn't touch the metal at all.",
+      "The activation energy is zero.",
+      "The reaction has reached equilibrium."
+     ],
+     "e": "Only adsorbed molecules react. At 1 bar all places are taken. The rate depends on the number of places, not on the pressure. At very low pressure it would become first order."
+    },
+    {
+     "t": "An $\\ce{Fe(OH)3}$ sol is made by adding a little $\\ce{FeCl3}$ to much NaOH solution. Most of the NaOH is then removed by dialysis. Which salt coagulates it at the smallest concentration?",
+     "o": [
+      "$\\ce{AlCl3}$",
+      "$\\ce{K2SO4}$",
+      "$\\ce{K4[Fe(CN)6]}$",
+      "$\\ce{MgCl2}$"
+     ],
+     "e": "Look at the recipe: $\\ce{OH-}$ is in excess and is adsorbed, so this sol is <b>negative</b>. Dialysis takes out the free alkali, but the adsorbed $\\ce{OH-}$ stays. Now the cation counts, and $\\ce{Al^3+}$ has the highest charge. The highly charged anion in $\\ce{K4[Fe(CN)6]}$ would be the best for the usual positive sol."
+    },
+    {
+     "t": "A dilute dye follows $\\dfrac xm = kC$ with $k = 0.20\\ \\text{L g}^{-1}$. How many grams of charcoal, added at once, take 90% of the dye out of 0.50 L of solution?",
+     "n": 22.5,
+     "k": "9*0.50/0.20",
+     "e": "What is on the charcoal is 9 times what stays in the water: $kmC = 9VC$. $C$ cancels: $m = \\dfrac{9\\times0.50}{0.20} = 22.5\\ \\text{g}$.",
+     "u": "g",
+     "tol": 0.2
+    }
+   ]
+  },
+  {
+   "q": [
+    {
+     "t": "The gas is in a closed vessel of constant volume. How many hours does it take until its pressure falls from 1.00 bar to 0.25 bar?",
+     "n": 0.44,
+     "k": "(math.log(4)/4+0.75)/2.5",
+     "u": "h",
+     "tol": 0.01,
+     "p": "A gas falls apart on a hot metal wire at a constant temperature. Only adsorbed molecules react. The surface has equal places for one molecule each, adsorption is always at equilibrium, and the products don't stick. The rate is the fall of the pressure per hour, $-\\dfrac{dp}{dt}$. The graph shows $\\dfrac{1}{\\text{rate}}$ against $\\dfrac1p$.",
+     "pn": 3,
+     "pimg": "assets/img/class12/chemistry/14/t_rate.svg",
+     "palt": "One over rate against one over pressure: a straight line from 0.4 at zero through 0.6 at 2, 0.8 at 4, 1.0 at 6 and 1.2 at 8",
+     "e": "<b>Surface:</b> $\\text{rate} = \\dfrac{kKp}{1+Kp}$, so $\\dfrac1{\\text{rate}} = \\dfrac1k+\\dfrac1{kK}\\cdot\\dfrac1p$. <b>Graph:</b> intercept 0.40, slope $\\dfrac{0.60-0.40}{2} = 0.10$. So $k = 2.5\\ \\text{bar h}^{-1}$ and $K = \\dfrac{0.40}{0.10} = 4.0\\ \\text{bar}^{-1}$. <b>Integrate:</b> $\\left(\\dfrac1{Kp}+1\\right)dp = -k\\,dt$ gives $kt = \\dfrac1K\\ln\\dfrac{p_0}{p}+(p_0-p) = \\dfrac{1.386}{4.0}+0.75 = 1.097$, and $t = \\dfrac{1.097}{2.5} = 0.44\\ \\text{h}$. The first part is first order, the second zero order."
+    },
+    {
+     "t": "A second gas Q does not react, but it takes the same places. With 0.50 bar of the first gas, 0.060 bar of Q cuts the rate to half. What is $K$ of Q?",
+     "n": 50,
+     "k": "(6-3)/0.060",
+     "u": "bar⁻¹",
+     "tol": 0.5,
+     "e": "<b>Two gases, one surface:</b> with the empty part $\\theta_0$, the filled parts are $Kp\\theta_0$ and $K_{\\text{Q}}p_{\\text{Q}}\\theta_0$, and all add up to 1. So $\\text{rate} = \\dfrac{kKp}{1+Kp+K_{\\text{Q}}p_{\\text{Q}}}$. <b>Numbers:</b> the graph gives $K = 4.0\\ \\text{bar}^{-1}$, so $Kp = 2.0$. Without Q the denominator is 3.0. Half the rate needs 6.0. So $K_{\\text{Q}}p_{\\text{Q}} = 3.0$, and $K_{\\text{Q}} = 50\\ \\text{bar}^{-1}$. A little of a gas that sticks well is a strong poison."
+    },
+    {
+     "t": "Which statements about this wire and gas are right? <b>Tick all that apply.</b>",
+     "o": [
+      "At 0.25 bar the reaction has the order 0.5, that is $\\dfrac{d\\ln(\\text{rate})}{d\\ln p} = 0.5$.",
+      "At very high starting pressures the half-life grows with the starting pressure.",
+      "A second wire of the same kind next to the first changes the intercept, but not the ratio of intercept to slope.",
+      "When the wire gets hotter, both $k$ and $K$ grow."
+     ],
+     "m": 3,
+     "e": "<b>Order:</b> $\\ln(\\text{rate}) = \\ln(kK)+\\ln p-\\ln(1+Kp)$. The slope against $\\ln p$ is $\\dfrac1{1+Kp}$, the empty part. At 0.25 bar $Kp = 1$: order 0.5. <b>High pressure:</b> the surface is full, zero order, and $t_{1/2} = \\dfrac{p_0}{2k}$ grows with $p_0$. <b>Second wire:</b> $k$ doubles, so intercept and slope are both halved, and $K$ stays. <b>Heat:</b> $k$ grows (Arrhenius), but $K$ gets <b>smaller</b>, because adsorption gives out heat."
+    },
+    {
+     "t": "1.00 g of charcoal is shaken with 100 mL of $0.0700\\ \\text{M}$ acetic acid. 10.0 mL of the clear liquid then needs 16.0 mL of $0.0250\\ \\text{M}$ NaOH. Adsorption follows the Freundlich equation with $n = 2$. How many grams of this charcoal, added at once, bring 250 mL of $0.0900\\ \\text{M}$ acid down to $0.0100\\ \\text{M}$?",
+     "n": 13.3,
+     "k": "0.250*80/((0.0700-0.0250*16.0/10.0)*100*(0.0100/0.0400)**0.5)",
+     "e": "<b>Titration:</b> $C = \\dfrac{16.0\\times0.0250}{10.0} = 0.0400\\ \\text{M}$ is left. <b>Balance:</b> 1.00 g took up $(0.0700-0.0400)\\times100 = 3.00\\ \\text{mmol}$. <b>Freundlich:</b> $\\frac xm$ goes with $\\sqrt C$. At $0.0100\\ \\text{M}$ it is $3.00\\times\\sqrt{\\dfrac{0.0100}{0.0400}} = 1.50\\ \\text{mmol}$ per gram. <b>Balance again:</b> $(0.0900-0.0100)\\times250 = 20.0\\ \\text{mmol}$ must go: $\\dfrac{20.0}{1.50} = 13.3\\ \\text{g}$.",
+     "u": "g",
+     "tol": 0.2
+    },
+    {
+     "t": "Two AgI sols are made from $0.0100\\ \\text{M}$ KI and $0.0100\\ \\text{M}$ $\\ce{AgNO3}$, 70.0 mL in all for each. The drawings show how their particles move in an electric field. Each sol holds 0.300 mmol of AgI ($M = 235$, density $5.68\\ \\text{g cm}^{-3}$) as balls with the radius 10 nm. In each clear liquid 0.0950 mmol of the ion in excess is left. Which statements are right? <b>Tick all that apply.</b>",
+     "o": [
+      "Sol Q was made with 40.0 mL of KI.",
+      "Each particle holds about 1000 extra ions.",
+      "Equal volumes of P and Q, mixed, coagulate, because the charges just cancel.",
+      "If a membrane holds back the particles of P, the liquid moves to the minus plate."
+     ],
+     "m": 3,
+     "img": "assets/img/class12/chemistry/14/t_sols.svg",
+     "alt": "Two troughs with a plus plate on the left and a minus plate on the right. Particles of sol P move to the right, particles of sol Q move to the left",
+     "e": "<b>Sign:</b> Q moves to the plus plate, so it is negative and holds $\\ce{I-}$: KI was in excess. <b>Volumes:</b> 0.300 mmol of AgI needs 30.0 mL of each solution. The other 10.0 mL are the excess, so 40.0 mL of KI. <b>On the particles:</b> $0.100-0.0950 = 0.0050\\ \\text{mmol}$, or $3.0\\times10^{18}$ ions. <b>Number of balls:</b> the mass is $0.300\\times10^{-3}\\times235 = 0.0705\\ \\text{g}$. One ball has $\\dfrac43\\pi(10^{-6})^3\\times5.68 = 2.38\\times10^{-17}\\ \\text{g}$, so there are $3.0\\times10^{15}$: about 1000 ions on each. <b>Mixing:</b> P has the same numbers with $\\ce{Ag+}$. <b>Membrane:</b> the liquid around the positive P carries the negative counter-ions, so it moves to the <b>plus</b> plate."
+    },
+    {
+     "t": "A sol contains 1.00 g of a protein in each litre and has the osmotic pressure 62.4 Pa at 300 K. The dry protein has the density $1.30\\ \\text{g cm}^{-3}$. Treat a particle as a ball. What is its radius? ($R = 8.314\\ \\text{J K}^{-1}\\,\\text{mol}^{-1}$, $N_{\\text{A}} = 6.022\\times10^{23}\\ \\text{mol}^{-1}$)",
+     "n": 2.3,
+     "k": "1e7*(3*(1.00/(62.4/(8.314*300)/1000))/6.022e23/1.30/(4*math.pi))**(1/3)",
+     "e": "<b>Counting particles:</b> $C = \\dfrac{\\Pi}{RT} = \\dfrac{62.4}{8.314\\times300} = 0.0250\\ \\text{mol m}^{-3} = 2.50\\times10^{-5}\\ \\text{mol L}^{-1}$. So $M = \\dfrac{1.00}{2.50\\times10^{-5}} = 4.0\\times10^4\\ \\text{g mol}^{-1}$. <b>One particle:</b> $\\dfrac{4.0\\times10^4}{6.022\\times10^{23}} = 6.64\\times10^{-20}\\ \\text{g}$, or $5.11\\times10^{-20}\\ \\text{cm}^3$. <b>Ball:</b> $r = \\sqrt[3]{\\dfrac{3V}{4\\pi}} = 2.3\\times10^{-7}\\ \\text{cm} = 2.3\\ \\text{nm}$.",
+     "u": "nm",
+     "tol": 0.05
+    },
+    {
+     "t": "A closed vessel of 1.00 L contains a gas and a solid with places for 0.0300 mol of it, one molecule on each of its equal places. At 300 K equilibrium is reached at 0.500 bar, and just half of the places are filled. Adsorption gives out $30.0\\ \\text{kJ mol}^{-1}$. What is the pressure at equilibrium at 320 K? (Neglect the volume of the solid. $R = 8.314\\ \\text{J K}^{-1}\\,\\text{mol}^{-1} = 0.08314\\ \\text{L bar K}^{-1}\\,\\text{mol}^{-1}$)",
+     "n": 0.634,
+     "tol": 0.01,
+     "u": "bar",
+     "k": "(lambda K,a,N,n:(-(a+N*K-n*K)+math.sqrt((a+N*K-n*K)**2+4*a*K*n))/(2*a*K))(2.0*math.exp(-30000/8.314*(1/300-1/320)),1/(0.08314*320),0.0300,0.0150+0.500/(0.08314*300))",
+     "e": "<b>At 300 K:</b> half full means $Kp = 1$, so $K = 2.00\\ \\text{bar}^{-1}$. On the solid: 0.0150 mol. In the gas: $\\dfrac{0.500}{0.08314\\times300} = 0.0200\\ \\text{mol}$. Together 0.0350 mol. <b>K at 320 K:</b> $\\ln\\dfrac{K_2}{K_1} = -\\dfrac{30000}{8.314}\\left(\\dfrac1{300}-\\dfrac1{320}\\right) = -0.752$, so $K_2 = 0.943\\ \\text{bar}^{-1}$. <b>Balance at 320 K:</b> $\\dfrac{p}{26.6}+0.0300\\times\\dfrac{0.943p}{1+0.943p} = 0.0350$. This is a quadratic equation, or try values: $p = 0.634\\ \\text{bar}$. Without the solid, heating would give only $0.500\\times\\dfrac{320}{300} = 0.533\\ \\text{bar}$. The rest has left the surface."
+    },
+    {
+     "t": "1.00 g of a catalyst contains 0.50% platinum (density $21.45\\ \\text{g cm}^{-3}$) as tiny balls of equal size. Its platinum surface binds 0.180 mL of $\\ce{H2}$ (22.7 L/mol), one H atom on each surface atom. Each surface atom has an area of $0.080\\ \\text{nm}^2$. What is the radius of the balls? ($N_{\\text{A}} = 6.022\\times10^{23}\\ \\text{mol}^{-1}$)",
+     "n": 0.92,
+     "k": "1e9*3*(0.0050/21.45*1e-6)/(2*0.180e-3/22.7*6.022e23*0.080e-18)",
+     "e": "<b>Chemisorption:</b> $\\dfrac{0.180}{22700} = 7.93\\times10^{-6}\\ \\text{mol}$ of $\\ce{H2}$ splits into $1.586\\times10^{-5}\\ \\text{mol}$ of H. So there are $9.55\\times10^{18}$ surface atoms, with $0.764\\ \\text{m}^2$. <b>Volume:</b> $\\dfrac{0.0050}{21.45} = 2.331\\times10^{-4}\\ \\text{cm}^3 = 2.331\\times10^{-10}\\ \\text{m}^3$. <b>Balls:</b> $\\dfrac{\\text{surface}}{\\text{volume}} = \\dfrac3r$, so $r = \\dfrac{3\\times2.331\\times10^{-10}}{0.764} = 9.2\\times10^{-10}\\ \\text{m}$.",
+     "u": "nm",
+     "tol": 0.02
+    },
+    {
+     "t": "A surfactant <b>without charge</b> has the CMC $1.0\\times10^{-3}\\ \\text{mol L}^{-1}$. A solution with $0.0100\\ \\text{mol L}^{-1}$ of it has the osmotic pressure 2.74 kPa at 300 K. How many molecules are in one micelle? ($R = 8.314\\ \\text{J K}^{-1}\\,\\text{mol}^{-1}$)",
+     "n": 90,
+     "k": "9.0e-3/(1.1e-3-1.0e-3)",
+     "e": "<b>Osmotic pressure counts particles:</b> $C = \\dfrac{2740}{8.314\\times300} = 1.10\\ \\text{mol m}^{-3} = 1.10\\times10^{-3}\\ \\text{mol L}^{-1}$. <b>CMC:</b> $1.0\\times10^{-3}$ of it are single molecules. The rest, $0.10\\times10^{-3}$, are micelles. They hold $0.0100-0.0010 = 9.0\\times10^{-3}\\ \\text{mol L}^{-1}$ of molecules. $\\dfrac{9.0\\times10^{-3}}{1.0\\times10^{-4}} = 90$.",
+     "tol": 3
+    },
+    {
+     "t": "For a gas on a certain solid $\\Delta H = -20.0\\ \\text{kJ mol}^{-1}$. At a gas pressure of 1 bar $\\Delta S = -80.0\\ \\text{J K}^{-1}\\,\\text{mol}^{-1}$ at a given filling. Up to which temperature does the gas stick by itself at this filling, if its pressure is 10 bar? (Ideal gas; $\\Delta H$ and the entropy of the adsorbed gas stay the same. $R = 8.314\\ \\text{J K}^{-1}\\,\\text{mol}^{-1}$)",
+     "n": 329,
+     "k": "20000/(80.0-8.314*math.log(10))",
+     "e": "<b>Entropy of a gas:</b> at 10 bar the free gas has less freedom than at 1 bar, by $R\\ln10 = 19.1\\ \\text{J K}^{-1}\\,\\text{mol}^{-1}$. So it loses less when it sticks: $\\Delta S = -80.0+19.1 = -60.9$. <b>Limit:</b> $\\Delta G = 0$, $T = \\dfrac{\\Delta H}{\\Delta S} = \\dfrac{20000}{60.9} = 329\\ \\text{K}$. At 1 bar it is only 250 K. This is why pressure helps adsorption.",
+     "u": "K",
+     "tol": 2
+    }
+   ]
+  }
+ ]
+}

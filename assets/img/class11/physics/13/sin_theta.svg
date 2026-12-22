@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 449 320" width="449" height="320" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<line x1="45.5" y1="281.2" x2="414.3" y2="281.2" stroke="#263238" stroke-width="1.8" stroke-linecap="round"/>
+<polygon points="421.5,281.2 412.5,277.4 412.5,285.0" fill="#263238"/>
+<line x1="45.5" y1="281.2" x2="45.5" y2="42.4" stroke="#263238" stroke-width="1.8" stroke-linecap="round"/>
+<polygon points="45.5,35.2 41.7,44.2 49.3,44.2" fill="#263238"/>
+<text x="427.5" y="287.1" font-size="17" fill="#263238" text-anchor="start" xml:space="preserve"><tspan font-style="italic">θ</tspan></text>
+<text x="45.5" y="28.1" font-size="17" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>value</tspan></text>
+<polyline points="45.5,281.2 50.0,278.4 54.5,275.6 59.0,272.7 63.5,269.9 68.0,267.1 72.5,264.3 77.0,261.4 81.5,258.6 86.0,255.8 90.5,253.0 95.0,250.2 99.5,247.3 104.0,244.5 108.5,241.7 113.0,238.9 117.5,236.0 122.0,233.2 126.5,230.4 131.0,227.6 135.5,224.7 140.0,221.9 144.5,219.1 149.0,216.3 153.5,213.5 158.0,210.6 162.5,207.8 167.0,205.0 171.5,202.2 176.0,199.3 180.5,196.5 185.0,193.7 189.5,190.9 194.0,188.1 198.5,185.2 203.0,182.4 207.5,179.6 212.0,176.8 216.5,173.9 221.0,171.1 225.5,168.3 230.0,165.5 234.5,162.7 239.0,159.8 243.5,157.0 248.0,154.2 252.5,151.4 257.0,148.5 261.5,145.7 266.0,142.9 270.5,140.1 275.0,137.3 279.5,134.4 284.0,131.6 288.5,128.8 293.0,126.0 297.5,123.1 302.0,120.3 306.5,117.5 311.0,114.7 315.5,111.8 320.0,109.0 324.5,106.2 329.0,103.4 333.5,100.6 338.0,97.7 342.5,94.9 347.0,92.1 351.5,89.3 356.0,86.4 360.5,83.6 365.0,80.8 369.5,78.0 374.0,75.2 378.5,72.3 383.0,69.5 387.5,66.7 392.0,63.9 396.5,61.0 401.0,58.2 405.5,55.4" fill="none" stroke="#c62828" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="45.5,281.2 50.0,278.4 54.5,275.6 59.0,272.7 63.5,269.9 68.0,267.1 72.5,264.3 77.0,261.5 81.5,258.7 86.0,255.9 90.5,253.2 95.0,250.4 99.5,247.6 104.0,244.9 108.5,242.2 113.0,239.5 117.5,236.8 122.0,234.1 126.5,231.4 131.0,228.8 135.5,226.2 140.0,223.6 144.5,221.0 149.0,218.5 153.5,215.9 158.0,213.4 162.5,211.0 167.0,208.5 171.5,206.1 176.0,203.7 180.5,201.3 185.0,199.0 189.5,196.7 194.0,194.4 198.5,192.2 203.0,190.0 207.5,187.8 212.0,185.7 216.5,183.6 221.0,181.6 225.5,179.6 230.0,177.6 234.5,175.6 239.0,173.7 243.5,171.9 248.0,170.1 252.5,168.3 257.0,166.6 261.5,164.9 266.0,163.3 270.5,161.7 275.0,160.1 279.5,158.6 284.0,157.2 288.5,155.8 293.0,154.4 297.5,153.1 302.0,151.9 306.5,150.7 311.0,149.5 315.5,148.4 320.0,147.3 324.5,146.3 329.0,145.4 333.5,144.5 338.0,143.6 342.5,142.8 347.0,142.1 351.5,141.4 356.0,140.8 360.5,140.2 365.0,139.7 369.5,139.2 374.0,138.8 378.5,138.4 383.0,138.1 387.5,137.9 392.0,137.7 396.5,137.6 401.0,137.5 405.5,137.4" fill="none" stroke="#1565c0" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="125.5" y1="285.2" x2="125.5" y2="277.2" stroke="#263238" stroke-width="1.6" stroke-linecap="round"/>
+<text x="125.5" y="304.1" font-size="17" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>20°</tspan></text>
+<line x1="225.5" y1="285.2" x2="225.5" y2="277.2" stroke="#263238" stroke-width="1.6" stroke-linecap="round"/>
+<text x="225.5" y="304.1" font-size="17" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>45°</tspan></text>
+<line x1="405.5" y1="285.2" x2="405.5" y2="277.2" stroke="#263238" stroke-width="1.6" stroke-linecap="round"/>
+<text x="405.5" y="304.1" font-size="17" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>90°</tspan></text>
+<line x1="41.5" y1="209.3" x2="49.5" y2="209.3" stroke="#263238" stroke-width="1.6" stroke-linecap="round"/>
+<text x="36.5" y="215.2" font-size="17" fill="#263238" text-anchor="end" xml:space="preserve"><tspan>0.5</tspan></text>
+<line x1="41.5" y1="137.4" x2="49.5" y2="137.4" stroke="#263238" stroke-width="1.6" stroke-linecap="round"/>
+<text x="36.5" y="143.3" font-size="17" fill="#263238" text-anchor="end" xml:space="preserve"><tspan>1</tspan></text>
+<line x1="41.5" y1="65.6" x2="49.5" y2="65.6" stroke="#263238" stroke-width="1.6" stroke-linecap="round"/>
+<text x="36.5" y="71.5" font-size="17" fill="#263238" text-anchor="end" xml:space="preserve"><tspan>1.5</tspan></text>
+<line x1="125.5" y1="281.2" x2="125.5" y2="166.2" stroke="#78909c" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="279.5" y="87.5" font-size="17" fill="#c62828" text-anchor="middle" xml:space="preserve"><tspan font-style="italic">θ</tspan><tspan> in radians</tspan></text>
+<text x="357.5" y="166.5" font-size="17" fill="#1565c0" text-anchor="middle" xml:space="preserve"><tspan>sin </tspan><tspan font-style="italic">θ</tspan></text>
+</svg>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 612 174" width="612" height="174" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<polygon points="12.0,130.0 280.0,130.0 280.0,12.0 12.0,12.0" fill="#d7ccc8" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="26.0,116.0 266.0,116.0 266.0,26.0 26.0,26.0" fill="#ffffff" fill-opacity="1"/>
+<polygon points="26.0,116.0 146.0,116.0 146.0,26.0 26.0,26.0" fill="#90caf9" fill-opacity="1"/>
+<text x="146.0" y="157.6" font-size="16" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>(a) before</tspan></text>
+<polygon points="332.0,130.0 600.0,130.0 600.0,12.0 332.0,12.0" fill="#d7ccc8" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="346.0,116.0 586.0,116.0 586.0,26.0 346.0,26.0" fill="#ffffff" fill-opacity="1"/>
+<polygon points="346.0,116.0 586.0,116.0 586.0,26.0 346.0,26.0" fill="#d6eafc" fill-opacity="1"/>
+<text x="466.0" y="157.6" font-size="16" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>(b) after</tspan></text>
+<line x1="146.0" y1="116.0" x2="146.0" y2="26.0" stroke="#263238" stroke-width="4" stroke-linecap="round"/>
+<text x="86.0" y="76.6" font-size="16" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>gas</tspan></text>
+<text x="206.0" y="76.6" font-size="16" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>vacuum</tspan></text>
+<text x="466.0" y="76.6" font-size="16" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>gas, </tspan><tspan font-style="italic">P</tspan><tspan>/2, 2</tspan><tspan font-style="italic">V</tspan></text>
+</svg>

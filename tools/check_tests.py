@@ -64,7 +64,7 @@ def check_jee_fields(q, qi, count, where, problems, jee):
             problems += [f"{where}: {p}" for p in jee_lint.lint(str(part), q.get("ub", False))]
             if "**" in str(part): problems.append(f"{where}: ** shows as asterisks in a test; use <b>...</b>")
         # options are shuffled on the page, so an explanation can't point at one by its place
-        place = re.search(r"\b(the|in the) (first|second|third|fourth|last)( one| two| three| option| statement| choice)s?\b|\boption [A-D]\b", str(q.get("e", "")), re.I)
+        place = re.search(r"\b(the|in the) (first|second|third|fourth|last)( one| two| three| option| statement| choice)s?\b|\bthe last (system|set|pair|graph|matrix|function|reaction|compound|list|formula|expression)\b|\boption [A-D]\b", str(q.get("e", "")), re.I)
         if "o" in q and place: problems.append(f"{where}: explanation says {place.group(0)!r}, but options are shuffled; name the option's content")
 
 def check_file(path, problems):

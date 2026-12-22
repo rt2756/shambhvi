@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 399 252" width="399" height="252" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<circle cx="102.0" cy="149.6" r="90" fill="#e3f2fd" stroke="#263238" stroke-width="2"/>
+<polyline points="34.9,209.6 35.9,210.8 39.0,211.9 43.9,213.0 50.6,213.9 58.9,214.7 68.5,215.4 79.1,215.9 90.4,216.2 102.0,216.3 113.6,216.2 124.9,215.9 135.5,215.4 145.1,214.7 153.4,213.9 160.1,213.0 165.0,211.9 168.1,210.8 169.1,209.6" fill="none" stroke="#78909c" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="17.1,179.6 18.4,181.1 22.3,182.5 28.5,183.8 37.0,185.1 47.5,186.1 59.6,186.9 73.0,187.6 87.3,188.0 102.0,188.1 116.7,188.0 131.0,187.6 144.4,186.9 156.5,186.1 167.0,185.1 175.5,183.8 181.7,182.5 185.6,181.1 186.9,179.6" fill="none" stroke="#78909c" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="12.0,149.6 13.4,151.2 17.4,152.7 24.1,154.1 33.1,155.4 44.1,156.5 57.0,157.4 71.2,158.1 86.4,158.5 102.0,158.6 117.6,158.5 132.8,158.1 147.0,157.4 159.9,156.5 170.9,155.4 179.9,154.1 186.6,152.7 190.6,151.2 192.0,149.6" fill="none" stroke="#78909c" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="17.1,119.6 18.4,121.1 22.3,122.5 28.5,123.8 37.0,125.1 47.5,126.1 59.6,126.9 73.0,127.6 87.3,128.0 102.0,128.1 116.7,128.0 131.0,127.6 144.4,126.9 156.5,126.1 167.0,125.1 175.5,123.8 181.7,122.5 185.6,121.1 186.9,119.6" fill="none" stroke="#78909c" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="34.9,89.6 35.9,90.8 39.0,91.9 43.9,93.0 50.6,93.9 58.9,94.7 68.5,95.4 79.1,95.9 90.4,96.2 102.0,96.3 113.6,96.2 124.9,95.9 135.5,95.4 145.1,94.7 153.4,93.9 160.1,93.0 165.0,91.9 168.1,90.8 169.1,89.6" fill="none" stroke="#78909c" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="102.0" y1="149.6" x2="102.0" y2="30.4" stroke="#263238" stroke-width="1.8" stroke-linecap="round"/>
+<polygon points="102.0,21.6 97.4,32.6 106.6,32.6" fill="#263238"/>
+<text x="114.0" y="27.2" font-size="16" fill="#263238" text-anchor="start" xml:space="preserve"><tspan>towards the wall</tspan></text>
+<line x1="102.0" y1="149.6" x2="154.2" y2="87.4" stroke="#1565c0" stroke-width="2.8" stroke-linecap="round"/>
+<polygon points="159.9,80.7 149.2,86.1 156.3,92.1" fill="#1565c0"/>
+<path d="M123.9,123.6 A34,34 0 0 0 102.0,115.6" fill="none" stroke="#263238" stroke-width="1.8"/>
+<text x="119.1" y="107.8" font-size="15" fill="#263238" text-anchor="middle">θ</text>
+<text x="212.0" y="155.2" font-size="16" fill="#263238" text-anchor="start" xml:space="preserve"><tspan>strips of equal height</tspan></text>
+<text x="212.0" y="179.2" font-size="16" fill="#263238" text-anchor="start" xml:space="preserve"><tspan>have equal areas</tspan></text>
+</svg>

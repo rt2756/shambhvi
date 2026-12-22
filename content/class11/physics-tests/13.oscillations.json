@@ -1,0 +1,356 @@
+{
+ "title": "13. Oscillations",
+ "tests": [
+  {
+   "q": [
+    {
+     "t": "A tuning fork vibrates at $200\\ \\text{Hz}$. What is its period in milliseconds?",
+     "n": 5,
+     "u": "ms",
+     "k": "1000/200",
+     "e": "$T = \\dfrac1\\nu = \\dfrac{1}{200} = 0.005\\ \\text{s} = 5\\ \\text{ms}$. In one second $200$ swings must fit, so each takes a two-hundredth of a second."
+    },
+    {
+     "t": "A particle has the acceleration $a = -4x$ (SI units). What is its period in seconds? Give two decimal places.",
+     "n": 3.14,
+     "u": "s",
+     "k": "2*math.pi/math.sqrt(4)",
+     "e": "Compare with $a = -\\omega^2x$: $\\omega = 2\\ \\text{rad s}^{-1}$. $T = \\dfrac{2\\pi}{2} = 3.14\\ \\text{s}$. The factor $4$ is $\\omega^2$, not $\\omega$.",
+     "tol": 0.01
+    },
+    {
+     "t": "A particle in SHM travels $12\\ \\text{cm}$ of path in one period. What is its amplitude in centimetres?",
+     "n": 3,
+     "u": "cm",
+     "k": "12/4",
+     "e": "In one period it covers the amplitude four times: out, back, out to the other side, back. $A = \\dfrac{12}{4} = 3\\ \\text{cm}$."
+    },
+    {
+     "t": "Where is a particle in SHM fastest?",
+     "o": [
+      "At the centre",
+      "At the two ends",
+      "Halfway between the centre and an end",
+      "It has the same speed everywhere"
+     ],
+     "e": "$v = \\omega\\sqrt{A^2-x^2}$ is largest for $x = 0$. At the ends the particle turns round and is at rest for a moment."
+    },
+    {
+     "t": "A particle moves in SHM with the amplitude $0.05\\ \\text{m}$ and $\\omega = 4\\ \\text{rad s}^{-1}$. What is its greatest speed in $\\text{m s}^{-1}$?",
+     "n": 0.2,
+     "u": "m/s",
+     "k": "4*0.05",
+     "e": "$v_{\\text{max}} = \\omega A = 4\\times0.05 = 0.20\\ \\text{m s}^{-1}$.",
+     "tol": 0.001
+    },
+    {
+     "t": "A $0.5\\ \\text{kg}$ block on a smooth level table is fixed to a spring with $k = 200\\ \\text{N m}^{-1}$. What is $\\omega$ in $\\text{rad s}^{-1}$?",
+     "n": 20,
+     "u": "rad/s",
+     "k": "math.sqrt(200/0.5)",
+     "e": "$\\omega = \\sqrt{\\dfrac km} = \\sqrt{\\dfrac{200}{0.5}} = 20\\ \\text{rad s}^{-1}$. The amplitude doesn't matter."
+    },
+    {
+     "t": "The bob of a simple pendulum is replaced by one with twice the mass. The length to its centre stays the same. The period",
+     "o": [
+      "stays the same",
+      "doubles",
+      "becomes $\\sqrt2$ times as long",
+      "becomes half as long"
+     ],
+     "e": "The pull back, $mg\\sin\\theta$, doubles, but the mass that must be moved doubles too. The two cancel in $T = 2\\pi\\sqrt{L/g}$."
+    },
+    {
+     "t": "A block on a spring has the total energy $0.4\\ \\text{J}$. How large is its potential energy, in joules, when it is halfway between the centre and an end?",
+     "n": 0.1,
+     "u": "J",
+     "k": "0.4*0.5**2",
+     "e": "$U = \\tfrac12kx^2$ goes with $x^2$. Half the distance means a quarter of the greatest value: $\\tfrac14\\times0.4 = 0.1\\ \\text{J}$. The other $0.3\\ \\text{J}$ is kinetic.",
+     "tol": 0.001
+    },
+    {
+     "t": "In SHM, how do acceleration and displacement compare at every moment?",
+     "o": [
+      "They have opposite directions, and their sizes are in proportion",
+      "They have the same direction, and their sizes are in proportion",
+      "The acceleration is greatest where the displacement is zero",
+      "The acceleration is constant while the displacement changes"
+     ],
+     "e": "$a = -\\omega^2x$. The minus sign says that the acceleration always points back to the centre. At the ends both have their greatest size."
+    },
+    {
+     "t": "The string of a simple pendulum is made four times as long. By which factor does its period grow?",
+     "n": 2,
+     "k": "math.sqrt(4)",
+     "e": "$T\\propto\\sqrt L$, and $\\sqrt4 = 2$."
+    }
+   ]
+  },
+  {
+   "q": [
+    {
+     "t": "The graph shows an SHM. What is the greatest speed of the particle in $\\text{cm s}^{-1}$? Give one decimal place.",
+     "n": 15.7,
+     "u": "cm/s",
+     "k": "2*math.pi*4/1.6",
+     "e": "From the graph: $A = 4\\ \\text{cm}$ and $T = 1.6\\ \\text{s}$. $v_{\\text{max}} = \\dfrac{2\\pi A}{T} = \\dfrac{2\\pi\\times4}{1.6} = 15.7\\ \\text{cm s}^{-1}$. It is the slope of the curve where it crosses the time axis.",
+     "tol": 0.1,
+     "img": "assets/img/class11/physics/13/test_xt.svg",
+     "alt": "A sine curve of x in centimetres against t in seconds: tops at 4, bottoms at minus 4, first top at 0.4 seconds, second top at 2.0 seconds"
+    },
+    {
+     "t": "A block on a spring has the period $T$. The spring is cut into two equal halves, and the block is fixed to <b>one</b> of them. The new period is",
+     "o": [
+      "$\\dfrac{T}{\\sqrt2}$",
+      "$\\sqrt2\\,T$",
+      "$\\dfrac T2$",
+      "$T$"
+     ],
+     "e": "The same force stretches half a spring only half as much. So its force constant is $2k$. $T\\propto\\dfrac{1}{\\sqrt k}$ gives $\\dfrac{T}{\\sqrt2}$."
+    },
+    {
+     "t": "A particle moves in SHM with the amplitude $5\\ \\text{cm}$ and $\\omega = 2\\ \\text{rad s}^{-1}$. What is its speed in $\\text{cm s}^{-1}$ at $3\\ \\text{cm}$ from the centre?",
+     "n": 8,
+     "u": "cm/s",
+     "k": "2*math.sqrt(5**2-3**2)",
+     "e": "$v = \\omega\\sqrt{A^2-x^2} = 2\\sqrt{25-9} = 2\\times4 = 8\\ \\text{cm s}^{-1}$. The speed doesn't fall in proportion to the distance."
+    },
+    {
+     "t": "A block hangs at rest on a spring and stretches it by $4.0\\ \\text{cm}$. It is pulled down a little and let go. What is the period in seconds? Give two decimal places. ($g = 9.8\\ \\text{m s}^{-2}$)",
+     "n": 0.4,
+     "u": "s",
+     "k": "2*math.pi*math.sqrt(0.040/9.8)",
+     "e": "In balance $k\\delta = mg$, so $\\dfrac mk = \\dfrac\\delta g$. $T = 2\\pi\\sqrt{\\dfrac{0.040}{9.8}} = 0.40\\ \\text{s}$. You need neither the mass nor $k$.",
+     "tol": 0.005
+    },
+    {
+     "t": "A particle in SHM has the period $T$ and the amplitude $A$. How long does it take from the centre straight to $x = \\dfrac A2$?",
+     "o": [
+      "$\\dfrac{T}{12}$",
+      "$\\dfrac T8$",
+      "$\\dfrac T6$",
+      "$\\dfrac{T}{16}$"
+     ],
+     "e": "On the reference circle this is the angle whose sine is $\\tfrac12$: $30^\\circ$, a twelfth of the full circle. The second half of the way takes twice as long, $\\dfrac T6$."
+    },
+    {
+     "t": "A pendulum hangs in a lift that accelerates <b>downwards</b> with $\\dfrac g4$. By which factor is its period longer than in the lift at rest? Give two decimal places.",
+     "n": 1.15,
+     "k": "math.sqrt(1/(1-0.25))",
+     "e": "In the frame of the lift the bob feels $g_{\\text{eff}} = g-\\dfrac g4 = \\tfrac34g$. $T\\propto\\dfrac{1}{\\sqrt{g_{\\text{eff}}}}$, so the factor is $\\sqrt{\\tfrac43} = 1.15$.",
+     "tol": 0.01
+    },
+    {
+     "t": "A block on a spring has the amplitude $10\\ \\text{cm}$. At which distance from the centre, in centimetres, are its kinetic and potential energy equal? Give one decimal place.",
+     "n": 7.1,
+     "u": "cm",
+     "k": "10/math.sqrt(2)",
+     "e": "$U = \\tfrac12E$ means $x^2 = \\tfrac12A^2$. So $x = \\dfrac{10}{\\sqrt2} = 7.1\\ \\text{cm}$, not $5\\ \\text{cm}$: the energy goes with the square of the distance.",
+     "tol": 0.05
+    },
+    {
+     "t": "A particle moves as $x = 6\\sin\\omega t+8\\cos\\omega t$ (in cm). What is its amplitude in centimetres?",
+     "n": 10,
+     "u": "cm",
+     "k": "math.sqrt(6**2+8**2)",
+     "e": "Both terms have the same $\\omega$ and are a quarter period apart. $A = \\sqrt{6^2+8^2} = 10\\ \\text{cm}$. They don't reach their tops together, so it isn't $14$."
+    },
+    {
+     "t": "A weak force pushes a lightly damped oscillator again and again. When does the amplitude become very large?",
+     "o": [
+      "When the driving frequency is close to its natural frequency",
+      "When the driving frequency is as high as possible",
+      "When the driving frequency is as low as possible",
+      "When the damping is made as strong as possible"
+     ],
+     "e": "This is resonance. Near the natural frequency the force is in step with the velocity, so it feeds in energy during the whole swing. For a very slow driver the body only follows the force, and for a very fast one the mass can't follow."
+    },
+    {
+     "t": "The amplitude of a lightly damped oscillator has fallen to half of its first value. What percentage of the first energy is left?",
+     "n": 25,
+     "u": "%",
+     "k": "100*0.5**2",
+     "e": "$E = \\tfrac12kA^2$. Half the amplitude means a quarter of the energy: $25\\%$."
+    }
+   ]
+  },
+  {
+   "q": [
+    {
+     "t": "A $2\\ \\text{kg}$ block on a smooth table is fixed to a wall by two springs, one <b>after</b> the other, with $k_1 = 300$ and $k_2 = 600\\ \\text{N m}^{-1}$. What is $\\omega$ in $\\text{rad s}^{-1}$?",
+     "n": 10,
+     "u": "rad/s",
+     "k": "math.sqrt(300*600/(300+600)/2)",
+     "e": "In series both springs carry the same force, and the stretches add: $\\dfrac1k = \\dfrac{1}{300}+\\dfrac{1}{600} = \\dfrac{1}{200}$. $\\omega = \\sqrt{\\dfrac{200}{2}} = 10\\ \\text{rad s}^{-1}$. Side by side it would be $\\sqrt{450} = 21$."
+    },
+    {
+     "t": "Water fills $0.50\\ \\text{m}$ of the length of a U-tube with vertical arms (bend included). It is made to swing. What is the period in seconds, without friction? Give two decimal places. ($g = 9.8\\ \\text{m s}^{-2}$)",
+     "n": 1.0,
+     "u": "s",
+     "k": "2*math.pi*math.sqrt(0.50/(2*9.8))",
+     "e": "If the levels move by $x$, a column of height $2x$ isn't balanced, but the whole length $\\ell = 0.50\\ \\text{m}$ moves: $\\omega^2 = \\dfrac{2g}{\\ell}$. $T = 2\\pi\\sqrt{\\dfrac{0.50}{19.6}} = 1.00\\ \\text{s}$.",
+     "tol": 0.01
+    },
+    {
+     "t": "A block on a spring has $\\omega = 4\\ \\text{rad s}^{-1}$. At $t = 0$ it is $3\\ \\text{cm}$ from the centre and moves with $16\\ \\text{cm s}^{-1}$ towards the centre. What is its amplitude in centimetres?",
+     "n": 5,
+     "u": "cm",
+     "k": "math.sqrt(3**2+(16/4)**2)",
+     "e": "$A = \\sqrt{x_0^2+\\dfrac{v_0^2}{\\omega^2}} = \\sqrt{3^2+4^2} = 5\\ \\text{cm}$. The direction of the velocity doesn't matter for $A$, only for the phase."
+    },
+    {
+     "t": "A uniform rod of length $1.5\\ \\text{m}$ swings with small angles about a thin axis through one end. What is its period in seconds? Give two decimal places. ($g = 9.8\\ \\text{m s}^{-2}$)",
+     "n": 2.01,
+     "u": "s",
+     "k": "2*math.pi*math.sqrt((1.5**2/3)/(9.8*1.5/2))",
+     "e": "$T = 2\\pi\\sqrt{\\dfrac{I}{Mgd}}$ with $I = \\tfrac13ML^2$ about the end and $d = \\dfrac L2$. This is a simple pendulum of length $\\tfrac23L = 1.0\\ \\text{m}$: $T = 2\\pi\\sqrt{\\dfrac{1.0}{9.8}} = 2.01\\ \\text{s}$. Using $\\tfrac{1}{12}ML^2$, the value about the centre, would be wrong.",
+     "tol": 0.01
+    },
+    {
+     "t": "A coin lies on a plate that moves up and down in SHM with $5.0\\ \\text{Hz}$. The amplitude is slowly made larger. At which amplitude, in centimetres, does the coin begin to leave the plate? Give two decimal places. ($g = 9.8\\ \\text{m s}^{-2}$)",
+     "n": 0.99,
+     "u": "cm",
+     "k": "100*9.8/(2*math.pi*5.0)**2",
+     "e": "The coin can't be pulled down faster than $g$. At the highest point the plate accelerates down with $\\omega^2A$. The limit is $\\omega^2A = g$: $A = \\dfrac{9.8}{(10\\pi)^2} = 0.0099\\ \\text{m} = 0.99\\ \\text{cm}$.",
+     "tol": 0.01
+    },
+    {
+     "t": "A block hangs on a light spring that obeys Hooke's law. It oscillates up and down and always keeps the spring stretched. Which are true? Tick all.",
+     "o": [
+      "It is fastest where the spring force equals its weight",
+      "On a smooth table the same block and spring have the same period",
+      "At the lowest point the net force on it points upwards",
+      "It is fastest where the spring has its natural length"
+     ],
+     "e": "The net force is $-kx$, measured from the <b>balance</b> position. There the spring is stretched, because it carries the weight. So the block is fastest there and not at the natural length. At the lowest point the block is at rest, but the net force on it is the largest, upwards. Gravity only moves the centre, so on a table the period would be the same.",
+     "m": 3
+    },
+    {
+     "t": "Blocks of $1\\ \\text{kg}$ and $3\\ \\text{kg}$ lie on a smooth table with a spring of $k = 300\\ \\text{N m}^{-1}$ between them, fixed to both. The spring is stretched and both are let go together. What is $\\omega$ in $\\text{rad s}^{-1}$?",
+     "n": 20,
+     "u": "rad/s",
+     "k": "math.sqrt(300*(1/1+1/3))",
+     "e": "The centre of mass stays at rest, and both blocks move. The reduced mass is $\\mu = \\dfrac{1\\times3}{1+3} = 0.75\\ \\text{kg}$. $\\omega = \\sqrt{\\dfrac{300}{0.75}} = 20\\ \\text{rad s}^{-1}$."
+    },
+    {
+     "t": "A pendulum is timed first with an amplitude of $5^\\circ$ and then with $45^\\circ$. How do the periods compare, without air resistance?",
+     "o": [
+      "The second is about 4% longer",
+      "The second is about 4% shorter",
+      "They are exactly equal",
+      "The second is about three times as long"
+     ],
+     "e": "The true pull back is $mg\\sin\\theta$, and at large angles this is less than $mg\\theta$. The bob is brought back more weakly, so the swing takes longer. At $45^\\circ$ it is about $4\\%$ longer, and the motion is still periodic."
+    },
+    {
+     "t": "A point takes part in two SHMs along the same line, with the same frequency. Each has the amplitude $6\\ \\text{cm}$, and their phases differ by $60^\\circ$. What is the amplitude of the whole motion in centimetres? Give one decimal place.",
+     "n": 10.4,
+     "u": "cm",
+     "k": "math.sqrt(36+36+72*0.5)",
+     "e": "Add the arrows of the reference circles: $A = \\sqrt{6^2+6^2+2\\times6\\times6\\cos60^\\circ} = \\sqrt{108} = 10.4\\ \\text{cm}$.",
+     "tol": 0.05
+    },
+    {
+     "t": "A disc with $I_0 = 0.032\\ \\text{kg m}^2$ hangs level on a wire and twists with the period $4.0\\ \\text{s}$. A flat body is fixed to it, with its centre on the wire's line. Now the period is $5.0\\ \\text{s}$. What is the moment of inertia of the body about this line, in $\\text{kg m}^2$? Give three decimal places.",
+     "n": 0.018,
+     "u": "kg m²",
+     "k": "0.032*((5.0/4.0)**2-1)",
+     "e": "$T = 2\\pi\\sqrt{\\dfrac I\\kappa}$, and $\\kappa$ belongs to the wire, so it stays the same. $\\dfrac{I_0+I}{I_0} = \\left(\\dfrac{5.0}{4.0}\\right)^2 = 1.5625$. $I = 0.5625\\times0.032 = 0.018\\ \\text{kg m}^2$.",
+     "tol": 0.0005
+    }
+   ]
+  },
+  {
+   "q": [
+    {
+     "t": "<b>(Advanced)</b> A $0.50\\ \\text{kg}$ block hangs at rest on a spring with $k = 50\\ \\text{N m}^{-1}$ in a lift. The lift starts to accelerate upwards with $2.0\\ \\text{m s}^{-2}$. After exactly a third of the block's period of oscillation the acceleration stops suddenly, and the lift goes on with steady velocity. With which amplitude, in centimetres, does the block swing <b>then</b>, seen from the lift? Give one decimal place. (No damping.)",
+     "n": 3.5,
+     "u": "cm",
+     "k": "100*math.sqrt(3)*0.50*2.0/50",
+     "e": "Work in the frame of the lift. <b>Stage 1:</b> the pseudo force $ma$ moves the balance position down by $e = \\dfrac{ma}{k} = \\dfrac{1.0}{50} = 2.0\\ \\text{cm}$. The block starts at rest at the old balance position, so it swings with the amplitude $e$ about the new one. After $\\dfrac T3$ ($120^\\circ$) it is $e+e\\cos60^\\circ = 1.5e$ below the old position and moves with $\\omega e\\sin120^\\circ = 0.866\\,\\omega e$. <b>Stage 2:</b> the balance position jumps back, but place and velocity can't jump. $A = \\sqrt{(1.5e)^2+(0.866e)^2} = \\sqrt3\\,e = 3.5\\ \\text{cm}$.",
+     "tol": 0.05
+    },
+    {
+     "t": "<b>(Advanced)</b> A lightly damped oscillator feels a resistance proportional to its velocity. Left alone, its amplitude falls to half in $10\\ \\text{s}$. Now a driver pushes it at its natural frequency, and it swings with a <b>steady</b> amplitude. Which are true? Tick all.",
+     "o": [
+      "In every 5 s the driver supplies more than half of the energy stored in the oscillator",
+      "After the driver is switched off, the stored energy falls to a quarter in 10 s",
+      "With twice the resistance constant and the same driving force, the steady amplitude is half as large",
+      "With twice the driving force, the oscillator stores twice as much energy"
+     ],
+     "e": "<b>Dying out:</b> $E\\propto A^2$. Half the amplitude after $10\\ \\text{s}$ means a quarter of the energy, and half of the energy after $5\\ \\text{s}$. <b>Steady swing:</b> the driver replaces exactly what the resistance takes. Left alone, the oscillator would lose half of its energy in $5\\ \\text{s}$, although its swings and its losses get smaller meanwhile. Driven, it keeps its full swing, so it loses <b>more</b> than half in the same time ($\\ln2 = 69\\%$), and the driver supplies this. <b>Resonance:</b> $A = \\dfrac{F_0}{b\\omega}$. Twice $b$ halves $A$. Twice $F_0$ doubles $A$, and that makes the energy <b>four</b> times as large, not twice.",
+     "m": 3
+    },
+    {
+     "t": "<b>(Advanced)</b> The shaking is worst at one speed of the drum. The owner bolts a slab of concrete to the machine, so that this speed becomes $4.0$ turns per second. What is the mass of the slab in kilograms? Give a whole number.",
+     "n": 28,
+     "u": "kg",
+     "k": "50*9.8/0.010/(2*math.pi*4.0)**2-50",
+     "e": "The unbalanced clothes push up and down once in each turn, so the drum drives the machine with its own frequency. The shaking is worst at resonance, when this is the natural frequency. <b>The sag gives the springs:</b> $k = \\dfrac{Mg}{\\delta} = \\dfrac{50\\times9.8}{0.010} = 4.9\\times10^4\\ \\text{N m}^{-1}$. (Without the slab: $\\omega = \\sqrt{\\dfrac g\\delta} = 31.3\\ \\text{rad s}^{-1}$, or $5.0$ turns per second.) <b>With the slab</b> the springs are the same, but more mass moves: $M' = \\dfrac{k}{(2\\pi\\times4.0)^2} = \\dfrac{4.9\\times10^4}{632} = 77.6\\ \\text{kg}$. The slab has $77.6-50 = 28\\ \\text{kg}$.",
+     "tol": 0.5,
+     "p": "A washing machine has the mass $50\\ \\text{kg}$ with everything in it. It stands on springs, which its weight presses down by $10\\ \\text{mm}$. When the drum spins, wet clothes lie unevenly: $1.0\\ \\text{kg}$ of the $50\\ \\text{kg}$ goes round at $0.20\\ \\text{m}$ from the axis, while the rest of the load is balanced. Look only at the up and down motion, leave out the damping (except to let the starting motion die out), and use $g = 9.8\\ \\text{m s}^{-2}$.",
+     "pn": 3
+    },
+    {
+     "t": "<b>(Advanced)</b> Now <b>without</b> the slab. In the spin cycle the drum turns <b>three</b> times as fast as at the worst shaking. What is the amplitude of the machine's up and down motion in millimetres? Give one decimal place.",
+     "n": 4.5,
+     "u": "mm",
+     "k": "1000*1.0*0.20/50*9/(9-1)",
+     "e": "The clothes on their circle need the force $mr\\omega_d^2$, and the machine feels the opposite force. Its up and down part works like a driving force with the amplitude $F_0 = mr\\omega_d^2$. (The clothes also share the machine's own motion. That is counted by using the whole $M = 50\\ \\text{kg}$ as the moving mass.) With the natural angular frequency $\\omega$ and without damping $A = \\dfrac{F_0}{M(\\omega_d^2-\\omega^2)} = \\dfrac{mr}{M}\\times\\dfrac{\\omega_d^2}{\\omega_d^2-\\omega^2} = \\dfrac{1.0\\times0.20}{50}\\times\\dfrac{9}{8} = 4.5\\ \\text{mm}$. The driver itself gets stronger with the speed, so the amplitude doesn't go to zero for a fast spin.",
+     "tol": 0.05
+    },
+    {
+     "t": "<b>(Advanced)</b> In this spin cycle (without the slab) the springs press on the floor with a force that goes up and down. How large is the amplitude of this change, as a percentage of $F_0 = mr\\omega_d^2$, the force that keeps the $1.0\\ \\text{kg}$ of clothes on its circle ($m = 1.0\\ \\text{kg}$, $r = 0.20\\ \\text{m}$, $\\omega_d$: angular speed of the drum)? Give one decimal place.",
+     "n": 12.5,
+     "u": "%",
+     "k": "100/(3**2-1)",
+     "e": "The floor feels only the springs, and their force changes by $kA$. With $k = M\\omega^2$: $kA = M\\omega^2\\times\\dfrac{F_0}{M(\\omega_d^2-\\omega^2)} = \\dfrac{F_0}{3^2-1} = 0.125F_0$, so $12.5\\%$. This is why machines stand on <b>soft</b> springs: their natural frequency lies far below the spin.",
+     "tol": 0.1
+    },
+    {
+     "t": "<b>(Advanced)</b> A $1.0\\ \\text{kg}$ bird settles on the middle of a flat raft of $4.0\\ \\text{kg}$ with vertical sides, which floats at rest. The bird arrives with no speed, puts its whole weight down at once and then sits still on the raft. By how many percent is the greatest push of the raft on the bird larger than the bird's weight? Take only raft and bird as the moving mass, and leave out damping.",
+     "n": 20,
+     "u": "%",
+     "k": "100*1.0/(1.0+4.0)",
+     "e": "<b>The start is an end point.</b> The new balance position is deeper by $e$, with $\\rho gS\\,e = mg$ ($S$: area of the raft). Raft and bird start at rest, so the amplitude is $e$. <b>The spring of the water</b> has $k = \\rho gS$ and moves $M+m$: greatest acceleration $\\omega^2e = \\dfrac{k}{M+m}\\times\\dfrac{mg}{k} = \\dfrac{mg}{M+m} = \\dfrac g5$. <b>Forces on the bird</b> at the lowest point: $N-mg = m\\,\\dfrac g5$, so $N = 1.2\\,mg$: $20\\%$ more. The area of the raft drops out."
+    },
+    {
+     "t": "<b>(Advanced)</b> A uniform rod swings with small angles about a thin axis through its upper end. A small bead with the <b>same mass</b> as the rod is now fixed to its lower end. The support is in a lift. With which acceleration upwards, in $\\text{m s}^{-2}$, must the lift move, so that rod and bead swing with the period that the rod alone had at rest? Give one decimal place. ($g = 9.8\\ \\text{m s}^{-2}$)",
+     "n": 3.3,
+     "u": "m/s²",
+     "k": "9.8*((4/3)/(3/2)/(2/3)-1)",
+     "e": "<b>Rod alone:</b> $\\dfrac{I}{Md} = \\dfrac{\\tfrac13ML^2}{M\\tfrac L2} = \\tfrac23L$. <b>With the bead:</b> $I = \\tfrac13ML^2+ML^2 = \\tfrac43ML^2$. The torque of the weights for a small angle is $\\left(Mg\\tfrac L2+MgL\\right)\\theta = \\tfrac32MgL\\,\\theta$. So the equivalent length is $\\dfrac{4/3}{3/2}L = \\tfrac89L$, longer by the factor $\\tfrac43$. <b>In the lift</b> $g_{\\text{eff}} = g+a$. The same period needs $g_{\\text{eff}} = \\tfrac43g$, so $a = \\dfrac g3 = 3.3\\ \\text{m s}^{-2}$.",
+     "tol": 0.05
+    },
+    {
+     "t": "<b>(Advanced)</b> A box lies on a plank that slopes at $20^\\circ$. The coefficient of static friction is $0.60$. The plank is shaken in SHM <b>along the slope</b> at $2.0\\ \\text{Hz}$. What is the largest amplitude, in centimetres, at which the box doesn't slip? Give one decimal place. ($g = 9.8\\ \\text{m s}^{-2}$)",
+     "n": 1.4,
+     "u": "cm",
+     "k": "100*9.8*(0.60*math.cos(math.radians(20))-math.sin(math.radians(20)))/(4*math.pi)**2",
+     "e": "Across the slope nothing moves, so $N = mg\\cos20^\\circ$. Along the slope friction must do two things: hold the box against $mg\\sin20^\\circ$ and give it the acceleration of the plank. The hardest moment is the <b>lowest</b> point, where the plank accelerates <b>up</b> the slope: $f = mg\\sin20^\\circ+m\\omega^2A\\le\\mu mg\\cos20^\\circ$. So $\\omega^2A = 9.8(0.60\\times0.940-0.342) = 2.17\\ \\text{m s}^{-2}$. With $\\omega = 4\\pi$: $A = \\dfrac{2.17}{158} = 0.0138\\ \\text{m} = 1.4\\ \\text{cm}$. At the highest point friction has gravity's help, so that limit is larger.",
+     "tol": 0.05
+    },
+    {
+     "t": "<b>(Advanced)</b> A steel wire is fixed between two rigid walls $1.0\\ \\text{m}$ apart. It is just straight, without tension. A small bead of $0.030\\ \\text{kg}$ is fixed to its middle. The wire is cooled by $20\\ \\text{K}$. Then the bead is moved a very little to the side and let go. What is the frequency of its oscillation in hertz? Give one decimal place. (Cross-section $0.25\\ \\text{mm}^2$, $Y = 2.0\\times10^{11}\\ \\text{Pa}$, $\\alpha = 1.2\\times10^{-5}\\ \\text{K}^{-1}$. Leave out gravity and the mass of the wire.)",
+     "n": 6.4,
+     "u": "Hz",
+     "k": "math.sqrt(2*2.0e11*0.25e-6*1.2e-5*20/0.50/0.030)/(2*math.pi)",
+     "e": "<b>Cooling makes a tension:</b> the wire can't shrink, so the stress is $Y\\alpha\\,\\Delta T$ and the force $F = YA\\alpha\\,\\Delta T = 2.0\\times10^{11}\\times0.25\\times10^{-6}\\times1.2\\times10^{-5}\\times20 = 12\\ \\text{N}$. <b>Moved aside by a small $y$:</b> each half, $0.50\\ \\text{m}$ long, pulls back with $F\\,\\dfrac{y}{0.50}$. (The extra stretch goes with $y^2$, so the tension stays the same.) Both together: $k = \\dfrac{2F}{0.50} = 48\\ \\text{N m}^{-1}$. $\\omega = \\sqrt{\\dfrac{48}{0.030}} = 40\\ \\text{rad s}^{-1}$, and $\\nu = \\dfrac{40}{2\\pi} = 6.4\\ \\text{Hz}$.",
+     "tol": 0.05,
+     "img": "assets/img/class11/physics/13/test_wire.svg",
+     "alt": "A bead in the middle of a wire between two walls 1.0 m apart, moved a little to the side"
+    },
+    {
+     "t": "<b>(Advanced)</b> Two equal uniform rods of length $L = 0.60\\ \\text{m}$ can turn without friction about a hinge at one end. Equal long light springs join their free ends to a wall. The springs are level and relaxed when the rods are vertical. Rod A stands <b>upright</b> on its hinge, rod B <b>hangs</b> from its hinge. For small angles A swings with the period $1.00\\ \\text{s}$. What is the period of B in seconds? Give two decimal places. ($g = 9.8\\ \\text{m s}^{-2}$)",
+     "n": 0.67,
+     "u": "s",
+     "k": "2*math.pi/math.sqrt((2*math.pi/1.00)**2+3*9.8/0.60)",
+     "e": "Both rods have $I = \\tfrac13mL^2$, and both feel the spring torque $-kL^2\\theta$. <b>Only the weight differs:</b> its torque about the hinge is $mg\\tfrac L2\\theta$. It tips A further over, but it brings B back. So $\\omega_A^2 = \\dfrac{kL^2-\\tfrac12mgL}{\\tfrac13mL^2} = \\dfrac{3k}{m}-\\dfrac{3g}{2L}$ and $\\omega_B^2 = \\dfrac{3k}{m}+\\dfrac{3g}{2L}$. <b>Subtract:</b> $\\omega_B^2 = \\omega_A^2+\\dfrac{3g}{L} = 39.5+49.0 = 88.5\\ \\text{s}^{-2}$. $\\omega_B = 9.41\\ \\text{rad s}^{-1}$ and $T_B = 0.67\\ \\text{s}$. Neither $k$ nor $m$ is needed.",
+     "tol": 0.005,
+     "img": "assets/img/class11/physics/13/test_rod.svg",
+     "alt": "Rod A stands on a hinge on the floor, rod B hangs from a hinge at the ceiling. A level spring joins the free end of each rod to a wall. Both rods are drawn leaning a little to the right"
+    }
+   ]
+  }
+ ]
+}

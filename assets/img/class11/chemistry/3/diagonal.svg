@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 350 210" width="350" height="210" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<g transform="translate(10.0,10.0)">
+<rect x="40" y="35" width="56" height="50" rx="0" fill="#fafafa" stroke="#263238" stroke-width="1.8"/>
+<text x="68" y="66.1" font-size="17" text-anchor="middle" fill="#263238" font-weight="bold">Li</text>
+<rect x="110" y="35" width="56" height="50" rx="0" fill="#fafafa" stroke="#263238" stroke-width="1.8"/>
+<text x="138" y="66.1" font-size="17" text-anchor="middle" fill="#263238" font-weight="bold">Be</text>
+<rect x="180" y="35" width="56" height="50" rx="0" fill="#fafafa" stroke="#263238" stroke-width="1.8"/>
+<text x="208" y="66.1" font-size="17" text-anchor="middle" fill="#263238" font-weight="bold">B</text>
+<rect x="250" y="35" width="56" height="50" rx="0" fill="#fafafa" stroke="#263238" stroke-width="1.8"/>
+<text x="278" y="66.1" font-size="17" text-anchor="middle" fill="#263238" font-weight="bold">C</text>
+<rect x="40" y="105" width="56" height="50" rx="0" fill="#fafafa" stroke="#263238" stroke-width="1.8"/>
+<text x="68" y="136.1" font-size="17" text-anchor="middle" fill="#263238" font-weight="bold">Na</text>
+<rect x="110" y="105" width="56" height="50" rx="0" fill="#fafafa" stroke="#263238" stroke-width="1.8"/>
+<text x="138" y="136.1" font-size="17" text-anchor="middle" fill="#263238" font-weight="bold">Mg</text>
+<rect x="180" y="105" width="56" height="50" rx="0" fill="#fafafa" stroke="#263238" stroke-width="1.8"/>
+<text x="208" y="136.1" font-size="17" text-anchor="middle" fill="#263238" font-weight="bold">Al</text>
+<rect x="250" y="105" width="56" height="50" rx="0" fill="#fafafa" stroke="#263238" stroke-width="1.8"/>
+<text x="278" y="136.1" font-size="17" text-anchor="middle" fill="#263238" font-weight="bold">Si</text>
+<line x1="85" y1="77" x2="121" y2="113" stroke="#c62828" stroke-width="2.6" stroke-linecap="round"/>
+<polygon points="121,113 118.1,105.5 113.5,110.1" fill="#c62828"/>
+<polygon points="85,77 87.9,84.5 92.5,79.9" fill="#c62828"/>
+<line x1="155" y1="77" x2="191" y2="113" stroke="#c62828" stroke-width="2.6" stroke-linecap="round"/>
+<polygon points="191,113 188.1,105.5 183.5,110.1" fill="#c62828"/>
+<polygon points="155,77 157.9,84.5 162.5,79.9" fill="#c62828"/>
+<line x1="225" y1="77" x2="261" y2="113" stroke="#c62828" stroke-width="2.6" stroke-linecap="round"/>
+<polygon points="261,113 258.1,105.5 253.5,110.1" fill="#c62828"/>
+<polygon points="225,77 227.9,84.5 232.5,79.9" fill="#c62828"/>
+<text x="68" y="22.7" font-size="13" text-anchor="middle" fill="#78909c">1</text>
+<text x="138" y="22.7" font-size="13" text-anchor="middle" fill="#78909c">2</text>
+<text x="208" y="22.7" font-size="13" text-anchor="middle" fill="#78909c">13</text>
+<text x="278" y="22.7" font-size="13" text-anchor="middle" fill="#78909c">14</text>
+</g>
+</svg>

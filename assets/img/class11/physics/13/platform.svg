@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 410 289" width="410" height="289" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<circle cx="83.3" cy="161.1" r="3.6" fill="#263238"/>
+<line x1="83.3" y1="161.1" x2="83.3" y2="46.0" stroke="#c62828" stroke-width="2.8" stroke-linecap="round"/>
+<polygon points="83.3,37.2 78.7,48.2 87.9,48.2" fill="#c62828"/>
+<text x="83.3" y="28.1" font-size="17" fill="#c62828" text-anchor="middle" xml:space="preserve"><tspan font-style="italic">N</tspan></text>
+<line x1="83.3" y1="161.1" x2="83.3" y2="220.9" stroke="#1565c0" stroke-width="2.8" stroke-linecap="round"/>
+<polygon points="83.3,229.7 87.9,218.7 78.7,218.7" fill="#1565c0"/>
+<text x="83.3" y="250.6" font-size="17" fill="#1565c0" text-anchor="middle" xml:space="preserve"><tspan font-style="italic">mg</tspan></text>
+<text x="83.3" y="272.7" font-size="16" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>lowest point: </tspan><tspan font-style="italic">a</tspan><tspan> up</tspan></text>
+<line x1="145.3" y1="161.1" x2="145.3" y2="111.1" stroke="#2e7d32" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="150.0" y1="119.9" x2="145.3" y2="111.1" stroke="#2e7d32" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="140.6" y1="119.9" x2="145.3" y2="111.1" stroke="#2e7d32" stroke-width="2.2" stroke-linecap="round"/>
+<text x="163.3" y="141.7" font-size="16" fill="#2e7d32" text-anchor="middle" xml:space="preserve"><tspan font-style="italic">a</tspan></text>
+<circle cx="313.3" cy="161.1" r="3.6" fill="#263238"/>
+<line x1="313.3" y1="161.1" x2="313.3" y2="154.2" stroke="#c62828" stroke-width="2.8" stroke-linecap="round"/>
+<polygon points="313.3,147.8 309.9,155.8 316.6,155.8" fill="#c62828"/>
+<text x="313.3" y="138.8" font-size="17" fill="#c62828" text-anchor="middle" xml:space="preserve"><tspan font-style="italic">N</tspan></text>
+<line x1="313.3" y1="161.1" x2="313.3" y2="220.9" stroke="#1565c0" stroke-width="2.8" stroke-linecap="round"/>
+<polygon points="313.3,229.7 317.9,218.7 308.7,218.7" fill="#1565c0"/>
+<text x="313.3" y="250.6" font-size="17" fill="#1565c0" text-anchor="middle" xml:space="preserve"><tspan font-style="italic">mg</tspan></text>
+<text x="313.3" y="272.7" font-size="16" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>highest point: </tspan><tspan font-style="italic">a</tspan><tspan> down</tspan></text>
+<line x1="375.3" y1="111.1" x2="375.3" y2="161.1" stroke="#2e7d32" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="370.6" y1="152.3" x2="375.3" y2="161.1" stroke="#2e7d32" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="380.0" y1="152.3" x2="375.3" y2="161.1" stroke="#2e7d32" stroke-width="2.2" stroke-linecap="round"/>
+<text x="393.3" y="141.7" font-size="16" fill="#2e7d32" text-anchor="middle" xml:space="preserve"><tspan font-style="italic">a</tspan></text>
+</svg>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 124" width="384" height="124" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<polygon points="102.0,112.0 282.0,112.0 282.0,12.0 102.0,12.0" fill="#e3f2fd" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="192.0" y="41.6" font-size="16" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>system</tspan></text>
+<text x="192.0" y="80.0" font-size="17" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>Δ</tspan><tspan font-style="italic">U</tspan><tspan> = </tspan><tspan font-style="italic">Q</tspan><tspan> − </tspan><tspan font-style="italic">W</tspan></text>
+<line x1="12.0" y1="62.0" x2="86.0" y2="62.0" stroke="#c62828" stroke-width="5" stroke-linecap="round"/>
+<polygon points="98.0,62.0 83.0,55.7 83.0,68.3" fill="#c62828"/>
+<line x1="286.0" y1="62.0" x2="360.0" y2="62.0" stroke="#2e7d32" stroke-width="5" stroke-linecap="round"/>
+<polygon points="372.0,62.0 357.0,55.7 357.0,68.3" fill="#2e7d32"/>
+<text x="56.0" y="44.0" font-size="17" fill="#c62828" text-anchor="middle" xml:space="preserve"><tspan font-style="italic">Q</tspan></text>
+<text x="328.0" y="44.0" font-size="17" fill="#2e7d32" text-anchor="middle" xml:space="preserve"><tspan font-style="italic">W</tspan></text>
+<text x="56.0" y="91.6" font-size="16" fill="#c62828" text-anchor="middle" xml:space="preserve"><tspan>heat in</tspan></text>
+<text x="328.0" y="91.6" font-size="16" fill="#2e7d32" text-anchor="middle" xml:space="preserve"><tspan>work out</tspan></text>
+</svg>

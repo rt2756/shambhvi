@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 269 184" width="269" height="184" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<polygon points="12.0,172.0 122.0,172.0 122.0,82.0 12.0,82.0" fill="#bbdefb" fill-opacity="1"/>
+<polyline points="12.0,12.0 12.0,172.0 122.0,172.0 122.0,12.0" fill="none" stroke="#263238" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="13.0,82.0 121.0,82.0 121.0,68.0 13.0,68.0" fill="#cfd8dc" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="67.0" y="132.6" font-size="16" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>gas</tspan></text>
+<text x="138.0" y="80.6" font-size="16" fill="#263238" text-anchor="start" xml:space="preserve"><tspan>piston, mass </tspan><tspan font-style="italic">M</tspan></text>
+</svg>

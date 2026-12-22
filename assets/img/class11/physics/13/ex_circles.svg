@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 572 300" width="572" height="300" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<circle cx="98.0" cy="148.6" r="60.0" fill="none" stroke="#8a969c" stroke-width="1.6"/>
+<line x1="12.0" y1="148.6" x2="180.8" y2="148.6" stroke="#263238" stroke-width="1.8" stroke-linecap="round"/>
+<polygon points="188.0,148.6 179.0,144.8 179.0,152.4" fill="#263238"/>
+<line x1="98.0" y1="234.6" x2="98.0" y2="65.8" stroke="#263238" stroke-width="1.8" stroke-linecap="round"/>
+<polygon points="98.0,58.6 94.2,67.6 101.8,67.6" fill="#263238"/>
+<text x="200.0" y="154.2" font-size="16" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan font-style="italic">x</tspan></text>
+<text x="98.0" y="52.2" font-size="16" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan font-style="italic">y</tspan></text>
+<line x1="98.0" y1="148.6" x2="98.0" y2="208.6" stroke="#1565c0" stroke-width="2.6" stroke-linecap="round"/>
+<circle cx="98.0" cy="208.6" r="7" fill="#ffe0b2" stroke="#263238" stroke-width="2"/>
+<polyline points="80.3,219.4 78.9,219.0 77.4,218.6 75.9,218.2 74.5,217.7 73.0,217.2 71.6,216.7 70.2,216.1 68.8,215.5 67.4,214.9 66.0,214.2 64.6,213.5 63.3,212.8 61.9,212.1 60.6,211.3 59.3,210.5 58.0,209.7 56.8,208.8 55.5,208.0 54.3,207.1 53.1,206.1 51.9,205.2 50.7,204.2 49.5,203.2 48.4,202.2 47.3,201.1 46.2,200.0 45.1,198.9 44.1,197.8 43.1,196.7" fill="none" stroke="#c62828" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="49.8" y1="204.7" x2="45.8" y2="199.9" stroke="#c62828" stroke-width="2.4" stroke-linecap="round"/>
+<polygon points="42.1,195.5 44.4,203.0 49.0,199.1" fill="#c62828"/>
+<text x="146.0" y="228.2" font-size="16" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>P (</tspan><tspan font-style="italic">t</tspan><tspan> = 0)</tspan></text>
+<text x="124.0" y="184.2" font-size="16" fill="#1565c0" text-anchor="middle" xml:space="preserve"><tspan>3 cm</tspan></text>
+<text x="98.0" y="274.2" font-size="16" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>(a) </tspan><tspan font-style="italic">T</tspan><tspan> = 2 s, clockwise</tspan></text>
+<circle cx="428.0" cy="148.6" r="85.0" fill="none" stroke="#8a969c" stroke-width="1.6"/>
+<line x1="317.0" y1="148.6" x2="535.8" y2="148.6" stroke="#263238" stroke-width="1.8" stroke-linecap="round"/>
+<polygon points="543.0,148.6 534.0,144.8 534.0,152.4" fill="#263238"/>
+<line x1="428.0" y1="259.6" x2="428.0" y2="40.8" stroke="#263238" stroke-width="1.8" stroke-linecap="round"/>
+<polygon points="428.0,33.6 424.2,42.6 431.8,42.6" fill="#263238"/>
+<text x="555.0" y="154.2" font-size="16" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan font-style="italic">x</tspan></text>
+<text x="428.0" y="27.2" font-size="16" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan font-style="italic">y</tspan></text>
+<line x1="428.0" y1="148.6" x2="343.0" y2="148.6" stroke="#1565c0" stroke-width="2.6" stroke-linecap="round"/>
+<circle cx="343.0" cy="148.6" r="7" fill="#ffe0b2" stroke="#263238" stroke-width="2"/>
+<polyline points="332.9,172.3 333.4,174.3 334.0,176.3 334.6,178.2 335.2,180.2 335.9,182.1 336.6,184.0 337.4,185.9 338.2,187.8 339.0,189.7 339.9,191.6 340.8,193.4 341.8,195.2 342.8,197.0 343.8,198.8 344.9,200.5 346.0,202.3 347.1,204.0 348.3,205.6 349.5,207.3 350.8,208.9 352.1,210.5 353.4,212.1 354.7,213.7 356.1,215.2 357.5,216.7 358.9,218.1 360.4,219.6 361.9,221.0 363.4,222.3" fill="none" stroke="#c62828" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="355.8" y1="216.0" x2="360.6" y2="220.0" stroke="#c62828" stroke-width="2.4" stroke-linecap="round"/>
+<polygon points="365.0,223.7 361.4,216.7 357.5,221.4" fill="#c62828"/>
+<text x="291.0" y="134.2" font-size="16" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>P (</tspan><tspan font-style="italic">t</tspan><tspan> = 0)</tspan></text>
+<text x="386.0" y="140.2" font-size="16" fill="#1565c0" text-anchor="middle" xml:space="preserve"><tspan>2 m</tspan></text>
+<text x="428.0" y="284.2" font-size="16" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>(b) </tspan><tspan font-style="italic">T</tspan><tspan> = 4 s, anticlockwise</tspan></text>
+</svg>

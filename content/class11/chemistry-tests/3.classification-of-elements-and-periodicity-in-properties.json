@@ -1,0 +1,391 @@
+{
+ "title": "3. Classification of Elements and Periodicity in Properties",
+ "tests": [
+  {
+   "q": [
+    {
+     "t": "The modern periodic law says that the properties of the elements are periodic functions of their …",
+     "o": [
+      "atomic numbers",
+      "atomic masses",
+      "numbers of neutrons",
+      "densities"
+     ],
+     "e": "The number of protons fixes the number of electrons, and the outer electrons make the chemistry. Neutrons only add mass."
+    },
+    {
+     "t": "How does the atomic radius change from left to right in period 3?",
+     "o": [
+      "It falls.",
+      "It rises.",
+      "It stays the same.",
+      "It rises and then falls."
+     ],
+     "e": "The electrons go into the same shell, but the nucleus gets one more proton each time. The cloud is pulled in."
+    },
+    {
+     "t": "Which block does an element with the outer configuration $5\\text{s}^2\\,5\\text{p}^3$ belong to?",
+     "o": [
+      "p-block",
+      "s-block",
+      "d-block",
+      "f-block"
+     ],
+     "e": "The last electron went into a p orbital. It is antimony, in group 15."
+    },
+    {
+     "t": "Which ion is the smallest?",
+     "o": [
+      "$\\ce{Al^3+}$",
+      "$\\ce{Mg^2+}$",
+      "$\\ce{Na+}$",
+      "$\\ce{F-}$"
+     ],
+     "e": "All have 10 electrons. Aluminium has the most protons (13), so it pulls the same cloud closest."
+    },
+    {
+     "t": "Which element has the lowest first ionization enthalpy?",
+     "o": [
+      "Cs",
+      "Li",
+      "Na",
+      "K"
+     ],
+     "e": "Down a group the outer electron is farther from the nucleus and better shielded. So it leaves most easily from caesium."
+    },
+    {
+     "t": "What is the temporary name of the element with the atomic number 123?",
+     "o": [
+      "unbitrium",
+      "untribium",
+      "bitriunium",
+      "unbibium"
+     ],
+     "e": "The digits 1, 2, 3 are un, bi, tri. With the ending -ium: un-bi-tri-um."
+    },
+    {
+     "t": "The nuclei in an $\\ce{I2}$ molecule are 266 pm apart. What is the covalent radius of iodine?",
+     "n": 133,
+     "k": "266/2",
+     "e": "The covalent radius is half the distance between two like atoms joined by a single bond.",
+     "u": "pm",
+     "tol": 0.5
+    },
+    {
+     "t": "Which element has the highest electronegativity on Pauling's scale?",
+     "o": [
+      "fluorine",
+      "chlorine",
+      "oxygen",
+      "neon"
+     ],
+     "e": "Fluorine is the smallest atom with a high effective charge that forms bonds. Its value is 4.0."
+    },
+    {
+     "t": "An element is in group 15. How many electrons does it have in its outer shell?",
+     "n": 5,
+     "k": "15-10",
+     "e": "For p-block elements the group number is 10 plus the number of outer electrons."
+    },
+    {
+     "t": "Which oxide is basic?",
+     "o": [
+      "CaO",
+      "$\\ce{SO2}$",
+      "$\\ce{P4O10}$",
+      "NO"
+     ],
+     "e": "Calcium is a metal on the left. With water its oxide gives a base, $\\ce{Ca(OH)2}$. $\\ce{SO2}$ and $\\ce{P4O10}$ are acidic, and NO is neutral."
+    }
+   ]
+  },
+  {
+   "q": [
+    {
+     "t": "An atom has the configuration $[\\text{Ar}]\\,3\\text{d}^8\\,4\\text{s}^2$. Where is it in the table?",
+     "o": [
+      "period 4, group 10",
+      "period 3, group 10",
+      "period 4, group 2",
+      "period 4, group 8"
+     ],
+     "e": "The highest shell is 4, so it is in period 4. In the d-block the group is d plus s electrons: $8+2 = 10$. It is nickel."
+    },
+    {
+     "t": "Why is the first ionization enthalpy of sulphur (1000) a little below that of phosphorus (1012)?",
+     "o": [
+      "In S the electron that leaves shares its orbital with another.",
+      "S is larger than P.",
+      "S has fewer protons than P.",
+      "In S the electron leaves from a 3s orbital."
+     ],
+     "e": "P is $3\\text{p}^3$, one electron in each orbital. S is $3\\text{p}^4$. The two electrons in one orbital repel each other, so one of them leaves more easily."
+    },
+    {
+     "t": "Which order of the electron gain enthalpy is right, from the least negative to the most negative?",
+     "o": [
+      "I, Br, F, Cl",
+      "I, Br, Cl, F",
+      "F, Cl, Br, I",
+      "Cl, F, Br, I"
+     ],
+     "e": "The values are −295, −325, −328 and −349. Fluorine is behind chlorine, because its small second shell is crowded and pushes the new electron back."
+    },
+    {
+     "t": "Which list has only isoelectronic species?",
+     "o": [
+      "$\\ce{Br-}$, Kr, $\\ce{Sr^2+}$",
+      "$\\ce{Cl-}$, Ar, $\\ce{Na+}$",
+      "$\\ce{F-}$, Ne, $\\ce{K+}$",
+      "$\\ce{O^2-}$, $\\ce{S^2-}$, $\\ce{Se^2-}$"
+     ],
+     "e": "$35+1 = 36$, 36 and $38-2 = 36$ electrons. In the other lists the ions have different shells filled."
+    },
+    {
+     "t": "The first five ionization enthalpies of an element are 787, 1577, 3232, 4356 and 16091 kJ/mol. How many outer electrons does it have?",
+     "n": 4,
+     "k": "max(range(1,5),key=lambda i:[787,1577,3232,4356,16091][i]/[787,1577,3232,4356,16091][i-1])",
+     "e": "The steps multiply the value by 2.0, 2.0, 1.3 and then 3.7. The big jump comes after the fourth electron: the fifth sits in an inner shell. It is silicon."
+    },
+    {
+     "t": "Among F, Cl, Na and Ar, which has the most negative electron gain enthalpy, and which the most positive?",
+     "o": [
+      "Cl the most negative, Ar the most positive",
+      "F the most negative, Na the most positive",
+      "Cl the most negative, Na the most positive",
+      "Ar the most negative, Cl the most positive"
+     ],
+     "e": "Chlorine needs one electron to fill its shell. Argon's shell is full, so the new electron must start a new shell. This even costs energy (+96)."
+    },
+    {
+     "t": "What is the atomic number of the element just below bromine ($Z = 35$) in the table?",
+     "n": 53,
+     "k": "35+18",
+     "e": "Period 5 has 18 elements (5s, 4d, 5p). So you go 18 places on: iodine."
+    },
+    {
+     "t": "Which pair is linked by a diagonal relationship?",
+     "o": [
+      "Be and Al",
+      "Be and Mg",
+      "Li and Na",
+      "B and Al"
+     ],
+     "e": "A step to the right and a step down nearly cancel in size and electronegativity. Be and Al both have amphoteric oxides. The other pairs are neighbours in one group."
+    },
+    {
+     "t": "How much energy is given out when 5.00 g of fluorine atoms in the gas become $\\ce{F-}$? ($M = 19.0\\ \\text{g mol}^{-1}$, $\\Delta_{eg}H = -328\\ \\text{kJ mol}^{-1}$)",
+     "n": 86.3,
+     "k": "5.00/19.0*328",
+     "e": "$\\dfrac{5.00}{19.0} = 0.263\\ \\text{mol}$ of atoms, each mole gives out 328 kJ: $0.263\\times328 = 86.3\\ \\text{kJ}$.",
+     "u": "kJ",
+     "tol": 0.5
+    },
+    {
+     "t": "What is the oxidation state of oxygen in $\\ce{OF2}$?",
+     "o": [
+      "+2",
+      "−2",
+      "+1",
+      "−1"
+     ],
+     "e": "Fluorine is more electronegative than oxygen. Each F counts as −1, so oxygen is +2."
+    }
+   ]
+  },
+  {
+   "q": [
+    {
+     "t": "Order Si, P and S by their <b>second</b> ionization enthalpy, the lowest first.",
+     "o": [
+      "Si, P, S",
+      "P, Si, S",
+      "S, P, Si",
+      "Si, S, P"
+     ],
+     "e": "Write the ions: $\\ce{Si+}$ $3\\text{p}^1$, $\\ce{P+}$ $3\\text{p}^2$, $\\ce{S+}$ $3\\text{p}^3$. In all three a single 3p electron leaves, and the nuclear charge rises: 1577, 1907, 2252. The dip from P to S of the <i>first</i> values is gone, because $\\ce{S+}$ has no pair in 3p."
+    },
+    {
+     "t": "Use Slater's rules (0.35 for each other electron of the same shell, 0.85 for each in the shell below, 1.00 for each deeper one). What effective charge does a 3p electron of sulphur feel?",
+     "n": 5.45,
+     "k": "16-(5*0.35+8*0.85+2)",
+     "e": "Sulphur: 2, 8, 6. $\\sigma = 5\\times0.35+8\\times0.85+2\\times1.00 = 10.55$. $Z_{\\text{eff}} = 16-10.55 = 5.45$.",
+     "tol": 0.05
+    },
+    {
+     "t": "How much energy is needed to turn 0.0500 mol of gaseous oxygen atoms into $\\ce{O^2-}$? (First step −141, second step +780 kJ/mol.)",
+     "n": 32,
+     "k": "0.0500*(-141+780)",
+     "e": "Add both steps: $-141+780 = +639\\ \\text{kJ mol}^{-1}$. $0.0500\\times639 = 32\\ \\text{kJ}$. The second electron is pushed away by the negative ion.",
+     "u": "kJ",
+     "tol": 0.3
+    },
+    {
+     "t": "Which statements about gallium are right? <b>Tick all that apply.</b>",
+     "o": [
+      "It is about as large as aluminium, because 3d electrons shield badly.",
+      "Its first ionization enthalpy is close to that of aluminium.",
+      "$\\ce{Ga2O3}$ reacts with acids and with alkalis.",
+      "It is in the d-block."
+     ],
+     "e": "Between Ca and Ga ten protons are added, and the ten 3d electrons hide them badly. This makes up for the new shell in size and in ionization enthalpy (579 and 577). The oxide is amphoteric, as that of Al. But the last electron is a 4p electron: Ga is in the p-block.",
+     "m": 3
+    },
+    {
+     "t": "A photon takes one electron from a free lithium atom ($520\\ \\text{kJ mol}^{-1}$). What is its longest possible wavelength? ($hcN_{\\text{A}} = 1.196\\times10^5\\ \\text{kJ nm mol}^{-1}$)",
+     "n": 230,
+     "k": "1.196e5/520",
+     "e": "$\\lambda = \\dfrac{1.196\\times10^5}{520} = 230\\ \\text{nm}$. This is ultraviolet light. A longer wave has less energy for each photon.",
+     "u": "nm",
+     "tol": 2
+    },
+    {
+     "t": "Zr and Hf have almost the same radius. What is the reason?",
+     "o": [
+      "The 4f electrons before Hf shield the nucleus badly.",
+      "Hf has no more electrons than Zr.",
+      "Hf has its outer electrons in the same shell as Zr.",
+      "The 5d electrons of Hf shield the nucleus very well."
+     ],
+     "e": "Hf has one shell more, which should make it larger. But fourteen 4f electrons come before it, with fourteen protons that they hide badly. The pull rises, and both effects cancel: the lanthanoid contraction."
+    },
+    {
+     "t": "An element X has $\\Delta_iH$ values of 738, 1451, 7733 and 10543 kJ/mol. 1.00 g of it burns in oxygen to 1.66 g of oxide. What is its molar mass in $\\text{g mol}^{-1}$? (O = 16.0)",
+     "n": 24.2,
+     "k": "1.00/(0.66/16.0)",
+     "e": "The jump comes after the second electron ($\\frac{7733}{1451} = 5.3$), so X forms $\\ce{X^2+}$ and the oxide XO. Oxygen: $\\dfrac{0.66}{16.0} = 0.0413\\ \\text{mol}$, and the same amount of X: $\\dfrac{1.00}{0.0413} = 24.2$. It is magnesium.",
+     "u": "g/mol",
+     "tol": 0.6
+    },
+    {
+     "t": "Three oxides of one metal are MO, $\\ce{M2O3}$ and $\\ce{MO3}$. Which order of rising acidic character is right, and why?",
+     "o": [
+      "MO, $\\ce{M2O3}$, $\\ce{MO3}$: a higher oxidation state pulls the electrons more",
+      "$\\ce{MO3}$, $\\ce{M2O3}$, MO: more oxygen makes an oxide more basic",
+      "MO, $\\ce{MO3}$, $\\ce{M2O3}$: the number of metal atoms decides",
+      "all equal: the metal is the same"
+     ],
+     "e": "In $\\ce{MO3}$ the metal is +6. It pulls the electrons of oxygen so hard that M–O becomes covalent, and O–H bonds in the acid break. In MO the oxygen is $\\ce{O^2-}$ and takes up $\\ce{H+}$. Chromium is an example."
+    },
+    {
+     "t": "In solid RbBr the ions are 343 pm apart. The radius of $\\ce{Br-}$ is 195 pm. In RbCl the ions are 329 pm apart. What radius of $\\ce{Cl-}$ follows from this?",
+     "n": 181,
+     "k": "329-(343-195)",
+     "e": "The distance is the sum of the two radii. $r(\\ce{Rb+}) = 343-195 = 148\\ \\text{pm}$. $r(\\ce{Cl-}) = 329-148 = 181\\ \\text{pm}$. This works only if both crystals have the same structure, as here.",
+     "u": "pm",
+     "tol": 1
+    },
+    {
+     "t": "Which statements are right? <b>Tick all that apply.</b>",
+     "o": [
+      "$\\ce{Tl+}$ is more stable than $\\ce{Tl^3+}$ in water, because Tl holds its 6s pair tightly and its bonds are weak.",
+      "The second ionization enthalpy of sodium is higher than that of magnesium.",
+      "The neon radius in tables is larger than that of fluorine, because it is a van der Waals radius.",
+      "Nitrogen gains an electron more readily than carbon does."
+     ],
+     "e": "$\\ce{Na+}$ must lose an electron of the second shell. For neon only the distance of atoms that touch can be measured. Nitrogen is the exception: each 2p orbital has one electron already, and a new one must share. Carbon still has an empty 2p orbital, and gives out energy.",
+     "m": 3
+    }
+   ]
+  },
+  {
+   "q": [
+    {
+     "t": "Extend the line. What is the longest wavelength, in nm, that can take the 2s electron from $\\ce{N^4+}$? ($hc = 1240\\ \\text{eV nm}$)",
+     "n": 12.7,
+     "k": "1240/(2*8.031-6.159)**2",
+     "e": "<b>Graph:</b> $\\sqrt E$ rises by about 1.9 at each step: 2.3, 4.3, 6.2, 8.0. For $Z = 7$ it is about 9.9, so $E\\approx98\\ \\text{eV}$. <b>Photon:</b> $\\lambda = \\dfrac{1240}{98} = 12.7\\ \\text{nm}$. (Measured: 97.9 eV.) <b>Why a line?</b> $\\sqrt E$ goes with $Z_{\\text{eff}} = Z-\\sigma$, and the two 1s electrons hide nearly the same charge in each ion.",
+     "u": "nm",
+     "tol": 0.4,
+     "p": "The ions Li, $\\ce{Be+}$, $\\ce{B^2+}$ and $\\ce{C^3+}$ all have three electrons, $1\\text{s}^2\\,2\\text{s}^1$. The graph shows $\\sqrt E$ against the atomic number, where $E$ is the energy, in eV, that removes the 2s electron. For one electron that feels the charge $Z_{\\text{eff}}$, take $E = 13.6\\,\\dfrac{Z_{\\text{eff}}^2}{n^2}$ eV.",
+     "pn": 3,
+     "pimg": "assets/img/class11/chemistry/3/t_li.svg",
+     "palt": "Square root of the energy against the atomic number: four points on a line, at 3 about 2.3, at 4 about 4.3, at 5 about 6.2, at 6 about 8.0"
+    },
+    {
+     "t": "How much of the nuclear charge of $\\ce{C^3+}$ do the two 1s electrons hide from the 2s electron, in units of $e$?",
+     "n": 1.65,
+     "k": "6-2*8.031/math.sqrt(13.6)",
+     "e": "<b>Graph:</b> $\\sqrt E = 8.03$. <b>Energy formula with $n = 2$:</b> $\\sqrt E = \\sqrt{13.6}\\,\\dfrac{Z_{\\text{eff}}}{2}$, so $Z_{\\text{eff}} = \\dfrac{2\\times8.03}{3.69} = 4.35$. <b>Shielding:</b> $6-4.35 = 1.65$. That is 0.82 for each 1s electron. It isn't 1, because the 2s electron sometimes gets inside the core. Slater's rule says 0.85.",
+     "tol": 0.06
+    },
+    {
+     "t": "Which statements fit the graph? <b>Tick all that apply.</b>",
+     "o": [
+      "A nucleus with $Z = 2$ would hardly hold a third electron.",
+      "The 2s electron is closer to the nucleus in $\\ce{Be+}$ than in Li.",
+      "The slope is close to $\\dfrac{\\sqrt{13.6}}{2}$, because the shielding hardly changes.",
+      "As all four have the same configuration, one 2s electron costs the same energy in each."
+     ],
+     "e": "<b>Extend to the left:</b> at $Z = 2$ the line gives $\\sqrt E\\approx0.4$, so $E$ is only about 0.1 eV: $\\ce{He-}$ is not stable. This is the noble gas rule. <b>Size:</b> same cloud, more pull. <b>Slope:</b> one more proton raises $Z_{\\text{eff}}$ by nearly 1, and $\\sqrt E$ by $\\dfrac{3.69}{2} = 1.84$. <b>Same configuration</b> doesn't mean the same energy: 5.4 eV for Li, 64 eV for $\\ce{C^3+}$.",
+     "m": 3
+    },
+    {
+     "t": "The vapour of an alkali metal M is ionized by light up to a wavelength of 297 nm. A bromine atom needs $1140\\ \\text{kJ mol}^{-1}$ to become $\\ce{Br+}$, and $\\ce{Br+(g) + 2e- -> Br-(g)}$ gives out $1465\\ \\text{kJ mol}^{-1}$. An M atom and a Br atom fly towards each other. At which distance does it begin to pay for the electron to jump from M to Br? (Two ions of charge $\\pm e$, brought from far away to a distance of 100 pm, give out $1389\\ \\text{kJ mol}^{-1}$. $hcN_{\\text{A}} = 1.196\\times10^5\\ \\text{kJ nm mol}^{-1}$)",
+     "n": 1.79,
+     "k": "1389*0.100/(1.196e5/297-(1465-1140))",
+     "u": "nm",
+     "tol": 0.03,
+     "e": "<b>Photon:</b> $\\Delta_iH_1(\\text{M}) = \\dfrac{1.196\\times10^5}{297} = 403\\ \\text{kJ mol}^{-1}$ (rubidium). <b>Cycle for bromine:</b> going to $\\ce{Br+}$ and then to $\\ce{Br-}$ gives $1140-1465 = -325\\ \\text{kJ mol}^{-1}$, the electron gain enthalpy. <b>Far apart</b> the jump costs $403-325 = 78\\ \\text{kJ mol}^{-1}$. <b>Attraction:</b> its energy goes with $\\dfrac1r$: $1389\\times\\dfrac{100}{r} = 78$, with $r$ in pm. So $r\\approx1790\\ \\text{pm} = 1.79\\ \\text{nm}$. That is five times the distance in solid RbBr. The electron jumps long before the atoms touch, so such reactions are very fast."
+    },
+    {
+     "t": "Light of 58.4 nm hits free atoms of an element of period 3. The <b>fastest</b> electrons that come out have the kinetic energy 10.74 eV. How many grams of NaOH turn 1.42 g of the highest oxide of this element into the normal salt? (First ionization enthalpies: Al 577, Si 786, P 1012, S 1000, Cl 1251 $\\text{kJ mol}^{-1}$. $hc = 1240\\ \\text{eV nm}$, $1\\ \\text{eV} = 96.5\\ \\text{kJ mol}^{-1}$. H 1, O 16, Na 23, Al 27, Si 28, P 31, S 32, Cl 35.5)",
+     "n": 2.4,
+     "k": "1.42/284*4*3*40",
+     "e": "<b>Photon:</b> $\\dfrac{1240}{58.4} = 21.23\\ \\text{eV}$. <b>Ionization:</b> $21.23-10.74 = 10.49\\ \\text{eV}$, or $1012\\ \\text{kJ mol}^{-1}$: phosphorus. (Sulphur with 1000 would give 10.87 eV.) <b>Oxide:</b> group 15, highest state +5: $\\ce{P4O10}$, 284 g/mol. 1.42 g is 0.00500 mol, with 0.0200 mol of P. <b>Acid:</b> $\\ce{H3PO4}$ needs 3 NaOH: 0.0600 mol, or 2.4 g.",
+     "u": "g",
+     "tol": 0.05
+    },
+    {
+     "t": "The bars show the energies that remove the first four electrons of X, one after the other. 0.540 g of X gives 1.020 g of oxide. What volume of $0.500\\ \\text{M}$ NaOH, in mL, just dissolves this oxide, if the solution then contains $\\ce{[X(OH)4]-}$? (O = 16.0)",
+     "n": 40,
+     "k": "1000*(1.020-0.540)/16.0*2/3/0.500",
+     "e": "<b>Graph:</b> the jump is after the third electron. So X is in group 13, and the oxide is $\\ce{X2O3}$. <b>Mass:</b> 0.480 g of oxygen is 0.0300 mol, so X is $0.0200\\ \\text{mol}$, and $M = 27.0$: aluminium. <b>Amphoteric oxide:</b> $\\ce{Al2O3 + 2OH- + 3H2O -> 2[Al(OH)4]-}$ needs one $\\ce{OH-}$ for each Al: 0.0200 mol in $\\dfrac{0.0200}{0.500} = 0.0400\\ \\text{L}$.",
+     "u": "mL",
+     "tol": 0.5,
+     "img": "assets/img/class11/chemistry/3/t_succ.svg",
+     "alt": "Four grey bars. The first is below 1000, the second about 1800, the third about 2700, the fourth about 11600 kilojoule per mole"
+    },
+    {
+     "t": "Zirconium ($M = 91.2$, density $6.51\\ \\text{g cm}^{-3}$) from the ore still contains hafnium ($M = 178.5$), which takes places of Zr in the crystal. A piece has the density $6.70\\ \\text{g cm}^{-3}$. What percentage of its <b>mass</b> is hafnium? (Use what you know about the sizes of the two atoms.)",
+     "n": 5.8,
+     "k": "100*(6.70/6.51-1)/(178.5/91.2-1)*178.5/(91.2*6.70/6.51)",
+     "e": "<b>Lanthanoid contraction:</b> Zr and Hf are practically equal in size (160 and 159 pm). So the crystal keeps its volume, and the density goes with the average molar mass. <b>Average:</b> $91.2\\times\\dfrac{6.70}{6.51} = 93.86$. <b>Atoms:</b> $91.2+87.3x = 93.86$, so $x = 0.0305$. <b>Mass:</b> $\\dfrac{0.0305\\times178.5}{93.86} = 0.058$, or 5.8%. Such a mixture is hard to separate for the same reason.",
+     "u": "%",
+     "tol": 0.15
+    },
+    {
+     "t": "The graph shows the first ionization enthalpies of eight elements that follow each other in the table. The letters are not their symbols. Which statements are right? <b>Tick all that apply.</b>",
+     "o": [
+      "The ion $\\text{E}^+$ has a full d subshell.",
+      "L forms an oxide $\\text{L}_2\\text{O}_3$ that reacts with acids and with alkalis.",
+      "R lies a little below Q, because the electron that leaves R shares its orbital.",
+      "E is an alkali metal."
+     ],
+     "m": 3,
+     "img": "assets/img/class11/chemistry/3/t_ie.svg",
+     "alt": "Eight points E, J, L, M, Q, R, X, Z. E about 750, J about 900, L about 580, M about 760, Q about 950, R slightly lower than Q, X about 1140, Z about 1350",
+     "e": "<b>Find the place:</b> after the peak at Z the row must end, a noble gas. So L to Z are groups 13 to 18, with the drop at L (first p electron) and the small dip at R (group 16). <b>Which period?</b> E and J are the two elements before group 13. If they were groups 1 and 2, E would lie at 520 or lower. It has about 750. So they are groups 11 and 12, and with a noble gas at 1350 this is Cu to Kr. $\\ce{Cu+}$ is $3\\text{d}^{10}$, and $\\ce{Ga2O3}$ is amphoteric like $\\ce{Al2O3}$."
+    },
+    {
+     "t": "In the gas, moving an electron from an iodine atom to a chlorine atom costs $659\\ \\text{kJ mol}^{-1}$. Moving one from a chlorine atom to an iodine atom costs $956\\ \\text{kJ mol}^{-1}$. An atom's electronegativity on Mulliken's scale is the average of its ionization enthalpy and the energy given out when it gains an electron. Find the difference between Cl and I in eV, and divide it by 2.8 to get Pauling units. ($1\\ \\text{eV} = 96.5\\ \\text{kJ mol}^{-1}$)",
+     "n": 0.55,
+     "k": "(956-659)/2/96.5/2.8",
+     "e": "Let $I$ be the ionization enthalpy and $A$ the energy given out on gaining. <b>Two cycles:</b> $I_{\\ce{I}}-A_{\\ce{Cl}} = 659$ and $I_{\\ce{Cl}}-A_{\\ce{I}} = 956$. <b>Subtract:</b> $(I_{\\ce{Cl}}+A_{\\ce{Cl}})-(I_{\\ce{I}}+A_{\\ce{I}}) = 297$. <b>Mulliken:</b> half of this is the difference: $148.5\\ \\text{kJ mol}^{-1} = 1.54\\ \\text{eV}$. $\\dfrac{1.54}{2.8} = 0.55$. Pauling's table gives $3.0-2.5 = 0.5$. You don't need the four single values.",
+     "tol": 0.01
+    },
+    {
+     "t": "The <b>third</b> ionization enthalpies are Cr 2990, Mn 3260, Fe 2962 and Co 3243 $\\text{kJ mol}^{-1}$. Which statements are right? <b>Tick all that apply.</b>",
+     "o": [
+      "$\\ce{Mn^2+}$ loses exchange energy in this step, $\\ce{Fe^2+}$ does not.",
+      "The electron that leaves $\\ce{Fe^2+}$ shares its orbital with another one.",
+      "As far as this energy decides, $\\ce{Mn^3+}$ takes back an electron more readily than $\\ce{Fe^3+}$.",
+      "From Mn a 4s electron leaves in this step."
+     ],
+     "e": "<b>Configurations:</b> the 4s electrons are gone already: $\\ce{Mn^2+}$ is $3\\text{d}^5$, $\\ce{Fe^2+}$ is $3\\text{d}^6$. <b>Exchange pairs:</b> $\\text{d}^5\\to\\text{d}^4$: from 10 to 6. $\\text{d}^6\\to\\text{d}^5$: the single electron of the other spin leaves, 10 before and 10 after. It also gets rid of the repulsion of a pair. So Fe is lower than Mn, although it has one proton more. <b>Backwards:</b> what costs much to make gives much back. So $\\ce{Mn^3+}$ is the stronger oxidising agent.",
+     "m": 3
+    }
+   ]
+  }
+ ]
+}

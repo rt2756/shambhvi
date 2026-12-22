@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 224" width="540" height="224" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<polygon points="12.0,212.0 272.0,212.0 272.0,12.0 12.0,12.0" fill="#ffffff" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="72.0,152.0 186.3,79.1 233.9,152.8 223.3,121.4 195.6,166.7 166.5,142.0 158.7,181.7 94.4,195.8 104.0,117.4 126.0,109.9 38.3,110.9 45.3,123.7 72.3,135.7 58.6,119.6" fill="none" stroke="#1565c0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="186.3" cy="79.1" r="3.6" fill="#c62828"/>
+<circle cx="233.9" cy="152.8" r="3.6" fill="#c62828"/>
+<circle cx="223.3" cy="121.4" r="3.6" fill="#c62828"/>
+<circle cx="195.6" cy="166.7" r="3.6" fill="#c62828"/>
+<circle cx="166.5" cy="142.0" r="3.6" fill="#c62828"/>
+<circle cx="158.7" cy="181.7" r="3.6" fill="#c62828"/>
+<circle cx="94.4" cy="195.8" r="3.6" fill="#c62828"/>
+<circle cx="104.0" cy="117.4" r="3.6" fill="#c62828"/>
+<circle cx="126.0" cy="109.9" r="3.6" fill="#c62828"/>
+<circle cx="38.3" cy="110.9" r="3.6" fill="#c62828"/>
+<circle cx="45.3" cy="123.7" r="3.6" fill="#c62828"/>
+<circle cx="72.3" cy="135.7" r="3.6" fill="#c62828"/>
+<circle cx="72.0" cy="152.0" r="3.6" fill="#2e7d32"/>
+<line x1="72.3" y1="135.7" x2="64.3" y2="126.3" stroke="#1565c0" stroke-width="2" stroke-linecap="round"/>
+<polygon points="58.6,119.6 62.2,130.9 69.2,125.0" fill="#1565c0"/>
+<text x="292.0" y="67.6" font-size="16" fill="#263238" text-anchor="start" xml:space="preserve"><tspan>each red dot: a collision</tspan></text>
+<text x="292.0" y="95.6" font-size="16" fill="#263238" text-anchor="start" xml:space="preserve"><tspan>λ: the average straight piece</tspan></text>
+</svg>

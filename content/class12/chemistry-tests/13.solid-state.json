@@ -1,0 +1,369 @@
+{
+ "title": "13. Solid State",
+ "tests": [
+  {
+   "q": [
+    {
+     "t": "A clear, hard solid gets soft little by little between 500 °C and 700 °C. What does this tell you?",
+     "o": [
+      "It is amorphous.",
+      "It is an ionic crystal.",
+      "It is a metal.",
+      "It is a molecular crystal."
+     ],
+     "e": "In a crystal all particles of one kind have the same surroundings, so they all come loose at one temperature. In a glass some are held weakly and some strongly. The weak ones let go first, so it softens over a range."
+    },
+    {
+     "t": "How many atoms belong to one body-centred cubic unit cell of an element?",
+     "n": 2,
+     "k": "8*F(1,8)+1",
+     "e": "Each of the 8 corner atoms is shared by 8 cells: $8\\times\\frac18 = 1$. The atom in the centre belongs to this cell alone. Together 2."
+    },
+    {
+     "t": "Dry ice is solid $\\ce{CO2}$. What kind of crystal is it?",
+     "o": [
+      "molecular",
+      "covalent network",
+      "ionic",
+      "metallic"
+     ],
+     "e": "The places of the crystal hold whole $\\ce{CO2}$ molecules. Only weak forces act between them, so dry ice turns into gas at $-78$ °C. The strong bonds are inside each molecule."
+    },
+    {
+     "t": "How many nearest neighbours does an atom have in cubic close packing?",
+     "n": 12,
+     "k": "6+3+3",
+     "e": "In its own layer an atom touches 6 others. It touches 3 in the layer above and 3 in the layer below: $6+3+3 = 12$."
+    },
+    {
+     "t": "A metal has an fcc cell with an edge of $420\\ \\text{pm}$. What is the radius of its atoms?",
+     "n": 148.5,
+     "k": "420*math.sqrt(2)/4",
+     "e": "Atoms touch along the face diagonal, and it is 4 radii long: $\\sqrt2\\,a = 4r$. $r = \\dfrac{1.414\\times420}{4} = 148.5\\ \\text{pm}$.",
+     "u": "pm",
+     "tol": 0.5
+    },
+    {
+     "t": "Which defect leaves the density of a crystal as it is?",
+     "o": [
+      "Frenkel: an ion has moved into a gap",
+      "Schottky: ions of both kinds are missing",
+      "vacancy: atoms are missing in a metal",
+      "interstitial: extra atoms sit in the gaps"
+     ],
+     "e": "In a Frenkel defect no particle enters or leaves. The mass and the volume stay the same. In the others the mass changes, while the volume hardly does."
+    },
+    {
+     "t": "Ions X form a cubic close-packed crystal. Ions Y fill all tetrahedral voids. What is the formula?",
+     "o": [
+      "$\\ce{Y2X}$",
+      "$\\ce{YX}$",
+      "$\\ce{YX2}$",
+      "$\\ce{Y4X}$"
+     ],
+     "e": "There are twice as many tetrahedral voids as close-packed ions. For each X there are 2 Y."
+    },
+    {
+     "t": "Chromium is bcc with $a = 288.5\\ \\text{pm}$ and $M = 52.00\\ \\text{g mol}^{-1}$. What is its density? ($N_{\\text{A}} = 6.022\\times10^{23}\\ \\text{mol}^{-1}$)",
+     "n": 7.19,
+     "k": "2*52.00/((288.5e-10)**3*6.022e23)",
+     "e": "bcc means $Z = 2$. $a^3 = (2.885\\times10^{-8}\\ \\text{cm})^3 = 2.401\\times10^{-23}\\ \\text{cm}^3$. $\\rho = \\dfrac{2\\times52.00}{2.401\\times10^{-23}\\times6.022\\times10^{23}} = 7.19\\ \\text{g cm}^{-3}$.",
+     "u": "g/cm³",
+     "tol": 0.04
+    },
+    {
+     "t": "In a unit cell all three angles are 90°, and the three edges are all different. Which crystal system is it?",
+     "o": [
+      "orthorhombic",
+      "tetragonal",
+      "monoclinic",
+      "cubic"
+     ],
+     "e": "Three right angles leave cubic (three equal edges), tetragonal (two equal) and orthorhombic (none equal). In a monoclinic cell one angle is not 90°."
+    },
+    {
+     "t": "The radius ratio $\\dfrac{r_+}{r_-}$ of a salt is 0.50. Which place does the rule predict for the cation?",
+     "o": [
+      "an octahedral void",
+      "a tetrahedral void",
+      "a cubic void",
+      "a triangular void"
+     ],
+     "e": "0.50 lies between 0.414 and 0.732. The cation is large enough to touch 6 anions, but too small to touch 8."
+    }
+   ]
+  },
+  {
+   "q": [
+    {
+     "t": "The drawing shows a cubic cell. How many X are nearest neighbours of one A in the whole crystal?",
+     "n": 12,
+     "k": "3*4",
+     "e": "Look at an A in a corner. The nearest X are at the centres of the faces that meet there, at the distance $\\dfrac{a}{\\sqrt2}$. Three planes go through the corner, and in each plane there are 4 such faces: $3\\times4 = 12$.",
+     "img": "assets/img/class12/chemistry/13/t_cell.svg",
+     "alt": "A cube with A at the eight corners, X at the centres of the six faces and B in the middle"
+    },
+    {
+     "t": "A metal has $M = 92.9\\ \\text{g mol}^{-1}$, density $8.58\\ \\text{g cm}^{-3}$ and a cubic cell with $a = 330\\ \\text{pm}$. What is the structure? ($N_{\\text{A}} = 6.022\\times10^{23}\\ \\text{mol}^{-1}$)",
+     "o": [
+      "body-centred cubic",
+      "face-centred cubic",
+      "simple cubic",
+      "the diamond structure"
+     ],
+     "e": "$Z = \\dfrac{\\rho a^3N_{\\text{A}}}{M} = \\dfrac{8.58\\times3.594\\times10^{-23}\\times6.022\\times10^{23}}{92.9} = 2.00$. Two atoms per cell: bcc. Simple cubic has 1, fcc has 4 and diamond has 8."
+    },
+    {
+     "t": "In an fcc metal the <b>second</b>-nearest neighbours of an atom are 405 pm away. How far away are the nearest ones?",
+     "n": 286.4,
+     "k": "405/math.sqrt(2)",
+     "e": "The nearest neighbours are along the face diagonal, at $\\dfrac{a}{\\sqrt2}$. The next ones are along the edge, at $a$. So $a = 405\\ \\text{pm}$, and the nearest distance is $\\dfrac{405}{1.414} = 286.4\\ \\text{pm}$.",
+     "u": "pm",
+     "tol": 0.5
+    },
+    {
+     "t": "Atoms of one size touch along the edges of a simple cubic cell. What percentage of the cell is empty?",
+     "n": 47.6,
+     "k": "100*(1-math.pi/6)",
+     "e": "One atom belongs to the cell, and $a = 2r$. Filled: $\\dfrac{\\frac43\\pi r^3}{8r^3} = \\dfrac{\\pi}{6} = 0.524$. Empty: 47.6%.",
+     "u": "%",
+     "tol": 0.2
+    },
+    {
+     "t": "In the fluorite structure of $\\ce{CaF2}$, how many neighbours of the other kind does each ion have?",
+     "o": [
+      "$\\ce{Ca^2+}$ has 8, $\\ce{F-}$ has 4",
+      "$\\ce{Ca^2+}$ has 4, $\\ce{F-}$ has 8",
+      "$\\ce{Ca^2+}$ has 6, $\\ce{F-}$ has 3",
+      "$\\ce{Ca^2+}$ has 8, $\\ce{F-}$ has 8"
+     ],
+     "e": "$\\ce{F-}$ fills all tetrahedral voids of the $\\ce{Ca^2+}$, so it has 4 neighbours. Count the contacts from both sides: 1 Ca has as many as 2 F together. So Ca has $2\\times4 = 8$."
+    },
+    {
+     "t": "MgO has the salt structure with $a = 421\\ \\text{pm}$. Take $r(\\ce{O^2-}) = 140\\ \\text{pm}$. What is the radius of $\\ce{Mg^2+}$?",
+     "n": 70.5,
+     "k": "421/2-140",
+     "e": "Along the edge there is half an O, a whole Mg and half an O: $a = 2(r_++r_-)$. $r_+ = 210.5-140 = 70.5\\ \\text{pm}$.",
+     "u": "pm",
+     "tol": 0.5
+    },
+    {
+     "t": "In LiCl (salt structure) the nearest $\\ce{Li+}$ and $\\ce{Cl-}$ are 257 pm apart. How far apart are two nearest $\\ce{Cl-}$?",
+     "n": 363.5,
+     "k": "257*math.sqrt(2)",
+     "e": "$a = 2\\times257 = 514\\ \\text{pm}$. The $\\ce{Cl-}$ ions are fcc, and their nearest distance is half a face diagonal: $\\dfrac{514}{\\sqrt2} = 363.5\\ \\text{pm}$.",
+     "u": "pm",
+     "tol": 0.5
+    },
+    {
+     "t": "A piece of a NaCl crystal has 1000 cation places. Three $\\ce{Sr^2+}$ ions are built in, and no $\\ce{Cl-}$ is lost or added. How many $\\ce{Na+}$ ions are left?",
+     "n": 994,
+     "k": "1000-2*3",
+     "e": "The charge must stay the same. Each $\\ce{Sr^2+}$ (charge $+2$) takes the place of <b>two</b> $\\ce{Na+}$. It sits on one of the two places, and the other stays empty. So 6 $\\ce{Na+}$ leave and 994 stay, with 3 empty places."
+    },
+    {
+     "t": "What is an F-centre?",
+     "o": [
+      "an electron in the place of a missing anion",
+      "a cation in a gap between other ions",
+      "a fluoride ion in the place of a chloride ion",
+      "an atom at the centre of a face"
+     ],
+     "e": "When a salt crystal is heated in the vapour of its metal, metal atoms give up electrons, and these take the places of missing anions. They absorb visible light and give colour (German <i>Farbe</i>)."
+    },
+    {
+     "t": "A metal crystal with hexagonal close packing has $1.2\\times10^{22}$ atoms. Carbon fills a quarter of its octahedral voids. How many carbon atoms are there, in units of $10^{21}$?",
+     "n": 3,
+     "k": "12*F(1,4)",
+     "e": "There is one octahedral void for each close-packed atom: $1.2\\times10^{22}$ voids. A quarter of them is $3.0\\times10^{21}$.",
+     "u": "×10²¹"
+    }
+   ]
+  },
+  {
+   "q": [
+    {
+     "t": "In a cubic crystal, A is at the corners and B at the centres of all faces. In every cell, the two A at the ends of one body diagonal are taken out, with their shares. What is the formula of what is left?",
+     "o": [
+      "$\\ce{AB4}$",
+      "$\\ce{AB3}$",
+      "$\\ce{A2B3}$",
+      "$\\ce{A3B4}$"
+     ],
+     "e": "Before: A $8\\times\\frac18 = 1$, B $6\\times\\frac12 = 3$. A body diagonal passes through no face centre, so only A is lost: $1-\\frac28 = \\frac34$. $\\frac34:3 = 1:4$."
+    },
+    {
+     "t": "An oxide $\\ce{M_{0.90}O}$ contains the metal as $\\ce{M^2+}$ and $\\ce{M^4+}$ only. What percentage of the metal ions is $\\ce{M^4+}$?",
+     "n": 11.1,
+     "k": "100*F(1,10)/F(9,10)",
+     "e": "Let $y$ of the 0.90 be $\\ce{M^4+}$. Charge: $2(0.90-y)+4y = 2$, so $2y = 0.20$ and $y = 0.10$. $\\dfrac{0.10}{0.90} = 11.1\\%$.",
+     "u": "%",
+     "tol": 0.1
+    },
+    {
+     "t": "A metal changes from the bcc to the fcc structure. Suppose the radius of its atoms stays the same. By what percentage does the density rise?",
+     "n": 8.9,
+     "k": "100*((4/(2*math.sqrt(2))**3)/(2/(4/math.sqrt(3))**3)-1)",
+     "e": "The same atoms fill more of the space, so the densities go with the packing efficiencies: $\\dfrac{0.7405}{0.6802} = 1.089$. That is 8.9% more. (In real metals the atoms also become a little larger when they get more neighbours.)",
+     "u": "%",
+     "tol": 0.2
+    },
+    {
+     "t": "A salt has the NaCl structure, and $\\dfrac{r_+}{r_-} = 0.564$. Neighbouring cations and anions touch. What percentage of the space do the ions fill?",
+     "n": 64.6,
+     "k": "100*4*4/3*math.pi*(1+0.564**3)/(2*1.564)**3",
+     "e": "Set $r_- = 1$. $a = 2\\times1.564 = 3.128$ and $a^3 = 30.61$. Ions: $4\\times\\frac43\\pi(1+0.564^3) = 16.755\\times1.1794 = 19.76$. $\\dfrac{19.76}{30.61} = 64.6\\%$.",
+     "u": "%",
+     "tol": 0.3
+    },
+    {
+     "t": "Gallium arsenide has the zinc blende structure, density $5.32\\ \\text{g cm}^{-3}$ and $M = 144.6\\ \\text{g mol}^{-1}$. How long is a Ga–As bond? ($N_{\\text{A}} = 6.022\\times10^{23}\\ \\text{mol}^{-1}$)",
+     "n": 244.7,
+     "k": "1e10*(4*144.6/(5.32*6.022e23))**(1/3)*math.sqrt(3)/4",
+     "e": "$Z = 4$. $a^3 = \\dfrac{4\\times144.6}{5.32\\times6.022\\times10^{23}} = 1.805\\times10^{-22}\\ \\text{cm}^3$, so $a = 565.2\\ \\text{pm}$. A tetrahedral void is a quarter of the body diagonal from its neighbours: $\\dfrac{\\sqrt3}{4}\\times565.2 = 244.7\\ \\text{pm}$.",
+     "u": "pm",
+     "tol": 0.8
+    },
+    {
+     "t": "Which statements about point defects are right? <b>Tick all that apply.</b>",
+     "o": [
+      "Every Schottky defect in $\\ce{CaF2}$ leaves three places empty.",
+      "Schottky and Frenkel defects do not change the formula of the crystal.",
+      "Both let ions move through the solid more easily.",
+      "A perfect crystal would be the most stable state at every temperature above 0 K."
+     ],
+     "e": "In $\\ce{CaF2}$ one $\\ce{Ca^2+}$ and two $\\ce{F-}$ must go together. Vacancies and ions in gaps give other ions a place to jump to. A perfect crystal is not the most stable state: a few defects raise the entropy so much that $\\Delta G$ falls, although each one costs energy.",
+     "m": 3
+    },
+    {
+     "t": "In diamond, carbon atoms take all fcc places and half of the tetrahedral voids of this fcc lattice. Neighbouring atoms touch. What percentage of the space is filled?",
+     "n": 34,
+     "k": "100*8*4/3*math.pi*(math.sqrt(3)/8)**3",
+     "e": "Atoms: $4+4 = 8$. The distance from a corner to the centre of a small cube is $\\dfrac{\\sqrt3}{4}a = 2r$, so $r = \\dfrac{\\sqrt3}{8}a$. Filled: $8\\times\\frac43\\pi\\left(\\dfrac{\\sqrt3}{8}\\right)^3 = \\dfrac{\\sqrt3\\pi}{16} = 34\\%$. Only 4 neighbours means a very open structure.",
+     "u": "%",
+     "tol": 0.3
+    },
+    {
+     "t": "Which row gives the right number of formula units in the cubic cell?",
+     "o": [
+      "CsCl 1, NaCl 4, ZnS (zinc blende) 4",
+      "CsCl 2, NaCl 4, ZnS (zinc blende) 4",
+      "CsCl 1, NaCl 4, ZnS (zinc blende) 8",
+      "CsCl 1, NaCl 8, ZnS (zinc blende) 4"
+     ],
+     "e": "CsCl: $8\\times\\frac18 = 1$ $\\ce{Cl-}$ and 1 $\\ce{Cs+}$. NaCl and ZnS: the anions are fcc, 4 per cell, with as many cations. The 8 ions in a cell of NaCl are only 4 formula units."
+    },
+    {
+     "t": "In a flat layer, Y atoms form a net of equal triangles with the side 250 pm. X atoms sit in the middle of every second triangle. How far is an X from its nearest Y?",
+     "n": 144.3,
+     "k": "250/math.sqrt(3)",
+     "e": "The middle of an equal-sided triangle is $\\dfrac23$ of its height from each corner. Height: $\\dfrac{\\sqrt3}{2}\\times250 = 216.5\\ \\text{pm}$. $\\dfrac23\\times216.5 = 144.3\\ \\text{pm}$. (A layer of boron nitride looks like this.)",
+     "u": "pm",
+     "tol": 0.4,
+     "img": "assets/img/class12/chemistry/13/t_layer.svg",
+     "alt": "Flat layer of Y atoms in a triangular net. X atoms lie in every second triangular hollow"
+    },
+    {
+     "t": "In $\\ce{Fe3O4}$ the $\\ce{O^2-}$ ions are ccp. Half of the $\\ce{Fe^3+}$ ions are in tetrahedral voids, and their moments point down. The other $\\ce{Fe^3+}$ and all $\\ce{Fe^2+}$ are in octahedral voids, and their moments point up. How many unpaired electrons per formula unit are left over after the up and down moments cancel?",
+     "n": 4,
+     "k": "5+4-5",
+     "e": "$\\ce{Fe3O4}$ has one $\\ce{Fe^2+}$ ($\\ce{3d^6}$, 4 unpaired electrons) and two $\\ce{Fe^3+}$ ($\\ce{3d^5}$, 5 unpaired each). One $\\ce{Fe^3+}$ points down, one up: they cancel. The 4 of $\\ce{Fe^2+}$ are left. Unequal opposite moments: ferrimagnetic."
+    }
+   ]
+  },
+  {
+   "q": [
+    {
+     "t": "In an imagined oxide the $\\ce{O^2-}$ ions are ccp. $\\ce{Li+}$ fills a quarter of the tetrahedral voids, and ions $\\ce{M}^{n+}$ fill half of the octahedral voids. The cubic cell has $a = 420\\ \\text{pm}$ and the crystal has the density $4.25\\ \\text{g cm}^{-3}$. What is the molar mass of M? ($\\ce{Li}$ 6.94, $\\ce{O}$ 16.00, $N_{\\text{A}} = 6.022\\times10^{23}\\ \\text{mol}^{-1}$)",
+     "n": 55.9,
+     "k": "(4.25*(420e-10)**3*6.022e23-2*6.94-4*16.00)/2",
+     "e": "<b>Voids:</b> a cell has 4 $\\ce{O^2-}$, $\\frac14\\times8 = 2$ $\\ce{Li+}$ and $\\frac12\\times4 = 2$ M. (Charge: $2\\times1+2n = 8$, so $n = 3$ and the formula is $\\ce{LiMO2}$.) <b>Density:</b> one mole of cells has the mass $4.25\\times7.409\\times10^{-23}\\times6.022\\times10^{23} = 189.6\\ \\text{g}$. Take away $2\\times6.94+4\\times16.00 = 77.9$. Half of the 111.7 left is 55.9: iron.",
+     "u": "g/mol",
+     "tol": 0.6
+    },
+    {
+     "t": "Which density does model B predict?",
+     "n": 6.48,
+     "k": "4*(58.93+16.00/0.970)/((426.0e-10)**3*6.022e23)",
+     "e": "<b>What a cell holds:</b> in model B all 4 metal places are full. For each M there are $\\dfrac{1}{0.970} = 1.031$ O. Mass for each M: $58.93+16.49 = 75.42\\ \\text{g mol}^{-1}$. <b>Density:</b> $\\dfrac{4\\times75.42}{7.731\\times10^{-23}\\times6.022\\times10^{23}} = 6.48\\ \\text{g cm}^{-3}$. (A perfect MO would have 6.44.)",
+     "u": "g/cm³",
+     "tol": 0.02,
+     "p": "An oxide of the metal M ($M = 58.93\\ \\text{g mol}^{-1}$) has the salt structure with $a = 426.0\\ \\text{pm}$. A careful analysis finds 0.970 mol of M for each 1.000 mol of O ($16.00\\ \\text{g mol}^{-1}$). Two models could explain this. <b>Model A:</b> all oxide places are full, and some metal places are empty. <b>Model B:</b> all metal and all oxide places are full, and extra $\\ce{O^2-}$ ions sit in gaps. The measured density is $6.29\\ \\text{g cm}^{-3}$. The metal is present as $\\ce{M^2+}$ and $\\ce{M^3+}$ only. $N_{\\text{A}} = 6.022\\times10^{23}\\ \\text{mol}^{-1}$.",
+     "pn": 3
+    },
+    {
+     "t": "Which model fits, and what percentage of the metal ions is $\\ce{M^3+}$?",
+     "o": [
+      "model A, 6.2%",
+      "model A, 3.0%",
+      "model B, 6.2%",
+      "model B, 3.0%"
+     ],
+     "e": "<b>Density:</b> model A has 0.970 M for each O: $\\dfrac{4\\times(0.970\\times58.93+16.00)}{7.731\\times10^{-23}\\times6.022\\times10^{23}} = 6.29\\ \\text{g cm}^{-3}$, as measured. Model B gives 6.48. <b>Charge:</b> 0.030 mol of empty places need $2\\times0.030 = 0.060$ mol of $\\ce{M^3+}$. $\\dfrac{0.060}{0.970} = 6.2\\%$. The charge balance would be the same in both models. Only the density can decide."
+    },
+    {
+     "t": "How many $\\ce{M^3+}$ ions are in $1\\ \\text{cm}^3$ of the oxide, in units of $10^{21}$?",
+     "n": 3.1,
+     "k": "1e-21*4/(426.0e-10)**3*0.060",
+     "e": "<b>Cells:</b> the oxide places are full, so $1\\ \\text{cm}^3$ has $\\dfrac{4}{7.731\\times10^{-23}} = 5.174\\times10^{22}$ $\\ce{O^2-}$. <b>Charge:</b> for each O there are 0.060 $\\ce{M^3+}$: two for each of the 0.030 empty places. $0.060\\times5.174\\times10^{22} = 3.10\\times10^{21}$.",
+     "u": "×10²¹",
+     "tol": 0.03
+    },
+    {
+     "t": "The only defects in a crystal MX are Schottky defects. X-rays give the density of the perfect lattice. The real density is smaller by 0.0040% at 750 K and by 0.020% at 900 K. Find $\\Delta H$ for making one mole of Schottky pairs, in kJ/mol. ($R = 8.314\\ \\text{J K}^{-1}\\,\\text{mol}^{-1}$; $\\Delta H$ and $\\Delta S$ do not depend on temperature.)",
+     "n": 120.4,
+     "k": "2*8.314e-3*math.log(5)/(1/750-1/900)",
+     "e": "<b>Density:</b> the missing part of the mass is the fraction $x$ of empty places, so $x$ grows by the factor 5. <b>Equilibrium:</b> perfect crystal ⇌ cation vacancy + anion vacancy has $K = x\\cdot x = x^2$. <b>Temperature:</b> $\\ln\\dfrac{K_2}{K_1} = 2\\ln5 = \\dfrac{\\Delta H}{R}\\left(\\dfrac{1}{750}-\\dfrac{1}{900}\\right)$. $\\Delta H = \\dfrac{3.219\\times8.314}{2.222\\times10^{-4}} = 1.204\\times10^5\\ \\text{J mol}^{-1}$. Without the square you would get only half.",
+     "u": "kJ/mol",
+     "tol": 1.5
+    },
+    {
+     "t": "The drawing shows a bcc cell with edge $a$. P is the centre of the top face. Q lies on the right face, at the distance $\\dfrac a4$ from the middle of its lower edge, straight above it. Compare such holes with the voids of an fcc crystal made of atoms of the same radius $r$. Which statements are right? <b>Tick all that apply.</b>",
+     "o": [
+      "Around P there are six atoms, but only two of them are nearest.",
+      "The largest ball that fits at Q is larger than the largest ball that fits at P.",
+      "Although bcc has more empty space, its largest hole is smaller than the largest hole in fcc.",
+      "For each atom, bcc has as many holes of the kind P as fcc has octahedral voids."
+     ],
+     "e": "<b>Distances in bcc</b> ($a = 2.309r$): P has two atoms (the body centres of its two cells) at $\\dfrac a2 = 1.155r$, and four corners at $\\dfrac{a}{\\sqrt2} = 1.633r$. Only a ball of $0.155r$ fits. Q has four atoms at $\\sqrt{\\left(\\frac a2\\right)^2+\\left(\\frac a4\\right)^2} = 1.291r$: a ball of $0.291r$ fits. <b>fcc:</b> an octahedral void takes $0.414r$. bcc has more empty space, but it is split into many small holes. <b>Count:</b> holes like P are at 6 faces and also at 12 edges: $3+3 = 6$ per cell, or 3 for each atom. In fcc there is 1 for each atom.",
+     "m": 3,
+     "img": "assets/img/class12/chemistry/13/t_bcc.svg",
+     "alt": "Body-centred cube with a point P in the middle of the top face and a point Q on the right face"
+    },
+    {
+     "t": "A tiny cube of NaCl ($a = 564\\ \\text{pm}$) is cut parallel to the faces of the unit cell. The centres of the ions at two neighbouring corners are 1.41 nm apart. How many nearest neighbours of the other kind does an ion in this cube have on average?",
+     "n": 5,
+     "k": "6*(6-1)/6",
+     "e": "<b>Structure:</b> along an edge, $\\ce{Na+}$ and $\\ce{Cl-}$ follow each other at $\\dfrac a2 = 282\\ \\text{pm}$. $1410 = 5\\times282$, so there are 6 ions along each edge and 216 in all. <b>Count the contacts:</b> each row of 6 has 5 contacts, and there are 36 rows in each of 3 directions: 540. Each contact belongs to two ions: $\\dfrac{2\\times540}{216} = 5.0$. Deep inside a large crystal it is 6. So a small grain is held together less well.",
+     "tol": 0.05
+    },
+    {
+     "t": "At $1\\ \\text{bar}$ a salt MX has the NaCl structure, and nearest M and X are 329 pm apart. High pressure turns it into the CsCl structure, with 339 pm between nearest M and X. At $1\\ \\text{bar}$ the change has $\\Delta G = +3.4\\ \\text{kJ mol}^{-1}$. At which pressure, in GPa, are both forms in equilibrium? (Volumes and temperature stay constant. $N_{\\text{A}} = 6.022\\times10^{23}\\ \\text{mol}^{-1}$)",
+     "n": 0.5,
+     "k": "3400/(6.022e23*(2*(329e-12)**3-(2*339e-12/math.sqrt(3))**3))/1e9",
+     "e": "<b>Structures:</b> NaCl type: $a = 2d$ holds 4 units, so one unit needs $2d^3 = 7.122\\times10^{-29}\\ \\text{m}^3$. CsCl type: $a = \\dfrac{2d}{\\sqrt3}$ holds 1 unit: $5.998\\times10^{-29}\\ \\text{m}^3$. $\\Delta V = -1.124\\times10^{-29}\\times6.022\\times10^{23} = -6.77\\times10^{-6}\\ \\text{m}^3\\,\\text{mol}^{-1}$. <b>Free energy:</b> at constant temperature $\\Delta G$ changes by $p\\,\\Delta V$. It is zero when $p = \\dfrac{3400}{6.77\\times10^{-6}} = 5.0\\times10^8\\ \\text{Pa} = 0.50\\ \\text{GPa}$. The ions move apart a little, but 8 neighbours still pack more densely than 6.",
+     "u": "GPa",
+     "tol": 0.02
+    },
+    {
+     "t": "An alloy contains 50.8% gold and 49.2% copper by mass ($\\ce{Au}$ 197.0, $\\ce{Cu}$ 63.55). Below 390 °C its atoms are ordered on the places of an fcc cell, and no two gold atoms are nearest neighbours. Which description fits?",
+     "o": [
+      "Each Cu has 4 Au and 8 Cu as nearest neighbours.",
+      "Each Cu has 6 Au and 6 Cu as nearest neighbours.",
+      "Each Cu has 3 Au and 9 Cu as nearest neighbours.",
+      "Each Cu has 12 Au as nearest neighbours."
+     ],
+     "e": "<b>Composition:</b> $\\dfrac{49.2}{63.55}:\\dfrac{50.8}{197.0} = 0.774:0.258 = 3:1$, so $\\ce{Cu3Au}$. <b>Places:</b> 1 Au and 3 Cu per cell fit the corners and the faces. <b>Neighbours:</b> an Au in a corner touches 12 atoms, all Cu. Count the contacts from both sides: 1 Au has 12, so 3 Cu share them, 4 each. The other 8 neighbours of a Cu are Cu."
+    },
+    {
+     "t": "In a pure crystal of MX (NaCl structure) at 900 K, a fraction $3.0\\times10^{-5}$ of the cation places is empty, and the same fraction of the anion places. Only $\\ce{M+}$ ions carry current, by jumping into empty cation places. A little $\\ce{SrX2}$ is built in, with $\\ce{Sr^2+}$ on cation places. Which fraction of the cation places must hold $\\ce{Sr^2+}$ to make the conductivity 3 times as large at 900 K? (Take the few defects as independent of each other.) Give it in units of $10^{-5}$.",
+     "n": 8.0,
+     "k": "(3*3.0-3.0**2/(3*3.0))",
+     "e": "<b>Conductivity:</b> it goes with the empty cation places, so their fraction must be $v_+ = 9.0\\times10^{-5}$. <b>Equilibrium:</b> making a pair of empty places has an equilibrium constant, $v_+v_- = (3.0\\times10^{-5})^2$, with or without $\\ce{Sr^2+}$. So $v_- = \\dfrac{9.0\\times10^{-10}}{9.0\\times10^{-5}} = 1.0\\times10^{-5}$. <b>Charge:</b> each $\\ce{Sr^2+}$ and each empty anion place counts +1, each empty cation place −1: $v_+ = c+v_-$. $c = 9.0\\times10^{-5}-1.0\\times10^{-5} = 8.0\\times10^{-5}$. More empty cation places push the empty anion places back, as a common ion does.",
+     "u": "×10⁻⁵",
+     "tol": 0.1
+    }
+   ]
+  }
+ ]
+}
