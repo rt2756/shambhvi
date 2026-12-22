@@ -1,0 +1,327 @@
+{
+ "title": "3. Matrices",
+ "tests": [
+  {
+   "q": [
+    {
+     "t": "$A = \\begin{bmatrix} 4 & -1 & 7 \\\\ 0 & 3 & 5 \\\\ 2 & 6 & -8 \\end{bmatrix}$. What is $a_{23} + a_{31}$?",
+     "n": 7,
+     "k": "5+2",
+     "e": "The row comes first. $a_{23}$ is in row $2$ and column $3$: $5$. $a_{31}$ is in row $3$ and column $1$: $2$. The sum is $7$."
+    },
+    {
+     "t": "What kind of matrix is $\\begin{bmatrix} 7 & 0 \\\\ 0 & 7 \\end{bmatrix}$?",
+     "o": [
+      "a scalar matrix",
+      "an identity matrix",
+      "a zero matrix",
+      "a row matrix"
+     ],
+     "e": "It is square, everything off the diagonal is $0$, and the diagonal elements are equal. That is a scalar matrix. The identity would need $1$ on the diagonal."
+    },
+    {
+     "t": "The $3 \\times 3$ matrix $A$ has $a_{ij} = 2i - 3j$. What is the sum of its diagonal elements?",
+     "n": -6,
+     "k": "sum(2*i-3*i for i in (1,2,3))",
+     "e": "On the diagonal $i = j$, so $a_{ii} = 2i - 3i = -i$. The sum is $-1 - 2 - 3 = -6$."
+    },
+    {
+     "t": "$\\begin{bmatrix} x+2 & 3 \\\\ 5 & y-1 \\end{bmatrix} = \\begin{bmatrix} 6 & 3 \\\\ 5 & 4 \\end{bmatrix}$. What is $x + y$?",
+     "n": 9,
+     "k": "(6-2)+(4+1)",
+     "e": "Equal matrices have equal elements in every place. $x + 2 = 6$ gives $x = 4$, and $y - 1 = 4$ gives $y = 5$. So $x + y = 9$."
+    },
+    {
+     "t": "$A$ has order $2 \\times 3$ and $B$ has order $3 \\times 4$. What is the order of $AB$?",
+     "o": [
+      "$2 \\times 4$",
+      "$3 \\times 3$",
+      "$4 \\times 2$",
+      "$AB$ does not exist"
+     ],
+     "e": "The inner numbers $3$ and $3$ agree, so $AB$ exists. The outer numbers give its order: $2 \\times 4$."
+    },
+    {
+     "t": "$\\begin{bmatrix} 2 & -1 \\end{bmatrix}\\begin{bmatrix} 3 \\\\ -4 \\end{bmatrix} = \\begin{bmatrix} k \\end{bmatrix}$. What is $k$?",
+     "n": 10,
+     "k": "2*3+(-1)*(-4)",
+     "e": "Row times column: $2 \\times 3 + (-1) \\times (-4) = 6 + 4 = 10$."
+    },
+    {
+     "t": "$A$ has order $2 \\times 3$ and $B$ has order $3 \\times 5$. Which is always equal to $(AB)'$, the transpose of $AB$?",
+     "o": [
+      "$B'A'$",
+      "$A'B'$",
+      "$AB$",
+      "$BA$"
+     ],
+     "e": "The transpose of a product turns the order round. Check the orders: $B'$ is $5 \\times 3$ and $A'$ is $3 \\times 2$, so $B'A'$ is $5 \\times 2$, as it should be. $A'B'$ and $BA$ don't even exist here."
+    },
+    {
+     "t": "$\\begin{bmatrix} 0 & 4 \\\\ k & 0 \\end{bmatrix}$ is skew symmetric. What is $k$?",
+     "n": -4,
+     "k": "-4",
+     "e": "In a skew symmetric matrix the partners across the diagonal are negatives of each other: $k = -4$."
+    },
+    {
+     "t": "What is $2\\begin{bmatrix} 1 & -2 \\\\ 3 & 0 \\end{bmatrix} - \\begin{bmatrix} 0 & 1 \\\\ 4 & -5 \\end{bmatrix}$?",
+     "o": [
+      "$\\begin{bmatrix} 2 & -5 \\\\ 2 & 5 \\end{bmatrix}$",
+      "$\\begin{bmatrix} 2 & -3 \\\\ 2 & -5 \\end{bmatrix}$",
+      "$\\begin{bmatrix} 2 & -5 \\\\ 2 & -5 \\end{bmatrix}$",
+      "$\\begin{bmatrix} 1 & -3 \\\\ -1 & 5 \\end{bmatrix}$"
+     ],
+     "e": "First double every element: $\\begin{bmatrix} 2 & -4 \\\\ 6 & 0 \\end{bmatrix}$. Then subtract place by place: $2 - 0$, $-4 - 1$, $6 - 4$ and $0 - (-5)$."
+    },
+    {
+     "t": "Which matrix is the inverse of $\\begin{bmatrix} 1 & 2 \\\\ 0 & 1 \\end{bmatrix}$?",
+     "o": [
+      "$\\begin{bmatrix} 1 & -2 \\\\ 0 & 1 \\end{bmatrix}$",
+      "$\\begin{bmatrix} -1 & -2 \\\\ 0 & -1 \\end{bmatrix}$",
+      "$\\begin{bmatrix} 1 & 0 \\\\ 2 & 1 \\end{bmatrix}$",
+      "$\\begin{bmatrix} 1 & \\frac{1}{2} \\\\[5pt] 0 & 1 \\end{bmatrix}$"
+     ],
+     "e": "Multiply to check: $\\begin{bmatrix} 1 & 2 \\\\ 0 & 1 \\end{bmatrix}\\begin{bmatrix} 1 & -2 \\\\ 0 & 1 \\end{bmatrix} = \\begin{bmatrix} 1 & -2+2 \\\\ 0 & 1 \\end{bmatrix} = I$. The other three products are not $I$."
+    }
+   ]
+  },
+  {
+   "q": [
+    {
+     "t": "The picture shows one-way roads between four towns. $a_{ij} = 1$ if a road goes from town $i$ to town $j$, and $0$ if not. What is the sum of all elements of $A^2$?",
+     "img": "assets/img/class12/math/3/test_routes.svg",
+     "alt": "Four towns with one-way roads from 1 to 2, 2 to 1, 1 to 3, 3 to 2, 2 to 4, 4 to 3 and 1 to 4",
+     "n": 11,
+     "k": "1*3+2*2+2*1+2*1",
+     "e": "The elements of $A^2$ count the routes of exactly two roads. Count them by the town in the middle: (roads in) times (roads out). Town $1$: $1 \\times 3$. Town $2$: $2 \\times 2$. Town $3$: $2 \\times 1$. Town $4$: $2 \\times 1$. Together $3 + 4 + 2 + 2 = 11$."
+    },
+    {
+     "t": "$A = \\begin{bmatrix} 1 & 2 \\\\ 3 & -1 \\end{bmatrix}$ and $A^2 = kI$. What is $k$?",
+     "n": 7,
+     "k": "1*1+2*3",
+     "e": "$A^2 = \\begin{bmatrix} 1+6 & 2-2 \\\\ 3-3 & 6+1 \\end{bmatrix} = \\begin{bmatrix} 7 & 0 \\\\ 0 & 7 \\end{bmatrix} = 7I$."
+    },
+    {
+     "t": "How many different orders are possible for a matrix with $60$ elements?",
+     "n": 12,
+     "k": "sum(1 for d in range(1,61) if 60%d==0)",
+     "e": "The order is $m \\times n$ with $mn = 60$, so $m$ can be any divisor of $60 = 2^2 \\times 3 \\times 5$. There are $3 \\times 2 \\times 2 = 12$ divisors."
+    },
+    {
+     "t": "$\\begin{bmatrix} 4 & x+2 \\\\ 2x-3 & x+1 \\end{bmatrix}$ is symmetric. What is $x$?",
+     "n": 5,
+     "k": "2+3",
+     "e": "Partners across the diagonal are equal: $x + 2 = 2x - 3$, so $x = 5$."
+    },
+    {
+     "t": "$2X + \\begin{bmatrix} 1 & 2 \\\\ 3 & 4 \\end{bmatrix} = \\begin{bmatrix} 7 & 6 \\\\ 5 & 10 \\end{bmatrix}$. What is the sum of all elements of $X$?",
+     "n": 9,
+     "k": "F(7-1+6-2+5-3+10-4,2)",
+     "e": "$2X = \\begin{bmatrix} 6 & 4 \\\\ 2 & 6 \\end{bmatrix}$, so $X = \\begin{bmatrix} 3 & 2 \\\\ 1 & 3 \\end{bmatrix}$. The sum is $9$."
+    },
+    {
+     "t": "$A$, $B$ and $C$ are any square matrices of the same order. Which statement is always true?",
+     "o": [
+      "$A(B + C) = AB + AC$",
+      "$(A + B)^2 = A^2 + 2AB + B^2$",
+      "If $AB = O$, then $A = O$ or $B = O$.",
+      "If $AB = AC$ and $A \\ne O$, then $B = C$."
+     ],
+     "e": "Multiplication distributes over addition, as long as $A$ stays on the left. The square needs $AB = BA$. A product can be zero without a zero factor, and for the same reason you can't cancel $A$ in general."
+    },
+    {
+     "t": "A matrix $M$ moves the square $OPQR$ to the figure $OP_1Q_1R_1$. Which matrix is $M$?",
+     "img": "assets/img/class12/math/3/test_map.svg",
+     "alt": "Before: the unit square with P at (1, 0), Q at (1, 1) and R at (0, 1). After: P1 at (2, 1), Q1 at (1, 2) and R1 at (-1, 1)",
+     "o": [
+      "$\\begin{bmatrix} 2 & -1 \\\\ 1 & 1 \\end{bmatrix}$",
+      "$\\begin{bmatrix} 2 & 1 \\\\ -1 & 1 \\end{bmatrix}$",
+      "$\\begin{bmatrix} -1 & 2 \\\\ 1 & 1 \\end{bmatrix}$",
+      "$\\begin{bmatrix} 1 & 1 \\\\ 2 & -1 \\end{bmatrix}$"
+     ],
+     "e": "The columns of $M$ are the images of $(1, 0)$ and $(0, 1)$. $P(1, 0)$ goes to $(2, 1)$: the first column. $R(0, 1)$ goes to $(-1, 1)$: the second column. Check with $Q$: $2 - 1 = 1$ and $1 + 1 = 2$."
+    },
+    {
+     "t": "$\\begin{bmatrix} 2 & 3 \\\\ 4 & k \\end{bmatrix}$ has no inverse. What is $k$?",
+     "n": 6,
+     "k": "F(3*4,2)",
+     "e": "$\\begin{bmatrix} a & b \\\\ c & d \\end{bmatrix}$ has no inverse exactly when $ad - bc = 0$: $2k - 12 = 0$, so $k = 6$. Then the second row is twice the first."
+    },
+    {
+     "t": "$\\begin{bmatrix} 1 & 7 \\\\ 3 & 2 \\end{bmatrix} = P + Q$ with $P$ symmetric and $Q$ skew symmetric. What is the element of $P$ in row $1$ and column $2$?",
+     "n": 5,
+     "k": "F(7+3,2)",
+     "e": "$P = \\frac{1}{2}(A + A')$. The element is half the sum of the two partners: $\\frac{1}{2}(7 + 3) = 5$. (And $Q$ has $\\frac{1}{2}(7 - 3) = 2$ there.)"
+    },
+    {
+     "t": "$A$ is a square matrix with $A^2 = A$. What is $(I - A)^2$?",
+     "o": [
+      "$I - A$",
+      "$I + A$",
+      "$A$",
+      "$I$"
+     ],
+     "e": "$A$ commutes with $I$, so $(I - A)^2 = I - 2A + A^2 = I - 2A + A = I - A$."
+    }
+   ]
+  },
+  {
+   "q": [
+    {
+     "t": "$A = \\begin{bmatrix} 3 & 2 \\\\ 0 & 3 \\end{bmatrix}$. In $A^n$ the element in row $1$ and column $2$ is $12$ times the element in row $1$ and column $1$. What is $n$?",
+     "n": 18,
+     "k": "F(12*3,2)",
+     "e": "$A = 3I + N$ with $N = \\begin{bmatrix} 0 & 2 \\\\ 0 & 0 \\end{bmatrix}$ and $N^2 = O$. In the binomial theorem two terms are left: $A^n = 3^nI + n \\cdot 3^{n-1}N$. The two elements are $2n \\cdot 3^{n-1}$ and $3^n$. The first divided by the second is $\\frac{2n}{3} = 12$, so $n = 18$."
+    },
+    {
+     "t": "$A = \\frac{1}{2}\\begin{bmatrix} 1 & -\\sqrt{3} \\\\ \\sqrt{3} & 1 \\end{bmatrix}$. What is the smallest natural number $n$ with $A^n = I$?",
+     "n": 6,
+     "k": "F(360,60)",
+     "e": "$\\cos 60^\\circ = \\frac{1}{2}$ and $\\sin 60^\\circ = \\frac{\\sqrt{3}}{2}$. So $A$ is a turn by $60^\\circ$, and $A^n$ is a turn by $60n$ degrees. The first full turn is $n = 6$."
+    },
+    {
+     "t": "$A = \\begin{bmatrix} 1 & 2 \\\\ 3 & 2 \\end{bmatrix}$ and $A^3 = pA + qI$. What is $p + q$?",
+     "n": 25,
+     "k": "(3*3+4)+3*4",
+     "e": "For $\\begin{bmatrix} a & b \\\\ c & d \\end{bmatrix}$ we have $A^2 = (a + d)A - (ad - bc)I$. Here $A^2 = 3A + 4I$. Then $A^3 = 3A^2 + 4A = 3(3A + 4I) + 4A = 13A + 12I$. So $p + q = 25$."
+    },
+    {
+     "t": "How many skew symmetric $3 \\times 3$ matrices $A$ with elements from $\\{-2, -1, 0, 1, 2\\}$ have $6$ as the sum of the squares of the three elements above the diagonal?",
+     "n": 24,
+     "k": "sum(1 for a in range(-2,3) for b in range(-2,3) for c in range(-2,3) if a*a+b*b+c*c==6)",
+     "e": "The three elements above the diagonal fix the whole matrix: the diagonal is zero, and the elements below are the negatives, which are allowed too. Three squares from $\\{0, 1, 4\\}$ with sum $6$ must be $4, 1, 1$. The $4$ has $3$ possible places, and each of the three signs is free: $3 \\times 2^3 = 24$."
+    },
+    {
+     "t": "$A$ is a real $3 \\times 3$ matrix with $A'A = I$, where $A'$ is the transpose of $A$. $A\\begin{bmatrix} 2 \\\\ 3 \\\\ 6 \\end{bmatrix} = \\begin{bmatrix} p \\\\ q \\\\ r \\end{bmatrix}$. What is $p^2 + q^2 + r^2$?",
+     "n": 49,
+     "k": "2**2+3**2+6**2",
+     "e": "Call the columns $X$ and $Y = AX$. The sum of the squares of a column is the single element of $Y'Y$. Turn the order round in the transpose: $Y'Y = (AX)'(AX) = X'A'AX = X'X$. So the sum stays $4 + 9 + 36 = 49$. Such a matrix never changes lengths."
+    },
+    {
+     "t": "$A$ is symmetric and $B$ is skew symmetric, both of the same order. Which matrix is always symmetric?",
+     "o": [
+      "$AB - BA$",
+      "$AB + BA$",
+      "$ABA$",
+      "$B^3$"
+     ],
+     "e": "Take the transposes with $A' = A$ and $B' = -B$, and turn the order round. $(AB - BA)' = B'A' - A'B' = -BA + AB$: the same matrix, so it is symmetric. In the same way $(AB + BA)' = -(AB + BA)$, $(ABA)' = -ABA$ and $(B^3)' = -B^3$ are skew symmetric."
+    },
+    {
+     "t": "$A$ is a $2 \\times 2$ matrix with $A\\begin{bmatrix} 1 \\\\ 2 \\end{bmatrix} = \\begin{bmatrix} 3 \\\\ 4 \\end{bmatrix}$ and $A\\begin{bmatrix} 3 \\\\ 4 \\end{bmatrix} = \\begin{bmatrix} 1 \\\\ 2 \\end{bmatrix}$. What is the sum of all elements of $A$?",
+     "n": -2,
+     "k": "F(1-3,2)+F(2-4,2)",
+     "e": "$A\\begin{bmatrix} 1 \\\\ 1 \\end{bmatrix}$ adds up each row of $A$, so look for $\\begin{bmatrix} 1 \\\\ 1 \\end{bmatrix}$. It is half the difference of the given columns: $\\frac{1}{2}(\\begin{bmatrix} 3 \\\\ 4 \\end{bmatrix} - \\begin{bmatrix} 1 \\\\ 2 \\end{bmatrix})$. So $A\\begin{bmatrix} 1 \\\\ 1 \\end{bmatrix} = \\frac{1}{2}(\\begin{bmatrix} 1 \\\\ 2 \\end{bmatrix} - \\begin{bmatrix} 3 \\\\ 4 \\end{bmatrix}) = \\begin{bmatrix} -1 \\\\ -1 \\end{bmatrix}$. The row sums are $-1$ and $-1$, together $-2$."
+    },
+    {
+     "t": "$A^2 - 5A + 2I = O$. What is $A^{-1}$?",
+     "o": [
+      "$\\frac{1}{2}(5I - A)$",
+      "$\\frac{1}{2}(A - 5I)$",
+      "$5I - A$",
+      "$\\frac{1}{5}(A + 2I)$"
+     ],
+     "e": "Bring the $I$-term to one side and take out $A$: $5A - A^2 = 2I$, so $A \\cdot \\frac{1}{2}(5I - A) = I$. The factors commute, so it works from both sides."
+    },
+    {
+     "t": "$X\\begin{bmatrix} 2 & 1 \\\\ 1 & 1 \\end{bmatrix} = \\begin{bmatrix} 5 & 3 \\\\ 4 & 3 \\end{bmatrix}$. What is the sum of all elements of $X$?",
+     "n": 6,
+     "k": "(5-3)+(-5+6)+(4-3)+(-4+6)",
+     "e": "The known factor is on the right, so multiply by its inverse from the right. $2 \\times 1 - 1 \\times 1 = 1$, so the inverse is $\\begin{bmatrix} 1 & -1 \\\\ -1 & 2 \\end{bmatrix}$. $X = \\begin{bmatrix} 5 & 3 \\\\ 4 & 3 \\end{bmatrix}\\begin{bmatrix} 1 & -1 \\\\ -1 & 2 \\end{bmatrix} = \\begin{bmatrix} 2 & 1 \\\\ 1 & 2 \\end{bmatrix}$. The sum is $6$."
+    },
+    {
+     "t": "The plane is first reflected in the line $y = x$, and then turned by $90^\\circ$ anticlockwise about the origin. Which single movement gives the same result?",
+     "o": [
+      "the reflection in the $y$-axis",
+      "the reflection in the $x$-axis",
+      "the reflection in the line $y = -x$",
+      "the turn by $180^\\circ$ about the origin"
+     ],
+     "e": "The first movement stands on the right: $\\begin{bmatrix} 0 & -1 \\\\ 1 & 0 \\end{bmatrix}\\begin{bmatrix} 0 & 1 \\\\ 1 & 0 \\end{bmatrix} = \\begin{bmatrix} -1 & 0 \\\\ 0 & 1 \\end{bmatrix}$. It sends $(x, y)$ to $(-x, y)$. That is the reflection in the $y$-axis. (In the other order you get the reflection in the $x$-axis.)"
+    }
+   ]
+  },
+  {
+   "q": [
+    {
+     "t": "$A = \\begin{bmatrix} 1 & 1 \\\\ 0 & 1 \\end{bmatrix}$ and $B = \\begin{bmatrix} 1 & 0 \\\\ 1 & 1 \\end{bmatrix}$. For how many ordered pairs $(m, n)$ of natural numbers is the sum of all elements of $A^mB^n$ equal to $37$?",
+     "n": 7,
+     "k": "sum(1 for m in range(1,40) for n in range(1,40) if 2+m*n+m+n==37)",
+     "e": "By induction $A^m = \\begin{bmatrix} 1 & m \\\\ 0 & 1 \\end{bmatrix}$ and $B^n = \\begin{bmatrix} 1 & 0 \\\\ n & 1 \\end{bmatrix}$. So $A^mB^n = \\begin{bmatrix} 1+mn & m \\\\ n & 1 \\end{bmatrix}$, and its elements add up to $mn + m + n + 2 = (m + 1)(n + 1) + 1$. We need $(m + 1)(n + 1) = 36$ with both factors at least $2$. $36$ has $9$ divisors. Leave out $1$ and $36$ as values of $m + 1$: $7$ pairs."
+    },
+    {
+     "t": "$A = \\begin{bmatrix} 0 & -1 \\\\ 1 & 1 \\end{bmatrix}$. What is $I + A + A^2 + \\cdots + A^{100}$?",
+     "o": [
+      "$\\begin{bmatrix} -1 & -1 \\\\ 1 & 0 \\end{bmatrix}$",
+      "$\\begin{bmatrix} 1 & 1 \\\\ -1 & 0 \\end{bmatrix}$",
+      "$\\begin{bmatrix} 0 & 0 \\\\ 0 & 0 \\end{bmatrix}$",
+      "$\\begin{bmatrix} 0 & -1 \\\\ 1 & 1 \\end{bmatrix}$"
+     ],
+     "e": "$A^2 = A - I$, so $A^3 = A^2 - A = -I$ and $A^6 = I$. Three steps change the sign, so any six neighbouring powers add up to $O$. There are $101$ terms, that is $16$ blocks of six and five more: $I + A + A^2 + A^3 + A^4$. A block with $A^5$ would be $O$, so these five add up to $-A^5 = -A^{-1}$. From $A - A^2 = I$ we get $A^{-1} = I - A = \\begin{bmatrix} 1 & 1 \\\\ -1 & 0 \\end{bmatrix}$. The sum is its negative."
+    },
+    {
+     "t": "How many symmetric $3 \\times 3$ matrices $A$ with elements from $\\{-1, 0, 1\\}$ have $\\text{tr}\\,A = 1$ and $\\text{tr}(A^2) = 5$? ($\\text{tr}$ means the sum of the diagonal elements.)",
+     "n": 54,
+     "k": "sum(1 for a in range(-1,2) for b in range(-1,2) for c in range(-1,2) for d in range(-1,2) for e in range(-1,2) for f in range(-1,2) if a+b+c==1 and a*a+b*b+c*c+2*(d*d+e*e+f*f)==5)",
+     "e": "$A' = A$, so $\\text{tr}(A^2) = \\text{tr}(AA')$ is the sum of the squares of all elements. Each element that is not zero gives $1$, and those off the diagonal come in pairs. A diagonal with sum $1$ is $1, 0, 0$ or $1, 1, -1$ in some order, $3$ ways each. With $1, 0, 0$ the squares off the diagonal must give $4$: two of the three pairs are not zero, ${}^3C_2 \\times 2^2 = 12$ ways. With $1, 1, -1$ they must give $2$: one pair, $3 \\times 2 = 6$ ways. Together $3 \\times 12 + 3 \\times 6 = 54$."
+    },
+    {
+     "p": "For every real number $t$ let $S_t = \\begin{bmatrix} \\cos t & \\sin t \\\\ \\sin t & -\\cos t \\end{bmatrix}$. Then $S_t$ is the reflection in the line through the origin that makes the angle $\\frac{t}{2}$ with the $x$-axis, as in the picture. In questions 5 and 6 the angles are in degrees.",
+     "pn": 3,
+     "pimg": "assets/img/class12/math/3/test_mirror.svg",
+     "palt": "A line through the origin at the angle t over 2 with the x-axis; the point X and its mirror image are on opposite sides of the line at equal distances",
+     "t": "$\\alpha - \\beta = \\frac{2\\pi}{15}$. What is the smallest natural number $n$ with $(S_\\alpha S_\\beta)^n = I$?",
+     "n": 15,
+     "k": "F(2,1)/F(2,15)",
+     "e": "Multiply: the first element of $S_\\alpha S_\\beta$ is $\\cos\\alpha\\cos\\beta + \\sin\\alpha\\sin\\beta = \\cos(\\alpha - \\beta)$, and the element below it is $\\sin\\alpha\\cos\\beta - \\cos\\alpha\\sin\\beta = \\sin(\\alpha - \\beta)$. So two reflections make a turn by $\\alpha - \\beta = \\frac{2\\pi}{15}$. The $n$th power is a turn by $\\frac{2\\pi n}{15}$. The first full turn is $n = 15$."
+    },
+    {
+     "t": "$S_{10}\\,S_{20}\\,S_{30}\\,S_{40}\\,S_{50}\\,S_{60}\\,S_{70}\\,S_{80}\\,S_{90} = S_t$ with $0 \\le t < 360$. What is $t$?",
+     "n": 50,
+     "k": "sum((-1)**(k+1)*10*k for k in range(1,10))",
+     "e": "$S_\\alpha S_\\beta$ is the turn by $\\alpha - \\beta$. A turn by $\\delta$ and a reflection give $R_\\delta S_\\gamma = S_{\\delta + \\gamma}$: its first column is $(\\cos(\\delta + \\gamma), \\sin(\\delta + \\gamma))$. So a product of an odd number of reflections is again a reflection, and the angles go in with alternating signs: $10 - 20 + 30 - 40 + 50 - 60 + 70 - 80 + 90 = 50$."
+    },
+    {
+     "t": "Which statements are true?",
+     "m": 3,
+     "o": [
+      "$S_tS_t = I$ for every $t$.",
+      "$S_0 + S_{120} + S_{240} = O$",
+      "$S_{30}S_{210} = S_{210}S_{30}$",
+      "$S_\\alpha + S_\\beta$ is invertible for all $\\alpha$ and $\\beta$."
+     ],
+     "e": "Reflecting twice brings every point back, so $S_tS_t = I$. The cosines of $0^\\circ, 120^\\circ, 240^\\circ$ add up to $1 - \\frac{1}{2} - \\frac{1}{2} = 0$, and the sines to $0$, so the sum of the three matrices is $O$. $S_{30}S_{210}$ and $S_{210}S_{30}$ are turns by $-180^\\circ$ and $180^\\circ$, which are the same. But $S_{210} = -S_{30}$, so $S_{30} + S_{210} = O$, and that has no inverse."
+    },
+    {
+     "t": "How many matrices $B = \\begin{bmatrix} p & q \\\\ r & s \\end{bmatrix}$ with elements from $\\{0, 1, 2, 3, 4, 5\\}$ are invertible and satisfy $AB = BA$ for $A = \\begin{bmatrix} 0 & 1 \\\\ 2 & 0 \\end{bmatrix}$?",
+     "n": 17,
+     "k": "sum(1 for p in range(6) for q in range(6) for r in range(6) for s in range(6) if r==2*q and s==p and p*s-q*r!=0)",
+     "e": "$AB = \\begin{bmatrix} r & s \\\\ 2p & 2q \\end{bmatrix}$ and $BA = \\begin{bmatrix} 2q & p \\\\ 2s & r \\end{bmatrix}$. They are equal exactly when $r = 2q$ and $s = p$. Since $2q \\le 5$, $q$ is $0$, $1$ or $2$; $p$ has $6$ choices: $18$ matrices. $B$ is invertible if $ps - qr = p^2 - 2q^2 \\ne 0$. $p^2 = 2q^2$ is impossible for whole numbers that are not both $0$, because $\\sqrt{2}$ is irrational. So only $B = O$ drops out: $17$."
+    },
+    {
+     "t": "How many matrices $A = \\begin{bmatrix} p & q \\\\ 0 & r \\end{bmatrix}$ with $p, q, r$ from $\\{0, 1, 2, 3, 4, 5\\}$ have a partner $B$ with integer elements for which $A + B = AB$?",
+     "n": 24,
+     "k": "sum(1 for p in range(6) for q in range(6) for r in range(6) if p!=1 and r!=1 and F(1,p-1).denominator==1 and F(1,r-1).denominator==1 and F(q,(p-1)*(r-1)).denominator==1)",
+     "e": "Bring everything to one side and add $I$: $AB - A - B + I = I$, that is $(A - I)(B - I) = I$. So $B - I$ must be the inverse of $A - I = \\begin{bmatrix} p-1 & q \\\\ 0 & r-1 \\end{bmatrix}$. This inverse is $\\frac{1}{(p-1)(r-1)}\\begin{bmatrix} r-1 & -q \\\\ 0 & p-1 \\end{bmatrix}$, with $\\frac{1}{p-1}$ and $\\frac{1}{r-1}$ on the diagonal. They are integers only if $p - 1$ and $r - 1$ are $1$ or $-1$, so $p$ and $r$ are $0$ or $2$. Then the third element is $q$ or $-q$, an integer for every $q$. That makes $2 \\times 2 \\times 6 = 24$ matrices."
+    },
+    {
+     "t": "$A$ is a real $3 \\times 3$ matrix with $A \\ne O$ and $A^2 = O$. Which statements must be true?",
+     "m": 3,
+     "o": [
+      "$(I + A)^{10} = I + 10A$",
+      "$I - A$ is invertible.",
+      "$A$ is not symmetric.",
+      "At least one row of $A$ contains only zeros."
+     ],
+     "e": "$A$ commutes with $I$, and all terms with $A^2$ vanish in the binomial theorem: $(I + A)^{10} = I + 10A$. Also $(I - A)(I + A) = I - A^2 = I$, so $I - A$ is invertible. If $A$ were symmetric, $AA' = A^2 = O$, and the sum of the squares of its elements would be $0$, so $A = O$: impossible. But no row has to be zero: in $\\begin{bmatrix} 1 & 1 & -2 \\\\ 1 & 1 & -2 \\\\ 1 & 1 & -2 \\end{bmatrix}$ all rows are equal and $1 + 1 - 2 = 0$, so its square is $O$."
+    },
+    {
+     "t": "The row operations $R_2 \\to R_2 - 3R_1$, then $R_3 \\to R_3 + R_2$, then $R_1 \\to R_1 + 2R_3$ turn the $3 \\times 3$ matrix $A$ into $I$. What is the sum of all elements of $A$ and all elements of $A^{-1}$ together?",
+     "n": -7,
+     "k": "((1-2)+(3+1-6)+(-1+1))+((1-6+2+2)+(-3+1)+(-3+1+1))",
+     "e": "The same operations turn $I$ into $A^{-1}$. $R_2$ becomes $\\begin{bmatrix} -3 & 1 & 0 \\end{bmatrix}$, then $R_3$ becomes $\\begin{bmatrix} -3 & 1 & 1 \\end{bmatrix}$, then $R_1$ becomes $\\begin{bmatrix} -5 & 2 & 2 \\end{bmatrix}$. The sum is $-2 - 1 - 1 = -4$. To get $A$ back from $I$, undo the operations in reverse order: $R_1 \\to R_1 - 2R_3$ gives $\\begin{bmatrix} 1 & 0 & -2 \\end{bmatrix}$, then $R_3 \\to R_3 - R_2$ gives $\\begin{bmatrix} 0 & -1 & 1 \\end{bmatrix}$, then $R_2 \\to R_2 + 3R_1$ gives $\\begin{bmatrix} 3 & 1 & -6 \\end{bmatrix}$. The sum is $-1 + 0 - 2 = -3$. Together $-7$."
+    }
+   ]
+  }
+ ]
+}

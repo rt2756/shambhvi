@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 230 223" width="230" height="223" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<polygon points="78.8,144.7 218.1,144.7 78.8,47.2" fill="#bbdefb" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<path d="M185.3,121.7 A40,40 0 0 0 178.1,144.7" fill="none" stroke="#263238" stroke-width="1.8"/>
+<text x="164.7" y="133.1" font-size="15" fill="#263238" text-anchor="middle">θ</text>
+<line x1="190.9" y1="35.3" x2="155.2" y2="86.3" stroke="#c62828" stroke-width="2.8" stroke-linecap="round"/>
+<polygon points="150.2,93.5 160.3,87.1 152.7,81.8" fill="#c62828"/>
+<text x="200.1" y="28.1" font-size="17" fill="#c62828" text-anchor="middle" xml:space="preserve"><tspan font-style="italic">F</tspan><tspan dy="4.2" font-size="12.2">b</tspan></text>
+<line x1="36.4" y1="95.9" x2="67.0" y2="95.9" stroke="#c62828" stroke-width="2.8" stroke-linecap="round"/>
+<polygon points="75.8,95.9 64.8,91.3 64.8,100.5" fill="#c62828"/>
+<text x="20.4" y="101.9" font-size="17" fill="#c62828" text-anchor="middle" xml:space="preserve"><tspan font-style="italic">F</tspan><tspan dy="4.2" font-size="12.2">c</tspan></text>
+<line x1="148.5" y1="205.3" x2="148.5" y2="156.5" stroke="#c62828" stroke-width="2.8" stroke-linecap="round"/>
+<polygon points="148.5,147.7 143.8,158.7 153.1,158.7" fill="#c62828"/>
+<text x="168.5" y="206.6" font-size="17" fill="#c62828" text-anchor="middle" xml:space="preserve"><tspan font-style="italic">F</tspan><tspan dy="4.2" font-size="12.2">a</tspan></text>
+<text x="62.8" y="68.3" font-size="16" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan font-style="italic">A</tspan><tspan dy="4.0" font-size="11.5">c</tspan></text>
+<text x="188.8" y="163.3" font-size="16" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan font-style="italic">A</tspan><tspan dy="4.0" font-size="11.5">a</tspan></text>
+<text x="114.5" y="59.5" font-size="16" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan font-style="italic">A</tspan><tspan dy="4.0" font-size="11.5">b</tspan></text>
+</svg>

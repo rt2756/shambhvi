@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 347" width="560" height="347" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<line x1="41.6" y1="311.2" x2="480.4" y2="311.2" stroke="#263238" stroke-width="1.8" stroke-linecap="round"/>
+<polygon points="487.6,311.2 478.6,307.4 478.6,315.0" fill="#263238"/>
+<line x1="41.6" y1="311.2" x2="41.6" y2="42.4" stroke="#263238" stroke-width="1.8" stroke-linecap="round"/>
+<polygon points="41.6,35.2 37.8,44.2 45.4,44.2" fill="#263238"/>
+<text x="493.6" y="317.1" font-size="17" fill="#263238" text-anchor="start" xml:space="preserve"><tspan>strain</tspan></text>
+<text x="41.6" y="28.1" font-size="17" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>stress</tspan></text>
+<polyline points="41.6,311.2 80.3,166.8 80.8,166.1 81.3,165.2 81.9,164.1 82.6,163.0 83.3,161.7 84.1,160.4 84.9,158.9 85.8,157.5 86.7,156.0 87.8,154.6 88.9,153.2 90.0,151.8 91.2,150.5 92.5,149.4 93.9,148.4 95.3,147.5 96.8,146.8 98.3,146.3 99.8,146.0 101.3,145.7 102.9,145.6 104.6,145.5 106.3,145.5 108.1,145.5 110.0,145.4 112.1,145.3 114.2,145.1 116.5,144.7 119.0,144.3 121.7,143.6 124.5,142.8 127.6,141.7 130.8,140.4 134.3,138.9 138.0,137.2 141.8,135.3 145.8,133.3 149.9,131.1 154.2,128.9 158.6,126.6 163.1,124.3 167.7,122.0 172.4,119.7 177.1,117.4 181.9,115.1 186.7,113.0 191.5,110.9 196.4,109.0 201.3,107.1 206.4,105.3 211.6,103.4 216.9,101.6 222.3,99.8 227.7,98.0 233.3,96.2 238.8,94.4 244.4,92.7 250.0,91.1 255.6,89.5 261.1,88.0 266.5,86.5 271.9,85.1 277.2,83.7 282.4,82.5 287.5,81.3 292.6,80.2 297.8,79.1 302.9,78.1 308.1,77.1 313.2,76.2 318.2,75.4 323.2,74.6 328.2,73.8 333.0,73.2 337.8,72.6 342.4,72.0 347.0,71.5 351.4,71.1 355.7,70.7 359.8,70.5 363.7,70.2 367.5,70.1 371.2,70.0 374.7,70.0 378.1,70.0 381.4,70.1 384.6,70.3 387.7,70.5 390.8,70.8 393.8,71.1 396.8,71.5 399.7,72.0 402.6,72.5 405.5,73.1 408.4,73.7 411.4,74.3 414.4,75.1 417.5,76.0 420.6,77.0 423.7,78.2 426.9,79.4 430.0,80.8 433.1,82.1 436.1,83.5 439.0,84.8 441.8,86.1 444.4,87.4 446.9,88.6 449.1,89.7 451.1,90.7 452.9,91.5 454.4,92.1" fill="none" stroke="#1565c0" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="196.4" y1="109.0" x2="142.2" y2="311.2" stroke="#c62828" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="6 4"/>
+<circle cx="80.3" cy="166.8" r="3.6" fill="#263238"/>
+<text x="66.3" y="168.8" font-size="17" fill="#263238" text-anchor="middle" xml:space="preserve" font-weight="bold"><tspan>A</tspan></text>
+<circle cx="95.3" cy="147.5" r="3.6" fill="#263238"/>
+<text x="87.3" y="137.4" font-size="17" fill="#263238" text-anchor="middle" xml:space="preserve" font-weight="bold"><tspan>B</tspan></text>
+<circle cx="196.4" cy="109.0" r="3.6" fill="#263238"/>
+<text x="196.4" y="97.0" font-size="17" fill="#263238" text-anchor="middle" xml:space="preserve" font-weight="bold"><tspan>C</tspan></text>
+<circle cx="359.8" cy="70.5" r="3.6" fill="#263238"/>
+<text x="359.8" y="58.5" font-size="17" fill="#263238" text-anchor="middle" xml:space="preserve" font-weight="bold"><tspan>D</tspan></text>
+<circle cx="454.4" cy="92.1" r="3.6" fill="#263238"/>
+<text x="470.4" y="98.0" font-size="17" fill="#263238" text-anchor="middle" xml:space="preserve" font-weight="bold"><tspan>E</tspan></text>
+<text x="29.6" y="331.1" font-size="17" fill="#263238" text-anchor="middle" xml:space="preserve" font-weight="bold"><tspan>O</tspan></text>
+<line x1="41.6" y1="147.5" x2="95.3" y2="147.5" stroke="#78909c" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="5 4"/>
+<line x1="41.6" y1="70.5" x2="359.8" y2="70.5" stroke="#78909c" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="5 4"/>
+<line x1="37.6" y1="147.5" x2="45.6" y2="147.5" stroke="#263238" stroke-width="1.6" stroke-linecap="round"/>
+<text x="32.6" y="153.4" font-size="17" fill="#263238" text-anchor="end" xml:space="preserve"><tspan>σ</tspan><tspan dy="4.2" font-size="12.2">y</tspan></text>
+<line x1="37.6" y1="70.5" x2="45.6" y2="70.5" stroke="#263238" stroke-width="1.6" stroke-linecap="round"/>
+<text x="32.6" y="76.5" font-size="17" fill="#263238" text-anchor="end" xml:space="preserve"><tspan>σ</tspan><tspan dy="4.2" font-size="12.2">u</tspan></text>
+<text x="163.7" y="302.4" font-size="16" fill="#c62828" text-anchor="start" xml:space="preserve"><tspan>permanent set</tspan></text>
+<line x1="44.2" y1="328.5" x2="136.6" y2="328.5" stroke="#c62828" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="142.2,328.5 135.2,325.6 135.2,331.5" fill="#c62828"/>
+<line x1="142.2" y1="328.5" x2="49.8" y2="328.5" stroke="#c62828" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="44.2,328.5 51.2,331.5 51.2,325.6" fill="#c62828"/>
+<text x="222.2" y="191.6" font-size="16" fill="#c62828" text-anchor="start" xml:space="preserve"><tspan>unloading from C</tspan></text>
+</svg>

@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 662 170" width="662" height="170" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<polygon points="70.4,124.2 220.4,124.2 264.4,44.2 114.4,44.2" fill="#bbdefb" fill-opacity="1"/>
+<line x1="70.4" y1="124.2" x2="70.4" y2="44.2" stroke="#78909c" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="5 4"/>
+<line x1="220.4" y1="124.2" x2="220.4" y2="44.2" stroke="#78909c" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="5 4"/>
+<line x1="70.4" y1="124.2" x2="114.4" y2="44.2" stroke="#1565c0" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="220.4" y1="124.2" x2="264.4" y2="44.2" stroke="#1565c0" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="40.4" y1="44.2" x2="400.4" y2="44.2" stroke="#263238" stroke-width="4" stroke-linecap="round"/>
+<line x1="40.4" y1="124.2" x2="400.4" y2="124.2" stroke="#263238" stroke-width="4" stroke-linecap="round"/>
+<line x1="300.4" y1="22.2" x2="351.6" y2="22.2" stroke="#c62828" stroke-width="2.8" stroke-linecap="round"/>
+<polygon points="360.4,22.2 349.4,17.6 349.4,26.8" fill="#c62828"/>
+<text x="374.4" y="28.1" font-size="17" fill="#c62828" text-anchor="start" xml:space="preserve"><tspan font-style="italic">F</tspan></text>
+<text x="92.4" y="31.8" font-size="16" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan font-style="italic">v</tspan><tspan>Δ</tspan><tspan font-style="italic">t</tspan></text>
+<line x1="26.4" y1="124.2" x2="26.4" y2="49.8" stroke="#78909c" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="26.4,44.2 23.4,51.2 29.3,51.2" fill="#78909c"/>
+<line x1="26.4" y1="44.2" x2="26.4" y2="118.6" stroke="#78909c" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="26.4,124.2 29.3,117.2 23.4,117.2" fill="#78909c"/>
+<text x="14.4" y="90.2" font-size="17" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan font-style="italic">l</tspan></text>
+<line x1="306.4" y1="110.9" x2="313.3" y2="110.9" stroke="#2e7d32" stroke-width="2" stroke-linecap="round"/>
+<polygon points="319.7,110.9 311.7,107.5 311.7,114.2" fill="#2e7d32"/>
+<line x1="306.4" y1="97.5" x2="326.6" y2="97.5" stroke="#2e7d32" stroke-width="2" stroke-linecap="round"/>
+<polygon points="333.0,97.5 325.0,94.2 325.0,100.9" fill="#2e7d32"/>
+<line x1="306.4" y1="84.2" x2="340.0" y2="84.2" stroke="#2e7d32" stroke-width="2" stroke-linecap="round"/>
+<polygon points="346.4,84.2 338.4,80.8 338.4,87.6" fill="#2e7d32"/>
+<line x1="306.4" y1="70.9" x2="353.3" y2="70.9" stroke="#2e7d32" stroke-width="2" stroke-linecap="round"/>
+<polygon points="359.7,70.9 351.7,67.5 351.7,74.2" fill="#2e7d32"/>
+<line x1="306.4" y1="57.5" x2="366.6" y2="57.5" stroke="#2e7d32" stroke-width="2" stroke-linecap="round"/>
+<polygon points="373.0,57.5 365.0,54.2 365.0,60.9" fill="#2e7d32"/>
+<line x1="306.4" y1="124.2" x2="306.4" y2="44.2" stroke="#78909c" stroke-width="1.3" stroke-linecap="round"/>
+<line x1="306.4" y1="124.2" x2="386.4" y2="44.2" stroke="#78909c" stroke-width="1.3" stroke-linecap="round" stroke-dasharray="4 4"/>
+<text x="220.4" y="149.8" font-size="16" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>(a) between two plates</tspan></text>
+<line x1="490.4" y1="38.2" x2="650.4" y2="38.2" stroke="#263238" stroke-width="4" stroke-linecap="round"/>
+<line x1="490.4" y1="130.2" x2="650.4" y2="130.2" stroke="#263238" stroke-width="4" stroke-linecap="round"/>
+<polyline points="500.4,130.2 508.2,128.2 515.7,126.2 522.8,124.2 529.6,122.2 536.0,120.2 542.1,118.2 547.9,116.2 553.2,114.2 558.3,112.2 563.0,110.2 567.3,108.2 571.3,106.2 575.0,104.2 578.3,102.2 581.2,100.2 583.9,98.2 586.1,96.2 588.0,94.2 589.6,92.2 590.8,90.2 591.7,88.2 592.2,86.2 592.4,84.2 592.2,82.2 591.7,80.2 590.8,78.2 589.6,76.2 588.0,74.2 586.1,72.2 583.9,70.2 581.2,68.2 578.3,66.2 575.0,64.2 571.3,62.2 567.3,60.2 563.0,58.2 558.3,56.2 553.2,54.2 547.9,52.2 542.1,50.2 536.0,48.2 529.6,46.2 522.8,44.2 515.7,42.2 508.2,40.2 500.4,38.2" fill="none" stroke="#78909c" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4 4"/>
+<line x1="500.4" y1="114.2" x2="546.8" y2="114.2" stroke="#2e7d32" stroke-width="2" stroke-linecap="round"/>
+<polygon points="553.2,114.2 545.2,110.8 545.2,117.6" fill="#2e7d32"/>
+<line x1="500.4" y1="99.2" x2="576.2" y2="99.2" stroke="#2e7d32" stroke-width="2" stroke-linecap="round"/>
+<polygon points="582.6,99.2 574.6,95.8 574.6,102.6" fill="#2e7d32"/>
+<line x1="500.4" y1="84.2" x2="586.0" y2="84.2" stroke="#2e7d32" stroke-width="2" stroke-linecap="round"/>
+<polygon points="592.4,84.2 584.4,80.8 584.4,87.6" fill="#2e7d32"/>
+<line x1="500.4" y1="69.2" x2="576.2" y2="69.2" stroke="#2e7d32" stroke-width="2" stroke-linecap="round"/>
+<polygon points="582.6,69.2 574.6,65.8 574.6,72.6" fill="#2e7d32"/>
+<line x1="500.4" y1="54.2" x2="546.8" y2="54.2" stroke="#2e7d32" stroke-width="2" stroke-linecap="round"/>
+<polygon points="553.2,54.2 545.2,50.8 545.2,57.6" fill="#2e7d32"/>
+<line x1="500.4" y1="130.2" x2="500.4" y2="38.2" stroke="#78909c" stroke-width="1.3" stroke-linecap="round"/>
+<text x="570.4" y="153.8" font-size="16" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>(b) in a pipe</tspan></text>
+</svg>

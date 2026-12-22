@@ -1,0 +1,385 @@
+{
+ "title": "2. Electrochemistry",
+ "tests": [
+  {
+   "q": [
+    {
+     "t": "What happens at the cathode?",
+     "o": [
+      "reduction, in every kind of cell",
+      "oxidation, in every kind of cell",
+      "reduction in a galvanic cell, oxidation in an electrolytic cell",
+      "oxidation in a galvanic cell, reduction in an electrolytic cell"
+     ],
+     "e": "Cathode means reduction, always. What changes between the two kinds of cell is the <b>sign</b>: the cathode is positive in a galvanic cell and negative in an electrolytic cell."
+    },
+    {
+     "t": "Find $E^\\circ_{\\text{cell}}$ of $\\ce{Ni}\\,|\\,\\ce{Ni^2+}\\,||\\,\\ce{Cu^2+}\\,|\\,\\ce{Cu}$. ($\\ce{Ni^2+}/\\ce{Ni}$: −0.25 V, $\\ce{Cu^2+}/\\ce{Cu}$: +0.34 V)",
+     "n": 0.59,
+     "k": "0.34-(-0.25)",
+     "e": "Right minus left, both as reduction potentials: $0.34-(-0.25) = 0.59\\ \\text{V}$. Positive, so the cell works as written.",
+     "u": "V",
+     "tol": 0.002
+    },
+    {
+     "t": "In the notation of a galvanic cell, what does the double line $||$ stand for?",
+     "o": [
+      "the salt bridge",
+      "the wire",
+      "the border between metal and solution",
+      "the anode"
+     ],
+     "e": "A single line is a border between two phases. The double line is the salt bridge between the two solutions. The anode is what stands on the left."
+    },
+    {
+     "t": "$\\ce{[Zn^2+]}$ in a Daniell cell is raised, and nothing else changes. What happens to the emf?",
+     "o": [
+      "it falls",
+      "it rises",
+      "it stays the same",
+      "it becomes zero at once"
+     ],
+     "e": "$E = E^\\circ-\\dfrac{0.059}{2}\\log\\dfrac{[\\ce{Zn^2+}]}{[\\ce{Cu^2+}]}$. More product makes $Q$ larger, so $E$ is smaller. It would be zero only at $Q = K$, about $10^{37}$."
+    },
+    {
+     "t": "A cell reaction with $n = 2$ has $E^\\circ = 0.50\\ \\text{V}$. Find $\\Delta_rG^\\circ$ in kJ/mol. ($F = 96500\\ \\text{C mol}^{-1}$)",
+     "n": -96.5,
+     "k": "-2*96500*0.50/1000",
+     "e": "$\\Delta_rG^\\circ = -nFE^\\circ = -2\\times96500\\times0.50 = -96500\\ \\text{J} = -96.5\\ \\text{kJ mol}^{-1}$. The minus sign belongs to the answer: the voltage is positive, so the reaction goes by itself.",
+     "u": "kJ/mol",
+     "tol": 0.3
+    },
+    {
+     "t": "A salt solution is diluted with water. What happens to its conductivity κ and its molar conductivity?",
+     "o": [
+      "κ falls, the molar conductivity rises",
+      "κ rises, the molar conductivity falls",
+      "both fall",
+      "both rise"
+     ],
+     "e": "$\\kappa$ counts the ions in one $\\text{cm}^3$: fewer after dilution. $\\Lambda_{\\text{m}}$ counts the ions of one mole, and these disturb each other less. This holds for strong and for weak electrolytes."
+    },
+    {
+     "t": "The conductivity of $0.050\\ \\text{M}$ NaCl is $0.00555\\ \\text{S cm}^{-1}$. Find its molar conductivity.",
+     "n": 111,
+     "k": "1000*0.00555/0.050",
+     "e": "$\\Lambda_{\\text{m}} = \\dfrac{1000\\,\\kappa}{c} = \\dfrac{1000\\times0.00555}{0.050} = 111\\ \\text{S cm}^2\\,\\text{mol}^{-1}$. The 1000 changes litres into $\\text{cm}^3$.",
+     "u": "S cm²/mol",
+     "tol": 0.5
+    },
+    {
+     "t": "How many <b>faradays</b> are needed to deposit 0.20 mol of chromium from a $\\ce{Cr^3+}$ solution?",
+     "n": 0.6,
+     "k": "0.20*3",
+     "e": "$\\ce{Cr^3+ + 3e- -> Cr}$: three moles of electrons for each mole of metal. $0.20\\times3 = 0.60$ mol of electrons, and one mole of electrons is one faraday.",
+     "u": "F",
+     "tol": 0.005
+    },
+    {
+     "t": "What forms at the two electrodes when a concentrated solution of common salt is electrolysed with inert electrodes?",
+     "o": [
+      "hydrogen at the cathode, chlorine at the anode",
+      "sodium at the cathode, chlorine at the anode",
+      "hydrogen at the cathode, oxygen at the anode",
+      "sodium at the cathode, oxygen at the anode"
+     ],
+     "e": "Cathode: water (−0.83 V) is far easier to reduce than $\\ce{Na+}$ (−2.71 V). Anode: oxygen would need less voltage by $E^\\circ$, but it forms slowly (overpotential). So chlorine wins."
+    },
+    {
+     "t": "What happens to the sulphuric acid while a lead storage battery gives current?",
+     "o": [
+      "it is used up, and its density falls",
+      "it is formed, and its density rises",
+      "it doesn't change",
+      "it turns into hydrogen and oxygen"
+     ],
+     "e": "$\\ce{Pb + PbO2 + 2H2SO4 -> 2PbSO4 + 2H2O}$. Acid disappears and water appears, so the liquid becomes less dense. Charging turns this round."
+    }
+   ]
+  },
+  {
+   "q": [
+    {
+     "t": "Find the emf at 298 K of $\\ce{Zn}\\,|\\,\\ce{Zn^2+}(0.10\\ \\text{M})\\,||\\,\\ce{Ag+}(0.010\\ \\text{M})\\,|\\,\\ce{Ag}$. ($E^\\circ$: Zn −0.76 V, Ag +0.80 V; use 0.059 V)",
+     "n": 1.47,
+     "k": "1.56-0.059/2*math.log10(0.10/0.010**2)",
+     "e": "$\\ce{Zn + 2Ag+ -> Zn^2+ + 2Ag}$, $n = 2$, $E^\\circ = 1.56\\ \\text{V}$. $Q = \\dfrac{0.10}{(0.010)^2} = 1000$. $E = 1.56-0.0295\\times3 = 1.47\\ \\text{V}$. Without the square you would get 1.53 V.",
+     "u": "V",
+     "tol": 0.005
+    },
+    {
+     "t": "For $\\ce{Sn^2+ + 2Fe^3+ -> Sn^4+ + 2Fe^2+}$, $E^\\circ_{\\text{cell}} = 0.62\\ \\text{V}$ at 298 K. Find $\\log K$. (Use 0.059 V.)",
+     "n": 21,
+     "k": "2*0.62/0.059",
+     "e": "Two electrons cancel: $\\log K = \\dfrac{nE^\\circ}{0.059} = \\dfrac{2\\times0.62}{0.059} = 21.0$.",
+     "tol": 0.1
+    },
+    {
+     "t": "The lines show the electrode potentials of two metals against the logarithm of the concentration of their ions. What can you say about the charges of the ions?",
+     "o": [
+      "the ion of P carries +1, the ion of Q carries +2",
+      "the ion of P carries +2, the ion of Q carries +1",
+      "both carry +1",
+      "the charge can't be found from the lines"
+     ],
+     "e": "$E = E^\\circ+\\dfrac{0.059}{n}\\log[\\text{ion}]$, so the slope is $\\dfrac{0.059}{n}$. Over four powers of ten P rises by about 0.24 V, which is 0.059 each: $n = 1$. Q rises by about 0.12 V, half as much: $n = 2$.",
+     "img": "assets/img/class12/chemistry/2/t_lines.svg",
+     "alt": "Electrode potential against log of ion concentration from minus 4 to 0. Line P rises from about 0.56 to 0.80 volt. Line Q rises from about 0.22 to 0.34 volt"
+    },
+    {
+     "t": "A conductivity cell with $0.100\\ \\text{M}$ KCl ($\\kappa = 0.0129\\ \\text{S cm}^{-1}$) has a resistance of $80.0\\ \\Omega$. Filled with $0.0100\\ \\text{M}$ acid HX it has $2580\\ \\Omega$. Find $\\Lambda_{\\text{m}}$ of HX.",
+     "n": 40,
+     "k": "1000*(0.0129*80.0/2580)/0.0100",
+     "e": "$G^* = 0.0129\\times80.0 = 1.032\\ \\text{cm}^{-1}$. $\\kappa = \\dfrac{1.032}{2580} = 4.00\\times10^{-4}\\ \\text{S cm}^{-1}$. $\\Lambda_{\\text{m}} = \\dfrac{1000\\times4.00\\times10^{-4}}{0.0100} = 40.0\\ \\text{S cm}^2\\,\\text{mol}^{-1}$.",
+     "u": "S cm²/mol",
+     "tol": 0.2
+    },
+    {
+     "t": "At infinite dilution the molar conductivities of $\\ce{Ba(OH)2}$, $\\ce{BaCl2}$ and $\\ce{NH4Cl}$ are 525, 280 and $150\\ \\text{S cm}^2\\,\\text{mol}^{-1}$. Find that of $\\ce{NH4OH}$.",
+     "n": 272.5,
+     "k": "150+0.5*(525-280)",
+     "e": "We need $\\ce{NH4+}$ and $\\ce{OH-}$. $\\ce{Ba(OH)2}$ minus $\\ce{BaCl2}$ leaves <b>two</b> $\\ce{OH-}$ minus two $\\ce{Cl-}$, so take half: $\\dfrac{525-280}{2} = 122.5$. Add $\\ce{NH4Cl}$: $150+122.5 = 272.5$.",
+     "u": "S cm²/mol",
+     "tol": 0.3
+    },
+    {
+     "t": "Which curve belongs to a <b>weak</b> electrolyte, and what is R?",
+     "o": [
+      "Q; R is the limiting molar conductivity of P",
+      "P; R is the limiting molar conductivity of Q",
+      "Q; R is the limiting molar conductivity of Q",
+      "P; R is the conductivity κ of pure water"
+     ],
+     "e": "A weak electrolyte makes many new ions only near $c = 0$, so its curve shoots up there: Q. The straight line P is a strong electrolyte, and it meets the axis at its own $\\Lambda_{\\text{m}}^\\circ$, point R.",
+     "img": "assets/img/class12/chemistry/2/t_lambda.svg",
+     "alt": "Molar conductivity against the square root of concentration. Line P falls slightly from point R on the vertical axis. Curve Q is low and shoots up near zero concentration"
+    },
+    {
+     "t": "The same current flows through the two cells for the same time. 5.40 g of silver ($M = 108$) forms in cell 1 and 0.867 g of the metal M in cell 2. Find the molar mass of M.",
+     "n": 52,
+     "k": "3*0.867/(5.40/108)",
+     "e": "Electrons: $\\dfrac{5.40}{108} = 0.0500\\ \\text{mol}$, the same in both cells. $\\ce{M^3+}$ needs 3 each: $\\dfrac{0.0500}{3} = 0.01667\\ \\text{mol}$. $M = \\dfrac{0.867}{0.01667} = 52.0\\ \\text{g mol}^{-1}$: chromium.",
+     "u": "g/mol",
+     "tol": 0.4,
+     "img": "assets/img/class12/chemistry/2/t_series.svg",
+     "alt": "Two cells in series with one battery. Cell 1 holds silver ions, cell 2 holds ions of the metal M with charge 3 plus"
+    },
+    {
+     "t": "For how many <b>minutes</b> must 4.0 A flow through molten $\\ce{MgCl2}$ to make 1.2 g of magnesium ($M = 24$)?",
+     "n": 40.2,
+     "k": "1.2/24*2*96500/4.0/60",
+     "e": "$\\dfrac{1.2}{24} = 0.050\\ \\text{mol}$ Mg needs 0.10 mol of electrons, 9650 C. $t = \\dfrac{9650}{4.0} = 2412\\ \\text{s} = 40.2\\ \\text{min}$.",
+     "u": "min",
+     "tol": 0.3
+    },
+    {
+     "t": "A solution holds $\\ce{Ag+}$, $\\ce{Cu^2+}$ and $\\ce{Zn^2+}$, each 1 M. The voltage of an electrolysis is raised slowly from zero. In which order do the metals come out?",
+     "o": [
+      "Ag, Cu, Zn",
+      "Zn, Cu, Ag",
+      "Cu, Ag, Zn",
+      "all three together"
+     ],
+     "e": "The strongest taker of electrons goes first: Ag (0.80 V), then Cu (0.34 V). Zinc (−0.76 V) is last, and hydrogen forms along with it or before it."
+    },
+    {
+     "t": "Iron pipes under the ground are joined by a wire to blocks of another metal, which then dissolves in place of the iron. Which metal can do this?",
+     "o": [
+      "magnesium",
+      "copper",
+      "tin",
+      "silver"
+     ],
+     "e": "The block must have a <b>lower</b> potential than iron (−0.44 V), so that it is the anode. Magnesium (−2.36 V) is. Tin, copper and silver are above iron: they would make the iron rust faster."
+    }
+   ]
+  },
+  {
+   "q": [
+    {
+     "t": "From $\\ce{Cu^2+}/\\ce{Cu}$ +0.34 V and $\\ce{Cu^2+}/\\ce{Cu+}$ +0.16 V, find $E^\\circ$ of $\\ce{CuI + e- -> Cu + I-}$. ($K_{\\text{sp}}$ of CuI is $1.0\\times10^{-12}$; 298 K, 0.059 V)",
+     "n": -0.188,
+     "k": "(2*0.34-0.16)+0.059*math.log10(1.0e-12)",
+     "e": "Gibbs energies add: $E^\\circ(\\ce{Cu+}/\\ce{Cu}) = 2\\times0.34-0.16 = 0.52\\ \\text{V}$. With $[\\ce{I-}] = 1\\ \\text{M}$ the free $\\ce{Cu+}$ is only $10^{-12}\\ \\text{M}$. $E^\\circ = 0.52+0.059\\times(-12) = -0.188\\ \\text{V}$.",
+     "u": "V",
+     "tol": 0.003
+    },
+    {
+     "t": "A hydrogen electrode (1 bar) in a buffer of 0.10 M $\\ce{NH3}$ and 0.10 M $\\ce{NH4Cl}$ is joined to a standard hydrogen electrode. Find the emf. ($pK_{\\text{b}}$ of $\\ce{NH3}$ is 4.75; 298 K, 0.059 V)",
+     "n": 0.546,
+     "k": "0.059*(14-4.75)",
+     "e": "Equal amounts: $\\text{pH} = pK_{\\text{a}} = 14-4.75 = 9.25$. $E = -0.059\\times9.25 = -0.546\\ \\text{V}$ for the buffer electrode. It is the anode, and the emf is 0.546 V.",
+     "u": "V",
+     "tol": 0.003
+    },
+    {
+     "t": "By how many volts does the potential of $\\ce{MnO4- + 8H+ + 5e- -> Mn^2+ + 4H2O}$ <b>fall</b> when the pH goes from 1 to 4 and nothing else changes? (298 K, 0.059 V)",
+     "n": 0.283,
+     "k": "0.059*8/5*3",
+     "e": "$E = E^\\circ-\\dfrac{0.059}{5}\\log\\dfrac{[\\ce{Mn^2+}]}{[\\ce{MnO4-}][\\ce{H+}]^8}$. The pH term is $-\\dfrac{0.059\\times8}{5}\\,\\text{pH} = -0.0944\\,\\text{pH}$. For 3 units: 0.283 V.",
+     "u": "V",
+     "tol": 0.003
+    },
+    {
+     "t": "The graph shows $\\log K$ against $E^\\circ$ for cell reactions at 298 K. What do the lines P and Q belong to?",
+     "o": [
+      "P: $n = 1$, Q: $n = 2$",
+      "P: $n = 2$, Q: $n = 1$",
+      "P: 298 K, Q: a higher temperature, both $n = 1$",
+      "P: galvanic cells, Q: electrolytic cells"
+     ],
+     "e": "$\\log K = \\dfrac{n}{0.059}E^\\circ$. At 0.59 V, P has about 10 ($n = 1$) and Q about 20 ($n = 2$). A higher temperature would make the line <b>flatter</b>, since $T$ is under the fraction line.",
+     "img": "assets/img/class12/chemistry/2/t_logk.svg",
+     "alt": "log K against standard cell potential from 0 to 0.6 volt. Both lines start at zero. P reaches about 10, Q reaches about 20"
+    },
+    {
+     "t": "The dissociation constant of a weak acid is $4.0\\times10^{-5}$ and $\\Lambda_{\\text{m}}^\\circ = 400\\ \\text{S cm}^2\\,\\text{mol}^{-1}$. Find $\\kappa$ of its $0.010\\ \\text{M}$ solution in units of $10^{-4}\\ \\text{S cm}^{-1}$. (Solve the quadratic equation.)",
+     "n": 2.45,
+     "k": "1e4*400*((-4e-5+math.sqrt(4e-5**2+4*4e-5*0.010))/2)/1000",
+     "e": "$\\dfrac{x^2}{0.010-x} = 4.0\\times10^{-5}$ gives $x = [\\ce{H+}] = 6.13\\times10^{-4}\\ \\text{M}$, so $\\alpha = 0.0613$. $\\Lambda_{\\text{m}} = 0.0613\\times400 = 24.5$. $\\kappa = \\dfrac{24.5\\times0.010}{1000} = 2.45\\times10^{-4}\\ \\text{S cm}^{-1}$.",
+     "u": "×10⁻⁴ S/cm",
+     "tol": 0.03
+    },
+    {
+     "t": "Hydrochloric acid is titrated with concentrated NaOH. The graph shows the conductivity. Which statement is right?",
+     "o": [
+      "From P to Q fast $\\ce{H+}$ ions are replaced by slower $\\ce{Na+}$ ions.",
+      "From P to Q the number of ions falls to nearly zero.",
+      "At Q the solution holds no ions.",
+      "From Q to R the conductivity rises because $\\ce{H+}$ ions are formed again."
+     ],
+     "e": "Each $\\ce{OH-}$ turns one $\\ce{H+}$ into water, and one $\\ce{Na+}$ comes in. The <b>number</b> of ions stays the same, but $\\lambda^\\circ$ drops from 350 to 50. At Q there is NaCl. After Q extra $\\ce{Na+}$ and $\\ce{OH-}$ add up.",
+     "img": "assets/img/class12/chemistry/2/t_titr.svg",
+     "alt": "Conductivity against volume of sodium hydroxide. It falls from P to a lowest point Q and rises to R"
+    },
+    {
+     "t": "200 mL of $0.10\\ \\text{M}\\ \\ce{AgNO3}$ is electrolysed with platinum electrodes and 0.965 A for 500 s. Find the pH at the end. (Oxygen forms at the anode.)",
+     "n": 1.6,
+     "k": "-math.log10(0.965*500/96500/0.200)",
+     "e": "$n(\\ce{e-}) = \\dfrac{482.5}{96500} = 5.0\\times10^{-3}\\ \\text{mol}$. Enough $\\ce{Ag+}$ is there (0.020 mol), so no $\\ce{H+}$ is reduced. $\\ce{2H2O -> O2 + 4H+ + 4e-}$ gives one $\\ce{H+}$ per electron: $[\\ce{H+}] = 0.025\\ \\text{M}$, $\\text{pH} = 1.60$.",
+     "tol": 0.03
+    },
+    {
+     "t": "In the electrolysis of cold concentrated $\\ce{H2SO4}$ both $\\ce{H2S2O8}$ and $\\ce{O2}$ form at the anode, and only $\\ce{H2}$ at the cathode. 0.500 mol of $\\ce{H2}$ and 0.100 mol of $\\ce{O2}$ are collected. How many moles of $\\ce{H2S2O8}$ form?",
+     "n": 0.3,
+     "k": "(0.500*2-0.100*4)/2",
+     "e": "Electrons at the cathode: $0.500\\times2 = 1.00\\ \\text{mol}$. Oxygen takes $0.100\\times4 = 0.400$ of them at the anode. The other 0.600 mol makes $\\ce{S2O8^2-}$, with 2 electrons each: 0.300 mol.",
+     "u": "mol",
+     "tol": 0.003
+    },
+    {
+     "t": "The emf of a cell with $n = 2$ is 0.650 V at 298 K and 0.660 V at 318 K, under standard conditions. Find $\\Delta_rS^\\circ$ in $\\text{J K}^{-1}\\,\\text{mol}^{-1}$.",
+     "n": 96.5,
+     "k": "2*96500*(0.660-0.650)/20",
+     "e": "$\\Delta_rS^\\circ = nF\\dfrac{\\Delta E^\\circ}{\\Delta T} = 2\\times96500\\times\\dfrac{0.010}{20} = 96.5\\ \\text{J K}^{-1}\\,\\text{mol}^{-1}$. The voltage rises with temperature, so the entropy change is positive.",
+     "u": "J/(K mol)",
+     "tol": 0.5
+    },
+    {
+     "t": "Which of these statements about cells are true? <b>Tick all that apply.</b>",
+     "o": [
+      "$E^\\circ_{\\text{cell}}$ stays the same when the cell equation is multiplied by 2.",
+      "When a cell is flat, $E_{\\text{cell}}$ is zero but $E^\\circ_{\\text{cell}}$ isn't (unless $K = 1$).",
+      "In a mercury cell the voltage stays steady because no dissolved ion appears in the total reaction.",
+      "$\\Delta_rG^\\circ$ stays the same when the cell equation is multiplied by 2."
+     ],
+     "e": "$E^\\circ$ is energy per charge, but $\\Delta_rG^\\circ = -nFE^\\circ$ doubles with $n$. At equilibrium $E = 0$, while $E^\\circ = \\frac{0.059}{n}\\log K$ is a constant. Without dissolved ions $Q$ is fixed.",
+     "m": 3
+    }
+   ]
+  },
+  {
+   "q": [
+    {
+     "t": "Which statements are right? <b>Tick all that apply.</b>",
+     "o": [
+      "Zinc is deposited on P.",
+      "Copper dissolves from Q.",
+      "With $[\\ce{Ag+}]$ of about $5\\times10^{-9}\\ \\text{M}$ in cell 1 no current would flow.",
+      "With 0.100 M $\\ce{Zn^2+}$ in both cells the net voltage would be larger."
+     ],
+     "e": "<b>Nernst:</b> cell 1 has $1.56+0.059\\log0.100 = 1.501\\ \\text{V}$, cell 2 has $1.10+\\dfrac{0.059}{2}\\log0.100 = 1.0705\\ \\text{V}$. The cells push against each other: the negative poles are joined, and so are the positive poles. Cell 1 wins, and cell 2 is charged: $\\ce{Zn^2+ + 2e- -> Zn}$ at P, $\\ce{Cu -> Cu^2+ + 2e-}$ at Q. <b>Balance:</b> no current flows when cell 1 also has 1.0705 V: $\\log[\\ce{Ag+}] = \\dfrac{1.0705-1.56}{0.059} = -8.30$, so $5\\times10^{-9}\\ \\text{M}$. <b>Zinc:</b> less $\\ce{Zn^2+}$ raises both voltages by the same amount, so the net voltage stays.",
+     "p": "<b>Passage.</b> The two cells are joined as shown. Cell 1 is a silver cell: a zinc rod in $\\ce{Zn^2+}$ (1.00 M) and a silver rod in $\\ce{Ag+}$ (0.100 M). Cell 2 has a zinc rod P in $\\ce{Zn^2+}$ (1.00 M) and a copper rod Q in $\\ce{Cu^2+}$ (0.100 M). Every solution is 100 mL, at 298 K. ($E^\\circ$: $\\ce{Zn^2+}/\\ce{Zn}$ −0.76 V, $\\ce{Cu^2+}/\\ce{Cu}$ +0.34 V, $\\ce{Ag+}/\\ce{Ag}$ +0.80 V. $M$: Ag 108; $F = 96500\\ \\text{C mol}^{-1}$; use 0.059 V.)",
+     "pn": 3,
+     "pimg": "assets/img/class12/chemistry/2/t_joined.svg",
+     "palt": "Two cells joined by wires. The zinc rod of cell 1 is joined to the zinc rod P of cell 2. The silver rod of cell 1 is joined to the copper rod Q of cell 2",
+     "m": 3
+    },
+    {
+     "t": "The total resistance of the circuit is $4.00\\ \\Omega$. Treat the voltages as constant. How many <b>milligrams</b> of silver are deposited in cell 1 in 965 s?",
+     "n": 116,
+     "k": "1000*108*((1.56+0.059*math.log10(0.100))-(1.10+0.059/2*math.log10(0.100)))/4.00*965/96500",
+     "e": "<b>Net voltage:</b> $1.501-1.0705 = 0.4305\\ \\text{V}$. <b>Ohm:</b> $\\dfrac{0.4305}{4.00} = 0.1076\\ \\text{A}$. <b>Faraday:</b> $\\dfrac{0.1076\\times965}{96500} = 1.076\\times10^{-3}\\ \\text{mol}$ of electrons, so 1.076 mmol of Ag, or 116 mg. (With 1 M everywhere the net voltage would be 0.46 V, and you would get 124 mg.)",
+     "u": "mg",
+     "tol": 1
+    },
+    {
+     "t": "Now let the current run until it stops by itself, with enough of every metal. What is $[\\ce{Cu^2+}]$ in cell 2 at the end, in mol/L?",
+     "n": 0.15,
+     "k": "0.100+0.0100/2/0.100",
+     "e": "The net reaction is $\\ce{2Ag+ + Cu -> 2Ag + Cu^2+}$ (the zinc parts cancel), with $E^\\circ = 0.46\\ \\text{V}$ and $K\\approx4\\times10^{15}$. So practically all 0.0100 mol of $\\ce{Ag+}$ reacts. That dissolves 0.00500 mol of Cu: $[\\ce{Cu^2+}] = 0.100+\\dfrac{0.00500}{0.100} = 0.150\\ \\text{M}$.",
+     "u": "mol/L",
+     "tol": 0.001
+    },
+    {
+     "t": "A cell is made of two hydrogen electrodes (1 bar). One stands in $0.100\\ \\text{M}$ HCl. The other stands in $0.100\\ \\text{M}$ NaA, the salt of a weak acid HA. The emf is 0.472 V at 298 K (0.059 V). Find $pK_{\\text{a}}$ of HA.",
+     "n": 5.0,
+     "k": "14-(-math.log10((10**(-(14-(1+0.472/0.059))))**2/0.100))",
+     "e": "The emf measures the pH difference: $\\dfrac{0.472}{0.059} = 8.00$, so the salt solution has $\\text{pH} = 1.00+8.00 = 9.00$. $[\\ce{OH-}] = 1.0\\times10^{-5}\\ \\text{M}$. $\\ce{A- + H2O <=> HA + OH-}$: $K_{\\text{b}} = \\dfrac{(10^{-5})^2}{0.100} = 10^{-9}$. $pK_{\\text{a}} = 14-9 = 5.0$.",
+     "tol": 0.05
+    },
+    {
+     "t": "100 mL of $0.200\\ \\text{M}\\ \\ce{CuSO4}$ is electrolysed with platinum electrodes and 3.86 A until 0.0600 mol of electrons has passed. Find the total volume of gas, in litres, at 273.15 K and 1 bar ($22.7\\ \\text{L mol}^{-1}$).",
+     "n": 0.567,
+     "k": "(0.0600/4+(0.0600-2*0.0200)/2)*22.7",
+     "e": "Copper: 0.0200 mol needs only 0.0400 mol of electrons. After that $\\ce{H+}$ is reduced: $0.0200$ mol of electrons makes 0.0100 mol $\\ce{H2}$. The anode makes $\\dfrac{0.0600}{4} = 0.0150\\ \\text{mol}\\ \\ce{O2}$ all the time. Total 0.0250 mol, or 0.567 L.",
+     "u": "L",
+     "tol": 0.006
+    },
+    {
+     "t": "The silver electrode on the left stands in a solution where AgCl and AgBr are both present as solids and $[\\ce{Cl-}] = 0.10\\ \\text{M}$. The right side is $\\ce{Ag+}(0.10\\ \\text{M})\\,|\\,\\ce{Ag}$. The emf is 0.472 V at 298 K (0.059 V). $K_{\\text{sp}}$ of AgBr is $5.0\\times10^{-13}$. Find $[\\ce{Br-}]$ on the left in units of $10^{-4}\\ \\text{M}$.",
+     "n": 5,
+     "k": "1e4*5.0e-13/(0.10/10**(0.472/0.059))",
+     "e": "A concentration cell in free $\\ce{Ag+}$: $\\log\\dfrac{0.10}{x} = \\dfrac{0.472}{0.059} = 8.00$, so $x = 1.0\\times10^{-9}\\ \\text{M}$. The same free $\\ce{Ag+}$ serves both solids: $[\\ce{Br-}] = \\dfrac{5.0\\times10^{-13}}{1.0\\times10^{-9}} = 5.0\\times10^{-4}\\ \\text{M}$. (And $K_{\\text{sp}}$ of AgCl comes out as $1.0\\times10^{-10}$ here.)",
+     "u": "×10⁻⁴ M",
+     "tol": 0.1
+    },
+    {
+     "t": "Solution 1 is a $0.0200\\ \\text{M}$ weak acid HX with a conductivity of $4.00\\times10^{-4}\\ \\text{S cm}^{-1}$ ($\\Lambda_{\\text{m}}^\\circ = 400\\ \\text{S cm}^2\\,\\text{mol}^{-1}$). Solution 2 has $0.0200\\ \\text{M}$ HX and $0.0500\\ \\text{M}$ NaX. A hydrogen electrode (1 bar) stands in each, and a salt bridge joins them. Find the emf at 298 K (0.059 V).",
+     "n": 0.099,
+     "k": "0.059*math.log10((0.0200*0.0500)/((0.0200*0.0500**2/(1-0.0500))*0.0200/0.0500))",
+     "u": "V",
+     "tol": 0.0015,
+     "e": "<b>Conductivity:</b> $\\Lambda_{\\text{m}} = \\dfrac{1000\\times4.00\\times10^{-4}}{0.0200} = 20.0$, so $\\alpha = \\dfrac{20.0}{400} = 0.0500$ and $[\\ce{H+}]_1 = 1.00\\times10^{-3}\\ \\text{M}$. <b>Equilibrium:</b> $K_{\\text{a}} = \\dfrac{0.0200\\times0.0500^2}{1-0.0500} = 5.26\\times10^{-5}$. <b>Buffer:</b> $[\\ce{H+}]_2 = 5.26\\times10^{-5}\\times\\dfrac{0.0200}{0.0500} = 2.10\\times10^{-5}\\ \\text{M}$. <b>Concentration cell:</b> $E = 0.059\\log\\dfrac{1.00\\times10^{-3}}{2.10\\times10^{-5}} = 0.099\\ \\text{V}$. Solution 1 has more $\\ce{H+}$, so its electrode is the cathode."
+    },
+    {
+     "t": "A solution of HCl <b>and</b> acetic acid is titrated with solid NaOH, so the volume doesn't change. The conductivity falls to $1.89\\times10^{-3}\\ \\text{S cm}^{-1}$ at the first bend, rises slowly to $3.71\\times10^{-3}\\ \\text{S cm}^{-1}$ at the second bend, and then rises steeply. Find the concentration of <b>acetic acid</b> at the start, in mol/L. ($\\lambda^\\circ$ in $\\text{S cm}^2\\,\\text{mol}^{-1}$: $\\ce{Na+}$ 50, $\\ce{Cl-}$ 76, $\\ce{CH3COO-}$ 41. Neglect the ions that acetic acid makes by itself.)",
+     "n": 0.02,
+     "k": "1000*(3.71e-3-1.89e-3)/(50+41)",
+     "e": "The strong acid reacts first. At the first bend the ions are $\\ce{Na+}$ and $\\ce{Cl-}$: $c(\\ce{HCl}) = \\dfrac{1.89}{126} = 0.0150\\ \\text{M}$. Up to the second bend each mole of acetic acid adds one $\\ce{Na+}$ and one $\\ce{CH3COO-}$, together 91. The rise is $1.82\\times10^{-3}\\ \\text{S cm}^{-1}$, so $c = \\dfrac{1.82}{91} = 0.0200\\ \\text{M}$.",
+     "u": "mol/L",
+     "tol": 0.0003
+    },
+    {
+     "t": "In acid at 298 K, $E^\\circ$ is +1.57 V for $\\ce{Mn^3+}/\\ce{Mn^2+}$ and +1.23 V for $\\ce{MnO2}/\\ce{Mn^2+}$. Which statements are true? <b>Tick all that apply.</b>",
+     "o": [
+      "$E^\\circ$ of $\\ce{MnO2}/\\ce{Mn^3+}$ is about +0.89 V.",
+      "$\\ce{Mn^3+}$ disproportionates into $\\ce{Mn^2+}$ and $\\ce{MnO2}$ under standard conditions.",
+      "More acid makes this disproportionation less favourable.",
+      "A ligand that binds $\\ce{Mn^3+}$ much more strongly than $\\ce{Mn^2+}$ raises the potential of $\\ce{Mn^3+}/\\ce{Mn^2+}$."
+     ],
+     "e": "<b>Gibbs energies add:</b> $2\\times1.23 = E^\\circ+1.57$, so $E^\\circ = 0.89\\ \\text{V}$ for the step from $\\ce{MnO2}$ to $\\ce{Mn^3+}$. <b>Disproportionation:</b> $\\ce{Mn^3+}$ as taker has 1.57 V, as giver 0.89 V: $E^\\circ_{\\text{cell}} = 0.68\\ \\text{V}$, so it goes. <b>Nernst and Le Chatelier:</b> $\\ce{2Mn^3+ + 2H2O -> Mn^2+ + MnO2 + 4H+}$ makes $\\ce{H+}$, so acid holds it back. The ligand lowers the free $\\ce{Mn^3+}$, and this <b>lowers</b> the potential.",
+     "m": 3
+    },
+    {
+     "t": "For $\\ce{Ag(s) + 1/2 Cl2(g) -> AgCl(s)}$, $\\Delta_rH^\\circ = -127\\ \\text{kJ mol}^{-1}$ and $\\Delta_rS^\\circ = -58\\ \\text{J K}^{-1}\\,\\text{mol}^{-1}$. The cell $\\ce{Ag}\\,|\\,\\ce{AgCl}\\,|\\,\\ce{Cl-}\\,|\\,\\ce{Cl2}(p)\\,|\\,\\ce{Pt}$ works at 298 K. At which pressure of chlorine, in units of $10^{-4}$ bar, is its emf 1.03 V? ($F = 96500$, use 0.059 V, keep $E^\\circ$ to 3 decimals)",
+     "n": 2.4,
+     "k": "1e4*10**(2*(1.03-(127000-298*58)/96500)/0.059)",
+     "e": "$\\Delta_rG^\\circ = -127+298\\times0.058 = -109.7\\ \\text{kJ mol}^{-1}$, so $E^\\circ = \\dfrac{109716}{96500} = 1.137\\ \\text{V}$ ($n = 1$). $Q = p^{-1/2}$, so $E = E^\\circ+\\dfrac{0.059}{2}\\log p$. $\\log p = \\dfrac{2(1.03-1.137)}{0.059} = -3.63$, $p = 2.4\\times10^{-4}\\ \\text{bar}$. The chloride cancels.",
+     "u": "×10⁻⁴ bar",
+     "tol": 0.1
+    }
+   ]
+  }
+ ]
+}

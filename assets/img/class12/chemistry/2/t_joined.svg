@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 291" width="540" height="291" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<g transform="translate(10.0,10.0)">
+<rect x="20" y="167" width="90" height="58" rx="0" fill="#eef7fb" stroke="none" stroke-width="0"/>
+<polyline points="20,145 20,225 110,225 110,145" fill="none" stroke="#263238" stroke-width="2.2" stroke-linejoin="round"/>
+<rect x="140" y="167" width="90" height="58" rx="0" fill="#e3f2fd" stroke="none" stroke-width="0"/>
+<polyline points="140,145 140,225 230,225 230,145" fill="none" stroke="#263238" stroke-width="2.2" stroke-linejoin="round"/>
+<polygon points="86,204 86,147 164,147 164,204 153,204 153,158 97,158 97,204" fill="#fff3e0" stroke="#263238" stroke-width="1.6" stroke-linejoin="round"/>
+<rect x="44" y="105" width="13" height="110" rx="0" fill="#eceff1" stroke="#263238" stroke-width="1.8"/>
+<rect x="193" y="105" width="13" height="110" rx="0" fill="#b0bec5" stroke="#263238" stroke-width="1.8"/>
+<rect x="290" y="167" width="90" height="58" rx="0" fill="#eef7fb" stroke="none" stroke-width="0"/>
+<polyline points="290,145 290,225 380,225 380,145" fill="none" stroke="#263238" stroke-width="2.2" stroke-linejoin="round"/>
+<rect x="410" y="167" width="90" height="58" rx="0" fill="#90caf9" stroke="none" stroke-width="0"/>
+<polyline points="410,145 410,225 500,225 500,145" fill="none" stroke="#263238" stroke-width="2.2" stroke-linejoin="round"/>
+<polygon points="356,204 356,147 434,147 434,204 423,204 423,158 367,158 367,204" fill="#fff3e0" stroke="#263238" stroke-width="1.6" stroke-linejoin="round"/>
+<rect x="314" y="105" width="13" height="110" rx="0" fill="#b0bec5" stroke="#263238" stroke-width="1.8"/>
+<rect x="463" y="105" width="13" height="110" rx="0" fill="#c77b4b" stroke="#263238" stroke-width="1.8"/>
+<polyline points="50,105 50,25 470,25 470,105" fill="none" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="200,105 200,60 320,60 320,105" fill="none" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="38.0" y="127.2" font-size="15" fill="#263238" text-anchor="end" font-weight="bold" xml:space="preserve"><tspan>Ag</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="212.0" y="127.2" font-size="15" fill="#263238" text-anchor="start" font-weight="bold" xml:space="preserve"><tspan>Zn</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="66.0" y="242.6" font-size="13" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>Ag</tspan><tspan font-size="9.4" font-family="Times New Roman, Times, serif" dy="-4.7">+</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="184.0" y="242.6" font-size="13" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>Zn</tspan><tspan font-size="9.4" font-family="Times New Roman, Times, serif" dy="-4.7">2+</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="125.0" y="264.9" font-size="14" fill="#263238" text-anchor="middle" font-weight="bold" xml:space="preserve"><tspan>cell 1</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="308.0" y="127.2" font-size="15" fill="#263238" text-anchor="end" font-weight="bold" xml:space="preserve"><tspan>P</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="482.0" y="127.2" font-size="15" fill="#263238" text-anchor="start" font-weight="bold" xml:space="preserve"><tspan>Q</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="336.0" y="242.6" font-size="13" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>Zn</tspan><tspan font-size="9.4" font-family="Times New Roman, Times, serif" dy="-4.7">2+</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="454.0" y="242.6" font-size="13" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>Cu</tspan><tspan font-size="9.4" font-family="Times New Roman, Times, serif" dy="-4.7">2+</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="395.0" y="264.9" font-size="14" fill="#263238" text-anchor="middle" font-weight="bold" xml:space="preserve"><tspan>cell 2</tspan></text>
+</g>
+</svg>

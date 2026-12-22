@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 190" width="580" height="190" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<g transform="translate(10.0,10.0)">
+<line x1="40" y1="55" x2="40" y2="115" stroke="#263238" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="105" y1="55" x2="105" y2="115" stroke="#263238" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="235" y1="55" x2="235" y2="115" stroke="#c62828" stroke-width="2.4" stroke-linecap="round" stroke-dasharray="4 4"/>
+<line x1="300" y1="55" x2="300" y2="115" stroke="#c62828" stroke-width="2.4" stroke-linecap="round" stroke-dasharray="4 4"/>
+<line x1="235" y1="55" x2="300" y2="55" stroke="#c62828" stroke-width="2.4" stroke-linecap="round" stroke-dasharray="4 4"/>
+<line x1="235" y1="115" x2="300" y2="115" stroke="#c62828" stroke-width="2.4" stroke-linecap="round" stroke-dasharray="4 4"/>
+<line x1="450" y1="55" x2="500" y2="55" stroke="#263238" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="450" y1="115" x2="500" y2="115" stroke="#263238" stroke-width="2.6" stroke-linecap="round"/>
+<circle cx="40" cy="55" r="17" fill="#eceff1" stroke="#263238" stroke-width="1.4"/>
+<circle cx="40" cy="115" r="17" fill="#eceff1" stroke="#263238" stroke-width="1.4"/>
+<circle cx="105" cy="55" r="17" fill="#d1c4e9" stroke="#263238" stroke-width="1.4"/>
+<circle cx="105" cy="115" r="17" fill="#d1c4e9" stroke="#263238" stroke-width="1.4"/>
+<circle cx="235" cy="55" r="17" fill="#eceff1" stroke="#263238" stroke-width="1.4"/>
+<circle cx="235" cy="115" r="17" fill="#eceff1" stroke="#263238" stroke-width="1.4"/>
+<circle cx="300" cy="55" r="17" fill="#d1c4e9" stroke="#263238" stroke-width="1.4"/>
+<circle cx="300" cy="115" r="17" fill="#d1c4e9" stroke="#263238" stroke-width="1.4"/>
+<circle cx="450" cy="55" r="17" fill="#eceff1" stroke="#263238" stroke-width="1.4"/>
+<circle cx="450" cy="115" r="17" fill="#eceff1" stroke="#263238" stroke-width="1.4"/>
+<circle cx="500" cy="55" r="17" fill="#d1c4e9" stroke="#263238" stroke-width="1.4"/>
+<circle cx="500" cy="115" r="17" fill="#d1c4e9" stroke="#263238" stroke-width="1.4"/>
+<line x1="145" y1="85" x2="195" y2="85" stroke="#263238" stroke-width="2" stroke-linecap="round"/>
+<polygon points="195,85 187.7,81.7 187.7,88.3" fill="#263238"/>
+<line x1="342" y1="85" x2="408" y2="85" stroke="#263238" stroke-width="2" stroke-linecap="round"/>
+<polygon points="408,85 400.7,81.7 400.7,88.3" fill="#263238"/>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="40.0" y="60.6" font-size="16" fill="#263238" text-anchor="middle" font-weight="bold" xml:space="preserve"><tspan>H</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="40.0" y="120.6" font-size="16" fill="#263238" text-anchor="middle" font-weight="bold" xml:space="preserve"><tspan>H</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="105.0" y="60.6" font-size="16" fill="#263238" text-anchor="middle" font-weight="bold" xml:space="preserve"><tspan>I</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="105.0" y="120.6" font-size="16" fill="#263238" text-anchor="middle" font-weight="bold" xml:space="preserve"><tspan>I</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="235.0" y="60.6" font-size="16" fill="#263238" text-anchor="middle" font-weight="bold" xml:space="preserve"><tspan>H</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="235.0" y="120.6" font-size="16" fill="#263238" text-anchor="middle" font-weight="bold" xml:space="preserve"><tspan>H</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="300.0" y="60.6" font-size="16" fill="#263238" text-anchor="middle" font-weight="bold" xml:space="preserve"><tspan>I</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="300.0" y="120.6" font-size="16" fill="#263238" text-anchor="middle" font-weight="bold" xml:space="preserve"><tspan>I</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="450.0" y="60.6" font-size="16" fill="#263238" text-anchor="middle" font-weight="bold" xml:space="preserve"><tspan>H</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="450.0" y="120.6" font-size="16" fill="#263238" text-anchor="middle" font-weight="bold" xml:space="preserve"><tspan>H</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="500.0" y="60.6" font-size="16" fill="#263238" text-anchor="middle" font-weight="bold" xml:space="preserve"><tspan>I</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="500.0" y="120.6" font-size="16" fill="#263238" text-anchor="middle" font-weight="bold" xml:space="preserve"><tspan>I</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="72.0" y="159.2" font-size="15" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>H</tspan><tspan font-size="10.8" font-family="Times New Roman, Times, serif" dy="3.0">2</tspan><tspan dy="-3.0"> + I</tspan><tspan font-size="10.8" font-family="Times New Roman, Times, serif" dy="3.0">2</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="268.0" y="159.2" font-size="15" fill="#c62828" text-anchor="middle" xml:space="preserve"><tspan>activated complex</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="475.0" y="159.2" font-size="15" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>2 HI</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="268.0" y="22.6" font-size="13" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>old bonds half broken, new bonds half made</tspan></text>
+</g>
+</svg>

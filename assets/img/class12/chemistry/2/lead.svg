@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 294" width="540" height="294" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<g transform="translate(10.0,13.5)">
+<rect x="120" y="125" width="280" height="115" rx="0" fill="#e3f2fd" stroke="none" stroke-width="0"/>
+<polyline points="120,90 120,240 400,240 400,90" fill="none" stroke="#263238" stroke-width="2.2" stroke-linejoin="round"/>
+<rect x="165" y="72" width="22" height="150" rx="0" fill="#90a4ae" stroke="#263238" stroke-width="1.8"/>
+<rect x="333" y="72" width="22" height="150" rx="0" fill="#6d4c41" stroke="#263238" stroke-width="1.8"/>
+<polyline points="176,72 176,30 238,30" fill="none" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="282,30 344,30 344,72" fill="none" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="260" cy="30" r="22" fill="#fff9c4" stroke="#263238" stroke-width="2"/>
+<line x1="186" y1="18" x2="228" y2="18" stroke="#1565c0" stroke-width="2" stroke-linecap="round"/>
+<polygon points="228,18 220.7,14.7 220.7,21.3" fill="#1565c0"/>
+<line x1="292" y1="18" x2="334" y2="18" stroke="#1565c0" stroke-width="2" stroke-linecap="round"/>
+<polygon points="334,18 326.7,14.7 326.7,21.3" fill="#1565c0"/>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="260.0" y="34.2" font-size="12" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>lamp</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="207.0" y="10.2" font-size="12" fill="#1565c0" text-anchor="middle" xml:space="preserve"><tspan>electrons</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="313.0" y="10.2" font-size="12" fill="#1565c0" text-anchor="middle" xml:space="preserve"><tspan>electrons</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="112.0" y="105.2" font-size="15" fill="#263238" text-anchor="end" font-weight="bold" xml:space="preserve"><tspan>Pb</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="112.0" y="124.5" font-size="13" fill="#c62828" text-anchor="end" xml:space="preserve"><tspan>anode (−)</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="408.0" y="105.2" font-size="15" fill="#263238" text-anchor="start" font-weight="bold" xml:space="preserve"><tspan>PbO</tspan><tspan font-size="10.8" font-family="Times New Roman, Times, serif" dy="3.0">2</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="408.0" y="124.5" font-size="13" fill="#1565c0" text-anchor="start" xml:space="preserve"><tspan>cathode (+)</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="260.0" y="179.9" font-size="14" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>H</tspan><tspan font-size="10.1" font-family="Times New Roman, Times, serif" dy="2.8">2</tspan><tspan dy="-2.8">SO</tspan><tspan font-size="10.1" font-family="Times New Roman, Times, serif" dy="2.8">4</tspan><tspan dy="-2.8">, 38%</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="260.0" y="214.6" font-size="13" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>both plates turn</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="260.0" y="230.6" font-size="13" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>into PbSO</tspan><tspan font-size="9.4" font-family="Times New Roman, Times, serif" dy="2.6">4</tspan></text>
+</g>
+</svg>

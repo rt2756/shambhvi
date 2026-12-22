@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 300" width="560" height="300" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<g transform="translate(10.0,10.0)">
+<rect x="100" y="80" width="70" height="160" rx="0" fill="#fff" stroke="#263238" stroke-width="1.8"/>
+<rect x="170" y="80" width="24" height="160" rx="0" fill="#546e7a" stroke="#263238" stroke-width="1.8"/>
+<rect x="194" y="80" width="152" height="160" rx="0" fill="#e3f2fd" stroke="#263238" stroke-width="1.8"/>
+<rect x="346" y="80" width="24" height="160" rx="0" fill="#546e7a" stroke="#263238" stroke-width="1.8"/>
+<rect x="370" y="80" width="70" height="160" rx="0" fill="#fff" stroke="#263238" stroke-width="1.8"/>
+<line x1="40" y1="110" x2="125" y2="110" stroke="#2e7d32" stroke-width="2.4" stroke-linecap="round"/>
+<polygon points="125,110 117.7,106.7 117.7,113.3" fill="#2e7d32"/>
+<line x1="500" y1="110" x2="415" y2="110" stroke="#c62828" stroke-width="2.4" stroke-linecap="round"/>
+<polygon points="415,110 422.3,113.3 422.3,106.7" fill="#c62828"/>
+<line x1="135" y1="220" x2="135" y2="268" stroke="#1565c0" stroke-width="2.2" stroke-linecap="round"/>
+<polygon points="135,268 138.3,260.7 131.7,260.7" fill="#1565c0"/>
+<line x1="335" y1="170" x2="205" y2="170" stroke="#6a1b9a" stroke-width="2.4" stroke-linecap="round"/>
+<polygon points="205,170 212.3,173.3 212.3,166.7" fill="#6a1b9a"/>
+<polyline points="182,80 182,35 248,35" fill="none" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="292,35 358,35 358,80" fill="none" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="270" cy="35" r="22" fill="#fff9c4" stroke="#263238" stroke-width="2"/>
+<line x1="196" y1="23" x2="238" y2="23" stroke="#1565c0" stroke-width="2" stroke-linecap="round"/>
+<polygon points="238,23 230.7,19.7 230.7,26.3" fill="#1565c0"/>
+<line x1="302" y1="23" x2="344" y2="23" stroke="#1565c0" stroke-width="2" stroke-linecap="round"/>
+<polygon points="344,23 336.7,19.7 336.7,26.3" fill="#1565c0"/>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="36.0" y="115.2" font-size="15" fill="#2e7d32" text-anchor="end" font-weight="bold" xml:space="preserve"><tspan>H</tspan><tspan font-size="10.8" font-family="Times New Roman, Times, serif" dy="3.0">2</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="504.0" y="115.2" font-size="15" fill="#c62828" text-anchor="start" font-weight="bold" xml:space="preserve"><tspan>O</tspan><tspan font-size="10.8" font-family="Times New Roman, Times, serif" dy="3.0">2</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="128.0" y="266.6" font-size="13" fill="#1565c0" text-anchor="end" xml:space="preserve"><tspan>water</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="270.0" y="161.2" font-size="15" fill="#6a1b9a" text-anchor="middle" xml:space="preserve"><tspan>OH</tspan><tspan font-size="10.8" font-family="Times New Roman, Times, serif" dy="-5.4">−</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="270.0" y="219.6" font-size="13" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>NaOH solution</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="270.0" y="39.2" font-size="12" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>lamp</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="217.0" y="15.2" font-size="12" fill="#1565c0" text-anchor="middle" xml:space="preserve"><tspan>electrons</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="323.0" y="15.2" font-size="12" fill="#1565c0" text-anchor="middle" xml:space="preserve"><tspan>electrons</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="172.0" y="69.5" font-size="13" fill="#c62828" text-anchor="end" xml:space="preserve"><tspan>anode (−)</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="368.0" y="69.5" font-size="13" fill="#1565c0" text-anchor="start" xml:space="preserve"><tspan>cathode (+)</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="270.0" y="260.6" font-size="13" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>porous electrodes with a catalyst</tspan></text>
+</g>
+</svg>

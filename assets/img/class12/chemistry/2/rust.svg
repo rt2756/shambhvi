@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 250" width="560" height="250" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<g transform="translate(10.0,10.0)">
+<rect x="30" y="140" width="480" height="70" rx="0" fill="#b0bec5" stroke="#263238" stroke-width="1.8"/>
+<polygon points="120,140 123,129.3 126,123.9 129,119.4 132,115.6 135,112.1 138,108.9 141,105.9 144,103.1 147,100.5 150,98.0 153,95.6 156,93.3 159,91.2 162,89.1 165,87.1 168,85.2 171,83.3 174,81.5 177,79.8 180,78.2 183,76.6 186,75.1 189,73.7 192,72.3 195,71.0 198,69.7 201,68.5 204,67.3 207,66.2 210,65.1 213,64.2 216,63.2 219,62.3 222,61.5 225,60.7 228,60.0 231,59.3 234,58.6 237,58.1 240,57.5 243,57.0 246,56.6 249,56.2 252,55.9 255,55.6 258,55.4 261,55.2 264,55.1 267,55.0 270,55.0 273,55.0 276,55.1 279,55.2 282,55.4 285,55.6 288,55.9 291,56.2 294,56.6 297,57.0 300,57.5 303,58.1 306,58.6 309,59.3 312,60.0 315,60.7 318,61.5 321,62.3 324,63.2 327,64.2 330,65.1 333,66.2 336,67.3 339,68.5 342,69.7 345,71.0 348,72.3 351,73.7 354,75.1 357,76.6 360,78.2 363,79.8 366,81.5 369,83.3 372,85.2 375,87.1 378,89.1 381,91.2 384,93.3 387,95.6 390,98.0 393,100.5 396,103.1 399,105.9 402,108.9 405,112.1 408,115.6 411,119.4 414,123.9 417,129.3 420,140" fill="#bbdefb" stroke="#1565c0" stroke-width="1.8" stroke-linejoin="round"/>
+<polygon points="245,140 245,140.0 250,146.2 255,151.8 260,156.2 265,159.0 270,160.0 275,159.0 280,156.2 285,151.8 290,146.2 295,140.0 295,140" fill="#bbdefb" stroke="#263238" stroke-width="1.4" stroke-linejoin="round"/>
+<line x1="270" y1="148" x2="270" y2="108" stroke="#c62828" stroke-width="2" stroke-linecap="round"/>
+<polygon points="270,108 266.7,115.3 273.3,115.3" fill="#c62828"/>
+<line x1="185" y1="158" x2="138" y2="158" stroke="#1565c0" stroke-width="2" stroke-linecap="round"/>
+<polygon points="138,158 145.3,161.3 145.3,154.7" fill="#1565c0"/>
+<line x1="355" y1="158" x2="402" y2="158" stroke="#1565c0" stroke-width="2" stroke-linecap="round"/>
+<polygon points="402,158 394.7,154.7 394.7,161.3" fill="#1565c0"/>
+<line x1="95" y1="65" x2="138" y2="122" stroke="#2e7d32" stroke-width="2" stroke-linecap="round"/>
+<polygon points="138,122 136.2,114.2 131.0,118.1" fill="#2e7d32"/>
+<line x1="445" y1="65" x2="402" y2="122" stroke="#2e7d32" stroke-width="2" stroke-linecap="round"/>
+<polygon points="402,122 409.0,118.1 403.8,114.2" fill="#2e7d32"/>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="270.0" y="182.9" font-size="14" fill="#c62828" text-anchor="middle" xml:space="preserve"><tspan>anode: Fe → Fe</tspan><tspan font-size="10.1" font-family="Times New Roman, Times, serif" dy="-5.0">2+</tspan><tspan dy="5.0"> + 2e</tspan><tspan font-size="10.1" font-family="Times New Roman, Times, serif" dy="-5.0">−</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="270.0" y="100.9" font-size="14" fill="#c62828" text-anchor="middle" xml:space="preserve"><tspan>Fe</tspan><tspan font-size="10.1" font-family="Times New Roman, Times, serif" dy="-5.0">2+</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="112.0" y="162.9" font-size="14" fill="#1565c0" text-anchor="middle" xml:space="preserve"><tspan>e</tspan><tspan font-size="10.1" font-family="Times New Roman, Times, serif" dy="-5.0">−</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="428.0" y="162.9" font-size="14" fill="#1565c0" text-anchor="middle" xml:space="preserve"><tspan>e</tspan><tspan font-size="10.1" font-family="Times New Roman, Times, serif" dy="-5.0">−</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="88.0" y="56.9" font-size="14" fill="#2e7d32" text-anchor="middle" xml:space="preserve"><tspan>O</tspan><tspan font-size="10.1" font-family="Times New Roman, Times, serif" dy="2.8">2</tspan><tspan dy="-2.8"> from air</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="452.0" y="56.9" font-size="14" fill="#2e7d32" text-anchor="middle" xml:space="preserve"><tspan>O</tspan><tspan font-size="10.1" font-family="Times New Roman, Times, serif" dy="2.8">2</tspan><tspan dy="-2.8"> from air</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="270.0" y="38.9" font-size="14" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>water drop</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="270.0" y="204.9" font-size="14" fill="#263238" text-anchor="middle" font-weight="bold" xml:space="preserve"><tspan>iron</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="75.0" y="128.6" font-size="13" fill="#1565c0" text-anchor="middle" xml:space="preserve"><tspan>cathode</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="465.0" y="128.6" font-size="13" fill="#1565c0" text-anchor="middle" xml:space="preserve"><tspan>cathode</tspan></text>
+</g>
+</svg>

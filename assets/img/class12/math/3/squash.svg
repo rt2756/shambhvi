@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 282 226" width="282" height="226" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<g transform="translate(10.0,21.4)">
+<line x1="0.0" y1="150" x2="255.0" y2="150" stroke="#263238" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="255.0,150 247.7,146.7 247.7,153.3" fill="#263238"/>
+<line x1="40.0" y1="195.0" x2="40.0" y2="0" stroke="#263238" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="40.0,0 36.7,7.3 43.3,7.3" fill="#263238"/>
+<line x1="190.0" y1="50" x2="190.0" y2="144.0" stroke="#1565c0" stroke-width="2" stroke-linecap="round"/>
+<polygon points="190.0,144.0 193.3,136.7 186.7,136.7" fill="#1565c0"/>
+<line x1="184.0" y1="150" x2="46.0" y2="150" stroke="#c62828" stroke-width="3" stroke-linecap="round"/>
+<polygon points="46.0,150 53.3,153.3 53.3,146.7" fill="#c62828"/>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="255.0" y="171.6" font-size="15" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan font-family="Times New Roman, Times, serif" font-size="16.8" font-style="italic">x</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="33.0" y="5.2" font-size="15" fill="#263238" text-anchor="end" xml:space="preserve"><tspan font-family="Times New Roman, Times, serif" font-size="16.8" font-style="italic">y</tspan></text>
+<circle cx="190.0" cy="50" r="3.6" fill="#263238"/>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="195.2" y="42.1" font-size="15" fill="#263238" text-anchor="start" xml:space="preserve"><tspan font-family="Times New Roman, Times, serif" font-size="16.8" font-style="italic">X</tspan></text>
+<circle cx="190.0" cy="150" r="3.6" fill="#1565c0"/>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="190.0" y="171.6" font-size="15" fill="#1565c0" text-anchor="middle" xml:space="preserve"><tspan font-family="Times New Roman, Times, serif" font-size="16.8" font-style="italic">PX</tspan></text>
+<circle cx="40.0" cy="150" r="3.6" fill="#c62828"/>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="45.2" y="168.4" font-size="15" fill="#c62828" text-anchor="start" xml:space="preserve"><tspan font-family="Times New Roman, Times, serif" font-size="16.8" font-style="italic">Q</tspan><tspan font-family="Times New Roman, Times, serif" font-size="16.8">(</tspan><tspan font-family="Times New Roman, Times, serif" font-size="16.8" font-style="italic">PX</tspan><tspan font-family="Times New Roman, Times, serif" font-size="16.8">) = </tspan><tspan font-family="Times New Roman, Times, serif" font-size="16.8" font-style="italic">O</tspan></text>
+</g>
+</svg>

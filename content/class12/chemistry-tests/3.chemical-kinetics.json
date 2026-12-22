@@ -1,0 +1,379 @@
+{
+ "title": "3. Chemical Kinetics",
+ "tests": [
+  {
+   "q": [
+    {
+     "t": "For $\\ce{2NH3 -> N2 + 3H2}$ the <b>rate of the reaction</b> is",
+     "o": [
+      "$-\\dfrac12\\dfrac{d[\\ce{NH3}]}{dt}$",
+      "$-2\\,\\dfrac{d[\\ce{NH3}]}{dt}$",
+      "$3\\,\\dfrac{d[\\ce{H2}]}{dt}$",
+      "$-\\dfrac{d[\\ce{N2}]}{dt}$"
+     ],
+     "e": "Divide the rate of each substance by its coefficient. The minus sign belongs to a reactant, because its concentration falls. For the products it is $\\dfrac{d[\\ce{N2}]}{dt}$ and $\\dfrac13\\dfrac{d[\\ce{H2}]}{dt}$."
+    },
+    {
+     "t": "A rate constant is $4.0\\times10^{-2}\\ \\text{L mol}^{-1}\\,\\text{s}^{-1}$. What is the order?",
+     "o": [
+      "2",
+      "0",
+      "1",
+      "3"
+     ],
+     "e": "The unit is $(\\text{mol L}^{-1})^{1-n}\\,\\text{s}^{-1}$. Here $1-n = -1$, so $n = 2$."
+    },
+    {
+     "t": "A first order reaction has $k_{\\ce{A}} = 0.0231\\ \\text{min}^{-1}$. Find its half-life.",
+     "n": 30,
+     "k": "math.log(2)/0.0231",
+     "e": "$t_{1/2} = \\dfrac{0.693}{0.0231} = 30\\ \\text{min}$, whatever the starting concentration is.",
+     "u": "min",
+     "tol": 0.3
+    },
+    {
+     "t": "$[\\ce{A}]$ is doubled and the rate becomes 8 times as large. The order in A is",
+     "o": [
+      "3",
+      "2",
+      "4",
+      "8"
+     ],
+     "e": "$2^x = 8$, so $x = 3$."
+    },
+    {
+     "t": "What does a catalyst change?",
+     "o": [
+      "the activation energy",
+      "the enthalpy of the reaction",
+      "the equilibrium constant",
+      "the Gibbs energy of the reaction"
+     ],
+     "e": "It opens another path with a lower top. Start and end stay where they are, so $\\Delta H$, $\\Delta G$ and $K$ can't change."
+    },
+    {
+     "t": "A first order reaction has a half-life of 15 minutes. What per cent of the reactant is left after 60 minutes?",
+     "n": 6.25,
+     "k": "100*0.5**(60/15)",
+     "e": "Four half-lives: $\\left(\\frac12\\right)^4 = \\frac1{16} = 6.25\\%$.",
+     "u": "%",
+     "tol": 0.06
+    },
+    {
+     "t": "A zero order reaction starts with $0.60\\ \\text{mol L}^{-1}$ of A, and $k_{\\ce{A}} = 0.015\\ \\text{mol L}^{-1}\\,\\text{min}^{-1}$. When is $[\\ce{A}] = 0.15\\ \\text{mol L}^{-1}$?",
+     "n": 30,
+     "k": "(0.60-0.15)/0.015",
+     "e": "The same amount goes every minute: $t = \\dfrac{0.60-0.15}{0.015} = 30\\ \\text{min}$.",
+     "u": "min",
+     "tol": 0.2
+    },
+    {
+     "t": "Which graph is a straight line if the Arrhenius equation holds?",
+     "o": [
+      "$\\ln k$ against $\\dfrac1T$",
+      "$k$ against $T$",
+      "$\\ln k$ against $T$",
+      "$k$ against $\\dfrac1T$"
+     ],
+     "e": "$\\ln k = \\ln A-\\dfrac{E_{\\text{a}}}{R}\\cdot\\dfrac1T$ has the form $y = c+mx$ with $x = \\dfrac1T$."
+    },
+    {
+     "t": "Which statement about order and molecularity is right?",
+     "o": [
+      "The order can be a fraction, the molecularity can't.",
+      "The molecularity can be zero, the order can't.",
+      "Both can be read from the overall equation.",
+      "Both are always the same number."
+     ],
+     "e": "The order is measured and can be 0 or a fraction. The molecularity counts particles in one elementary step, so it is a whole number from 1 up. They agree only for an elementary reaction."
+    },
+    {
+     "t": "The forward reaction has $E_{\\text{a}} = 85\\ \\text{kJ mol}^{-1}$, and $\\Delta_rH = +25\\ \\text{kJ mol}^{-1}$. Find $E_{\\text{a}}$ of the backward reaction.",
+     "n": 60,
+     "k": "85-25",
+     "e": "$\\Delta_rH = E_{\\text{a}}(\\text{forward})-E_{\\text{a}}(\\text{backward})$, so $85-25 = 60\\ \\text{kJ mol}^{-1}$. The products lie higher, so the way back up to the top is shorter.",
+     "u": "kJ/mol",
+     "tol": 0.5
+    }
+   ]
+  },
+  {
+   "q": [
+    {
+     "t": "In $\\ce{4NH3 + 5O2 -> 4NO + 6H2O}$ ammonia disappears at $0.24\\ \\text{mol L}^{-1}\\,\\text{s}^{-1}$. At what rate does water form?",
+     "n": 0.36,
+     "k": "0.24/4*6",
+     "e": "Rate of the reaction: $\\dfrac{0.24}{4} = 0.060$. Water has the coefficient 6: $0.36\\ \\text{mol L}^{-1}\\,\\text{s}^{-1}$.",
+     "u": "mol/(L s)",
+     "tol": 0.003
+    },
+    {
+     "t": "Doubling $[\\ce{A}]$ alone doubles the rate. Doubling both $[\\ce{A}]$ and $[\\ce{B}]$ makes it 8 times as large. Find the overall order.",
+     "n": 3,
+     "k": "math.log2(8)",
+     "e": "$2^x\\cdot2^y = 8$, so $x+y = 3$. (From the first line $x = 1$, so $y = 2$.)",
+     "tol": 0.01
+    },
+    {
+     "t": "Two reactions of different order start with the same concentration. What are the orders?",
+     "o": [
+      "P: order 0, Q: order 1",
+      "P: order 1, Q: order 0",
+      "P: order 1, Q: order 2",
+      "P: order 0, Q: order 0"
+     ],
+     "e": "P loses the same amount in equal times and reaches zero: order 0. Q loses the same <b>share</b> in equal times. It gets flatter and never quite reaches zero: order 1.",
+     "img": "assets/img/class12/chemistry/3/t_lines.svg",
+     "alt": "Concentration against time for two reactions. P is a straight line that reaches zero. Q is a curve that gets flatter and stays above zero"
+    },
+    {
+     "t": "A first order reaction is 20% complete in 10.0 minutes. When is it 60% complete?",
+     "n": 41.1,
+     "k": "10*math.log(1/0.4)/math.log(1/0.8)",
+     "e": "Left: 80% and 40%. $\\dfrac{t}{10.0} = \\dfrac{\\ln(1/0.40)}{\\ln(1/0.80)} = \\dfrac{0.9163}{0.2231} = 4.107$, so $t = 41.1\\ \\text{min}$. More than three times 10 minutes, because the reaction slows down.",
+     "u": "min",
+     "tol": 0.3
+    },
+    {
+     "t": "A(g) → B(g) + C(g) is first order. At constant volume the pressure rises from 150 mbar (pure A) to 210 mbar in 30 minutes. Find $k_{\\ce{A}}$ in units of $10^{-2}\\ \\text{min}^{-1}$.",
+     "n": 1.7,
+     "k": "100*math.log(150/(2*150-210))/30",
+     "e": "$x = 60$, so $p_{\\ce{A}} = 90\\ \\text{mbar}$. $k_{\\ce{A}} = \\dfrac1{30}\\ln\\dfrac{150}{90} = 0.0170\\ \\text{min}^{-1}$.",
+     "u": "×10⁻² min⁻¹",
+     "tol": 0.02
+    },
+    {
+     "t": "$k$ is $1.0\\times10^{-3}\\ \\text{s}^{-1}$ at 300 K and $8.0\\times10^{-3}\\ \\text{s}^{-1}$ at 320 K. Find $E_{\\text{a}}$ in kJ/mol. ($R = 8.314\\ \\text{J K}^{-1}\\,\\text{mol}^{-1}$)",
+     "n": 83.0,
+     "k": "8.314*math.log(8)/(1/300-1/320)/1000",
+     "e": "$E_{\\text{a}} = \\dfrac{8.314\\ln8}{1/300-1/320} = \\dfrac{8.314\\times2.079}{2.083\\times10^{-4}} = 8.30\\times10^4\\ \\text{J mol}^{-1}$.",
+     "u": "kJ/mol",
+     "tol": 0.6
+    },
+    {
+     "t": "The energy diagram shows a reaction in two steps. What is Q, and which step is slow?",
+     "o": [
+      "Q is an intermediate; the second step is slow",
+      "Q is an intermediate; the first step is slow",
+      "Q is an activated complex; the second step is slow",
+      "Q is a catalyst; the first step is slow"
+     ],
+     "e": "Q lies in a valley between two hills: an intermediate. P and R are activated complexes. From Q up to R is a higher climb than from the reactants up to P, and R is the highest point of all: the second step is slow.",
+     "img": "assets/img/class12/chemistry/3/t_profile.svg",
+     "alt": "Energy diagram with two hills. From the reactants up to P, down to a valley at Q, up to R, which is much higher than P, and down to S below the start"
+    },
+    {
+     "t": "An ester reacts with water in dilute solution, $[\\ce{H2O}] = 55.5\\ \\text{M}$. The pseudo first order constant is $1.11\\times10^{-3}\\ \\text{s}^{-1}$. The true law is $k[\\ce{ester}][\\ce{H2O}]$. Find $k$ in units of $10^{-5}\\ \\text{L mol}^{-1}\\,\\text{s}^{-1}$.",
+     "n": 2.0,
+     "k": "1e5*1.11e-3/55.5",
+     "e": "$k' = k[\\ce{H2O}]$, so $k = \\dfrac{1.11\\times10^{-3}}{55.5} = 2.0\\times10^{-5}\\ \\text{L mol}^{-1}\\,\\text{s}^{-1}$.",
+     "u": "×10⁻⁵ L/(mol s)",
+     "tol": 0.02
+    },
+    {
+     "t": "A reaction has the steps 2A → C (slow) and C + B → D (fast). What is the rate law?",
+     "o": [
+      "$k[\\ce{A}]^2$",
+      "$k[\\ce{A}]^2[\\ce{B}]$",
+      "$k[\\ce{C}][\\ce{B}]$",
+      "$k[\\ce{A}][\\ce{B}]$"
+     ],
+     "e": "The slow step decides, and it is elementary, so its coefficients are the powers. B comes in only after the slow step, so more B doesn't help."
+    },
+    {
+     "t": "A gas is heated. What happens to the curve that shows how the molecules share the energy?",
+     "o": [
+      "The peak moves to higher energy and gets lower; the area stays the same.",
+      "The peak moves to higher energy and gets higher; the area grows.",
+      "The peak stays where it is and gets lower; the area shrinks.",
+      "The curve stays, and the activation energy moves to lower energy."
+     ],
+     "e": "The area counts all the molecules, so it can't change. The curve gets wider, and so its peak gets lower. $E_{\\text{a}}$ stays, but more molecules lie beyond it."
+    }
+   ]
+  },
+  {
+   "q": [
+    {
+     "t": "For $\\ce{2N2O5 -> 4NO2 + O2}$ the <b>rate of the reaction</b> is $k[\\ce{N2O5}]$ with $k = 2.40\\times10^{-4}\\ \\text{s}^{-1}$. Find the half-life of $\\ce{N2O5}$ in seconds.",
+     "n": 1444,
+     "k": "math.log(2)/(2*2.40e-4)",
+     "e": "$\\ce{N2O5}$ disappears twice as fast as the reaction goes: $k_{\\ce{A}} = 2k = 4.80\\times10^{-4}\\ \\text{s}^{-1}$. $t_{1/2} = \\dfrac{0.6931}{4.80\\times10^{-4}} = 1444\\ \\text{s}$.",
+     "u": "s",
+     "tol": 6
+    },
+    {
+     "t": "A gas A (pure at the start) falls apart completely by first order in a closed vessel. The dashed line is the pressure after a very long time. What is the total pressure after 60 minutes?",
+     "n": 275,
+     "k": "300-200*0.5**(60/20)",
+     "e": "The distance to the final pressure goes with $[\\ce{A}]$. It is 200 mbar at the start and 100 mbar after 20 minutes, so $t_{1/2} = 20\\ \\text{min}$. After 60 minutes $\\frac18$ of 200 is missing: $300-25 = 275\\ \\text{mbar}$.",
+     "u": "mbar",
+     "tol": 2,
+     "img": "assets/img/class12/chemistry/3/t_press.svg",
+     "alt": "Total pressure against time. It starts at 100 millibar, is 200 after 20 minutes and comes close to a dashed line at 300"
+    },
+    {
+     "t": "The line shows how a rate (in $\\text{mol L}^{-1}\\,\\text{s}^{-1}$) depends on $[\\ce{A}]$ (in $\\text{mol L}^{-1}$). Find the rate for $[\\ce{A}] = 0.040\\ \\text{mol L}^{-1}$ in units of $10^{-5}\\ \\text{mol L}^{-1}\\,\\text{s}^{-1}$.",
+     "n": 8.0,
+     "k": "1e5*10**-2*0.040**1.5",
+     "e": "$\\log(\\text{rate}) = \\log k+n\\log[\\ce{A}]$. Slope: $\\dfrac{-2-(-5)}{0-(-2)} = 1.5$, the order. At $\\log[\\ce{A}] = 0$ you read $\\log k = -2$. So rate $= 0.010\\times0.040^{1.5} = 0.010\\times0.0080 = 8.0\\times10^{-5}$.",
+     "u": "×10⁻⁵ mol/(L s)",
+     "tol": 0.1,
+     "img": "assets/img/class12/chemistry/3/t_log.svg",
+     "alt": "Logarithm of the rate against logarithm of the concentration of A: a line through (minus 2, minus 5) and (0, minus 2)"
+    },
+    {
+     "t": "Two reactions P and Q have the same rate constant at the temperature $T_0$. Which statement is right?",
+     "o": [
+      "P has the larger activation energy, and above $T_0$ P has the larger $k$.",
+      "P has the larger activation energy, and above $T_0$ Q has the larger $k$.",
+      "Q has the larger activation energy, and above $T_0$ P has the larger $k$.",
+      "Q has the larger activation energy, and below $T_0$ P has the larger $k$."
+     ],
+     "e": "The slope is $-\\dfrac{E_{\\text{a}}}{R}$, and P is steeper. Higher temperature means smaller $\\dfrac1T$, so look to the <b>left</b> of $T_0$: there P lies higher.",
+     "img": "assets/img/class12/chemistry/3/t_arr.svg",
+     "alt": "Natural log of k against 1 over T: line P is steep, line Q is flat, and they cross at the temperature T0. Left of the crossing P lies higher"
+    },
+    {
+     "t": "A turns into B and C at the same time, both by first order. The half-life of A is 8.0 minutes, and the product always has B and C in the mole ratio 3 : 2. Find the rate constant of A → B in units of $10^{-2}\\ \\text{min}^{-1}$.",
+     "n": 5.2,
+     "k": "100*math.log(2)/8.0*3/5",
+     "e": "$k_{\\text{total}} = \\dfrac{0.6931}{8.0} = 0.0866\\ \\text{min}^{-1}$. B gets the share $\\dfrac35$: $0.0520\\ \\text{min}^{-1}$.",
+     "u": "×10⁻² min⁻¹",
+     "tol": 0.04
+    },
+    {
+     "t": "An ester is broken up by water with an acid catalyst. Equal samples are titrated with NaOH: 10.0 mL at the start (only the catalyst), 16.0 mL after 25.0 minutes, 26.0 mL after a very long time. Find the first order constant in units of $10^{-2}\\ \\text{min}^{-1}$.",
+     "n": 1.88,
+     "k": "100*math.log((26.0-10.0)/(26.0-16.0))/25.0",
+     "e": "The acid that still has to form goes with the ester that is left: $26.0-10.0 = 16.0$ at the start, $26.0-16.0 = 10.0$ later. $k = \\dfrac1{25.0}\\ln\\dfrac{16.0}{10.0} = 0.0188\\ \\text{min}^{-1}$.",
+     "u": "×10⁻² min⁻¹",
+     "tol": 0.02
+    },
+    {
+     "t": "By how many kJ/mol must a catalyst lower the activation energy to make a reaction 1000 times faster at 298 K? ($A$ the same) ($R = 8.314\\ \\text{J K}^{-1}\\,\\text{mol}^{-1}$)",
+     "n": 17.1,
+     "k": "8.314*298*math.log(1000)/1000",
+     "e": "$\\ln1000 = \\dfrac{\\Delta E_{\\text{a}}}{RT}$, so $\\Delta E_{\\text{a}} = 6.908\\times8.314\\times298 = 1.71\\times10^4\\ \\text{J mol}^{-1}$. A small step down in the hill has a large effect.",
+     "u": "kJ/mol",
+     "tol": 0.15
+    },
+    {
+     "t": "The half-life of a gas is 50 minutes when the starting pressure is 400 mbar, and 100 minutes when it is 100 mbar. Find the order.",
+     "n": 1.5,
+     "k": "1-math.log(50/100)/math.log(400/100)",
+     "e": "$t_{1/2}\\propto p_0^{\\,1-n}$. Pressure × 4, half-life × $\\frac12$: $4^{1-n} = \\frac12$, so $1-n = -\\frac12$ and $n = 1.5$.",
+     "tol": 0.01
+    },
+    {
+     "t": "Which statements about catalysts are right? <b>Tick all that apply.</b>",
+     "o": [
+      "With much more substrate than the enzyme can hold, the reaction is nearly zero order in the substrate.",
+      "A solid catalyst that holds the reactants too strongly can have a low activity.",
+      "Two catalysts can give different main products from the same gases.",
+      "An enzyme shifts the equilibrium towards the products."
+     ],
+     "e": "When all active sites are full, more substrate only waits. Molecules that never leave the surface block it. Different surfaces lower different hills: selectivity. But no catalyst, not even an enzyme, changes $K$.",
+     "m": 3
+    },
+    {
+     "t": "In $\\ce{A}\\rightleftharpoons\\ce{B}$ both ways are first order. Starting from pure A, 60% has become B at equilibrium, and 30% after 20 minutes. Find the forward constant $k_1$ in units of $10^{-2}\\ \\text{min}^{-1}$.",
+     "n": 2.08,
+     "k": "100*0.60*math.log(2)/20",
+     "e": "30% is half-way to 60%: $k_1+k_{-1} = \\dfrac{0.6931}{20} = 0.03466\\ \\text{min}^{-1}$. $K = \\dfrac{0.60}{0.40} = 1.5 = \\dfrac{k_1}{k_{-1}}$, so $k_1 = 0.60\\times0.03466 = 0.0208\\ \\text{min}^{-1}$.",
+     "u": "×10⁻² min⁻¹",
+     "tol": 0.02
+    }
+   ]
+  },
+  {
+   "q": [
+    {
+     "t": "What volume of oxygen, in litres at 273.15 K and 1 bar (22.7 L/mol), has formed after 60 minutes?",
+     "n": 6.81,
+     "k": "0.800*(1-math.exp(-0.0462*0.50*60))/2*22.7",
+     "e": "<b>Catalyst:</b> 0.50 g gives $k_{\\ce{A}} = 0.0231\\ \\text{min}^{-1}$, so $t_{1/2} = 30\\ \\text{min}$. <b>First order:</b> after two half-lives 0.200 mol is left and 0.600 mol has reacted. <b>Equation:</b> 2 $\\ce{H2O2}$ give 1 $\\ce{O2}$, so 0.300 mol, or 6.81 L.",
+     "u": "L",
+     "tol": 0.05,
+     "p": "1.00 L of a $0.800\\ \\text{M}$ solution of $\\ce{H2O2}$ stands at constant temperature with 0.50 g of a solid catalyst: $\\ce{2H2O2 -> 2H2O + O2}$, $\\Delta_rH = -196\\ \\text{kJ mol}^{-1}$ for this equation. The disappearance of $\\ce{H2O2}$ is first order. Its rate constant is proportional to the mass of the catalyst and is $0.0462\\ \\text{min}^{-1}$ for 1.0 g. The volume of the solution stays the same.",
+     "pn": 3
+    },
+    {
+     "t": "How much heat does the solution give out per second at the very start, in watts?",
+     "n": 30.2,
+     "k": "0.0462*0.50*0.800*1.00/60*196000/2",
+     "e": "<b>Rate:</b> $\\ce{H2O2}$ disappears at $0.0231\\times0.800 = 0.01848\\ \\text{mol}$ per minute, or $3.08\\times10^{-4}\\ \\text{mol s}^{-1}$. <b>Enthalpy:</b> 196 kJ belong to <b>two</b> moles of $\\ce{H2O2}$, so 98.0 kJ to one. $3.08\\times10^{-4}\\times98000 = 30.2\\ \\text{W}$.",
+     "u": "W",
+     "tol": 0.3
+    },
+    {
+     "t": "After 30 minutes another 0.50 g of catalyst is added. How many minutes after the <b>start</b> does a filtered 10.0 mL sample need just 10.0 mL of $0.0400\\ \\text{M}\\ \\ce{KMnO4}$ in acid? ($\\ce{MnO4-}$ becomes $\\ce{Mn^2+}$, $\\ce{H2O2}$ becomes $\\ce{O2}$.)",
+     "n": 60,
+     "k": "30+math.log(0.800*math.exp(-0.0231*30)/(10.0*0.0400*5/2/10.0))/0.0462",
+     "e": "<b>Titration:</b> $\\ce{MnO4-}$ takes 5 electrons, $\\ce{H2O2}$ gives 2. $0.400\\ \\text{mmol}\\times\\dfrac52 = 1.00\\ \\text{mmol}$ in 10.0 mL, so $0.100\\ \\text{M}$. <b>First 30 minutes:</b> one half-life, 0.400 M. <b>Then</b> 1.0 g of catalyst: half-life 15 min. From 0.400 to 0.100 M takes two of them, 30 min. Together 60 min.",
+     "u": "min",
+     "tol": 0.5
+    },
+    {
+     "t": "For $\\ce{A}\\rightleftharpoons\\ce{B}$ (both ways elementary) $k_1 = 2.0\\times10^{-3}\\ \\text{s}^{-1}$ and $K = 10$ at 300 K. $E_{\\text{a}}$ of the forward reaction is $50\\ \\text{kJ mol}^{-1}$, and $\\Delta_rH = +30\\ \\text{kJ mol}^{-1}$. Find $k_{-1}$ at 320 K in units of $10^{-4}\\ \\text{s}^{-1}$. ($R = 8.314\\ \\text{J K}^{-1}\\,\\text{mol}^{-1}$)",
+     "n": 3.3,
+     "k": "1e4*2.0e-3/10*math.exp((50-30)*1000/8.314*(1/300-1/320))",
+     "e": "<b>Equilibrium:</b> at 300 K $k_{-1} = \\dfrac{k_1}{K} = 2.0\\times10^{-4}\\ \\text{s}^{-1}$. <b>Energy diagram:</b> the backward hill is $50-30 = 20\\ \\text{kJ mol}^{-1}$. <b>Arrhenius:</b> $\\ln\\dfrac{k_{-1}(320)}{k_{-1}(300)} = \\dfrac{20000}{8.314}\\times2.083\\times10^{-4} = 0.501$. The factor is 1.65: $3.30\\times10^{-4}\\ \\text{s}^{-1}$.",
+     "u": "×10⁻⁴ s⁻¹",
+     "tol": 0.03
+    },
+    {
+     "t": "In a solution $\\ce{Ag+}$ is used up by a first order reaction at 298 K. A silver electrode in it is joined to a reference electrode with constant potential. In 40 minutes the potential of the silver electrode falls by 35.4 mV. Find the half-life of $\\ce{Ag+}$ in this reaction. (Use 0.059 V in the Nernst equation.)",
+     "n": 20.1,
+     "k": "40*math.log10(2)/(0.0354/0.059)",
+     "e": "<b>Nernst:</b> $E = E^\\circ+0.059\\log[\\ce{Ag+}]$, so $\\log\\dfrac{[\\ce{Ag+}]_0}{[\\ce{Ag+}]} = \\dfrac{0.0354}{0.059} = 0.600$. <b>First order:</b> one half-life lowers the logarithm by $\\log2 = 0.301$. So 40 minutes are $\\dfrac{0.600}{0.301} = 1.993$ half-lives, and $t_{1/2} = 20.1\\ \\text{min}$. The potential falls evenly with time: it works as a clock.",
+     "u": "min",
+     "tol": 0.2
+    },
+    {
+     "t": "A(g) → 2B(g) is first order. Pure A at 100 mbar is kept in a closed vessel. At 400 K the pressure is 150 mbar after 20 minutes. In a second run at 420 K it is 175 mbar after 20 minutes (also from 100 mbar, measured at 420 K). Find $E_{\\text{a}}$ in kJ/mol. ($R = 8.314\\ \\text{J K}^{-1}\\,\\text{mol}^{-1}$)",
+     "n": 48.4,
+     "k": "8.314*math.log(math.log(100/25)/math.log(100/50))/(1/400-1/420)/1000",
+     "e": "<b>Pressure:</b> $p_t = 100+x$, so $x = 50$ and $x = 75$. A left: 50 and 25 mbar. <b>First order:</b> one half-life against two in the same time, so $\\dfrac{k_{420}}{k_{400}} = 2$. <b>Arrhenius:</b> $E_{\\text{a}} = \\dfrac{8.314\\ln2}{1/400-1/420} = \\dfrac{5.763}{1.190\\times10^{-4}} = 4.84\\times10^4\\ \\text{J mol}^{-1}$.",
+     "u": "kJ/mol",
+     "tol": 0.4
+    },
+    {
+     "t": "A falls apart by first order into B and C at the same time. At 300 K its half-life is 20 minutes, and 75% of the product is B. At 330 K the half-life is 5.0 minutes, and 50% of the product is B. Find the activation energy of A → C in kJ/mol. ($R = 8.314\\ \\text{J K}^{-1}\\,\\text{mol}^{-1}$)",
+     "n": 57.0,
+     "k": "8.314*math.log((0.50/5.0)/(0.25/20))/(1/300-1/330)/1000",
+     "e": "<b>First order:</b> $k_{\\text{total}}$ goes with $1/t_{1/2}$, so it becomes 4 times as large. <b>Two ways at once:</b> the share of C is its part of $k_{\\text{total}}$. It grows from 0.25 to 0.50, so $k_{\\ce{C}}$ becomes $4\\times2 = 8$ times as large. <b>Arrhenius:</b> $E_{\\text{a}} = \\dfrac{8.314\\ln8}{1/300-1/330} = \\dfrac{17.29}{3.030\\times10^{-4}} = 5.70\\times10^4\\ \\text{J mol}^{-1}$. (With the total $k$ alone you would get 38.0, which belongs to neither way.)",
+     "u": "kJ/mol",
+     "tol": 0.4
+    },
+    {
+     "t": "Cane sugar in dilute acid turns into glucose and fructose by pseudo first order. The part of the osmotic pressure that comes from the <b>sugars</b> is 5.0 bar at the start and 8.0 bar after 40 minutes. After how many minutes (from the start) is it 9.5 bar? (Constant temperature, all sugars behave ideally.)",
+     "n": 100.5,
+     "k": "40*math.log(5.0/0.5)/math.log(5.0/2.0)",
+     "e": "<b>Particles:</b> one molecule becomes two, so $\\Pi = 5.0+x$, where $x$ belongs to the sugar that has reacted. After 40 minutes $x = 3.0$, and 2.0 of 5.0 is left. At 9.5 bar $x = 4.5$, and 0.5 of 5.0 is left. <b>First order:</b> $\\dfrac{t}{40} = \\dfrac{\\ln10}{\\ln2.5} = 2.513$, so $t = 100.5\\ \\text{min}$. (10 bar would never quite be reached.)",
+     "u": "min",
+     "tol": 0.8
+    },
+    {
+     "t": "$\\ce{A}\\rightleftharpoons\\ce{B}$ is elementary both ways. $E_{\\text{a}}$ of the forward reaction is $40\\ \\text{kJ mol}^{-1}$, and $\\Delta_rH = -30\\ \\text{kJ mol}^{-1}$. A mixture at equilibrium is heated from 300 K to 310 K. Which statements are right? <b>Tick all that apply.</b>",
+     "o": [
+      "Both rate constants grow.",
+      "$k_{-1}$ grows by a larger factor than $k_1$.",
+      "Just after heating, the backward reaction is faster than the forward one.",
+      "In the new equilibrium there is more B, because $k_1$ has grown."
+     ],
+     "e": "<b>Energy diagram:</b> the backward hill is $40+30 = 70\\ \\text{kJ mol}^{-1}$, higher than 40. <b>Arrhenius:</b> both constants grow, the one with the higher hill more. <b>Equilibrium:</b> before heating both rates were equal, so now the backward one is ahead. $K = \\dfrac{k_1}{k_{-1}}$ falls, and there is <b>less</b> B, as Le Chatelier says for an exothermic reaction.",
+     "m": 3
+    },
+    {
+     "t": "An enzyme follows $-\\dfrac{d[\\ce{S}]}{dt} = \\dfrac{k_2[\\ce{E}]_0[\\ce{S}]}{K_{\\text{M}}+[\\ce{S}]}$ with $[\\ce{E}]_0 = 0.200\\ \\mu\\text{mol L}^{-1}$ and $K_{\\text{M}} = 3.00\\ \\text{mmol L}^{-1}$. At 300 K $k_2 = 50.0\\ \\text{s}^{-1}$, and its activation energy is $50.0\\ \\text{kJ mol}^{-1}$. How many minutes does it take at 310 K to bring $[\\ce{S}]$ from 10.0 to 1.00 $\\text{mmol L}^{-1}$? ($K_{\\text{M}}$ stays the same, and the enzyme isn't damaged. $R = 8.314\\ \\text{J K}^{-1}\\,\\text{mol}^{-1}$)",
+     "n": 13.9,
+     "k": "(3.00*math.log(10.0/1.00)+(10.0-1.00))/(50.0*60*0.200e-3*math.exp(50000/8.314*(1/300-1/310)))",
+     "u": "min",
+     "tol": 0.15,
+     "e": "<b>Arrhenius:</b> $\\ln\\dfrac{k_{310}}{k_{300}} = \\dfrac{50000}{8.314}\\left(\\dfrac1{300}-\\dfrac1{310}\\right) = 0.647$, a factor 1.91, so $k_2 = 95.5\\ \\text{s}^{-1}$. <b>Highest rate:</b> $v = k_2[\\ce{E}]_0 = 95.5\\times0.200 = 19.1\\ \\mu\\text{mol L}^{-1}\\,\\text{s}^{-1}$, or $1.146\\ \\text{mmol L}^{-1}\\,\\text{min}^{-1}$. <b>Integrate</b> $v\\,dt = -\\left(\\dfrac{K_{\\text{M}}}{[\\ce{S}]}+1\\right)d[\\ce{S}]$: the first part goes like first order, $3.00\\ln10.0 = 6.91$, the second like zero order, $10.0-1.00 = 9.00$. Together $15.91 = 1.146\\,t$, so $t = 13.9\\ \\text{min}$."
+    }
+   ]
+  }
+ ]
+}

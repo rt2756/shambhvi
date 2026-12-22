@@ -1,0 +1,384 @@
+{
+ "title": "10. Thermal Properties of Matter",
+ "tests": [
+  {
+   "q": [
+    {
+     "t": "Two bodies touch. What decides which way heat flows between them?",
+     "o": [
+      "Their temperatures",
+      "Their masses",
+      "Their internal energies",
+      "Their specific heats"
+     ],
+     "e": "Heat always flows from the body with the higher temperature to the one with the lower. A spark is hotter than a bathtub of warm water, but it has far less internal energy. Heat still flows from the spark to the water."
+    },
+    {
+     "t": "Write $-23\\ ^\\circ\\text{C}$ in kelvin. Use $T = t_C+273$.",
+     "n": 250,
+     "u": "K",
+     "k": "-23+273",
+     "e": "$T = -23+273 = 250\\ \\text{K}$. A kelvin temperature is never negative."
+    },
+    {
+     "t": "The temperature of a pan rises by $30\\ ^\\circ\\text{C}$. The rise in kelvin is",
+     "o": [
+      "$30\\ \\text{K}$",
+      "$303\\ \\text{K}$",
+      "$243\\ \\text{K}$",
+      "$54\\ \\text{K}$"
+     ],
+     "e": "A step of $1\\ \\text{K}$ is as large as a step of $1\\ ^\\circ\\text{C}$, so a <b>difference</b> is the same number in both. You add 273 only when you change a temperature itself. (The rise is $54$ Fahrenheit degrees.)"
+    },
+    {
+     "t": "A brass rod $2.0\\ \\text{m}$ long is warmed by $50\\ ^\\circ\\text{C}$. By how much does it grow, in mm? ($\\alpha = 1.8\\times10^{-5}\\ \\text{K}^{-1}$)",
+     "n": 1.8,
+     "tol": 0.01,
+     "u": "mm",
+     "k": "1.8e-5*2.0*50*1e3",
+     "e": "$\\Delta L = \\alpha L\\,\\Delta T = 1.8\\times10^{-5}\\times2.0\\times50 = 1.8\\times10^{-3}\\ \\text{m} = 1.8\\ \\text{mm}$."
+    },
+    {
+     "t": "A steel plate with a round hole is heated evenly. The hole",
+     "o": [
+      "gets larger",
+      "gets smaller",
+      "keeps its size",
+      "gets larger only if it is in the middle"
+     ],
+     "e": "Every length in the plate grows by the same factor, like in an enlarged photo. The hole grows as if it were filled with steel."
+    },
+    {
+     "t": "How much heat warms $0.50\\ \\text{kg}$ of aluminium by $40\\ ^\\circ\\text{C}$? Give it in kJ. ($s = 900\\ \\text{J kg}^{-1}\\ \\text{K}^{-1}$)",
+     "n": 18,
+     "u": "kJ",
+     "k": "0.50*900*40/1e3",
+     "e": "$Q = ms\\,\\Delta T = 0.50\\times900\\times40 = 1.8\\times10^4\\ \\text{J} = 18\\ \\text{kJ}$."
+    },
+    {
+     "t": "At which temperature does a kilogram of water take up the least space?",
+     "o": [
+      "$4\\ ^\\circ\\text{C}$",
+      "$0\\ ^\\circ\\text{C}$",
+      "$-4\\ ^\\circ\\text{C}$",
+      "$100\\ ^\\circ\\text{C}$"
+     ],
+     "e": "Water shrinks when it is warmed from $0\\ ^\\circ\\text{C}$ to $4\\ ^\\circ\\text{C}$, and expands above that. So it is densest at $4\\ ^\\circ\\text{C}$. That is why lakes freeze from the top."
+    },
+    {
+     "t": "Water boils steadily on a stove. Its temperature doesn't rise, although heat goes in. Where does the energy go?",
+     "o": [
+      "Into pulling the molecules apart",
+      "Into making the molecules faster",
+      "Into raising the boiling point",
+      "It is lost"
+     ],
+     "e": "During a change of state the potential energy of the molecules grows. Their average kinetic energy, and so the temperature, stays the same. (A small part also pushes back the air to make room for the steam.)"
+    },
+    {
+     "t": "How much heat melts $0.20\\ \\text{kg}$ of ice at $0\\ ^\\circ\\text{C}$? Give it in kJ. ($L_f = 3.33\\times10^5\\ \\text{J kg}^{-1}$)",
+     "n": 66.6,
+     "tol": 0.2,
+     "u": "kJ",
+     "k": "0.20*3.33e5/1e3",
+     "e": "$Q = mL_f = 0.20\\times3.33\\times10^5 = 6.66\\times10^4\\ \\text{J} = 66.6\\ \\text{kJ}$."
+    },
+    {
+     "t": "Which way of carrying heat works through empty space?",
+     "o": [
+      "Radiation",
+      "Conduction",
+      "Convection",
+      "None of them"
+     ],
+     "e": "Conduction needs molecules that hit each other, and convection needs a fluid that moves. Radiation is carried by electromagnetic waves. The sun warms us in this way."
+    }
+   ]
+  },
+  {
+   "q": [
+    {
+     "t": "$0.50\\ \\text{kg}$ of a solid is heated and melts. The graph shows its temperature against the heat it has taken in. What is its latent heat of fusion, in $\\text{kJ kg}^{-1}$?",
+     "n": 120,
+     "u": "kJ/kg",
+     "k": "(75-15)/0.50",
+     "e": "It melts on the level part, from $15$ to $75\\ \\text{kJ}$. That is $60\\ \\text{kJ}$ for $0.50\\ \\text{kg}$: $L_f = \\dfrac{60}{0.50} = 120\\ \\text{kJ kg}^{-1}$.",
+     "img": "assets/img/class11/physics/10/test_heating.svg",
+     "alt": "Temperature against heat: from 20 to 80 degrees Celsius for the first 15 kJ, level at 80 degrees up to 75 kJ, then up to 140 degrees at 105 kJ"
+    },
+    {
+     "t": "The graph shows the temperature of a solid that is heated, melts, and is heated further as a liquid. The specific heats of the solid and of the liquid are in the ratio",
+     "o": [
+      "1 : 2",
+      "2 : 1",
+      "1 : 1",
+      "1 : 4"
+     ],
+     "e": "Both parts climb by $60\\ ^\\circ\\text{C}$. The solid needs $15\\ \\text{kJ}$ for it, the liquid $105-75 = 30\\ \\text{kJ}$. The masses are equal, so the ratio is $15:30 = 1:2$. The steeper line has the smaller specific heat.",
+     "img": "assets/img/class11/physics/10/test_heating.svg",
+     "alt": "Temperature against heat: from 20 to 80 degrees Celsius for the first 15 kJ, level at 80 degrees up to 75 kJ, then up to 140 degrees at 105 kJ"
+    },
+    {
+     "t": "A wall has two layers. One has the thickness $d$ and the conductivity $K$, the other $2d$ and $4K$. The outer faces are kept at $40\\ ^\\circ\\text{C}$ and $10\\ ^\\circ\\text{C}$. What is the temperature $T$ between the layers, in $^\\circ\\text{C}$?",
+     "n": 20,
+     "u": "°C",
+     "k": "40-30*1/(1+2/4)",
+     "e": "The same heat current flows through both layers: $\\dfrac{K(40-T)}{d} = \\dfrac{4K(T-10)}{2d}$. So $40-T = 2(T-10)$ and $T = 20\\ ^\\circ\\text{C}$. The first layer resists twice as much, so it has twice the drop.",
+     "img": "assets/img/class11/physics/10/test_slab.svg",
+     "alt": "Two layers side by side: thickness d with conductivity K, and thickness 2d with conductivity 4K; the outer faces are at 40 and 10 degrees Celsius, the face between them at T"
+    },
+    {
+     "t": "$0.30\\ \\text{kg}$ of water at $80\\ ^\\circ\\text{C}$ is mixed with $0.20\\ \\text{kg}$ of water at $30\\ ^\\circ\\text{C}$. What is the final temperature, in $^\\circ\\text{C}$? Neglect losses.",
+     "n": 60,
+     "u": "°C",
+     "k": "(0.30*80+0.20*30)/0.50",
+     "e": "Heat lost = heat gained: $0.30(80-t) = 0.20(t-30)$. So $24+6 = 0.50t$ and $t = 60\\ ^\\circ\\text{C}$. The specific heat cancels."
+    },
+    {
+     "t": "A black body is heated from $300\\ \\text{K}$ to $600\\ \\text{K}$. The energy that it sends out each second becomes",
+     "o": [
+      "16 times as large",
+      "2 times as large",
+      "4 times as large",
+      "8 times as large"
+     ],
+     "e": "Stefan's law: $H = \\sigma AT^4$. Twice the kelvin temperature gives $2^4 = 16$ times the power."
+    },
+    {
+     "t": "The radiation of a hot plate is strongest at the wavelength $5.8\\ \\mu\\text{m}$. Treat it as a black body. What is its temperature in kelvin? ($\\lambda_mT = 2.9\\times10^{-3}\\ \\text{m K}$)",
+     "n": 500,
+     "u": "K",
+     "k": "2.9e-3/5.8e-6",
+     "e": "$T = \\dfrac{2.9\\times10^{-3}}{5.8\\times10^{-6}} = 500\\ \\text{K}$. It doesn't glow yet: this is infrared."
+    },
+    {
+     "t": "On a sunny day by the sea a cool wind blows from the sea to the land. What is the main reason?",
+     "o": [
+      "Water has a larger specific heat, so the land gets hotter",
+      "The sea reflects no sunlight",
+      "Air conducts heat well",
+      "Warm air sinks over the land"
+     ],
+     "e": "The land warms up faster. The air over it gets warm, expands and rises, and cooler air streams in from the sea. By night the land cools faster, and the wind turns round."
+    },
+    {
+     "t": "Newton's law of cooling is a good description when",
+     "o": [
+      "the body is only a little warmer than its surroundings",
+      "the body is in a vacuum at a very high temperature",
+      "the body is melting",
+      "the surroundings warm up together with the body"
+     ],
+     "e": "The law says that the loss is proportional to the difference. For large differences radiation, which goes with $T^4$, grows faster. The surroundings must also keep their temperature."
+    },
+    {
+     "t": "What is the coefficient of volume expansion of an ideal gas at $127\\ ^\\circ\\text{C}$ and constant pressure? Give it in units of $10^{-3}\\ \\text{K}^{-1}$. (Use $T = t_C+273$.)",
+     "n": 2.5,
+     "tol": 0.01,
+     "u": "× 10⁻³ K⁻¹",
+     "k": "1/(127+273)*1e3",
+     "e": "At constant pressure $\\alpha_V = \\dfrac{1}{T}$ with $T$ in kelvin: $\\dfrac{1}{400} = 2.5\\times10^{-3}\\ \\text{K}^{-1}$."
+    },
+    {
+     "t": "Two steel rails of the same cross-section, one twice as long as the other, are clamped at both ends and warmed by the same amount. Compare the thermal stresses.",
+     "o": [
+      "They are equal",
+      "The longer rail has twice the stress",
+      "The longer rail has half the stress",
+      "The longer rail has 4 times the stress"
+     ],
+     "e": "The longer rail wants to grow twice as much, but it is also twice as long. The strain is $\\alpha\\,\\Delta T$ in both, and the stress is $Y\\alpha\\,\\Delta T$. The length cancels."
+    }
+   ]
+  },
+  {
+   "q": [
+    {
+     "t": "$0.20\\ \\text{kg}$ of ice at $0\\ ^\\circ\\text{C}$ is put into $0.30\\ \\text{kg}$ of water at $40\\ ^\\circ\\text{C}$. No heat gets in or out. How many grams of ice are left in the end? Give a whole number. ($s = 4186\\ \\text{J kg}^{-1}\\ \\text{K}^{-1}$, $L_f = 3.33\\times10^5\\ \\text{J kg}^{-1}$)",
+     "n": 49,
+     "tol": 0.6,
+     "u": "g",
+     "k": "(0.20-0.30*4186*40/3.33e5)*1e3",
+     "e": "The water can give at most $0.30\\times4186\\times40 = 5.02\\times10^4\\ \\text{J}$. To melt all the ice needs $6.66\\times10^4\\ \\text{J}$, so it doesn't all melt, and the end is at $0\\ ^\\circ\\text{C}$. Melted: $\\dfrac{5.02\\times10^4}{3.33\\times10^5} = 0.151\\ \\text{kg}$. Left: $49\\ \\text{g}$."
+    },
+    {
+     "t": "Three equal copper rods meet at J. Their far ends are kept at $100\\ ^\\circ\\text{C}$, $20\\ ^\\circ\\text{C}$ and $0\\ ^\\circ\\text{C}$. The sides are wrapped. What is the temperature at J in the steady state, in $^\\circ\\text{C}$?",
+     "n": 40,
+     "u": "°C",
+     "k": "(100+20+0)/3",
+     "e": "What flows in at J flows out again: $(100-t) = (t-20)+(t-0)$, so $3t = 120$ and $t = 40\\ ^\\circ\\text{C}$. The factor $\\dfrac{KA}{L}$ is the same for all and cancels.",
+     "img": "assets/img/class11/physics/10/test_junction.svg",
+     "alt": "Three equal rods meet at the point J; their far ends are at 100, 20 and 0 degrees Celsius"
+    },
+    {
+     "t": "The graph shows the radiation of two black bodies A and B of the same size. The energies that they send out each second are in the ratio",
+     "o": [
+      "81 : 16",
+      "3 : 2",
+      "9 : 4",
+      "16 : 81"
+     ],
+     "e": "Wien: $T\\propto\\dfrac{1}{\\lambda_m}$, so $\\dfrac{T_A}{T_B} = \\dfrac{1.5}{1.0} = \\dfrac{3}{2}$. Stefan: $H\\propto T^4$, so the ratio is $\\left(\\dfrac{3}{2}\\right)^4 = \\dfrac{81}{16}$.",
+     "img": "assets/img/class11/physics/10/test_peaks.svg",
+     "alt": "Two curves of radiated energy against wavelength: A is high with its top at 1.0 micrometre, B is low with its top at 1.5 micrometres"
+    },
+    {
+     "t": "A clock has a pendulum with a brass rod. It is right at $20\\ ^\\circ\\text{C}$. How many seconds does it lose in a day at $35\\ ^\\circ\\text{C}$? Give one decimal place. ($\\alpha = 1.8\\times10^{-5}\\ \\text{K}^{-1}$)",
+     "n": 11.7,
+     "tol": 0.1,
+     "u": "s",
+     "k": "0.5*1.8e-5*15*86400",
+     "e": "The period goes with $\\sqrt{l}$, so it grows by the fraction $\\tfrac{1}{2}\\alpha\\,\\Delta T = 1.35\\times10^{-4}$. In a day: $1.35\\times10^{-4}\\times86400 = 11.7\\ \\text{s}$."
+    },
+    {
+     "t": "The air over a pond stays at $-8\\ ^\\circ\\text{C}$, and the water is at $0\\ ^\\circ\\text{C}$. The first $5\\ \\text{cm}$ of ice form in the time $t$. How long does the ice then take to grow from $5\\ \\text{cm}$ to $15\\ \\text{cm}$?",
+     "o": [
+      "$8t$",
+      "$2t$",
+      "$9t$",
+      "$3t$"
+     ],
+     "e": "The time from the start goes with the square of the thickness. For $15\\ \\text{cm}$ it is $3^2t = 9t$ in all. So from $5\\ \\text{cm}$ to $15\\ \\text{cm}$ it takes $9t-t = 8t$."
+    },
+    {
+     "t": "A <b>uniform</b> metal bar with wrapped sides joins a hot body and a cold body. It has reached the steady state. Which are true? Tick all.",
+     "o": [
+      "The temperature at each place stays constant in time.",
+      "The same heat flows through every cross-section each second.",
+      "The temperature falls evenly along the bar.",
+      "The whole bar has the same temperature."
+     ],
+     "e": "Steady means that nothing changes in <b>time</b>. The temperature still changes from place to place, or no heat would flow. No heat piles up, so the current is the same everywhere. The bar is uniform, so this makes the fall even.",
+     "m": 3
+    },
+    {
+     "t": "A body cools from $70\\ ^\\circ\\text{C}$ to $50\\ ^\\circ\\text{C}$ in $10\\ \\text{min}$. The surroundings are at $30\\ ^\\circ\\text{C}$. Newton's law holds exactly. How many more minutes does it take to reach $40\\ ^\\circ\\text{C}$?",
+     "n": 10,
+     "u": "min",
+     "k": "10*math.log(20/10)/math.log(40/20)",
+     "e": "Work with the difference from the surroundings: it falls from $40$ to $20$, by a half, in $10\\ \\text{min}$. From $20$ to $10$ is a half again, so it takes another $10\\ \\text{min}$."
+    },
+    {
+     "t": "A glass bottle of $500\\ \\text{cm}^3$ is completely full of ethanol. Both get $20\\ ^\\circ\\text{C}$ warmer. How many $\\text{cm}^3$ run over? Give two decimal places. ($\\alpha_V$: ethanol $110\\times10^{-5}$, glass $2.5\\times10^{-5}\\ \\text{K}^{-1}$)",
+     "n": 10.75,
+     "tol": 0.06,
+     "u": "cm³",
+     "k": "500*(110-2.5)*1e-5*20",
+     "e": "The bottle grows too, as if it were solid glass. So $500\\times(110-2.5)\\times10^{-5}\\times20 = 10.75\\ \\text{cm}^3$ run over."
+    },
+    {
+     "t": "A bimetal strip, straight when cold, bends to the radius $R$ when it gets warmer by $\\Delta T$. Another one is made of the same metals, with each layer half as thick. It gets warmer by $2\\,\\Delta T$. Its radius is about",
+     "o": [
+      "$\\dfrac{R}{4}$",
+      "$R$",
+      "$\\dfrac{R}{2}$",
+      "$4R$"
+     ],
+     "e": "$R = \\dfrac{d}{(\\alpha_1-\\alpha_2)\\,\\Delta T}$. Half the thickness and twice the temperature rise give $\\dfrac{1/2}{2} = \\dfrac{1}{4}$ of the radius: the thin strip bends more."
+    },
+    {
+     "t": "Two copper balls have the same outer radius and the same kind of surface. One is solid, the other hollow. Both are heated to the same temperature and hang in the same cool room. At the start",
+     "o": [
+      "both lose heat equally fast, but the hollow one gets colder faster",
+      "the solid one loses heat faster and gets colder faster",
+      "both lose heat equally fast and get colder equally fast",
+      "the hollow one loses heat faster, but both get colder equally fast"
+     ],
+     "e": "The heat lost each second depends on the surface and the temperature, and these are equal. The fall of temperature is $\\dfrac{H}{ms}$. The hollow ball has the smaller mass, so its temperature falls faster."
+    }
+   ]
+  },
+  {
+   "q": [
+    {
+     "t": "<b>(Advanced)</b> A steel rod and a brass rod have the same length and the same cross-section. They are joined end to end and just fit between two rigid walls at $20\\ ^\\circ\\text{C}$. Now the wall at the steel end is kept at $110\\ ^\\circ\\text{C}$ and the wall at the brass end at $20\\ ^\\circ\\text{C}$. The sides are wrapped, and the rods don't bend. What is the stress in the rods in the steady state, in MPa? (Steel: $K = 50\\ \\text{W m}^{-1}\\ \\text{K}^{-1}$, $\\alpha = 1.2\\times10^{-5}\\ \\text{K}^{-1}$, $Y = 2.0\\times10^{11}\\ \\text{N m}^{-2}$. Brass: $K = 100$, $\\alpha = 1.8\\times10^{-5}$, $Y = 1.0\\times10^{11}$ in the same units.)",
+     "n": 66,
+     "tol": 0.7,
+     "u": "MPa",
+     "k": "(1.2e-5*60+1.8e-5*15)/(1/2.0e11+1/1.0e11)/1e6",
+     "e": "Conduction: the same heat flows through both, and brass conducts twice as well, so its drop is half as large: $60\\ \\text{K}$ in the steel and $30\\ \\text{K}$ in the brass. The joint is at $50\\ ^\\circ\\text{C}$. The temperature falls evenly in each rod, so on average the steel is $60\\ \\text{K}$ warmer than at the start and the brass $15\\ \\text{K}$. The stress $p$ is the same in both, and the total length can't change: $\\alpha_s\\times60+\\alpha_b\\times15 = p\\left(\\dfrac{1}{Y_s}+\\dfrac{1}{Y_b}\\right)$. So $p = \\dfrac{99\\times10^{-5}}{1.5\\times10^{-11}} = 6.6\\times10^7\\ \\text{Pa} = 66\\ \\text{MPa}$."
+    },
+    {
+     "t": "<b>(Advanced)</b> A wrapped rod joins steam at $100\\ ^\\circ\\text{C}$ to melting ice at $0\\ ^\\circ\\text{C}$. Then one end of a second, equal rod is joined to its middle, and the other end of that rod is put into another vessel with melting ice. Steady state is reached again. Which are true? Tick all.",
+     "o": [
+      "The middle of the first rod is now at $40\\ ^\\circ\\text{C}$.",
+      "Steam condenses $1.2$ times as fast as before.",
+      "The ice at the end of the first rod now melts more slowly than before.",
+      "In each minute, the mass of steam that condenses equals the mass of ice that melts in both vessels."
+     ],
+     "e": "Let $k$ be the heat current in one whole rod for each kelvin. Half a rod carries $2k$. At the middle, heat in = heat out: $2k(100-t) = 2kt+kt$, so $t = 40\\ ^\\circ\\text{C}$. From the steam: $2k\\times60 = 120k$, before it was $100k$, so $1.2$ times. Into the first ice: $2k\\times40 = 80k$, less than $100k$. The <b>heat</b> given by the steam equals the heat taken by all the ice, but $L_v$ is about $7$ times $L_f$. So about $7$ times as much ice melts as steam condenses.",
+     "m": 3
+    },
+    {
+     "t": "<b>(Advanced)</b> Which heater power keeps the ball at $400\\ \\text{K}$, in watts? Give a whole number.",
+     "n": 125,
+     "tol": 0.8,
+     "u": "W",
+     "k": "5.67e-8*4*math.pi*0.10**2*(400**4-300**4)",
+     "e": "There is no air, so only radiation counts: $H = \\sigma4\\pi r^2(T^4-T_0^4) = 5.67\\times10^{-8}\\times0.1257\\times(2.56-0.81)\\times10^{10} = 125\\ \\text{W}$.",
+     "p": "A black ball with a radius of $10\\ \\text{cm}$ hangs in an empty (evacuated) box whose <b>black</b> walls are kept at $300\\ \\text{K}$. A small heater is inside the ball. The ball has the heat capacity $1.5\\ \\text{kJ K}^{-1}$ and always the same temperature everywhere. ($\\sigma = 5.67\\times10^{-8}\\ \\text{W m}^{-2}\\ \\text{K}^{-4}$)",
+     "pn": 3
+    },
+    {
+     "t": "<b>(Advanced)</b> The heater is switched off when the ball is at $400\\ \\text{K}$. How fast does its temperature fall at first, in kelvin <b>per minute</b>? Give one decimal place.",
+     "n": 5.0,
+     "tol": 0.06,
+     "u": "K/min",
+     "k": "5.67e-8*4*math.pi*0.10**2*(400**4-300**4)/1500*60",
+     "e": "At this moment it still loses $125\\ \\text{W}$. So $\\dfrac{dT}{dt} = \\dfrac{125}{1500} = 0.083\\ \\text{K s}^{-1} = 5.0\\ \\text{K}$ in each minute."
+    },
+    {
+     "t": "<b>(Advanced)</b> Now the ball is at $300\\ \\text{K}$ like the walls. The heater is switched on and stays at a constant $0.50\\ \\text{W}$. After how many minutes has the ball made half of its whole rise in temperature? Give one decimal place. ($\\ln2 = 0.693$)",
+     "n": 22.5,
+     "tol": 0.3,
+     "u": "min",
+     "k": "1500*math.log(2)/(4*5.67e-8*4*math.pi*0.10**2*300**3)/60",
+     "e": "The rise $\\theta$ stays small, so $T^4-T_0^4\\approx4T_0^3\\,\\theta$. The ball loses $k\\theta$ with $k = 4\\sigma AT_0^3 = 4\\times5.67\\times10^{-8}\\times0.1257\\times2.7\\times10^7 = 0.770\\ \\text{W K}^{-1}$. In the end $k\\theta_1 = 0.50\\ \\text{W}$, so the whole rise is $\\theta_1 = 0.65\\ \\text{K}$: small, as we assumed. On the way $C\\dfrac{d\\theta}{dt} = k(\\theta_1-\\theta)$. So the part that is still <b>missing</b> shrinks like $e^{-kt/C}$, just as in Newton's law of cooling. It is halved after $t = \\dfrac{C\\ln2}{k} = \\dfrac{1500\\times0.693}{0.770} = 1350\\ \\text{s} = 22.5\\ \\text{min}$."
+    },
+    {
+     "t": "<b>(Advanced)</b> A copper block with the heat capacity $386\\ \\text{J K}^{-1}$ is at $100\\ ^\\circ\\text{C}$. A wrapped rod with the thermal resistance $2.0\\ \\text{K W}^{-1}$ joins it to a large lump of ice at $0\\ ^\\circ\\text{C}$. The block loses heat only through the rod, and the heat capacity of the rod is negligible. How many grams of ice have melted after $535\\ \\text{s}$? Give a whole number. ($L_f = 3.33\\times10^5\\ \\text{J kg}^{-1}$, $\\ln2 = 0.693$)",
+     "n": 58,
+     "tol": 0.6,
+     "u": "g",
+     "k": "386*100*(1-math.exp(-535/(2.0*386)))/3.33e5*1e3",
+     "e": "The block at $\\theta$ (in $^\\circ\\text{C}$) loses $\\dfrac{\\theta}{R}$ each second: $-S\\dfrac{d\\theta}{dt} = \\dfrac{\\theta}{R}$. So $\\theta = 100\\,e^{-t/(RS)}$ with $RS = 2.0\\times386 = 772\\ \\text{s}$. It falls to a half in $0.693\\times772 = 535\\ \\text{s}$, so the block is now at $50\\ ^\\circ\\text{C}$. It has given off $386\\times50 = 1.93\\times10^4\\ \\text{J}$, and this has melted $\\dfrac{1.93\\times10^4}{3.33\\times10^5} = 0.058\\ \\text{kg} = 58\\ \\text{g}$."
+    },
+    {
+     "t": "<b>(Advanced)</b> A clock has a pendulum with a brass rod and is right at $20\\ ^\\circ\\text{C}$. It stands in a hall at $40\\ ^\\circ\\text{C}$ when the heating is switched off. The air outside stays at $20\\ ^\\circ\\text{C}$, and by Newton's law the difference between hall and outside halves every $5.0$ hours. The rod always has the temperature of the hall. How many seconds does the clock lose altogether from this moment on? Give one decimal place. ($\\alpha = 1.8\\times10^{-5}\\ \\text{K}^{-1}$, $\\ln2 = 0.693$)",
+     "n": 4.7,
+     "tol": 0.06,
+     "u": "s",
+     "k": "0.5*1.8e-5*20*5*3600/math.log(2)",
+     "e": "In a short time $dt$ the clock loses $\\tfrac{1}{2}\\alpha\\,\\theta\\,dt$, where $\\theta$ is how much too warm it is. Here $\\theta = 20\\,e^{-Kt}$ with $K = \\dfrac{0.693}{5.0\\times3600} = 3.85\\times10^{-5}\\ \\text{s}^{-1}$. Added up over all time: $\\displaystyle\\int_0^\\infty20\\,e^{-Kt}\\,dt = \\dfrac{20}{K} = 5.19\\times10^5\\ \\text{K s}$. So it loses $\\tfrac{1}{2}\\times1.8\\times10^{-5}\\times5.19\\times10^5 = 4.7\\ \\text{s}$. The loss stays finite, although the cooling never quite ends."
+    },
+    {
+     "t": "<b>(Advanced)</b> A pond has $5.0\\ \\text{cm}$ of ice, and $2.0\\ \\text{cm}$ of snow lies on the ice. The top of the snow is kept at $-10\\ ^\\circ\\text{C}$, and the water under the ice is at $0\\ ^\\circ\\text{C}$. The snow layer doesn't change. Neglect the heat that is needed to cool the ice and the snow. Which are true? Tick all. (Ice: $K = 1.6\\ \\text{W m}^{-1}\\ \\text{K}^{-1}$, $\\rho = 917\\ \\text{kg m}^{-3}$, $L_f = 3.33\\times10^5\\ \\text{J kg}^{-1}$. Snow: $K = 0.10\\ \\text{W m}^{-1}\\ \\text{K}^{-1}$)",
+     "o": [
+      "The ice needs about $105$ hours to grow to $10\\ \\text{cm}$.",
+      "Without the snow, the same growth would take less than a day.",
+      "When the ice is $10\\ \\text{cm}$ thick, its top is at about $-2.4\\ ^\\circ\\text{C}$.",
+      "The top of the ice stays at the same temperature while the ice grows."
+     ],
+     "e": "Take $1\\ \\text{m}^2$. The two layers are in series. Snow: $R_s = \\dfrac{0.020}{0.10} = 0.20\\ \\text{K W}^{-1}$. Ice of thickness $x$: $\\dfrac{x}{1.6}$. The heat of freezing must pass through both: $\\rho L_f\\dfrac{dx}{dt} = \\dfrac{10}{R_s+x/1.6}$. So $t = \\dfrac{\\rho L_f}{10}\\left[R_s(x_2-x_1)+\\dfrac{x_2^2-x_1^2}{2\\times1.6}\\right] = 3.05\\times10^7\\times(0.0100+0.00234) = 3.8\\times10^5\\ \\text{s}\\approx105\\ \\text{h}$. Without snow only the second term is left: $7.2\\times10^4\\ \\text{s}\\approx20\\ \\text{h}$. The temperature drops share like the resistances. At $10\\ \\text{cm}$ the ice has $0.0625$ of $0.2625$, so its top is at $-2.4\\ ^\\circ\\text{C}$. At $5\\ \\text{cm}$ it was at $-1.4\\ ^\\circ\\text{C}$: it gets colder as the ice grows.",
+     "m": 3
+    },
+    {
+     "t": "<b>(Advanced)</b> A thin metal disc floats in space, far from other bodies. One face is black. The other is shiny, with the absorptive power $0.25$ at all wavelengths. Sunlight of $1000\\ \\text{W m}^{-2}$ falls straight on the black face, and the disc reaches a steady temperature, the same everywhere. Then it is turned round, so that the light falls straight on the shiny face. By how many kelvin is the new steady temperature lower? Give a whole number. ($\\sigma = 5.67\\times10^{-8}\\ \\text{W m}^{-2}\\ \\text{K}^{-4}$. Neglect radiation from other bodies.)",
+     "n": 101,
+     "tol": 1,
+     "u": "K",
+     "k": "(1000/(1.25*5.67e-8))**0.25-(250/(1.25*5.67e-8))**0.25",
+     "e": "By Kirchhoff's law the shiny face also has the emissivity $0.25$. <b>Both</b> faces radiate all the time, together $(1+0.25)\\sigma T^4$ for each square metre. Black face to the sun: $1000 = 1.25\\,\\sigma T_1^4$, so $T_1 = 345\\ \\text{K}$. Shiny face to the sun: only $250 = 1.25\\,\\sigma T_2^4$, so $T_2 = \\dfrac{T_1}{4^{1/4}} = \\dfrac{T_1}{\\sqrt{2}} = 244\\ \\text{K}$. The difference is $101\\ \\text{K}$."
+    },
+    {
+     "t": "<b>(Advanced)</b> A constant-volume gas thermometer shows $1.00\\times10^4\\ \\text{Pa}$ at the triple point of water ($273.16\\ \\text{K}$) and $4.50\\times10^4\\ \\text{Pa}$ inside a closed furnace. The gas is ideal. The furnace walls are $10\\ \\text{cm}$ thick, have the area $0.50\\ \\text{m}^2$ and conduct with $K = 0.15\\ \\text{W m}^{-1}\\ \\text{K}^{-1}$. Their outer faces and the large room are at $300\\ \\text{K}$. In the wall there is one small hole of $10\\ \\text{cm}^2$. Which heater power, in watts, keeps the furnace at this temperature? Treat the walls as a flat slab, and neglect air that flows through the hole and heat that the hole's sides take in. ($\\sigma = 5.67\\times10^{-8}\\ \\text{W m}^{-2}\\ \\text{K}^{-4}$)",
+     "n": 826,
+     "tol": 4,
+     "u": "W",
+     "k": "5.67e-8*1.0e-3*((273.16*4.5)**4-300**4)+0.15*0.50*(273.16*4.5-300)/0.10",
+     "e": "At constant volume $T\\propto P$: $T = 273.16\\times4.50 = 1229\\ \\text{K}$. Through the walls: $\\dfrac{KA\\,\\Delta T}{L} = \\dfrac{0.15\\times0.50\\times929}{0.10} = 697\\ \\text{W}$. A small hole in a hot closed space is a black body, whatever the walls are made of: what goes in hardly ever comes out. Through the hole: $\\sigma A(T^4-T_0^4) = 5.67\\times10^{-8}\\times1.0\\times10^{-3}\\times(2.283-0.008)\\times10^{12} = 129\\ \\text{W}$. In the steady state the heater gives both: $697+129 = 826\\ \\text{W}$."
+    }
+   ]
+  }
+ ]
+}

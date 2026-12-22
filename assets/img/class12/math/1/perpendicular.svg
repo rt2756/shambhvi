@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 293 156" width="293" height="156" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<g transform="translate(10.0,10.0)">
+<line x1="8.8" y1="70.4" x2="255.2" y2="70.4" stroke="#1565c0" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="70.4" y1="127.6" x2="70.4" y2="13.2" stroke="#263238" stroke-width="2.6" stroke-linecap="round"/>
+<polyline points="70.4,60.4 80.4,60.4 80.4,70.4" fill="none" stroke="#263238" stroke-width="1.4"/>
+<line x1="193.6" y1="127.6" x2="193.6" y2="13.2" stroke="#263238" stroke-width="2.6" stroke-linecap="round"/>
+<polyline points="193.6,60.4 203.6,60.4 203.6,70.4" fill="none" stroke="#263238" stroke-width="1.4"/>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="77.4" y="18.4" font-size="15" fill="#263238" text-anchor="start" xml:space="preserve"><tspan font-family="Times New Roman, Times, serif" font-size="16.8" font-style="italic">L</tspan><tspan font-size="10.8" font-family="Times New Roman, Times, serif" dy="3.0">1</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="200.6" y="18.4" font-size="15" fill="#263238" text-anchor="start" xml:space="preserve"><tspan font-family="Times New Roman, Times, serif" font-size="16.8" font-style="italic">L</tspan><tspan font-size="10.8" font-family="Times New Roman, Times, serif" dy="3.0">3</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="255.2" y="59.3" font-size="15" fill="#1565c0" text-anchor="middle" xml:space="preserve"><tspan font-family="Times New Roman, Times, serif" font-size="16.8" font-style="italic">L</tspan><tspan font-size="10.8" font-family="Times New Roman, Times, serif" dy="3.0">2</tspan></text>
+</g>
+</svg>

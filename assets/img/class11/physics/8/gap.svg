@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 368 127" width="368" height="127" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<line x1="19.1" y1="20.2" x2="19.1" y2="110.2" stroke="#263238" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="19.1" y1="30.2" x2="12.0" y2="23.1" stroke="#78909c" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="19.1" y1="42.2" x2="12.0" y2="35.1" stroke="#78909c" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="19.1" y1="54.2" x2="12.0" y2="47.1" stroke="#78909c" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="19.1" y1="66.2" x2="12.0" y2="59.1" stroke="#78909c" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="19.1" y1="78.2" x2="12.0" y2="71.1" stroke="#78909c" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="19.1" y1="90.2" x2="12.0" y2="83.1" stroke="#78909c" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="19.1" y1="102.2" x2="12.0" y2="95.1" stroke="#78909c" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="349.1" y1="110.2" x2="349.1" y2="20.2" stroke="#263238" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="349.1" y1="100.2" x2="356.1" y2="107.3" stroke="#78909c" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="349.1" y1="88.2" x2="356.1" y2="95.3" stroke="#78909c" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="349.1" y1="76.2" x2="356.1" y2="83.3" stroke="#78909c" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="349.1" y1="64.2" x2="356.1" y2="71.3" stroke="#78909c" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="349.1" y1="52.2" x2="356.1" y2="59.3" stroke="#78909c" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="349.1" y1="40.2" x2="356.1" y2="47.3" stroke="#78909c" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="349.1" y1="28.2" x2="356.1" y2="35.3" stroke="#78909c" stroke-width="1.2" stroke-linecap="round"/>
+<polygon points="19.1,80.2 309.1,80.2 309.1,52.2 19.1,52.2" fill="#ffe0b2" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="164.1" y="72.2" font-size="17" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>steel rod, 1.000 m</tspan></text>
+<line x1="309.1" y1="36.2" x2="343.5" y2="36.2" stroke="#78909c" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="349.1,36.2 342.1,33.3 342.1,39.1" fill="#78909c"/>
+<line x1="349.1" y1="36.2" x2="314.7" y2="36.2" stroke="#78909c" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="309.1,36.2 316.1,39.1 316.1,33.3" fill="#78909c"/>
+<text x="329.1" y="28.1" font-size="17" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>gap</tspan></text>
+<text x="184.1" y="111.5" font-size="15" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>gap 0.50 mm (drawn much too wide)</tspan></text>
+</svg>

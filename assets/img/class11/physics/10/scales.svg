@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 543 339" width="543" height="339" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<polygon points="144.0,302.0 154.0,302.0 154.0,70.6 144.0,70.6" fill="#ef9a9a" fill-opacity="1"/>
+<polyline points="144.0,306.0 144.0,41.6 154.0,41.6 154.0,306.0" fill="none" stroke="#78909c" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="149.0" cy="314.0" r="13" fill="#ef9a9a" stroke="#78909c" stroke-width="2"/>
+<text x="149.0" y="27.2" font-size="16" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>kelvin, K</tspan></text>
+<line x1="154.0" y1="302.0" x2="165.0" y2="302.0" stroke="#263238" stroke-width="1.8" stroke-linecap="round"/>
+<text x="171.0" y="307.6" font-size="16" fill="#263238" text-anchor="start" xml:space="preserve"><tspan>0</tspan></text>
+<line x1="154.0" y1="132.6" x2="165.0" y2="132.6" stroke="#263238" stroke-width="1.8" stroke-linecap="round"/>
+<text x="171.0" y="138.2" font-size="16" fill="#263238" text-anchor="start" xml:space="preserve"><tspan>273.15</tspan></text>
+<line x1="154.0" y1="70.6" x2="165.0" y2="70.6" stroke="#263238" stroke-width="1.8" stroke-linecap="round"/>
+<text x="171.0" y="76.2" font-size="16" fill="#263238" text-anchor="start" xml:space="preserve"><tspan>373.15</tspan></text>
+<polygon points="294.0,302.0 304.0,302.0 304.0,70.6 294.0,70.6" fill="#ef9a9a" fill-opacity="1"/>
+<polyline points="294.0,306.0 294.0,41.6 304.0,41.6 304.0,306.0" fill="none" stroke="#78909c" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="299.0" cy="314.0" r="13" fill="#ef9a9a" stroke="#78909c" stroke-width="2"/>
+<text x="299.0" y="27.2" font-size="16" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>Celsius, °C</tspan></text>
+<line x1="304.0" y1="302.0" x2="315.0" y2="302.0" stroke="#263238" stroke-width="1.8" stroke-linecap="round"/>
+<text x="321.0" y="307.6" font-size="16" fill="#263238" text-anchor="start" xml:space="preserve"><tspan>−273.15</tspan></text>
+<line x1="304.0" y1="132.6" x2="315.0" y2="132.6" stroke="#263238" stroke-width="1.8" stroke-linecap="round"/>
+<text x="321.0" y="138.2" font-size="16" fill="#263238" text-anchor="start" xml:space="preserve"><tspan>0</tspan></text>
+<line x1="304.0" y1="70.6" x2="315.0" y2="70.6" stroke="#263238" stroke-width="1.8" stroke-linecap="round"/>
+<text x="321.0" y="76.2" font-size="16" fill="#263238" text-anchor="start" xml:space="preserve"><tspan>100</tspan></text>
+<polygon points="444.0,302.0 454.0,302.0 454.0,70.6 444.0,70.6" fill="#ef9a9a" fill-opacity="1"/>
+<polyline points="444.0,306.0 444.0,41.6 454.0,41.6 454.0,306.0" fill="none" stroke="#78909c" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="449.0" cy="314.0" r="13" fill="#ef9a9a" stroke="#78909c" stroke-width="2"/>
+<text x="449.0" y="27.2" font-size="16" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>Fahrenheit, °F</tspan></text>
+<line x1="454.0" y1="302.0" x2="465.0" y2="302.0" stroke="#263238" stroke-width="1.8" stroke-linecap="round"/>
+<text x="471.0" y="307.6" font-size="16" fill="#263238" text-anchor="start" xml:space="preserve"><tspan>−459.67</tspan></text>
+<line x1="454.0" y1="132.6" x2="465.0" y2="132.6" stroke="#263238" stroke-width="1.8" stroke-linecap="round"/>
+<text x="471.0" y="138.2" font-size="16" fill="#263238" text-anchor="start" xml:space="preserve"><tspan>32</tspan></text>
+<line x1="454.0" y1="70.6" x2="465.0" y2="70.6" stroke="#263238" stroke-width="1.8" stroke-linecap="round"/>
+<text x="471.0" y="76.2" font-size="16" fill="#263238" text-anchor="start" xml:space="preserve"><tspan>212</tspan></text>
+<line x1="129.0" y1="302.0" x2="141.0" y2="302.0" stroke="#78909c" stroke-width="2.2" stroke-linecap="round"/>
+<text x="123.0" y="307.6" font-size="16" fill="#263238" text-anchor="end" xml:space="preserve"><tspan>absolute zero</tspan></text>
+<line x1="129.0" y1="132.6" x2="141.0" y2="132.6" stroke="#78909c" stroke-width="2.2" stroke-linecap="round"/>
+<text x="123.0" y="138.2" font-size="16" fill="#263238" text-anchor="end" xml:space="preserve"><tspan>ice melts</tspan></text>
+<line x1="129.0" y1="70.6" x2="141.0" y2="70.6" stroke="#78909c" stroke-width="2.2" stroke-linecap="round"/>
+<text x="123.0" y="76.2" font-size="16" fill="#263238" text-anchor="end" xml:space="preserve"><tspan>water boils</tspan></text>
+</svg>

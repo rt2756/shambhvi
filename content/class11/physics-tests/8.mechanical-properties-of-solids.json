@@ -1,0 +1,385 @@
+{
+ "title": "8. Mechanical Properties of Solids",
+ "tests": [
+  {
+   "q": [
+    {
+     "t": "Which of these has <b>no unit</b>?",
+     "o": [
+      "Strain",
+      "Stress",
+      "Young's modulus",
+      "Pressure"
+     ],
+     "e": "Strain is a change of length divided by a length, so the units cancel. The other three are all a force divided by an area, in pascal."
+    },
+    {
+     "t": "A force of $200\\ \\text{N}$ pulls a wire with a cross-section of $4.0\\ \\text{mm}^2$. What is the stress, in MPa?",
+     "n": 50,
+     "u": "MPa",
+     "k": "200/4.0e-6/1e6",
+     "e": "$\\sigma = \\dfrac{F}{A} = \\dfrac{200}{4.0\\times10^{-6}} = 5.0\\times10^7\\ \\text{Pa} = 50\\ \\text{MPa}$. Quick way: $1\\ \\text{N mm}^{-2} = 1\\ \\text{MPa}$."
+    },
+    {
+     "t": "Which elastic modulus does a liquid at rest have?",
+     "o": [
+      "Only the bulk modulus",
+      "Only the shear modulus",
+      "Only Young's modulus",
+      "All three"
+     ],
+     "e": "A liquid can be squeezed a little, so it has a bulk modulus. It has no fixed shape and no fixed length, and it flows under any sideways push, so it has no shear modulus and no Young's modulus."
+    },
+    {
+     "t": "A wire $2.5\\ \\text{m}$ long gets longer by $1.0\\ \\text{mm}$. Its strain is $x\\times10^{-4}$. What is $x$?",
+     "n": 4,
+     "u": "",
+     "k": "1.0e-3/2.5*1e4",
+     "e": "$\\varepsilon = \\dfrac{\\Delta L}{L} = \\dfrac{1.0\\times10^{-3}}{2.5} = 4\\times10^{-4}$. Both lengths must be in the same unit."
+    },
+    {
+     "t": "The graph is the stress-strain curve of a metal wire. Up to which marked point does the wire obey Hooke's law?",
+     "o": [
+      "P",
+      "Q",
+      "R",
+      "S"
+     ],
+     "e": "Hooke's law means a <b>straight</b> line through the origin. The curve leaves its straight part at P. R is the highest stress, and at S the wire breaks.",
+     "img": "assets/img/class11/physics/8/test_curve.svg",
+     "alt": "Stress against strain: a straight line up to P, then a curve that rises slowly through Q to its highest point R and falls to its end at S"
+    },
+    {
+     "t": "Physicists call steel <b>more elastic</b> than rubber. Why?",
+     "o": [
+      "For the same strain, steel needs a much larger stress",
+      "For the same stress, steel gets a much larger strain",
+      "Steel can be stretched to several times its length",
+      "Steel has a larger density"
+     ],
+     "e": "A material is called more elastic if it resists a change of shape more strongly, so its modulus (stress divided by strain) is larger. Stretching far under a small load is what rubber does."
+    },
+    {
+     "t": "A stress of $6.0\\times10^7\\ \\text{Pa}$ gives a wire a strain of $3.0\\times10^{-4}$. What is its Young's modulus, in GPa?",
+     "n": 200,
+     "u": "GPa",
+     "k": "6.0e7/3.0e-4/1e9",
+     "e": "$Y = \\dfrac{\\sigma}{\\varepsilon} = \\dfrac{6.0\\times10^7}{3.0\\times10^{-4}} = 2.0\\times10^{11}\\ \\text{Pa} = 200\\ \\text{GPa}$."
+    },
+    {
+     "t": "A wire is replaced by one of the same material that is twice as long and twice as thick. What happens to Young's modulus?",
+     "o": [
+      "It stays the same",
+      "It doubles",
+      "It becomes four times as large",
+      "It becomes half as large"
+     ],
+     "e": "Young's modulus belongs to the material, not to the wire. The length and the thickness change how much the wire stretches, but not the ratio of stress to strain."
+    },
+    {
+     "t": "The bulk modulus of water is $2.2\\times10^9\\ \\text{Pa}$. Which extra pressure, in units of $10^6\\ \\text{Pa}$, makes the volume of some water smaller by $0.05\\%$?",
+     "n": 1.1,
+     "u": "× 10⁶ Pa",
+     "k": "2.2e9*0.05/100/1e6",
+     "e": "$p = B\\,\\dfrac{|\\Delta V|}{V} = 2.2\\times10^9\\times 5\\times10^{-4} = 1.1\\times10^6\\ \\text{Pa}$. Don't forget that $0.05\\% = 5\\times10^{-4}$."
+    },
+    {
+     "t": "A material breaks very soon after its yield point. We call it",
+     "o": [
+      "brittle",
+      "ductile",
+      "plastic",
+      "an elastomer"
+     ],
+     "e": "A brittle material has almost no plastic part: it breaks soon after the elastic part ends. A ductile material stretches a long way first."
+    }
+   ]
+  },
+  {
+   "q": [
+    {
+     "t": "Two wires of the same material carry the same load. The second wire is twice as long and has twice the radius. The ratio of the extensions, first to second, is",
+     "o": [
+      "2 : 1",
+      "1 : 1",
+      "1 : 2",
+      "4 : 1"
+     ],
+     "e": "$\\Delta L = \\dfrac{FL}{\\pi r^2Y}\\propto\\dfrac{L}{r^2}$. For the second wire this is $\\dfrac{2}{4} = \\dfrac{1}{2}$ of the first, so the ratio is $2:1$. Using $r$ in place of $r^2$ would give $1:1$."
+    },
+    {
+     "t": "A steel wire is $4.0\\ \\text{m}$ long with a cross-section of $2.0\\ \\text{mm}^2$. $Y = 2.0\\times10^{11}\\ \\text{Pa}$. What is its spring constant, in $\\text{kN m}^{-1}$?",
+     "n": 100,
+     "u": "kN/m",
+     "k": "2.0e11*2.0e-6/4.0/1e3",
+     "e": "From $F = \\dfrac{YA}{L}\\Delta L$: $k = \\dfrac{YA}{L} = \\dfrac{2.0\\times10^{11}\\times2.0\\times10^{-6}}{4.0} = 1.0\\times10^5\\ \\text{N m}^{-1} = 100\\ \\text{kN m}^{-1}$."
+    },
+    {
+     "t": "A wire breaks at a load $W$. A second wire of the same material has twice the length and twice the <b>diameter</b>. It breaks at",
+     "o": [
+      "$4W$",
+      "$2W$",
+      "$8W$",
+      "$W$"
+     ],
+     "e": "A wire breaks at a certain stress, so the breaking load is proportional to the area, and the area is proportional to the diameter squared. The length doesn't matter (we neglect the weight of the wire)."
+    },
+    {
+     "t": "An aluminium cube with an edge of $8.0\\ \\text{cm}$ is fixed at its base. A force of $2000\\ \\text{N}$ acts along its top face. $G = 25\\ \\text{GPa}$. How far does the top face move, in micrometres ($10^{-6}\\ \\text{m}$)?",
+     "n": 1.0,
+     "tol": 0.01,
+     "u": "µm",
+     "k": "2000*0.08/(0.08**2*25e9)*1e6",
+     "e": "$\\Delta x = \\dfrac{FL}{AG} = \\dfrac{2000\\times0.080}{(0.080)^2\\times25\\times10^9} = 1.0\\times10^{-6}\\ \\text{m}$. For a cube this is simply $\\dfrac{F}{LG}$."
+    },
+    {
+     "t": "A wire of Young's modulus $Y$ is under the stress $\\sigma$, within the limit of Hooke's law. The elastic energy in each cubic metre is",
+     "o": [
+      "$\\dfrac{\\sigma^2}{2Y}$",
+      "$\\dfrac{\\sigma^2}{Y}$",
+      "$\\dfrac{Y\\sigma^2}{2}$",
+      "$\\dfrac{\\sigma}{2Y}$"
+     ],
+     "e": "$u = \\tfrac{1}{2}\\sigma\\varepsilon$ and $\\varepsilon = \\dfrac{\\sigma}{Y}$, so $u = \\dfrac{\\sigma^2}{2Y}$. The $\\tfrac{1}{2}$ comes from the average of a pull that grows from zero. $\\dfrac{\\sigma}{2Y}$ has no unit, so it can't be an energy per volume."
+    },
+    {
+     "t": "A wire obeys Hooke's law. It is stretched slowly until the pull is $400\\ \\text{N}$ and the extension is $2.0\\ \\text{mm}$. How much energy does it store?",
+     "n": 0.4,
+     "tol": 0.001,
+     "u": "J",
+     "k": "0.5*400*2.0e-3",
+     "e": "$U = \\tfrac{1}{2}F\\,\\Delta L = \\tfrac{1}{2}\\times400\\times2.0\\times10^{-3} = 0.40\\ \\text{J}$. The pull was $400\\ \\text{N}$ only at the end, so $F\\,\\Delta L$ is twice too much."
+    },
+    {
+     "t": "A beam on two end supports sags by $\\delta$ under a load in the middle. The distance between the supports and the depth of the beam are <b>both</b> doubled. The load, the breadth and the material stay the same. The sag is now",
+     "o": [
+      "$\\delta$",
+      "$8\\delta$",
+      "$\\dfrac{\\delta}{8}$",
+      "$4\\delta$"
+     ],
+     "e": "$\\delta = \\dfrac{Wl^3}{4bd^3Y}$. Twice the length gives $\\times 8$, twice the depth gives $\\div 8$. Together the sag doesn't change."
+    },
+    {
+     "t": "A load of $1500\\ \\text{kg}$ is lifted by a cable with an upward acceleration of $2.2\\ \\text{m s}^{-2}$. The stress must not be more than $9.0\\times10^7\\ \\text{Pa}$. What is the smallest cross-section, in $\\text{cm}^2$? Take $g = 9.8\\ \\text{m s}^{-2}$.",
+     "n": 2,
+     "u": "cm²",
+     "k": "1500*(9.8+2.2)/9.0e7*1e4",
+     "e": "$T = m(g+a) = 1500\\times12.0 = 1.8\\times10^4\\ \\text{N}$. $A = \\dfrac{T}{\\sigma} = \\dfrac{1.8\\times10^4}{9.0\\times10^7} = 2.0\\times10^{-4}\\ \\text{m}^2 = 2.0\\ \\text{cm}^2$. The weight alone would give $1.6\\ \\text{cm}^2$, which is too thin."
+    },
+    {
+     "t": "The graph shows load against extension for two wires, P and Q, of the <b>same material and the same length</b>. The ratio of their cross-sections, P to Q, is",
+     "o": [
+      "4 : 1",
+      "1 : 4",
+      "2 : 1",
+      "16 : 1"
+     ],
+     "e": "The slope is $\\dfrac{F}{\\Delta L} = \\dfrac{YA}{L}$. With equal $Y$ and $L$ it is proportional to $A$. At $40\\ \\text{N}$, P is stretched by $1\\ \\text{mm}$ and Q by $4\\ \\text{mm}$, so the slope of P is 4 times as large.",
+     "img": "assets/img/class11/physics/8/test_lines.svg",
+     "alt": "Load in newtons against extension in millimetres: two straight lines through the origin; P reaches 40 N at 1 mm and Q reaches 40 N at 4 mm"
+    },
+    {
+     "t": "An ideal gas at the pressure $3P_0$ is squeezed slowly at constant temperature. For a small change its bulk modulus is",
+     "o": [
+      "$3P_0$",
+      "$P_0$",
+      "$\\dfrac{P_0}{3}$",
+      "infinite"
+     ],
+     "e": "At constant temperature $PV$ is constant, so $P\\,\\Delta V+V\\,\\Delta P = 0$ and $B = -\\dfrac{\\Delta P}{\\Delta V/V} = P$. The bulk modulus is the pressure that the gas has at that moment, $3P_0$."
+    }
+   ]
+  },
+  {
+   "q": [
+    {
+     "t": "A uniform copper wire $1000\\ \\text{m}$ long hangs from its upper end in a mine. How much longer is it because of its own weight? Density $8890\\ \\text{kg m}^{-3}$, $Y = 1.1\\times10^{11}\\ \\text{Pa}$, $g = 9.8\\ \\text{m s}^{-2}$. Give two decimal places.",
+     "n": 0.4,
+     "tol": 0.01,
+     "u": "m",
+     "k": "8890*9.8*1000**2/(2*1.1e11)",
+     "e": "At any height the wire holds up only the part below it. The tension grows evenly from $0$ to $Mg$, so its average is $\\tfrac{1}{2}Mg$: $\\Delta L = \\dfrac{\\rho gL^2}{2Y} = \\dfrac{8890\\times9.8\\times10^6}{2.2\\times10^{11}} = 0.40\\ \\text{m}$. The stress at the top is $87\\ \\text{MPa}$, below copper's yield strength."
+    },
+    {
+     "t": "A light rod $63\\ \\text{cm}$ long hangs level from two vertical wires of equal length, as shown. How far from the <b>steel</b> wire must a load hang so that the rod stays level? $Y$: steel $200\\ \\text{GPa}$, copper $110\\ \\text{GPa}$.",
+     "n": 33,
+     "u": "cm",
+     "k": "63*110*2/(200*1+110*2)",
+     "e": "The rod stays level if both wires stretch equally. They have equal lengths, so the strains are equal and $T\\propto YA$: $T_s:T_c = 200\\times1:110\\times2 = 200:220$. Torques about the load: $200x = 220(63-x)$, so $x = \\dfrac{220}{420}\\times63 = 33\\ \\text{cm}$.",
+     "img": "assets/img/class11/physics/8/test_rodwires.svg",
+     "alt": "A level rod, 63 cm long, hangs from a ceiling by a steel wire of 1 square millimetre at its left end and a copper wire of 2 square millimetres at its right end"
+    },
+    {
+     "t": "A $5.0\\ \\text{kg}$ bob on a steel wire moves in a horizontal circle at constant speed. The wire makes $60^\\circ$ with the vertical. It is $2.0\\ \\text{m}$ long with a cross-section of $0.50\\ \\text{mm}^2$. $Y = 2.0\\times10^{11}\\ \\text{Pa}$, $g = 10\\ \\text{m s}^{-2}$. By how many millimetres is the wire stretched?",
+     "n": 2,
+     "u": "mm",
+     "k": "5.0*10/math.cos(math.radians(60))*2.0/(0.5e-6*2.0e11)*1e3",
+     "e": "The bob doesn't move up or down: $T\\cos60^\\circ = mg$, so $T = 100\\ \\text{N}$, twice the weight. $\\Delta L = \\dfrac{TL}{AY} = \\dfrac{100\\times2.0}{0.50\\times10^{-6}\\times2.0\\times10^{11}} = 2.0\\ \\text{mm}$. With $T = mg$ you would get only $1\\ \\text{mm}$."
+    },
+    {
+     "t": "A steel rod fits exactly between two rigid walls. It is heated by $\\Delta T$ and doesn't bend. Which change would make the <b>stress</b> in it larger?",
+     "o": [
+      "A larger rise of temperature",
+      "A longer rod",
+      "A thicker rod",
+      "A rod with a smaller Young's modulus"
+     ],
+     "e": "$\\sigma = Y\\alpha\\,\\Delta T$. The length cancels: a longer rod wants to grow more, but the strain is the same. A thicker rod presses with a larger <b>force</b>, but the force for each square metre is the same. A smaller $Y$ gives a smaller stress."
+    },
+    {
+     "t": "A bar with a cross-section of $2.0\\ \\text{cm}^2$ is pulled with $30\\ \\text{kN}$ along its length. What is the greatest <b>shearing</b> stress on any plane cut through it, in MPa?",
+     "n": 75,
+     "u": "MPa",
+     "k": "30e3/2.0e-4/2/1e6",
+     "e": "On a cut whose normal makes $\\varphi$ with the bar, the shear is $\\dfrac{F}{2A}\\sin2\\varphi$. It is greatest at $45^\\circ$: $\\dfrac{F}{2A} = \\dfrac{30\\times10^3}{2\\times2.0\\times10^{-4}} = 7.5\\times10^7\\ \\text{Pa}$. The value $150\\ \\text{MPa}$ is the greatest <b>pull</b>, on a straight cut."
+    },
+    {
+     "t": "A thin wire is fixed between two walls, just straight and without tension. A small load on its middle pulls the middle down by $x$. To make the middle sink by $2x$ (still small), the load must be",
+     "o": [
+      "8 times as large",
+      "2 times as large",
+      "4 times as large",
+      "$\\sqrt{2}$ times as large"
+     ],
+     "e": "The strain of each half is $\\dfrac{x^2}{2L^2}$, so $T\\propto x^2$. The upward part of the two tensions is $2T\\dfrac{x}{L}\\propto x^3$. So twice the sag needs $2^3 = 8$ times the load, although the wire itself obeys Hooke's law."
+    },
+    {
+     "t": "A metal wire is stretched slowly beyond its yield point and then the load is taken off. Which are true? Tick all.",
+     "o": [
+      "While the load comes off, the stress falls in a straight line parallel to the first straight part.",
+      "Some strain is left when the stress is zero.",
+      "Not all the work done in stretching comes back.",
+      "The wire goes back along the curve on which it was stretched."
+     ],
+     "e": "Beyond the yield point layers of atoms slip, and they don't slip back. Only the stretch of the bonds disappears, with the old stiffness, so the way back is a line parallel to the first part. The area between the two paths is work that became heat. The last idea is true only below the elastic limit.",
+     "m": 3
+    },
+    {
+     "t": "A solid steel ball with a radius of $20\\ \\text{cm}$ is under a pressure increase of $4.8\\times10^7\\ \\text{Pa}$ from all sides. $B = 1.6\\times10^{11}\\ \\text{Pa}$. By how many micrometres does its <b>radius</b> shrink?",
+     "n": 20,
+     "tol": 0.1,
+     "u": "µm",
+     "k": "4.8e7/1.6e11/3*0.20*1e6",
+     "e": "$\\dfrac{\\Delta V}{V} = \\dfrac{p}{B} = 3.0\\times10^{-4}$ in size. $V\\propto R^3$, so for small changes the radius changes by a third of this fraction: $\\dfrac{\\Delta R}{R} = 1.0\\times10^{-4}$. $\\Delta R = 0.20\\times10^{-4}\\ \\text{m} = 20\\ \\mu\\text{m}$."
+    },
+    {
+     "t": "Two wires, 1 and 2, of the same length and thickness are joined end to end and pulled. Wire 1 has twice the Young's modulus of wire 2. The energies stored in them, $U_1:U_2$, are in the ratio",
+     "o": [
+      "1 : 2",
+      "2 : 1",
+      "1 : 4",
+      "1 : 1"
+     ],
+     "e": "End to end means equal tension $F$. $U = \\dfrac{F^2L}{2AY}$, so with equal $F$, $L$ and $A$, $U\\propto\\dfrac{1}{Y}$. The stiffer wire stretches less and stores half as much. The ratio $2:1$ would be right for equal <b>stretch</b>, side by side."
+    },
+    {
+     "t": "A block is tied to the end of an unstretched wire and suddenly let go. The wire has a cross-section of $1.0\\ \\text{mm}^2$ and yields at $250\\ \\text{MPa}$. What is the greatest mass that doesn't make it yield? Take $g = 10\\ \\text{m s}^{-2}$ and neglect the mass of the wire.",
+     "n": 12.5,
+     "u": "kg",
+     "k": "250e6*1.0e-6/(2*10)",
+     "e": "At the lowest point the block is at rest: $mgx = \\tfrac{1}{2}kx^2$. So the pull is $kx = 2mg$, twice the weight. $2mg = \\sigma_yA = 250\\ \\text{N}$ gives $m = 12.5\\ \\text{kg}$. Let down gently, $25\\ \\text{kg}$ would be allowed."
+    }
+   ]
+  },
+  {
+   "q": [
+    {
+     "t": "<b>(Advanced)</b> A steel rod and a copper rod, each $1.0\\ \\text{m}$ long and of equal cross-section, are joined end to end. They just fit between two rigid walls and are heated by $50\\ ^\\circ\\text{C}$. They don't bend. By how many micrometres does the <b>joint</b> move? Steel: $Y = 200\\ \\text{GPa}$, $\\alpha = 1.2\\times10^{-5}\\ {}^\\circ\\text{C}^{-1}$. Copper: $Y = 110\\ \\text{GPa}$, $\\alpha = 1.7\\times10^{-5}\\ {}^\\circ\\text{C}^{-1}$. Give a whole number.",
+     "n": 85,
+     "tol": 1,
+     "u": "µm",
+     "k": "(1.2e-5*50-(2.9e-5*50)/(1/200e9+1/110e9)/200e9)*1e6",
+     "e": "Free growth: steel $0.60\\ \\text{mm}$, copper $0.85\\ \\text{mm}$, together $1.45\\ \\text{mm}$. The walls push all of this back. The joint is at rest, so both rods press with the same force, and with equal areas the stress $s$ is the same: $s\\left(\\dfrac{1}{Y_s}+\\dfrac{1}{Y_c}\\right) = 1.45\\times10^{-3}$, so $s = 1.03\\times10^8\\ \\text{Pa}$. The steel grows by $0.600$ and is squeezed by $\\dfrac{s}{Y_s} = 0.515\\ \\text{mm}$. So it ends up $0.085\\ \\text{mm} = 85\\ \\mu\\text{m}$ longer, and the joint moves <b>towards the copper</b>, although copper expands more. Copper is also much easier to squeeze."
+    },
+    {
+     "t": "<b>(Advanced)</b> A thin steel ring of radius $R$ and density $\\rho$ turns about its own axis with the angular velocity $\\omega$, in free space. $A$ is the cross-section of the steel. Which are true? Tick all.",
+     "o": [
+      "The stress in the ring is $\\rho\\omega^2R^2$.",
+      "The radius grows by the fraction $\\dfrac{\\rho\\omega^2R^2}{Y}$.",
+      "The greatest safe speed of the rim is the same for a ring of radius $2R$.",
+      "A ring with a thicker cross-section can turn faster before it yields."
+     ],
+     "e": "Take a short arc with the angle $2\\beta$. Its mass is $\\rho A\\cdot2R\\beta$, and the inward parts of the two tensions give $2T\\sin\\beta\\approx2T\\beta$. So $2T\\beta = \\rho A\\cdot2R\\beta\\cdot\\omega^2R$ and $T = \\rho A\\omega^2R^2$. The stress $\\rho(\\omega R)^2$ contains only the speed of the rim. So neither the radius nor the thickness changes the greatest safe rim speed. The strain is $\\dfrac{\\text{stress}}{Y}$, and the length $2\\pi R$ grows by the same fraction as $R$.",
+     "m": 3
+    },
+    {
+     "t": "<b>(Advanced)</b> For $W = 270\\ \\text{N}$, what is the tension in the <b>copper</b> wire?",
+     "n": 330,
+     "u": "N",
+     "k": "270/((200e9*1e-6+2*2*110e9*2e-6)/3)*2*110e9*2e-6",
+     "e": "The bar turns about $O$, so the stretches are in the ratio of the distances: $\\delta$ in the steel and $2\\delta$ in the copper. $T_s = \\dfrac{YA}{L}\\delta = 2.0\\times10^5\\,\\delta$ and $T_c = 2.2\\times10^5\\times2\\delta = 4.4\\times10^5\\,\\delta$. Torques about $O$: $T_s\\times1+T_c\\times2 = 3W$, so $10.8\\times10^5\\,\\delta = 810$ and $\\delta = 0.75\\ \\text{mm}$. $T_c = 330\\ \\text{N}$ and $T_s = 150\\ \\text{N}$.",
+     "p": "A light, rigid bar is hinged at $O$ and held level by two vertical wires, each $1.0\\ \\text{m}$ long, as shown. The steel wire ($Y = 200\\ \\text{GPa}$, cross-section $1.0\\ \\text{mm}^2$) is $1\\ \\text{m}$ from $O$. The copper wire ($Y = 110\\ \\text{GPa}$, cross-section $2.0\\ \\text{mm}^2$) is $2\\ \\text{m}$ from $O$. Without a load both wires are just straight. Then a load $W$ is hung $3\\ \\text{m}$ from $O$. The bar turns only through a tiny angle.",
+     "pn": 3,
+     "pimg": "assets/img/class11/physics/8/test_bar.svg",
+     "palt": "A level bar hinged to a wall at O on its left end; a steel wire holds it 1 m from O, a copper wire 2 m from O, and the load W hangs 3 m from O"
+    },
+    {
+     "t": "<b>(Advanced)</b> For $W = 270\\ \\text{N}$, how much elastic energy do the two wires store together, in joules? Give three decimal places.",
+     "n": 0.304,
+     "tol": 0.001,
+     "u": "J",
+     "k": "0.5*270*3*270/((200e9*1e-6+2*2*110e9*2e-6)/3)",
+     "e": "The load sinks by $3\\delta = 2.25\\ \\text{mm}$. The pull of the load, put on slowly, grows from $0$ to $W$, and the wires store all its work: $\\tfrac{1}{2}W\\cdot3\\delta = \\tfrac{1}{2}\\times270\\times2.25\\times10^{-3} = 0.304\\ \\text{J}$. Check: $\\tfrac{1}{2}\\times150\\times0.75\\times10^{-3}+\\tfrac{1}{2}\\times330\\times1.50\\times10^{-3} = 0.056+0.248 = 0.304\\ \\text{J}$."
+    },
+    {
+     "t": "<b>(Advanced)</b> Steel yields at $250\\ \\text{MPa}$ and copper at $200\\ \\text{MPa}$. What is the greatest $W$ for which neither wire yields? Give a whole number.",
+     "n": 327,
+     "tol": 1,
+     "u": "N",
+     "k": "(200e9*1e-6+2*2*110e9*2e-6)/3*min(250e6/200e9,200e6/(2*110e9))",
+     "e": "Steel yields at the strain $\\dfrac{250\\times10^6}{200\\times10^9} = 1.25\\times10^{-3}$, copper at $\\dfrac{200\\times10^6}{110\\times10^9} = 1.82\\times10^{-3}$. The wires are $1\\ \\text{m}$ long, and the copper is stretched by $2\\delta$. So steel allows $\\delta = 1.25\\ \\text{mm}$, but copper only $\\delta = 0.909\\ \\text{mm}$: the <b>copper</b> yields first. $W = \\dfrac{10.8\\times10^5\\,\\delta}{3} = 327\\ \\text{N}$. The steel would allow $450\\ \\text{N}$."
+    },
+    {
+     "t": "<b>(Advanced)</b> A solid cone and a solid cylinder are made of the same material and have the same height $L$ and the same base area $S_0$. Each hangs from a ceiling by its <b>base</b>, so the tip of the cone points down. Only their own weight pulls on them. The elastic energy stored in the cone, divided by that in the cylinder, is",
+     "o": [
+      "$\\dfrac{1}{15}$",
+      "$\\dfrac{1}{9}$",
+      "$\\dfrac{1}{27}$",
+      "$\\dfrac{1}{3}$"
+     ],
+     "e": "At the height $x$ above the tip the cone has the cross-section $S = S_0\\dfrac{x^2}{L^2}$. The part below has the volume $\\tfrac{1}{3}Sx$, so the stress is $\\tfrac{1}{3}\\rho gx$. The energy per volume is $\\dfrac{\\text{stress}^2}{2Y}$. Cone: $\\displaystyle\\int_0^L\\dfrac{\\rho^2g^2x^2}{18Y}\\,S_0\\dfrac{x^2}{L^2}\\,dx = \\dfrac{\\rho^2g^2S_0L^3}{90Y}$. Cylinder, with the stress $\\rho gx$: $\\displaystyle\\int_0^L\\dfrac{\\rho^2g^2x^2}{2Y}\\,S_0\\,dx = \\dfrac{\\rho^2g^2S_0L^3}{6Y}$. The ratio is $\\dfrac{6}{90} = \\dfrac{1}{15}$. (The stress alone would give $\\tfrac{1}{9}$, but the cone also has less material than the cylinder at every height below the ceiling.)"
+    },
+    {
+     "t": "<b>(Advanced)</b> A light wire that obeys Hooke's law is fixed between two walls, just straight and without tension. A load $F$ is put on its middle slowly, and the middle sinks by a small distance $x$. Which are true? Tick all.",
+     "o": [
+      "$F$ is proportional to $x^3$.",
+      "The wire stores the energy $\\tfrac{1}{4}Fx$.",
+      "With the load $8F$ the tension becomes 4 times as large.",
+      "The wire stores the energy $\\tfrac{1}{2}Fx$, because it obeys Hooke's law."
+     ],
+     "e": "The strain is $\\dfrac{x^2}{2L^2}$ (half-length $L$), so $T\\propto x^2$ and $F = 2T\\dfrac{x}{L} = cx^3$. The work is $\\displaystyle\\int_0^xcx^3\\,dx = \\tfrac{1}{4}cx^4 = \\tfrac{1}{4}Fx$. Check with the wire: $\\tfrac{1}{2}T\\times\\text{stretch} = \\tfrac{1}{2}\\cdot\\dfrac{FL}{2x}\\cdot\\dfrac{x^2}{L} = \\tfrac{1}{4}Fx$. The load $8F$ makes $x$ twice as large, and $T\\propto x^2$ becomes 4 times as large. The $\\tfrac{1}{2}$ belongs to a force that is proportional to $x$.",
+     "m": 3
+    },
+    {
+     "t": "<b>(Advanced)</b> Four uniform rods have the same $L$, $A$ and $Y$. Match each rod with its extension in units of $\\dfrac{FL}{AY}$.<br>(I) A light rod is pulled at both ends with $F$.<br>(II) A rod on a smooth floor is pulled at one end with $F$ and nothing else pulls it.<br>(III) A rod turns on a smooth table about one end, and the tension at the axis is $F$.<br>(IV) A rod of weight $F$ hangs from its top and carries a load $F$ at its lower end.<br>(P) $\\tfrac{1}{2}$ (Q) $\\tfrac{2}{3}$ (R) $1$ (S) $\\tfrac{3}{2}$",
+     "o": [
+      "I-R, II-P, III-Q, IV-S",
+      "I-R, II-Q, III-P, IV-S",
+      "I-S, II-P, III-Q, IV-R",
+      "I-R, II-R, III-Q, IV-P"
+     ],
+     "e": "The extension is the <b>average</b> tension times $\\dfrac{L}{AY}$. (I) $F$ everywhere: $1$, R. (II) The tension must accelerate only the part behind it, so it grows evenly from $0$ to $F$: $\\tfrac{1}{2}$, P. (III) The tension at $x$ holds the part outside on its circle: $F\\left(1-\\dfrac{x^2}{L^2}\\right)$, with the average $1-\\tfrac{1}{3} = \\tfrac{2}{3}$, Q. (IV) $F$ from the load plus an average of $\\tfrac{1}{2}F$ from the weight: $\\tfrac{3}{2}$, S."
+    },
+    {
+     "t": "<b>(Advanced)</b> A $10\\ \\text{kg}$ ball hangs on a light copper wire with a cross-section of $1.0\\ \\text{mm}^2$, which yields at $200\\ \\text{MPa}$. The ball is pulled aside, with the wire tight, until the wire makes an angle $\\theta$ with the vertical, and let go. What is the greatest $\\theta$, in degrees, for which the wire doesn't yield? Take $g = 10\\ \\text{m s}^{-2}$.",
+     "n": 60,
+     "tol": 0.1,
+     "u": "°",
+     "k": "math.degrees(math.acos((3-200e6*1e-6/(10*10))/2))",
+     "e": "The tension is greatest at the lowest point. Energy: $v^2 = 2gL(1-\\cos\\theta)$. Newton's law along the wire: $T-mg = \\dfrac{mv^2}{L}$, so $T = mg(3-2\\cos\\theta)$. Limit: $T = \\sigma_yA = 200\\ \\text{N} = 2mg$. So $3-2\\cos\\theta = 2$, $\\cos\\theta = \\tfrac{1}{2}$ and $\\theta = 60^\\circ$. The length cancels, and the tiny stretch of the wire doesn't change this."
+    },
+    {
+     "t": "<b>(Advanced)</b> Two pieces of a bar with a cross-section of $2.0\\ \\text{cm}^2$ are glued together on a slanting plane. Its normal makes the angle $\\varphi$ with the bar. The glue breaks if the pull on it is more than $12\\ \\text{MPa}$ or the shear is more than $9.0\\ \\text{MPa}$. You may choose $\\varphi$ between $0$ and $45^\\circ$. What is the greatest force $F$ that such a joint can hold, in kN?",
+     "n": 3.75,
+     "tol": 0.01,
+     "u": "kN",
+     "k": "2.0e-4*12e6*(1+(9.0/12)**2)/1e3",
+     "e": "With $s = \\dfrac{F}{A}$, the pull on the glue is $s\\cos^2\\varphi$ and the shear is $s\\sin\\varphi\\cos\\varphi$. The pull allows $s\\le\\dfrac{12}{\\cos^2\\varphi}$, which grows with $\\varphi$. The shear allows $s\\le\\dfrac{9.0}{\\sin\\varphi\\cos\\varphi}$, which falls until $45^\\circ$. The best angle is where both limits are equal: $\\tan\\varphi = \\dfrac{9.0}{12} = 0.75$, about $37^\\circ$, where $\\cos\\varphi = 0.8$. Then $s = \\dfrac{12}{0.64} = 18.75\\ \\text{MPa}$ and $F = sA = 3.75\\ \\text{kN}$. A straight joint would hold only $2.4\\ \\text{kN}$.",
+     "img": "assets/img/class11/physics/8/test_glue.svg",
+     "alt": "A bar made of two pieces glued on a slanting plane; the normal of the plane makes the angle phi with the bar, and a force F pulls at each end"
+    }
+   ]
+  }
+ ]
+}

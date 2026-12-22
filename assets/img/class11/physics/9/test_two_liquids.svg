@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 244 209" width="244" height="209" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<polygon points="12.0,197.0 232.0,197.0 232.0,107.0 12.0,107.0" fill="#bbdefb" fill-opacity="1"/>
+<line x1="12.0" y1="107.0" x2="232.0" y2="107.0" stroke="#1565c0" stroke-width="2" stroke-linecap="round"/>
+<polygon points="12.0,107.0 232.0,107.0 232.0,37.0 12.0,37.0" fill="#ffe082" fill-opacity="1"/>
+<line x1="12.0" y1="37.0" x2="232.0" y2="37.0" stroke="#1565c0" stroke-width="2" stroke-linecap="round"/>
+<polyline points="12.0,12.0 12.0,197.0 232.0,197.0 232.0,12.0" fill="none" stroke="#263238" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="87.0,131.0 157.0,131.0 157.0,71.0 87.0,71.0" fill="#eceff1" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="26.0" y="56.6" font-size="16" fill="#263238" text-anchor="start" xml:space="preserve"><tspan>oil</tspan></text>
+<text x="26.0" y="182.6" font-size="16" fill="#263238" text-anchor="start" xml:space="preserve"><tspan>water</tspan></text>
+<text x="122.0" y="98.6" font-size="16" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>block</tspan></text>
+</svg>

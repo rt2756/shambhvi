@@ -269,5 +269,14 @@
   "class11/physics/6.system-of-particles-and-rotational-motion.md": {"check": 45, "exercises": 20, "book": "17 exercises, with parts = 20 answers; 45 practice questions (25 board, 20 JEE)"},
   "class11/math/7.binomial-theorem.md": {"check": 35, "exercises": 20, "book": "Exercise 7.1 (14) and the miscellaneous exercise (6); check = our own practice questions (20 in Going further)"},
   "class11/chemistry/10.states-of-matter.md": {"check": 42, "exercises": 55, "book": "55 end-of-chapter exercises (Exemplar unit on states of matter)"},
-  "class11/physics/7.gravitation.md": {"check": 48, "exercises": 27, "book": "21 exercises, parts of 1, 2 and 6 answered separately = 27 answers"}
+  "class11/physics/7.gravitation.md": {"check": 48, "exercises": 27, "book": "21 exercises, parts of 1, 2 and 6 answered separately = 27 answers"},
+  "class11/math/8.sequences-and-series.md": {"check": 42, "exercises": 64, "book": "8.1: 14, 8.2: 32, miscellaneous: 18"},
+  "class11/physics/8.mechanical-properties-of-solids.md": {"check": 34, "exercises": 19, "book": "16 exercises; 2, 3 and 4 have parts (a), (b)"},
+  "class12/chemistry/1.solutions.md": {"check": 46, "exercises": 41, "book": "41 end-of-chapter questions, all of them, and 12 in-text questions covered by examples and practice"},
+  "class12/math/1.relations-and-functions.md": {"check": 40, "exercises": 35, "book": "Exercise 1.1: 16, Exercise 1.2: 12, miscellaneous: 7"},
+  "class11/physics/9.mechanical-properties-of-fluids.md": {"check": 44, "exercises": 34, "book": "20 exercises; 1 has parts (a)-(c), 2, 3 and 4 have parts (a)-(e)"},
+  "class12/chemistry/2.electrochemistry.md": {"check": 47, "exercises": 18, "book": "18 end-of-chapter questions, all of them, and 15 in-text questions as practice"},
+  "class12/math/3.matrices.md": {"check": 44, "exercises": 56, "book": "3.1: 10, 3.2: 22, 3.3: 12, 3.4: 1, misc: 11"},
+  "class11/physics/10.thermal-properties-of-matter.md": {"check": 38, "exercises": 28, "book": "20 exercises; 4 has parts (a)-(d), 5 has (a)-(b), 19 has (a)-(e)"},
+  "class12/chemistry/3.chemical-kinetics.md": {"check": 38, "exercises": 30, "book": "30 end-of-chapter questions, all of them, and 9 in-text questions as practice"}
 }

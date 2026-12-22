@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 340" width="580" height="340" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<g transform="translate(10.0,10.0)">
+<rect x="60" y="170" width="160" height="90" rx="0" fill="#eef7fb" stroke="none" stroke-width="0"/>
+<polyline points="60,140 60,260 220,260 220,140" fill="none" stroke="#263238" stroke-width="2.2" stroke-linejoin="round"/>
+<rect x="340" y="170" width="160" height="90" rx="0" fill="#f3f6f8" stroke="none" stroke-width="0"/>
+<polyline points="340,140 340,260 500,260 500,140" fill="none" stroke="#263238" stroke-width="2.2" stroke-linejoin="round"/>
+<rect x="95" y="92" width="20" height="150" rx="0" fill="#b0bec5" stroke="#263238" stroke-width="1.8"/>
+<rect x="445" y="92" width="20" height="150" rx="0" fill="#eceff1" stroke="#263238" stroke-width="1.8"/>
+<polygon points="178,230 178,120 382,120 382,230 364,230 364,138 196,138 196,230" fill="#fff3e0" stroke="#263238" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="105,92 105,45 258,45" fill="none" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="302,45 455,45 455,92" fill="none" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="280" cy="45" r="22" fill="#fff" stroke="#263238" stroke-width="2"/>
+<text x="280" y="50" font-size="15" text-anchor="middle" fill="#263238">A</text>
+<line x1="140" y1="31" x2="225" y2="31" stroke="#1565c0" stroke-width="2" stroke-linecap="round"/>
+<polygon points="225,31 217.7,27.7 217.7,34.3" fill="#1565c0"/>
+<line x1="335" y1="31" x2="420" y2="31" stroke="#1565c0" stroke-width="2" stroke-linecap="round"/>
+<polygon points="420,31 412.7,27.7 412.7,34.3" fill="#1565c0"/>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="280.0" y="101.4" font-size="13" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>salt bridge</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="83.0" y="120.2" font-size="15" fill="#263238" text-anchor="end" font-weight="bold" xml:space="preserve"><tspan>Zn</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="477.0" y="120.2" font-size="15" fill="#263238" text-anchor="start" font-weight="bold" xml:space="preserve"><tspan>Ag</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="150.0" y="246.2" font-size="14" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>Zn</tspan><tspan font-size="10.1" font-family="Times New Roman, Times, serif" dy="-5.0">2+</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="415.0" y="246.2" font-size="14" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>Ag</tspan><tspan font-size="10.1" font-family="Times New Roman, Times, serif" dy="-5.0">+</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="182.0" y="15.4" font-size="13" fill="#1565c0" text-anchor="middle" xml:space="preserve"><tspan>electrons</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="377.0" y="15.4" font-size="13" fill="#1565c0" text-anchor="middle" xml:space="preserve"><tspan>electrons</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="81.0" y="86.3" font-size="18" fill="#263238" text-anchor="end" font-weight="bold" xml:space="preserve"><tspan>−</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="479.0" y="86.3" font-size="18" fill="#263238" text-anchor="start" font-weight="bold" xml:space="preserve"><tspan>+</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="140.0" y="286.9" font-size="14" fill="#c62828" text-anchor="middle" xml:space="preserve"><tspan>anode: oxidation</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="420.0" y="286.9" font-size="14" fill="#1565c0" text-anchor="middle" xml:space="preserve"><tspan>cathode: reduction</tspan></text>
+</g>
+</svg>

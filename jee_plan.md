@@ -6,11 +6,11 @@ first unticked item under *Progress*. Tick it when done, with the date, and add 
 
 ## Resume here (written 2026-12-22, for a new main session)
 
-**State.** Rounds 1 and 2 are written, reviewed and corrected. Nothing is running and nothing is scheduled.
+**State.** Rounds 1, 2 and 3 are written, reviewed and corrected. Nothing is running and nothing is scheduled.
 
 **Next**
-1. Round 3 is **proposed** below (table and points in *D. Full run*). **Wait for the user's go-ahead**, then run it as described here.
-2. After round 3: propose round 4 in the same way.
+1. Round 4 is **proposed** below (table and points in *D. Full run*). **Wait for the user's go-ahead**, then run it as described here.
+2. After round 4: propose round 5 in the same way.
 
 **How a round runs.** You are the orchestrator.
 1. *Before:* call `get_usage`. Work in a worktree of an up-to-date `main`. Run `preview_start` with the name `static` (port 8000).
@@ -43,10 +43,10 @@ The books are in `/Users/ranjeet/Downloads/shambhvi/ncert_books/`.
 | A. Plan, decisions, source books | ✅ done 2026-12-15 |
 | B. Site setup | ✅ done 2026-12-15 |
 | C. Three sample chapters, then the user's approval | ✅ done 2026-12-15 |
-| D. Full run: the other 84 chapters, in rounds | 🔄 rounds 1 and 2 done, 2026-12-22; round 3 proposed |
+| D. Full run: the other 84 chapters, in rounds | 🔄 rounds 1, 2 and 3 done, 2026-12-22; round 4 proposed |
 | E. Mock papers (about 5 Main, 3 Advanced) | ⬜ later |
 
-Chapters finished: **21 of 87** (74 NCERT + 13 JEE-only).
+Chapters finished: **30 of 87** (74 NCERT + 13 JEE-only).
 
 ### B. Site setup
 - [x] Copy brought up to date with `main` (71 commits)
@@ -74,7 +74,24 @@ A session takes about three chapters, so one usage limit doesn't cut off too muc
 |---|---|---|---|---|
 | 1 | Class 11: 1, 2, 4 | Class 11: 1, 2, 3 | Class 11: 1, 2, 5 | ✅ 2026-12-16. All 9 blind-reviewed (360 of 360 test answers match; reports in `tmp/jee-progress/reviews/`), fixed, rechecked and committed; sessions archived |
 | 2 | Class 11: 5, 6, 7 | Class 11: 4, 6, 7 | Class 11: 6, 7, ★10 | ✅ 2026-12-22. All 9 blind-reviewed (360 of 360 test answers match), fixed and rechecked; sessions archived |
-| 3 | Class 11: 8; class 12: 1, 3 | Class 11: 8, 9, 10 | Class 12: 1, 2, 3 | ⬜ **proposed 2026-12-22, waits for the user's go-ahead** |
+| 3 | Class 11: 8; class 12: 1, 3 | Class 11: 8, 9, 10 | Class 12: 1, 2, 3 | ✅ 2026-12-22. All 9 blind-reviewed (360 of 360 test answers match), fixed and rechecked |
+| 4 | Class 11: 3; class 12: 4, 12 | Class 11: 11, 12, 13 | Class 11: 3; class 12: ★13, ★14 | ⬜ **proposed 2026-12-22, waits for the user's go-ahead** |
+
+**Round 4, points for each chapter** (besides §9). It finishes Algebra, Heat and Physical Chemistry.
+- **Maths 4 Determinants (class 12):** link to Matrices (class 12 Ch 3), which leaves determinants to this chapter. Say why each property holds. Systems of
+  equations: one, none or infinitely many solutions, with the case |A| = 0 done in full.
+- **Maths 12 Linear Programming (class 12):** not in either JEE syllabus, so a full board chapter. Say why the best value is at a corner, and what changes when
+  the region has no bound.
+- **Maths 3 Trigonometric Functions (class 11):** general solutions are Advanced. Properties of triangles: check both syllabus PDFs before labelling them. Lost and extra
+  solutions after squaring or dividing.
+- **Physics 11 Thermodynamics:** one sign convention for work, and say how it differs from Chemistry 5. Carnot efficiency is Advanced. State when each formula
+  holds (ideal gas, quasi-static).
+- **Physics 12 Kinetic Theory:** match class 11 Chemistry ★10 on molecular speeds. Degrees of freedom and where the classical picture fails.
+- **Physics 13 Oscillations:** damped and forced oscillations and resonance are Advanced. Small-angle limit of the pendulum. Use Ch 8 and 9 for springs from
+  wires and for floating bodies.
+- **Chemistry 3 Periodicity (class 11):** give a source for every value; exceptions with their reasons.
+- **Chemistry ★13 Solid State and ★14 Surface Chemistry (class 12):** JEE Advanced only, no NCERT chapter; the Exemplar units give the exercises. Check
+  the Advanced PDF for the exact scope. Surface Chemistry must match the catalysis part of class 12 Ch 3.
 
 **Round 3, points for each chapter** (besides §9). Physics ★15 waits until Waves and Heat are written, because its experiments use them.
 - **Maths 8 Sequences and Series (class 11):** AM ≥ GM with proof and its equality case; sums of n, n², n³ (Advanced names them), telescoping and
@@ -401,19 +418,19 @@ Numbers are NCERT chapter numbers; ★ = JEE-only chapter. When a chapter is fin
 
 | Subject | Block | Class 11 | Class 12 |
 |---|---|---|---|
-| Maths | Algebra | 1 ✅, 2 ✅, 4 ✅, 5 ✅, 6 ✅, 7 ✅, 8 | 1, 3, 4, 12 |
+| Maths | Algebra | 1 ✅, 2 ✅, 4 ✅, 5 ✅, 6 ✅, 7 ✅, 8 ✅ | 1 ✅, 3 ✅, 4, 12 |
 | Maths | Trigonometry | 3 | 2 |
 | Maths | Coordinate geometry | 9, 10 ✅ | none |
 | Maths | Calculus | 12 | 5, 6, 7, 8, 9 |
 | Maths | Vectors and 3D | 11 | 10, 11 |
 | Maths | Statistics and probability | 13, 14 | 13 |
-| Physics | Mechanics | 1 ✅, 2 ✅, 3 ✅, 4 ✅, 5 ✅, 6 ✅, 7 ✅, 8, 9, ★15 | none |
-| Physics | Heat | 10, 11, 12 | none |
+| Physics | Mechanics | 1 ✅, 2 ✅, 3 ✅, 4 ✅, 5 ✅, 6 ✅, 7 ✅, 8 ✅, 9 ✅, ★15 | none |
+| Physics | Heat | 10 ✅, 11, 12 | none |
 | Physics | Oscillations and waves | 13, 14 | none |
 | Physics | Electricity and magnetism | none | 1, 2, 3, 4, 5, 6, 7, 8 |
 | Physics | Optics | none | 9, 10 |
 | Physics | Modern physics | none | 11, 12, 13, 14, ★15 |
-| Chemistry | Physical | 1 ✅, 2 ✅, 5 ✅, 6 ✅, 7 ✅, ★10 ✅ | 1, 2, 3, ★13, ★14 |
+| Chemistry | Physical | 1 ✅, 2 ✅, 5 ✅, 6 ✅, 7 ✅, ★10 ✅ | 1 ✅, 2 ✅, 3 ✅, ★13, ★14 |
 | Chemistry | Inorganic | 3, 4, ★11, ★12, ★13 | 4, 5, ★11, ★15 |
 | Chemistry | Organic | 8, 9 | 6 ✅, 7, 8, 9, 10, ★12, ★16, ★17 |
 
@@ -521,10 +538,13 @@ one chapter is half done. When you are resumed, look at the files first and carr
 - A new test question with the same numbers as a worked example, in this chapter or another one of the subject.
 - A rule given without its condition: "only expansion work", "if they are getting nearer", "both coefficients rational".
 - Practice questions that repeat an exercise or a worked example.
+- **A past paper or coaching question with new numbers.** Search the web for every Level 4 question and every JEE worked example before you keep it.
+- Figures not to scale, or a label that says another number than the one drawn. Print the computed value.
 
 **Rules.** Never commit or push. Never edit this file, `PLAN.md`, `CLAUDE.md`, the manifests or coverage file by hand, `assets/js`,
 `assets/css`, the shared helpers or checkers, or another chapter's files. Don't start other sessions or agents. Use the preview server
-already running on port 8000 and leave it running. Anything you can't settle goes under "Unsure" in the Done note.
+already running on port 8000 and leave it running. Never call
+`localStorage.clear()` there: it wipes the user's saved answers and ticks. Anything you can't settle goes under "Unsure" in the Done note.
 
 ---
 
@@ -566,3 +586,10 @@ already running on port 8000 and leave it running. Anything you can't settle goe
 - `render-check.html` "page too wide" used to name a clipped root sign instead of the culprit. Fixed: it now skips svg and MathML. A long inline formula after a
   long sentence is the usual cause; split the sentence.
 - Differs from the book, Physics 7: with slowly falling G the Earth's orbit grows but the Earth never leaves (the Exemplar key says that it does).
+- 2026-12-22, round 3. All 360 test answers matched, and every replaced question was solved again by the orchestrator. The reviews mostly found past paper
+  questions with new numbers in Level 4, missing conditions (black walls, uniform bar, Kirchhoff's law), false reasons for true facts (ice under a thread, "ΔH and
+  Ea are not connected") and a figure label that didn't match its line.
+- A reviewer can misread the syllabus: one said that JEE Main doesn't name inverse functions; Unit 7 does. Search the whole of both PDFs before a label changes.
+- A child session ran `localStorage.clear()` on port 8000 and may have wiped saved answers. §9 now forbids it.
+- Values where our notes differ from the book: water's thermal conductivity is 0.6 W/(m K) (book 0.8), lead's expansion coefficient is 2.9 × 10⁻⁵ K⁻¹ (book 0.29);
+  Chemistry 3 exercise 3, the unit of a zero order k is mol L⁻¹ s⁻¹; Exemplar 14, k doesn't change with concentration.

@@ -1,0 +1,371 @@
+{
+ "title": "1. Solutions",
+ "tests": [
+  {
+   "q": [
+    {
+     "t": "A sealed bottle of salt solution is warmed. Which measure of its concentration stays the same?",
+     "o": [
+      "molality",
+      "molarity",
+      "mass by volume per cent",
+      "grams of salt per litre"
+     ],
+     "e": "Molality is moles per <b>kilogram of solvent</b>. Masses don't change on warming. The other three contain the volume of the solution, and that grows."
+    },
+    {
+     "t": "12.0 g of urea ($M = 60$) is dissolved, and the solution is made up to 500 mL. Find its molarity.",
+     "n": 0.4,
+     "k": "12.0/60/0.500",
+     "e": "$n = \\dfrac{12.0}{60} = 0.200\\ \\text{mol}$ in 0.500 L of solution: $\\dfrac{0.200}{0.500} = 0.400\\ \\text{M}$.",
+     "u": "M",
+     "tol": 0.002
+    },
+    {
+     "t": "A solution of NaOH ($M = 40$) in water is 20% NaOH by mass. Find its molality.",
+     "n": 6.25,
+     "k": "20/40/0.080",
+     "e": "100 g of solution has 20 g of NaOH, or 0.50 mol, and only <b>80 g of water</b>. $m = \\dfrac{0.50}{0.080} = 6.25\\ \\text{mol kg}^{-1}$.",
+     "u": "mol/kg",
+     "tol": 0.03
+    },
+    {
+     "t": "Gas P has a larger Henry's constant $K_{\\text{H}}$ in water than gas Q at the same temperature. Both have a partial pressure of 1 bar. What follows?",
+     "o": [
+      "P is less soluble than Q",
+      "P is more soluble than Q",
+      "both are equally soluble",
+      "P has the larger molar mass"
+     ],
+     "e": "$x = \\dfrac{p}{K_{\\text{H}}}$. A larger constant under the line means a smaller mole fraction. The molar mass isn't in the law."
+    },
+    {
+     "t": "A and B form an ideal solution. At some temperature $p_{\\text{A}}^\\circ = 50\\ \\text{kPa}$ and $p_{\\text{B}}^\\circ = 80\\ \\text{kPa}$. Find the vapour pressure of a solution with $x_{\\text{A}} = 0.40$.",
+     "n": 68,
+     "k": "0.40*50+0.60*80",
+     "e": "Raoult: $p = 0.40\\times50+0.60\\times80 = 20+48 = 68\\ \\text{kPa}$. It lies between the two pure values ✓",
+     "u": "kPa",
+     "tol": 0.3
+    },
+    {
+     "t": "What is true when two liquids form an ideal solution?",
+     "o": [
+      "no heat is given out or taken in, and the volumes add up",
+      "heat is given out, and the volume shrinks",
+      "heat is taken in, and the volumes add up",
+      "no heat is given out or taken in, and the entropy doesn't change"
+     ],
+     "e": "All attractions are equal, so $\\Delta_{\\text{mix}}H = 0$ and $\\Delta_{\\text{mix}}V = 0$. The entropy still <b>grows</b>, because mixed arrangements are far more numerous. That is why they mix."
+    },
+    {
+     "t": "0.30 mol of glucose is dissolved in 600 g of water. By how much does the boiling point rise? ($K_{\\text{b}} = 0.52\\ \\text{K kg mol}^{-1}$)",
+     "n": 0.26,
+     "k": "0.52*0.30/0.600",
+     "e": "$m = \\dfrac{0.30}{0.600} = 0.50\\ \\text{mol kg}^{-1}$, so $\\Delta T_{\\text{b}} = 0.52\\times0.50 = 0.26\\ \\text{K}$.",
+     "u": "K",
+     "tol": 0.002
+    },
+    {
+     "t": "Which of these is a colligative property of a dilute solution?",
+     "o": [
+      "its osmotic pressure",
+      "its colour",
+      "its density",
+      "its smell"
+     ],
+     "e": "A colligative property depends only on the <b>number</b> of solute particles. Osmotic pressure does: $\\Pi = cRT$. Colour, density and smell depend on what the particles are."
+    },
+    {
+     "t": "Find the osmotic pressure of a 0.050 M glucose solution at 300 K. ($R = 0.08314\\ \\text{L bar K}^{-1}\\,\\text{mol}^{-1}$)",
+     "n": 1.25,
+     "k": "0.050*0.08314*300",
+     "e": "$\\Pi = cRT = 0.050\\times0.08314\\times300 = 1.25\\ \\text{bar}$.",
+     "u": "bar",
+     "tol": 0.01
+    },
+    {
+     "t": "What is the van 't Hoff factor of $\\ce{K3[Fe(CN)6]}$ if it dissociates completely?",
+     "n": 4,
+     "k": "3+1",
+     "e": "$\\ce{K3[Fe(CN)6] -> 3K+ + [Fe(CN)6]^3-}$. The complex ion stays <b>whole</b>, so there are $3+1 = 4$ particles."
+    }
+   ]
+  },
+  {
+   "q": [
+    {
+     "t": "2.00 g of a non-electrolyte in 40.0 g of benzene lowers the freezing point by 1.28 K. Find its molar mass. ($K_{\\text{f}} = 5.12\\ \\text{K kg mol}^{-1}$)",
+     "n": 200,
+     "k": "1000*5.12*2.00/(1.28*40.0)",
+     "e": "$m = \\dfrac{1.28}{5.12} = 0.250\\ \\text{mol kg}^{-1}$. In 0.0400 kg there is $0.0100\\ \\text{mol}$. $M = \\dfrac{2.00}{0.0100} = 200\\ \\text{g mol}^{-1}$.",
+     "u": "g/mol",
+     "tol": 1
+    },
+    {
+     "t": "The graph belongs to an ideal mixture of X and Y. A liquid with 0.40 mole fraction of Y is in equilibrium with its vapour. Find the mole fraction of Y in the <b>vapour</b>.",
+     "n": 0.571,
+     "k": "0.40*60/(0.40*60+0.60*30)",
+     "e": "Read at 0.40: the line of Y gives 24 kPa, the total is 42 kPa. Dalton: $y = \\dfrac{24}{42} = 0.571$. The vapour is richer in Y, the more volatile liquid ✓",
+     "tol": 0.01,
+     "img": "assets/img/class12/chemistry/1/t_px.svg",
+     "alt": "Vapour pressure against mole fraction of Y. The dashed line of X falls from 30 kilopascal to 0. The dashed line of Y rises from 0 to 60 kilopascal. The total goes from 30 to 60"
+    },
+    {
+     "t": "Which pair of liquids shows a negative deviation from Raoult's law?",
+     "o": [
+      "phenol and aniline",
+      "ethanol and acetone",
+      "carbon disulphide and acetone",
+      "benzene and toluene"
+     ],
+     "e": "The O–H of phenol makes strong hydrogen bonds to the N of aniline: stronger attraction, lower pressure. Ethanol–acetone and $\\ce{CS2}$–acetone deviate <b>positively</b>. Benzene–toluene is nearly ideal."
+    },
+    {
+     "t": "Four solutions in water all have molality 0.10. The salts are fully dissociated. Which one boils at the highest temperature?",
+     "o": [
+      "$\\ce{Al2(SO4)3}$",
+      "$\\ce{CaCl2}$",
+      "$\\ce{NaCl}$",
+      "glucose"
+     ],
+     "e": "$\\Delta T_{\\text{b}} = iK_{\\text{b}}m$ with the same $m$. $i$ is 5 for $\\ce{Al2(SO4)3}$ (two $\\ce{Al^3+}$, three $\\ce{SO4^2-}$), 3 for $\\ce{CaCl2}$, 2 for NaCl and 1 for glucose."
+    },
+    {
+     "t": "How many grams of urea ($M = 60$) must be dissolved in 180 g of water to lower its vapour pressure by 4.0%?",
+     "n": 25,
+     "k": "60*10*0.040/0.960",
+     "e": "The solution has $p = 0.960p^\\circ$, so $x_1 = 0.960$ and $\\dfrac{n_2}{n_1} = \\dfrac{0.040}{0.960} = 0.04167$. With $n_1 = 10.0\\ \\text{mol}$: $n_2 = 0.4167\\ \\text{mol}$, or 25 g. (The approximate form would give 24 g.)",
+     "u": "g",
+     "tol": 0.3
+    },
+    {
+     "t": "In benzene an acid HX ($M = 90$) forms pairs. A freezing point measurement gives an apparent molar mass of 144. What per cent of the acid molecules are in pairs?",
+     "n": 75,
+     "k": "100*2*(1-90/144)",
+     "e": "$i = \\dfrac{90}{144} = 0.625$. For pairs $i = 1-\\dfrac\\alpha2$, so $\\alpha = 2(1-0.625) = 0.75$, or 75%.",
+     "u": "%",
+     "tol": 0.5
+    },
+    {
+     "t": "100 mL of 0.100 M glucose is mixed with 300 mL of 0.060 M urea. Find the osmotic pressure of the mixture at 300 K. (The volumes add up; $R = 0.08314\\ \\text{L bar K}^{-1}\\,\\text{mol}^{-1}$.)",
+     "n": 1.75,
+     "k": "(0.100*0.100+0.300*0.060)/0.400*0.08314*300",
+     "e": "Only the number of particles counts: $0.0100+0.0180 = 0.0280\\ \\text{mol}$ in 0.400 L is 0.0700 M. $\\Pi = 0.0700\\times0.08314\\times300 = 1.75\\ \\text{bar}$.",
+     "u": "bar",
+     "tol": 0.02
+    },
+    {
+     "t": "The trough has three parts, separated by membranes that let only water through. The salts are fully dissociated. Which way does water flow at first?",
+     "o": [
+      "out of Q through both membranes",
+      "into Q through both membranes",
+      "from P to Q, and from Q to R",
+      "from R to Q, and from Q to P"
+     ],
+     "e": "Count particles in 1 L: P has 0.20 mol (NaCl), Q has 0.10 mol (urea), R has 0.30 mol ($\\ce{Na2SO4}$). Water goes into the solution with <b>more</b> particles. Q has the fewest, so it loses water on both sides.",
+     "img": "assets/img/class12/chemistry/1/t_osm.svg",
+     "alt": "A trough in three parts. P holds 0.10 molar sodium chloride, Q 0.10 molar urea, R 0.10 molar sodium sulphate. Membranes stand between P and Q and between Q and R"
+    },
+    {
+     "t": "$K_{\\text{H}}$ of $\\ce{CO2}$ in water at 298 K is 1.67 kbar. How many grams of $\\ce{CO2}$ ($M = 44$) dissolve in 1.00 kg of water (55.5 mol) under 3.34 bar of $\\ce{CO2}$?",
+     "n": 4.88,
+     "k": "3.34/1670*55.5*44",
+     "e": "$x = \\dfrac{3.34}{1670} = 2.00\\times10^{-3}$. This is tiny, so $n\\approx2.00\\times10^{-3}\\times55.5 = 0.111\\ \\text{mol}$. Mass: $0.111\\times44 = 4.88\\ \\text{g}$.",
+     "u": "g",
+     "tol": 0.05
+    },
+    {
+     "t": "One curve belongs to pure water. The other two are 1 molal solutions of urea and of NaCl in water (drawn with large gaps). Which is which?",
+     "o": [
+      "P water, Q urea, R NaCl",
+      "P water, Q NaCl, R urea",
+      "P NaCl, Q urea, R water",
+      "P urea, Q water, R NaCl"
+     ],
+     "e": "A non-volatile solute lowers the vapour pressure at every temperature, so water is the highest curve. NaCl gives about twice as many particles as urea, so its curve is the lowest, and it reaches 1 atm at the highest temperature.",
+     "img": "assets/img/class12/chemistry/1/t_vp.svg",
+     "alt": "Three rising curves of vapour pressure against temperature. At every temperature P is the highest, Q in the middle and R the lowest. P reaches 1 atmosphere first, then Q, then R"
+    }
+   ]
+  },
+  {
+   "q": [
+    {
+     "t": "A 0.0500 molal solution of $\\ce{K4[Fe(CN)6]}$ in water freezes at −0.372 °C. What per cent of the salt is dissociated? ($K_{\\text{f}} = 1.86\\ \\text{K kg mol}^{-1}$)",
+     "n": 75,
+     "k": "100*(0.372/(1.86*0.0500)-1)/4",
+     "e": "$i = \\dfrac{0.372}{1.86\\times0.0500} = 4.00$. One unit gives $4+1 = 5$ ions, so $\\alpha = \\dfrac{i-1}{n-1} = \\dfrac{3.00}{4} = 0.75$, or 75%.",
+     "u": "%",
+     "tol": 0.5
+    },
+    {
+     "t": "The curve shows the total vapour pressure of mixtures of P and Q at constant temperature. Which statements are right? <b>Tick all that apply.</b>",
+     "o": [
+      "P and Q attract each other more strongly than the average of P–P and Q–Q",
+      "mixture Z boils at a higher temperature than pure P and pure Q",
+      "mixture Z gives a vapour with the same composition as the liquid",
+      "a good fractionating column splits mixture Z into pure P and pure Q"
+     ],
+     "e": "The curve lies <b>below</b> Raoult's line: a negative deviation, so P–Q attraction is stronger. Z has the lowest vapour pressure, so it needs the highest temperature to boil. It is an azeotrope: liquid and vapour have the same composition, and so distilling <b>can't</b> separate it.",
+     "m": 3,
+     "img": "assets/img/class12/chemistry/1/t_dev.svg",
+     "alt": "Total vapour pressure against mole fraction of Q. The curve lies below the dashed straight line of Raoult's law and has a lowest point Z near the middle"
+    },
+    {
+     "t": "A vapour with equal moles of A and B is compressed slowly at constant temperature. $p_{\\text{A}}^\\circ = 0.25\\ \\text{bar}$, $p_{\\text{B}}^\\circ = 1.00\\ \\text{bar}$, and the liquid is ideal. At what pressure does the first drop form?",
+     "n": 0.4,
+     "k": "1/(0.50/0.25+0.50/1.00)",
+     "e": "The <b>vapour</b> composition is known, so use $\\dfrac1p = \\dfrac{y_{\\text{A}}}{p_{\\text{A}}^\\circ}+\\dfrac{y_{\\text{B}}}{p_{\\text{B}}^\\circ} = \\dfrac{0.50}{0.25}+\\dfrac{0.50}{1.00} = 2.50$, and $p = 0.40\\ \\text{bar}$. (0.625 bar would be the pressure over a <b>liquid</b> with equal moles.)",
+     "u": "bar",
+     "tol": 0.004
+    },
+    {
+     "t": "0.300 mol of sucrose in 400 g of water is cooled to −2.00 °C. How many grams of ice have formed? ($K_{\\text{f}} = 1.86\\ \\text{K kg mol}^{-1}$)",
+     "n": 121,
+     "k": "400-1000*0.300*1.86/2.00",
+     "e": "The solution that is left has $m = \\dfrac{2.00}{1.86} = 1.075\\ \\text{mol kg}^{-1}$. All the sugar is in it: water left $= \\dfrac{0.300}{1.075} = 0.279\\ \\text{kg}$. Ice: $400-279 = 121\\ \\text{g}$.",
+     "u": "g",
+     "tol": 1
+    },
+    {
+     "t": "5.00 g of a mixture of NaCl ($M = 58.5$, fully dissociated) and glucose ($M = 180$) in 500 g of water raises the boiling point by 0.104 K. What per cent of the mixture is NaCl? ($K_{\\text{b}} = 0.52\\ \\text{K kg mol}^{-1}$)",
+     "n": 50.4,
+     "k": "100*(0.104/0.52*0.500-5.00/180)/(2/58.5-1/180)/5.00",
+     "e": "Particles: $\\dfrac{0.104}{0.52}\\times0.500 = 0.100\\ \\text{mol}$. With $s$ grams of NaCl: $\\dfrac{2s}{58.5}+\\dfrac{5.00-s}{180} = 0.100$. So $0.03419s-0.00556s = 0.100-0.02778$, and $s = 2.52\\ \\text{g}$. That is 50.4%.",
+     "u": "%",
+     "tol": 0.6
+    },
+    {
+     "t": "Over a liquid with equal moles of A and B (ideal), the total pressure is 400 mm Hg, and the vapour has a mole fraction of A of 0.75. Find $p_{\\text{B}}^\\circ$.",
+     "n": 200,
+     "k": "(1-0.75)*400/0.5",
+     "e": "$p_{\\text{B}} = y_{\\text{B}}\\,p = 0.25\\times400 = 100\\ \\text{mm Hg}$. Raoult: $p_{\\text{B}} = 0.50\\,p_{\\text{B}}^\\circ$, so $p_{\\text{B}}^\\circ = 200\\ \\text{mm Hg}$. (And $p_{\\text{A}}^\\circ = \\dfrac{300}{0.50} = 600$.)",
+     "u": "mm Hg",
+     "tol": 1
+    },
+    {
+     "t": "A 0.100 M solution of a weak acid HA has pH 2.00 at 300 K. Find its osmotic pressure. ($R = 0.08314\\ \\text{L bar K}^{-1}\\,\\text{mol}^{-1}$)",
+     "n": 2.74,
+     "k": "(0.100+10**-2.00)*0.08314*300",
+     "e": "$\\ce{HA <=> H+ + A-}$ with $[\\ce{H+}] = 0.0100\\ \\text{M}$. Particles: $0.090+0.010+0.010 = 0.110\\ \\text{mol}$ in 1 L. $\\Pi = 0.110\\times0.08314\\times300 = 2.74\\ \\text{bar}$.",
+     "u": "bar",
+     "tol": 0.02
+    },
+    {
+     "t": "0.0100 mol of $\\ce{BaCl2}$ and 0.0200 mol of $\\ce{Na2SO4}$ are dissolved together in 250 g of water. By how much is the freezing point lowered? ($K_{\\text{f}} = 1.86\\ \\text{K kg mol}^{-1}$; the dissolved salts are fully dissociated, and the solubility of $\\ce{BaSO4}$ is neglected.)",
+     "n": 0.521,
+     "k": "1.86*(0.0400+0.0200+0.0100)/0.250",
+     "e": "<b>First the reaction:</b> $\\ce{Ba^2+ + SO4^2- -> BaSO4}$ removes all 0.0100 mol of $\\ce{Ba^2+}$ and as much sulphate. <b>Left in solution:</b> 0.0400 mol $\\ce{Na+}$, 0.0200 mol $\\ce{Cl-}$ and 0.0100 mol $\\ce{SO4^2-}$, together 0.0700 mol. $\\Delta T_{\\text{f}} = 1.86\\times\\dfrac{0.0700}{0.250} = 0.521\\ \\text{K}$. (Without the precipitate it would be 0.670 K.)",
+     "u": "K",
+     "tol": 0.004
+    },
+    {
+     "t": "Cyclohexane and benzene freeze at nearly the same temperature (about 279 K) and have similar molar masses (84 and 78). But $K_{\\text{f}}$ is 20.0 for cyclohexane and 5.12 for benzene. Why?",
+     "o": [
+      "the enthalpy of fusion of cyclohexane is much smaller",
+      "the enthalpy of fusion of cyclohexane is much larger",
+      "solutes dissociate more in cyclohexane",
+      "the enthalpy of vaporisation of cyclohexane is much smaller"
+     ],
+     "e": "$K_{\\text{f}} = \\dfrac{RM_1(T_{\\text{f}}^\\circ)^2}{1000\\,\\Delta_{\\text{fus}}H}$. With nearly equal $M_1$ and $T_{\\text{f}}^\\circ$ only $\\Delta_{\\text{fus}}H$ is left, and it stands <b>under</b> the line. $K_{\\text{f}}$ doesn't depend on the solute, and vaporisation belongs to $K_{\\text{b}}$."
+    },
+    {
+     "t": "Ethanol ($M = 46$) boils at 351.5 K, and its $K_{\\text{b}}$ is 1.20 K kg/mol. Estimate its enthalpy of vaporisation in kJ/mol. ($R = 8.314\\ \\text{J K}^{-1}\\,\\text{mol}^{-1}$)",
+     "n": 39.4,
+     "k": "8.314*46*351.5**2/(1000*1.20)/1000",
+     "e": "$\\Delta_{\\text{vap}}H = \\dfrac{RM_1(T_{\\text{b}}^\\circ)^2}{1000K_{\\text{b}}} = \\dfrac{8.314\\times46\\times351.5^2}{1000\\times1.20} = 3.94\\times10^4\\ \\text{J mol}^{-1}$, or 39.4 kJ/mol.",
+     "u": "kJ/mol",
+     "tol": 0.3
+    }
+   ]
+  },
+  {
+   "q": [
+    {
+     "t": "Each beaker holds the solute shown in 100 g of water. HX is a weak acid and not volatile. The box is closed and left until nothing changes any more. Then there are 110 g of water in Q. Find $K_{\\text{a}}$ of HX in units of $10^{-2}$. (Use mol per kg of water as concentrations; neglect the water in the air.)",
+     "n": 1.15,
+     "k": "100*(0.0200/0.110)*(110/90-1)**2/(1-(110/90-1))",
+     "e": "<b>Vapour:</b> in the end both solutions have the same vapour pressure, so the same number of particles per gram of water. P has 90 g of water left. <b>Particles in Q:</b> $0.0200\\times\\dfrac{110}{90} = 0.02444\\ \\text{mol}$, so $i = 1.222$ and $\\alpha = 0.222$. <b>Equilibrium</b> at the <b>final</b> concentration $\\dfrac{0.0200}{0.110} = 0.1818$: $K_{\\text{a}} = \\dfrac{0.1818\\times0.2222^2}{1-0.2222} = 1.15\\times10^{-2}$.",
+     "tol": 0.02,
+     "img": "assets/img/class12/chemistry/1/t_beakers.svg",
+     "alt": "Two open beakers in a closed box with equal amounts of liquid: P with 0.020 mole of urea, Q with 0.020 mole of the acid HX"
+    },
+    {
+     "t": "Water saturated with the salt $\\ce{MX2}$ has an osmotic pressure of 1.20 bar at 300 K. How many millimoles of $\\ce{MX2}$ dissolve in 1 L of a $0.100\\ \\text{M}$ solution of NaX at 300 K? (Dissolved salts are fully dissociated. $R = 0.08314\\ \\text{L bar K}^{-1}\\,\\text{mol}^{-1}$. Don't neglect the $\\ce{X-}$ that comes from $\\ce{MX2}$.)",
+     "n": 1.55,
+     "k": "(lambda K: 1000*K/(0.100+2*K/(0.100+2*K/(0.100+2*K/(0.100+2*K/0.1**2)**2)**2)**2)**2)(4*(1.20/(0.08314*300)/3)**3)",
+     "e": "<b>Osmosis:</b> $c = \\dfrac{1.20}{0.08314\\times300} = 0.0481\\ \\text{M}$ of ions. Each $\\ce{MX2}$ gives 3, so $s = 0.01604\\ \\text{M}$. <b>Solubility product:</b> $K_{\\text{sp}} = s(2s)^2 = 4s^3 = 1.65\\times10^{-5}$. <b>Common ion:</b> $s'(0.100+2s')^2 = 1.65\\times10^{-5}$. First try: $s' = 1.65\\times10^{-3}$. With $0.1033$ in the bracket it is $1.55\\times10^{-3}\\ \\text{M}$, and it stays there. About ten times less than in pure water.",
+     "u": "mmol",
+     "tol": 0.03
+    },
+    {
+     "t": "What is the volume of the vapour when the first drop of liquid forms?",
+     "n": 72.7,
+     "k": "0.08314*350*(0.5/0.600+0.5/0.300)",
+     "e": "The vapour still has $y_{\\text{A}} = y_{\\text{B}} = 0.500$. <b>Dew point:</b> $\\dfrac1p = \\dfrac{0.500}{0.600}+\\dfrac{0.500}{0.300} = 2.50$, so $p = 0.400\\ \\text{bar}$. <b>Gas law:</b> $V = \\dfrac{1.00\\times0.08314\\times350}{0.400} = 72.7\\ \\text{L}$.",
+     "u": "L",
+     "tol": 0.5,
+     "p": "A cylinder with a piston holds 1.00 mol of a vapour: 0.500 mol of A and 0.500 mol of B, at 350 K. The vapour is compressed slowly at constant temperature. The liquid that forms is an ideal solution. At 350 K $p_{\\text{A}}^\\circ = 0.600\\ \\text{bar}$ and $p_{\\text{B}}^\\circ = 0.300\\ \\text{bar}$. ($R = 0.08314\\ \\text{L bar K}^{-1}\\,\\text{mol}^{-1}$)",
+     "pn": 3
+    },
+    {
+     "t": "What is the pressure when exactly half of all the molecules (0.500 mol) are in the liquid?",
+     "n": 0.424,
+     "k": "math.sqrt(0.600*0.300)",
+     "e": "Let the liquid have $x_{\\text{A}} = x$. <b>Moles of A:</b> $0.500x+0.500y = 0.500$, so $y = 1-x$. <b>Raoult and Dalton:</b> $yp = 0.600x$ and $(1-y)p = 0.300(1-x)$. Put in $y = 1-x$: $(1-x)p = 0.600x$ and $xp = 0.300(1-x)$. Multiply them, and $x(1-x)$ drops out: $p^2 = 0.180$, so $p = 0.424\\ \\text{bar}$. It lies between the first drop (0.400) and the last bubble (0.450) ✓",
+     "u": "bar",
+     "tol": 0.004
+    },
+    {
+     "t": "The compression goes on until only one last tiny bubble of vapour is left. This bubble is taken out and condensed completely. What is the vapour pressure of the liquid it gives, at 350 K?",
+     "n": 0.5,
+     "k": "(0.5*0.6*0.6+0.5*0.3*0.3)/(0.5*0.6+0.5*0.3)",
+     "e": "Now the <b>liquid</b> has equal moles: $p = 0.500\\times0.600+0.500\\times0.300 = 0.450\\ \\text{bar}$. <b>The bubble:</b> $y_{\\text{A}} = \\dfrac{0.300}{0.450} = \\dfrac23$. Condensed, this is a liquid with $x_{\\text{A}} = \\dfrac23$. Raoult once more: $\\dfrac23\\times0.600+\\dfrac13\\times0.300 = 0.500\\ \\text{bar}$.",
+     "u": "bar",
+     "tol": 0.004
+    },
+    {
+     "t": "A 0.100 M solution of a weak acid HX has an osmotic pressure of 2.60 bar at 298 K. Equal volumes of this solution and of 0.100 M NaX are mixed. What is the pH of the mixture? ($R = 0.08314\\ \\text{L bar K}^{-1}\\,\\text{mol}^{-1}$)",
+     "n": 3.59,
+     "k": "-math.log10(0.1*(2.60/(0.1*0.08314*298)-1)**2/(2-2.60/(0.1*0.08314*298)))",
+     "e": "<b>Osmosis:</b> $i = \\dfrac{2.60}{0.100\\times0.08314\\times298} = 1.049$, so $\\alpha = 0.049$. <b>Equilibrium:</b> $K_{\\text{a}} = \\dfrac{0.100\\times0.0494^2}{1-0.0494} = 2.57\\times10^{-4}$. <b>Buffer:</b> with equal amounts of acid and salt pH $= \\text{p}K_{\\text{a}} = 3.59$.",
+     "tol": 0.03
+    },
+    {
+     "t": "A 1.50 L bottle holds 1.00 L of water (55.5 mol). 0.100 mol of $\\ce{CO2}$ is put in, the bottle is closed and shaken at 298 K. Then it is opened, all gas above the water is swept out quickly with a gas free of $\\ce{CO2}$, and it is closed and shaken again. What is the pressure of $\\ce{CO2}$ in the end? ($K_{\\text{H}} = 1670\\ \\text{bar}$; $\\ce{CO2}$ doesn't react, and none leaves the water while the bottle is open. $R = 0.08314\\ \\text{L bar K}^{-1}\\,\\text{mol}^{-1}$.)",
+     "n": 1.16,
+     "k": "0.100*(55.5/1670)/(0.5/(0.08314*298)+55.5/1670)**2",
+     "e": "<b>Sharing:</b> at pressure $p$ the gas space (0.50 L) holds $\\dfrac{0.50\\,p}{0.08314\\times298} = 0.02018\\,p$, and the water (Henry) $\\dfrac{55.5\\,p}{1670} = 0.03323\\,p$. The sum is $0.05341\\,p$. <b>First time:</b> $p = \\dfrac{0.100}{0.05341} = 1.872\\ \\text{bar}$, and the water holds $0.03323\\times1.872 = 0.0622\\ \\text{mol}$. <b>Second time</b> only this amount is there: $p = \\dfrac{0.0622}{0.05341} = 1.16\\ \\text{bar}$.",
+     "u": "bar",
+     "tol": 0.015
+    },
+    {
+     "t": "At 350 K $p_{\\text{A}}^\\circ = 0.80\\ \\text{bar}$ and $p_{\\text{B}}^\\circ = 1.00\\ \\text{bar}$. A and B form only one azeotrope at this temperature. It has $x_{\\text{B}} = 0.60$ and a vapour pressure of 1.20 bar. Which statements are right? <b>Tick all that apply.</b>",
+     "o": [
+      "over the azeotrope the partial pressure of A is 1.5 times the value from Raoult's law",
+      "$\\Delta_{\\text{mix}}G$ is negative for the azeotropic mixture",
+      "over a liquid with $x_{\\text{B}} = 0.30$ at 350 K the vapour has a mole fraction of B above 0.30",
+      "A and B must take in heat when they are mixed, because the deviation is positive"
+     ],
+     "e": "<b>Azeotrope and Dalton:</b> $y = x$, so $p_{\\text{A}} = 0.40\\times1.20 = 0.48\\ \\text{bar}$. <b>Raoult</b> gives $0.40\\times0.80 = 0.32\\ \\text{bar}$, and $\\dfrac{0.48}{0.32} = 1.5$. <b>Thermodynamics:</b> the liquids mix by themselves, so $\\Delta_{\\text{mix}}G<0$. The deviation follows $\\Delta_{\\text{mix}}G$, so the cause can be heat <b>or</b> entropy: ethanol with water gives out heat at room temperature and still deviates positively. <b>Distillation:</b> the azeotrope has the highest vapour pressure, so vapour moves towards it, to more B.",
+     "m": 3
+    },
+    {
+     "t": "An acid forms pairs in benzene: $\\ce{2HA <=> (HA)2}$. A solution with 0.200 mol of acid in 1 kg of benzene freezes 0.6144 K below pure benzene ($K_{\\text{f}} = 5.12\\ \\text{K kg mol}^{-1}$). At what molality of acid (counted as HA) are exactly half of the acid molecules in pairs? Use molalities in the equilibrium constant.",
+     "n": 0.02,
+     "k": "1/((0.200-0.6144/5.12)/(2*0.6144/5.12-0.200)**2)",
+     "e": "<b>Count:</b> particles $= \\dfrac{0.6144}{5.12} = 0.120$. With $a$ single molecules and $d$ pairs: $a+d = 0.120$ and $a+2d = 0.200$. So $d = 0.080$ and $a = 0.040$. <b>Equilibrium:</b> $K = \\dfrac{0.080}{0.040^2} = 50$. <b>Half in pairs</b> at molality $m$: $a = \\dfrac m2$ and $d = \\dfrac m4$, so $K = \\dfrac{m/4}{m^2/4} = \\dfrac1m$. $m = \\dfrac1{50} = 0.020$. In a more dilute solution fewer pairs, as Le Chatelier says ✓",
+     "u": "mol/kg",
+     "tol": 0.0004
+    },
+    {
+     "t": "A liquid boils at 350 K under 1 atm, and its enthalpy of vaporisation is 35.0 kJ/mol. A solution of a non-volatile solute in it (Raoult's law holds) boils at 360 K under 1 atm. Find the mole fraction of the solute. ($R = 8.314\\ \\text{J K}^{-1}\\,\\text{mol}^{-1}$)",
+     "n": 0.284,
+     "k": "1-math.exp(-35000/8.314*(1/350-1/360))",
+     "e": "10 K is too much for the formula with $K_{\\text{b}}$. Use the vapour pressure itself. <b>Pure liquid at 360 K:</b> $\\ln\\dfrac{p^\\circ}{1\\ \\text{atm}} = \\dfrac{35000}{8.314}\\left(\\dfrac1{350}-\\dfrac1{360}\\right) = 0.334$, so $p^\\circ = 1.397\\ \\text{atm}$. <b>Raoult:</b> the solution has 1 atm there, so $x_1 = \\dfrac{1}{1.397} = 0.716$, and $x_2 = 0.284$.",
+     "tol": 0.004
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 536 195" width="536" height="195" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<circle cx="81.1" cy="84.0" r="44" fill="#bbdefb" stroke="#263238" stroke-width="2"/>
+<line x1="81.1" y1="84.0" x2="46.3" y2="100.2" stroke="#78909c" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="41.3,102.6 48.9,102.3 46.4,97.0" fill="#78909c"/>
+<text x="67.1" y="83.6" font-size="16" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan font-style="italic">r</tspan></text>
+<text x="95.1" y="79.6" font-size="16" fill="#c62828" text-anchor="middle" xml:space="preserve"><tspan font-style="italic">P</tspan><tspan dy="4.0" font-size="11.5">i</tspan></text>
+<text x="81.1" y="29.6" font-size="16" fill="#c62828" text-anchor="middle" xml:space="preserve"><tspan font-style="italic">P</tspan><tspan dy="4.0" font-size="11.5">o</tspan></text>
+<text x="81.1" y="179.2" font-size="15" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>(a) drop: 1 surface</tspan></text>
+<polygon points="333.1,84.0 332.3,72.7 329.6,61.8 325.3,51.3 319.4,41.7 312.1,33.1 303.5,25.8 293.8,19.8 283.4,15.5 272.4,12.9 261.1,12.0 249.9,12.9 238.9,15.5 228.5,19.8 218.8,25.8 210.2,33.1 202.9,41.7 197.0,51.3 192.7,61.8 190.0,72.7 189.1,84.0 190.0,95.3 192.7,106.2 197.0,116.7 202.9,126.3 210.2,134.9 218.8,142.2 228.5,148.2 238.9,152.5 249.9,155.1 261.1,156.0 272.4,155.1 283.4,152.5 293.8,148.2 303.5,142.2 312.1,134.9 319.4,126.3 325.3,116.7 329.6,106.2 332.3,95.3 333.1,84.0" fill="#bbdefb" fill-opacity="1"/>
+<circle cx="261.1" cy="84.0" r="44" fill="#ffffff" stroke="#263238" stroke-width="2"/>
+<line x1="261.1" y1="84.0" x2="226.3" y2="100.2" stroke="#78909c" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="221.3,102.6 228.9,102.3 226.4,97.0" fill="#78909c"/>
+<text x="247.1" y="83.6" font-size="16" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan font-style="italic">r</tspan></text>
+<text x="275.1" y="79.6" font-size="16" fill="#c62828" text-anchor="middle" xml:space="preserve"><tspan font-style="italic">P</tspan><tspan dy="4.0" font-size="11.5">i</tspan></text>
+<text x="261.1" y="29.6" font-size="16" fill="#c62828" text-anchor="middle" xml:space="preserve"><tspan font-style="italic">P</tspan><tspan dy="4.0" font-size="11.5">o</tspan></text>
+<text x="261.1" y="179.2" font-size="15" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>(b) air bubble in liquid: 1</tspan></text>
+<circle cx="461.1" cy="84.0" r="44" fill="#bbdefb" stroke="#263238" stroke-width="2"/>
+<circle cx="461.1" cy="84.0" r="36" fill="#ffffff" stroke="#263238" stroke-width="2"/>
+<line x1="461.1" y1="84.0" x2="430.0" y2="98.5" stroke="#78909c" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="424.9,100.9 432.5,100.6 430.0,95.3" fill="#78909c"/>
+<text x="447.1" y="83.6" font-size="16" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan font-style="italic">r</tspan></text>
+<text x="475.1" y="79.6" font-size="16" fill="#c62828" text-anchor="middle" xml:space="preserve"><tspan font-style="italic">P</tspan><tspan dy="4.0" font-size="11.5">i</tspan></text>
+<text x="461.1" y="29.6" font-size="16" fill="#c62828" text-anchor="middle" xml:space="preserve"><tspan font-style="italic">P</tspan><tspan dy="4.0" font-size="11.5">o</tspan></text>
+<text x="461.1" y="179.2" font-size="15" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>(c) soap bubble: 2</tspan></text>
+</svg>

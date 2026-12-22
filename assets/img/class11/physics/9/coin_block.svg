@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 244 196" width="244" height="196" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<polygon points="12.0,183.6 232.0,183.6 232.0,53.6 12.0,53.6" fill="#bbdefb" fill-opacity="1"/>
+<line x1="12.0" y1="53.6" x2="232.0" y2="53.6" stroke="#1565c0" stroke-width="2" stroke-linecap="round"/>
+<polyline points="12.0,13.6 12.0,183.6 232.0,183.6 232.0,13.6" fill="none" stroke="#263238" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="72.0,87.6 162.0,87.6 162.0,33.6 72.0,33.6" fill="#ffe0b2" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="102.0,33.6 132.0,33.6 132.0,25.6 102.0,25.6" fill="#ffca28" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="146.0" y="27.2" font-size="16" fill="#263238" text-anchor="start" xml:space="preserve"><tspan>coin</tspan></text>
+<line x1="60.0" y1="87.6" x2="60.0" y2="59.2" stroke="#78909c" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="60.0,53.6 57.1,60.6 62.9,60.6" fill="#78909c"/>
+<line x1="60.0" y1="53.6" x2="60.0" y2="82.0" stroke="#78909c" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="60.0,87.6 62.9,80.6 57.1,80.6" fill="#78909c"/>
+<text x="47.0" y="76.5" font-size="17" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan font-style="italic">l</tspan></text>
+<line x1="192.0" y1="183.6" x2="192.0" y2="59.2" stroke="#78909c" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="192.0,53.6 189.1,60.6 194.9,60.6" fill="#78909c"/>
+<line x1="192.0" y1="53.6" x2="192.0" y2="178.0" stroke="#78909c" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="192.0,183.6 194.9,176.6 189.1,176.6" fill="#78909c"/>
+<text x="205.0" y="124.5" font-size="17" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan font-style="italic">h</tspan></text>
+</svg>

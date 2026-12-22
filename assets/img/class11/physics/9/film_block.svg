@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 379 218" width="379" height="218" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<polygon points="42.0,86.2 142.0,86.2 142.0,78.2 42.0,78.2" fill="#ffe082" fill-opacity="1"/>
+<polygon points="42.0,78.2 142.0,78.2 142.0,38.2 42.0,38.2" fill="#ffe0b2" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<text x="92.0" y="64.2" font-size="17" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>block</tspan></text>
+<polyline points="12.0,86.2 242.0,86.2 242.0,206.2" fill="none" stroke="#263238" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="242.0" y1="86.2" x2="260.0" y2="74.2" stroke="#263238" stroke-width="3" stroke-linecap="round"/>
+<circle cx="260.0" cy="74.2" r="16" fill="#eceff1" stroke="#263238" stroke-width="2"/>
+<circle cx="260.0" cy="74.2" r="3.6" fill="#263238"/>
+<polyline points="142.0,58.2 260.0,58.2" fill="none" stroke="#6d4c41" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="276.0,74.2 276.0,146.2" fill="none" stroke="#6d4c41" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="276.0" cy="159.2" r="13" fill="#ffe0b2" stroke="#263238" stroke-width="2"/>
+<text x="298.0" y="165.1" font-size="17" fill="#263238" text-anchor="start" xml:space="preserve"><tspan>0.010 kg</tspan></text>
+<text x="32.0" y="111.8" font-size="16" fill="#263238" text-anchor="start" xml:space="preserve"><tspan>liquid film, 0.30 mm</tspan></text>
+<line x1="72.0" y1="98.2" x2="82.0" y2="83.2" stroke="#78909c" stroke-width="1.3" stroke-linecap="round"/>
+<line x1="162.0" y1="38.2" x2="212.0" y2="38.2" stroke="#2e7d32" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="203.2" y1="42.9" x2="212.0" y2="38.2" stroke="#2e7d32" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="203.2" y1="33.5" x2="212.0" y2="38.2" stroke="#2e7d32" stroke-width="2.2" stroke-linecap="round"/>
+<text x="187.0" y="28.1" font-size="17" fill="#2e7d32" text-anchor="middle" xml:space="preserve"><tspan font-style="italic">v</tspan></text>
+</svg>

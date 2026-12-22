@@ -1,0 +1,327 @@
+{
+ "title": "1. Relations and Functions",
+ "tests": [
+  {
+   "q": [
+    {
+     "t": "On $\\{1, 2, 3, 4\\}$ let $R = \\{(1,1), (2,2), (3,3), (4,4), (1,3), (3,1)\\}$. What is $R$?",
+     "o": [
+      "an equivalence relation",
+      "reflexive and symmetric, but not transitive",
+      "reflexive and transitive, but not symmetric",
+      "symmetric and transitive, but not reflexive"
+     ],
+     "e": "All four loops are there. $(1, 3)$ has its partner $(3, 1)$. The two-step paths $1 \\to 3 \\to 1$ and $3 \\to 1 \\to 3$ need $(1, 1)$ and $(3, 3)$, which are there. The classes are $\\{1, 3\\}$, $\\{2\\}$ and $\\{4\\}$."
+    },
+    {
+     "t": "Which properties has the relation $a < b$ on $\\mathbb{R}$?",
+     "o": [
+      "transitive only",
+      "reflexive and transitive only",
+      "symmetric only",
+      "none of the three"
+     ],
+     "e": "$a < a$ is false, so it is not reflexive. $1 < 2$ but not $2 < 1$, so it is not symmetric. If $a < b$ and $b < c$, then $a < c$, so it is transitive."
+    },
+    {
+     "t": "$f : \\mathbb{R} \\to \\mathbb{R}$, $f(x) = 3x - 4$. What is $f^{-1}(11)$?",
+     "n": 5,
+     "k": "F(11+4,3)",
+     "e": "$f^{-1}(11)$ is the $x$ with $f(x) = 11$: $3x - 4 = 11$ gives $x = 5$."
+    },
+    {
+     "t": "$f(x) = x + 2$ and $g(x) = x^2$. What is $(g \\circ f)(3)$?",
+     "n": 25,
+     "k": "(3+2)**2",
+     "e": "$f$ works first: $f(3) = 5$. Then $g(5) = 25$. (The other order, $(f \\circ g)(3)$, gives $11$.)"
+    },
+    {
+     "t": "Which of these functions from $\\mathbb{R}$ to $\\mathbb{R}$ is one-one?",
+     "o": [
+      "$5 - 2x$",
+      "$x^2 - 2x$",
+      "$|x - 1|$",
+      "$\\cos x$"
+     ],
+     "e": "$5 - 2x_1 = 5 - 2x_2$ gives $x_1 = x_2$. For the others two inputs share an output: $x^2 - 2x$ is $0$ at $0$ and $2$, $|x - 1|$ is $1$ at $0$ and $2$, and $\\cos x$ is $1$ at $0$ and $2\\pi$."
+    },
+    {
+     "t": "$f = \\{(1, a), (2, b), (3, a)\\}$ is a function from $\\{1, 2, 3\\}$ to $\\{a, b\\}$. Which is true?",
+     "o": [
+      "onto but not one-one",
+      "one-one but not onto",
+      "one-one and onto",
+      "neither one-one nor onto"
+     ],
+     "e": "$1$ and $3$ share the image $a$, so $f$ is not one-one. Both $a$ and $b$ are reached, so it is onto."
+    },
+    {
+     "t": "How many one-one functions are there from a set of $3$ elements to a set of $5$ elements?",
+     "n": 60,
+     "k": "5*4*3",
+     "e": "The first input has $5$ choices, the second $4$ and the third $3$, because used outputs can't be used again: $5 \\times 4 \\times 3 = 60$."
+    },
+    {
+     "t": "How many onto functions are there from a set of $4$ elements to itself?",
+     "n": 24,
+     "k": "math.factorial(4)",
+     "e": "For a finite set to itself, onto means one-one as well. So the images are the four elements in some order: $4! = 24$."
+    },
+    {
+     "t": "On $\\mathbb{Z}$ let $a \\, R \\, b$ mean that $5$ divides $a - b$. Which number is in the class of $3$?",
+     "o": [
+      "$-7$",
+      "$-3$",
+      "$7$",
+      "$-5$"
+     ],
+     "e": "$-7 - 3 = -10$ is divisible by $5$. The differences for $-3$, $7$ and $-5$ are $-6$, $4$ and $-8$, which are not."
+    },
+    {
+     "t": "$f(x) = x^2 - 9$. For which domain and codomain is $f$ bijective?",
+     "o": [
+      "$(-\\infty, 0] \\to [-9, \\infty)$",
+      "$\\mathbb{R} \\to [-9, \\infty)$",
+      "$[0, \\infty) \\to \\mathbb{R}$",
+      "$[-3, \\infty) \\to [-9, \\infty)$"
+     ],
+     "e": "On $(-\\infty, 0]$ the function only falls, and it takes every value from $-9$ upwards. With the domains $\\mathbb{R}$ and $[-3, \\infty)$ it is not one-one, because $f(-1) = f(1)$. With the codomain $\\mathbb{R}$ it is not onto, because $-10$ is never reached."
+    }
+   ]
+  },
+  {
+   "q": [
+    {
+     "t": "The picture shows a relation on $\\{1, 2, 3, 4\\}$: an arrow from $a$ to $b$ means $(a, b) \\in R$. What is the least number of arrows that must be added to make $R$ an equivalence relation?",
+     "n": 6,
+     "k": "4**2-10",
+     "e": "There are $10$ arrows: four loops and three couples. All four dots hang together ($1 - 2 - 3 - 4$), so they must be one class. That needs all $4^2 = 16$ arrows, so $6$ more.",
+     "img": "assets/img/class12/math/1/test_dots.svg",
+     "alt": "Four dots 1, 2, 3 and 4, each with a loop. Arrows go both ways between 1 and 2, between 2 and 3, and between 3 and 4."
+    },
+    {
+     "t": "The graph shows a bijective function $f : \\mathbb{R} \\to \\mathbb{R}$ with $f(x) = x^2$ for $x < 0$ and $f(x) = -x$ for $x \\ge 0$. What is $f^{-1}(4) + f^{-1}(-3)$?",
+     "n": 1,
+     "k": "-math.sqrt(4)+3",
+     "e": "$f(x) = 4$ is positive, so it comes from $x < 0$: $x^2 = 4$ gives $x = -2$. $f(x) = -3$ is negative, so it comes from $x > 0$: $x = 3$. The sum is $1$.",
+     "img": "assets/img/class12/math/1/test_graph.svg",
+     "alt": "A graph that falls all the way: the left half of a parabola above the x-axis, and a straight line down to the right from O."
+    },
+    {
+     "t": "What is the inverse of $f(x) = \\frac{2x + 1}{x - 3}$, $x \\ne 3$?",
+     "o": [
+      "$\\frac{3x + 1}{x - 2}$",
+      "$\\frac{x - 3}{2x + 1}$",
+      "$\\frac{3x - 1}{x - 2}$",
+      "$\\frac{3x + 1}{x + 2}$"
+     ],
+     "e": "$y(x - 3) = 2x + 1$ gives $x(y - 2) = 3y + 1$, so $x = \\frac{3y + 1}{y - 2}$. ($\\frac{x-3}{2x+1}$ is $\\frac{1}{f(x)}$, which is something else.)"
+    },
+    {
+     "t": "How many equivalence relations on a set of $4$ elements have exactly two classes?",
+     "n": 7,
+     "k": "2**3-1",
+     "e": "Count the ways to cut the set into two pieces. Sizes $1$ and $3$: choose the single one, $4$ ways. Sizes $2$ and $2$: $3$ ways, because the two pairs have no names. Together $7$."
+    },
+    {
+     "t": "How many relations on $\\{1, 2, 3\\}$ are reflexive but not symmetric?",
+     "n": 56,
+     "k": "2**6-2**3",
+     "e": "Reflexive: the $3$ loops are fixed and $6$ pairs are free, so $2^6 = 64$. Of these, the symmetric ones are fixed by $3$ mirror couples: $2^3 = 8$. So $64 - 8 = 56$."
+    },
+    {
+     "t": "How many functions from a set of $4$ elements onto a set of $3$ elements are there?",
+     "n": 36,
+     "k": "3**4-3*2**4+3",
+     "e": "$3^4 - 3 \\times 2^4 + 3 \\times 1^4 = 81 - 48 + 3 = 36$. Check: exactly two inputs share an output, ${}^{4}C_{2} \\times 3! = 36$."
+    },
+    {
+     "t": "$f(x) = x^2 + 1$ for all real $x$, and $g(x) = \\sqrt{x - 1}$ for $x \\ge 1$. What is $f \\circ g$?",
+     "o": [
+      "$x$, for $x \\ge 1$ only",
+      "$x$, for every real $x$",
+      "$|x|$, for every real $x$",
+      "$\\sqrt{x^2 - 1}$, for $x \\ge 1$ only"
+     ],
+     "e": "$f(g(x)) = (\\sqrt{x - 1})^2 + 1 = x$. But $g$ works first and accepts only $x \\ge 1$. ($|x|$ for every real $x$ is the other order, $g \\circ f$.)"
+    },
+    {
+     "t": "$f(x) = ax + b$ with $a > 0$, and $f(f(x)) = 9x + 8$ for every real $x$. What is $f(5)$?",
+     "n": 17,
+     "k": "3*5+F(8,4)",
+     "e": "$f(f(x)) = a^2x + ab + b$. So $a^2 = 9$ and $a = 3$. Then $4b = 8$ and $b = 2$. $f(5) = 17$."
+    },
+    {
+     "t": "$f : \\mathbb{Z} \\to \\mathbb{Z}$ has $f(n) = \\frac{n}{2}$ if $n$ is even and $f(n) = 0$ if $n$ is odd. Which is true?",
+     "o": [
+      "onto but not one-one",
+      "one-one but not onto",
+      "one-one and onto",
+      "neither one-one nor onto"
+     ],
+     "e": "$f(1) = f(3) = 0$, so $f$ is not one-one. Any integer $m$ is $f(2m)$, so $f$ is onto."
+    },
+    {
+     "t": "$f : A \\to B$ and $g : B \\to C$, and $g \\circ f$ is onto. What must be true?",
+     "o": [
+      "$g$ is onto",
+      "$f$ is onto",
+      "$f$ is one-one",
+      "$g$ is one-one"
+     ],
+     "e": "Every $z \\in C$ is $g(f(x))$ for some $x$, so it is an output of $g$. Nothing else is forced: with $A = \\{1, 2\\}$, $B = \\{1, 2, 3\\}$, $C = \\{1\\}$ and all images equal to $1$, $g \\circ f$ is onto, but $f$ is neither onto nor one-one, and $g$ is not one-one."
+    }
+   ]
+  },
+  {
+   "q": [
+    {
+     "t": "$R$ is the smallest equivalence relation on $\\{1, 2, 3, 4, 5, 6, 7\\}$ that contains $(1, 2)$, $(2, 3)$, $(4, 5)$ and $(6, 5)$. How many ordered pairs has $R$?",
+     "n": 19,
+     "k": "3**2+3**2+1",
+     "e": "The given pairs join the elements into $\\{1, 2, 3\\}$ and $\\{4, 5, 6\\}$, and $7$ stays alone. A class with $k$ elements gives $k^2$ pairs: $9 + 9 + 1 = 19$."
+    },
+    {
+     "t": "How many one-one functions $f : \\{1, 2, 3, 4\\} \\to \\{1, 2, 3, 4, 5, 6, 7\\}$ satisfy $f(1) < f(2)$?",
+     "n": 420,
+     "k": "F(7*6*5*4,2)",
+     "e": "There are $7 \\times 6 \\times 5 \\times 4 = 840$ one-one functions. Swapping $f(1)$ and $f(2)$ pairs each one with $f(1) < f(2)$ with one that has $f(1) > f(2)$. They are never equal, so it is half: $420$."
+    },
+    {
+     "t": "$f : [3, \\infty) \\to [5, \\infty)$, $f(x) = x^2 - 6x + 14$. What is $f^{-1}(21)$?",
+     "n": 7,
+     "k": "3+math.sqrt(21-5)",
+     "e": "$f(x) = (x - 3)^2 + 5$. $(x - 3)^2 = 16$ gives $x = 7$ or $x = -1$, and only $7$ is in the domain."
+    },
+    {
+     "t": "$f : \\mathbb{R} \\to \\mathbb{R}$, $f(x) = \\log_2 \\left(x + \\sqrt{x^2 + 1}\\right)$. What is $f^{-1}(x)$?",
+     "o": [
+      "$\\frac{2^x - 2^{-x}}{2}$",
+      "$\\frac{2^x + 2^{-x}}{2}$",
+      "$2^x - 2^{-x}$",
+      "$2^{x + \\sqrt{x^2 + 1}}$"
+     ],
+     "e": "$2^y = x + \\sqrt{x^2 + 1}$. Its reciprocal is $2^{-y} = \\sqrt{x^2 + 1} - x$, because $(\\sqrt{x^2 + 1} + x)(\\sqrt{x^2 + 1} - x) = 1$. Subtract: $2^y - 2^{-y} = 2x$."
+    },
+    {
+     "t": "$f(x) = \\frac{x - 1}{x + 1}$. Start with $5$ and apply $f$ ten times in a row. What do you get? (Give a decimal.)",
+     "n": -0.2,
+     "k": "-F(1,5)",
+     "e": "$f(f(x)) = \\frac{(x - 1) - (x + 1)}{(x - 1) + (x + 1)} = -\\frac{1}{x}$. So four steps give $-\\frac{1}{-1/x} = x$ back. $10 = 4 + 4 + 2$, so ten steps do the same as two: $-\\frac{1}{5} = -0.2$."
+    },
+    {
+     "t": "How many functions $f$ from $\\{1, 2, 3, 4, 5\\}$ to itself satisfy $f(f(x)) = x$ for every $x$, but $f(x) = x$ for only one $x$?",
+     "n": 15,
+     "k": "5*3",
+     "e": "Such an $f$ leaves some elements fixed and swaps the others in pairs. Only one is fixed: $5$ choices. The other four must form two swapped pairs. The smallest of them has $3$ possible partners, and the last two are then a pair. $5 \\times 3 = 15$."
+    },
+    {
+     "t": "On $\\{1, 2, 3, \\dots, 12\\}$ let $a \\, R \\, b$ mean that $ab$ is a perfect square. This is an equivalence relation. How many ordered pairs has it?",
+     "n": 22,
+     "k": "sum([1 for a in range(1,13) for b in range(1,13) if math.isqrt(a*b)**2==a*b])",
+     "e": "Two numbers are related when they have the same part left over after taking out squares. The classes are $\\{1, 4, 9\\}$, $\\{2, 8\\}$, $\\{3, 12\\}$, and $5, 6, 7, 10, 11$ each alone. $9 + 4 + 4 + 5 = 22$."
+    },
+    {
+     "t": "$f : \\mathbb{R} \\to \\mathbb{R}$, $f(x) = x^3 + x - 8$, is bijective. For which $x$ is $f(x) = f^{-1}(x)$?",
+     "n": 2,
+     "k": "[x for x in range(-20,21) if x**3+x-8==x][0]",
+     "e": "$x^3$ and $x$ both increase, so $f$ is increasing. Then $f(x) = f^{-1}(x)$ happens only where $f(x) = x$: $x^3 = 8$, so $x = 2$."
+    },
+    {
+     "t": "How many functions from $\\{1, 2, 3, 4, 5\\}$ onto $\\{1, 2, 3\\}$ satisfy $f(1) = 3$?",
+     "n": 50,
+     "k": "F(3**5-3*2**5+3,3)",
+     "e": "There are $3^5 - 3 \\times 2^5 + 3 = 150$ onto functions. The three outputs play the same part, so $f(1)$ is each of them equally often: $150 \\div 3 = 50$."
+    },
+    {
+     "t": "$f(x) = 2x + 1$ and $(f \\circ g)(x) = 6x^2 - 4x + 9$ for every real $x$. What is $g(x)$?",
+     "o": [
+      "$3x^2 - 2x + 4$",
+      "$3x^2 - 2x + 5$",
+      "$6x^2 - 4x + 8$",
+      "$\\frac{3}{2}x^2 - 5x + \\frac{25}{2}$"
+     ],
+     "e": "$2g(x) + 1 = 6x^2 - 4x + 9$ gives $g(x) = 3x^2 - 2x + 4$: take away $1$ first, then halve."
+    }
+   ]
+  },
+  {
+   "q": [
+    {
+     "t": "How many equivalence relations on a set of $6$ elements have exactly $12$ ordered pairs?",
+     "n": 35,
+     "k": "F(math.factorial(6),2**3*math.factorial(3))+math.comb(6,3)",
+     "e": "The class sizes add up to $6$ and their squares to $12$. A class of $4$ is too big ($16$). With a class of $3$: $9$ is used, and $3$ elements must give $3$ pairs, so $3, 1, 1, 1$. Without one: $2, 2, 2$ gives $12$ (with fewer pairs of two the sum is smaller). Sizes $3, 1, 1, 1$: ${}^{6}C_{3} = 20$ ways. Sizes $2, 2, 2$: $\\frac{6!}{2! \\, 2! \\, 2! \\times 3!} = 15$ ways. Together $35$."
+    },
+    {
+     "t": "How many functions from $\\{1, 2, 3, 4, 5\\}$ onto $\\{1, 2, 3\\}$ satisfy $f(1) < f(2)$?",
+     "n": 57,
+     "k": "F((3**5-3*2**5+3)-(3**4-3*2**4+3),2)",
+     "e": "There are $3^5 - 3 \\times 2^5 + 3 = 150$ onto functions. Those with $f(1) = f(2)$: glue $1$ and $2$ into one input, which leaves $3^4 - 3 \\times 2^4 + 3 = 36$. In the other $114$, swapping the images of $1$ and $2$ pairs $f(1) < f(2)$ with $f(1) > f(2)$. So half of them: $57$."
+    },
+    {
+     "t": "How many functions $f$ from $\\{1, 2, 3, 4, 5\\}$ to itself satisfy $f(f(x)) = f(x)$ for every $x$, and $f(1) \\ne 1$?",
+     "n": 92,
+     "k": "sum([math.comb(4,k)*k**(5-k) for k in range(1,5)])",
+     "e": "The first condition says that every <b>output</b> of $f$ is left fixed. So $f(1) \\ne 1$ means that $1$ is not in the range. Let the range have $k$ elements, chosen from $2, 3, 4, 5$: ${}^{4}C_{k}$ choices. Each of them must go to itself, and each of the other $5 - k$ elements (with $1$ among them) may go to any of the $k$: $k^{5-k}$ ways. The sum is $4 \\times 1 + 6 \\times 2^3 + 4 \\times 3^2 + 1 \\times 4 = 4 + 48 + 36 + 4 = 92$."
+    },
+    {
+     "t": "For how many $x$ is $f(f(f(x))) = x$?",
+     "n": 8,
+     "k": "2**3",
+     "e": "Each half of $[0, 1]$ is stretched by $f$ over the whole of $[0, 1]$. So $f \\circ f$ has $4$ straight pieces and $f \\circ f \\circ f$ has $8$, and each of them runs all the way between the heights $0$ and $1$, with slope $8$ or $-8$. The line $y = x$ crosses each piece exactly once. No two crossings coincide, because the pieces join only at the heights $0$ and $1$: the line is at height $0$ only at $x = 0$, the start of the first piece, and at height $1$ only at $x = 1$, where the graph is at $0$. So there are $8$.",
+     "p": "The function $f : [0, 1] \\to [0, 1]$ has $f(x) = 2x$ for $0 \\le x \\le \\frac{1}{2}$ and $f(x) = 2 - 2x$ for $\\frac{1}{2} < x \\le 1$.",
+     "pn": 3,
+     "pimg": "assets/img/class12/math/1/test_tent.svg",
+     "palt": "The graph of f: a straight line from (0, 0) up to (1/2, 1), then a straight line down to (1, 0)."
+    },
+    {
+     "t": "Add all the $x$ with $f(f(f(x))) = x$ but $f(x) \\ne x$. The sum is $\\frac{m}{n}$ in lowest terms. What is $m + n$?",
+     "n": 269,
+     "k": "(F(12,7)+F(20,9)-F(2,3)).numerator+(F(12,7)+F(20,9)-F(2,3)).denominator",
+     "e": "On the rising pieces $f \\circ f \\circ f$ is $8x - k$ with $k = 0, 2, 4, 6$. So $x = \\frac{k}{7}$: $0, \\frac{2}{7}, \\frac{4}{7}, \\frac{6}{7}$. On the falling pieces it is $k - 8x$ with $k = 2, 4, 6, 8$. So $x = \\frac{k}{9}$: $\\frac{2}{9}, \\frac{4}{9}, \\frac{6}{9}, \\frac{8}{9}$. $f(x) = x$ holds for $0$ and for $x = 2 - 2x$, that is $\\frac{2}{3} = \\frac{6}{9}$. Leave these two out: $\\frac{12}{7} + \\frac{14}{9} = \\frac{206}{63}$, and $206 + 63 = 269$."
+    },
+    {
+     "t": "Let $g$ and $h$ be functions from $[0, 1]$ to $[0, 1]$. Which statements are true?",
+     "o": [
+      "There are infinitely many $g$ with $f \\circ g = I$ (the identity on $[0, 1]$).",
+      "Every $g$ with $f \\circ g = I$ is one-one.",
+      "There is an $h$ with $h \\circ f = I$.",
+      "Some $g$ with $f \\circ g = I$ is onto."
+     ],
+     "e": "$f(g(x)) = x$ means that $g(x)$ is one of the two inputs $\\frac{x}{2}$ and $1 - \\frac{x}{2}$. For each $x \\ne 1$ you may choose freely, so there are infinitely many $g$. If $g(x_1) = g(x_2)$, apply $f$: $x_1 = x_2$, so every such $g$ is one-one. An $h$ with $h \\circ f = I$ would make $f$ one-one, but $f(0) = f(1)$. If $g$ were onto, both $0$ and $1$ would be outputs of $g$. But $f(0) = f(1) = 0$ means that both could only come from $x = 0$.",
+     "m": 2
+    },
+    {
+     "t": "For how many integers $k$ is $f(x) = x^3 + kx^2 + 3x + 1$ one-one on $\\mathbb{R}$?",
+     "n": 7,
+     "k": "len([k for k in range(-50,51) if k*k<=9])",
+     "e": "$\\frac{f(u) - f(v)}{u - v} = u^2 + uv + v^2 + k(u + v) + 3$ for $u \\ne v$. Put $s = u + v$. Then $uv < \\frac{s^2}{4}$, because $u \\ne v$, and $uv$ takes every value below $\\frac{s^2}{4}$. The expression is $s^2 - uv + ks + 3$, so it takes every value above $\\frac{3}{4}s^2 + ks + 3$. It is never $0$ exactly when $\\frac{3}{4}s^2 + ks + 3 \\ge 0$ for every $s$, that is $k^2 - 9 \\le 0$. So $k = -3, \\dots, 3$: seven integers. (At $k = 3$, $f(x) = (x + 1)^3$ is indeed one-one.)"
+    },
+    {
+     "t": "$f(x) = \\frac{ax + b}{cx + d}$ has $f(0) = 1$, $f(1) = 3$ and $f(3) = 0$. Start with $2$ and apply $f$ a hundred times in a row. What do you get? (Give a decimal.)",
+     "n": -0.6,
+     "k": "F(3*2-9,7*2-9)",
+     "e": "Follow the given values: $0 \\to 1 \\to 3 \\to 0$. So $f \\circ f \\circ f$ leaves $0$, $1$ and $3$ fixed. It is again a fraction of the form $\\frac{px + q}{rx + s}$, and $\\frac{px + q}{rx + s} = x$ is an equation of degree at most $2$. It can't have three roots, unless it holds for every $x$. So three steps always lead back, and $100 = 3 \\times 33 + 1$ steps do the same as one step. Now find $f(2)$. $f(0) = 1$ gives $b = d$. $f(3) = 0$ gives $b = -3a$. $f(1) = 3$ gives $a + b = 3(c + d)$, so $-2a = 3c - 9a$ and $c = \\frac{7a}{3}$. With $a = 3$: $f(x) = \\frac{3x - 9}{7x - 9}$ and $f(2) = -\\frac{3}{5} = -0.6$. (Check: $2 \\to -\\frac{3}{5} \\to \\frac{9}{11} \\to 2$.)"
+    },
+    {
+     "t": "$A = \\{1, 2, 3, 4, 5, 6\\}$. On $A \\times A$ let $(a, b) \\, R \\, (c, d)$ mean $ad = bc$. This is an equivalence relation. How many ordered pairs of elements of $A \\times A$ are in $R$?",
+     "n": 86,
+     "k": "sum([1 for a in range(1,7) for b in range(1,7) for c in range(1,7) for d in range(1,7) if a*d==b*c])",
+     "e": "$ad = bc$ means $\\frac{a}{b} = \\frac{c}{d}$, so there is one class for each value of the fraction. A class with $k$ elements gives $k^2$ pairs in $R$. Take the fraction in lowest terms, $\\frac{p}{q}$. Its class is $(p, q), (2p, 2q), \\dots$ as long as the larger number is at most $6$. Value $1$: $6$ elements. Larger number $2$: $2$ classes ($\\frac{1}{2}$ and $2$) with $3$ elements. Larger number $3$: $4$ classes with $2$ elements. Larger number $4$, $5$ or $6$: $4 + 8 + 4 = 16$ classes with $1$ element. (Check: $6 + 6 + 8 + 16 = 36$.) So $R$ has $36 + 2 \\times 9 + 4 \\times 4 + 16 = 86$ pairs."
+    },
+    {
+     "t": "$f : \\mathbb{R} \\to \\mathbb{R}$ satisfies $f(f(x)) = 4x + 3$ for every real $x$. Which statements must be true?",
+     "o": [
+      "$f$ is one-one",
+      "$f$ is onto",
+      "$f(-1) = -1$",
+      "$f(x) = 2x + 1$ for every $x$"
+     ],
+     "e": "$4x + 3$ is bijective. So $f \\circ f$ is one-one, which makes $f$ (working first) one-one, and it is onto, which makes $f$ (working last) onto. Now work out $f(f(f(x)))$ in two ways: $f(4x + 3) = 4f(x) + 3$. At $x = -1$ this is $f(-1) = 4f(-1) + 3$, so $f(-1) = -1$. But $f(x) = -2x - 3$ also fits: $-2(-2x - 3) - 3 = 4x + 3$. So $f$ need not be $2x + 1$.",
+     "m": 3
+    }
+   ]
+  }
+ ]
+}

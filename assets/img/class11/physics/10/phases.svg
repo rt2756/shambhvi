@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 781 317" width="781" height="317" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<polygon points="60.0,251.6 130.0,191.6 112.0,51.6 60.0,51.6" fill="#e1f5fe" fill-opacity="1"/>
+<polygon points="130.0,191.6 112.0,51.6 290.0,51.6 260.0,101.6 200.0,156.6" fill="#bbdefb" fill-opacity="1"/>
+<polyline points="60.0,237.6 61.6,236.8 63.7,235.8 66.1,234.7 68.8,233.5 71.7,232.2 74.9,230.7 78.1,229.2 81.5,227.6 84.8,226.0 88.1,224.3 91.4,222.6 94.5,220.9 97.4,219.3 100.0,217.6 102.5,215.9 105.1,214.0 107.6,212.0 110.2,209.9 112.7,207.7 115.1,205.5 117.5,203.3 119.8,201.2 121.9,199.2 123.9,197.3 125.7,195.6 127.4,194.0 128.8,192.7 130.0,191.6" fill="none" stroke="#263238" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="130.0,191.6 132.9,190.2 136.4,188.6 140.6,186.8 145.2,184.7 150.2,182.5 155.6,180.1 161.2,177.5 167.0,174.8 172.9,172.0 178.7,169.1 184.4,166.1 189.9,163.0 195.1,159.8 200.0,156.6 204.7,153.2 209.6,149.3 214.6,145.1 219.6,140.7 224.6,136.2 229.6,131.5 234.4,126.9 239.0,122.4 243.4,118.0 247.5,113.9 251.3,110.1 254.7,106.7 257.6,103.9 260.0,101.6" fill="none" stroke="#263238" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="130.0,191.6 112.0,51.6" fill="none" stroke="#263238" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="60.0" y1="251.6" x2="314.8" y2="251.6" stroke="#263238" stroke-width="1.8" stroke-linecap="round"/>
+<polygon points="322.0,251.6 313.0,247.8 313.0,255.4" fill="#263238"/>
+<line x1="60.0" y1="251.6" x2="60.0" y2="42.8" stroke="#263238" stroke-width="1.8" stroke-linecap="round"/>
+<polygon points="60.0,35.6 56.2,44.6 63.8,44.6" fill="#263238"/>
+<text x="328.0" y="257.2" font-size="16" fill="#263238" text-anchor="start" xml:space="preserve"><tspan font-style="italic">t</tspan><tspan dy="4.0" font-size="11.5">C</tspan><tspan dy="-4.0"> / °C</tspan></text>
+<text x="60.0" y="27.2" font-size="16" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan font-style="italic">P</tspan><tspan> / atm</tspan></text>
+<text x="88.0" y="97.2" font-size="16" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>ice</tspan></text>
+<text x="180.0" y="83.2" font-size="16" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>water</tspan></text>
+<text x="200.0" y="235.2" font-size="16" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>vapour</tspan></text>
+<circle cx="130.0" cy="191.6" r="3.6" fill="#263238"/>
+<circle cx="260.0" cy="101.6" r="3.6" fill="#263238"/>
+<line x1="130.0" y1="251.6" x2="130.0" y2="191.6" stroke="#78909c" stroke-width="1.3" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="130.0" y="273.9" font-size="15" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>0.01</tspan></text>
+<line x1="260.0" y1="251.6" x2="260.0" y2="101.6" stroke="#78909c" stroke-width="1.3" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="260.0" y="273.9" font-size="15" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>374</tspan></text>
+<line x1="60.0" y1="191.6" x2="130.0" y2="191.6" stroke="#78909c" stroke-width="1.3" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="51.0" y="196.8" font-size="15" fill="#263238" text-anchor="end" xml:space="preserve"><tspan>0.006</tspan></text>
+<line x1="60.0" y1="101.6" x2="260.0" y2="101.6" stroke="#78909c" stroke-width="1.3" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="51.0" y="106.8" font-size="15" fill="#263238" text-anchor="end" xml:space="preserve"><tspan>218</tspan></text>
+<line x1="60.0" y1="136.6" x2="122.9" y2="136.6" stroke="#78909c" stroke-width="1.3" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="51.0" y="141.8" font-size="15" fill="#263238" text-anchor="end" xml:space="preserve"><tspan>1</tspan></text>
+<text x="142.0" y="206.5" font-size="14" fill="#263238" text-anchor="start" xml:space="preserve"><tspan>triple point</tspan></text>
+<text x="190.0" y="301.2" font-size="16" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>(a) water</tspan></text>
+<polygon points="460.0,251.6 550.0,151.6 572.0,51.6 460.0,51.6" fill="#e1f5fe" fill-opacity="1"/>
+<polygon points="550.0,151.6 572.0,51.6 685.0,51.6 650.0,91.6 600.0,126.6" fill="#bbdefb" fill-opacity="1"/>
+<polyline points="460.0,237.6 462.1,236.2 464.6,234.5 467.6,232.5 470.9,230.3 474.6,228.0 478.5,225.4 482.5,222.7 486.6,219.9 490.8,217.0 495.0,214.0 499.0,210.9 502.9,207.8 506.6,204.7 510.0,201.6 513.3,198.3 516.6,194.8 520.0,190.9 523.3,186.9 526.7,182.7 529.9,178.5 533.1,174.3 536.2,170.3 539.1,166.3 541.8,162.6 544.3,159.3 546.5,156.2 548.4,153.7 550.0,151.6" fill="none" stroke="#263238" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="550.0,151.6 552.0,150.6 554.5,149.4 557.4,148.1 560.6,146.6 564.2,144.9 567.9,143.2 571.9,141.3 575.9,139.3 580.1,137.3 584.3,135.2 588.4,133.1 592.4,130.9 596.3,128.8 600.0,126.6 603.7,124.3 607.6,121.8 611.6,119.1 615.7,116.3 619.9,113.4 624.1,110.5 628.1,107.5 632.1,104.7 635.8,101.9 639.4,99.3 642.6,97.0 645.5,94.9 648.0,93.0 650.0,91.6" fill="none" stroke="#263238" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="550.0,151.6 572.0,51.6" fill="none" stroke="#263238" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="460.0" y1="251.6" x2="702.8" y2="251.6" stroke="#263238" stroke-width="1.8" stroke-linecap="round"/>
+<polygon points="710.0,251.6 701.0,247.8 701.0,255.4" fill="#263238"/>
+<line x1="460.0" y1="251.6" x2="460.0" y2="42.8" stroke="#263238" stroke-width="1.8" stroke-linecap="round"/>
+<polygon points="460.0,35.6 456.2,44.6 463.8,44.6" fill="#263238"/>
+<text x="716.0" y="257.2" font-size="16" fill="#263238" text-anchor="start" xml:space="preserve"><tspan font-style="italic">t</tspan><tspan dy="4.0" font-size="11.5">C</tspan><tspan dy="-4.0"> / °C</tspan></text>
+<text x="460.0" y="27.2" font-size="16" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan font-style="italic">P</tspan><tspan> / atm</tspan></text>
+<text x="500.0" y="127.2" font-size="16" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>solid</tspan></text>
+<text x="614.0" y="75.2" font-size="16" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>liquid</tspan></text>
+<text x="610.0" y="197.2" font-size="16" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>vapour</tspan></text>
+<circle cx="550.0" cy="151.6" r="3.6" fill="#263238"/>
+<circle cx="650.0" cy="91.6" r="3.6" fill="#263238"/>
+<line x1="550.0" y1="251.6" x2="550.0" y2="151.6" stroke="#78909c" stroke-width="1.3" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="556.0" y="273.5" font-size="14" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>−56.6</tspan></text>
+<line x1="460.0" y1="151.6" x2="550.0" y2="151.6" stroke="#78909c" stroke-width="1.3" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="451.0" y="156.8" font-size="15" fill="#263238" text-anchor="end" xml:space="preserve"><tspan>5.1</tspan></text>
+<line x1="650.0" y1="251.6" x2="650.0" y2="91.6" stroke="#78909c" stroke-width="1.3" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="650.0" y="273.5" font-size="14" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>31.1</tspan></text>
+<line x1="460.0" y1="91.6" x2="650.0" y2="91.6" stroke="#78909c" stroke-width="1.3" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="451.0" y="96.8" font-size="15" fill="#263238" text-anchor="end" xml:space="preserve"><tspan>73</tspan></text>
+<line x1="510.0" y1="251.6" x2="510.0" y2="201.6" stroke="#78909c" stroke-width="1.3" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="506.0" y="273.5" font-size="14" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>−78.5</tspan></text>
+<line x1="460.0" y1="201.6" x2="510.0" y2="201.6" stroke="#78909c" stroke-width="1.3" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="451.0" y="206.8" font-size="15" fill="#263238" text-anchor="end" xml:space="preserve"><tspan>1</tspan></text>
+<text x="585.0" y="301.2" font-size="16" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>(b) carbon dioxide</tspan></text>
+</svg>

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 752 260" width="752" height="260" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<line x1="102.4" y1="221.2" x2="311.2" y2="221.2" stroke="#263238" stroke-width="1.8" stroke-linecap="round"/>
+<polygon points="318.4,221.2 309.4,217.4 309.4,225.0" fill="#263238"/>
+<line x1="102.4" y1="221.2" x2="102.4" y2="42.4" stroke="#263238" stroke-width="1.8" stroke-linecap="round"/>
+<polygon points="102.4,35.2 98.6,44.2 106.1,44.2" fill="#263238"/>
+<text x="324.4" y="227.1" font-size="17" fill="#263238" text-anchor="start" xml:space="preserve"><tspan font-style="italic">t</tspan><tspan dy="4.2" font-size="12.2">C</tspan><tspan dy="-4.2"> / °C</tspan></text>
+<text x="102.4" y="28.1" font-size="17" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>volume of 1 kg / litre</tspan></text>
+<polyline points="102.4,183.7 104.9,186.5 107.4,189.2 109.9,191.8 112.4,194.3 114.9,196.7 117.4,198.9 119.9,201.1 122.4,203.1 124.9,205.0 127.4,206.8 129.9,208.5 132.4,210.1 134.9,211.6 137.4,213.0 139.9,214.3 142.4,215.4 144.9,216.5 147.4,217.4 149.9,218.2 152.4,219.0 154.9,219.6 157.4,220.1 159.9,220.5 162.4,220.9 164.9,221.1 167.4,221.2 169.9,221.2 172.4,221.1 174.9,220.9 177.4,220.6 179.9,220.2 182.4,219.7 184.9,219.1 187.4,218.4 189.9,217.6 192.4,216.7 194.9,215.8 197.4,214.7 199.9,213.5 202.4,212.2 204.9,210.8 207.4,209.4 209.9,207.8 212.4,206.2 214.9,204.4 217.4,202.6 219.9,200.6 222.4,198.6 224.9,196.5 227.4,194.3 229.9,191.9 232.4,189.6 234.9,187.1 237.4,184.5 239.9,181.8 242.4,179.1 244.9,176.2 247.4,173.3 249.9,170.2 252.4,167.1 254.9,163.9 257.4,160.6 259.9,157.3 262.4,153.8 264.9,150.3 267.4,146.6 269.9,142.9 272.4,139.1 274.9,135.2 277.4,131.2 279.9,127.2 282.4,123.0 284.9,118.8 287.4,114.5 289.9,110.1 292.4,105.6 294.9,101.0 297.4,96.4 299.9,91.7 302.4,86.9" fill="none" stroke="#1565c0" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="169.0" y1="225.2" x2="169.0" y2="217.2" stroke="#263238" stroke-width="1.6" stroke-linecap="round"/>
+<text x="169.0" y="244.1" font-size="17" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>4</tspan></text>
+<line x1="235.7" y1="225.2" x2="235.7" y2="217.2" stroke="#263238" stroke-width="1.6" stroke-linecap="round"/>
+<text x="235.7" y="244.1" font-size="17" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>8</tspan></text>
+<line x1="302.4" y1="225.2" x2="302.4" y2="217.2" stroke="#263238" stroke-width="1.6" stroke-linecap="round"/>
+<text x="302.4" y="244.1" font-size="17" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>12</tspan></text>
+<line x1="98.4" y1="164.5" x2="106.4" y2="164.5" stroke="#263238" stroke-width="1.6" stroke-linecap="round"/>
+<text x="93.4" y="169.8" font-size="15" fill="#263238" text-anchor="end" xml:space="preserve"><tspan>1.0002</tspan></text>
+<line x1="98.4" y1="107.9" x2="106.4" y2="107.9" stroke="#263238" stroke-width="1.6" stroke-linecap="round"/>
+<text x="93.4" y="113.2" font-size="15" fill="#263238" text-anchor="end" xml:space="preserve"><tspan>1.0004</tspan></text>
+<line x1="98.4" y1="51.2" x2="106.4" y2="51.2" stroke="#263238" stroke-width="1.6" stroke-linecap="round"/>
+<text x="93.4" y="56.5" font-size="15" fill="#263238" text-anchor="end" xml:space="preserve"><tspan>1.0006</tspan></text>
+<circle cx="169.0" cy="221.2" r="3.6" fill="#c62828"/>
+<line x1="462.4" y1="221.2" x2="671.2" y2="221.2" stroke="#263238" stroke-width="1.8" stroke-linecap="round"/>
+<polygon points="678.4,221.2 669.4,217.4 669.4,225.0" fill="#263238"/>
+<line x1="462.4" y1="221.2" x2="462.4" y2="42.4" stroke="#263238" stroke-width="1.8" stroke-linecap="round"/>
+<polygon points="462.4,35.2 458.6,44.2 466.1,44.2" fill="#263238"/>
+<text x="684.4" y="227.1" font-size="17" fill="#263238" text-anchor="start" xml:space="preserve"><tspan font-style="italic">t</tspan><tspan dy="4.2" font-size="12.2">C</tspan><tspan dy="-4.2"> / °C</tspan></text>
+<text x="462.4" y="28.1" font-size="17" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>density / kg m</tspan><tspan dy="-6.5" font-size="12.2">−3</tspan></text>
+<polyline points="462.4,98.9 464.9,96.3 467.4,93.8 469.9,91.4 472.4,89.1 474.9,86.9 477.4,84.8 479.9,82.9 482.4,81.0 484.9,79.2 487.4,77.5 489.9,76.0 492.4,74.5 494.9,73.1 497.4,71.9 499.9,70.7 502.4,69.6 504.9,68.6 507.4,67.8 509.9,67.0 512.4,66.3 514.9,65.7 517.4,65.3 519.9,64.9 522.4,64.6 524.9,64.4 527.4,64.3 529.9,64.3 532.4,64.4 534.9,64.6 537.4,64.8 539.9,65.2 542.4,65.6 544.9,66.2 547.4,66.8 549.9,67.6 552.4,68.4 554.9,69.3 557.4,70.3 559.9,71.4 562.4,72.6 564.9,73.8 567.4,75.2 569.9,76.6 572.4,78.2 574.9,79.8 577.4,81.5 579.9,83.3 582.4,85.1 584.9,87.1 587.4,89.1 589.9,91.3 592.4,93.5 594.9,95.8 597.4,98.2 599.9,100.6 602.4,103.2 604.9,105.8 607.4,108.5 609.9,111.3 612.4,114.2 614.9,117.1 617.4,120.2 619.9,123.3 622.4,126.5 624.9,129.8 627.4,133.1 629.9,136.5 632.4,140.1 634.9,143.6 637.4,147.3 639.9,151.1 642.4,154.9 644.9,158.8 647.4,162.8 649.9,166.8 652.4,170.9 654.9,175.2 657.4,179.4 659.9,183.8 662.4,188.2" fill="none" stroke="#1565c0" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="529.0" y1="221.2" x2="529.0" y2="64.3" stroke="#78909c" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="5 4"/>
+<circle cx="529.0" cy="64.3" r="3.6" fill="#c62828"/>
+<line x1="529.0" y1="225.2" x2="529.0" y2="217.2" stroke="#263238" stroke-width="1.6" stroke-linecap="round"/>
+<text x="529.0" y="244.1" font-size="17" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>4</tspan></text>
+<line x1="595.7" y1="225.2" x2="595.7" y2="217.2" stroke="#263238" stroke-width="1.6" stroke-linecap="round"/>
+<text x="595.7" y="244.1" font-size="17" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>8</tspan></text>
+<line x1="662.4" y1="225.2" x2="662.4" y2="217.2" stroke="#263238" stroke-width="1.6" stroke-linecap="round"/>
+<text x="662.4" y="244.1" font-size="17" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>12</tspan></text>
+<line x1="458.4" y1="168.9" x2="466.4" y2="168.9" stroke="#263238" stroke-width="1.6" stroke-linecap="round"/>
+<text x="453.4" y="174.2" font-size="15" fill="#263238" text-anchor="end" xml:space="preserve"><tspan>999.6</tspan></text>
+<line x1="458.4" y1="116.6" x2="466.4" y2="116.6" stroke="#263238" stroke-width="1.6" stroke-linecap="round"/>
+<text x="453.4" y="121.8" font-size="15" fill="#263238" text-anchor="end" xml:space="preserve"><tspan>999.8</tspan></text>
+<line x1="458.4" y1="64.3" x2="466.4" y2="64.3" stroke="#263238" stroke-width="1.6" stroke-linecap="round"/>
+<text x="453.4" y="69.5" font-size="15" fill="#263238" text-anchor="end" xml:space="preserve"><tspan>1000.0</tspan></text>
+</svg>

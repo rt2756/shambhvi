@@ -1,0 +1,380 @@
+{
+ "title": "9. Mechanical Properties of Fluids",
+ "tests": [
+  {
+   "q": [
+    {
+     "t": "A liquid at rest pushes on the wall of its vessel. In which direction?",
+     "o": [
+      "At right angles to the wall",
+      "Straight down",
+      "Along the wall",
+      "It depends on the liquid"
+     ],
+     "e": "If the push had a part along the wall, the wall would push the liquid along itself (Newton's third law), and the liquid would flow. It is at rest, so the push is at right angles to the wall, even if the wall slants."
+    },
+    {
+     "t": "A force of $60\\ \\text{N}$ acts at right angles on an area of $0.030\\ \\text{m}^2$. What is the pressure, in kPa?",
+     "n": 2,
+     "u": "kPa",
+     "k": "60/0.030/1e3",
+     "e": "$P = \\dfrac{F}{A} = \\dfrac{60}{0.030} = 2000\\ \\text{Pa} = 2\\ \\text{kPa}$."
+    },
+    {
+     "t": "Three open vessels are joined at the bottom and filled with water. Compare the pressures at the three dots in the bottom tube.",
+     "o": [
+      "All three are equal",
+      "Largest under A",
+      "Largest under B",
+      "Largest under C"
+     ],
+     "e": "The dots are at the same level in the same liquid at rest, and $P = P_0+\\rho gh$ depends only on the depth. The amount of water in each vessel doesn't matter.",
+     "img": "assets/img/class11/physics/9/paradox.svg",
+     "alt": "A narrow vessel A, a vessel B that widens upwards and a vessel C that narrows upwards are joined at the bottom; the water stands equally high in all three, and a dot marks the bottom tube under each"
+    },
+    {
+     "t": "What is the <b>gauge</b> pressure $4.0\\ \\text{m}$ below the surface of a lake, in kPa? Take $g = 10\\ \\text{m s}^{-2}$.",
+     "n": 40,
+     "u": "kPa",
+     "k": "1000*10*4.0/1e3",
+     "e": "$\\rho gh = 1000\\times10\\times4.0 = 4.0\\times10^4\\ \\text{Pa} = 40\\ \\text{kPa}$. The absolute pressure is about $100\\ \\text{kPa}$ more, because of the air."
+    },
+    {
+     "t": "The equation of continuity says that",
+     "o": [
+      "mass is conserved",
+      "energy is conserved",
+      "momentum is conserved",
+      "pressure is the same everywhere"
+     ],
+     "e": "In steady flow nothing piles up, so the mass that enters a pipe each second also leaves it. For constant density this gives $A_1v_1 = A_2v_2$. The conservation of energy gives Bernoulli's equation."
+    },
+    {
+     "t": "Water flows steadily through the pipe in the figure. Its speed at X is $0.50\\ \\text{m s}^{-1}$. What is its speed at Y, in $\\text{m s}^{-1}$?",
+     "n": 2,
+     "u": "m/s",
+     "k": "0.50*(4.0/2.0)**2",
+     "e": "Half the diameter means a quarter of the area, so $v_Y = 0.50\\times\\left(\\dfrac{4.0}{2.0}\\right)^2 = 2.0\\ \\text{m s}^{-1}$. With the diameters in place of the areas you would get $1.0$.",
+     "img": "assets/img/class11/physics/9/test_pipe.svg",
+     "alt": "A pipe that narrows from 4.0 cm across at X to 2.0 cm across at Y, with the flow from X to Y"
+    },
+    {
+     "t": "What happens to the viscosity when a fluid is heated?",
+     "o": [
+      "It falls in liquids and rises in gases",
+      "It rises in liquids and falls in gases",
+      "It falls in both",
+      "It rises in both"
+     ],
+     "e": "In a liquid, hotter molecules break away from their neighbours more easily. In a gas, hotter molecules carry momentum from layer to layer faster, so the layers brake each other more."
+    },
+    {
+     "t": "The excess pressure inside a soap bubble of radius $r$ in air is",
+     "o": [
+      "$\\dfrac{4S}{r}$",
+      "$\\dfrac{2S}{r}$",
+      "$\\dfrac{S}{r}$",
+      "$\\dfrac{S}{2r}$"
+     ],
+     "e": "One curved surface gives $\\dfrac{2S}{r}$. A soap bubble is a thin skin of liquid with <b>two</b> surfaces, one inside and one outside, so it is $\\dfrac{4S}{r}$."
+    },
+    {
+     "t": "Water flows out of a small hole $3.2\\ \\text{m}$ below the surface of a wide open tank. What is its speed, in $\\text{m s}^{-1}$? Neglect viscosity. Take $g = 10\\ \\text{m s}^{-2}$.",
+     "n": 8,
+     "u": "m/s",
+     "k": "math.sqrt(2*10*3.2)",
+     "e": "Torricelli's law: $v = \\sqrt{2gh} = \\sqrt{2\\times10\\times3.2} = \\sqrt{64} = 8.0\\ \\text{m s}^{-1}$, the speed of a stone that falls $3.2\\ \\text{m}$."
+    },
+    {
+     "t": "A block of wood of density $600\\ \\text{kg m}^{-3}$ floats in water. Which part of its volume is under water?",
+     "o": [
+      "$\\dfrac{3}{5}$",
+      "$\\dfrac{2}{5}$",
+      "$\\dfrac{5}{8}$",
+      "$\\dfrac{3}{8}$"
+     ],
+     "e": "Weight = upthrust: $600Vg = 1000V_{\\text{under}}\\,g$, so $\\dfrac{V_{\\text{under}}}{V} = \\dfrac{600}{1000} = \\dfrac{3}{5}$. The part <b>above</b> the water is $\\dfrac{2}{5}$."
+    }
+   ]
+  },
+  {
+   "q": [
+    {
+     "t": "A U-tube holds water. Oil of density $750\\ \\text{kg m}^{-3}$ is poured into one arm, until the oil column is $16\\ \\text{cm}$ long. What is $h$, in cm?",
+     "n": 12,
+     "u": "cm",
+     "k": "16*750/1000",
+     "e": "At the level of the boundary (dashed line) the pressures in the two arms are equal: $750\\,g\\times16 = 1000\\,g\\,h$, so $h = 12\\ \\text{cm}$. The top of the oil stands $4\\ \\text{cm}$ higher than the water.",
+     "img": "assets/img/class11/physics/9/test_utube.svg",
+     "alt": "A U-tube with water; a 16 cm column of oil stands on the water in the left arm; h is the height of the water in the right arm above the boundary between oil and water"
+    },
+    {
+     "t": "Water rises to the height $h$ in a glass capillary. How high does it rise in one with a third of the radius?",
+     "o": [
+      "$3h$",
+      "$\\dfrac{h}{3}$",
+      "$9h$",
+      "$h$"
+     ],
+     "e": "$h = \\dfrac{2S\\cos\\theta}{\\rho ga}\\propto\\dfrac{1}{a}$. A third of the radius gives three times the height. The pull goes with $a$, but the weight of a column of given height goes with $a^2$."
+    },
+    {
+     "t": "The pistons of a hydraulic lift have diameters of $2.0\\ \\text{cm}$ and $10\\ \\text{cm}$. Which force on the small piston holds up $2000\\ \\text{kg}$ on the large one? Give it in newtons. Take $g = 10\\ \\text{m s}^{-2}$.",
+     "n": 800,
+     "u": "N",
+     "k": "2000*10*(2.0/10)**2",
+     "e": "The areas are in the ratio $\\left(\\dfrac{10}{2.0}\\right)^2 = 25$. $F = \\dfrac{2000\\times10}{25} = 800\\ \\text{N}$. With the ratio of the diameters you would get $4000\\ \\text{N}$."
+    },
+    {
+     "t": "For which flow does Bernoulli's equation give a good answer?",
+     "o": [
+      "Water flowing steadily through a short, wide, smooth pipe",
+      "Honey creeping through a thin tube",
+      "White water in the rapids of a river",
+      "Air rushing out of a burst tyre"
+     ],
+     "e": "Bernoulli's equation needs steady, incompressible flow without viscosity, along a streamline. In honey the viscosity takes nearly all the energy. Rapids are turbulent. The air from a tyre expands a lot, and the flow changes from moment to moment."
+    },
+    {
+     "t": "Water flows steadily through a level pipe without viscosity. Its speed rises from $1.0\\ \\text{m s}^{-1}$ to $3.0\\ \\text{m s}^{-1}$. By how much does the pressure fall, in kPa?",
+     "n": 4,
+     "u": "kPa",
+     "k": "0.5*1000*(3.0**2-1.0**2)/1e3",
+     "e": "Same height, so $P_1-P_2 = \\tfrac{1}{2}\\rho(v_2^2-v_1^2) = \\tfrac{1}{2}\\times1000\\times(9.0-1.0) = 4.0\\times10^3\\ \\text{Pa}$. Take the difference of the squares, not the square of the difference."
+    },
+    {
+     "t": "Two steel balls fall through the same oil at their terminal velocities, and Stokes' law holds. Their radii are in the ratio 3 : 1. The ratio of their speeds is",
+     "o": [
+      "9 : 1",
+      "3 : 1",
+      "27 : 1",
+      "1 : 1"
+     ],
+     "e": "$v_t = \\dfrac{2a^2(\\rho-\\sigma)g}{9\\eta}\\propto a^2$, so $3^2:1 = 9:1$. The weight goes with $a^3$, but the drag goes with $av$."
+    },
+    {
+     "t": "How much work do the surfaces need when a soap bubble grows from a radius of $1.0\\ \\text{cm}$ to $3.0\\ \\text{cm}$? Give it in units of $10^{-4}\\ \\text{J}$, to two decimal places. ($S = 0.025\\ \\text{N m}^{-1}$)",
+     "n": 5.03,
+     "tol": 0.03,
+     "u": "× 10⁻⁴ J",
+     "k": "0.025*8*math.pi*(0.03**2-0.01**2)*1e4",
+     "e": "Two surfaces: $W = S\\times2\\times4\\pi(r_2^2-r_1^2) = 0.025\\times8\\pi\\times(9.0-1.0)\\times10^{-4} = 5.03\\times10^{-4}\\ \\text{J}$."
+    },
+    {
+     "t": "A thin glass tube is dipped into mercury. In the tube the mercury stands",
+     "o": [
+      "lower than outside, and its surface bulges upwards",
+      "lower than outside, and its surface is hollow",
+      "higher than outside, and its surface bulges upwards",
+      "higher than outside, and its surface is hollow"
+     ],
+     "e": "The angle of contact is about $140^\\circ$, so $\\cos\\theta<0$ and $h$ is negative. The surface bulges upwards. The pressure is higher on its hollow side, that is, in the mercury just below it. So the mercury is pushed down until the outer mercury makes up for this."
+    },
+    {
+     "t": "A stone weighs $12\\ \\text{N}$ in air. Completely under water it seems to weigh $7.0\\ \\text{N}$. What is its relative density?",
+     "n": 2.4,
+     "tol": 0.01,
+     "u": "",
+     "k": "12/(12-7.0)",
+     "e": "The upthrust is $12-7.0 = 5.0\\ \\text{N}$. That is the weight of an equal volume of water. So the relative density is $\\dfrac{12}{5.0} = 2.4$."
+    },
+    {
+     "t": "A small and a large soap bubble are joined by a tube with a closed tap. The tap is opened. What happens?",
+     "o": [
+      "The small one shrinks and the large one grows",
+      "The large one shrinks until both are equal",
+      "Nothing, because the air pressure is the same in both",
+      "Both shrink equally"
+     ],
+     "e": "The excess pressure $\\dfrac{4S}{r}$ is larger in the small bubble. So the air flows from the small one to the large one. This makes the small one still smaller and its pressure still higher."
+    }
+   ]
+  },
+  {
+   "q": [
+    {
+     "t": "A block floats between oil of density $750\\ \\text{kg m}^{-3}$ and water. Two fifths of its volume are in the water, and the rest is in the oil. What is its density, in $\\text{kg m}^{-3}$?",
+     "n": 850,
+     "u": "kg/m³",
+     "k": "0.4*1000+0.6*750",
+     "e": "Both liquids push it up: $\\rho Vg = 1000\\times0.40Vg+750\\times0.60Vg$. So $\\rho = 400+450 = 850\\ \\text{kg m}^{-3}$. Without the oil, $0.85$ of it would be under water.",
+     "img": "assets/img/class11/physics/9/test_two_liquids.svg",
+     "alt": "A vessel with oil on top of water; a block at the boundary is partly in the water and partly in the oil, completely covered"
+    },
+    {
+     "t": "An open tank $1.6\\ \\text{m}$ long and $1.0\\ \\text{m}$ high, half full of water, accelerates forwards with $2.5\\ \\text{m s}^{-2}$. How much higher is the water at the back wall than at the front wall, in cm? Take $g = 10\\ \\text{m s}^{-2}$.",
+     "n": 40,
+     "u": "cm",
+     "k": "1.6*2.5/10*100",
+     "e": "The surface is at right angles to the total of $\\rho g$ and $\\rho a$, so $\\tan\\theta = \\dfrac{a}{g} = 0.25$. Over the whole length: $1.6\\times0.25 = 0.40\\ \\text{m} = 40\\ \\text{cm}$. (The back rises by $20\\ \\text{cm}$ and the front falls by $20\\ \\text{cm}$. There is $50\\ \\text{cm}$ of room, so nothing spills.)"
+    },
+    {
+     "t": "An open tank on the ground holds $2.0\\ \\text{m}$ of water. A small hole at the depth $h = 0.50\\ \\text{m}$ throws a jet that lands at the distance $R$. At which other depth would a hole throw a jet to the same place?",
+     "o": [
+      "$1.5\\ \\text{m}$",
+      "$1.0\\ \\text{m}$",
+      "$1.75\\ \\text{m}$",
+      "at no other depth"
+     ],
+     "e": "$R = 2\\sqrt{h(H-h)}$ stays the same when $h$ and $H-h$ change places. So the other depth is $2.0-0.50 = 1.5\\ \\text{m}$. That jet is faster, but it has less time to fall. From $1.0\\ \\text{m}$ the jet goes farthest.",
+     "img": "assets/img/class11/physics/9/test_tank.svg",
+     "alt": "A tank with 2.0 m of water stands on the ground; a jet leaves a hole at the depth h and lands at the distance R"
+    },
+    {
+     "t": "27 equal small raindrops, each with the terminal velocity $2.0\\ \\text{cm s}^{-1}$, join into one drop. What is its terminal velocity, in $\\text{cm s}^{-1}$, if Stokes' law still holds?",
+     "n": 18,
+     "u": "cm/s",
+     "k": "2.0*27**(2/3)",
+     "e": "$R^3 = 27a^3$, so $R = 3a$. $v_t\\propto a^2$, so the speed is $9\\times2.0 = 18\\ \\text{cm s}^{-1}$."
+    },
+    {
+     "t": "A level pipe of $30\\ \\text{cm}^2$ has a throat of $10\\ \\text{cm}^2$. Water flows steadily through it. In open tubes on the pipe and on the throat the water levels differ by $40\\ \\text{cm}$. Neglect viscosity. How many litres flow each second? Take $g = 10\\ \\text{m s}^{-2}$.",
+     "n": 3,
+     "u": "L/s",
+     "k": "30e-4*math.sqrt(2*10*0.40/(3**2-1))*1e3",
+     "e": "Continuity: $v_2 = 3v_1$. Bernoulli along the level axis: $\\rho gh = \\tfrac{1}{2}\\rho(9v_1^2-v_1^2) = 4\\rho v_1^2$. So $v_1 = \\sqrt{\\dfrac{10\\times0.40}{4}} = 1.0\\ \\text{m s}^{-1}$. Flow rate: $30\\times10^{-4}\\times1.0 = 3.0\\times10^{-3}\\ \\text{m}^3\\ \\text{s}^{-1}$."
+    },
+    {
+     "t": "A boat loaded with stones floats in a small pond. The stones are thrown into the water and sink. The level of the pond",
+     "o": [
+      "falls",
+      "rises",
+      "stays the same",
+      "rises at first and then stays higher"
+     ],
+     "e": "In the boat the stones push aside water of their own <b>weight</b>. On the bottom they push aside only their own <b>volume</b>. Stone is denser than water, so this is less water, and the level falls."
+    },
+    {
+     "t": "Water flows steadily, without viscosity, through a level pipe that gets narrower. Which are true? Tick all.",
+     "o": [
+      "Each bit of water gets faster on its way into the narrow part.",
+      "The velocity at any fixed place doesn't change in time.",
+      "The pressure is lower in the narrow part.",
+      "The same volume passes the narrow part in less time, so the flow rate is larger there."
+     ],
+     "e": "$Av$ is the same everywhere, so the flow rate doesn't change, but $v$ grows. A force must speed the water up: the pressure behind is larger than the pressure ahead. Steady means that nothing changes in time at a fixed <b>place</b>.",
+     "m": 3
+    },
+    {
+     "t": "A soap bubble of radius $8.0\\ \\text{mm}$ is blown at the end of a tube. A manometer with oil of density $800\\ \\text{kg m}^{-3}$ is joined to the tube. What difference of levels does it show, in mm? ($S = 0.032\\ \\text{N m}^{-1}$) Take $g = 10\\ \\text{m s}^{-2}$.",
+     "n": 2,
+     "tol": 0.01,
+     "u": "mm",
+     "k": "4*0.032/8.0e-3/(800*10)*1e3",
+     "e": "Excess pressure with two surfaces: $\\dfrac{4S}{r} = \\dfrac{4\\times0.032}{8.0\\times10^{-3}} = 16\\ \\text{Pa}$. The manometer shows the gauge pressure: $h = \\dfrac{16}{800\\times10} = 2.0\\times10^{-3}\\ \\text{m} = 2.0\\ \\text{mm}$."
+    },
+    {
+     "t": "A small ball is 4 times as dense as the liquid in which it falls. Stokes' law holds. What is its acceleration at the moment when it has <b>half</b> of its terminal velocity? (Neglect the liquid that moves with it.)",
+     "o": [
+      "$\\dfrac{3g}{8}$",
+      "$\\dfrac{g}{2}$",
+      "$\\dfrac{3g}{4}$",
+      "$\\dfrac{g}{4}$"
+     ],
+     "e": "Weight minus upthrust is $mg\\left(1-\\dfrac{1}{4}\\right) = \\tfrac{3}{4}mg$. At the terminal velocity the drag is equal to this. The drag goes with $v$, so at half the speed it is $\\tfrac{3}{8}mg$. The net force is $\\tfrac{3}{4}mg-\\tfrac{3}{8}mg = \\tfrac{3}{8}mg$."
+    },
+    {
+     "t": "A wide tank empties through a small hole in its bottom. The level takes $10\\ \\text{min}$ to fall from $H$ to $\\dfrac{H}{9}$. How many more minutes does the rest take?",
+     "n": 5,
+     "u": "min",
+     "k": "10*(1/3)/(1-1/3)",
+     "e": "The time from the level $y$ to empty is $\\dfrac{A}{a}\\sqrt{\\dfrac{2y}{g}}\\propto\\sqrt{y}$. Let it be $T$ from $H$. From $\\dfrac{H}{9}$ it is $\\dfrac{T}{3}$. So the first part took $\\dfrac{2T}{3} = 10\\ \\text{min}$, and the rest takes $\\dfrac{T}{3} = 5\\ \\text{min}$."
+    }
+   ]
+  },
+  {
+   "q": [
+    {
+     "t": "<b>(Advanced)</b> A wooden ball with a volume of $1.0\\times10^{-3}\\ \\text{m}^3$ and a density of $600\\ \\text{kg m}^{-3}$ is tied by a thread to the floor of a closed tank full of water. The tank accelerates sideways with $7.5\\ \\text{m s}^{-2}$, and the ball has come to rest relative to the tank. It doesn't touch the lid. What is the tension in the thread, in newtons? Take $g = 10\\ \\text{m s}^{-2}$.",
+     "n": 5,
+     "tol": 0.05,
+     "u": "N",
+     "k": "(1000-600)*1.0e-3*math.hypot(10,7.5)",
+     "e": "The water pushes on the ball just as it would push on the same volume of water, which moves with the tank: up with $\\rho_wVg = 10\\ \\text{N}$ and forwards with $\\rho_wVa = 7.5\\ \\text{N}$. Newton's second law for the ball: the thread pulls down with $10-600\\times10^{-3}\\times10 = 4.0\\ \\text{N}$ and backwards with $7.5-0.60\\times7.5 = 3.0\\ \\text{N}$. Together: $T = \\sqrt{4.0^2+3.0^2} = 5.0\\ \\text{N}$. So the ball leans <b>forwards</b>, unlike a ball that hangs from a thread in air."
+    },
+    {
+     "t": "<b>(Advanced)</b> An open tank on the ground is filled to the height $H$. Two equal small holes are at the depths $h$ and $H-h$, with $h<\\dfrac{H}{2}$. They are opened one at a time. The jets leave with the speeds $v_1$ and $v_2$. Neglect viscosity. Which are true? Tick all.",
+     "o": [
+      "Both jets land at the same distance $R$.",
+      "$v_1v_2 = gR$.",
+      "The push of the jet on the tank is larger for the deeper hole.",
+      "Both jets are in the air for the same time."
+     ],
+     "e": "$R = 2\\sqrt{h(H-h)}$ is the same for both. $v_1v_2 = \\sqrt{2gh}\\,\\sqrt{2g(H-h)} = 2g\\sqrt{h(H-h)} = gR$. The push is $\\rho av^2 = 2\\rho ga\\times$ depth, so it is larger for the deeper hole. The times $\\sqrt{\\dfrac{2(H-h)}{g}}$ and $\\sqrt{\\dfrac{2h}{g}}$ are different: the lower jet is faster but falls for a shorter time.",
+     "m": 3
+    },
+    {
+     "t": "<b>(Advanced)</b> What is the terminal velocity of the ball when it falls freely in the oil, in $\\text{cm s}^{-1}$?",
+     "n": 8,
+     "tol": 0.05,
+     "u": "cm/s",
+     "k": "2*(2.0e-3)**2*7200*10/(9*0.80)*100",
+     "e": "$v_t = \\dfrac{2a^2(\\rho-\\sigma)g}{9\\eta} = \\dfrac{2\\times4.0\\times10^{-6}\\times7200\\times10}{9\\times0.80} = 0.080\\ \\text{m s}^{-1}$. Check: $Re = \\dfrac{800\\times0.080\\times0.0040}{0.80} = 0.3$, so the flow is laminar.",
+     "p": "A steel ball with a radius of $2.0\\ \\text{mm}$ and a density of $8000\\ \\text{kg m}^{-3}$ moves in a deep vessel of oil with a density of $800\\ \\text{kg m}^{-3}$ and a viscosity of $0.80\\ \\text{Pa s}$. Stokes' law holds. Take $g = 10\\ \\text{m s}^{-2}$.",
+     "pn": 3
+    },
+    {
+     "t": "<b>(Advanced)</b> How much mechanical energy becomes heat each second while the ball falls at its terminal velocity? Give it in units of $10^{-4}\\ \\text{W}$, to two decimal places.",
+     "n": 1.93,
+     "tol": 0.02,
+     "u": "× 10⁻⁴ W",
+     "k": "4/3*math.pi*(2.0e-3)**3*7200*10*2*(2.0e-3)**2*7200*10/(9*0.80)*1e4",
+     "e": "The speed is constant, so the drag turns all the lost potential energy into heat. Drag = weight − upthrust $= \\tfrac{4}{3}\\pi a^3(\\rho-\\sigma)g = 3.35\\times10^{-8}\\times7200\\times10 = 2.41\\times10^{-3}\\ \\text{N}$. Power $= Fv = 2.41\\times10^{-3}\\times0.080 = 1.93\\times10^{-4}\\ \\text{W}$."
+    },
+    {
+     "t": "<b>(Advanced)</b> Now a thin thread pulls the ball <b>upwards</b> at a constant $4.0\\ \\text{cm s}^{-1}$. What is the tension in the thread, in millinewtons, to two decimal places?",
+     "n": 3.62,
+     "tol": 0.03,
+     "u": "mN",
+     "k": "4/3*math.pi*(2.0e-3)**3*7200*10*1.5*1e3",
+     "e": "The drag now acts <b>downwards</b>. At $8.0\\ \\text{cm s}^{-1}$ it is $2.41\\ \\text{mN}$, so at half this speed it is $1.21\\ \\text{mN}$. Balance: $T = (\\text{weight}-\\text{upthrust})+\\text{drag} = 2.41+1.21 = 3.62\\ \\text{mN}$."
+    },
+    {
+     "t": "<b>(Advanced)</b> A cylindrical vessel with a radius of $10\\ \\text{cm}$ holds water $10\\ \\text{cm}$ deep. In its flat, thin bottom, right at the wall, is a tiny round hole with a radius of $0.10\\ \\text{mm}$. The outside of the bottom is waxed, so the water does not wet it. The vessel spins about its upright axis, faster and faster but very slowly changing. No water spills over the rim. At which angular velocity, in $\\text{rad s}^{-1}$, does water begin to come out? Give one decimal place. ($S = 0.072\\ \\text{N m}^{-1}$, $g = 10\\ \\text{m s}^{-2}$)",
+     "n": 13.3,
+     "tol": 0.1,
+     "u": "rad/s",
+     "k": "math.sqrt(2*10*2*(2*0.072/(1000*10*1.0e-4)-0.10))/0.10",
+     "e": "The curved surface in the hole can hold at most the excess pressure $\\dfrac{2S}{r} = \\dfrac{0.144}{1.0\\times10^{-4}} = 1440\\ \\text{Pa}$, when it is half a ball. That is a depth of $\\dfrac{1440}{1000\\times10} = 0.144\\ \\text{m}$ at the wall. The edge of the spinning water rises by $\\tfrac{1}{2}H$ above $0.10\\ \\text{m}$, so $H = 0.088\\ \\text{m}$. With $H = \\dfrac{\\omega^2R^2}{2g}$: $\\omega = \\dfrac{\\sqrt{2\\times10\\times0.088}}{0.10} = 13.3\\ \\text{rad s}^{-1}$. The middle is still $5.6\\ \\text{cm}$ deep, so the bottom stays covered."
+    },
+    {
+     "t": "<b>(Advanced)</b> A long capillary stands in water in a lift at rest. The water in it rises to $h$, less than half of the length of the tube. Which are true? Tick all.",
+     "o": [
+      "When the lift accelerates upwards with $g$, the water stands at $\\dfrac{h}{2}$.",
+      "In a lift that falls freely, the water rises to the top of the tube.",
+      "The pressure just under the curved surface is the same in the lift at rest and in the lift that accelerates upwards.",
+      "The height doesn't change, because surface tension doesn't depend on $g$."
+     ],
+     "e": "In the moving lift the liquid behaves as if gravity were $g+a$. So $h' = \\dfrac{2S\\cos\\theta}{\\rho(g+a)r_t}$, where $r_t$ is the radius of the tube: half as high for $a = g$, and without limit in free fall, so the water goes to the top of the tube. The pressure under the surface is $P_0-\\dfrac{2S\\cos\\theta}{r_t}$ in both cases. $S$ stays the same, but the weight of the column doesn't.",
+     "m": 3
+    },
+    {
+     "t": "<b>(Advanced)</b> Match each place with the difference between its pressure and the pressure of the air, $P-P_0$. All radii are $r$, and the surface tension is $S$.<br>(I) Inside a small drop of water in air<br>(II) Inside a soap bubble in air<br>(III) Inside a thin, long, round jet of water in air<br>(IV) Inside an air bubble whose centre is at the depth $h$ in water ($h\\gg r$)<br>(P) $\\dfrac{S}{r}$ (Q) $\\dfrac{2S}{r}$ (R) $\\dfrac{4S}{r}$ (T) $\\dfrac{2S}{r}+\\rho gh$",
+     "o": [
+      "I-Q, II-R, III-P, IV-T",
+      "I-P, II-R, III-Q, IV-T",
+      "I-Q, II-T, III-P, IV-R",
+      "I-R, II-Q, III-P, IV-T"
+     ],
+     "e": "In general $\\Delta P = S\\left(\\dfrac{1}{R_1}+\\dfrac{1}{R_2}\\right)$ for each surface. Drop: $R_1 = R_2 = r$, one surface, $\\dfrac{2S}{r}$. Soap bubble: two such surfaces, $\\dfrac{4S}{r}$. Jet: curved in one direction only, so $\\dfrac{S}{r}$. Air bubble in water: one surface, and the water outside is already at $P_0+\\rho gh$."
+    },
+    {
+     "t": "<b>(Advanced)</b> A ball of density $600\\ \\text{kg m}^{-3}$ is let go from rest at a depth of $2.0\\ \\text{m}$ in water. It shoots out, flies straight up and falls back. How many seconds after the start does it touch the water again? Neglect viscosity, splashes, the size of the ball and the water that moves with it. Give two decimal places. Take $g = 10\\ \\text{m s}^{-2}$.",
+     "n": 1.81,
+     "tol": 0.01,
+     "u": "s",
+     "k": "math.sqrt(2*2.0/((1000/600-1)*10))+2*math.sqrt(2*2.0*(1000/600-1)*10)/10",
+     "e": "In the water: $\\rho_wVg-\\rho_bVg = \\rho_bVa$, so $a = \\left(\\dfrac{1000}{600}-1\\right)g = 6.67\\ \\text{m s}^{-2}$. Time to the surface: $\\sqrt{\\dfrac{2\\times2.0}{6.67}} = 0.775\\ \\text{s}$. Speed there: $6.67\\times0.775 = 5.16\\ \\text{m s}^{-1}$. In the air: $\\dfrac{2v}{g} = 1.033\\ \\text{s}$. Together $1.81\\ \\text{s}$."
+    },
+    {
+     "t": "<b>(Advanced)</b> Water drips very slowly from a tube. The drop hangs on a neck with a radius of $1.0\\ \\text{mm}$, with the surface there pulling straight up, and falls when its weight becomes equal to this pull. What is the excess pressure inside the drop when it has become round, in Pa? ($S = 0.072\\ \\text{N m}^{-1}$; suppose that the whole drop falls.) Give a whole number. Take $g = 10\\ \\text{m s}^{-2}$.",
+     "n": 65,
+     "tol": 0.6,
+     "u": "Pa",
+     "k": "2*0.072/(1.5*1.0e-3*0.072/(1000*10))**(1/3)",
+     "e": "Balance: $\\tfrac{4}{3}\\pi R^3\\rho g = 2\\pi rS$. So $R^3 = \\dfrac{3rS}{2\\rho g} = \\dfrac{3\\times1.0\\times10^{-3}\\times0.072}{2\\times10^4} = 1.08\\times10^{-8}\\ \\text{m}^3$ and $R = 2.21\\ \\text{mm}$. Excess pressure: $\\dfrac{2S}{R} = \\dfrac{0.144}{2.21\\times10^{-3}} = 65\\ \\text{Pa}$. In real drops a part stays behind on the tube."
+    }
+   ]
+  }
+ ]
+}

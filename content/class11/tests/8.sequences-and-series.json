@@ -1,0 +1,331 @@
+{
+ "title": "8. Sequences and Series",
+ "tests": [
+  {
+   "q": [
+    {
+     "t": "A sequence has $a_n = n^2 - 3n$. What is $a_5$?",
+     "n": 10,
+     "k": "5**2-3*5",
+     "e": "Put $n = 5$: $25 - 15 = 10$."
+    },
+    {
+     "t": "$a_1 = 2$ and $a_n = 3a_{n-1} - 1$ for $n \\ge 2$. What is $a_4$?",
+     "n": 41,
+     "k": "3*(3*(3*2-1)-1)-1",
+     "e": "Go through every place: $a_2 = 6 - 1 = 5$, $a_3 = 15 - 1 = 14$, $a_4 = 42 - 1 = 41$."
+    },
+    {
+     "t": "What is the common ratio of the GP $12, -4, \\frac{4}{3}, -\\frac{4}{9}, \\dots$?",
+     "o": [
+      "$-\\frac{1}{3}$",
+      "$-3$",
+      "$\\frac{1}{3}$",
+      "$-16$"
+     ],
+     "e": "Divide a term by the one <b>before</b> it: $\\frac{-4}{12} = -\\frac{1}{3}$. ($-3$ is the ratio upside down, and $-16$ is a difference.)"
+    },
+    {
+     "t": "What is the $7$th term of the GP $3, 6, 12, \\dots$?",
+     "n": 192,
+     "k": "3*2**6",
+     "e": "From place $1$ to place $7$ there are $6$ steps, so $a_7 = 3 \\times 2^6 = 3 \\times 64 = 192$."
+    },
+    {
+     "t": "Which term of the GP $5, 15, 45, \\dots$ is $3645$? Give its place number.",
+     "n": 7,
+     "k": "[n for n in range(1,20) if 5*3**(n-1)==3645][0]",
+     "e": "$5 \\times 3^{n-1} = 3645$ gives $3^{n-1} = 729 = 3^6$, so $n - 1 = 6$ and $n = 7$."
+    },
+    {
+     "t": "What is the sum of the first $6$ terms of the geometric series $2 + 6 + 18 + \\dots$?",
+     "n": 728,
+     "k": "sum([2*3**k for k in range(6)])",
+     "e": "$a = 2$, $r = 3$: $S_6 = \\frac{2(3^6 - 1)}{3 - 1} = 3^6 - 1 = 728$."
+    },
+    {
+     "t": "What is the geometric mean of $4$ and $25$?",
+     "n": 10,
+     "k": "math.sqrt(4*25)",
+     "e": "$\\sqrt{4 \\times 25} = \\sqrt{100} = 10$. (The arithmetic mean is $14.5$, which is more, as it must be.)"
+    },
+    {
+     "t": "Two positive numbers have the arithmetic mean $13$ and the geometric mean $12$. What are they?",
+     "o": [
+      "$8$ and $18$",
+      "$6$ and $20$",
+      "$9$ and $16$",
+      "$12$ and $14$"
+     ],
+     "e": "The sum is $26$ and the product is $144$. They are the roots of $x^2 - 26x + 144 = (x - 8)(x - 18)$. ($9$ and $16$ have the right product but the sum $25$.)"
+    },
+    {
+     "t": "What is $\\sum_{k=1}^{4} (2k + 1)$?",
+     "n": 24,
+     "k": "sum([2*k+1 for k in range(1,5)])",
+     "e": "The terms are $3, 5, 7, 9$, and $3 + 5 + 7 + 9 = 24$. The $1$ is added four times, not once."
+    },
+    {
+     "t": "A machine costs ₹80,000 and loses $10\\%$ of its value each year. What is it worth after $3$ years, in rupees?",
+     "n": 58320,
+     "k": "80000*F(9,10)**3",
+     "e": "Each year $90\\%$ is left, so multiply by $0.9$ three times: $80000 \\times 0.729 = 58320$. Taking away $30\\%$ at once would be wrong, because each year's loss is $10\\%$ of a smaller value."
+    }
+   ]
+  },
+  {
+   "q": [
+    {
+     "t": "For every $n$, the sum of the first $n$ terms of a sequence is $S_n = 3n^2 + 5n$. What is $a_{10}$?",
+     "n": 62,
+     "k": "(3*100+50)-(3*81+45)",
+     "e": "$a_{10} = S_{10} - S_9 = 350 - 288 = 62$. ($350$ is the sum of ten terms, not the tenth term.)"
+    },
+    {
+     "t": "The sum of the first $15$ terms of an AP is $300$. What is $a_3 + a_{13}$?",
+     "n": 40,
+     "k": "F(2*300,15)",
+     "e": "$S_{15} = \\frac{15}{2}(a_1 + a_{15}) = 300$, so $a_1 + a_{15} = 40$. Places $3$ and $13$ are equally far from the two ends ($3 + 13 = 1 + 15$), so $a_3 + a_{13} = 40$ too."
+    },
+    {
+     "t": "The $4$th term of a GP is $2$. What is the product of its first seven terms?",
+     "n": 128,
+     "k": "2**7",
+     "e": "The $4$th term is in the middle. Call it $m$. The others pair up around it: $\\frac{m}{r} \\cdot mr = m^2$, and so on. So the product is $m^7 = 2^7 = 128$."
+    },
+    {
+     "t": "In a GP of positive terms, $a_3 = 6$ and $a_9 = 96$. What is $a_6$?",
+     "n": 24,
+     "k": "math.sqrt(6*96)",
+     "e": "Place $6$ is in the middle between $3$ and $9$, so $a_6^2 = a_3 \\cdot a_9 = 576$ and $a_6 = 24$ (the terms are positive). You don't need $r$, which is $\\sqrt[3]{4}$."
+    },
+    {
+     "t": "What is the sum of the infinite geometric series $8 - 4 + 2 - 1 + \\dots$?",
+     "o": [
+      "$\\frac{16}{3}$",
+      "$16$",
+      "$\\frac{8}{3}$",
+      "$4$"
+     ],
+     "e": "$a = 8$ and $r = -\\frac{1}{2}$, so $|r| < 1$ and $S = \\frac{8}{1 + \\frac{1}{2}} = \\frac{16}{3}$. ($16$ comes from using $r = +\\frac{1}{2}$.)"
+    },
+    {
+     "t": "The first term of an infinite GP is $6$. All the terms after the first add up to $3$. What is the common ratio?",
+     "o": [
+      "$\\frac{1}{3}$",
+      "$\\frac{1}{2}$",
+      "$\\frac{2}{3}$",
+      "$\\frac{1}{9}$"
+     ],
+     "e": "The whole sum is $6 + 3 = 9$. So $\\frac{6}{1 - r} = 9$, which gives $1 - r = \\frac{2}{3}$ and $r = \\frac{1}{3}$. Check: the terms after the first are a GP that starts with $2$, and $\\frac{2}{1 - \\frac{1}{3}} = 3$. ($\\frac{1}{2}$ comes from $3 \\div 6$.)"
+    },
+    {
+     "t": "$C$ is on the semicircle with diameter $AB$, and $CD$ is perpendicular to $AB$, with $AD = 9$ and $DB = 4$. By how much is the radius longer than $CD$?",
+     "n": 0.5,
+     "k": "F(9+4,2)-6",
+     "e": "The radius is the arithmetic mean of $9$ and $4$: $6.5$. The height $CD$ is their geometric mean: $\\sqrt{36} = 6$. The difference is $0.5$.",
+     "img": "assets/img/class11/math/8/test_semi.svg",
+     "alt": "A semicircle on the diameter AB. The point D divides AB into parts of 9 and 4. The line DC goes straight up from D to the semicircle at C."
+    },
+    {
+     "t": "$x$ and $y$ are positive and $xy = 25$. What is the least value of $4x + 9y$?",
+     "n": 60,
+     "k": "2*math.sqrt(4*9*25)",
+     "e": "The product of the two terms is $4x \\times 9y = 36 \\times 25 = 900$, a fixed number. So the sum is at least $2\\sqrt{900} = 60$. It is reached when $4x = 9y = 30$, that is at $x = \\frac{15}{2}$, $y = \\frac{10}{3}$, and then $xy = 25$ is right."
+    },
+    {
+     "t": "$a, b, c$ are three different positive numbers in GP. Which numbers are always in AP?",
+     "o": [
+      "$\\log a, \\log b, \\log c$",
+      "$a^2, b^2, c^2$",
+      "$\\frac{1}{a}, \\frac{1}{b}, \\frac{1}{c}$",
+      "$2^a, 2^b, 2^c$"
+     ],
+     "e": "$b^2 = ac$ gives $2\\log b = \\log a + \\log c$, which is the AP condition. The squares and the reciprocals form GPs again. For $1, 2, 4$ the last list is $2, 4, 16$, which is not an AP."
+    },
+    {
+     "t": "Four numbers are put between $3$ and $96$, so that all six numbers form a GP. What is the sum of the four numbers?",
+     "n": 90,
+     "k": "sum([3*2**k for k in range(1,5)])",
+     "e": "There are five steps: $3r^5 = 96$, so $r^5 = 32$ and $r = 2$. The numbers are $6, 12, 24, 48$, and their sum is $90$."
+    }
+   ]
+  },
+  {
+   "q": [
+    {
+     "t": "What is $\\frac{1}{1 \\times 4} + \\frac{1}{4 \\times 7} + \\frac{1}{7 \\times 10} + \\dots$ to $20$ terms?",
+     "o": [
+      "$\\frac{20}{61}$",
+      "$\\frac{60}{61}$",
+      "$\\frac{20}{183}$",
+      "$\\frac{19}{58}$"
+     ],
+     "e": "The $k$th term is $\\frac{1}{(3k-2)(3k+1)} = \\frac{1}{3}\\left(\\frac{1}{3k-2} - \\frac{1}{3k+1}\\right)$. The sum folds up to $\\frac{1}{3}\\left(1 - \\frac{1}{61}\\right) = \\frac{20}{61}$. ($\\frac{60}{61}$ forgets the factor $\\frac{1}{3}$, and $\\frac{19}{58}$ has only $19$ terms.)"
+    },
+    {
+     "t": "How many numbers are in both the AP $2, 5, 8, \\dots$ ($1000$ terms) and the GP $2, 4, 8, 16, \\dots$?",
+     "n": 6,
+     "k": "len(set([2+3*k for k in range(1000)]) & set([2**k for k in range(1,60)]))",
+     "e": "The AP has all the numbers up to $2 + 999 \\times 3 = 2999$ that leave the remainder $2$ when divided by $3$. Powers of $2$ leave the remainders $2, 1, 2, 1, \\dots$ in turn, so only the odd powers fit: $2, 8, 32, 128, 512, 2048$. The next one, $8192$, is too big."
+    },
+    {
+     "t": "The infinite series $1 + 2x + 3x^2 + 4x^3 + \\dots$ has the sum $\\frac{9}{4}$. What is $x$?",
+     "o": [
+      "only $\\frac{1}{3}$",
+      "only $\\frac{5}{3}$",
+      "$\\frac{1}{3}$ or $\\frac{5}{3}$",
+      "only $\\frac{2}{3}$"
+     ],
+     "e": "Shift and subtract: $S - xS = 1 + x + x^2 + \\dots = \\frac{1}{1 - x}$, so $S = \\frac{1}{(1 - x)^2}$. Then $(1 - x)^2 = \\frac{4}{9}$ and $1 - x = \\pm\\frac{2}{3}$, which gives $x = \\frac{1}{3}$ or $x = \\frac{5}{3}$. But the series has a sum only for $|x| < 1$, so $\\frac{5}{3}$ drops out."
+    },
+    {
+     "t": "What is $1^2 - 2^2 + 3^2 - 4^2 + \\dots - 24^2 + 25^2$?",
+     "n": 325,
+     "k": "sum([(-1)**(k+1)*k*k for k in range(1,26)])",
+     "e": "Start from the end and pair the terms: $(25^2 - 24^2) + (23^2 - 22^2) + \\dots + (3^2 - 2^2) + 1^2$. Each bracket is a difference of squares with $a - b = 1$, so it equals $a + b$. That leaves $25 + 24 + 23 + \\dots + 1 = \\frac{25 \\times 26}{2} = 325$."
+    },
+    {
+     "t": "An infinite GP has the sum $4$. The squares of its terms form an infinite series with the sum $\\frac{16}{3}$. What is the sum of the cubes of its terms?",
+     "o": [
+      "$\\frac{64}{7}$",
+      "$8$",
+      "$\\frac{64}{9}$",
+      "$\\frac{16}{7}$"
+     ],
+     "e": "$\\frac{a}{1-r} = 4$ and $\\frac{a^2}{1-r^2} = \\frac{16}{3}$. Divide: $\\frac{a}{1+r} = \\frac{4}{3}$. So $4(1 - r) = \\frac{4}{3}(1 + r)$, which gives $r = \\frac{1}{2}$ and $a = 2$. The cubes are a GP with first term $8$ and ratio $\\frac{1}{8}$: $\\frac{8}{1 - \\frac{1}{8}} = \\frac{64}{7}$."
+    },
+    {
+     "t": "The three sides of a triangle are in GP with the common ratio $r$. Which values can $r$ have?",
+     "o": [
+      "$\\frac{\\sqrt{5}-1}{2} < r < \\frac{\\sqrt{5}+1}{2}$",
+      "$0 < r < \\frac{\\sqrt{5}+1}{2}$",
+      "$1 < r < 2$",
+      "$\\frac{1}{2} < r < 2$"
+     ],
+     "e": "Take the sides $1, r, r^2$. For $r \\ge 1$ the longest is $r^2$, and $r^2 < 1 + r$ gives $r < \\frac{1+\\sqrt{5}}{2}$. For $r < 1$ the longest is $1$, and $1 < r + r^2$ gives $r > \\frac{\\sqrt{5}-1}{2}$. The other triangle conditions then hold. ($r = 0.55$ shows that $\\frac{1}{2} < r < 2$ is wrong: $0.55 + 0.3025 < 1$.)"
+    },
+    {
+     "t": "The natural numbers are written in groups: $(1), (2, 3), (4, 5, 6), (7, 8, 9, 10), \\dots$ What is the sum of the numbers in the $20$th group?",
+     "n": 4010,
+     "k": "sum(range(191,211))",
+     "e": "The first $19$ groups hold $1 + 2 + \\dots + 19 = 190$ numbers. So the $20$th group goes from $191$ to $210$: an AP with $20$ terms and the sum $\\frac{20}{2}(191 + 210) = 4010$."
+    },
+    {
+     "t": "What is the least value of $\\frac{x^2 + 9}{x + 4}$ for $x > 0$?",
+     "n": 2,
+     "k": "2*math.sqrt(25)-8",
+     "e": "Put $t = x + 4$, so $x = t - 4$. The top is $(t - 4)^2 + 9 = t^2 - 8t + 25$, and the fraction is $t + \\frac{25}{t} - 8$. The product of $t$ and $\\frac{25}{t}$ is fixed, so $t + \\frac{25}{t} \\ge 10$ and the value is at least $2$. Equality needs $t = 5$, that is $x = 1$, which is allowed."
+    },
+    {
+     "t": "$a_1 = 1$ and $a_{n+1} = 2a_n + 3$ for every $n \\ge 1$. What is the sum of the first $10$ terms?",
+     "n": 4062,
+     "k": "4*(2**10-1)-3*10",
+     "e": "Add $3$ on both sides: $a_{n+1} + 3 = 2(a_n + 3)$. So the numbers $a_n + 3$ form a GP with first term $4$ and ratio $2$. The first ten of them add up to $4(2^{10} - 1) = 4092$. Each is $3$ too big, so take away $10 \\times 3$: $4062$."
+    },
+    {
+     "t": "The midpoints of the sides of a square with side $8$ cm are joined to make a second square, the midpoints of that one make a third, and so on for ever. What is the sum of the perimeters of all the squares, in cm?",
+     "o": [
+      "$64 + 32\\sqrt{2}$",
+      "$64$",
+      "$32 + 32\\sqrt{2}$",
+      "$128$"
+     ],
+     "e": "Half a side and half a side make a right angle, so the next side is $\\sqrt{4^2 + 4^2} = 4\\sqrt{2}$: the ratio is $\\frac{1}{\\sqrt{2}}$. The sum is $\\frac{32}{1 - \\frac{1}{\\sqrt{2}}} = \\frac{32\\sqrt{2}}{\\sqrt{2} - 1} = 32\\sqrt{2}(\\sqrt{2} + 1) = 64 + 32\\sqrt{2}$. ($128$ is the sum of the <b>areas</b>, whose ratio is $\\frac{1}{2}$.)",
+     "img": "assets/img/class11/math/8/test_squares.svg",
+     "alt": "A square with side 8 cm. Inside it are smaller and smaller squares, each with its corners at the midpoints of the sides of the one before."
+    }
+   ]
+  },
+  {
+   "q": [
+    {
+     "t": "An AP has the first term $c$ and the common difference $4$. A GP has the same first term $c$ and the common ratio $2$. For how many positive integers $c$ is there a number $n \\ge 2$ for which the first $n$ terms of the AP and the first $n$ terms of the GP have the same sum?",
+     "n": 2,
+     "k": "len(set([F(2*n*(n-1),2**n-1-n) for n in range(2,40) if F(2*n*(n-1),2**n-1-n).denominator==1]))",
+     "e": "Equal sums: $nc + 2n(n-1) = c(2^n - 1)$, so $c = \\frac{2n(n-1)}{2^n - 1 - n}$. For $n = 2$ this is $\\frac{4}{1} = 4$, and for $n = 3$ it is $\\frac{12}{4} = 3$. For $n = 4, 5, 6$ we get $\\frac{24}{11}$, $\\frac{40}{26}$ and $\\frac{60}{57}$, which are not whole. For $n = 7$ we get $\\frac{84}{120} < 1$, and it stays below $1$, because the bottom more than doubles with each step while the top grows by a factor of at most $\\frac{n+1}{n-1} \\le \\frac{4}{3}$. So $c = 4$ or $c = 3$."
+    },
+    {
+     "t": "The equation $x^4 - 8x^3 + px^2 - qx + 16 = 0$ has four positive real roots (equal roots are counted as often as they occur). What are $p$ and $q$?",
+     "o": [
+      "$p = 24, q = 32$",
+      "$p = 24, q = -32$",
+      "$p = 16, q = 32$",
+      "$p = 32, q = 24$"
+     ],
+     "e": "The sum of the roots is $8$ and their product is $16$. So their arithmetic mean is $2$ and their geometric mean is $\\sqrt[4]{16} = 2$. For positive numbers the two means are equal only when all the numbers are equal. So all four roots are $2$, and the left side is $(x - 2)^4 = x^4 - 8x^3 + 24x^2 - 32x + 16$."
+    },
+    {
+     "t": "What is the least $n$ for which $\\frac{y_n}{x_n} < 1.01$?",
+     "n": 6,
+     "k": "min([n for n in range(1,30) if F(11*3**(n-1)+9,11*3**(n-1)-9)<F(101,100)])",
+     "e": "Add the two rules: $x_{n+1} + y_{n+1} = x_n + y_n$, so the sum is always $22$. Subtract them: $y_{n+1} - x_{n+1} = \\frac{y_n - x_n}{3}$, so the differences are the GP $18, 6, 2, \\dots$ Let $e = \\frac{9}{3^{n-1}}$ be half the difference. Then $y_n = 11 + e$ and $x_n = 11 - e$. $11 + e < 1.01(11 - e)$ gives $2.01e < 0.11$, that is $3^{n-1} > \\frac{9 \\times 2.01}{0.11} = 164.4\\dots$ $3^4 = 81$ is too small and $3^5 = 243$ is enough, so $n - 1 = 5$.",
+     "p": "Two sequences start with $x_1 = 2$ and $y_1 = 20$. For every $n \\ge 1$, $x_{n+1} = \\frac{2x_n + y_n}{3}$ and $y_{n+1} = \\frac{x_n + 2y_n}{3}$.",
+     "pn": 3,
+     "pimg": "assets/img/class11/math/8/test_passage.svg",
+     "palt": "A graph of both sequences for n = 1 to 5. The dots of the first go up from 2 and the dots of the second come down from 20."
+    },
+    {
+     "t": "What is $x_n$ equal to for every $n$?",
+     "o": [
+      "$11 - \\frac{9}{3^{n-1}}$",
+      "$11 - \\frac{18}{3^{n-1}}$",
+      "$9 - \\frac{7}{3^{n-1}}$",
+      "$11 + \\frac{9}{3^{n-1}}$"
+     ],
+     "e": "Add the two rules: $x_{n+1} + y_{n+1} = x_n + y_n$. So the sum is always $22$. The difference is $y_n - x_n = \\frac{18}{3^{n-1}}$. Half the sum minus half the difference is $x_n = 11 - \\frac{9}{3^{n-1}}$. Check: $x_1 = 2$ and $x_2 = 8$."
+    },
+    {
+     "t": "What is the sum of the infinite series $(y_1^2 - x_1^2) + (y_2^2 - x_2^2) + (y_3^2 - x_3^2) + \\dots$?",
+     "n": 594,
+     "k": "22*F(18)/(1-F(1,3))",
+     "e": "$y_n^2 - x_n^2 = (y_n + x_n)(y_n - x_n) = 22 \\times \\frac{18}{3^{n-1}}$, because the sum $x_n + y_n$ never changes. This is an infinite GP with ratio $\\frac{1}{3}$: $\\frac{22 \\times 18}{1 - \\frac{1}{3}} = 396 \\times \\frac{3}{2} = 594$."
+    },
+    {
+     "t": "What is the sum of the infinite series $\\frac{1}{1^4 + 4} + \\frac{2}{2^4 + 4} + \\frac{3}{3^4 + 4} + \\frac{4}{4^4 + 4} + \\dots$? (Give a decimal.)",
+     "n": 0.375,
+     "k": "F(1,4)*(1+F(1,2))",
+     "e": "$k^4 + 4 = (k^2 + 2)^2 - (2k)^2 = (k^2 - 2k + 2)(k^2 + 2k + 2)$. The two factors differ by $4k$, so the $k$th term is $\\frac{1}{4}\\left(\\frac{1}{(k-1)^2 + 1} - \\frac{1}{(k+1)^2 + 1}\\right)$. The two parts are two places apart, so two pieces stay at the front: those of $k = 1$ and $k = 2$, which are $1$ and $\\frac{1}{2}$. The pieces at the far end go to $0$. The sum is $\\frac{1}{4}\\left(1 + \\frac{1}{2}\\right) = \\frac{3}{8} = 0.375$."
+    },
+    {
+     "t": "Take every pair of whole numbers $i, j$ with $0 \\le i < j$, and add $\\frac{1}{2^i \\cdot 3^j}$ for all these pairs. What is the sum?",
+     "o": [
+      "$\\frac{3}{5}$",
+      "$3$",
+      "$\\frac{3}{4}$",
+      "$\\frac{6}{5}$"
+     ],
+     "e": "Fix $i$ first. Then $j = i + 1, i + 2, \\dots$ gives a GP: $\\frac{1}{3^{i+1}} + \\frac{1}{3^{i+2}} + \\dots = \\frac{1/3^{i+1}}{1 - 1/3} = \\frac{1}{2 \\cdot 3^i}$. Multiply by $\\frac{1}{2^i}$ and add over $i$: $\\frac{1}{2}\\left(1 + \\frac{1}{6} + \\frac{1}{6^2} + \\dots\\right) = \\frac{1}{2} \\times \\frac{6}{5} = \\frac{3}{5}$. ($3$ is the sum over all pairs, without $i < j$.)"
+    },
+    {
+     "t": "Let $S_n = \\sum_{k=1}^{n} \\frac{k + 2}{k(k+1)2^k}$. What is the least $n$ for which $S_n > 0.999$?",
+     "n": 7,
+     "k": "min([n for n in range(1,20) if sum([F(k+2,k*(k+1)*2**k) for k in range(1,n+1)])>F(999,1000)])",
+     "e": "Split the fraction: $\\frac{k+2}{k(k+1)} = \\frac{2}{k} - \\frac{1}{k+1}$. With the power of $2$ this is $\\frac{1}{k \\cdot 2^{k-1}} - \\frac{1}{(k+1)2^k}$, which has the form $f(k) - f(k+1)$. So $S_n = 1 - \\frac{1}{(n+1)2^n}$. We need $(n+1)2^n > 1000$: $n = 6$ gives $448$ and $n = 7$ gives $1024$."
+    },
+    {
+     "t": "$a_1, a_2, a_3, \\dots$ is a GP of positive terms with ratio $r \\ne 1$, and $b_n = \\log_2 a_n$. It is given that $b_1 + b_2 + \\dots + b_{10} = 15$. Which statements are true?",
+     "o": [
+      "$a_4a_7 = 8$",
+      "$a_5 + a_6 > 4\\sqrt{2}$",
+      "$a_1a_2 \\cdots a_{10} = 2^{15}$",
+      "$a_1 + a_{10} < a_5 + a_6$"
+     ],
+     "e": "The $b_n$ form an AP, so $5(b_1 + b_{10}) = 15$ and $b_4 + b_7 = b_1 + b_{10} = 3$, which means $a_4a_7 = 2^3 = 8$. Also $a_5a_6 = 8$, and the two are different, so AM $>$ GM gives $a_5 + a_6 > 2\\sqrt{8} = 4\\sqrt{2}$. Adding logarithms means multiplying, so the product of the ten terms is $2^{15}$. The statement $a_1 + a_{10} < a_5 + a_6$ is false: $a_1 + a_{10} - a_5 - a_6 = a_1(1 - r^4)(1 - r^5)$, and the two brackets have the same sign.",
+     "m": 3
+    },
+    {
+     "t": "$a$, $b$ and $c$ are positive and $a + b + c = 1$. Which statements are true?",
+     "o": [
+      "The least value of $\\frac{1}{a} + \\frac{4}{b} + \\frac{9}{c}$ is $36$",
+      "The least value of $\\frac{1}{a} + \\frac{1}{b} + \\frac{1}{c}$ is $9$",
+      "$a^2b$ is always less than $\\frac{4}{27}$",
+      "$a^2 + b^2 + c^2$ can be less than $\\frac{1}{3}$"
+     ],
+     "e": "Add something whose sum is known: $\\left(\\frac{1}{a} + 36a\\right) + \\left(\\frac{4}{b} + 36b\\right) + \\left(\\frac{9}{c} + 36c\\right) \\ge 12 + 24 + 36 = 72$, so the first sum is at least $72 - 36 = 36$. Equality needs $a = \\frac{1}{6}$, $b = \\frac{1}{3}$, $c = \\frac{1}{2}$, and these do add up to $1$. The same trick with $9a, 9b, 9c$ gives $18 - 9 = 9$, reached at $a = b = c = \\frac{1}{3}$. For $a^2b$: $\\frac{a}{2} + \\frac{a}{2} + b = 1 - c < 1$, so $\\frac{a^2b}{4} < \\frac{1}{27}$, and we get as near as we like when $c$ is tiny. And $a^2 + b^2 + c^2 - \\frac{1}{3} = \\left(a - \\frac{1}{3}\\right)^2 + \\left(b - \\frac{1}{3}\\right)^2 + \\left(c - \\frac{1}{3}\\right)^2 \\ge 0$, so the statement with less than $\\frac{1}{3}$ is false.",
+     "m": 3
+    }
+   ]
+  }
+ ]
+}
