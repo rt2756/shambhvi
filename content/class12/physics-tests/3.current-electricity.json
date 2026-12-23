@@ -1,0 +1,381 @@
+{
+ "title": "3. Current Electricity",
+ "tests": [
+  {
+   "q": [
+    {
+     "t": "A phone battery is charged for $50$ minutes with a steady current of $2.4\\ \\text{A}$. How much charge has flowed in, in milliampere-hours ($\\text{mA h}$)?",
+     "n": 2000,
+     "u": "mA h",
+     "k": "2400*50/60",
+     "e": "$q = It$. The unit asks for milliamperes and hours: $2400\\ \\text{mA}\\times\\dfrac{50}{60}\\ \\text{h} = 2000\\ \\text{mA h}$. In coulombs it is $2.4\\times3000 = 7200\\ \\text{C}$."
+    },
+    {
+     "t": "A thick and a thin copper wire of the same length are joined end to end and connected to a cell. What is the same in both wires?",
+     "o": [
+      "The current",
+      "The drift speed of the electrons",
+      "The electric field",
+      "The heat produced per second"
+     ],
+     "e": "The wires are in series, and charge piles up nowhere, so the <b>current</b> is the same. The thin wire has the smaller area. So its electrons must drift faster, since $I = nAev_d$. The faster drift needs a stronger field. And the thin wire has more resistance, so it gets more heat, $I^2R$."
+    },
+    {
+     "t": "How long must a copper wire be to have the same resistance as $0.50\\ \\text{m}$ of nichrome wire of the same thickness? Give the length in metres to one decimal place. (Resistivity of copper $1.7\\times10^{-8}\\ \\Omega\\,\\text{m}$, of nichrome $1.1\\times10^{-6}\\ \\Omega\\,\\text{m}$)",
+     "n": 32.4,
+     "u": "m",
+     "k": "0.5*1.1e-6/1.7e-8",
+     "tol": 0.1,
+     "e": "$R = \\dfrac{\\rho l}{A}$ with the same $A$: $\\rho_{\\text{Cu}}\\,l = \\rho_{\\text{Ni}}\\times0.50$. So $l = 0.50\\times\\dfrac{1.1\\times10^{-6}}{1.7\\times10^{-8}} = 32.4\\ \\text{m}$. That's why a heater coil can be short and its copper cable stays cool."
+    },
+    {
+     "t": "The graph shows the current through two resistors X and Y against the voltage. Which statement is right?",
+     "img": "assets/img/class12/physics/3/test_iv.svg",
+     "alt": "Graph of the current against the voltage with two straight lines through the origin. The line of X is steeper than the line of Y",
+     "o": [
+      "Y has the larger resistance. Side by side at the same battery, X gives more heat",
+      "Y has the larger resistance. Side by side at the same battery, Y gives more heat",
+      "X has the larger resistance. Side by side at the same battery, X gives more heat",
+      "X has the larger resistance. Side by side at the same battery, Y gives more heat"
+     ],
+     "e": "At one voltage Y lets less current through, so $R = \\dfrac VI$ is larger for Y. In parallel both have the same voltage. Then $P = VI$ is larger where the current is larger: in X. (In series the current would be the same, and Y would give more heat.)"
+    },
+    {
+     "t": "A car battery has an emf of $12.6\\ \\text{V}$ and an internal resistance of $0.020\\ \\Omega$. While the starter motor runs, the battery gives $180\\ \\text{A}$. What voltage is left for the headlights, in volts?",
+     "n": 9,
+     "u": "V",
+     "k": "12.6-180*0.02",
+     "e": "$V = \\varepsilon-Ir = 12.6-180\\times0.020 = 12.6-3.6 = 9.0\\ \\text{V}$. That's why the headlights get dimmer for a moment."
+    },
+    {
+     "t": "In the first instant after switching on, a lamp with a tungsten filament draws several times its normal current. Why?",
+     "o": [
+      "The filament is still cold, and cold tungsten has a much smaller resistance",
+      "The mains gives a higher voltage in the first instant",
+      "The electrons must first be brought up to the speed of light",
+      "The cold filament has more free electrons than the hot one"
+     ],
+     "e": "$I = \\dfrac VR$ with the same $V$. The resistivity of a metal grows with the temperature, since the electrons collide more often. At about $2500\\ ^\\circ\\text{C}$ the filament has more than ten times its cold resistance. The number of free electrons in a metal hardly changes."
+    },
+    {
+     "t": "The picture shows a part of a circuit, with the currents in some of the wires. What is the current in the wire on the lower right, marked with a question mark, in amperes?",
+     "img": "assets/img/class12/physics/3/test_junc.svg",
+     "alt": "Two junctions joined by a wire. Into the left one flow 7 amperes, and 2.5 amperes flow out of it. Into the right one flow 1.5 amperes from above, 4 amperes flow out, and an unknown current flows out at the lower right",
+     "n": 2,
+     "u": "A",
+     "k": "7+1.5-2.5-4",
+     "e": "First junction: $7 = 2.5+I$, so $4.5\\ \\text{A}$ flow to the second one. There: $4.5+1.5 = 4+I'$, so $I' = 2\\ \\text{A}$. Quicker: treat both junctions as one piece. What flows in must flow out: $7+1.5 = 2.5+4+2$."
+    },
+    {
+     "t": "A geyser of $1.5\\ \\text{kW}$ runs for $40$ minutes every day. One unit ($1\\ \\text{kW h}$) costs ₹8. What does it cost in $30$ days, in rupees?",
+     "n": 240,
+     "u": "rupees",
+     "k": "1.5*40/60*30*8",
+     "e": "Energy per day: $1.5\\ \\text{kW}\\times\\dfrac23\\ \\text{h} = 1.0\\ \\text{kW h}$. In $30$ days: $30$ units. Cost: $30\\times8 = 240$ rupees."
+    },
+    {
+     "t": "A heater works well, but its plug sits loosely, and the metal parts touch only at a few tiny spots. The plug gets very hot, the cable stays cool. Why?",
+     "o": [
+      "The same current must pass through a very narrow contact, which has a larger resistance",
+      "More current flows through the plug than through the cable",
+      "The current is used up in the plug, so less of it reaches the cable",
+      "The voltage of the mains is higher at a loose contact"
+     ],
+     "e": "Plug and cable are in series, so the current is the same. The tiny spots have a very small area, so their resistance is larger than that of the thick cable near them. The heat $I^2R$ appears there, in a very small piece of metal. Current is never used up."
+    },
+    {
+     "t": "The cable of a lamp is replaced by one of the same metal and the same length with three times the cross-section. The lamp is as bright as before. What has changed in the cable?",
+     "o": [
+      "The electrons drift with a third of the speed",
+      "Three times as many electrons pass each second",
+      "The field in the wire is three times as strong",
+      "After switching on, the lamp lights up three times later"
+     ],
+     "e": "The lamp is as bright, so the current is the same, and so is the number of electrons per second. $I = nAev_d$ with $3A$ gives $\\tfrac13v_d$. Slower drift means a weaker field: a third. The lamp still lights up at once, since the field spreads through the circuit almost with the speed of light. It doesn't wait for the electrons from the switch."
+    }
+   ]
+  },
+  {
+   "q": [
+    {
+     "t": "The electrons in a copper wire have the mobility $4.5\\times10^{-3}\\ \\text{m}^2\\,\\text{V}^{-1}\\,\\text{s}^{-1}$. Between the ends of the wire, $2.0\\ \\text{m}$ long, there are $0.80\\ \\text{V}$. What is the drift speed in millimetres per second?",
+     "n": 1.8,
+     "u": "mm/s",
+     "k": "4.5e-3*0.8/2*1000",
+     "e": "$E = \\dfrac Vl = \\dfrac{0.80}{2.0} = 0.40\\ \\text{V m}^{-1}$. $v_d = \\mu E = 4.5\\times10^{-3}\\times0.40 = 1.8\\times10^{-3}\\ \\text{m s}^{-1} = 1.8\\ \\text{mm s}^{-1}$."
+    },
+    {
+     "t": "At $20\\ ^\\circ\\text{C}$ a resistor P has $20\\ \\Omega$ and a resistor Q $24\\ \\Omega$. Their temperature coefficients are $4.0\\times10^{-3}\\ \\text{K}^{-1}$ for P and $1.0\\times10^{-3}\\ \\text{K}^{-1}$ for Q, both for $20\\ ^\\circ\\text{C}$. At which temperature do they have the same resistance, in degrees Celsius? Give one decimal place.",
+     "n": 91.4,
+     "u": "°C",
+     "k": "20+4/(20*4e-3-24*1e-3)",
+     "tol": 0.1,
+     "e": "With $t$ for the rise above $20\\ ^\\circ\\text{C}$: $20(1+0.0040\\,t) = 24(1+0.0010\\,t)$. So $0.080\\,t-0.024\\,t = 4$ and $t = 71.4\\ \\text{K}$. The temperature is $91.4\\ ^\\circ\\text{C}$. Don't forget to add the $20\\ ^\\circ\\text{C}$."
+    },
+    {
+     "t": "The graph shows the terminal voltage of two cells P and Q against the current they give. Each cell alone is joined first to $1\\ \\Omega$, then to $5\\ \\Omega$. Which cell gives the larger current?",
+     "img": "assets/img/class12/physics/3/test_two_cells.svg",
+     "alt": "Graph of the voltage against the current with two falling lines. P starts at 6 volts and is steeper, Q starts at 5 volts. They cross at 2 amperes and 4 volts",
+     "o": [
+      "Q at $1\\ \\Omega$, P at $5\\ \\Omega$",
+      "P at $1\\ \\Omega$, Q at $5\\ \\Omega$",
+      "P both times",
+      "Q both times"
+     ],
+     "e": "P: $\\varepsilon = 6\\ \\text{V}$, and the line falls by $1\\ \\text{V}$ per ampere, so $r = 1\\ \\Omega$. Q: $5\\ \\text{V}$ and $0.5\\ \\Omega$. At $1\\ \\Omega$: P gives $\\dfrac62 = 3\\ \\text{A}$, Q $\\dfrac5{1.5} = 3.3\\ \\text{A}$. At $5\\ \\Omega$: P $\\dfrac66 = 1\\ \\text{A}$, Q $\\dfrac5{5.5} = 0.91\\ \\text{A}$. With a small resistor outside the small internal resistance counts more, with a large one the emf. The lines cross at $4\\ \\text{V}$ and $2\\ \\text{A}$, which is a resistor of $2\\ \\Omega$."
+    },
+    {
+     "t": "What current does the battery give, in amperes? It has no internal resistance.",
+     "img": "assets/img/class12/physics/3/test_net1.svg",
+     "alt": "Resistors of 12, 6 and 4 ohms in a row at a 12 volt battery. A wire joins the left end with the point between 6 and 4 ohms. Another wire joins the point between 12 and 6 ohms with the right end",
+     "n": 6,
+     "u": "A",
+     "k": "12/12+12/6+12/4",
+     "e": "Follow the wires: the point left of $12\\ \\Omega$ and the point between $6\\ \\Omega$ and $4\\ \\Omega$ are one and the same point. So are the point between $12\\ \\Omega$ and $6\\ \\Omega$ and the right end. Each resistor lies between these two points, so all three are in <b>parallel</b> at $12\\ \\text{V}$: $1+2+3 = 6\\ \\text{A}$."
+    },
+    {
+     "t": "A car battery with an emf of $12.0\\ \\text{V}$ is charged with $13.5\\ \\text{V}$ at its poles. What percentage of the energy that goes in is stored as chemical energy? Give one decimal place.",
+     "n": 88.9,
+     "u": "%",
+     "k": "12/13.5*100",
+     "tol": 0.1,
+     "e": "While charging, $V = \\varepsilon+Ir$. In each second $VI$ goes in. Of this $\\varepsilon I$ is stored and $I^2r$ becomes heat. The current drops out: $\\dfrac{\\varepsilon I}{VI} = \\dfrac{12.0}{13.5} = 88.9\\ \\%$."
+    },
+    {
+     "t": "Four equal lamps are joined as in the picture, at a battery without internal resistance. The resistance of a lamp is taken as constant. Now $\\text{L}_1$ burns out. Which statements are true? Tick all.",
+     "img": "assets/img/class12/physics/3/test_lamps.svg",
+     "alt": "Lamps L1 and L2 in series in the upper branch, L3 and L4 in series in the lower branch. A wire joins the two middle points. A battery feeds both branches",
+     "o": [
+      "$\\text{L}_3$ gets brighter",
+      "$\\text{L}_2$ and $\\text{L}_4$ get dimmer, and they are equally bright",
+      "The current through the battery gets smaller",
+      "$\\text{L}_2$ goes out"
+     ],
+     "m": 3,
+     "e": "Before, every lamp has half the voltage. Afterwards $\\text{L}_3$ ($R$) is in series with $\\text{L}_2$ and $\\text{L}_4$ side by side ($\\tfrac12R$). So $\\text{L}_3$ gets $\\tfrac23$ of the voltage, $\\text{L}_2$ and $\\text{L}_4$ get $\\tfrac13$ each. The whole resistance rises from $R$ to $\\tfrac32R$, so the current falls. $\\text{L}_2$ stays on, because the wire in the middle feeds it."
+    },
+    {
+     "t": "A point X is joined to three things: through $4\\ \\Omega$ to a point at $+10\\ \\text{V}$, through $6\\ \\Omega$ to a point at $-5\\ \\text{V}$, and to a voltmeter that lets no current through. What is the potential of X, in volts?",
+     "n": 4,
+     "u": "V",
+     "k": "(10/4-5/6)/(1/4+1/6)",
+     "e": "No current goes into the voltmeter, so what comes through $4\\ \\Omega$ goes on through $6\\ \\Omega$: $\\dfrac{10-V}{4} = \\dfrac{V+5}{6}$. This gives $V = 4\\ \\text{V}$. Check: $\\dfrac64 = 1.5\\ \\text{A}$ and $\\dfrac96 = 1.5\\ \\text{A}$."
+    },
+    {
+     "t": "On a meter bridge, X in the left gap and Y in the right gap balance at $60\\ \\text{cm}$ from the left end. When $10\\ \\Omega$ are added in series to <b>each</b> of them, the balance point is at $55\\ \\text{cm}$. How large is X, in ohms?",
+     "n": 12,
+     "u": "Ω",
+     "k": "1.5*(10-10*55/45)/(55/45-1.5)",
+     "e": "First: $\\dfrac XY = \\dfrac{60}{40}$, so $X = 1.5Y$. Then: $\\dfrac{1.5Y+10}{Y+10} = \\dfrac{55}{45} = \\dfrac{11}{9}$. So $13.5Y+90 = 11Y+110$ and $Y = 8\\ \\Omega$, $X = 12\\ \\Omega$. Check: $\\dfrac{22}{18} = \\dfrac{11}{9}$."
+    },
+    {
+     "t": "A cable with $1.0\\ \\Omega$ in total leads from a $230\\ \\text{V}$ supply to a heater of $22\\ \\Omega$. A second equal heater is switched on beside it, at the same end of the cable. By how many percent does the power of the first heater fall? Give one decimal place.",
+     "n": 8.2,
+     "u": "%",
+     "k": "(1-(230*11/12/220)**2)*100",
+     "tol": 0.1,
+     "e": "<b>One heater:</b> $I = \\dfrac{230}{23} = 10\\ \\text{A}$, and the heater has $220\\ \\text{V}$. <b>Two heaters:</b> together $11\\ \\Omega$, so $I = \\dfrac{230}{12} = 19.2\\ \\text{A}$, and they have $230-19.2 = 210.8\\ \\text{V}$. At the same resistance $P\\propto V^2$: $\\left(\\dfrac{210.8}{220}\\right)^2 = 0.918$. The power falls by $8.2\\ \\%$. The larger current costs more voltage in the cable."
+    },
+    {
+     "t": "A copper wire and a strip of <b>pure</b> silicon have the same resistance at room temperature. They are joined in parallel to a battery without internal resistance. Then both are warmed by the same amount. What happens to the currents?",
+     "o": [
+      "The current in the copper falls, the current in the silicon rises",
+      "The current in the copper rises, the current in the silicon falls",
+      "Both currents fall",
+      "Both stay the same, since the voltage stays the same"
+     ],
+     "e": "Both keep the same voltage, so $I = \\dfrac VR$. In <b>copper</b> the number of free electrons stays, but they collide more often: $R$ grows. In <b>pure silicon</b> many more charge carriers are set free, and this outweighs the collisions: $R$ falls."
+    }
+   ]
+  },
+  {
+   "q": [
+    {
+     "t": "A rod is $2.0\\ \\text{m}$ long and equally thick everywhere. Its resistivity grows along the rod: $\\rho = \\rho_0\\,(1+1.5x)$, with the distance $x$ from the left end in metres. A steady current flows through it. At which distance from the left end has <b>half</b> of the voltage dropped, in metres? Give two decimal places.",
+     "n": 1.28,
+     "u": "m",
+     "k": "((1+4*0.75*2.5)**0.5-1)/1.5",
+     "tol": 0.01,
+     "e": "The current is the same everywhere, so half of the voltage means half of the resistance. Thin slices in series: up to $x$ the resistance is $\\dfrac{\\rho_0}{A}\\displaystyle\\int_0^{x}(1+1.5x')\\,\\mathrm dx' = \\dfrac{\\rho_0}{A}\\left(x+0.75x^2\\right)$. For the whole rod the bracket is $2+3 = 5$. So $x+0.75x^2 = 2.5$, and $x = \\dfrac{-1+\\sqrt{8.5}}{1.5} = 1.28\\ \\text{m}$. This is more than half of the length, since the right part resists more. The thickness and $\\rho_0$ cancel."
+    },
+    {
+     "t": "An electronic switch feeds a heater of $5.0\\ \\Omega$ with pulses: in every second $12\\ \\text{A}$ flow for $0.30\\ \\text{s}$, and nothing for the rest. A second equal heater gets a steady current that carries the same charge per second. How many watts more does the first heater give on average? Give one decimal place.",
+     "n": 151.2,
+     "u": "W",
+     "k": "144*5*0.3-(12*0.3)**2*5",
+     "tol": 0.1,
+     "e": "<b>Pulses:</b> $12^2\\times5.0\\times0.30 = 216\\ \\text{J}$ per second. <b>Steady:</b> $12\\times0.30 = 3.6\\ \\text{C}$ per second, so $3.6\\ \\text{A}$ and $3.6^2\\times5.0 = 64.8\\ \\text{W}$. Difference: $151.2\\ \\text{W}$. The heat goes with the <b>square</b> of the current. So the same charge gives least heat when it flows evenly."
+    },
+    {
+     "t": "Six resistors form the edges of a pyramid with the corners A, B, C and D. The picture shows it from above. What is the resistance between A and B, in ohms?",
+     "img": "assets/img/class12/physics/3/test_tetra.svg",
+     "alt": "Triangle A B C with D in the middle. AB is 3 ohms, AC, BC, AD and BD are 6 ohms each, CD is 17 ohms",
+     "n": 2,
+     "u": "Ω",
+     "k": "1/(1/3+1/12+1/12)",
+     "e": "Seen from A and B, the edges AC, CB, AD and DB form a bridge, with $17\\ \\Omega$ across it. All four arms have $6\\ \\Omega$, so the bridge is balanced: C and D are at the same potential, and the $17\\ \\Omega$ carry no current. What is left are three paths: $3\\ \\Omega$, $12\\ \\Omega$ and $12\\ \\Omega$. $\\dfrac1R = \\dfrac13+\\dfrac1{12}+\\dfrac1{12} = \\dfrac12$."
+    },
+    {
+     "t": "A cell with $2.0\\ \\text{V}$ and $0.50\\ \\Omega$ and a weaker one with $1.5\\ \\text{V}$ and $1.0\\ \\Omega$ are joined plus to plus and minus to minus. A resistor $R$ is joined to the common poles. For which $R$ is the weaker cell <b>charged</b> with $0.10\\ \\text{A}$? Give the answer in ohms with two decimal places.",
+     "n": 2.29,
+     "u": "Ω",
+     "k": "(1.5+0.1)/((2-1.6)/0.5-0.1)",
+     "tol": 0.01,
+     "e": "Charged: the current flows into the plus pole of the weaker cell, so the common voltage is $1.5+0.10\\times1.0 = 1.6\\ \\text{V}$. The strong cell then gives $\\dfrac{2.0-1.6}{0.50} = 0.80\\ \\text{A}$. Of this $0.10\\ \\text{A}$ goes into the weaker cell, and $0.70\\ \\text{A}$ is left for $R$. $R = \\dfrac{1.6}{0.70} = 2.29\\ \\Omega$."
+    },
+    {
+     "t": "Resistors of $3.0\\ \\text{k}\\Omega$ and $6.0\\ \\text{k}\\Omega$ are in series at a battery of $18\\ \\text{V}$ without internal resistance. A voltmeter across the $6.0\\ \\text{k}\\Omega$ reads only $10\\ \\text{V}$. What is the resistance of the voltmeter, in kilo-ohms?",
+     "n": 10,
+     "u": "kΩ",
+     "k": "1/((18-10)/3/10-1/6)",
+     "e": "The $3.0\\ \\text{k}\\Omega$ have $18-10 = 8\\ \\text{V}$, so they carry $\\dfrac83\\ \\text{mA}$. Through the $6.0\\ \\text{k}\\Omega$ go $\\dfrac{10}{6} = \\dfrac53\\ \\text{mA}$. The rest, $1\\ \\text{mA}$, goes through the meter: $\\dfrac{10\\ \\text{V}}{1\\ \\text{mA}} = 10\\ \\text{k}\\Omega$. Without the meter it would be $12\\ \\text{V}$. A good voltmeter needs a much larger resistance than the part it measures."
+    },
+    {
+     "t": "A bridge ABCD has $AB = 2\\ \\Omega$, $BC = 4\\ \\Omega$, $AD = 3\\ \\Omega$ and $DC = 6\\ \\Omega$. The cell is between A and C, the galvanometer between B and D, and it shows zero. After which changes, each made alone, does it still show zero? Tick all.",
+     "o": [
+      "The cell and the galvanometer change places",
+      "AB and BC are both replaced by resistors twice as large",
+      "AB and AD each get a second resistor beside them, in parallel, equal to the one that is there",
+      "Each of the four arms gets $1\\ \\Omega$ more in series"
+     ],
+     "m": 3,
+     "e": "Balance: $\\dfrac{AB}{BC} = \\dfrac{AD}{DC}$, or, which is the same, $\\dfrac{AB}{AD} = \\dfrac{BC}{DC}$. <b>Swap:</b> then the second form is needed, and it holds too: $\\dfrac23 = \\dfrac46$. <b>Doubling</b> AB and BC keeps their ratio. <b>Halving</b> AB and AD: $\\dfrac14 = \\dfrac{1.5}{6}$, still equal. <b>Adding</b> $1\\ \\Omega$: $\\dfrac35\\ne\\dfrac47$. Equal factors keep a ratio, equal additions don't."
+    },
+    {
+     "t": "Fourteen equal cells, each with $1.2\\ \\text{V}$ and $0.25\\ \\Omega$, are put in a row to feed a resistor of $2.5\\ \\Omega$. By mistake some of them, fewer than half, are the wrong way round. A good voltmeter across one of these wrong cells reads $1.5\\ \\text{V}$. How many cells are the wrong way round?",
+     "n": 4,
+     "k": "(14-(1.5-1.2)/0.25*(2.5+14*0.25)/1.2)/2",
+     "e": "The current is pushed backwards through a wrong cell, as in charging, so its voltage is <b>more</b> than its emf: $1.5 = 1.2+0.25\\,I$ gives $I = 1.2\\ \\text{A}$. All fourteen internal resistances count: $2.5+3.5 = 6.0\\ \\Omega$. So the total emf is $6.0\\times1.2 = 7.2\\ \\text{V}$, that of $6$ cells. Each wrong cell also cancels a right one: $14-2x = 6$, so $x = 4$."
+    },
+    {
+     "t": "A battery with $12\\ \\text{V}$ and $1.0\\ \\Omega$ and another one with $4.0\\ \\text{V}$ and $3.0\\ \\Omega$ are joined plus to plus and minus to minus. Across the common poles there is a branch with a capacitor of $5.0\\ \\mu\\text{F}$ and a resistor of $100\\ \\Omega$ in series. What is the charge on the capacitor after a long time, in microcoulombs?",
+     "n": 50,
+     "u": "μC",
+     "k": "5*(12-1*(12-4)/(1+3))",
+     "e": "After a long time no current flows into the capacitor, so the $100\\ \\Omega$ have no voltage. But a current flows round the two batteries: $\\dfrac{12-4.0}{1.0+3.0} = 2.0\\ \\text{A}$. Common voltage: $12-2.0\\times1.0 = 10\\ \\text{V}$ (check: $4.0+2.0\\times3.0 = 10\\ \\text{V}$). $q = 5.0\\times10 = 50\\ \\mu\\text{C}$."
+    },
+    {
+     "t": "An overhead cable has a steel core for strength, with the cross-section $1.0\\ \\text{cm}^2$, inside aluminium with $4.0\\ \\text{cm}^2$. What percentage of the current flows in the steel? Give two decimal places. (Resistivity of steel $1.7\\times10^{-7}\\ \\Omega\\,\\text{m}$, of aluminium $2.8\\times10^{-8}\\ \\Omega\\,\\text{m}$)",
+     "n": 3.95,
+     "u": "%",
+     "k": "(1/1.7e-7)/(1/1.7e-7+4/2.8e-8)*100",
+     "tol": 0.02,
+     "e": "Core and mantle are in parallel: same length, same voltage. So the current divides like $\\dfrac1R\\propto\\dfrac A\\rho$. Steel: $\\dfrac{1.0}{17} = 0.0588$. Aluminium: $\\dfrac{4.0}{2.8} = 1.429$. Steel part: $\\dfrac{0.0588}{0.0588+1.429} = 3.95\\ \\%$."
+    },
+    {
+     "t": "The graph belongs to a small lamp. The lamp is joined in series with a resistor of $10\\ \\Omega$ to a battery of $5.4\\ \\text{V}$ without internal resistance. What current flows, in amperes?",
+     "img": "assets/img/class12/physics/3/test_lampgraph.svg",
+     "alt": "Graph of the current of a lamp against its voltage. The curve goes through 0.10 ampere at 1 volt, 0.18 at 2, 0.24 at 3, 0.28 at 4 and 0.31 at 5 volts",
+     "n": 0.24,
+     "u": "A",
+     "k": "(5.4-3)/10",
+     "tol": 0.005,
+     "e": "The lamp doesn't follow Ohm's law, so look for the point that fits both. For the resistor and the battery: $V = 5.4-10I$. Try points of the curve: at $2\\ \\text{V}$ $0.18\\ \\text{A}$, together $2+1.8 = 3.8\\ \\text{V}$, too little. At $3\\ \\text{V}$ $0.24\\ \\text{A}$, together $3+2.4 = 5.4\\ \\text{V}$. That fits. (Or draw the line $V = 5.4-10I$ in the graph and find where it crosses the curve.)"
+    }
+   ]
+  },
+  {
+   "q": [
+    {
+     "t": "<b>(Advanced)</b> Which resistance does the battery see between the start of the wire and the ground, in ohms?",
+     "n": 10,
+     "u": "Ω",
+     "k": "math.sqrt(0.02*5000)",
+     "pn": 3,
+     "p": "A very long wire lies in wet ground. Each metre of it has a resistance of $0.020\\ \\Omega$. Its insulation has become leaky, so that current goes off sideways everywhere: the insulation of one metre of wire acts like a resistor of $5000\\ \\Omega$ between the wire and the ground. The ground itself has no resistance. A battery without internal resistance is joined between the start of the wire and the ground. The wire is so long that nothing arrives at its far end.",
+     "pimg": "assets/img/class12/physics/3/test_cable.svg",
+     "palt": "A battery between the ground and the start of a long insulated wire. From the wire small currents go through the insulation into the wet ground, and they get weaker with the distance",
+     "e": "Let it be $R$. Take off a very short piece $\\mathrm dx$ at the start: what is left is again an endless wire with $R$. So $R$ is the piece $0.020\\,\\mathrm dx$ in series with [the leak $\\dfrac{5000}{\\mathrm dx}$ parallel to $R$]. The leak is a very large resistor, so the parallel part is $R-\\dfrac{R^2}{5000}\\mathrm dx$. Then $0.020 = \\dfrac{R^2}{5000}$, so $R^2 = 100$ and $R = 10\\ \\Omega$."
+    },
+    {
+     "t": "<b>(Advanced)</b> At what distance from the start has the voltage between the wire and the ground fallen to half, in metres? Round to a whole number.",
+     "n": 347,
+     "u": "m",
+     "k": "math.log(2)/(0.02/10)",
+     "tol": 1,
+     "e": "At every point the wire that is still ahead has $10\\ \\Omega$, so $I = \\dfrac{V}{10}$ there. On $\\mathrm dx$ the voltage falls by $0.020\\,I\\,\\mathrm dx$: $\\dfrac{\\mathrm dV}{\\mathrm dx} = -0.0020\\,V$. So $V = V_0e^{-0.0020x}$, and half is left at $x = \\dfrac{\\ln2}{0.0020} = 347\\ \\text{m}$."
+    },
+    {
+     "t": "<b>(Advanced)</b> What percentage of the battery's power turns into heat within the first $500\\ \\text{m}$, in the wire and its insulation together? Give one decimal place.",
+     "n": 86.5,
+     "u": "%",
+     "k": "(1-math.exp(-2*0.002*500))*100",
+     "tol": 0.1,
+     "e": "What passes the point $x$ and goes on is the power $\\dfrac{V^2}{10}$, so it falls like $V^2 = V_0^2e^{-0.0040x}$. At $500\\ \\text{m}$ $e^{-2.0} = 0.135$ of it is left. So $86.5\\ \\%$ stayed in the first $500\\ \\text{m}$. The voltage has fallen only to $37\\ \\%$ there. The power goes with its square."
+    },
+    {
+     "t": "<b>(Advanced)</b> Each line in the picture is a resistor of $10\\ \\Omega$. No resistor joins A and B directly: between them there is only the battery. The battery has $30\\ \\text{V}$ and an internal resistance of $\\dfrac{10}{3}\\ \\Omega$. Now the resistor between A and C burns out. What current does the battery give after that, in amperes? Give two decimal places.",
+     "img": "assets/img/class12/physics/3/test_five.svg",
+     "alt": "Five points A to E. Every point is joined to every other one by a line, except A and B, which are joined by a battery of 30 volts with ten thirds of an ohm",
+     "n": 2.48,
+     "u": "A",
+     "k": "30/(5+1/(1/5+1/15)+10/3)",
+     "tol": 0.01,
+     "e": "D and E are joined in the same way to all other points, so they are at the same potential. The resistor DE carries no current, and D and E can be treated as one point M. A to M: two resistors side by side, $5\\ \\Omega$. M to B directly: $5\\ \\Omega$. M to C: $5\\ \\Omega$, then C to B: $10\\ \\Omega$, so this way has $15\\ \\Omega$. M to B in all: $\\dfrac{5\\times15}{20} = 3.75\\ \\Omega$. Whole circuit: $5+3.75+3.33 = 12.08\\ \\Omega$, so $I = 2.48\\ \\text{A}$. (Before, C was equal to D and E, and the current was $3\\ \\text{A}$.)"
+    },
+    {
+     "t": "<b>(Advanced)</b> A lamp for $230\\ \\text{V}$ and $60\\ \\text{W}$ is run at $115\\ \\text{V}$. The resistance of its filament is proportional to the absolute temperature, and all its power is radiated according to Stefan's law. (The surroundings are cold and don't matter.) What power does the lamp take, in watts? Give one decimal place.",
+     "n": 19.8,
+     "u": "W",
+     "k": "60*0.5**1.6",
+     "tol": 0.1,
+     "e": "$P = \\dfrac{V^2}{R}$ with $R\\propto T$, and in the steady state $P\\propto T^4$. So $T^4\\propto\\dfrac{V^2}{T}$, that is $T^5\\propto V^2$ and $T\\propto V^{2/5}$. Then $P\\propto T^4\\propto V^{8/5}$. With half the voltage: $P = 60\\times0.5^{1.6} = 19.8\\ \\text{W}$. With a constant resistance it would be $15\\ \\text{W}$. The cooler filament has less resistance, so the power falls less."
+    },
+    {
+     "t": "<b>(Advanced)</b> A metal ball with the radius $a$ is in the centre of a metal shell with the inner radius $3a$. The space between them is filled with a material that conducts badly, with the same resistivity everywhere. A steady current flows from the ball to the shell. Which are true? Tick all.",
+     "img": "assets/img/class12/physics/3/test_shell.svg",
+     "alt": "A metal ball of radius a in the centre of a metal shell of inner radius 3a. Current arrows run from the ball to the shell in all directions",
+     "o": [
+      "At the distance $2a$ from the centre the field in the material is a quarter of the field at the ball",
+      "Half of all the heat in the material is produced within $1.5a$ from the centre",
+      "The heat per second and per volume is proportional to $\\dfrac1{r^4}$",
+      "With a shell twice as wide (inner radius $6a$) the resistance would be twice as large"
+     ],
+     "m": 3,
+     "e": "The same current $I$ passes every sphere: $j = \\dfrac{I}{4\\pi r^2}$ and $E = \\rho j\\propto\\dfrac1{r^2}$. So at $2a$ the field is a quarter. Heat per volume: $\\rho j^2\\propto\\dfrac1{r^4}$. Resistance from $a$ to $r$: $\\dfrac{\\rho}{4\\pi}\\left(\\dfrac1a-\\dfrac1r\\right)$. Up to $3a$ the bracket is $\\dfrac{2}{3a}$, up to $1.5a$ it is $\\dfrac1{3a}$: half the resistance, so half the heat. Up to $6a$ it is $\\dfrac5{6a}$, only $1.25$ times as much. Most of the resistance is close to the ball."
+    },
+    {
+     "t": "<b>(Advanced)</b> A capacitor of $6\\ \\mu\\text{F}$ is charged to $40\\ \\text{V}$, another one of $3\\ \\mu\\text{F}$ to $10\\ \\text{V}$. They are joined plus to plus and minus to minus, with $5\\ \\Omega$ in one of the wires and $15\\ \\Omega$ in the other. How much heat is produced in the $15\\ \\Omega$ resistor from the start until the current has fallen to <b>half</b> of its first value? Answer in microjoules, to the nearest whole number.",
+     "n": 506,
+     "u": "μJ",
+     "k": "(0.5*6*40**2+0.5*3*10**2-0.5*6*35**2-0.5*3*20**2)*15/20",
+     "tol": 1,
+     "e": "<b>Which state?</b> The current is the difference of the two voltages divided by $20\\ \\Omega$. At first the difference is $30\\ \\text{V}$. Half the current means a difference of $15\\ \\text{V}$. <b>Charge:</b> if $q$ has moved (in $\\mu\\text{C}$), the voltages are $40-\\dfrac q6$ and $10+\\dfrac q3$. Their difference is $30-\\dfrac q2 = 15$, so $q = 30$ and the voltages are $35\\ \\text{V}$ and $20\\ \\text{V}$. <b>Energy:</b> before $4800+150 = 4950\\ \\mu\\text{J}$, now $3675+600 = 4275\\ \\mu\\text{J}$. So $675\\ \\mu\\text{J}$ have become heat. <b>Sharing:</b> both resistors always carry the same current, so the $15\\ \\Omega$ get $\\dfrac{15}{20}$ of it: $506\\ \\mu\\text{J}$. (That's three quarters of all the heat that will ever appear there. The energy goes with the square of the difference.)"
+    },
+    {
+     "t": "<b>(Advanced)</b> A battery has $24\\ \\text{V}$ and an internal resistance of $4\\ \\Omega$. A resistor of $12\\ \\Omega$ stays joined to its poles. Beside it, in parallel, a second resistor $X$ is joined. Match each condition with <b>all</b> values of $X$ for which it holds.<br>(P) the power in $X$ is $24\\ \\text{W}$<br>(Q) the power in $X$ is as large as possible<br>(R) the voltage between the poles is $6\\ \\text{V}$<br>(S) $X$ gets twice as much power as the $12\\ \\Omega$ resistor<br>(1) $1.5\\ \\Omega$ only (2) $3\\ \\Omega$ only (3) $6\\ \\Omega$ only (4) $1.5\\ \\Omega$ and $6\\ \\Omega$",
+     "o": [
+      "P–4, Q–2, R–1, S–3",
+      "P–3, Q–2, R–1, S–4",
+      "P–4, Q–1, R–2, S–3",
+      "P–1, Q–2, R–3, S–4"
+     ],
+     "e": "<b>First step:</b> seen from $X$, battery and $12\\ \\Omega$ together act like one battery. Its emf is the open voltage, $24\\times\\dfrac{12}{16} = 18\\ \\text{V}$, its internal resistance is $4\\ \\Omega$ parallel to $12\\ \\Omega$, that is $3\\ \\Omega$. <b>P:</b> $\\left(\\dfrac{18}{X+3}\\right)^2X = 24$ gives $X^2-7.5X+9 = 0$, so $X = 1.5$ or $6\\ \\Omega$. <b>Q:</b> largest power for $X = 3\\ \\Omega$, not $4\\ \\Omega$, since the $12\\ \\Omega$ resistor takes part. <b>R:</b> $18\\times\\dfrac{X}{X+3} = 6$ gives $X = 1.5\\ \\Omega$. <b>S:</b> both have the same voltage, so $\\dfrac{V^2}{R}$ is twice as large for half the resistance: $X = 6\\ \\Omega$."
+    },
+    {
+     "t": "<b>(Advanced)</b> The bridge in the picture contains a sensor whose resistance is $100\\ \\Omega$ at $0\\ ^\\circ\\text{C}$, with $\\alpha = 4.0\\times10^{-3}\\ \\text{K}^{-1}$. The sensor is now at $25\\ ^\\circ\\text{C}$. The other resistors stay at $100\\ \\Omega$, and so does the galvanometer. The cell has no internal resistance. What current flows through the galvanometer, in milliamperes? Give two decimal places.",
+     "img": "assets/img/class12/physics/3/test_sensor.svg",
+     "alt": "A bridge with three resistors of 100 ohms and a sensor at the lower right, a galvanometer of 100 ohms between the middle points and a 10 volt cell",
+     "n": 1.18,
+     "u": "mA",
+     "k": "(10*110/210-5)/(50+100*110/210+100)*1000",
+     "tol": 0.01,
+     "e": "Sensor: $100(1+0.0040\\times25) = 110\\ \\Omega$. Let the right corner be at $0$ and the left one at $10\\ \\text{V}$, the upper middle point at $V_1$ and the lower one at $V_2$. <b>Above:</b> $\\dfrac{10-V_1}{100}+\\dfrac{V_2-V_1}{100} = \\dfrac{V_1}{100}$, so $3V_1 = 10+V_2$. <b>Below:</b> $\\dfrac{10-V_2}{100} = \\dfrac{V_2}{110}+\\dfrac{V_2-V_1}{100}$, so $10+V_1 = 2.909V_2$. Together $V_1 = 5.059\\ \\text{V}$ and $V_2 = 5.176\\ \\text{V}$. Current: $\\dfrac{0.1176}{100} = 1.18\\ \\text{mA}$. This way a temperature becomes a current that can be read."
+    },
+    {
+     "t": "<b>(Advanced)</b> Three different cells feed a resistor of $4.5\\ \\Omega$, as in the picture. Which are true? Tick all.",
+     "img": "assets/img/class12/physics/3/test_ring.svg",
+     "alt": "Three cells in series, all the same way round: 6 volts with 2 ohms, 4.5 volts with 1.5 ohms and 3 volts with 1 ohm, at a resistor of 4.5 ohms",
+     "o": [
+      "Each cell has a voltage between its poles that is half its emf",
+      "No other resistor in place of the $4.5\\ \\Omega$ would get more power",
+      "With a wire of no resistance across the $4.5\\ \\Omega$, twice as much heat per second appears in the whole circuit",
+      "If the $3\\ \\text{V}$ cell is turned round, the voltage between its poles gets smaller"
+     ],
+     "m": 3,
+     "e": "Emf in all: $13.5\\ \\text{V}$, internal resistance $4.5\\ \\Omega$. So $I = \\dfrac{13.5}{9.0} = 1.5\\ \\text{A}$. <b>Pole voltages:</b> $6-3 = 3$, $4.5-2.25 = 2.25$ and $3-1.5 = 1.5\\ \\text{V}$, each time half, since every cell has the same $\\dfrac\\varepsilon r = 3\\ \\text{A}$. <b>Power:</b> $R = r$ gives the largest power. <b>Shorted:</b> $3\\ \\text{A}$ instead of $1.5\\ \\text{A}$ at the same emf, so $40.5\\ \\text{W}$ instead of $20.25\\ \\text{W}$. <b>Turned round:</b> $I = \\dfrac{7.5}{9.0} = 0.83\\ \\text{A}$ is now pushed backwards through this cell. Its voltage <b>rises</b> to $3+0.83\\times1 = 3.83\\ \\text{V}$."
+    }
+   ]
+  }
+ ]
+}

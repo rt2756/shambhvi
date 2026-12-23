@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 324 337" width="324" height="337" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<line x1="42.0" y1="137.6" x2="83.6" y2="103.0" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="120.4" y1="72.2" x2="162.0" y2="37.6" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<polyline points="83.6,103.0 91.8,106.5 87.7,89.1 104.0,96.3 100.0,78.9 116.3,86.1 112.2,68.7 120.4,72.2" fill="none" stroke="#263238" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="85.4" y="73.2" font-size="16" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>10 Ω</tspan></text>
+<line x1="162.0" y1="37.6" x2="203.6" y2="72.2" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="240.4" y1="103.0" x2="282.0" y2="137.6" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<polyline points="203.6,72.2 201.5,80.9 217.9,73.8 213.8,91.2 230.2,84.0 226.1,101.4 242.5,94.3 240.4,103.0" fill="none" stroke="#263238" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="238.6" y="73.2" font-size="16" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>5 Ω</tspan></text>
+<line x1="42.0" y1="137.6" x2="83.6" y2="172.2" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="120.4" y1="203.0" x2="162.0" y2="237.6" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<polyline points="83.6,172.2 81.5,180.9 97.9,173.8 93.8,191.2 110.2,184.0 106.1,201.4 122.5,194.3 120.4,203.0" fill="none" stroke="#263238" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="85.4" y="213.2" font-size="16" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>5 Ω</tspan></text>
+<line x1="162.0" y1="237.6" x2="203.6" y2="203.0" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="240.4" y1="172.2" x2="282.0" y2="137.6" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<polyline points="203.6,203.0 211.8,206.5 207.7,189.1 224.0,196.3 220.0,178.9 236.3,186.1 232.2,168.7 240.4,172.2" fill="none" stroke="#263238" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="238.6" y="213.2" font-size="16" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>10 Ω</tspan></text>
+<line x1="162.0" y1="37.6" x2="162.0" y2="113.6" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="162.0" y1="161.6" x2="162.0" y2="237.6" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<polyline points="162.0,113.6 154.0,117.6 170.0,125.6 154.0,133.6 170.0,141.6 154.0,149.6 170.0,157.6 162.0,161.6" fill="none" stroke="#263238" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="186.0" y="143.2" font-size="16" fill="#263238" text-anchor="start" xml:space="preserve"><tspan>5 Ω</tspan></text>
+<line x1="42.0" y1="137.6" x2="12.0" y2="137.6" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="12.0" y1="137.6" x2="12.0" y2="287.6" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="12.0" y1="287.6" x2="72.0" y2="287.6" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="72.0" y1="287.6" x2="98.0" y2="287.6" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="146.0" y1="287.6" x2="172.0" y2="287.6" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<polyline points="98.0,287.6 102.0,295.6 110.0,279.6 118.0,295.6 126.0,279.6 134.0,295.6 142.0,279.6 146.0,287.6" fill="none" stroke="#263238" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="122.0" y="317.2" font-size="16" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>10 Ω</tspan></text>
+<line x1="252.0" y1="287.6" x2="216.0" y2="287.6" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="208.0" y1="287.6" x2="172.0" y2="287.6" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="216.0" y1="295.6" x2="216.0" y2="279.6" stroke="#263238" stroke-width="5" stroke-linecap="round"/>
+<line x1="208.0" y1="303.6" x2="208.0" y2="271.6" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<text x="212.0" y="321.2" font-size="16" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>10 V</tspan></text>
+<line x1="252.0" y1="287.6" x2="312.0" y2="287.6" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="312.0" y1="287.6" x2="312.0" y2="137.6" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="312.0" y1="137.6" x2="282.0" y2="137.6" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<circle cx="42.0" cy="137.6" r="3.6" fill="#263238"/>
+<text x="40.0" y="127.2" font-size="16" fill="#263238" text-anchor="middle" xml:space="preserve" font-weight="bold"><tspan>A</tspan></text>
+<circle cx="162.0" cy="37.6" r="3.6" fill="#263238"/>
+<text x="162.0" y="27.2" font-size="16" fill="#263238" text-anchor="middle" xml:space="preserve" font-weight="bold"><tspan>B</tspan></text>
+<circle cx="282.0" cy="137.6" r="3.6" fill="#263238"/>
+<text x="284.0" y="127.2" font-size="16" fill="#263238" text-anchor="middle" xml:space="preserve" font-weight="bold"><tspan>C</tspan></text>
+<circle cx="162.0" cy="237.6" r="3.6" fill="#263238"/>
+<text x="162.0" y="261.2" font-size="16" fill="#263238" text-anchor="middle" xml:space="preserve" font-weight="bold"><tspan>D</tspan></text>
+</svg>

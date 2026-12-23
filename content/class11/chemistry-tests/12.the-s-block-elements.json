@@ -1,0 +1,398 @@
+{
+ "title": "12. The s-Block Elements",
+ "tests": [
+  {
+   "q": [
+    {
+     "t": "The first four ionisation enthalpies of a metal X are 419, 3052, 4420 and 5877 $\\text{kJ mol}^{-1}$. What is the formula of its carbonate?",
+     "o": [
+      "$\\ce{X2CO3}$",
+      "$\\ce{XCO3}$",
+      "$\\ce{X(CO3)2}$",
+      "$\\ce{X2(CO3)3}$"
+     ],
+     "e": "The big jump comes after the <b>first</b> electron. So one electron lies outside a full shell, and the ion is $\\ce{X+}$. Two of them balance one $\\ce{CO3^2-}$."
+    },
+    {
+     "t": "Clean cubes of lithium, sodium, potassium and magnesium are dropped into kerosene (density 0.80 $\\text{g cm}^{-3}$). Which of them float?",
+     "o": [
+      "only lithium",
+      "lithium and potassium",
+      "lithium, sodium and potassium",
+      "none of them"
+     ],
+     "e": "The densities are Li 0.53, K 0.86, Na 0.97 and Mg 1.74 $\\text{g cm}^{-3}$. Only lithium is lighter than 0.80. That is why it can't be kept <b>under</b> kerosene."
+    },
+    {
+     "t": "A firework should glow first apple green and then crimson. Which two salts are packed into it?",
+     "o": [
+      "$\\ce{Ba(NO3)2}$, then $\\ce{Sr(NO3)2}$",
+      "$\\ce{Ca(NO3)2}$, then $\\ce{Ba(NO3)2}$",
+      "$\\ce{Mg(NO3)2}$, then $\\ce{Ca(NO3)2}$",
+      "$\\ce{KNO3}$, then $\\ce{CsNO3}$"
+     ],
+     "e": "Barium colours a flame apple green and strontium crimson. Calcium gives brick red, potassium violet, caesium blue, and magnesium no flame colour."
+    },
+    {
+     "t": "Four hot metals are lowered into four jars of pure nitrogen. Which pair reacts?",
+     "o": [
+      "lithium and magnesium",
+      "lithium and sodium",
+      "potassium and magnesium",
+      "sodium and potassium"
+     ],
+     "e": "$\\ce{N^3-}$ is small and highly charged. Only a small or doubly charged metal ion gives a lattice strong enough to pay for breaking N≡N. So $\\ce{Li3N}$ and $\\ce{Mg3N2}$ form, but Na and K don't react."
+    },
+    {
+     "t": "A dough contains 5.04 g of baking soda, $\\ce{NaHCO3}$ (84.0 g/mol). Half of it reacts with a sour ingredient. The other half is only split by the heat of the oven. How much $\\ce{CO2}$ forms in all, measured at STP? (Molar volume 22.7 L)",
+     "n": 1022,
+     "k": "5.04/84.0*(0.5+0.25)*22700",
+     "e": "In all $\\frac{5.04}{84.0} = 0.0600\\ \\text{mol}$. With acid, each $\\ce{NaHCO3}$ gives one $\\ce{CO2}$: 0.0300 mol. With heat alone, two give only one: $\\ce{2NaHCO3 -> Na2CO3 + CO2 + H2O}$, so 0.0150 mol. Together $0.0450\\times22700 = 1022\\ \\text{mL}$.",
+     "u": "mL",
+     "tol": 10
+    },
+    {
+     "t": "Which gas can <b>not</b> be dried by passing it over quick lime?",
+     "o": [
+      "$\\ce{SO2}$",
+      "$\\ce{NH3}$",
+      "$\\ce{N2}$",
+      "$\\ce{CH4}$"
+     ],
+     "e": "Quick lime, CaO, is a basic oxide. It would react with the acidic gas: $\\ce{CaO + SO2 -> CaSO3}$. The other three are basic or neutral, so CaO takes only their water."
+    },
+    {
+     "t": "A student blows through a straw into lime water until it is milky, and goes on until it is clear again. Then the clear liquid is boiled. What happens?",
+     "o": [
+      "It turns milky again and gives off a gas",
+      "It stays clear and gives off a gas",
+      "It stays clear and gives off no gas",
+      "It turns milky again, but no gas comes off"
+     ],
+     "e": "The clear liquid contains $\\ce{Ca(HCO3)2}$. Boiling breaks it up: $\\ce{Ca(HCO3)2 -> CaCO3 + CO2 + H2O}$. So the white solid comes back and $\\ce{CO2}$ leaves."
+    },
+    {
+     "t": "A white oxide is stirred into ice-cold dilute sulphuric acid. No gas comes off, and a white solid stays. The clear liquid above it turns potassium iodide solution brown. What was the oxide?",
+     "o": [
+      "$\\ce{BaO2}$",
+      "$\\ce{BaO}$",
+      "$\\ce{RbO2}$",
+      "$\\ce{Li2O}$"
+     ],
+     "e": "The white solid that acid can't dissolve is $\\ce{BaSO4}$, so the metal is barium. The liquid oxidises iodide, so it contains $\\ce{H2O2}$, and that comes from a <b>peroxide</b>: $\\ce{BaO2 + H2SO4 -> BaSO4 + H2O2}$. A superoxide would also give oxygen gas."
+    },
+    {
+     "t": "Tick <b>all</b> the statements that are true for beryllium <b>and</b> for aluminium.",
+     "o": [
+      "The metal gives hydrogen with warm NaOH solution",
+      "The chloride has chlorine atoms as bridges",
+      "A skin of oxide protects the metal from water",
+      "The ion can have six fluoride ions around it"
+     ],
+     "e": "The two are diagonal neighbours, with a similar ratio of charge to size. Both are amphoteric, form bridged chlorides and are protected by an oxide skin. But beryllium has room for only <b>four</b> neighbours: $\\ce{[BeF4]^2-}$ against $\\ce{[AlF6]^3-}$.",
+     "m": 3
+    },
+    {
+     "t": "A bag of plaster of Paris is stirred with water, but it doesn't set. Which of these can <b>not</b> be the reason?",
+     "o": [
+      "It was ground to a very fine powder",
+      "It was heated to 700 K when it was made",
+      "It lay open in damp air for months",
+      "The kiln was too cool and it is still gypsum"
+     ],
+     "e": "Fine powder takes up water <b>faster</b>, so it sets well. Strong heating gives dead burnt $\\ce{CaSO4}$, which takes up water far too slowly. Damp air turns the powder back into gypsum, and unheated gypsum has no place for more water."
+    }
+   ]
+  },
+  {
+   "q": [
+    {
+     "t": "Four solutions are all 0.1 M: $\\ce{BeCl2}$, $\\ce{BaCl2}$, $\\ce{NaHCO3}$, $\\ce{Na2CO3}$. In which order does the pH rise?",
+     "o": [
+      "$\\ce{BeCl2}<\\ce{BaCl2}<\\ce{NaHCO3}<\\ce{Na2CO3}$",
+      "$\\ce{BaCl2}<\\ce{BeCl2}<\\ce{NaHCO3}<\\ce{Na2CO3}$",
+      "$\\ce{BeCl2}<\\ce{BaCl2}<\\ce{Na2CO3}<\\ce{NaHCO3}$",
+      "$\\ce{NaHCO3}<\\ce{BeCl2}<\\ce{BaCl2}<\\ce{Na2CO3}$"
+     ],
+     "e": "The tiny $\\ce{Be^2+}$ pulls $\\ce{H+}$ out of its water, so the solution is acidic. $\\ce{Ba^2+}$ and $\\ce{Cl-}$ do nothing: neutral. $\\ce{HCO3-}$ is a weak base, and $\\ce{CO3^2-}$ a much stronger one."
+    },
+    {
+     "t": "A liquid alloy of sodium (23.0 g/mol) and potassium (39.1 g/mol) is used to cool some reactors. 5.00 g of it gives 1.80 L of hydrogen at STP with water (molar volume 22.7 L). What percentage of its mass is sodium?",
+     "n": 34.3,
+     "k": "100*(2*1.80/22.7-5/39.1)/(1/23.0-1/39.1)/5",
+     "e": "Two metal atoms give one $\\ce{H2}$: $2\\times\\frac{1.80}{22.7} = 0.1586\\ \\text{mol}$ of metal. With $m$ grams of sodium: $\\frac{m}{23.0}+\\frac{5.00-m}{39.1} = 0.1586$. So $0.01790m = 0.0307$ and $m = 1.72\\ \\text{g}$, which is 34.3 %.",
+     "u": "%",
+     "tol": 0.6
+    },
+    {
+     "t": "For an X-ray of the stomach a patient drinks a slurry of $\\ce{BaSO4}$. Once $\\ce{BaCO3}$ was taken by mistake, and the patient was poisoned. Both salts are nearly insoluble in water. Why was the mistake so dangerous?",
+     "o": [
+      "Stomach acid dissolves $\\ce{BaCO3}$ and sets free $\\ce{Ba^2+}$",
+      "$\\ce{BaCO3}$ breaks up into BaO at body heat",
+      "$\\ce{BaCO3}$ is taken into the blood as whole molecules",
+      "$\\ce{CO3^2-}$ is a poison, $\\ce{SO4^2-}$ is not"
+     ],
+     "e": "$\\ce{BaCO3 + 2H+ -> Ba^2+ + CO2 + H2O}$: acid takes away the carbonate, so more solid dissolves. Sulphate is the ion of a strong acid. $\\ce{H+}$ hardly takes it away, so $\\ce{BaSO4}$ stays solid. $\\ce{BaCO3}$ needs more than 1000 °C to break up."
+    },
+    {
+     "t": "Tick <b>all</b> the correct statements about the Solvay process.",
+     "o": [
+      "The limestone can give enough $\\ce{CO2}$ for all the $\\ce{Na2CO3}$",
+      "If the tower were hot, less $\\ce{NaHCO3}$ would fall out",
+      "The chlorine of the salt leaves the plant as chlorine gas",
+      "$\\ce{Na2CO3}$ itself falls out in the tower"
+     ],
+     "e": "Over all steps $\\ce{CaCO3 + 2NaCl -> Na2CO3 + CaCl2}$. So one $\\ce{CaCO3}$ gives the $\\ce{CO2}$ for one $\\ce{Na2CO3}$, and the $\\ce{CO2}$ from heating $\\ce{NaHCO3}$ goes round. $\\ce{NaHCO3}$ dissolves better in hot water, so the tower is cooled. The chloride leaves as $\\ce{CaCl2}$. $\\ce{Na2CO3}$ is far too soluble to fall out: it forms later, in the oven.",
+     "m": 2
+    },
+    {
+     "t": "Two solid salts are melted together and can swap partners. Which swap gives out the most energy?",
+     "o": [
+      "$\\ce{LiI + CsF -> LiF + CsI}$",
+      "$\\ce{LiF + CsI -> LiI + CsF}$",
+      "$\\ce{NaF + KCl -> NaCl + KF}$",
+      "$\\ce{KBr + RbCl -> KCl + RbBr}$"
+     ],
+     "e": "The strongest lattice comes from two small ions. So the best swap brings the smallest pair, $\\ce{Li+}$ and $\\ce{F-}$, together and leaves the large ions to each other. LiF with CsI is already the best arrangement, so that swap would cost energy. NaF with KCl would take $\\ce{F-}$ away from the smaller metal ion. With KBr and RbCl the sizes hardly differ."
+    },
+    {
+     "t": "A spacecraft must take $\\ce{CO2}$ out of its air. Which solid binds the most $\\ce{CO2}$ <b>per kilogram</b>, if all of it turns into the normal carbonate?",
+     "o": [
+      "LiOH (24 g/mol)",
+      "NaOH (40 g/mol)",
+      "$\\ce{KO2}$ (71 g/mol)",
+      "$\\ce{Ca(OH)2}$ (74 g/mol)"
+     ],
+     "e": "One $\\ce{CO2}$ needs two $1+$ ions or one $2+$ ion. That is 48 g of LiOH, 80 g of NaOH, 142 g of $\\ce{KO2}$ or 74 g of $\\ce{Ca(OH)2}$. So LiOH is the lightest choice. ($\\ce{KO2}$ gives oxygen as an extra.)"
+    },
+    {
+     "t": "Fresh whitewash holds 3.70 kg of $\\ce{Ca(OH)2}$ (74.0 g/mol). It hardens by taking $\\ce{CO2}$ from the air. Air has 0.042 % $\\ce{CO2}$ by volume, and one mole of gas fills 24.5 L. How many cubic metres of air must give up all their $\\ce{CO2}$?",
+     "n": 2917,
+     "k": "3700/74.0*24.5/1000/0.00042",
+     "e": "$\\ce{Ca(OH)2 + CO2 -> CaCO3 + H2O}$: $\\frac{3700}{74.0} = 50.0\\ \\text{mol}$ of $\\ce{CO2}$, which fill $50.0\\times24.5 = 1225\\ \\text{L} = 1.225\\ \\text{m}^3$. That is 0.042 % of the air: $\\frac{1.225}{0.00042} = 2917\\ \\text{m}^3$. No wonder it takes days.",
+     "u": "m³",
+     "tol": 40
+    },
+    {
+     "t": "Two white powders are $\\ce{Li2CO3}$ and $\\ce{Na2CO3}$. You may <b>not</b> use a flame test. Which experiment tells them apart?",
+     "o": [
+      "Heat each strongly and lead the gas into lime water",
+      "Add dilute HCl and lead the gas into lime water",
+      "Put moist red litmus on each",
+      "Dissolve in acid and add $\\ce{BaCl2}$ solution"
+     ],
+     "e": "Only lithium carbonate breaks up on heating: $\\ce{Li2CO3 -> Li2O + CO2}$. $\\ce{Na2CO3}$ just melts. With acid both give $\\ce{CO2}$, both solutions turn litmus blue, and once the carbonate is destroyed by acid, $\\ce{BaCl2}$ gives nothing with either."
+    },
+    {
+     "t": "A <b>dilute</b> solution of sodium in liquid ammonia stands in a cold flask. Tick <b>all</b> the correct statements.",
+     "o": [
+      "Potassium instead of sodium would give the same colour",
+      "Adding $\\ce{NH4Cl}$ makes the colour go and gives hydrogen",
+      "The solution contains unpaired electrons",
+      "The solution is heavier than the same volume of pure ammonia"
+     ],
+     "e": "The colour comes from the single (unpaired) ammoniated electrons, not from the metal. $\\ce{NH4+}$ takes these electrons: $\\ce{2NH4+ + 2e- -> 2NH3 + H2}$. The electrons sit in holes and need much room, so the solution is <b>lighter</b> than ammonia.",
+     "m": 3
+    },
+    {
+     "t": "20.3 g of $\\ce{MgCl2.6H2O}$ (203 g/mol) is heated strongly in an open dish until the mass stays the same. What mass is left? (Mg 24.3, O 16.0, Cl 35.5)",
+     "n": 4.03,
+     "k": "20.3/203*(24.3+16.0)",
+     "e": "The small $\\ce{Mg^2+}$ makes its water acidic, and HCl leaves with the steam: $\\ce{MgCl2.6H2O -> MgO + 2HCl + 5H2O}$. So 0.100 mol of <b>MgO</b> is left: 4.03 g. If you found 9.53 g, you kept dry $\\ce{MgCl2}$. That needs a stream of HCl gas.",
+     "u": "g",
+     "tol": 0.05
+    }
+   ]
+  },
+  {
+   "q": [
+    {
+     "t": "What percentage of the mass of the mixture is $\\ce{CaCO3}$? ($\\ce{CO2}$ 44.0 g/mol)",
+     "n": 64.0,
+     "k": "100*(1.903-1.243)/44.0*100/2.343",
+     "e": "$\\ce{MgCO3}$ breaks up first, because $\\ce{Mg^2+}$ is smaller. So the <b>second</b> step belongs to $\\ce{CaCO3}$: $1.903-1.243 = 0.660\\ \\text{g}$ of $\\ce{CO2}$, which is 0.0150 mol. That is 1.50 g of $\\ce{CaCO3}$, and $\\frac{1.50}{2.343} = 0.640$: 64.0 %.",
+     "u": "%",
+     "tol": 0.6,
+     "p": "A mixture of $\\ce{MgCO3}$ (84.3 g/mol) and $\\ce{CaCO3}$ (100 g/mol) is heated slowly on a balance in a stream of nitrogen. The graph shows its mass.",
+     "pn": 3,
+     "pimg": "assets/img/class11/chemistry/12/t_tga.svg",
+     "palt": "Mass against temperature. The mass stays at 2.343 grams, falls near 400 to 480 degrees Celsius to 1.903 grams, stays level, falls near 800 to 910 degrees to 1.243 grams, and stays level"
+    },
+    {
+     "t": "The experiment is repeated in a stream of pure $\\ce{CO2}$. How does the <b>second</b> step change?",
+     "o": [
+      "It moves to a higher temperature and keeps its height",
+      "It moves to a lower temperature and keeps its height",
+      "It stays where it is but becomes smaller",
+      "It moves to a higher temperature and becomes smaller"
+     ],
+     "e": "The reaction is $\\ce{CaCO3 <=> CaO + CO2}$. More $\\ce{CO2}$ pushes it back, so a higher temperature is needed. The amount of $\\ce{CO2}$ in the solid is still the same, so the height doesn't change."
+    },
+    {
+     "t": "All the $\\ce{CO2}$ of the first experiment is led into 100 mL of 0.400 M NaOH. How many millimoles of $\\ce{HCO3-}$ are in the solution at the end?",
+     "n": 10,
+     "k": "2*(2.343-1.243)/44.0*1000-40.0",
+     "e": "$\\ce{CO2}$: $\\frac{2.343-1.243}{44.0} = 0.0250\\ \\text{mol}$, NaOH: 0.0400 mol. If $x$ mmol become $\\ce{CO3^2-}$ (two $\\ce{OH-}$ each) and $y$ become $\\ce{HCO3-}$ (one each): $x+y = 25.0$ and $2x+y = 40.0$. So $x = 15.0$ and $y = 10.0$.",
+     "u": "mmol",
+     "tol": 0.3
+    },
+    {
+     "t": "A Solvay plant loses 1.0 % of its ammonia each time it goes round. How many kilograms of $\\ce{NH3}$ (17.0 g/mol) must it buy for every 1060 kg of $\\ce{Na2CO3}$ (106 g/mol)?",
+     "n": 3.4,
+     "k": "1060/106*2*0.010*17.0",
+     "e": "Each $\\ce{Na2CO3}$ needs two $\\ce{NaHCO3}$, and each of these needs <b>one</b> $\\ce{NH3}$. So 10.0 kmol of product means 20.0 kmol of $\\ce{NH3}$ going round. 1.0 % of it is 0.200 kmol: $0.200\\times17.0 = 3.4\\ \\text{kg}$.",
+     "u": "kg",
+     "tol": 0.1
+    },
+    {
+     "t": "“Large likes large, small likes small.” Tick <b>all</b> the facts that this sentence explains.",
+     "o": [
+      "$\\ce{RbO2}$ must be heated more than $\\ce{NaO2}$ before it breaks up",
+      "LiF is more stable than CsF, but LiI is less stable than CsI",
+      "The colour of a sodium flame does not depend on the salt",
+      "$\\ce{Li+}$ moves more slowly in water than $\\ce{Cs+}$"
+     ],
+     "e": "The superoxides and the lithium and caesium halides are about lattices. A large $\\ce{Rb+}$ keeps the large $\\ce{O2-}$. Small $\\ce{Li+}$ suits small $\\ce{F-}$, and large $\\ce{Cs+}$ suits large $\\ce{I-}$. The flame colour comes from the energy levels of the sodium <b>atom</b>, and the slow $\\ce{Li+}$ comes from its coat of water.",
+     "m": 2
+    },
+    {
+     "t": "A diver breathes out 4 mol of $\\ce{CO2}$ for every 5 mol of $\\ce{O2}$ used up. A box with $\\ce{KO2}$ (71.1 g/mol) and LiOH (23.9 g/mol) should take up all the $\\ce{CO2}$ as carbonates and give back <b>exactly</b> the oxygen used. How many grams of $\\ce{KO2}$ go with 1 g of LiOH?",
+     "n": 14.9,
+     "k": "(5/1.5*2*71.1)/((4-5/1.5)*2*23.9)",
+     "e": "$\\ce{4KO2 + 2CO2 -> 2K2CO3 + 3O2}$: 5 mol of $\\ce{O2}$ need $5\\times\\frac43 = 6.67\\ \\text{mol}$ of $\\ce{KO2}$, and this takes up 3.33 mol of $\\ce{CO2}$. The other 0.667 mol goes to LiOH: 1.33 mol. Masses: $6.667\\times71.1 = 474\\ \\text{g}$ and $1.333\\times23.9 = 31.9\\ \\text{g}$. The ratio is 14.9.",
+     "u": "g",
+     "tol": 0.3
+    },
+    {
+     "t": "Solid NaOH is stirred into one litre of clear, saturated lime water until <b>half</b> of the dissolved $\\ce{Ca(OH)2}$ has fallen out. How many millimoles of NaOH does that take? ($K_{sp}$ of $\\ce{Ca(OH)2}$: $5.0\\times10^{-5}$. The volume stays the same.)",
+     "n": 42.4,
+     "k": "1000*(math.sqrt(5.0e-5/((5.0e-5/4)**(1/3)/2))-(5.0e-5/4)**(1/3))",
+     "e": "At first $4s^3 = 5.0\\times10^{-5}$, so $s = 0.0232\\ \\text{mol/L}$. Half of it, 0.0116, stays. Then $[\\ce{OH-}] = \\sqrt{\\frac{5.0\\times10^{-5}}{0.0116}} = 0.0657\\ \\text{mol/L}$. The lime that is still dissolved brings $2\\times0.0116 = 0.0232$ of this. The rest is from NaOH: $0.0657-0.0232 = 0.0425$, or 42 mmol.",
+     "u": "mmol",
+     "tol": 0.6
+    },
+    {
+     "t": "White solid P gives a brown gas on heating and leaves a white solid Q. Q becomes very hot with a little water and turns into R. R dissolves slightly in cold water and even less in hot water. With chlorine R gives a white powder that smells of chlorine. What is P?",
+     "o": [
+      "$\\ce{Ca(NO3)2}$",
+      "$\\ce{LiNO3}$",
+      "$\\ce{Mg(NO3)2}$",
+      "$\\ce{NaNO3}$"
+     ],
+     "e": "The brown gas is $\\ce{NO2}$, so P is a nitrate of Li or group 2, and Q is the oxide. R is slaked lime: slightly soluble, less so when hot, and it makes bleaching powder. MgO hardly reacts with water, and LiOH dissolves well. $\\ce{NaNO3}$ gives no brown gas."
+    },
+    {
+     "t": "A lamp glows as long as the beaker of $\\ce{Ba(OH)2}$ solution between its wires conducts. Some solution is added until exactly the right amount for complete reaction is in. With which of these does the lamp go <b>out</b>? Tick <b>all</b>.",
+     "o": [
+      "$\\ce{H2SO4}$",
+      "$\\ce{MgSO4}$",
+      "$\\ce{CO2}$ dissolved in water",
+      "$\\ce{Na2SO4}$"
+     ],
+     "e": "The lamp goes out if hardly any ions are left. $\\ce{H2SO4}$ gives solid $\\ce{BaSO4}$ and water. $\\ce{MgSO4}$ gives <b>two</b> solids, $\\ce{BaSO4}$ and $\\ce{Mg(OH)2}$. $\\ce{CO2}$ gives solid $\\ce{BaCO3}$ and water. With $\\ce{Na2SO4}$ the barium falls out, but NaOH stays in solution and conducts.",
+     "m": 3
+    },
+    {
+     "t": "Saturated brine is 6.10 M in $\\ce{Na+}$ and in $\\ce{Cl-}$. HCl gas is passed in until 3.00 mol per litre has dissolved (the volume stays the same). What percentage of the salt falls out? Treat $[\\ce{Na+}][\\ce{Cl-}]$ as constant.",
+     "n": 21.6,
+     "k": "100*(1-(-1.5+math.sqrt(2.25+6.10**2))/6.10)",
+     "e": "The product is $6.10^2 = 37.2$. If $x$ mol/L of $\\ce{Na+}$ is left, the salt still dissolved brings $x$ of $\\ce{Cl-}$, and HCl brings 3.00: $x(x+3.00) = 37.2$. So $x = 4.78$. Fallen out: $\\frac{6.10-4.78}{6.10} = 0.216$: 21.6 %.",
+     "u": "%",
+     "tol": 0.4
+    }
+   ]
+  },
+  {
+   "q": [
+    {
+     "t": "For which anion radius $r_-$ would the magnesium and the barium salt have the <b>same</b> enthalpy of solution?",
+     "n": 195,
+     "k": "(-207+math.sqrt(207**2-4*(72*135-63*8.63e5/616)))/2",
+     "e": "The lattice must lose just as much as the hydration: $8.63\\times10^5\\left(\\frac{1}{72+r}-\\frac{1}{135+r}\\right) = 616$. The bracket is $\\frac{63}{(72+r)(135+r)}$, so $(72+r)(135+r) = \\frac{63\\times8.63\\times10^5}{616} = 8.83\\times10^4$. That gives $r^2+207r-78\\,540 = 0$ and $r = 195\\ \\text{pm}$.",
+     "u": "pm",
+     "tol": 3,
+     "p": "A simple model for a salt $\\ce{MX}$ of group 2 with $\\ce{X^2-}$: its lattice enthalpy is $U = \\dfrac{8.63\\times10^5}{r_+ + r_-}$ (in $\\text{kJ mol}^{-1}$, radii in pm). From $\\ce{Mg^2+}$ (72 pm) to $\\ce{Ba^2+}$ (135 pm) the hydration enthalpy of the metal ion loses 616 $\\text{kJ mol}^{-1}$ of its size. The part of the anion is always the same. Entropy is left out.",
+     "pn": 2
+    },
+    {
+     "t": "Tick <b>all</b> the statements that follow from the model.",
+     "o": [
+      "For a much larger anion, dissolving takes in more energy for Ba than for Mg",
+      "For a much smaller anion, dissolving takes in less energy for Ba than for Mg",
+      "Chromate (240 pm) and sulphate (230 pm) should show the same trend",
+      "An anion of the radius just found gives salts that do not dissolve"
+     ],
+     "e": "Beside a <b>large</b> anion the lattice loses less than the hydration does from Mg to Ba. So the lost hydration decides, and Ba is worse off. Beside a small anion the lattice loses more, and Ba is better off. Both 230 and 240 pm lie above 195. At that radius the enthalpies of solution are <b>equal</b>. The model doesn't say that they are large.",
+     "m": 3
+    },
+    {
+     "t": "Lithium (6.94 g/mol) burns in air to a mixture of $\\ce{Li2O}$ and $\\ce{Li3N}$. The mixture is boiled with water. The gas that leaves needs exactly 20.0 mL of 0.500 M HCl. The solution that stays needs 170 mL of 1.00 M HCl. What was the mass of the mixture? (O 16.0, N 14.0)",
+     "n": 2.44,
+     "k": "0.0100*(3*6.94+14.0)+(0.170-0.0300)/2*(2*6.94+16.0)",
+     "e": "The gas is $\\ce{NH3}$: 0.0100 mol, so 0.0100 mol of $\\ce{Li3N}$ with 0.0300 mol of Li. All the lithium ends as LiOH: 0.170 mol. So 0.140 mol of Li was in $\\ce{Li2O}$: 0.0700 mol. Mass: $0.0100\\times34.8+0.0700\\times29.9 = 0.348+2.092 = 2.44\\ \\text{g}$.",
+     "u": "g",
+     "tol": 0.03
+    },
+    {
+     "t": "In liquid ammonia the free electrons partly join in pairs: $\\ce{2e- <=> e2^2-}$, with $K = \\dfrac{[\\text{pairs}]}{[\\text{single}]^2} = 5.0\\ \\text{L mol}^{-1}$. Only single electrons are magnetic. A solution with 0.500 mol/L of dissolved sodium is diluted to ten times its volume. By which factor does the share of <b>single</b> electrons grow?",
+     "n": 2.04,
+     "k": "((-1+math.sqrt(1+40*0.05))/20/0.05)/((-1+math.sqrt(1+40*0.5))/20/0.5)",
+     "e": "Count electrons: $x+2\\times5.0x^2 = c$, so $x = \\frac{-1+\\sqrt{1+40c}}{20}$. For $c = 0.500$: $x = 0.179$, a share of 0.358. For $c = 0.0500$: $x = 0.0366$, a share of 0.732. The factor is $\\frac{0.732}{0.358} = 2.04$. Dilution breaks the pairs up.",
+     "u": "times",
+     "tol": 0.04
+    },
+    {
+     "t": "Much solid $\\ce{KO2}$ lies in a 10.0 L steel flask, which is pumped empty, closed and heated to 700 K, where $\\ce{2KO2(s) <=> K2O2(s) + O2(g)}$ comes to equilibrium. How many grams of $\\ce{K2O2}$ (110.2 g/mol) have formed? The enthalpies of formation are $-284.5$ for $\\ce{KO2}$ and $-495.8$ for $\\ce{K2O2}$ (in $\\text{kJ mol}^{-1}$). Entropies: $\\ce{KO2}$ 122.5, $\\ce{K2O2}$ 113.0, $\\ce{O2}$ 205.1 $\\text{J K}^{-1}\\,\\text{mol}^{-1}$. ($R = 8.314\\ \\text{J K}^{-1}\\,\\text{mol}^{-1} = 0.08314\\ \\text{L bar K}^{-1}\\,\\text{mol}^{-1}$)",
+     "n": 0.43,
+     "k": "math.exp(-((-495.8+2*284.5)*1000-700*(113.0+205.1-2*122.5))/8.314/700)*10.0/0.08314/700*110.2",
+     "e": "$\\Delta H = 73.2\\ \\text{kJ}$ and $\\Delta S = 73.1\\ \\text{J K}^{-1}$. So $\\Delta G = 73\\,200-700\\times73.1 = 22\\,030\\ \\text{J}$. Then $\\ln K = -\\frac{22\\,030}{8.314\\times700} = -3.785$ and $K = 0.0227$. The solids don't appear in $K$, so $p(\\ce{O2}) = 0.0227\\ \\text{bar}$. That is $\\frac{0.0227\\times10.0}{0.08314\\times700} = 0.00390\\ \\text{mol}$ of oxygen. One $\\ce{K2O2}$ forms with each $\\ce{O2}$, so that is 0.430 g.",
+     "u": "g",
+     "tol": 0.02
+    },
+    {
+     "t": "A solution holds 0.100 mol of $\\ce{BeCl2}$. Solid NaOH is added slowly. Tick <b>all</b> the correct statements. (Assume that each reaction goes to completion.)",
+     "o": [
+      "After 0.200 mol of NaOH the amount of solid is the largest",
+      "After 0.300 mol of NaOH half of that solid has dissolved again",
+      "When it has just become clear, a stream of $\\ce{CO2}$ brings a white solid back",
+      "With $\\ce{MgCl2}$ instead, 0.400 mol of NaOH would also give a clear solution"
+     ],
+     "e": "First $\\ce{Be^2+ + 2OH- -> Be(OH)2}$ (0.200 mol of NaOH), then $\\ce{Be(OH)2 + 2OH- -> [Be(OH)4]^2-}$ (another 0.200 mol). So at 0.300 mol half is dissolved, and at 0.400 mol all. $\\ce{CO2}$ is an acid and takes $\\ce{OH-}$ away from the complex, so the solid returns. $\\ce{Mg(OH)2}$ is only basic. It doesn't dissolve in <b>any</b> amount of NaOH.",
+     "m": 3
+    },
+    {
+     "t": "In a membrane cell 96 % of the current through the membrane is carried by $\\ce{Na+}$ ions, which go to the cathode side. Each one drags 4 water molecules along. The other 4 % is $\\ce{OH-}$ that slips to the anode side, without water. The cathode makes $\\ce{OH-}$ from water. Pure water is added on the cathode side, so that the solution that leaves has 32 % NaOH by mass. How many grams of water must be added for each kilogram of NaOH (40.0 g/mol) that is made? (Water: 18.0 g/mol)",
+     "n": 794,
+     "k": "1000*(0.96*40.0*68/32+18.0-0.96*4*18.0)/(0.96*40.0)",
+     "e": "Take 1 mol of electrons. At the cathode $\\ce{2H2O + 2e- -> H2 + 2OH-}$ uses 1 mol of water (18.0 g) and makes 1 mol of $\\ce{OH-}$. 0.04 mol of it is lost, so 0.96 mol of NaOH is made: 38.4 g. In a 32 % solution this needs $38.4\\times\\frac{68}{32} = 81.6\\ \\text{g}$ of water. $0.96\\times4\\times18.0 = 69.1\\ \\text{g}$ comes with the $\\ce{Na+}$. To add: $81.6+18.0-69.1 = 30.5\\ \\text{g}$ for 38.4 g of NaOH, or 794 g for each kilogram.",
+     "u": "g",
+     "tol": 12
+    },
+    {
+     "t": "A lime kiln burns coke: $\\ce{C + O2 -> CO2}$, $\\Delta H = -393.5\\ \\text{kJ mol}^{-1}$. Only 60 % of this heat reaches the limestone: $\\ce{CaCO3 -> CaO + CO2}$, $\\Delta H = +178.3\\ \\text{kJ mol}^{-1}$. How many tonnes of $\\ce{CO2}$ (44.0 g/mol), from coke <b>and</b> limestone, go with each tonne of CaO (56.0 g/mol)?",
+     "n": 1.38,
+     "k": "(1+178.3/(0.60*393.5))*44.0/56.0",
+     "e": "For 1 mol of CaO the coke must supply $\\frac{178.3}{0.60\\times393.5} = 0.755\\ \\text{mol}$ of $\\ce{CO2}$. The limestone gives 1 mol itself. Together 1.755 mol: $\\frac{1.755\\times44.0}{56.0} = 1.38$. This is why making cement is a large source of $\\ce{CO2}$: more than half of it comes from the stone and not from the fuel.",
+     "u": "tonnes",
+     "tol": 0.02
+    },
+    {
+     "t": "Two of the salts $\\ce{LiNO3}$, $\\ce{KNO3}$, $\\ce{MgCO3}$ and $\\ce{BaCO3}$ are mixed in <b>equal moles</b> and heated to 650 °C until the mass is constant. Only colourless gases leave. They relight a glowing splint and also turn lime water milky. What percentage of its mass has the mixture lost? (Li 6.9, K 39.1, Mg 24.3, Ba 137.3, N 14.0, C 12.0, O 16.0. $\\ce{KNO3}$, if present, goes only as far as $\\ce{KNO2}$.)",
+     "n": 32.4,
+     "k": "100*(16.0+44.0)/(39.1+14.0+48.0+24.3+12.0+48.0)",
+     "e": "Oxygen without brown $\\ce{NO2}$ means $\\ce{KNO3}$, not $\\ce{LiNO3}$. $\\ce{CO2}$ at 650 °C means $\\ce{MgCO3}$, because $\\ce{BaCO3}$ needs far more heat. One mole of $\\ce{KNO3}$ loses $\\frac12\\ce{O2}$ (16.0 g) and one mole of $\\ce{MgCO3}$ loses 44.0 g. So $\\frac{60.0}{101.1+84.3} = 0.324$: 32.4 %.",
+     "u": "%",
+     "tol": 0.4
+    },
+    {
+     "t": "Water in the soil is saturated with $\\ce{CaCO3}$ under 0.032 bar of $\\ce{CO2}$: $\\ce{CaCO3 + CO2 + H2O <=> Ca^2+ + 2HCO3-}$. It drips into a cave where there is only 0.0040 bar of $\\ce{CO2}$, and comes to equilibrium again. How many grams of $\\ce{CaCO3}$ (100 g/mol) does each cubic metre leave behind? Use: $\\ce{CaCO3}$ $K_{sp} = 3.3\\times10^{-9}$. $\\ce{CO2}$ dissolves with $0.034\\ \\text{mol L}^{-1}\\,\\text{bar}^{-1}$, and its $K_{a1} = 4.5\\times10^{-7}$, $K_{a2} = 4.7\\times10^{-11}$.",
+     "n": 102,
+     "k": "((3.3e-9*0.034*4.5e-7/4.7e-11/4)**(1/3))*(0.032**(1/3)-0.0040**(1/3))*1000*100",
+     "e": "Combine the steps: $K = \\frac{K_{sp}\\times0.034\\times K_{a1}}{K_{a2}} = 1.07\\times10^{-6}$. If $s$ mol/L dissolves, $[\\ce{HCO3-}] = 2s$ and $4s^3 = Kp$. In the soil $s = \\left(\\frac{1.07\\times10^{-6}\\times0.032}{4}\\right)^{1/3} = 2.05\\times10^{-3}$. In the cave $p$ is 8 times smaller, so $s$ is <b>half</b> as large. $1.02\\times10^{-3}\\ \\text{mol/L}$ falls out: $1.02\\ \\text{mol}$, or 102 g, from each cubic metre.",
+     "u": "g",
+     "tol": 3
+    }
+   ]
+  }
+ ]
+}

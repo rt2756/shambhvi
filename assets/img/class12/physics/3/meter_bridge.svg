@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 381 252" width="381" height="252" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<line x1="30.6" y1="153.6" x2="350.6" y2="153.6" stroke="#8d6e63" stroke-width="3.4" stroke-linecap="round"/>
+<line x1="30.6" y1="153.6" x2="30.6" y2="43.6" stroke="#263238" stroke-width="6" stroke-linecap="round"/>
+<line x1="350.6" y1="153.6" x2="350.6" y2="43.6" stroke="#263238" stroke-width="6" stroke-linecap="round"/>
+<line x1="140.6" y1="43.6" x2="240.6" y2="43.6" stroke="#263238" stroke-width="6" stroke-linecap="round"/>
+<line x1="30.6" y1="43.6" x2="61.6" y2="43.6" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="109.6" y1="43.6" x2="140.6" y2="43.6" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<polyline points="61.6,43.6 65.6,51.6 73.6,35.6 81.6,51.6 89.6,35.6 97.6,51.6 105.6,35.6 109.6,43.6" fill="none" stroke="#263238" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="85.6" y="27.2" font-size="16" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan font-style="italic">R</tspan></text>
+<line x1="240.6" y1="43.6" x2="271.6" y2="43.6" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="319.6" y1="43.6" x2="350.6" y2="43.6" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<polyline points="271.6,43.6 275.6,51.6 283.6,35.6 291.6,51.6 299.6,35.6 307.6,51.6 315.6,35.6 319.6,43.6" fill="none" stroke="#263238" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="295.6" y="27.2" font-size="16" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan font-style="italic">S</tspan></text>
+<circle cx="190.6" cy="43.6" r="3.6" fill="#263238"/>
+<text x="190.6" y="31.2" font-size="16" fill="#263238" text-anchor="middle" xml:space="preserve" font-weight="bold"><tspan>B</tspan></text>
+<line x1="190.6" y1="43.6" x2="190.6" y2="64.6" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="190.6" y1="92.6" x2="190.6" y2="113.6" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<circle cx="190.6" cy="78.6" r="14.0" fill="none" stroke="#263238" stroke-width="2.2"/>
+<text x="190.6" y="84.2" font-size="16" fill="#263238" text-anchor="middle" xml:space="preserve" font-weight="bold"><tspan>G</tspan></text>
+<line x1="190.6" y1="113.6" x2="158.6" y2="113.6" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="158.6" y1="113.6" x2="158.6" y2="144.4" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<polygon points="158.6,151.6 162.4,142.6 154.9,142.6" fill="#263238"/>
+<line x1="30.6" y1="167.6" x2="153.0" y2="167.6" stroke="#78909c" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="158.6,167.6 151.6,164.7 151.6,170.5" fill="#78909c"/>
+<line x1="158.6" y1="167.6" x2="36.2" y2="167.6" stroke="#78909c" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="30.6,167.6 37.6,170.5 37.6,164.7" fill="#78909c"/>
+<text x="94.6" y="189.5" font-size="17" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan font-style="italic">l</tspan></text>
+<line x1="158.6" y1="167.6" x2="345.0" y2="167.6" stroke="#78909c" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="350.6,167.6 343.6,164.7 343.6,170.5" fill="#78909c"/>
+<line x1="350.6" y1="167.6" x2="164.2" y2="167.6" stroke="#78909c" stroke-width="1.4" stroke-linecap="round"/>
+<polygon points="158.6,167.6 165.6,170.5 165.6,164.7" fill="#78909c"/>
+<text x="254.6" y="189.5" font-size="17" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>100 cm – </tspan><tspan font-style="italic">l</tspan></text>
+<text x="16.6" y="159.2" font-size="16" fill="#263238" text-anchor="middle" xml:space="preserve" font-weight="bold"><tspan>A</tspan></text>
+<text x="364.6" y="159.2" font-size="16" fill="#263238" text-anchor="middle" xml:space="preserve" font-weight="bold"><tspan>C</tspan></text>
+<text x="172.6" y="145.2" font-size="16" fill="#263238" text-anchor="middle" xml:space="preserve" font-weight="bold"><tspan>D</tspan></text>
+<line x1="30.6" y1="153.6" x2="30.6" y2="223.6" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="30.6" y1="223.6" x2="140.6" y2="223.6" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="230.6" y1="223.6" x2="189.6" y2="223.6" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="181.6" y1="223.6" x2="140.6" y2="223.6" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="189.6" y1="231.6" x2="189.6" y2="215.6" stroke="#263238" stroke-width="5" stroke-linecap="round"/>
+<line x1="181.6" y1="239.6" x2="181.6" y2="207.6" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="230.6" y1="223.6" x2="350.6" y2="223.6" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="350.6" y1="223.6" x2="350.6" y2="153.6" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+</svg>

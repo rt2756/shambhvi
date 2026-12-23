@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 210" width="620" height="210" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<g transform="translate(10.0,10.0)">
+<circle cx="100" cy="68" r="54" fill="none" stroke="#78909c" stroke-width="1.3" stroke-dasharray="4 4"/>
+<circle cx="141.3" cy="33.2" r="5" fill="#1565c0" stroke="#1565c0" stroke-width="1.4"/>
+<circle cx="100" cy="68" r="10" fill="#ef9a9a" stroke="#263238" stroke-width="1.2"/>
+<circle cx="300" cy="68" r="54" fill="none" stroke="#78909c" stroke-width="1.3" stroke-dasharray="4 4"/>
+<circle cx="341.3" cy="33.2" r="5" fill="#1565c0" stroke="#1565c0" stroke-width="1.4"/>
+<circle cx="290" cy="68" r="10" fill="#ef9a9a" stroke="#263238" stroke-width="1.2"/>
+<circle cx="310" cy="68" r="10" fill="#cfd8dc" stroke="#263238" stroke-width="1.2"/>
+<circle cx="500" cy="68" r="54" fill="none" stroke="#78909c" stroke-width="1.3" stroke-dasharray="4 4"/>
+<circle cx="541.3" cy="33.2" r="5" fill="#1565c0" stroke="#1565c0" stroke-width="1.4"/>
+<circle cx="490" cy="74" r="10" fill="#ef9a9a" stroke="#263238" stroke-width="1.2"/>
+<circle cx="510" cy="74" r="10" fill="#cfd8dc" stroke="#263238" stroke-width="1.2"/>
+<circle cx="500" cy="57" r="10" fill="#cfd8dc" stroke="#263238" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="100.0" y="72.2" font-size="12" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>p</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="100.0" y="145.6" font-size="16" fill="#263238" text-anchor="middle" font-weight="bold" xml:space="preserve"><tspan font-size="11.5" font-family="Times New Roman, Times, serif" dy="-5.8">1</tspan><tspan dy="5.8">H</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="100.0" y="164.9" font-size="14" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>protium</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="100.0" y="182.6" font-size="13" fill="#78909c" text-anchor="middle" xml:space="preserve"><tspan>99.985 %</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="290.0" y="72.2" font-size="12" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>p</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="310.0" y="72.2" font-size="12" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>n</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="300.0" y="145.6" font-size="16" fill="#263238" text-anchor="middle" font-weight="bold" xml:space="preserve"><tspan font-size="11.5" font-family="Times New Roman, Times, serif" dy="-5.8">2</tspan><tspan dy="5.8">H or D</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="300.0" y="164.9" font-size="14" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>deuterium</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="300.0" y="182.6" font-size="13" fill="#78909c" text-anchor="middle" xml:space="preserve"><tspan>0.015 %</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="490.0" y="78.2" font-size="12" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>p</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="510.0" y="78.2" font-size="12" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>n</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="500.0" y="61.2" font-size="12" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>n</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="500.0" y="145.6" font-size="16" fill="#263238" text-anchor="middle" font-weight="bold" xml:space="preserve"><tspan font-size="11.5" font-family="Times New Roman, Times, serif" dy="-5.8">3</tspan><tspan dy="5.8">H or T</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="500.0" y="164.9" font-size="14" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>tritium</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="500.0" y="182.6" font-size="13" fill="#78909c" text-anchor="middle" xml:space="preserve"><tspan>traces, radioactive</tspan></text>
+</g>
+</svg>

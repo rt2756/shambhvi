@@ -1,0 +1,386 @@
+{
+ "title": "11. Hydrogen",
+ "tests": [
+  {
+   "q": [
+    {
+     "t": "Three elements have these ionisation enthalpies and electron gain enthalpies, in $\\text{kJ mol}^{-1}$: P 496 and −53, Q 1251 and −349, R 1312 and −73. Which one is hydrogen?",
+     "o": [
+      "R",
+      "P",
+      "Q",
+      "None of them can be hydrogen"
+     ],
+     "e": "Hydrogen holds its electron <b>as tightly as a halogen</b>, but it gains little by taking one more, <b>like an alkali metal</b>. Only R shows both. P (sodium) loses its electron easily. Q (chlorine) gains one eagerly."
+    },
+    {
+     "t": "How many neutrons are there in one molecule HDO whose oxygen atom is $\\ce{^{17}O}$?",
+     "n": 10,
+     "k": "(17-8)+0+1",
+     "e": "$\\ce{^{17}O}$ has $17-8 = 9$ neutrons, protium has none, and deuterium has 1. Together $9+0+1 = 10$.",
+     "u": "neutrons"
+    },
+    {
+     "t": "Each solid is put into excess water. Which one gives the most hydrogen for each gram of solid?",
+     "o": [
+      "LiH",
+      "NaH",
+      "KH",
+      "$\\ce{CaH2}$"
+     ],
+     "e": "Each hydride ion gives one $\\ce{H2}$. Per gram: LiH $\\frac{1}{8}$ mol, NaH $\\frac1{24}$, KH $\\frac1{40}$, $\\ce{CaH2}$ $\\frac2{42} = \\frac1{21}$. The lightest metal carries the least dead weight."
+    },
+    {
+     "t": "Which of these ways of making hydrogen needs no coal, oil or natural gas as a <b>starting material</b>?",
+     "o": [
+      "electrolysis of brine",
+      "steam reforming of methane",
+      "the water–gas shift reaction",
+      "passing steam over red-hot coke"
+     ],
+     "e": "In brine the hydrogen comes from <b>water</b>, and the current brings the electrons. In the other three, carbon or CO takes the oxygen of steam, and that carbon comes from coal, oil or gas."
+    },
+    {
+     "t": "A grey solid $\\ce{MH_{1.75}}$ conducts electricity almost as well as M itself. What is M most likely to be?",
+     "o": [
+      "a d-block metal",
+      "an alkali metal",
+      "a group 14 element",
+      "a halogen"
+     ],
+     "e": "A formula that is not a whole number and good conduction mean a <b>metallic (interstitial) hydride</b>. Hydrogen fills only some gaps in the metal. Alkali metals give MH exactly, and group 14 and halogens give small molecules."
+    },
+    {
+     "t": "A glass bottle, full of water and tightly closed, is put in a freezer. It cracks. Why?",
+     "o": [
+      "The molecules in ice are held in an open network that takes up more space",
+      "Ice has fewer hydrogen bonds, so its molecules move apart",
+      "The molecules themselves grow when they are cooled",
+      "The dissolved air boils out and raises the pressure"
+     ],
+     "e": "In ice each molecule is held by <b>four</b> hydrogen bonds at the corners of a tetrahedron. This cage has empty channels, so the same mass needs about 9 % more room."
+    },
+    {
+     "t": "Four samples of water contain one salt each. All four are boiled and filtered. Which one now lathers easily with soap?",
+     "o": [
+      "the one with $\\ce{Ca(HCO3)2}$",
+      "the one with $\\ce{MgCl2}$",
+      "the one with $\\ce{CaSO4}$",
+      "the one with $\\ce{CaCl2}$"
+     ],
+     "e": "Boiling drives $\\ce{CO2}$ out of a hydrogencarbonate, and $\\ce{CaCO3}$ falls out and is filtered off. Chlorides and sulphates have nothing that could turn into carbonate, so their $\\ce{Ca^2+}$ or $\\ce{Mg^2+}$ stays."
+    },
+    {
+     "t": "Four bottles of hydrogen peroxide solution stand on a shelf. Which one contains the most $\\ce{H2O2}$?",
+     "o": [
+      "100 mL of “30 volume”",
+      "250 mL of “10 volume”",
+      "50 mL of “50 volume”",
+      "400 mL of “5 volume”"
+     ],
+     "e": "The amount of $\\ce{H2O2}$ goes with the $\\ce{O2}$ it can give: <b>mL × volume strength</b>. That is 3000 mL, 2500 mL, 2500 mL and 2000 mL. The strongest solution and the largest bottle both lose."
+    },
+    {
+     "t": "A cube of frozen <b>heavy</b> water is dropped into a glass of ordinary water at 2 °C. What happens <b>at first</b>?",
+     "o": [
+      "It sinks and stays solid",
+      "It floats and stays solid",
+      "It sinks and melts at once",
+      "It floats and melts at once"
+     ],
+     "e": "$\\ce{D2O}$ melts at 3.8 °C, so at 2 °C it stays <b>solid</b>. Its molecules are packed as in ordinary ice but are 11 % heavier. That makes about $0.917\\times1.11 = 1.02\\ \\text{g cm}^{-3}$, a little more than water, so it <b>sinks</b>."
+    },
+    {
+     "t": "Dilute hydrogen peroxide foams when it touches a fresh cut. What is the gas, and what does the blood do?",
+     "o": [
+      "oxygen, and an enzyme in blood speeds up the break-up",
+      "hydrogen, and an enzyme in blood speeds up the break-up",
+      "carbon dioxide, and blood is oxidised to it",
+      "steam, because the reaction makes the liquid boil"
+     ],
+     "e": "$\\ce{2H2O2 -> 2H2O + O2}$. The enzyme catalase in blood and tissue makes this very fast. The gas is <b>oxygen</b>. Hydrogen never forms here: it stays at $+1$."
+    }
+   ]
+  },
+  {
+   "q": [
+    {
+     "t": "In which experiment does pure $\\ce{D2}$ come off?",
+     "o": [
+      "LiD is put into $\\ce{D2O}$",
+      "LiD is put into $\\ce{H2O}$",
+      "LiH is put into $\\ce{D2O}$",
+      "LiH is put into $\\ce{H2O}$"
+     ],
+     "e": "One atom of each gas molecule comes from the hydride ion and one from the water. For $\\ce{D2}$ <b>both</b> must be deuterium: $\\ce{LiD + D2O -> LiOD + D2}$. If only one of them has D, the gas is HD."
+    },
+    {
+     "t": "10.0 mol of methane reacts completely with steam to CO and $\\ce{H2}$. Then 80 % of the CO is shifted with more steam. How many moles of $\\ce{H2}$ are there in all?",
+     "n": 38,
+     "k": "10*3+0.80*10",
+     "e": "Reforming: $\\ce{CH4 + H2O -> CO + 3H2}$ gives 30.0 mol. Shift: $\\ce{CO + H2O -> CO2 + H2}$ gives 1 mol for each CO shifted, $0.80\\times10.0 = 8.0$. Together 38.0 mol.",
+     "u": "mol",
+     "tol": 0.2
+    },
+    {
+     "t": "Imagine a deep lake of pure $\\ce{D2O}$. It melts at 3.8 °C and is densest at 11.2 °C. In a cold winter the lake has just begun to freeze at the top. What is the temperature at the bottom?",
+     "o": [
+      "about 11.2 °C",
+      "about 3.8 °C",
+      "about 4.0 °C",
+      "about 0 °C"
+     ],
+     "e": "As it cools, the liquid sinks until the whole lake is at the temperature of <b>greatest density</b>. For $\\ce{D2O}$ this is 11.2 °C. Colder liquid is lighter and stays on top until it freezes at 3.8 °C. 4.0 °C is the value for ordinary water."
+    },
+    {
+     "t": "A water sample contains, in mmol per litre: $\\ce{Ca^2+}$ 0.90, $\\ce{Mg^2+}$ 0.30, $\\ce{HCO3-}$ 1.40, and also $\\ce{Cl-}$ and $\\ce{SO4^2-}$. It is boiled for a long time and filtered. What hardness is left, in ppm of $\\ce{CaCO3}$?",
+     "n": 50,
+     "k": "(0.90+0.30-1.40/2)*100",
+     "e": "Two $\\ce{HCO3-}$ take out <b>one</b> $2+$ ion: $\\ce{Ca^2+ + 2HCO3- -> CaCO3 + H2O + CO2}$. So $\\frac{1.40}{2} = 0.70\\ \\text{mmol/L}$ goes. Left: $0.90+0.30-0.70 = 0.50\\ \\text{mmol/L}$, which is 50 ppm.",
+     "u": "ppm",
+     "tol": 0.5
+    },
+    {
+     "t": "In which reaction is $\\ce{H2O2}$ neither an oxidising nor a reducing agent?",
+     "o": [
+      "$\\ce{NH3 + H2O2 -> NH4+ + HO2-}$",
+      "$\\ce{NO2- + H2O2 -> NO3- + H2O}$",
+      "$\\ce{2ClO2 + H2O2 + 2OH- -> 2ClO2- + O2 + 2H2O}$",
+      "$\\ce{SO3^2- + H2O2 -> SO4^2- + H2O}$"
+     ],
+     "e": "With ammonia it only gives away $\\ce{H+}$. Oxygen stays at $-1$, so it is just an <b>acid</b>. It oxidises nitrite (N $+3\\to+5$) and sulphite (S $+4\\to+6$). It reduces $\\ce{ClO2}$ (Cl $+4\\to+3$), and there $\\ce{O2}$ comes off."
+    },
+    {
+     "t": "A hydride is a gas at room temperature. Its 0.1 M solution in water has a pH of about 11. What kind of hydride is it?",
+     "o": [
+      "covalent and electron-rich",
+      "covalent and electron-precise",
+      "ionic",
+      "metallic"
+     ],
+     "e": "A gas means small molecules: <b>covalent</b>. A pH of 11 means that it takes $\\ce{H+}$ from water, so it has a <b>lone pair</b> to give: electron-rich. (It is ammonia.) An ionic hydride is a solid, and it would be destroyed by water with $\\ce{H2}$ coming off."
+    },
+    {
+     "t": "Equal masses of aluminium and zinc dissolve in excess hot sodium hydroxide solution. How many times as much hydrogen does the aluminium give? (Al 27.0, Zn 65.4 g/mol)",
+     "n": 3.63,
+     "k": "(1.5/27.0)/(1/65.4)",
+     "e": "For 1 g: Al gives $\\frac{1}{27.0}\\times\\frac32 = 0.0556\\ \\text{mol}$ of $\\ce{H2}$, because it gives 3 electrons. Zn gives $\\frac{1}{65.4} = 0.0153\\ \\text{mol}$. The ratio is $\\frac{0.0556}{0.0153} = 3.63$.",
+     "u": "times",
+     "tol": 0.03
+    },
+    {
+     "t": "Liquid hydrogen gives 142 MJ/kg and has a density of 0.071 kg/L. Petrol gives 46.4 MJ/kg and has a density of 0.74 kg/L. How many times as large must a tank of liquid hydrogen be, to hold the same energy as a tank of petrol?",
+     "n": 3.41,
+     "k": "46.4*0.74/(142*0.071)",
+     "e": "Per litre: hydrogen $142\\times0.071 = 10.1\\ \\text{MJ}$, petrol $46.4\\times0.74 = 34.3\\ \\text{MJ}$. So the tank must be $\\frac{34.3}{10.1} = 3.4$ times as large, although the hydrogen in it is much lighter.",
+     "u": "times",
+     "tol": 0.05
+    },
+    {
+     "t": "Someone sends water with much $\\ce{MgCl2}$ through the <b>anion</b> resin ($\\ce{OH-}$ form) first, before the cation resin. What goes wrong?",
+     "o": [
+      "Solid $\\ce{Mg(OH)2}$ forms and blocks the column",
+      "Chlorine gas comes off",
+      "The $\\ce{Mg^2+}$ ions stick to the anion resin",
+      "The water comes out strongly acidic"
+     ],
+     "e": "The anion resin swaps $\\ce{Cl-}$ for $\\ce{OH-}$. But the $\\ce{Mg^2+}$ is still in the water, and $\\ce{Mg(OH)2}$ is hardly soluble, so it falls out <b>inside the column</b>. With the cation resin first, the metal ions are gone before any $\\ce{OH-}$ arrives."
+    },
+    {
+     "t": "The figure looks along the O–O bond of $\\ce{H2O2}$. The front O–H is drawn from the centre, the back one from the edge of the circle. Four twists are shown. In which of them would the molecule have <b>no</b> dipole moment?",
+     "o": [
+      "S",
+      "P",
+      "Q",
+      "R"
+     ],
+     "e": "The dipoles of the two O–H sides cancel only if they point in exactly opposite directions. That needs a twist of $180^\\circ$. The real molecule in the gas is close to R, so it is polar.",
+     "img": "assets/img/class11/chemistry/11/t_newman.svg",
+     "alt": "Four views along the O–O bond. The angle between the front and the back O–H bond is 20 degrees in P, 60 in Q, 112 in R and 180 in S"
+    }
+   ]
+  },
+  {
+   "q": [
+    {
+     "t": "0.660 g of a mixture of NaH and $\\ce{CaH2}$ reacts completely with water and gives 0.0300 mol of $\\ce{H2}$. What is the mass percentage of NaH? (NaH 24.0, $\\ce{CaH2}$ 42.0 g/mol)",
+     "n": 36.4,
+     "k": "(2*0.660/42-0.0300)/(2/42-1/24)/0.660*100",
+     "e": "Let $x$ g be NaH. $\\frac{x}{24.0}+\\frac{2(0.660-x)}{42.0} = 0.0300$. So $0.031429-0.005952x = 0.0300$ and $x = 0.240\\ \\text{g}$. That is $\\frac{0.240}{0.660} = 0.364$, or 36.4 %.",
+     "u": "%",
+     "tol": 0.5
+    },
+    {
+     "t": "200 mL of “20 volume” $\\ce{H2O2}$ stands open for some weeks and loses 1.00 L of $\\ce{O2}$ (at STP). The volume of the liquid has not changed. What is its volume strength now?",
+     "n": 15,
+     "k": "(0.200*20-1.00)/0.200",
+     "e": "At first it could give $0.200\\times20 = 4.00\\ \\text{L}$ of $\\ce{O2}$. 1.00 L has gone, so 3.00 L is left in 0.200 L of solution: $\\frac{3.00}{0.200} = 15$ volume.",
+     "u": "volume",
+     "tol": 0.1
+    },
+    {
+     "t": "1000 L of well water contains, per litre, 1.00 mmol of $\\ce{Ca(HCO3)2}$, 0.50 mmol of $\\ce{Mg(HCO3)2}$ and 0.50 mmol of dissolved $\\ce{CO2}$. Slaked lime also turns the $\\ce{CO2}$ into $\\ce{CaCO3}$. What mass of $\\ce{Ca(OH)2}$ (74.0 g/mol) removes all the hardness, with none left over?",
+     "n": 185,
+     "k": "(1.00+2*0.50+0.50)*74.0",
+     "e": "Calcium salt: 1.00 mol needs 1.00 mol of lime. Magnesium salt: 0.50 mol needs <b>two</b> for one, because its magnesium must become $\\ce{Mg(OH)2}$ too: 1.00 mol. $\\ce{CO2 + Ca(OH)2 -> CaCO3 + H2O}$ uses 0.50 mol more, and this happens before anything else. Together $2.50\\times74.0 = 185\\ \\text{g}$.",
+     "u": "g",
+     "tol": 0.5
+    },
+    {
+     "t": "1.20 g of a salt-like hydride of an unknown metal reacts completely with water. The clear solution is neutralised by exactly 50.0 mL of 1.00 M HCl and then evaporated to dryness. What mass of the dry metal chloride is left? (H 1.0, Cl 35.5)",
+     "n": 2.93,
+     "k": "1.20-0.0500*1.0+0.0500*35.5",
+     "e": "You don't need the metal. Each $\\ce{H-}$ gives one $\\ce{OH-}$, and each $\\ce{OH-}$ is replaced by one $\\ce{Cl-}$. There are 0.0500 mol of them. Metal: $1.20-0.0500\\times1.0 = 1.15\\ \\text{g}$. Chloride: $0.0500\\times35.5 = 1.775\\ \\text{g}$. Total 2.93 g.",
+     "u": "g",
+     "tol": 0.02
+    },
+    {
+     "t": "1.00 mol of $\\ce{H2}$ and 3.00 mol of $\\ce{D2}$ come to equilibrium over a catalyst: $\\ce{H2 + D2 <=> 2HD}$. Take $K = 4.00$. How many moles of HD are there?",
+     "n": 1.5,
+     "k": "2*3.0/4.0",
+     "e": "Let $x$ mol of each react: $\\frac{(2x)^2}{(1-x)(3-x)} = 4$. So $x^2 = 3-4x+x^2$ and $x = 0.75$. HD: $2x = 1.50\\ \\text{mol}$. Check by chance: a quarter of all atoms is H, so $2\\times\\frac14\\times\\frac34 = \\frac38$ of the 4 mol is HD: 1.50 ✓",
+     "u": "mol",
+     "tol": 0.01
+    },
+    {
+     "t": "A fuel cell uses 1.00 kg of $\\ce{H2}$ (2.016 g/mol) and makes liquid water. It works at 0.70 V, and every electron passes through the motor. For $\\ce{H2 + 1/2 O2 -> H2O(l)}$, $\\Delta H = -286\\ \\text{kJ mol}^{-1}$. How much heat must be taken away from the cell? ($F = 96500\\ \\text{C mol}^{-1}$)",
+     "n": 74.9,
+     "k": "1000/2.016*(286000-2*96500*0.70)/1e6",
+     "e": "$\\frac{1000}{2.016} = 496\\ \\text{mol}$. Each mole gives 286 kJ in all. The electrical part is $2\\times96500\\times0.70 = 1.35\\times10^5\\ \\text{J}$, which is 135 kJ. The rest, 151 kJ, is heat. In all $496\\times0.1509 = 74.9\\ \\text{MJ}$, more than half of the energy.",
+     "u": "MJ",
+     "tol": 0.5
+    },
+    {
+     "t": "Two equal samples are taken from one bottle of $\\ce{H2O2}$. The first is broken up completely with a pinch of $\\ce{MnO2}$ as a catalyst. The second reacts completely with excess acidified $\\ce{KMnO4}$. How many times as much oxygen gas does the second give as the first?",
+     "n": 2,
+     "k": "5/5/(1/2)",
+     "e": "In the break-up, $\\ce{2H2O2 -> 2H2O + O2}$, only <b>half</b> of the molecules give $\\ce{O2}$. The other half take the electrons. With $\\ce{KMnO4}$, manganese takes all the electrons, so <b>every</b> molecule gives one $\\ce{O2}$: $\\ce{5H2O2 + 2MnO4- + 6H+ -> 5O2 + 2Mn^2+ + 8H2O}$. So it is twice as much.",
+     "u": "times",
+     "tol": 0.02
+    },
+    {
+     "t": "The alloy $\\ce{LaNi5}$ (432.4 g/mol) can take up hydrogen until it is $\\ce{LaNi5H6}$. What mass of the alloy stores 1.00 kg of hydrogen? (H 1.008)",
+     "n": 71.5,
+     "k": "1000/1.008/6*432.4/1000",
+     "e": "1.00 kg is $\\frac{1000}{1.008} = 992\\ \\text{mol}$ of H atoms. Six go to each $\\ce{LaNi5}$: $\\frac{992}{6} = 165.3\\ \\text{mol}$. Mass: $165.3\\times0.4324 = 71.5\\ \\text{kg}$. It is safe and compact, but heavy.",
+     "u": "kg",
+     "tol": 0.3
+    },
+    {
+     "t": "In pure $\\ce{D2O}$ at 298 K, $[\\ce{D3O+}][\\ce{OD-}] = 1.35\\times10^{-15}$. Find the pD of a 0.010 M solution of NaOD in $\\ce{D2O}$.",
+     "n": 12.87,
+     "k": "-math.log10(1.35e-15/0.010)",
+     "e": "$[\\ce{D3O+}] = \\frac{1.35\\times10^{-15}}{0.010} = 1.35\\times10^{-13}$. So $\\text{pD} = -\\log(1.35\\times10^{-13}) = 12.87$. In ordinary water the same amount of base gives 12.00, because its ion product is larger.",
+     "tol": 0.02
+    },
+    {
+     "t": "Match each hydride with what it does in water. P: KH, Q: $\\ce{PH3}$, R: HI, S: $\\ce{CH4}$. (1) gives a strongly acidic solution (2) gives a strongly alkaline solution and a gas (3) hardly dissolves, with no reaction at all (4) dissolves slightly, and is a far weaker base than ammonia",
+     "o": [
+      "P–2, Q–4, R–1, S–3",
+      "P–2, Q–3, R–1, S–4",
+      "P–1, Q–4, R–2, S–3",
+      "P–4, Q–2, R–1, S–3"
+     ],
+     "e": "KH is ionic: $\\ce{H-}$ takes $\\ce{H+}$ from water and leaves $\\ce{OH-}$ and $\\ce{H2}$. HI has a long, weak bond and gives $\\ce{H+}$ completely. $\\ce{PH3}$ has a lone pair, but on a large atom, so it hardly takes $\\ce{H+}$. $\\ce{CH4}$ has no lone pair and no empty place."
+    }
+   ]
+  },
+  {
+   "q": [
+    {
+     "t": "How many stages are needed to make the D/H ratio larger than 1?",
+     "n": 8,
+     "k": "math.ceil(math.log(1/1.5e-4)/math.log(0.25**(1/6)/0.25))",
+     "e": "One stage leaves $0.25^{1/6} = 0.794$ of the D and 0.25 of the H. The ratio grows by $\\frac{0.794}{0.25} = 3.17$. We need $3.17^N>\\frac{1}{1.5\\times10^{-4}} = 6667$, so $N>\\frac{\\ln6667}{\\ln3.17} = 7.6$. So 8 stages.",
+     "p": "Water with a D/H atom ratio of $1.5\\times10^{-4}$ is electrolysed in stages. In each stage the current runs until exactly one quarter of the protium (H) is left. The water that remains goes on to the next stage. In these cells H leaves 6 times as easily as D. Then, if a fraction $x$ of the H is left, a fraction $x^{1/6}$ of the D is left. The gas that comes off is thrown away.",
+     "pn": 3,
+     "u": "stages"
+    },
+    {
+     "t": "What percentage of the deuterium at the start is still in the water after these stages (the whole number of stages you found)?",
+     "n": 15.7,
+     "k": "100*0.25**(8/6)",
+     "e": "Each stage keeps 0.794 of it: $0.25^{8/6} = 0.157$. So only 15.7 % is saved. Over four fifths of the precious deuterium went away with the gas, unless the gas of the later stages is burned and fed back.",
+     "u": "%",
+     "tol": 0.4
+    },
+    {
+     "t": "Tick <b>all</b> the correct statements about this process.",
+     "o": [
+      "The deuterium that escapes at the start leaves mostly as HD",
+      "With a factor larger than 6, more of the deuterium would be saved",
+      "The first stage makes more gas than all the later stages together",
+      "In each stage the D/H ratio goes up by the same <b>amount</b>"
+     ],
+     "e": "At the start D is so rare that a D atom almost always pairs with H, so it leaves as HD. The share saved is $x^{1/\\alpha}$, which grows with $\\alpha$. The first stage takes away $\\frac34$ of the hydrogen, and all later ones share the last quarter. But the ratio is <b>multiplied</b> by the same number in each stage, so the amounts added get larger and larger.",
+     "m": 3
+    },
+    {
+     "t": "$\\ce{H2O2}$ in which <b>both</b> oxygen atoms are $\\ce{^{18}O}$ is dissolved in ordinary water. (Its oxygen doesn't exchange with the water.) Tick <b>all</b> the correct statements.",
+     "o": [
+      "With acidified $\\ce{KMnO4}$, the $\\ce{O2}$ that comes off has a molar mass of 36",
+      "With $\\ce{MnO2}$ as a catalyst, the $\\ce{O2}$ that comes off has a molar mass of 36",
+      "With acidified KI, the $\\ce{^{18}O}$ ends up in water molecules",
+      "If the same amount of ordinary $\\ce{H2O2}$ is mixed in first, half of the $\\ce{O2}$ made with $\\ce{KMnO4}$ has a molar mass of 34"
+     ],
+     "e": "When $\\ce{H2O2}$ is <b>oxidised</b>, it loses its H atoms and electrons, but its O–O bond never breaks. So each $\\ce{O2}$ is one old O–O pair: 36 from labelled and 32 from ordinary peroxide, never 34. In the break-up with $\\ce{MnO2}$ too, the $\\ce{O2}$ comes from the molecules that are oxidised. When $\\ce{H2O2}$ is <b>reduced</b> by iodide, the O–O bond breaks and both atoms become water.",
+     "m": 3
+    },
+    {
+     "t": "Excess $\\ce{D2O}$ (D = 2 g/mol) is dropped on four solids in four flasks: $\\ce{CaH2}$, $\\ce{CaC2}$, $\\ce{Al4C3}$ and $\\ce{Mg3N2}$. Tick <b>all</b> the correct statements about the gases.",
+     "o": [
+      "The gases from $\\ce{Al4C3}$ and $\\ce{Mg3N2}$ have the same density at the same temperature and pressure",
+      "The gas from $\\ce{CaC2}$ is as dense as nitrogen",
+      "The gas from $\\ce{CaH2}$ has a molar mass of about 3 g/mol",
+      "All four gases contain deuterium as their only kind of hydrogen"
+     ],
+     "e": "$\\ce{Al4C3}$ gives $\\ce{CD4}$ ($12+8 = 20$), and $\\ce{Mg3N2}$ gives $\\ce{ND3}$ ($14+6 = 20$): equal. $\\ce{CaC2}$ gives $\\ce{C2D2}$ ($24+4 = 28$), the same as $\\ce{N2}$. $\\ce{CaH2}$ brings its own $\\ce{H-}$, so it gives <b>HD</b> ($1+2 = 3$), which contains ordinary hydrogen too.",
+     "m": 3
+    },
+    {
+     "t": "$\\ce{H2O2}$ is made by electrolysis of sulphuric acid: $\\ce{2HSO4- -> S2O8^2- + 2H+ + 2e-}$, and then water splits each $\\ce{S2O8^2-}$ into two $\\ce{HSO4-}$ and one $\\ce{H2O2}$. A current of 10.0 A runs for 1930 s. 80 % of it makes $\\ce{S2O8^2-}$, and all of this is split. The $\\ce{H2O2}$ is collected in 160 mL of solution. What is its volume strength? (Molar volume at STP 22.7 L, $F = 96500\\ \\text{C mol}^{-1}$)",
+     "n": 5.68,
+     "k": "10.0*1930/96500*0.80/2/0.160*22.7/2",
+     "e": "Electrons: $\\frac{10.0\\times1930}{96500} = 0.200\\ \\text{mol}$, of which $0.160\\ \\text{mol}$ is useful. Two electrons for one $\\ce{H2O2}$: 0.0800 mol. In 0.160 L this is 0.500 M. Volume strength: $0.500\\times\\frac{22.7}{2} = 5.68$.",
+     "u": "volume",
+     "tol": 0.1
+    },
+    {
+     "t": "The only cations in a water sample are $\\ce{Ca^2+}$ and $\\ce{Mg^2+}$. Its anions are $\\ce{HCO3-}$, $\\ce{Cl-}$ and $\\ce{SO4^2-}$. (a) 100 mL of it needs 15.0 mL of 0.0200 M HCl to turn all $\\ce{HCO3-}$ into $\\ce{CO2}$. (b) Another 100 mL runs through a cation resin in its $\\ce{H+}$ form and is boiled to drive out all $\\ce{CO2}$. It then needs 8.0 mL of 0.0200 M NaOH. Find the total hardness in ppm of $\\ce{CaCO3}$.",
+     "n": 230,
+     "k": "(15.0+8.0)*0.0200/0.100/2*100",
+     "e": "Charges must balance. (a) $\\ce{HCO3-}$: $\\frac{15.0\\times0.0200}{0.100} = 3.00\\ \\text{mmol/L}$. (b) After the resin every $\\ce{Cl-}$ and $\\ce{SO4^2-}$ has $\\ce{H+}$ beside it, while $\\ce{HCO3-}$ has left as $\\ce{CO2}$. So their charge is $\\frac{8.0\\times0.0200}{0.100} = 1.60\\ \\text{mmol/L}$. Total negative charge 4.60, so $2+$ ions: 2.30 mmol/L. That is 230 ppm.",
+     "u": "ppm",
+     "tol": 2
+    },
+    {
+     "t": "Compare the making of one mole of gaseous $\\ce{H-}$ from $\\ce{H2}$ with that of gaseous $\\ce{F-}$ from $\\ce{F2}$. Bond enthalpies: H–H 436, F–F 159. Electron gain enthalpies: H $-73$, F $-328$ (all in $\\text{kJ mol}^{-1}$). Tick <b>all</b> the correct statements.",
+     "o": [
+      "Making $\\ce{H-}$ takes in about 145 kJ",
+      "Making $\\ce{F-}$ gives out about 249 kJ",
+      "The electron gain enthalpies explain more of the difference than the bond enthalpies do",
+      "NaH can form from the elements only if its lattice enthalpy is larger than that of NaF"
+     ],
+     "e": "$\\ce{H-}$: $\\frac{436}{2}-73 = +145$. $\\ce{F-}$: $\\frac{159}{2}-328 = -249$ (rounded). The gap is 394 kJ: 255 from the electron gain and only about 139 from half the bonds. The lattice of NaH must pay for its <b>own</b> cycle. It needs no comparison with NaF, and in fact it is smaller than that of NaF.",
+     "m": 3
+    },
+    {
+     "t": "In one form of ice (cubic ice) the oxygen atoms sit exactly like the carbon atoms in diamond: 8 in each cubic cell, each with four neighbours at a distance of $\\frac{\\sqrt3}{4}$ of the cell edge. The O···O distance is 276 pm. Find its density in $\\text{g cm}^{-3}$. ($\\ce{H2O}$ 18.0 g/mol)",
+     "n": 0.92,
+     "k": "8*18.0/(6.022e23*(4*2.76e-8/math.sqrt(3))**3)",
+     "e": "Edge: $a = \\frac{4\\times276}{\\sqrt3} = 637\\ \\text{pm} = 6.37\\times10^{-8}\\ \\text{cm}$. Volume: $2.59\\times10^{-22}\\ \\text{cm}^3$. Mass of 8 molecules: $\\frac{8\\times18.0}{6.022\\times10^{23}} = 2.39\\times10^{-22}\\ \\text{g}$. Density: 0.92. Less than liquid water, because each molecule has only four neighbours.",
+     "u": "g/cm³",
+     "tol": 0.01
+    },
+    {
+     "t": "4.21 g of $\\ce{CaH2}$ (42.1 g/mol) reacts completely with excess $\\ce{D2O}$. The gas is dried and kept over a catalyst until $\\ce{H2 + D2 <=> 2HD}$ is at equilibrium, with $K = 3.3$. What volume would the $\\ce{D2}$ in it fill at STP? (Molar volume 22.7 L)",
+     "n": 1.19,
+     "k": "0.2/(2+math.sqrt(3.3))*22.7",
+     "e": "Each $\\ce{H-}$ joins with one $\\ce{D+}$ of the water, so H and D come out one to one: in effect <b>HD</b>: $2\\times\\frac{4.21}{42.1} = 0.200\\ \\text{mol}$. Now it shuffles. If $x$ mol of $\\ce{D2}$ form, $x$ mol of $\\ce{H2}$ form too, and $0.200-2x$ of HD is left. So $\\frac{(0.200-2x)^2}{x^2} = 3.3$, and $0.200-2x = 1.817x$. That gives $x = 0.0524\\ \\text{mol}$, which is $0.0524\\times22.7 = 1.19\\ \\text{L}$.",
+     "u": "L",
+     "tol": 0.02
+    }
+   ]
+  }
+ ]
+}

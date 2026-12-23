@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 235" width="660" height="235" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<g transform="translate(10.0,10.0)">
+<rect x="20.0" y="23" width="80" height="34" rx="6" fill="#bbdefb" stroke="#263238" stroke-width="1.3"/>
+<rect x="20.0" y="88" width="80" height="34" rx="6" fill="#bbdefb" stroke="#263238" stroke-width="1.3"/>
+<rect x="20.0" y="153" width="80" height="34" rx="6" fill="#bbdefb" stroke="#263238" stroke-width="1.3"/>
+<rect x="485.0" y="23" width="150" height="34" rx="6" fill="#c8e6c9" stroke="#263238" stroke-width="1.3"/>
+<rect x="485.0" y="88" width="150" height="34" rx="6" fill="#ffe0b2" stroke="#263238" stroke-width="1.3"/>
+<rect x="485.0" y="153" width="150" height="34" rx="6" fill="#ffe0b2" stroke="#263238" stroke-width="1.3"/>
+<rect x="230.0" y="153" width="140" height="34" rx="6" fill="#fff59d" stroke="#263238" stroke-width="1.3"/>
+<line x1="102" y1="40" x2="483" y2="40" stroke="#263238" stroke-width="2" stroke-linecap="round"/>
+<polygon points="483,40 475.7,36.7 475.7,43.3" fill="#263238"/>
+<line x1="102" y1="105" x2="483" y2="105" stroke="#263238" stroke-width="2" stroke-linecap="round"/>
+<polygon points="483,105 475.7,101.7 475.7,108.3" fill="#263238"/>
+<line x1="102" y1="170" x2="228" y2="170" stroke="#263238" stroke-width="2" stroke-linecap="round"/>
+<polygon points="228,170 220.7,166.7 220.7,173.3" fill="#263238"/>
+<line x1="372" y1="170" x2="483" y2="170" stroke="#263238" stroke-width="2" stroke-linecap="round"/>
+<polygon points="483,170 475.7,166.7 475.7,173.3" fill="#263238"/>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="60.0" y="45.2" font-size="15" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>XeF</tspan><tspan font-size="10.8" font-family="Times New Roman, Times, serif" dy="3.0">2</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="60.0" y="110.2" font-size="15" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>XeF</tspan><tspan font-size="10.8" font-family="Times New Roman, Times, serif" dy="3.0">4</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="60.0" y="175.2" font-size="15" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>XeF</tspan><tspan font-size="10.8" font-family="Times New Roman, Times, serif" dy="3.0">6</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="560.0" y="45.2" font-size="15" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>Xe + O</tspan><tspan font-size="10.8" font-family="Times New Roman, Times, serif" dy="3.0">2</tspan><tspan dy="-3.0"> + HF</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="560.0" y="110.2" font-size="15" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>XeO</tspan><tspan font-size="10.8" font-family="Times New Roman, Times, serif" dy="3.0">3</tspan><tspan dy="-3.0"> (+ Xe, O</tspan><tspan font-size="10.8" font-family="Times New Roman, Times, serif" dy="3.0">2</tspan><tspan dy="-3.0">)</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="560.0" y="175.2" font-size="15" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>XeO</tspan><tspan font-size="10.8" font-family="Times New Roman, Times, serif" dy="3.0">3</tspan><tspan dy="-3.0"> + HF</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="300.0" y="175.2" font-size="15" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>XeOF</tspan><tspan font-size="10.8" font-family="Times New Roman, Times, serif" dy="3.0">4</tspan><tspan dy="-3.0">, XeO</tspan><tspan font-size="10.8" font-family="Times New Roman, Times, serif" dy="3.0">2</tspan><tspan dy="-3.0">F</tspan><tspan font-size="10.8" font-family="Times New Roman, Times, serif" dy="3.0">2</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="292.0" y="26.1" font-size="14" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>water: redox</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="292.0" y="91.2" font-size="14" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>water: redox, disproportionation</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="165.0" y="156.2" font-size="14" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>+ H</tspan><tspan font-size="10.1" font-family="Times New Roman, Times, serif" dy="2.8">2</tspan><tspan dy="-2.8">O</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="427.0" y="156.2" font-size="14" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>+ H</tspan><tspan font-size="10.1" font-family="Times New Roman, Times, serif" dy="2.8">2</tspan><tspan dy="-2.8">O</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="300.0" y="209.6" font-size="13" fill="#c62828" text-anchor="middle" xml:space="preserve"><tspan>Xe stays +6 all along this row</tspan></text>
+</g>
+</svg>

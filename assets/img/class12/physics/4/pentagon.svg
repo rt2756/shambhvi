@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 223 224" width="223" height="224" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<polyline points="111.7,41.6 187.8,96.9 158.8,186.3 64.7,186.3 35.7,96.9 111.7,41.6" fill="none" stroke="#78909c" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="111.7" cy="41.6" r="9" fill="#ffffff" stroke="#e65100" stroke-width="2"/>
+<circle cx="111.7" cy="41.6" r="3.2" fill="#e65100"/>
+<text x="111.7" y="27.2" font-size="16" fill="#263238" text-anchor="middle" xml:space="preserve" font-weight="bold"><tspan>A</tspan></text>
+<circle cx="187.8" cy="96.9" r="9" fill="#ffffff" stroke="#e65100" stroke-width="2"/>
+<circle cx="187.8" cy="96.9" r="3.2" fill="#e65100"/>
+<text x="206.9" y="96.3" font-size="16" fill="#263238" text-anchor="middle" xml:space="preserve" font-weight="bold"><tspan>B</tspan></text>
+<circle cx="158.8" cy="186.3" r="9" fill="#ffffff" stroke="#e65100" stroke-width="2"/>
+<circle cx="158.8" cy="186.3" r="3.2" fill="#e65100"/>
+<text x="170.5" y="208.1" font-size="16" fill="#263238" text-anchor="middle" xml:space="preserve" font-weight="bold"><tspan>C</tspan></text>
+<circle cx="64.7" cy="186.3" r="9" fill="#ffffff" stroke="#e65100" stroke-width="2"/>
+<circle cx="64.7" cy="186.3" r="3.2" fill="#e65100"/>
+<text x="53.0" y="208.1" font-size="16" fill="#263238" text-anchor="middle" xml:space="preserve" font-weight="bold"><tspan>D</tspan></text>
+<circle cx="35.7" cy="96.9" r="9" fill="#ffffff" stroke="#e65100" stroke-width="2"/>
+<circle cx="35.7" cy="96.9" r="3.2" fill="#e65100"/>
+<text x="16.6" y="96.3" font-size="16" fill="#263238" text-anchor="middle" xml:space="preserve" font-weight="bold"><tspan>E</tspan></text>
+<circle cx="111.7" cy="121.6" r="3.6" fill="#263238"/>
+<text x="123.7" y="141.2" font-size="16" fill="#263238" text-anchor="middle" xml:space="preserve" font-weight="bold"><tspan>O</tspan></text>
+<line x1="111.7" y1="121.6" x2="111.7" y2="50.6" stroke="#78909c" stroke-width="1.5" stroke-linecap="round"/>
+<text x="121.7" y="87.2" font-size="16" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan font-style="italic">R</tspan></text>
+</svg>

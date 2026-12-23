@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 456 330" width="456" height="330" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<g transform="translate(10.0,10.0)">
+<line x1="39.6" y1="270.6" x2="415.8" y2="270.6" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="39.6" y1="270.6" x2="342.4" y2="58.6" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="369.6" y1="270.6" x2="261.0" y2="115.6" stroke="#e65100" stroke-width="2" stroke-linecap="round"/>
+<line x1="261.0" y1="115.6" x2="261.0" y2="270.6" stroke="#e65100" stroke-width="2" stroke-linecap="round"/>
+<line x1="261.0" y1="270.6" x2="188.2" y2="166.6" stroke="#e65100" stroke-width="2" stroke-linecap="round"/>
+<line x1="188.2" y1="166.6" x2="188.2" y2="270.6" stroke="#e65100" stroke-width="2" stroke-linecap="round"/>
+<line x1="188.2" y1="270.6" x2="139.3" y2="200.8" stroke="#e65100" stroke-width="2" stroke-linecap="round"/>
+<line x1="139.3" y1="200.8" x2="139.3" y2="270.6" stroke="#e65100" stroke-width="2" stroke-linecap="round"/>
+<line x1="139.3" y1="270.6" x2="106.5" y2="223.8" stroke="#e65100" stroke-width="2" stroke-linecap="round"/>
+<line x1="106.5" y1="223.8" x2="106.5" y2="270.6" stroke="#e65100" stroke-width="2" stroke-linecap="round"/>
+<polyline points="266.2,123.0 258.8,128.1 253.6,120.8" fill="none" stroke="#263238" stroke-width="1.4"/>
+<polyline points="261.0,261.6 252.0,261.6 252.0,270.6" fill="none" stroke="#263238" stroke-width="1.4"/>
+<polyline points="192.8,173.2 186.2,177.7 181.6,171.2" fill="none" stroke="#263238" stroke-width="1.4"/>
+<path d="M69.6,270.6 A30,30 0 0 0 64.2,253.4" fill="none" stroke="#1565c0" stroke-width="1.7"/>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="79.7" y="263.2" font-size="15" fill="#1565c0" text-anchor="middle" xml:space="preserve"><tspan font-family="Times New Roman, Times, serif" font-size="16.8" font-style="italic">θ</tspan></text>
+<circle cx="39.6" cy="270.6" r="3.6" fill="#263238"/>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="34.4" y="289.0" font-size="15" fill="#263238" text-anchor="end" xml:space="preserve"><tspan font-family="Times New Roman, Times, serif" font-size="16.8" font-style="italic">O</tspan></text>
+<circle cx="369.6" cy="270.6" r="3.6" fill="#263238"/>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="369.6" y="291.2" font-size="14" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan font-family="Times New Roman, Times, serif" font-size="15.7" font-style="italic">P</tspan><tspan font-size="10.1" font-family="Times New Roman, Times, serif" dy="2.8">0</tspan></text>
+<circle cx="261.0" cy="115.6" r="3.6" fill="#263238"/>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="255.8" y="107.9" font-size="14" fill="#263238" text-anchor="end" xml:space="preserve"><tspan font-family="Times New Roman, Times, serif" font-size="15.7" font-style="italic">P</tspan><tspan font-size="10.1" font-family="Times New Roman, Times, serif" dy="2.8">1</tspan></text>
+<circle cx="261.0" cy="270.6" r="3.6" fill="#263238"/>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="261.0" y="291.2" font-size="14" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan font-family="Times New Roman, Times, serif" font-size="15.7" font-style="italic">P</tspan><tspan font-size="10.1" font-family="Times New Roman, Times, serif" dy="2.8">2</tspan></text>
+<circle cx="188.2" cy="166.6" r="3.6" fill="#263238"/>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="182.9" y="158.9" font-size="14" fill="#263238" text-anchor="end" xml:space="preserve"><tspan font-family="Times New Roman, Times, serif" font-size="15.7" font-style="italic">P</tspan><tspan font-size="10.1" font-family="Times New Roman, Times, serif" dy="2.8">3</tspan></text>
+</g>
+</svg>

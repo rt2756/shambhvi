@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 304 244" width="304" height="244" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<line x1="12.0" y1="162.0" x2="292.0" y2="162.0" stroke="#263238" stroke-width="3" stroke-linecap="round"/>
+<line x1="102.0" y1="232.0" x2="102.0" y2="12.0" stroke="#263238" stroke-width="3" stroke-linecap="round"/>
+<line x1="254.9" y1="162.0" x2="263.0" y2="162.0" stroke="#e65100" stroke-width="2.6" stroke-linecap="round"/>
+<polygon points="270.5,162.0 261.1,158.1 261.1,165.9" fill="#e65100"/>
+<line x1="102.0" y1="43.1" x2="102.0" y2="35.0" stroke="#e65100" stroke-width="2.6" stroke-linecap="round"/>
+<polygon points="102.0,27.5 98.1,36.9 105.9,36.9" fill="#e65100"/>
+<text x="272.0" y="185.6" font-size="16" fill="#e65100" text-anchor="middle" xml:space="preserve"><tspan>6 A</tspan></text>
+<text x="80.0" y="37.6" font-size="16" fill="#e65100" text-anchor="middle" xml:space="preserve"><tspan>8 A</tspan></text>
+<circle cx="234.0" cy="63.0" r="3.6" fill="#263238"/>
+<text x="246.0" y="58.6" font-size="16" fill="#263238" text-anchor="middle" xml:space="preserve" font-weight="bold"><tspan>P</tspan></text>
+<line x1="102.0" y1="63.0" x2="234.0" y2="63.0" stroke="#78909c" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="5 4"/>
+<line x1="234.0" y1="162.0" x2="234.0" y2="63.0" stroke="#78909c" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="168.0" y="56.6" font-size="16" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>12 cm</tspan></text>
+<text x="246.0" y="118.1" font-size="16" fill="#263238" text-anchor="start" xml:space="preserve"><tspan>?</tspan></text>
+</svg>

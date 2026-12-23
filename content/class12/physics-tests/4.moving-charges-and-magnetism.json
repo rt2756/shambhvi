@@ -1,0 +1,382 @@
+{
+ "title": "4. Moving Charges and Magnetism",
+ "tests": [
+  {
+   "q": [
+    {
+     "t": "In the wire above a tram line the current flows towards the east. At this place we look only at the part of the earth's field that points straight down. In which direction does it push the wire?",
+     "o": [
+      "North",
+      "South",
+      "Up",
+      "West"
+     ],
+     "e": "$\\vec F = I\\,\\vec l\\times\\vec B$. With $x$ east, $y$ north, $z$ up: $\\hat x\\times(-\\hat z) = -(\\hat x\\times\\hat z) = +\\hat y$, that is <b>north</b>. The force is always at right angles to the wire <b>and</b> to the field, so west and up are out at once."
+    },
+    {
+     "t": "An electron flies through empty space. Which of these can make it <b>faster</b>?",
+     "o": [
+      "An electric field against its direction of motion",
+      "A uniform magnetic field at right angles to its motion",
+      "A uniform magnetic field along its motion",
+      "A strong magnet at rest beside its path"
+     ],
+     "e": "A magnetic force is always at right angles to the velocity, so it does no work, whatever the direction and shape of the field. Only the electric field can change the speed. The electron is negative: a field <b>against</b> its motion pushes it forwards."
+    },
+    {
+     "t": "Enamelled wire with an outer thickness of $0.50\\ \\text{mm}$ is wound on a long tube in one layer, turn touching turn. It carries $0.60\\ \\text{A}$. How strong is the field in the middle of the coil, in millitesla? Give two decimal places.",
+     "n": 1.51,
+     "u": "mT",
+     "k": "4*math.pi*1e-7*(1/0.0005)*0.60*1000",
+     "tol": 0.01,
+     "e": "Each turn takes up $0.50\\ \\text{mm}$ of the length, so $n = \\dfrac{1}{0.50\\times10^{-3}} = 2000$ turns per metre. $B = \\mu_0nI = 4\\pi\\times10^{-7}\\times2000\\times0.60 = 1.51\\times10^{-3}\\ \\text{T}$. The width of the tube doesn't matter."
+    },
+    {
+     "t": "Anna and Ben look at the same loop of wire from opposite sides, both along its axis. Anna sees the current run <b>clockwise</b>. Which statement is right?",
+     "o": [
+      "Ben sees it run anticlockwise, and the field on the axis points towards Ben",
+      "Ben sees it run anticlockwise, and the field on the axis points towards Anna",
+      "Ben sees it run clockwise too, and the field on the axis points towards Ben",
+      "The field points away from the loop on both sides, towards Anna and towards Ben"
+     ],
+     "e": "From behind, a clock runs anticlockwise. <b>Anna:</b> fingers clockwise, the thumb points away from her, to Ben. <b>Ben:</b> fingers anticlockwise, the thumb points towards him. Both find the same field, as it must be. On both sides of the loop the field on the axis has the <b>same</b> direction: the lines go through the loop."
+    },
+    {
+     "t": "An ion needs $8.0\\ \\mu\\text{s}$ for one turn in a uniform field. Now its speed is made three times as large and the field twice as strong. How long does one turn take, in microseconds?",
+     "n": 4,
+     "u": "μs",
+     "k": "8.0/2",
+     "e": "$T = \\dfrac{2\\pi m}{qB}$. The speed isn't in this formula: a faster ion has a longer way, but in the same proportion. Only the field counts: twice the field, half the time."
+    },
+    {
+     "t": "A student wants to measure the current through a lamp, but joins the ammeter <b>in parallel</b> to it. What happens?",
+     "o": [
+      "The lamp goes nearly dark, and the current through the ammeter is dangerously large",
+      "The ammeter shows the correct current of the lamp",
+      "The ammeter shows nothing, since the lamp takes the whole current",
+      "The lamp gets brighter, since it now has two ways for the current"
+     ],
+     "e": "An ammeter has a very small resistance, because of its shunt. In parallel it is nearly a short circuit. Almost the whole current takes this way, and the battery can drive a very large one. The voltage at the poles breaks down, so the lamp gets almost nothing."
+    },
+    {
+     "t": "A magnetometer shows $40\\ \\mu\\text{T}$ at a distance of $3.0\\ \\text{cm}$ from a long straight wire (the earth's field is already taken off). At which distance from the wire does it show $15\\ \\mu\\text{T}$? Answer in centimetres.",
+     "n": 8,
+     "u": "cm",
+     "k": "3.0*40/15",
+     "e": "For a long wire $B\\propto\\dfrac1r$, so $Br$ is always the same: $40\\times3.0 = 15\\,r$ gives $r = 8.0\\ \\text{cm}$."
+    },
+    {
+     "t": "A stiff wire runs from A to C over paper with squares of $1\\ \\text{cm}$. It carries $4.0\\ \\text{A}$ from A to C. A uniform field of $0.25\\ \\text{T}$ points into the page. How large is the total force on the wire, in newtons?",
+     "img": "assets/img/class12/physics/4/test_bent.svg",
+     "alt": "A wire with five corners on squared paper. It starts at A and ends at C, 8 squares to the right and 6 squares up. The field points into the page",
+     "n": 0.1,
+     "u": "N",
+     "k": "4.0*0.25*(8**2+6**2)**0.5/100",
+     "tol": 0.001,
+     "e": "In a uniform field only the straight line from the start to the end counts. C is $8$ squares to the right of A and $6$ squares up: $\\sqrt{8^2+6^2} = 10\\ \\text{cm}$. So $F = 4.0\\times0.10\\times0.25 = 0.10\\ \\text{N}$, at right angles to the line AC. With the full length of the wire the result would be much too large."
+    },
+    {
+     "t": "The poles of a galvanometer's magnet are hollow, and a round iron core sits between them. What would go wrong with <b>flat</b> poles and without the core?",
+     "o": [
+      "The marks on the scale would no longer be evenly spaced",
+      "The coil would turn on and on without stopping",
+      "The pointer would move the wrong way for small currents",
+      "The spring would no longer pull the coil back"
+     ],
+     "e": "With flat poles the field is uniform, and the torque $NIAB\\sin\\theta$ gets weaker as the coil turns. Then the angle isn't proportional to the current. In the radial field the plane of the coil always lies along the field, so $\\sin\\theta = 1$ at every position and $\\varphi = \\dfrac{NAB}{k}I$."
+    },
+    {
+     "t": "In a small motor a flat coil with $50$ turns of $4.0\\ \\text{cm}^2$ each turns in a field of $0.30\\ \\text{T}$. The coil carries $2.0\\ \\text{A}$. On its axle there's a drum with a radius of $5.0\\ \\text{mm}$, on which a thread with a load is wound up. Which mass can the motor just hold when the coil is in its <b>best</b> position? Answer in grams, with $g = 9.8\\ \\text{m s}^{-2}$.",
+     "n": 245,
+     "u": "g",
+     "k": "50*2.0*4.0e-4*0.30/(0.0050*9.8)*1000",
+     "tol": 1,
+     "e": "The torque $NIAB\\sin\\theta$ is largest when the plane of the coil lies along the field, $\\theta = 90^\\circ$: $50\\times2.0\\times4.0\\times10^{-4}\\times0.30 = 0.012\\ \\text{N m}$. The load pulls with the torque $mg\\times0.0050\\ \\text{m}$. Equal: $m = \\dfrac{0.012}{9.8\\times0.0050} = 0.245\\ \\text{kg}$."
+    }
+   ]
+  },
+  {
+   "q": [
+    {
+     "t": "In the space between two charged plates there's also a magnetic field, as in the picture. It is set so that particles with a certain speed fly straight on. A positive ion and an electron come in from the left, both <b>faster</b> than this speed. Where are they bent?",
+     "img": "assets/img/class12/physics/4/test_select.svg",
+     "alt": "Two horizontal plates, the upper one positive, the lower one negative. Between them the magnetic field points into the page. An arrow v comes in from the left",
+     "o": [
+      "The ion up, the electron down",
+      "The ion down, the electron up",
+      "Both up",
+      "Both down"
+     ],
+     "e": "For the ion the magnetic force $q\\,\\vec v\\times\\vec B$ points up, the electric force down (from the plus plate to the minus plate). The magnetic force grows with the speed, the electric one doesn't. So for a fast ion the magnetic force wins: <b>up</b>. For the electron <b>both</b> forces are turned round, and again the magnetic one wins: <b>down</b>."
+    },
+    {
+     "t": "A tube is $1.2\\ \\text{m}$ long. A uniform field of $0.040\\ \\text{T}$ runs along it. A proton ($1.67\\times10^{-27}\\ \\text{kg}$) enters at one end with $6.0\\times10^5\\ \\text{m s}^{-1}$, at $70^\\circ$ to the axis ($\\cos70^\\circ = 0.342$). How many turns does it make before it leaves at the other end, if it doesn't touch the wall? Give one decimal place.",
+     "n": 3.6,
+     "u": "turns",
+     "k": "1.2/(6.0e5*0.342)/(2*math.pi*1.67e-27/(1.6e-19*0.040))",
+     "tol": 0.05,
+     "e": "Along the axis nothing pushes the proton: $6.0\\times10^5\\times0.342 = 2.05\\times10^5\\ \\text{m s}^{-1}$. It stays in the tube for $\\dfrac{1.2}{2.05\\times10^5} = 5.85\\ \\mu\\text{s}$. One turn takes $T = \\dfrac{2\\pi m}{qB} = 1.64\\ \\mu\\text{s}$. So it makes $\\dfrac{5.85}{1.64} = 3.6$ turns."
+    },
+    {
+     "t": "Two long solenoids have the same axis, one inside the other. The inner one has $1000$ turns per metre and carries $2.0\\ \\text{A}$. The outer one has $1500$ turns per metre. Its current is chosen so that the field <b>inside the inner coil</b> is zero. How strong is the field in the space <b>between</b> the two coils, in millitesla? Give two decimal places.",
+     "n": 2.51,
+     "u": "mT",
+     "k": "4*math.pi*1e-7*1500*(1000*2.0/1500)*1000",
+     "tol": 0.01,
+     "e": "Inside the inner coil both fields are present. They cancel if $n_1I_1 = n_2I_2$ with opposite currents, so each has the size $\\mu_0\\times2000$. Between the coils we are <b>outside</b> the inner one, whose field is zero there. Only the outer coil is left: $B = 4\\pi\\times10^{-7}\\times2000 = 2.51\\times10^{-3}\\ \\text{T}$."
+    },
+    {
+     "t": "Two long insulated wires cross at right angles in the plane of the page, with the currents shown. At the point P the field is zero. P is $12\\ \\text{cm}$ to the right of the vertical wire. How far above the horizontal wire is it, in centimetres?",
+     "img": "assets/img/class12/physics/4/test_cross.svg",
+     "alt": "A horizontal wire with 6 amperes to the right and a vertical wire with 8 amperes upwards. The point P lies above the horizontal wire and 12 cm to the right of the vertical one",
+     "n": 9,
+     "u": "cm",
+     "k": "12*6/8",
+     "e": "At P the $6\\ \\text{A}$ current (to the right) makes a field out of the page, the $8\\ \\text{A}$ current (upwards) one into the page. They cancel if $\\dfrac6y = \\dfrac8{12}$, so $y = 9\\ \\text{cm}$. The weaker current must be closer."
+    },
+    {
+     "t": "A long straight conductor has a radius of $6.0\\ \\text{mm}$. Its current is spread evenly over the cross-section. At a depth of $2.0\\ \\text{mm}$ below the surface the field has a certain strength. At which height above the surface is it just as strong, in millimetres?",
+     "n": 3,
+     "u": "mm",
+     "k": "6.0**2/(6.0-2.0)-6.0",
+     "e": "The depth of $2.0\\ \\text{mm}$ means $r = 4.0\\ \\text{mm}$ from the axis. Inside $B\\propto\\dfrac{r}{a^2}$, outside $B\\propto\\dfrac1x$. Equal: $\\dfrac{4.0}{36} = \\dfrac1x$, so $x = 9.0\\ \\text{mm}$ from the axis. That's $3.0\\ \\text{mm}$ above the surface."
+    },
+    {
+     "t": "Steady currents flow in some wires. You walk once round a closed path and add up $\\vec B\\cdot\\mathrm d\\vec l$. Which statements are right? Tick all.",
+     "o": [
+      "The sum can be zero although $\\vec B$ isn't zero at any point of the path",
+      "A wire outside the path does change $\\vec B$ on the path, but not the sum",
+      "If the sum is zero, no current passes through the path",
+      "If you know the sum for a path, you always know $\\vec B$ at each of its points"
+     ],
+     "m": 2,
+     "e": "The sum counts only the <b>total</b> current through the path. An outside wire changes $\\vec B$ at each point, but its parts add up to zero over a full round. So the sum can be zero with a field everywhere. It is also zero if two opposite currents pass through. To get $\\vec B$ itself from the sum you need symmetry."
+    },
+    {
+     "t": "A galvanometer with $40\\ \\Omega$ has a shunt of $10\\ \\Omega$. In a line whose current is kept constant it shows $27$ divisions. Now a second shunt of $10\\ \\Omega$ is put in parallel to the first one. How many divisions does it show?",
+     "n": 15,
+     "u": "divisions",
+     "k": "27*(5/45)/(10/50)",
+     "e": "The coil gets the part $\\dfrac{r_s}{R_G+r_s}$ of the current. At first $\\dfrac{10}{50} = \\dfrac15$. Two shunts in parallel make $5\\ \\Omega$: $\\dfrac{5}{45} = \\dfrac19$. So the reading is $27\\times\\dfrac{1/9}{1/5} = 15$ divisions. It isn't halved, since the galvanometer's resistance takes part."
+    },
+    {
+     "t": "A straight rod $30\\ \\text{cm}$ long hangs level on two equal springs, each with $15\\ \\text{N m}^{-1}$. A field of $0.40\\ \\text{T}$ is horizontal and at right angles to the rod. The rod carries $5.0\\ \\text{A}$. By how many centimetres does its position at rest change if the current is <b>reversed</b>?",
+     "n": 4,
+     "u": "cm",
+     "k": "2*5.0*0.30*0.40/(2*15)*100",
+     "e": "The magnetic force $F = IlB = 5.0\\times0.30\\times0.40 = 0.60\\ \\text{N}$ points up or down. Reversing the current changes it by $2F = 1.2\\ \\text{N}$. The two springs together have $30\\ \\text{N m}^{-1}$. So the rod moves by $\\dfrac{1.2}{30} = 0.040\\ \\text{m}$. The weight doesn't matter for the <b>change</b>."
+    },
+    {
+     "t": "Two equal flat coils stand on a common axis, $16\\ \\text{cm}$ apart. Their radius is $6.0\\ \\text{cm}$. The same current flows through both in the same sense. The field on the axis halfway between them is what percentage of the field that <b>one</b> coil alone makes at its own centre? Give one decimal place.",
+     "n": 43.2,
+     "u": "%",
+     "k": "2*(6.0/(6.0**2+8.0**2)**0.5)**3*100",
+     "tol": 0.1,
+     "e": "The midpoint is $8.0\\ \\text{cm}$ from each coil. For one coil $\\dfrac{B}{B_0} = \\dfrac{R^3}{(R^2+x^2)^{3/2}} = \\left(\\dfrac{6.0}{10}\\right)^3 = 0.216$. Both fields point the same way: $2\\times0.216 = 0.432$, that is $43.2\\ \\%$."
+    },
+    {
+     "t": "Lightning strikes a hollow metal pipe, and for a moment a huge current runs along its wall. Afterwards the pipe is found <b>crushed inwards</b>. Why?",
+     "o": [
+      "All parts of the wall carry current in the same direction, so they attract each other",
+      "The heat makes the air in the pipe escape, and the outside air presses it together",
+      "The field inside the pipe pulls the wall towards the axis",
+      "The charges in the wall repel each other"
+     ],
+     "e": "Think of the wall as many thin wires side by side, all with the current in the <b>same</b> direction. Parallel currents attract, so each strip is pulled towards the others, that is inwards. The field in the hollow space is zero (Ampere's law: no current inside), so nothing in there pulls. Charges that repel would push the wall outwards."
+    }
+   ]
+  },
+  {
+   "q": [
+    {
+     "t": "A square region with sides of $10\\ \\text{cm}$ has a uniform field into the page. Protons with different speeds enter in the middle of the left side, at right angles to it. Some of them leave through the <b>top</b> side. What is the ratio of the largest to the smallest speed for which this happens?",
+     "img": "assets/img/class12/physics/4/test_square.svg",
+     "alt": "A square with sides of 10 cm and a field into the page. A positive charge comes in from the left, 5 cm above the lower side",
+     "n": 5,
+     "k": "((100+25)/10)/(5/2)",
+     "e": "The path bends up, with the centre straight above the entrance, on the line of the left side. <b>Smallest circle:</b> it must reach the height of $5\\ \\text{cm}$ above the entrance before it returns to the left side, so $2r = 5\\ \\text{cm}$, $r = 2.5\\ \\text{cm}$. <b>Largest circle:</b> it passes through the upper right corner: $10^2+(r-5)^2 = r^2$, so $r = 12.5\\ \\text{cm}$. The speed goes with $r$: ratio $\\dfrac{12.5}{2.5} = 5$."
+    },
+    {
+     "t": "Ions that carry one charge $e$ start from rest, pass the same voltage, enter a uniform field at right angles through a slit and run through half a circle onto a film. Ions with the mass $20\\ \\text{u}$ hit the film $12.00\\ \\text{cm}$ from the slit. A second spot, from ions with the same charge, lies $5.9\\ \\text{mm}$ farther away. What is the mass of these ions, in $\\text{u}$? Round to a whole number.",
+     "n": 22,
+     "u": "u",
+     "k": "20*(12.59/12.00)**2",
+     "tol": 0.1,
+     "e": "From $qV = \\tfrac12mv^2$ and $r = \\dfrac{mv}{qB}$ we get $r = \\dfrac1B\\sqrt{\\dfrac{2mV}{q}}$, so $m\\propto r^2$. The distance on the film is $2r$, in the same proportion: $m = 20\\times\\left(\\dfrac{12.59}{12.00}\\right)^2 = 22.0\\ \\text{u}$. (These are the two common kinds of neon.)"
+    },
+    {
+     "t": "A triangle of wire with equal sides of $12\\ \\text{cm}$ carries $3.0\\ \\text{A}$ anticlockwise. In the same plane, round the same centre, there's a circular loop with a radius of $5.0\\ \\text{cm}$ and a clockwise current. How large must this current be, in amperes, so that the field at the centre is zero? Give two decimal places.",
+     "img": "assets/img/class12/physics/4/test_tri.svg",
+     "alt": "A triangle of wire with sides of 12 cm and an anticlockwise current of 3 amperes, and a circular loop of radius 5 cm round the same centre with a clockwise current",
+     "n": 3.58,
+     "u": "A",
+     "k": "3*3.0*2*math.sin(math.pi/3)/(0.12/(2*3**0.5))*2*0.050/(4*math.pi)",
+     "tol": 0.01,
+     "e": "<b>Triangle:</b> each side is $d = \\dfrac{12}{2\\sqrt3} = 3.46\\ \\text{cm}$ from the centre, and its ends are seen at $60^\\circ$ on both sides. $B = 3\\times10^{-7}\\times\\dfrac{3.0}{0.0346}\\times2\\sin60^\\circ = 4.5\\times10^{-5}\\ \\text{T}$. <b>Circle:</b> $\\dfrac{\\mu_0I}{2R} = 4.5\\times10^{-5}\\ \\text{T}$ gives $I = \\dfrac{2\\times0.050\\times4.5\\times10^{-5}}{4\\pi\\times10^{-7}} = 3.58\\ \\text{A}$."
+    },
+    {
+     "t": "A long wire carries a current. A straight rod with another current lies in the same plane, at right angles to the wire. Its ends are $5.0\\ \\text{cm}$ and $15\\ \\text{cm}$ from the wire. The rod is to be cut into two pieces that feel <b>equal</b> forces from the wire. At which distance from the wire is the cut? Answer in centimetres, one decimal place.",
+     "n": 8.7,
+     "u": "cm",
+     "k": "(5.0*15)**0.5",
+     "tol": 0.05,
+     "e": "The field falls as $\\dfrac1x$, so the force on a piece from $a$ to $b$ is $\\dfrac{\\mu_0I_1I_2}{2\\pi}\\displaystyle\\int_a^b\\frac{\\mathrm dx}{x}\\propto\\ln\\dfrac ba$. Equal forces: $\\ln\\dfrac{x}{5.0} = \\ln\\dfrac{15}{x}$, so $x^2 = 75$ and $x = 8.7\\ \\text{cm}$. It lies closer to the wire than the middle, $10\\ \\text{cm}$, since the near part is in the stronger field."
+    },
+    {
+     "t": "A galvanometer with $100\\ \\Omega$ is in series with a resistor of $200\\ \\Omega$ and a cell without internal resistance. It shows $33$ divisions. Now $25\\ \\Omega$ are put in parallel to the galvanometer. How many divisions does it show?",
+     "n": 9,
+     "u": "divisions",
+     "k": "33*(300/220)*(25/125)",
+     "e": "With the shunt the galvanometer and the $25\\ \\Omega$ make $\\dfrac{100\\times25}{125} = 20\\ \\Omega$. The whole circuit falls from $300\\ \\Omega$ to $220\\ \\Omega$, so the main current <b>grows</b> by the factor $\\dfrac{300}{220}$. The galvanometer gets $\\dfrac{25}{125} = \\dfrac15$ of it: $33\\times\\dfrac{300}{220}\\times\\dfrac15 = 9$. If you forget that the main current grows, you get $6.6$."
+    },
+    {
+     "t": "In a chamber filled with gas a charged particle runs in a plane at right angles to a uniform field. Collisions with the gas make it slower and slower. (Its speed is far below that of light, and its charge stays the same.) Which are true? Tick all.",
+     "o": [
+      "Its path is a curve that gets tighter and tighter",
+      "The time for one turn stays the same",
+      "The magnetic force on it gets weaker",
+      "The magnetic field takes energy from it"
+     ],
+     "m": 3,
+     "e": "$r = \\dfrac{mv}{qB}$ shrinks with the speed, so the path winds inwards. $T = \\dfrac{2\\pi m}{qB}$ doesn't contain the speed: it stays the same. The force $qvB$ falls with $v$. But this force is at right angles to the velocity and does no work. The <b>gas</b> takes the energy."
+    },
+    {
+     "t": "A loop with a current can turn freely in a uniform field. It is let go from rest with its magnetic moment at $60^\\circ$ to the field. At which angle to the field has it reached <b>half</b> of its largest angular speed for the first time? Give one decimal place, in degrees.",
+     "n": 51.3,
+     "u": "°",
+     "k": "math.degrees(math.acos(0.5+0.25*0.5))",
+     "tol": 0.1,
+     "e": "The kinetic energy at the angle $\\theta$ is $MB(\\cos\\theta-\\cos60^\\circ)$. It is largest at $\\theta = 0$: $0.5\\,MB$. Half the angular speed means a <b>quarter</b> of the energy: $\\cos\\theta-0.5 = 0.125$. So $\\cos\\theta = 0.625$ and $\\theta = 51.3^\\circ$."
+    },
+    {
+     "t": "A long vertical wire carries a steady current. A compass is moved round it on a circle with the radius $8.0\\ \\text{cm}$. Only at the point exactly <b>west</b> of the wire does its needle point in no particular direction. The horizontal field of the earth is $3.0\\times10^{-5}\\ \\text{T}$, to the north. What is the current?",
+     "o": [
+      "$12\\ \\text{A}$, upwards",
+      "$12\\ \\text{A}$, downwards",
+      "$6\\ \\text{A}$, upwards",
+      "$24\\ \\text{A}$, downwards"
+     ],
+     "e": "At this point the field of the wire must cancel that of the earth, so it is $3.0\\times10^{-5}\\ \\text{T}$ to the <b>south</b>. Size: $I = \\dfrac{Br}{2\\times10^{-7}} = \\dfrac{3.0\\times10^{-5}\\times0.080}{2\\times10^{-7}} = 12\\ \\text{A}$. Direction: for an upward current the field runs anticlockwise when seen from above, and west of the wire this is southwards. So the current flows <b>up</b>."
+    },
+    {
+     "t": "The graph shows the field of a long straight <b>pipe</b> that carries a current along its length, spread evenly over its metal. $r$ is the distance from the axis. How large is the current per area in the metal, in $\\text{A mm}^{-2}$? Give two decimal places.",
+     "img": "assets/img/class12/physics/4/test_pipe.svg",
+     "alt": "Graph of the field against r: zero up to 3 mm, then rising to 0.80 millitesla at 5 mm, then falling",
+     "n": 0.4,
+     "u": "A/mm²",
+     "k": "0.80e-3*0.005/2e-7/(math.pi*(25-9))",
+     "tol": 0.005,
+     "e": "The field starts at $r = 3\\ \\text{mm}$: this is the inner radius. It is largest at $5\\ \\text{mm}$, the outer radius. There the whole current is inside the circle: $I = \\dfrac{2\\pi rB}{\\mu_0} = \\dfrac{0.0050\\times0.80\\times10^{-3}}{2\\times10^{-7}} = 20\\ \\text{A}$. The metal has the area $\\pi(5^2-3^2) = 50.3\\ \\text{mm}^2$. So $j = \\dfrac{20}{50.3} = 0.40\\ \\text{A mm}^{-2}$."
+    },
+    {
+     "t": "A rod of $0.25\\ \\text{kg}$ lies across two level rails, $20\\ \\text{cm}$ apart, in a vertical field of $1.5\\ \\text{T}$. A constant current of $10\\ \\text{A}$ through the rod pushes it from rest over $2.0\\ \\text{m}$. Then the current is reversed, with the same size. How much farther does the rod slide before it stops for a moment? The coefficient of friction is $0.20$, $g = 10\\ \\text{m s}^{-2}$. Answer in metres, two decimal places.",
+     "n": 1.43,
+     "u": "m",
+     "k": "(3.0-0.5)*2.0/(3.0+0.5)",
+     "tol": 0.01,
+     "e": "Magnetic force: $IlB = 10\\times0.20\\times1.5 = 3.0\\ \\text{N}$. It is horizontal, so it doesn't change the normal force. Friction: $0.20\\times2.5 = 0.50\\ \\text{N}$, always against the motion. <b>First part:</b> kinetic energy $(3.0-0.50)\\times2.0 = 5.0\\ \\text{J}$. <b>Second part:</b> now both forces brake: $(3.0+0.50)\\,s = 5.0$, so $s = 1.43\\ \\text{m}$."
+    }
+   ]
+  },
+  {
+   "q": [
+    {
+     "t": "<b>(Advanced)</b> Behind the pump the channel leads into a pipe, whose open end lies $3.0\\ \\text{cm}$ higher than the surface in the tank. The mercury is to leave this end at a steady $0.80\\ \\text{m s}^{-1}$. Which current does the pump need, in amperes? Round to a whole number.",
+     "p": "A pump without moving parts drives mercury through a level channel. The channel is $4.0\\ \\text{cm}$ wide and $2.5\\ \\text{cm}$ high. On a length of $10\\ \\text{cm}$ its two side walls are metal plates. A current flows from one plate to the other, straight across the mercury. A uniform field of $0.50\\ \\text{T}$ points down through this part of the channel. The mercury comes from a wide open tank, whose surface is level with the top of the channel. Mercury: density $13\\,600\\ \\text{kg m}^{-3}$, resistivity $9.6\\times10^{-7}\\ \\Omega\\,\\text{m}$. Take $g = 9.8\\ \\text{m s}^{-2}$ and leave out friction.",
+     "pn": 3,
+     "pimg": "assets/img/class12/physics/4/test_pump.svg",
+     "palt": "A piece of a channel, 10 cm long, 4 cm wide and 2.5 cm high. The current I runs across it, the field B points down, the mercury flows along the channel",
+     "n": 418,
+     "u": "A",
+     "k": "(13600*9.8*0.030+0.5*13600*0.80**2)*0.025/0.50",
+     "e": "<b>What the pump must add:</b> in the tank the mercury is at rest, at the pressure of the air. At the open end the pressure is the same, but the mercury is higher and moves. Bernoulli, with the pressure $\\Delta p$ of the pump: $\\Delta p = \\rho gh+\\tfrac12\\rho v^2 = 3998+4352 = 8350\\ \\text{Pa}$. <b>What the pump gives:</b> the force $F = IlB$ with $l = 4.0\\ \\text{cm}$, the way of the current across the channel. It acts on the cross-section $4.0\\ \\text{cm}\\times2.5\\ \\text{cm}$. The width cancels: $\\Delta p = \\dfrac{IB}{0.025\\ \\text{m}}$. <b>Together:</b> $I = \\dfrac{8350\\times0.025}{0.50} = 418\\ \\text{A}$.",
+     "tol": 2
+    },
+    {
+     "t": "<b>(Advanced)</b> Now a tall vertical pipe, open at the top, is joined on behind the pump. The plates are kept at a fixed voltage of $12\\ \\text{mV}$. The mercury rises and comes to rest. How high does it stand above the surface in the tank, in centimetres? Give one decimal place. (The resistance is that of the mercury between the plates.)",
+     "n": 11.7,
+     "u": "cm",
+     "k": "(0.012/(9.6e-7*0.040/(0.10*0.025)))*0.50/0.025/(13600*9.8)*100",
+     "tol": 0.1,
+     "e": "<b>Resistance:</b> the current runs $4.0\\ \\text{cm}$ far through an area of $0.10\\times0.025 = 2.5\\times10^{-3}\\ \\text{m}^2$. $R = \\dfrac{9.6\\times10^{-7}\\times0.040}{2.5\\times10^{-3}} = 1.54\\times10^{-5}\\ \\Omega$. <b>Current</b> through the mercury at rest: $I = \\dfrac{0.012}{1.54\\times10^{-5}} = 781\\ \\text{A}$. <b>Pressure:</b> $\\Delta p = \\dfrac{IB}{0.025} = 1.56\\times10^4\\ \\text{Pa}$. <b>Balance</b> with the column: $h = \\dfrac{\\Delta p}{\\rho g} = \\dfrac{1.56\\times10^4}{13\\,600\\times9.8} = 0.117\\ \\text{m}$. The thickness of the pipe doesn't matter."
+    },
+    {
+     "t": "<b>(Advanced)</b> In another use a current of $200\\ \\text{A}$ flows, and the mercury moves through the pump at a steady $2.0\\ \\text{m s}^{-1}$. The electric energy that the pump takes up becomes heat in the mercury between the plates and mechanical work on the flow. What percentage becomes mechanical work? Give one decimal place.",
+     "n": 92.9,
+     "u": "%",
+     "k": "100*(4.0*2.0)/(4.0*2.0+200**2*9.6e-7*0.040/(0.025*0.10))",
+     "tol": 0.1,
+     "e": "<b>Work per second:</b> $F = IlB = 200\\times0.040\\times0.50 = 4.0\\ \\text{N}$, so $Fv = 4.0\\times2.0 = 8.0\\ \\text{W}$. <b>Heat per second:</b> the current flows $4.0\\ \\text{cm}$ far through an area of $0.10\\times0.025 = 2.5\\times10^{-3}\\ \\text{m}^2$. $R = \\dfrac{9.6\\times10^{-7}\\times0.040}{2.5\\times10^{-3}} = 1.54\\times10^{-5}\\ \\Omega$, so $I^2R = 0.61\\ \\text{W}$. Share: $\\dfrac{8.0}{8.0+0.61} = 92.9\\ \\%$. The magnetic force itself does no work on the charges. The battery supplies all of it, by pushing the current against the sideways drift."
+    },
+    {
+     "t": "<b>(Advanced)</b> A small loop with a constant current is near a long straight wire with a constant current. It is so small that only its magnetic moment $\\vec M$ counts. Which are true? Tick all.",
+     "o": [
+      "If the wire lies in the plane of the loop, there is no torque on the loop",
+      "If $\\vec M$ points along the field of the wire, the loop is pulled towards the wire",
+      "If $\\vec M$ points against the field of the wire, the loop is pushed away, and a small twist makes it turn over",
+      "If the distance is doubled, the force on the loop falls to one half"
+     ],
+     "m": 3,
+     "e": "The field of the wire runs in circles, so it is at right angles to every plane through the wire. <b>Wire in the plane of the loop:</b> then $\\vec M$ is parallel to $\\vec B$, or opposite, and $\\vec M\\times\\vec B = 0$. <b>Along or against the field:</b> $U = -\\vec M\\cdot\\vec B$. Along the field the energy falls where $B$ is <b>stronger</b>, so the loop is pulled in. Against the field it is pushed out, and this position is unstable. <b>Twice the distance:</b> $U\\propto\\dfrac1x$, so the force goes with its slope, $\\dfrac1{x^2}$: it falls to a <b>quarter</b>. (The near and the far side pull in opposite directions, and only the difference is left.)"
+    },
+    {
+     "t": "<b>(Advanced)</b> Electrons ($m = 9.1\\times10^{-31}\\ \\text{kg}$) are accelerated by $1000\\ \\text{V}$ and enter a long solenoid on its axis, all with small but different angles to it. The coil has $1000$ turns per metre. A screen stands inside, $40\\ \\text{cm}$ from the entrance. The current is slowly turned up from zero. At a certain current the beam comes together in a sharp point on the screen, then it spreads again. At which current is it sharp for the <b>second</b> time, in amperes? Give two decimal places.",
+     "n": 2.67,
+     "u": "A",
+     "k": "2*2*math.pi*9.1e-31*(2*1.6e-19*1000/9.1e-31)**0.5/(1.6e-19*0.40)/(4*math.pi*1e-7*1000)",
+     "tol": 0.01,
+     "e": "<b>Speed:</b> $\\tfrac12mv^2 = eV$ gives $v = 1.88\\times10^7\\ \\text{m s}^{-1}$. For small angles all move along the axis with nearly this speed. <b>Helix:</b> all electrons are back on the axis after each full turn, whatever their angle. For the second focus they must make <b>two</b> turns on the way: $2\\,\\dfrac{2\\pi m}{eB}\\,v = 0.40\\ \\text{m}$, so $B = 3.35\\times10^{-3}\\ \\text{T}$. <b>Solenoid:</b> $I = \\dfrac{B}{\\mu_0n} = 2.67\\ \\text{A}$."
+    },
+    {
+     "t": "<b>(Advanced)</b> The coil of a galvanometer is <b>square</b>, and the resistance is only that of its copper wire. Each change starts from the same first coil, and what isn't named stays the same. Match each change with the factors for the current sensitivity and for the voltage sensitivity.<br>(P) the same piece of wire, wound again into a smaller square with twice as many turns<br>(Q) twice as many turns of the same size, made from the same <b>mass</b> of copper<br>(R) sides of the square and diameter of the wire both twice as large, same number of turns<br>(S) half as many turns, and a spring that is twice as stiff<br>(1) $2$ and $\\tfrac12$ (2) $\\tfrac14$ and $\\tfrac12$ (3) $4$ and $8$ (4) $\\tfrac12$ and $\\tfrac12$",
+     "o": [
+      "P–4, Q–1, R–3, S–2",
+      "P–1, Q–4, R–3, S–2",
+      "P–4, Q–3, R–1, S–2",
+      "P–2, Q–1, R–3, S–4"
+     ],
+     "e": "Current sensitivity $\\dfrac{NAB}{k}$; for the voltage sensitivity divide by the resistance of the wire, $\\dfrac{\\rho\\times\\text{length}}{\\text{cross-section}}$. <b>P:</b> with twice the turns each side is half as long, so $A$ falls to $\\tfrac14$ and $NA$ to $\\tfrac12$. The wire is the same, so is its resistance: $\\tfrac12$ and $\\tfrac12$. <b>Q:</b> $NA$ doubles. The wire is twice as long, and with the same mass its cross-section is half as large: $4$ times the resistance. $2$ and $\\tfrac24 = \\tfrac12$. <b>R:</b> $A$ is $4$ times as large. The wire is twice as long with $4$ times the cross-section: half the resistance. $4$ and $8$. <b>S:</b> $\\dfrac Nk$ falls to $\\tfrac14$, and the resistance to half: $\\tfrac14$ and $\\tfrac12$."
+    },
+    {
+     "t": "<b>(Advanced)</b> A straight rod of $20\\ \\text{g}$ hangs level on two light, soft wires, each $40\\ \\text{cm}$ long. A part of it, $20\\ \\text{cm}$ long, is in a vertical field of $0.50\\ \\text{T}$. A capacitor of $2000\\ \\mu\\text{F}$, charged to $200\\ \\text{V}$, is discharged completely through the rod. This is over before the rod has moved noticeably. Through which angle does the rod swing out? $g = 10\\ \\text{m s}^{-2}$. Answer in degrees.",
+     "n": 60,
+     "u": "°",
+     "k": "math.degrees(math.acos(1-((2000e-6*200*0.50*0.20)/0.020)**2/(2*10*0.40)))",
+     "tol": 0.5,
+     "e": "<b>Kick:</b> $\\displaystyle\\int F\\,\\mathrm dt = lB\\int I\\,\\mathrm dt = lBq$. It doesn't matter how the current changes with time. $q = CV = 0.40\\ \\text{C}$, so $mv = 0.20\\times0.50\\times0.40 = 0.040\\ \\text{N s}$ and $v = 2.0\\ \\text{m s}^{-1}$, sideways. <b>Swing:</b> $h = \\dfrac{v^2}{2g} = 0.20\\ \\text{m}$. With $h = L(1-\\cos\\theta)$: $\\cos\\theta = 1-\\dfrac{0.20}{0.40} = 0.5$, so $\\theta = 60^\\circ$. Of the $40\\ \\text{J}$ in the capacitor only $0.04\\ \\text{J}$ became motion."
+    },
+    {
+     "t": "<b>(Advanced)</b> Two strips of field lie side by side, each $5.0\\ \\text{cm}$ wide and with $0.30\\ \\text{T}$. In the first one the field points into the page, in the second one out of the page. A proton ($1.67\\times10^{-27}\\ \\text{kg}$) comes in at right angles to the edges and leaves in its old direction, but shifted sideways by $2.0\\ \\text{cm}$. What is its speed, in $10^6\\ \\text{m s}^{-1}$? Give two decimal places.",
+     "img": "assets/img/class12/physics/4/test_chicane.svg",
+     "alt": "Two strips of field, each 5.0 cm wide, the first with crosses, the second with dots. The path of a positive charge bends up in the first and back in the second. It leaves 2.0 cm higher",
+     "n": 3.74,
+     "u": "× 10⁶ m/s",
+     "k": "1.6e-19*0.30*0.13/1.67e-27/1e6",
+     "tol": 0.01,
+     "e": "In both strips the radius $r$ is the same, and the second arc undoes the turn of the first one. So each strip shifts the proton by half, $1.0\\ \\text{cm}$. <b>Triangle in the first strip:</b> the centre lies at the distance $r$ straight above the entrance, so $r^2 = 5.0^2+(r-1.0)^2$. This gives $2r = 26$, $r = 13\\ \\text{cm}$. <b>Speed:</b> $v = \\dfrac{qBr}{m} = \\dfrac{1.6\\times10^{-19}\\times0.30\\times0.13}{1.67\\times10^{-27}} = 3.74\\times10^6\\ \\text{m s}^{-1}$."
+    },
+    {
+     "t": "<b>(Advanced)</b> A long straight wire carries $10\\ \\text{A}$ out of the page. It passes through the rectangle ABCD, $2\\ \\text{cm}$ from the side DA and midway between the two long sides. How large is the sum of $\\vec B\\cdot\\mathrm d\\vec l$ along the side AB <b>alone</b>? Answer in $10^{-6}\\ \\text{T m}$, two decimal places.",
+     "img": "assets/img/class12/physics/4/test_path.svg",
+     "alt": "A dashed rectangle ABCD, 10 cm long and 4 cm high, run through anticlockwise. A wire with 10 amperes out of the page passes through it, 2 cm from the left side DA",
+     "n": 4.22,
+     "u": "× 10⁻⁶ T m",
+     "k": "4*math.pi*1e-7*10*(2*math.pi-math.pi/2-2*math.atan(2/8))/2/(2*math.pi)*1e6",
+     "tol": 0.02,
+     "e": "A step at the distance $r$ that turns by $\\mathrm d\\varphi$ round the wire adds $\\dfrac{\\mu_0I}{2\\pi r}\\,r\\,\\mathrm d\\varphi = \\dfrac{\\mu_0I}{2\\pi}\\,\\mathrm d\\varphi$. So each side gets its share by the <b>angle</b> at which it is seen from the wire. DA: $2\\arctan\\dfrac22 = 90^\\circ$. BC, $8\\ \\text{cm}$ away: $2\\arctan\\dfrac28 = 28.1^\\circ$. AB and CD share the rest equally: $\\dfrac{360-90-28.1}{2} = 121^\\circ$. Sum along AB: $\\dfrac{121}{360}\\,\\mu_0I = 0.336\\times12.57\\times10^{-6} = 4.22\\times10^{-6}\\ \\text{T m}$."
+    },
+    {
+     "t": "<b>(Advanced)</b> A proton starts from rest at a positive plate. The electric field $E$ is at right angles to the plate, the magnetic field $B$ is parallel to it. The proton rises to a greatest height and comes back to rest at the plate. One thing is changed at a time. Which are true? Tick all.",
+     "o": [
+      "With half the magnetic field it rises $4$ times as high",
+      "With twice the electric field its largest speed is doubled",
+      "A deuteron (same charge, twice the mass) rises twice as high and reaches the same largest speed",
+      "With twice the electric field the time from rest to rest is halved"
+     ],
+     "m": 3,
+     "e": "The motion is a steady drift with $\\dfrac EB$ plus a circle with the same speed. <b>Height:</b> $2r = \\dfrac{2mE}{qB^2}$. Half of $B$: $4$ times as high. Twice the mass: twice as high. <b>Largest speed:</b> $\\dfrac{2E}{B}$, at the top. It goes with $E$ and doesn't contain the mass. <b>Time:</b> one turn of the circle, $\\dfrac{2\\pi m}{qB}$. It doesn't depend on $E$: the proton goes higher, but also faster."
+    }
+   ]
+  }
+ ]
+}

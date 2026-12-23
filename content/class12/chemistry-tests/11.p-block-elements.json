@@ -1,0 +1,398 @@
+{
+ "title": "11. p-Block Elements",
+ "tests": [
+  {
+   "q": [
+    {
+     "t": "Thallium metal reacts slowly with dilute hydrochloric acid, without air. Which chloride forms?",
+     "o": [
+      "$\\ce{TlCl}$",
+      "$\\ce{TlCl2}$",
+      "$\\ce{TlCl3}$",
+      "$\\ce{TlCl4}$"
+     ],
+     "e": "At the bottom of group 13 the 6s pair is <b>inert</b>, so +1 is the stable state. $\\ce{TlCl3}$ would be a strong oxidising agent. Hydrogen ions are far too weak to take three electrons from thallium."
+    },
+    {
+     "t": "A stage show lets 2.20 kg of dry ice turn into gas. How many litres of gas is this at STP (22.7 L/mol)? ($\\ce{CO2}$: 44.0 g/mol)",
+     "n": 1135,
+     "k": "2200/44.0*22.7",
+     "e": "$\\frac{2200}{44.0} = 50.0\\ \\text{mol}$, and $50.0\\times22.7 = 1135\\ \\text{L}$. That is why dry ice must never be kept in a closed bottle.",
+     "u": "L",
+     "tol": 10
+    },
+    {
+     "t": "One mole of an acid $\\ce{H3PO_x}$ can react with exactly two moles of NaOH. How many hydrogen atoms sit directly on phosphorus?",
+     "o": [
+      "One",
+      "None",
+      "Two",
+      "Three"
+     ],
+     "e": "Only H on oxygen is acidic. Two of the three H react, so two are in OH groups. The third is bound to P. The acid is $\\ce{H3PO3}$."
+    },
+    {
+     "t": "A gas is led over moist blue and moist red litmus paper. Neither paper changes. Which gas can it be?",
+     "o": [
+      "$\\ce{N2O}$",
+      "$\\ce{SO2}$",
+      "$\\ce{NH3}$",
+      "$\\ce{Cl2}$"
+     ],
+     "e": "$\\ce{N2O}$ is a <b>neutral</b> oxide. $\\ce{SO2}$ turns blue litmus red, $\\ce{NH3}$ turns red litmus blue, and moist chlorine bleaches both."
+    },
+    {
+     "t": "In which molecule does the central atom carry the most lone pairs?",
+     "o": [
+      "$\\ce{XeF2}$",
+      "$\\ce{ClF3}$",
+      "$\\ce{SF4}$",
+      "$\\ce{PCl3}$"
+     ],
+     "e": "Take the outer electrons, subtract one for each bond, halve the rest. Xe: $\\frac{8-2}{2} = 3$. Cl: $\\frac{7-3}{2} = 2$. S: $\\frac{6-4}{2} = 1$. P: $\\frac{5-3}{2} = 1$."
+    },
+    {
+     "t": "Why is white phosphorus kept under water?",
+     "o": [
+      "Water keeps the air away, and white phosphorus doesn't react with it",
+      "Water turns it slowly into the safe red form",
+      "It dissolves, and the solution can't burn",
+      "Water takes away the heat of its radioactive decay"
+     ],
+     "e": "White phosphorus catches fire in air at about 303 K. It neither dissolves in water nor reacts with it, so water is a good blanket. (It would dissolve in $\\ce{CS2}$.)"
+    },
+    {
+     "t": "One red petal is bleached with moist $\\ce{SO2}$, another with moist $\\ce{Cl2}$. After some days in air the first one is reddish again, the second still white. Why?",
+     "o": [
+      "$\\ce{SO2}$ reduces the dye, and air can oxidise it back. $\\ce{Cl2}$ destroys it by oxidation",
+      "$\\ce{SO2}$ oxidises the dye, and air can reduce it back. $\\ce{Cl2}$ destroys it by reduction",
+      "$\\ce{SO2}$ only covers the dye with sulphur, which falls off",
+      "$\\ce{Cl2}$ is the stronger acid, so its effect lasts longer"
+     ],
+     "e": "$\\ce{SO2}$ gives electrons. Oxygen of the air takes them back, and the colour returns. Chlorine gives HOCl with water, which oxidises the dye for good."
+    },
+    {
+     "t": "Tick <b>all</b> the correct statements.",
+     "o": [
+      "Each carbon atom in graphite has three carbon neighbours, in diamond four",
+      "Diamond gives slightly more heat than graphite when one mole of each burns",
+      "A crystal of graphite conducts equally well in all directions",
+      "Diamond is the most stable form of carbon at room conditions"
+     ],
+     "e": "Graphite ($sp^2$) has three neighbours, diamond ($sp^3$) four. Graphite is the more stable form, so diamond starts 1.9 kJ/mol higher and gives that much more heat. The free electrons of graphite move along the sheets, not across them.",
+     "m": 2
+    },
+    {
+     "t": "Which solution must <b>not</b> be kept in a glass bottle, although its acid is weak?",
+     "o": [
+      "Hydrofluoric acid",
+      "Boric acid",
+      "Phosphorous acid",
+      "Hypochlorous acid"
+     ],
+     "e": "HF is a weak acid, but Si–F is stronger than Si–O. So it takes the glass apart: $\\ce{SiO2 + 4HF -> SiF4 + 2H2O}$."
+    },
+    {
+     "t": "Boiling points: $\\ce{H2Te}$ 269 K, $\\ce{H2Se}$ 232 K, $\\ce{H2S}$ 213 K. Suppose water had no hydrogen bonds. Where would you expect its boiling point?",
+     "o": [
+      "Below 213 K",
+      "Between 213 K and 232 K",
+      "Near 300 K",
+      "At 373 K, as now"
+     ],
+     "e": "Without hydrogen bonds only dispersion forces count. They get weaker as the molecule gets smaller, so the line goes on falling: below 213 K. The real value, 373 K, shows how much hydrogen bonds do."
+    }
+   ]
+  },
+  {
+   "q": [
+    {
+     "t": "7.20 g of pure $\\ce{C60}$ burns completely to $\\ce{CO2}$ and gives 259 kJ of heat. One mole of graphite gives 393.5 kJ. By how many kJ does $\\ce{C60}$ lie above graphite for each mole of carbon <b>atoms</b>? (C 12.0 g/mol)",
+     "n": 38,
+     "k": "259/(7.20/12.0)-393.5",
+     "e": "$\\frac{7.20}{12.0} = 0.600\\ \\text{mol}$ of carbon atoms. $\\frac{259}{0.600} = 431.7\\ \\text{kJ}$ for each mole. Both forms end as the same $\\ce{CO2}$, so the extra heat is what $\\ce{C60}$ had more at the start: $431.7-393.5 = 38\\ \\text{kJ}$. The bent sheet of the ball is strained.",
+     "u": "kJ/mol",
+     "tol": 1
+    },
+    {
+     "t": "A pool holds $50.0\\ \\text{m}^3$ of water. It should get 2.00 mg of available chlorine in each litre. How many grams of bleaching powder with 40.0 % available chlorine are needed?",
+     "n": 250,
+     "k": "50.0*1000*2.00/1000/0.400",
+     "e": "$50\\,000\\ \\text{L}\\times2.00\\ \\text{mg} = 100\\ \\text{g}$ of available chlorine. $\\frac{100}{0.400} = 250\\ \\text{g}$ of powder.",
+     "u": "g",
+     "tol": 3
+    },
+    {
+     "t": "One mole of each chloride is stirred with plenty of water. Tick <b>all</b> that give exactly <b>three</b> moles of HCl.",
+     "o": [
+      "$\\ce{BCl3}$",
+      "$\\ce{PCl3}$",
+      "$\\ce{NCl3}$",
+      "$\\ce{SiCl4}$"
+     ],
+     "e": "$\\ce{BCl3 + 3H2O -> B(OH)3 + 3HCl}$ and $\\ce{PCl3 + 3H2O -> H3PO3 + 3HCl}$. In $\\ce{NCl3}$ the OH goes to chlorine: it gives $\\ce{NH3}$ and HOCl. $\\ce{SiCl4}$ gives <b>four</b> moles of HCl.",
+     "m": 2
+    },
+    {
+     "t": "Concentrated nitric acid travels in aluminium tanks. A worker wants to clean an empty, rinsed tank with hot sodium hydroxide solution. What is the danger?",
+     "o": [
+      "The alkali dissolves the oxide skin and then the metal, and hydrogen forms",
+      "The alkali makes the oxide skin so thick that the tank cracks",
+      "Aluminium is passive to alkali too, so there is no danger",
+      "Aluminium nitride forms and gives off ammonia"
+     ],
+     "e": "The tank is safe from the acid only because of its <b>oxide skin</b>. This oxide is amphoteric, so NaOH dissolves it. Then $\\ce{2Al + 2NaOH + 6H2O -> 2Na[Al(OH)4] + 3H2}$. The tank gets holes, and the hydrogen can explode."
+    },
+    {
+     "t": "The drawing shows a silicate ion from above: blue triangles are tetrahedra, red circles are oxygen atoms, and the dark dots are silicon atoms, each under an oxygen. What is its formula?",
+     "o": [
+      "$\\ce{Si4O12^8-}$",
+      "$\\ce{Si4O13^10-}$",
+      "$\\ce{Si4O10^4-}$",
+      "$\\ce{Si4O16^16-}$"
+     ],
+     "e": "Each tetrahedron shares two corners, so each Si has $2+\\frac22 = 3$ oxygen atoms: $\\ce{Si4O12}$. Charge: $4\\times4-12\\times2 = -8$. (An open chain of four would be $\\ce{Si4O13^10-}$.)",
+     "img": "assets/img/class12/chemistry/11/t_sil.svg",
+     "alt": "Four triangles joined at their corners to a closed ring. Each triangle has a dark dot under a red circle in its middle. Four red circles are shared by two triangles, four are at the outside"
+    },
+    {
+     "t": "An ozone maker for a water works uses 8.00 kWh of electricity for each kilogram of ozone. For $\\ce{3O2 -> 2O3}$, $\\Delta H = +285.4\\ \\text{kJ}$. What percentage of the electrical energy is stored in the ozone? (O 16.0 g/mol)",
+     "n": 10.3,
+     "k": "100*(1000/48.0/2*285.4)/(8.00*3600)",
+     "e": "One kilogram is $\\frac{1000}{48.0} = 20.83\\ \\text{mol}$. It stores $\\frac{20.83}{2}\\times285.4 = 2973\\ \\text{kJ}$. The machine uses $8.00\\times3600 = 28\\,800\\ \\text{kJ}$. $\\frac{2973}{28\\,800} = 0.103$: 10.3 %. The rest becomes heat, so the machine must be cooled.",
+     "u": "%",
+     "tol": 0.2
+    },
+    {
+     "t": "Solid $\\ce{PCl5}$ consists of $\\ce{[PCl4]+}$ and $\\ce{[PCl6]-}$. Solid $\\ce{PBr5}$ consists of $\\ce{[PBr4]+}$ and $\\ce{Br-}$. What is the best reason for the difference?",
+     "o": [
+      "Six large bromine atoms don't fit round one phosphorus atom",
+      "Bromine is more electronegative than chlorine",
+      "Phosphorus can't reach the state +5 with bromine",
+      "Bromide ions can't exist beside a positive ion"
+     ],
+     "e": "The small phosphorus atom has room for six Cl, but not for six of the larger Br. So the bromide ion stays alone. In both solids phosphorus is +5."
+    },
+    {
+     "t": "How many kilograms of water turn 500 kg of pure oleum, $\\ce{H2S2O7}$ (178 g/mol), into sulphuric acid (98.0 g/mol) of exactly 98.0 % by mass?",
+     "n": 61.8,
+     "k": "500/178*2*98.0/0.980-500",
+     "e": "$\\ce{H2S2O7 + H2O -> 2H2SO4}$. $\\frac{500}{178} = 2.809\\ \\text{kmol}$ gives 5.618 kmol, or 550.6 kg, of $\\ce{H2SO4}$. This is 98.0 % of $\\frac{550.6}{0.980} = 561.8\\ \\text{kg}$ of acid. So 61.8 kg of water: 50.6 kg to react and 11.2 kg to dilute.",
+     "u": "kg",
+     "tol": 0.8
+    },
+    {
+     "t": "Which reaction should run as written? (Think of the stable state of each heavy metal.)",
+     "o": [
+      "$\\ce{Tl^3+ + Sn^2+ -> Tl+ + Sn^4+}$",
+      "$\\ce{Pb^2+ + Sn^4+ -> Pb^4+ + Sn^2+}$",
+      "$\\ce{Tl+ + Sn^4+ -> Tl^3+ + Sn^2+}$",
+      "$\\ce{Pb^2+ + Tl+ -> Pb + Tl^3+}$"
+     ],
+     "e": "Tl prefers +1 and Sn +4. When $\\ce{Tl^3+}$ meets $\\ce{Sn^2+}$, both get what they want. The other three equations either take tin out of its stable state +4 or push thallium up to +3, or both."
+    },
+    {
+     "t": "Air with 21.0 % oxygen and 79.0 % nitrogen by volume is blown through white-hot coke. All the oxygen becomes CO. What is the percentage of CO by volume in the gas that leaves?",
+     "n": 34.7,
+     "k": "100*0.42/(0.42+0.79)",
+     "e": "$\\ce{2C + O2 -> 2CO}$. From 100 L of air: 42.0 L of CO, and 79.0 L of nitrogen stays. $\\frac{42.0}{121.0} = 0.347$: 34.7 %. It is not 21 %, because one $\\ce{O2}$ makes <b>two</b> CO.",
+     "u": "%",
+     "tol": 0.5
+    }
+   ]
+  },
+  {
+   "q": [
+    {
+     "t": "What is $E^\\circ$ of $\\ce{2ClO3- + 12H+ + 10e- -> Cl2 + 6H2O}$?",
+     "n": 1.458,
+     "k": "7.29/5",
+     "e": "The slope from $\\ce{Cl2}$ (0, 0) to $\\ce{ClO3-}$ (5, 7.29): $\\frac{7.29}{5} = 1.458\\ \\text{V}$. Doubling the equation doubles $n$ and $\\Delta G$, but not $E^\\circ$.",
+     "u": "V",
+     "tol": 0.01,
+     "p": "The diagram shows $nE^\\circ$ for chlorine in acid at pH 0. The slope of a line between two points is the $E^\\circ$ of that couple. Values in V: $\\ce{Cl-}$ −1.36, $\\ce{Cl2}$ 0, HOCl 1.63, $\\ce{HClO2}$ 4.93, $\\ce{ClO3-}$ 7.29, $\\ce{ClO4-}$ 9.69.",
+     "pn": 2,
+     "pimg": "assets/img/class12/chemistry/11/t_frost.svg",
+     "palt": "Frost diagram of chlorine: nE in volts against oxidation number. From chloride at minus 1 and minus 1.36 the line rises through chlorine at zero, HOCl at plus 1, HClO2 at plus 3 and chlorate at plus 5 to perchlorate at plus 7 and 9.69"
+    },
+    {
+     "t": "Tick <b>all</b> the species that can disproportionate into $\\ce{Cl2}$ and $\\ce{ClO4-}$ in acid.",
+     "o": [
+      "HOCl",
+      "$\\ce{HClO2}$",
+      "$\\ce{ClO3-}$",
+      "$\\ce{Cl-}$"
+     ],
+     "e": "The line from $\\ce{Cl2}$ (0, 0) to $\\ce{ClO4-}$ (7, 9.69) has the slope 1.384. Its heights are 1.38 at +1, 4.15 at +3 and 6.92 at +5. HOCl (1.63), $\\ce{HClO2}$ (4.93) and $\\ce{ClO3-}$ (7.29) all lie <b>above</b> it. Chloride is outside the two ends: it can only go up. (How fast it goes is another question. Chlorate is very slow.)",
+     "m": 3
+    },
+    {
+     "t": "A sample holds only borax, $\\ce{Na2B4O7.10H2O}$ (381.4 g/mol), and boric acid (61.8 g/mol). Its solution needs 12.0 mL of 0.500 M HCl until all boron is $\\ce{B(OH)3}$. Then mannitol is added, and 40.0 mL of 0.500 M NaOH is needed for all the boric acid. What percentage of the sample's mass was boric acid?",
+     "n": 30.2,
+     "k": "100*8*61.8/(8*61.8+3*381.4)",
+     "e": "6.00 mmol of HCl: one borax takes two $\\ce{H+}$, so 3.00 mmol of borax. This gives $4\\times3.00 = 12.0\\ \\text{mmol}$ of $\\ce{B(OH)3}$. The NaOH finds 20.0 mmol, so 8.0 mmol was there from the start. Masses: $8.0\\times61.8 = 494\\ \\text{mg}$ and $3.00\\times381.4 = 1144\\ \\text{mg}$. $\\frac{494}{1638} = 0.302$: 30.2 %.",
+     "u": "%",
+     "tol": 0.4
+    },
+    {
+     "t": "0.100 mol of xenon and 0.150 mol of fluorine react until neither is left. The solid is a mixture of xenon fluorides. All of it is put into KI solution, where xenon leaves as gas. How many mL of 1.00 M thiosulphate does the iodine need?",
+     "n": 300,
+     "k": "0.150*2/1.00*1000",
+     "e": "You don't need to know the mixture. Each F atom took one electron from xenon and now takes it from an iodide ion instead. 0.150 mol of $\\ce{F2}$ stands for 0.300 mol of electrons, and each $\\ce{S2O3^2-}$ gives one: 300 mL.",
+     "u": "mL",
+     "tol": 4
+    },
+    {
+     "t": "A gas with 0.0200 mol of NO and 0.0600 mol of $\\ce{NO2}$ is taken up completely by NaOH solution without air. The solution is then made acidic, and the nitrite is titrated at once with 0.150 M $\\ce{KMnO4}$. How many mL are needed?",
+     "n": 160,
+     "k": "(0.0400+0.0200)*2/5/0.150*1000",
+     "e": "NO and $\\ce{NO2}$ go together as $\\ce{N2O3}$: 0.0200 mol of each gives 0.0400 mol of nitrite. The other 0.0400 mol of $\\ce{NO2}$ disproportionates: 0.0200 mol of nitrite and 0.0200 mol of nitrate. Together 0.0600 mol of $\\ce{NO2-}$. $\\ce{5NO2- + 2MnO4- + 6H+ -> 5NO3- + 2Mn^2+ + 3H2O}$: 0.0240 mol, or 160 mL.",
+     "u": "mL",
+     "tol": 3
+    },
+    {
+     "t": "Tick <b>all</b> the facts that back-bonding from fluorine to boron explains.",
+     "o": [
+      "The B–F bond in $\\ce{BF3}$ is shorter than in $\\ce{BF4-}$",
+      "$\\ce{BF3}$ stays a single molecule, while $\\ce{BH3}$ pairs up",
+      "$\\ce{BF3}$ binds a base such as $\\ce{N(CH3)3}$ less firmly than $\\ce{BBr3}$ does",
+      "$\\ce{AlF3}$ melts at a much higher temperature than $\\ce{AlCl3}$"
+     ],
+     "e": "A lone pair of F fills the empty 2p orbital of B. The bond gets partly double and short, and boron is less hungry: no dimer, a weaker Lewis acid. In $\\ce{BF4-}$ the orbital is already in use. $\\ce{AlF3}$ melts high because it is an <b>ionic</b> solid.",
+     "m": 3
+    },
+    {
+     "t": "1.00 mol of $\\ce{(CH3)2SiCl2}$ and 0.0200 mol of $\\ce{(CH3)3SiCl}$ are hydrolysed together. All Si–OH groups join under loss of water, and only open chains form. How many silicon atoms does an average chain have?",
+     "n": 102,
+     "k": "(1.00+0.0200)/(0.0200/2)",
+     "e": "Each chain has <b>two</b> ends, and each end is a $\\ce{(CH3)3Si}$ group. So 0.0200 mol of it makes 0.0100 mol of chains. All silicon: $1.0200\\ \\text{mol}$. $\\frac{1.0200}{0.0100} = 102$ silicon atoms: 100 in the middle and 2 at the ends.",
+     "u": "Si atoms",
+     "tol": 0.5
+    },
+    {
+     "t": "10.00 g of a powder holds only red lead, $\\ce{Pb3O4}$ (685.6 g/mol), and PbO. It is shaken with plenty of dilute nitric acid. The brown solid that stays is washed and put into acidified KI. The iodine needs 24.0 mL of 1.00 M thiosulphate. What percentage of the powder was red lead?",
+     "n": 82.3,
+     "k": "100*0.0240/2*685.6/10.00",
+     "e": "Red lead is $\\ce{2PbO.PbO2}$. Nitric acid dissolves the PbO part only: $\\ce{Pb3O4 + 4HNO3 -> PbO2 + 2Pb(NO3)2 + 2H2O}$. It can't dissolve the brown $\\ce{PbO2}$, because lead is already +4 and has nothing to give to an oxidising acid. $\\ce{PbO2}$ takes two electrons from iodide, so there was $\\frac{0.0240}{2} = 0.0120\\ \\text{mol}$ of it, and as much $\\ce{Pb3O4}$. $0.0120\\times685.6 = 8.23\\ \\text{g}$: 82.3 %.",
+     "u": "%",
+     "tol": 0.8
+    },
+    {
+     "t": "One mole of each acid goes into a dilute, acidified solution with plenty of KI and is left to stand. Tick <b>all</b> the acids that set free <b>one</b> mole of iodine.",
+     "o": [
+      "$\\ce{H2SO5}$",
+      "$\\ce{H2S2O8}$",
+      "$\\ce{H2S2O7}$",
+      "$\\ce{H2S2O6}$"
+     ],
+     "e": "Draw them and look for O–O. $\\ce{H2SO5}$ and $\\ce{H2S2O8}$ have one such bond. Its two oxygens go from −1 to −2, which takes two electrons: $\\ce{H2SO5 + 2I- + 2H+ -> H2SO4 + I2 + H2O}$ and $\\ce{S2O8^2- + 2I- -> 2SO4^2- + I2}$. Sulphur is +6 all the time. $\\ce{H2S2O7}$ has a simple S–O–S bridge and just becomes dilute $\\ce{H2SO4}$. $\\ce{H2S2O6}$ has an S–S bond and no O–O.",
+     "m": 2
+    },
+    {
+     "t": "Zeolite A in washing powder has the formula $\\ce{Na12(AlO2)12(SiO2)12.27H2O}$. How many milligrams of $\\ce{Ca^2+}$ can 1.00 g of it take out of hard water at most? (Na 23.0, Al 27.0, Si 28.1, O 16.0, H 1.0, Ca 40.1)",
+     "n": 109.8,
+     "k": "6*40.1/(12*23.0+12*59.0+12*60.1+27*18.0)*1000",
+     "e": "Molar mass: $276+12\\times59.0+12\\times60.1+486 = 2191\\ \\text{g/mol}$. The 12 $\\ce{Na+}$ make room for only <b>6</b> $\\ce{Ca^2+}$, because the charge must stay the same: $6\\times40.1 = 240.6\\ \\text{g}$. $\\frac{240.6}{2191} = 0.1098\\ \\text{g}$: 109.8 mg.",
+     "u": "mg",
+     "tol": 1.5
+    }
+   ]
+  },
+  {
+   "q": [
+    {
+     "t": "How many moles of ammonia does the plant make each second?",
+     "n": 45.0,
+     "k": "(99-9)/4*2",
+     "e": "Argon comes in at 1.0 mol/s and leaves only through the leak. So the leak is $\\frac{1.0}{0.10} = 10\\ \\text{mol/s}$, with 9.0 mol/s of nitrogen and hydrogen. Of 99 mol/s that come in, 90 react. $\\ce{N2 + 3H2 -> 2NH3}$ makes 2 from 4: 45 mol/s.",
+     "u": "mol/s",
+     "tol": 0.5,
+     "p": "An ammonia plant gets 100 mol/s of fresh gas: 1.0 % argon, the rest nitrogen and hydrogen in the ratio 1 : 3. Ammonia leaves the cooler as a liquid. (Take it as complete, so that no ammonia is in the gas after the cooler.) The other gas goes round again. A small part of it is let out all the time. It holds 10 % argon, and nothing changes with time.",
+     "pn": 2,
+     "pimg": "assets/img/class12/chemistry/11/t_loop.svg",
+     "palt": "Fresh gas, 100 moles per second with 1.0 per cent argon, enters a loop of reactor and cooler. Liquid ammonia leaves the cooler. The gas goes round again, and a small part with 10 per cent argon is let out"
+    },
+    {
+     "t": "Tick <b>all</b> the correct statements.",
+     "o": [
+      "If only half as much gas is let out, it settles at 20 % argon",
+      "If only half as much gas is let out, the plant makes more ammonia, as long as the reactor can keep up",
+      "At the same total pressure, more argon in the loop lowers the share of ammonia at equilibrium",
+      "If the leak is closed, the plant goes on for ever and turns all fresh gas into ammonia"
+     ],
+     "e": "The leak must carry 1.0 mol/s of argon. With 5 mol/s that means 20 %. Then only 4 mol/s of useful gas is lost, so 47.5 mol/s of ammonia can form. But argon takes a part of the pressure, and nitrogen and hydrogen press less. With no leak argon piles up and in the end chokes the reaction.",
+     "m": 3
+    },
+    {
+     "t": "1.110 g of an iodine fluoride $\\ce{IF_x}$ reacts completely with an excess of acidified KI. Only $\\ce{I2}$ and HF form. The iodine needs 30.0 mL of 1.00 M thiosulphate. What is the shape of the molecule $\\ce{IF_x}$? (I 126.9, F 19.0 g/mol)",
+     "o": [
+      "Square pyramid",
+      "Bent T",
+      "Pentagonal bipyramid",
+      "Linear"
+     ],
+     "e": "Iodine in $\\ce{IF_x}$ is $+x$ and goes to 0. $x$ iodide ions give the electrons, so $x+1$ iodine atoms are set free, and each needs one $\\ce{S2O3^2-}$. $\\frac{1.110(x+1)}{126.9+19.0x} = 0.0300$. $x = 5$ fits: $\\frac{1.110\\times6}{221.9} = 0.0300$. ($x = 3$ gives 0.0241, $x = 7$ gives 0.0342.) $\\ce{IF5}$ has five bonds and one lone pair."
+    },
+    {
+     "t": "White phosphorus burns in too little oxygen. Only $\\ce{P4O6}$ and $\\ce{P4O10}$ form, and no phosphorus is left. The solid is dissolved in cold water, and the solution is divided into two equal halves. One half reacts with exactly 130 mmol of NaOH, until every OH group of the acids has lost its hydrogen. In the other half 20.0 mmol of $\\ce{I2}$ turns all the $\\ce{H3PO3}$ into $\\ce{H3PO4}$. How many litres of oxygen (STP, 22.7 L/mol) had the phosphorus taken up?",
+     "n": 2.38,
+     "k": "2*(20.0*3+(130-2*20.0)/3*5)/4/1000*22.7",
+     "e": "In one half: $\\ce{H3PO3 + I2 + H2O -> H3PO4 + 2HI}$, so 20.0 mmol of $\\ce{H3PO3}$. It has only <b>two</b> OH groups and takes 40.0 mmol of NaOH. The other 90.0 mmol belongs to $\\ce{H3PO4}$ with three OH: 30.0 mmol. In both halves together there is 40.0 mmol of P(+3) and 60.0 mmol of P(+5). They gave $40.0\\times3+60.0\\times5 = 420\\ \\text{mmol}$ of electrons, and each $\\ce{O2}$ takes four: 105 mmol, or 2.38 L.",
+     "u": "L",
+     "tol": 0.04
+    },
+    {
+     "t": "How much energy holds <b>one</b> B–H–B bridge of diborane together? Use $\\Delta_fH^\\circ$ in $\\text{kJ mol}^{-1}$: $\\ce{B2H6(g)}$ +36, B(g) 563, H(g) 218. An ordinary B–H bond has 373 $\\text{kJ mol}^{-1}$.",
+     "n": 453,
+     "k": "(2*563+6*218-36-4*373)/2",
+     "e": "To take $\\ce{B2H6}$ apart into atoms: $2\\times563+6\\times218-36 = 2398\\ \\text{kJ}$. The four end bonds take $4\\times373 = 1492\\ \\text{kJ}$. 906 kJ is left for two bridges: 453 kJ each. So the two electrons bind better over <b>three</b> atoms than over two (373). That is why $\\ce{BH3}$ pairs up.",
+     "u": "kJ/mol",
+     "tol": 7
+    },
+    {
+     "t": "10.00 g of an alloy of silver (107.9) and copper (63.5) dissolves in nitric acid. The oxides of nitrogen are caught together with 621 mL of oxygen (STP, 22.7 L/mol) in water, and exactly all of both turn back into nitric acid. What percentage of the alloy is copper?",
+     "n": 7.5,
+     "k": "100*(4*0.621/22.7-10/107.9)/(2/63.5-1/107.9)/10",
+     "e": "The electrons go from the metals to nitrogen and in the end to oxygen. So you needn't know which oxides formed. Oxygen: $4\\times\\frac{0.621}{22.7} = 0.1094\\ \\text{mol}$ of electrons. With $c$ grams of copper: $\\frac{10.00-c}{107.9}+\\frac{2c}{63.5} = 0.1094$. So $0.0927+0.0222c = 0.1094$ and $c = 0.75\\ \\text{g}$: 7.5 %.",
+     "u": "%",
+     "tol": 0.3
+    },
+    {
+     "t": "In some fibrous minerals two silicate chains lie side by side and are joined. Half of the Si atoms share two corners of their tetrahedra, the other half share three. Such a mineral has the formula $\\ce{Ca2Mg_ySi8O_z(OH)2}$. What is $y$?",
+     "n": 5,
+     "k": "(2*(11*2-16)+2-4)/2",
+     "e": "Oxygen atoms for each Si: $2+\\frac22 = 3$ for one half, $1+\\frac32 = 2.5$ for the other. For 8 Si: $4\\times3+4\\times2.5 = 22$ oxygen atoms. Charge: $8\\times4-22\\times2 = -12$, and two $\\ce{OH-}$ make −14. $\\ce{Ca2}$ brings +4, so magnesium must bring +10: $y = 5$.",
+     "u": "Mg atoms",
+     "tol": 0.1
+    },
+    {
+     "t": "Some $\\ce{XeF6}$ goes into concentrated NaOH solution. First xenon(VI) forms. Then all of it disproportionates, and this goes to the end: $\\ce{2HXeO4- + 2OH- -> XeO6^4- + Xe + O2 + 2H2O}$. The gases measure 227 mL (STP, 22.7 L/mol). The solution is then made acidic and mixed with KI, where all xenon becomes the element. How many mL of 1.00 M thiosulphate does the iodine need?",
+     "n": 40.0,
+     "k": "0.0100/2*8/1.00*1000",
+     "e": "0.0100 mol of gas is 0.00500 mol of Xe and as much $\\ce{O2}$. So 0.00500 mol of $\\ce{XeO6^4-}$ is left. Xenon there is +8 and takes 8 electrons: 0.0400 mol, or 40.0 mL. <b>Check:</b> the 0.0100 mol of $\\ce{XeF6}$ could take 0.0600 mol of electrons. The oxygen that left carries $4\\times0.00500 = 0.0200$ of them.",
+     "u": "mL",
+     "tol": 0.6
+    },
+    {
+     "t": "$E^\\circ$: $\\ce{Tl^3+}/\\ce{Tl+}$ +1.25 V, $\\ce{Tl+}/\\ce{Tl}$ −0.34 V, $\\ce{I2}/\\ce{I-}$ +0.54 V, $\\ce{Fe^3+}/\\ce{Fe^2+}$ +0.77 V. TlI is hardly soluble: $K_{sp} = 5.5\\times10^{-8}$. Tick <b>all</b> the correct statements (in acid, 298 K).",
+     "o": [
+      "For $\\ce{Tl^3+ + 2Tl <=> 3Tl+}$, $K$ is about $10^{54}$",
+      "In 1 M iodide, $E$ of the couple $\\ce{Tl+}/\\ce{Tl}$ is about −0.77 V",
+      "The solid $\\ce{TlI3}$ is best written as $\\ce{Tl+}$ with $\\ce{I3-}$",
+      "One mole of $\\ce{Tl^3+}$ turns three moles of $\\ce{Fe^2+}$ into $\\ce{Fe^3+}$"
+     ],
+     "e": "First: $E^\\circ = 1.25+0.34 = 1.59\\ \\text{V}$ with $n = 2$, so $\\log K = \\frac{2\\times1.59}{0.0592} = 53.7$. Second: in 1 M iodide $[\\ce{Tl+}] = 5.5\\times10^{-8}$, so $E = -0.34+0.0592\\times(-7.26) = -0.77\\ \\text{V}$. Iodide makes thallium metal a stronger reducing agent. Third: $\\ce{Tl^3+}$ (+1.25 V) oxidises $\\ce{I-}$ (+0.54 V), so the two can't sit side by side in a solid. Iron: $\\ce{Tl^3+}$ takes only <b>two</b> electrons and stops at $\\ce{Tl+}$, because $\\ce{Fe^2+}$ (+0.77 V) can't reduce $\\ce{Tl+}$ (−0.34 V). So two moles, not three.",
+     "m": 3
+    },
+    {
+     "t": "10.0 mmol of borax is dissolved in water. Each borax gives two $\\ce{B(OH)3}$ and two $\\ce{[B(OH)4]-}$. How many <b>mmol</b> of HCl bring the solution to pH 8.50? ($pK_a$ of boric acid: 9.24)",
+     "n": 13.8,
+     "k": "20-40*10**(8.50-9.24)/(1+10**(8.50-9.24))",
+     "e": "There are 40.0 mmol of boron, half of it as the base $\\ce{[B(OH)4]-}$. At pH 8.50 the ratio base to acid is $10^{8.50-9.24} = 0.182$. So the base is $40.0\\times\\frac{0.182}{1.182} = 6.16\\ \\text{mmol}$. HCl has turned $20.0-6.16 = 13.8\\ \\text{mmol}$ of it into acid.",
+     "u": "mmol",
+     "tol": 0.3
+    }
+   ]
+  }
+ ]
+}

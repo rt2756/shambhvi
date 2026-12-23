@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 449 346" width="449" height="346" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<g transform="translate(10.0,10.0)">
+<line x1="59.2" y1="266.4" x2="362.0" y2="266.4" stroke="#263238" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="59.2" y1="266.4" x2="59.2" y2="48.9" stroke="#263238" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="362.0" y1="266.4" x2="59.2" y2="48.9" stroke="#1565c0" stroke-width="3" stroke-linecap="round"/>
+<polyline points="69.2,266.4 69.2,256.4 59.2,256.4" fill="none" stroke="#263238" stroke-width="1.4"/>
+<line x1="59.2" y1="192.4" x2="259.0" y2="192.4" stroke="#78909c" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="5 4"/>
+<line x1="259.0" y1="266.4" x2="259.0" y2="192.4" stroke="#78909c" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="5 4"/>
+<path d="M334.4,246.6 A34,34 0 0 0 328.0,266.4" fill="none" stroke="#1565c0" stroke-width="1.7"/>
+<circle cx="259.0" cy="192.4" r="3.6" fill="#c62828"/>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="264.2" y="184.5" font-size="15" fill="#c62828" text-anchor="start" xml:space="preserve"><tspan font-family="Times New Roman, Times, serif" font-size="16.8" font-style="italic">P</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="159.1" y="181.3" font-size="15" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan font-family="Times New Roman, Times, serif" font-size="16.8" font-style="italic">a</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="252.0" y="234.7" font-size="15" fill="#263238" text-anchor="end" xml:space="preserve"><tspan font-family="Times New Roman, Times, serif" font-size="16.8" font-style="italic">b</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="318.2" y="257.6" font-size="15" fill="#1565c0" text-anchor="middle" xml:space="preserve"><tspan font-family="Times New Roman, Times, serif" font-size="16.8" font-style="italic">θ</tspan></text>
+</g>
+</svg>

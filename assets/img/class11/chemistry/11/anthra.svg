@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 230" width="640" height="230" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<g transform="translate(10.0,10.0)">
+<rect x="55.0" y="78.0" width="190" height="54" rx="6" fill="#ffe0b2" stroke="#263238" stroke-width="1.3"/>
+<rect x="375.0" y="78.0" width="190" height="54" rx="6" fill="#c8e6c9" stroke="#263238" stroke-width="1.3"/>
+<rect x="275.0" y="4.0" width="70" height="32" rx="6" fill="#ef9a9a" stroke="#263238" stroke-width="1.3"/>
+<rect x="515.0" y="4.0" width="90" height="32" rx="6" fill="#fff59d" stroke="#263238" stroke-width="1.3"/>
+<rect x="265.0" y="174.0" width="90" height="32" rx="6" fill="#90caf9" stroke="#263238" stroke-width="1.3"/>
+<line x1="248" y1="88" x2="372" y2="88" stroke="#263238" stroke-width="2" stroke-linecap="round"/>
+<polygon points="372,88 364.7,84.7 364.7,91.3" fill="#263238"/>
+<line x1="372" y1="122" x2="248" y2="122" stroke="#263238" stroke-width="2" stroke-linecap="round"/>
+<polygon points="248,122 255.3,125.3 255.3,118.7" fill="#263238"/>
+<line x1="310" y1="38" x2="310" y2="68" stroke="#263238" stroke-width="2" stroke-linecap="round"/>
+<polygon points="310,68 313.3,60.7 306.7,60.7" fill="#263238"/>
+<line x1="500" y1="75" x2="540" y2="40" stroke="#263238" stroke-width="2" stroke-linecap="round"/>
+<polygon points="540,40 532.4,42.4 536.7,47.3" fill="#263238"/>
+<line x1="310" y1="172" x2="310" y2="130" stroke="#263238" stroke-width="2" stroke-linecap="round"/>
+<polygon points="310,130 306.7,137.3 313.3,137.3" fill="#263238"/>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="150.0" y="99.2" font-size="15" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>2-ethylanthraquinol</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="150.0" y="121.2" font-size="15" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>(holds 2 H)</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="470.0" y="99.2" font-size="15" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>2-ethylanthraquinone</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="470.0" y="121.2" font-size="15" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>(has lost 2 H)</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="310.0" y="25.2" font-size="15" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>O</tspan><tspan font-size="10.8" font-family="Times New Roman, Times, serif" dy="3.0">2</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="560.0" y="25.2" font-size="15" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>H</tspan><tspan font-size="10.8" font-family="Times New Roman, Times, serif" dy="3.0">2</tspan><tspan dy="-3.0">O</tspan><tspan font-size="10.8" font-family="Times New Roman, Times, serif" dy="3.0">2</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="310.0" y="195.2" font-size="15" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>H</tspan><tspan font-size="10.8" font-family="Times New Roman, Times, serif" dy="3.0">2</tspan><tspan dy="-3.0">, Pd</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="310.0" y="78.4" font-size="13" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>air</tspan></text>
+</g>
+</svg>

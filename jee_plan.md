@@ -6,11 +6,11 @@ first unticked item under *Progress*. Tick it when done, with the date, and add 
 
 ## Resume here (written 2026-12-23, for a new main session)
 
-**State.** Rounds 1 to 5 are written, reviewed and corrected. Nothing is running and nothing is scheduled.
+**State.** Rounds 1 to 6 are written, reviewed and corrected. Nothing is running and nothing is scheduled.
 
 **Next**
-1. Round 6 is **proposed** below (table and points in *D. Full run*). **Wait for the user's go-ahead**, then run it as described here.
-2. After round 6: propose round 7 in the same way.
+1. Round 7 is **proposed** below (table and points in *D. Full run*). **Wait for the user's go-ahead**, then run it as described here.
+2. After round 7: propose round 8 in the same way.
 
 **How a round runs.** You are the orchestrator.
 1. *Before:* call `get_usage`. Work in a worktree of an up-to-date `main`. Run `preview_start` with the name `static` (port 8000).
@@ -19,14 +19,16 @@ first unticked item under *Progress*. Tick it when done, with the date, and add 
    chapters, points to §9 and the approved sample, and gives the chapter points. Switch Remote Control on for each and confirm "on".
    The app refuses new sessions on a scheduled turn. Then put up cards and wait for the user's word.
    It also refuses them from a project thread (round 5). There the project's coordinator starts the three writing threads, and only it can wake them: tell it each time a
-   fixes file is ready. Give the writers a common brief file and marker files (`tmp/jee-progress/ready/READY_TAG.md` when a chapter is written, `FIXED_TAG.md` when it is corrected).
+   fixes file is ready. Give the writers a common brief file and marker files (`READY_TAG.md` when a chapter is written, `FIXED_TAG.md` when it is corrected).
+   **Everything a round saves goes into `tmp/round<N>/` of the round's own worktree** (`brief.md`, `STATUS.md`, `ready/`, `fixes/`, `reviews/`, `done/`). Git ignores it. Saving into the main checkout
+   (`tmp/jee-progress/`) asks the user for permission every time, so only read there. This also holds where a line below still names `tmp/jee-progress/`.
 3. *While they write:* a child finishes one chapter with its Done note before the next. Review finished chapters straight away, at most **three
    reviewer agents at once**. Children do review fixes between chapters.
 4. *Review a chapter:* `python3 tools/jee_blind.py class11/physics/7.gravitation OUTDIR` makes the question paper, and the key in `OUTDIR/keys/`.
    Copy `tools/jee_reviewer.md` there as `REVIEWER.md`, and start one general-purpose agent. Tell it the TAG, the folder, the repo root, the two file
-   names, and what to look at hardest in that chapter. Save the report in `tmp/jee-progress/reviews/`.
+   names, and what to look at hardest in that chapter. Save the report in `tmp/round<N>/reviews/`.
 5. *Look at the figures yourself:* `tools/fig-sheet.html?dir=class11/physics/7&s=0` (then s=1, 2, ...), desktop size only.
-6. *Fix:* write the checked findings to `tmp/jee-progress/fixes/fixes_TAG.md`; the children look there after each chapter. A child whose turn has ended
+6. *Fix:* write the checked findings to `tmp/round<N>/fixes/fixes_TAG.md`; the children look there after each chapter. A child whose turn has ended
    needs a message. Or make small corrections yourself, which costs less. Check each finding first; a
    reviewer can be wrong. **Solve every replaced test question yourself.**
 7. *Finish:* all checks of §9, whole class in `render-check.html?only=class11/`, tick this plan, stage, show the list and **ask before commit and push, each time**.
@@ -36,7 +38,8 @@ first unticked item under *Progress*. Tick it when done, with the date, and add 
 once, but what is on disk is safe: send each one a message that says what is on disk and what is left. Restart after a 5-hour reset with a one-shot `CronCreate` in the
 main session, **only if the user asks for it again**; keep the laptop awake and the app open.
 
-**Where things are.** Done notes and review reports are not in git. Copies are in the main checkout: `/Users/ranjeet/Downloads/shambhvi/tmp/jee-progress/`.
+**Where things are.** Done notes and review reports are not in git. Rounds 1 to 5: main checkout, `/Users/ranjeet/Downloads/shambhvi/tmp/jee-progress/`.
+Round 6: worktree `.claude/worktrees/jee-round-6/tmp/round6/` (keep that worktree until they are copied).
 The books are in `/Users/ranjeet/Downloads/shambhvi/ncert_books/`.
 
 ## Progress
@@ -49,7 +52,7 @@ The books are in `/Users/ranjeet/Downloads/shambhvi/ncert_books/`.
 | D. Full run: the other 84 chapters, in rounds | 🔄 rounds 1 to 5 done, 2026-12-23; round 6 proposed |
 | E. Mock papers (about 5 Main, 3 Advanced) | ⬜ later |
 
-Chapters finished: **48 of 87** (74 NCERT + 13 JEE-only).
+Chapters finished: **57 of 87** (74 NCERT + 13 JEE-only).
 
 ### B. Site setup
 - [x] Copy brought up to date with `main` (71 commits)
@@ -80,7 +83,24 @@ A session takes about three chapters, so one usage limit doesn't cut off too muc
 | 3 | Class 11: 8; class 12: 1, 3 | Class 11: 8, 9, 10 | Class 12: 1, 2, 3 | ✅ 2026-12-22. All 9 blind-reviewed (360 of 360 test answers match), fixed and rechecked |
 | 4 | Class 11: 3; class 12: 4, 12 | Class 11: 11, 12, 13 | Class 11: 3; class 12: ★13, ★14 | ✅ 2026-12-22. All 9 blind-reviewed (360 of 360 test answers match), fixed and rechecked |
 | 5 | Class 11: 9, 11; class 12: 2 | Class 11: 14, ★15; class 12: 1 | Class 11: 4; class 12: 4, 5 | ✅ 2026-12-23. All 9 blind-reviewed (360 of 360 test answers match), fixed and rechecked |
-| 6 | Class 11: 12; class 12: 5, 6 | Class 12: 2, 3, 4 | Class 11: ★11, ★12; class 12: ★11 | ⬜ **proposed 2026-12-23, waits for the user's go-ahead** |
+| 6 | Class 11: 12; class 12: 5, 6 | Class 12: 2, 3, 4 | Class 11: ★11, ★12; class 12: ★11 | ✅ 2026-12-23. All 9 blind-reviewed (every one of the 360 test keys right), fixed and rechecked |
+| 7 | Class 12: 7, 8, 9 | Class 12: 5, 6, 7 | Class 11: 8, 9; class 12: 7 | ⬜ **proposed 2026-12-23, waits for the user's go-ahead** |
+
+**Round 7, points for each chapter** (besides §9). It finishes Calculus, goes on with Electricity and magnetism, and starts the organic strand.
+- **Before the round:** look on jeeadv.ac.in again for the JEE Advanced 2027 syllabus (not out on 2026-12-23).
+- **Maths 7 Integrals (class 12):** the largest chapter of the round. Every antiderivative checked by differentiating it in the verify script. Domain and absolute value in log |x|; a constant on each piece of
+  the domain. A substitution in a definite integral must fit the whole interval (tan x/2 across π). The definite integral as a limit of sums is Advanced. Properties with their proofs, not as a list.
+- **Maths 8 Application of Integrals (class 12):** areas below the axis and between crossing curves: where does the sign change? Every region drawn from exact points. Use Conic Sections (class 11 Ch 10).
+- **Maths 9 Differential Equations (class 12):** order and degree, and when the degree isn't defined. Solutions lost when dividing by a function of y. Say on which interval a solution holds.
+  Check both PDFs before labelling Bernoulli's equation, exact forms and orthogonal curves.
+- **Physics 5 Magnetism and Matter:** short in the current book: list from both PDFs what JEE still names (earth's magnetism, hysteresis). Match M, B and the torque with Ch 4; H and M in one unit system.
+- **Physics 6 Electromagnetic Induction:** one sign rule for Lenz's law, asserted in the figure script. Moving rods: which end is positive, who does the work. Self and mutual inductance with their conditions.
+- **Physics 7 Alternating Current:** LR and RC circuits with d.c. are Advanced and belong here (Ch 3 has only the capacitor's end states). Peak and rms values kept apart; phasors to scale; resonance and power factor.
+- **Chemistry 8 Organic Chemistry: Basic Principles (class 11):** some pages have no text layer: render them. Current IUPAC names, isomers counted by script. Electron effects with their limits; curved arrows start at
+  electrons. E,Z and R,S naming only as far as the syllabus goes. Haloalkanes (class 12 Ch 6) is already written: match its words and arrows.
+- **Chemistry 9 Hydrocarbons (class 11):** mechanisms with the conditions; Markovnikov's rule through the stability of the cation, and the peroxide effect only for HBr. Conformations drawn from coordinates. Aromatic: the
+  4n + 2 rule with its conditions, and directing effects.
+- **Chemistry 7 Alcohols, Phenols and Ethers (class 12):** acid strength with reasons and values; tests that tell alcohols apart; rearrangements; which C–O bond HI breaks and why. Match class 12 Ch 6.
 
 **Round 6, points for each chapter** (besides §9). It starts Calculus, goes on with Electricity and magnetism, and does the main-group elements.
 - **Before the round:** look on jeeadv.ac.in for the JEE Advanced 2027 syllabus. All three Chemistry chapters depend on it. If it is out, save it in `ncert_books/jee/` and compare it with §3.
@@ -458,17 +478,17 @@ Numbers are NCERT chapter numbers; ★ = JEE-only chapter. When a chapter is fin
 | Maths | Algebra | 1 ✅, 2 ✅, 4 ✅, 5 ✅, 6 ✅, 7 ✅, 8 ✅ | 1 ✅, 3 ✅, 4 ✅, 12 ✅ |
 | Maths | Trigonometry | 3 ✅ | 2 ✅ |
 | Maths | Coordinate geometry | 9 ✅, 10 ✅ | none |
-| Maths | Calculus | 12 | 5, 6, 7, 8, 9 |
+| Maths | Calculus | 12 ✅ | 5 ✅, 6 ✅, 7, 8, 9 |
 | Maths | Vectors and 3D | 11 ✅ | 10, 11 |
 | Maths | Statistics and probability | 13, 14 | 13 |
 | Physics | Mechanics | 1 ✅, 2 ✅, 3 ✅, 4 ✅, 5 ✅, 6 ✅, 7 ✅, 8 ✅, 9 ✅, ★15 ✅ | none |
 | Physics | Heat | 10 ✅, 11 ✅, 12 ✅ | none |
 | Physics | Oscillations and waves | 13 ✅, 14 ✅ | none |
-| Physics | Electricity and magnetism | none | 1 ✅, 2, 3, 4, 5, 6, 7, 8 |
+| Physics | Electricity and magnetism | none | 1 ✅, 2 ✅, 3 ✅, 4 ✅, 5, 6, 7, 8 |
 | Physics | Optics | none | 9, 10 |
 | Physics | Modern physics | none | 11, 12, 13, 14, ★15 |
 | Chemistry | Physical | 1 ✅, 2 ✅, 5 ✅, 6 ✅, 7 ✅, ★10 ✅ | 1 ✅, 2 ✅, 3 ✅, ★13 ✅, ★14 ✅ |
-| Chemistry | Inorganic | 3 ✅, 4 ✅, ★11, ★12, ★13 | 4 ✅, 5 ✅, ★11, ★15 |
+| Chemistry | Inorganic | 3 ✅, 4 ✅, ★11 ✅, ★12 ✅, ★13 | 4 ✅, 5 ✅, ★11 ✅, ★15 |
 | Chemistry | Organic | 8, 9 | 6 ✅, 7, 8, 9, 10, ★12, ★16, ★17 |
 
 ### Later — mock papers
@@ -654,3 +674,18 @@ already running on port 8000 and leave it running. Never call
 - Round 5, answers that differ from a book key are listed with reasons in each Done note. Examples: Physics 1 (class 12) exercises 1.17 and 1.18 have their keys swapped, 1.22 is 0.1 µC/m
   (key 10), 1.23 is 1.9 × 10⁻¹⁰ N/C (key 1.9); Chemistry 4 (class 12) densities of Sc and Ti and the melting point of samarium; Chemistry 5, in-text 5.3 has no geometrical isomers;
   Maths 11, equal opposite sides don't prove a parallelogram in space.
+- 2026-12-23, round 6. All 360 test keys were right, and every changed test question was solved again by the orchestrator. Mistakes to look for:
+  "changes little" used for "falls more slowly" (lattice enthalpies of the sulphates, against the chapter's own example); "more than makes up for them" when the numbers say no; a statement about a part told of the whole (the
+  electrons are paramagnetic, the solution isn't); a rule for an **inflexion** or for the **range** without its conditions (tangent, finitely many critical points); "fails where the bottom is 0" when it only may fail; a statement
+  that can be defended because the event never happens ("needs more than 0.4 mol" for a solid that never dissolves); a battery whose internal resistance isn't named; "silicon" for "pure silicon"; a current that "empties"
+  a row of cells which it charges; two scales of electronegativity in one book; a compound put in the wrong class (S₂Cl₂ is a monohalide); g used in the answer but not given in the question.
+- A named syllabus item can be missing although the chapter says "covers both": tick each named reaction and use in the syllabus PDF, not only the headings.
+- Explanations must not number shuffled statements either ("<b>1:</b> …"). `check_tests.py` refuses this now.
+- Figures: a wire was drawn straight through a galvanometer, and neither the script nor the first look at the contact sheet found it. Look at circuits in large size.
+- Search the **function or the setting**, not only the numbers. Round 6 found copies of JEE Advanced 2020 (functional equation), coaching sites, the Exemplar and Irodov (electromagnetic pump) that way.
+- JEE Advanced 2027: the syllabus was not on jeeadv.ac.in on 2026-12-23 (IIT Delhi organises; exam on 23 May 2027). Round 6 used the 2026 one. Neither syllabus names the potentiometer or the cyclotron; Main names the metre bridge.
+- Soft warnings that are fine: ★11, ★12 (class 11) and ★11 (class 12) Chemistry, "answers with steps or lists" and callouts. Many of their exercises are one-line choices.
+- Interhalogens: ClF at about 473 K, ClF₃ at about 573 K (school source, brainkart.com, page read; not in our NCERT PDFs); a value "from memory" (437 K) was found nowhere. Never join two sources into one range.
+- `tools/verify/_t.py`: an empty stray file of a writer. It isn't committed.
+- Round 6, answers that differ from a book key are listed with reasons in each Done note. Examples: Maths 6 (class 12) exercise 6.2 Q14 a ≥ −2 (key a > −2) and Miscellaneous Q4 without 0; Physics 2 exercise 2.9 106 pF and Exemplar 2.27
+  (factor ½); Physics 4 Exemplar 4.23 100 g (key 1 g) and 4.27 (d); Ohm's book is from 1827 (book 1828); Chemistry ★11 (class 11) Exemplar 73, 340 g of H₂O₂ (key 68 g); Chemistry ★11 (class 12) exercise 53, 12 single bonds (key 9).

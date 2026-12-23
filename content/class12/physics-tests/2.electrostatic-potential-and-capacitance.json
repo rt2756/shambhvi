@@ -1,0 +1,365 @@
+{
+ "title": "2. Electrostatic Potential and Capacitance",
+ "tests": [
+  {
+   "q": [
+    {
+     "t": "A charge of $+4.0\\ \\text{nC}$ is carried slowly from X, where the potential is $-15\\ \\text{V}$, to Y at $+35\\ \\text{V}$, and from there to Z at $+10\\ \\text{V}$. How much work does the outer agent do in total, in nanojoules?",
+     "n": 100,
+     "u": "nJ",
+     "k": "4*(10-(-15))",
+     "e": "Only start and end count: $W_{\\text{ext}} = q(V_Z-V_X) = 4.0\\times(10-(-15)) = 100\\ \\text{nJ}$. On the way to Y the agent does $200\\ \\text{nJ}$, and from Y to Z $-100\\ \\text{nJ}$."
+    },
+    {
+     "t": "The graph shows the potential near a lone point charge against $\\dfrac1r$. How large is the charge in nanocoulombs? ($k = 9\\times10^9\\ \\text{N m}^2\\,\\text{C}^{-2}$)",
+     "img": "assets/img/class12/physics/2/test_invr.svg",
+     "alt": "Straight line through the origin in a graph of the potential in volts against one over r. It passes through 5 per metre and 90 volts",
+     "n": 2,
+     "u": "nC",
+     "k": "90/5/9e9*1e9",
+     "e": "$V = kQ\\cdot\\dfrac1r$ is a straight line through the origin with the slope $kQ$. Slope: $\\dfrac{90}{5} = 18\\ \\text{V m}$. So $Q = \\dfrac{18}{9\\times10^9} = 2.0\\ \\text{nC}$."
+    },
+    {
+     "t": "At a point P in the space between some fixed charges the potential is zero (with zero at infinity). A proton is held at rest at P. What is certain?",
+     "o": [
+      "Its electric potential energy there is zero",
+      "It feels no electric force there",
+      "It stays at rest when it is let go",
+      "There are as many positive as negative charges nearby"
+     ],
+     "e": "$U = qV = 0$. That's all we know. The force depends on the field, which is how fast $V$ <b>changes</b> round P. In the middle of a dipole, for example, $V = 0$ but the field is strong. And $V = 0$ can come from unequal charges at unequal distances."
+    },
+    {
+     "t": "A solid piece of metal, shaped like a pear, is charged and stands alone. A tiny test charge is carried slowly through the air from a point just at its sharp end to a point just at its blunt end. What is the total work done by the outer agent?",
+     "o": [
+      "Zero, since both points are at the same potential",
+      "Positive, since the charge density is larger at the sharp end",
+      "Negative, since the field is stronger at the sharp end",
+      "It depends on the path through the air"
+     ],
+     "e": "The whole surface of a conductor is one equipotential surface, whatever its shape. So $W = q\\,\\Delta V = 0$. Charge density and field are larger at the sharp end, but the potential isn't. The path doesn't matter, since the electrostatic force is conservative."
+    },
+    {
+     "t": "Which statements about equipotential surfaces are true? Tick all.",
+     "o": [
+      "It takes no work to move a charge slowly from one point to another on the same surface",
+      "The electric field crosses them at right angles",
+      "The plane midway between $+q$ and $-q$, at right angles to the line joining them, is one of them",
+      "Two surfaces with different potentials can cross where the field is zero"
+     ],
+     "m": 3,
+     "e": "<b>True:</b> on one surface $\\Delta V = 0$, so the work is zero. So the field can have no part along the surface. The points of the middle plane of a dipole are equally far from both charges, and there $V = 0$. <b>False:</b> at a crossing point the potential would have two values."
+    },
+    {
+     "t": "In a uniform field of $800\\ \\text{V m}^{-1}$ the points A and B are $5.0\\ \\text{cm}$ apart. The line from A to B makes an angle of $60^\\circ$ with the field. Find $V_A-V_B$ in volts.",
+     "n": 20,
+     "u": "V",
+     "k": "800*0.05*math.cos(math.radians(60))",
+     "e": "Only the distance <b>along</b> the field counts: $5.0\\cos60^\\circ = 2.5\\ \\text{cm}$. $V_A-V_B = 800\\times0.025 = 20\\ \\text{V}$."
+    },
+    {
+     "t": "A capacitor holds $12\\ \\mu\\text{C}$ at $3.0\\ \\text{V}$ and $20\\ \\mu\\text{C}$ at $5.0\\ \\text{V}$. How much charge does it hold at $8.0\\ \\text{V}$, in microcoulombs?",
+     "n": 32,
+     "u": "μC",
+     "k": "12/3*8",
+     "e": "$C = \\dfrac QV = \\dfrac{12}{3.0} = \\dfrac{20}{5.0} = 4.0\\ \\mu\\text{F}$ both times: it doesn't depend on the charge. $Q = CV = 4.0\\times8.0 = 32\\ \\mu\\text{C}$."
+    },
+    {
+     "t": "An air capacitor has $12\\ \\text{pF}$. A second one has the same gap, plates of half the area, and its gap is filled with a dielectric with $K = 5$. What is its capacitance in picofarads?",
+     "n": 30,
+     "u": "pF",
+     "k": "12*0.5*5",
+     "e": "$C = \\dfrac{K\\varepsilon_0A}{d}$. Half the area gives half, the dielectric gives five times: $12\\times\\tfrac12\\times5 = 30\\ \\text{pF}$."
+    },
+    {
+     "t": "Three charged capacitors: P has $2\\ \\mu\\text{F}$ at $30\\ \\text{V}$, Q has $8\\ \\mu\\text{F}$ at $10\\ \\text{V}$, R has $1\\ \\mu\\text{F}$ at $40\\ \\text{V}$. Order them by the energy they store, largest first.",
+     "o": [
+      "P, R, Q",
+      "R, P, Q",
+      "Q, P, R",
+      "P, Q, R"
+     ],
+     "e": "$U = \\tfrac12CV^2$: P has $\\tfrac12\\times2\\times900 = 900\\ \\mu\\text{J}$, R has $\\tfrac12\\times1600 = 800\\ \\mu\\text{J}$, Q has $\\tfrac12\\times8\\times100 = 400\\ \\mu\\text{J}$. The voltage counts with its square, so the largest capacitance doesn't win."
+    },
+    {
+     "t": "A dipole of moment $p$ is let go from rest in a uniform field $E$, with $\\vec p$ at $120^\\circ$ to $\\vec E$. Friction at its axle brings it to rest in the end, in its stable position. How much heat appears?",
+     "o": [
+      "$\\dfrac32pE$",
+      "$\\dfrac12pE$",
+      "$pE$",
+      "$2pE$"
+     ],
+     "e": "$U = -pE\\cos\\theta$. Start: $-pE\\cos120^\\circ = +\\tfrac12pE$. End, along the field: $-pE$. The difference, $\\tfrac12pE-(-pE) = \\tfrac32pE$, becomes heat."
+    }
+   ]
+  },
+  {
+   "q": [
+    {
+     "t": "In a triangle ABC the angle at C is $90^\\circ$, with $AC = 40\\ \\text{cm}$ and $BC = 30\\ \\text{cm}$. A charge of $+8.0\\ \\text{nC}$ is at A. Which charge at B makes the potential at C zero? Give it in nanocoulombs, with its sign.",
+     "n": -6,
+     "u": "nC",
+     "k": "-8*30/40",
+     "e": "$\\dfrac{8.0}{40}+\\dfrac{q}{30} = 0$, so $q = -8.0\\times\\dfrac{30}{40} = -6.0\\ \\text{nC}$. The right angle isn't needed: potentials are numbers and have no direction."
+    },
+    {
+     "t": "A small dipole gives a potential of $50\\ \\text{V}$ at a far point on its axis. At another point, equally far from its centre, the potential is $20\\ \\text{V}$. What is the angle between the dipole moment and the line from the centre to this point, in degrees? Give one decimal place.",
+     "n": 66.4,
+     "u": "°",
+     "k": "math.degrees(math.acos(20/50))",
+     "tol": 0.1,
+     "e": "$V = \\dfrac{kp\\cos\\theta}{r^2}$. On the axis $\\cos\\theta = 1$. At the same distance $V = 50\\cos\\theta = 20$, so $\\cos\\theta = 0.40$ and $\\theta = 66.4^\\circ$."
+    },
+    {
+     "t": "A metal ball with the radius $4.0\\ \\text{cm}$ is at $600\\ \\text{V}$. It is joined by a long thin wire to an uncharged metal ball with the radius $12\\ \\text{cm}$, very far away. What is their potential then, in volts?",
+     "n": 150,
+     "u": "V",
+     "k": "600*4/(4+12)",
+     "e": "Potential of a ball: $V = \\dfrac{kq}{R}$, so $q\\propto RV$. The charge is kept: $4.0\\times600 = (4.0+12)V$. $V = \\dfrac{2400}{16} = 150\\ \\text{V}$. The large ball gets three quarters of the charge."
+    },
+    {
+     "t": "An air capacitor is charged and cut off from the battery. Then the distance of its plates is doubled, and the whole gap is filled with a dielectric with $K = 2$. Which quantity is <b>different</b> from its first value?",
+     "o": [
+      "The field between the plates",
+      "The charge on the plates",
+      "The voltage between the plates",
+      "The stored energy"
+     ],
+     "e": "$C = \\dfrac{K\\varepsilon_0A}{d}$ with $K$ and $d$ both doubled: $C$ is the same. The charge is kept, since the plates are cut off. So $V = \\dfrac QC$ and $U = \\dfrac{Q^2}{2C}$ are the same too. But $E = \\dfrac Vd$ has the old voltage over twice the distance: it is <b>half</b> as large."
+    },
+    {
+     "t": "Find the charge on the $4\\ \\mu\\text{F}$ capacitor in microcoulombs. All capacitors were uncharged at the start.",
+     "img": "assets/img/class12/physics/2/test_net.svg",
+     "alt": "A 36 volt battery, a capacitor of 3 microfarad in series with two capacitors of 2 and 4 microfarad that are parallel to each other",
+     "n": 48,
+     "u": "μC",
+     "k": "36*(3*6/(3+6))*4/6",
+     "e": "Parallel part: $2+4 = 6\\ \\mu\\text{F}$. In series with $3\\ \\mu\\text{F}$: $\\dfrac{3\\times6}{9} = 2\\ \\mu\\text{F}$. Charge from the battery: $2\\times36 = 72\\ \\mu\\text{C}$. The parallel part has $\\dfrac{72}{6} = 12\\ \\text{V}$, so the $4\\ \\mu\\text{F}$ gets $4\\times12 = 48\\ \\mu\\text{C}$."
+    },
+    {
+     "t": "The graph shows the potential along the $x$-axis. The field has no other part than $E_x$. What is the largest size of the field, in volts per metre?",
+     "img": "assets/img/class12/physics/2/test_vx.svg",
+     "alt": "Graph of the potential against x in centimetres. It rises evenly from 0 to 60 volts between 0 and 2, stays at 60 until 5, falls evenly to 0 at 6 and stays 0",
+     "n": 6000,
+     "u": "V/m",
+     "k": "60/0.01",
+     "e": "$E_x = -\\dfrac{\\mathrm dV}{\\mathrm dx}$: look for the steepest part. From $5$ to $6\\ \\text{cm}$ the potential falls by $60\\ \\text{V}$ in $0.010\\ \\text{m}$: $6000\\ \\text{V m}^{-1}$, along $+x$. From $0$ to $2\\ \\text{cm}$ it is $3000\\ \\text{V m}^{-1}$. Where $V$ is largest and constant, the field is zero."
+    },
+    {
+     "t": "An ion with the charge $+e$ passes a point at $40\\ \\text{V}$ with a kinetic energy of $300\\ \\text{eV}$. Only the electric force acts on it. What is its kinetic energy at a point at $190\\ \\text{V}$, in electron volts?",
+     "n": 150,
+     "u": "eV",
+     "k": "300-(190-40)",
+     "e": "The potential rises by $150\\ \\text{V}$, so the potential energy of a charge $+e$ rises by $150\\ \\text{eV}$. The kinetic energy falls by as much: $300-150 = 150\\ \\text{eV}$."
+    },
+    {
+     "t": "A slab of a dielectric is in a uniform field. Which statements are true? Tick all.",
+     "o": [
+      "Molecules without a dipole moment of their own get one in the field",
+      "In the middle of the slab the bound charges cancel, and only layers on the two faces are left over",
+      "The field of the bound charges weakens the field inside the slab",
+      "The bound charge can be led away by a wire that touches the face"
+     ],
+     "m": 3,
+     "e": "<b>True:</b> the field pulls the centres of plus and minus apart (induced moment). Neighbouring dipoles cancel inside, and the layers $\\pm\\sigma_p$ are left on the faces. Their field points against the outer one. <b>False:</b> bound charges belong to their molecules and can't flow away."
+    },
+    {
+     "t": "Two small balls with $+4.0\\ \\mu\\text{C}$ and $+6.0\\ \\mu\\text{C}$ are $40\\ \\text{cm}$ apart. How much work does it take to bring them slowly to a distance of $10\\ \\text{cm}$, in joules? ($k = 9\\times10^9\\ \\text{N m}^2\\,\\text{C}^{-2}$)",
+     "n": 1.62,
+     "u": "J",
+     "k": "9e9*4e-6*6e-6*(1/0.1-1/0.4)",
+     "tol": 0.01,
+     "e": "$W = \\Delta U = kq_1q_2\\left(\\dfrac1{0.10}-\\dfrac1{0.40}\\right) = 0.216\\times7.5 = 1.62\\ \\text{J}$. It is positive: they repel each other."
+    },
+    {
+     "t": "An uncharged metal ball has an empty hole that is <b>not</b> in its middle. A charge $+q$ is now put somewhere in the hole, without touching the wall. What is the potential at a point outside, at the distance $r$ from the centre of the ball?",
+     "o": [
+      "$\\dfrac{kq}{r}$, wherever the charge is in the hole",
+      "$\\dfrac{kq}{r'}$, with $r'$ measured from the charge",
+      "Zero, since the metal shields the outside from the charge",
+      "It can't be given without knowing the shape of the hole"
+     ],
+     "e": "The wall of the hole gets $-q$, in such a way that the charge and the wall together give no field in the metal and outside. So the $+q$ on the outer surface notices nothing of the hole. It spreads evenly over the ball, and outside it acts like a point charge at the <b>centre of the ball</b>. The shield works only from outside to inside."
+    }
+   ]
+  },
+  {
+   "q": [
+    {
+     "t": "In a region of the $xy$ plane the potential is $V = x^2+2y^2-xy-14y$ (volt, with $x$ and $y$ in metres). At one point a small charged body can stay at rest with no other force. How far is this point from the origin, in metres? Give two decimal places.",
+     "n": 4.47,
+     "u": "m",
+     "k": "math.hypot(2,4)",
+     "tol": 0.01,
+     "e": "No force means $\\vec E = 0$, so both slopes of $V$ are zero. $\\dfrac{\\partial V}{\\partial x} = 2x-y = 0$ gives $y = 2x$. $\\dfrac{\\partial V}{\\partial y} = 4y-x-14 = 0$ gives $7x = 14$. So the point is $(2, 4)$, at the distance $\\sqrt{4+16} = 4.47\\ \\text{m}$. The value of $V$ there ($-28\\ \\text{V}$) doesn't matter."
+    },
+    {
+     "t": "Two thin concentric metal shells have the radii $5.0\\ \\text{cm}$ and $15\\ \\text{cm}$. The outer one is insulated and carries $+4.0\\ \\text{nC}$. The inner one is joined to the positive pole of a $600\\ \\text{V}$ battery by a thin wire through a tiny hole. The other pole is earthed. What charge is on the inner shell, in nanocoulombs? ($k = 9\\times10^9\\ \\text{N m}^2\\,\\text{C}^{-2}$)",
+     "n": 2,
+     "u": "nC",
+     "k": "(600/9-4/0.15)*0.05",
+     "e": "The battery fixes the potential of the inner shell. The outer charge lifts it too: $9\\left(\\dfrac{q}{0.050}+\\dfrac{4.0}{0.15}\\right) = 600$ with $q$ in $\\text{nC}$. So $\\dfrac{q}{0.050} = 66.7-26.7 = 40$ and $q = 2.0\\ \\text{nC}$. Without the outer charge it would be $3.3\\ \\text{nC}$."
+    },
+    {
+     "t": "An air capacitor with a gap of $4.0\\ \\text{mm}$ is charged to $240\\ \\text{V}$ and cut off from the battery. Then a metal sheet, $1.0\\ \\text{mm}$ thick, and a glass plate ($K = 5$), $2.0\\ \\text{mm}$ thick, are pushed in without touching the plates. Both have the area of the plates. What is the voltage now, in volts?",
+     "n": 84,
+     "u": "V",
+     "k": "240*(1+2/5)/4",
+     "e": "The charge is kept, so the field in the air part is still $\\dfrac{240}{4.0} = 60\\ \\text{V mm}^{-1}$. In the glass it is $\\dfrac{60}{5} = 12$, in the metal $0$. Air is left on $1.0\\ \\text{mm}$. $V = 60\\times1.0+12\\times2.0+0 = 84\\ \\text{V}$."
+    },
+    {
+     "t": "Two drops of mercury are far apart: one has the radius $1.0\\ \\text{mm}$ and the potential $60\\ \\text{V}$, the other $2.0\\ \\text{mm}$ and $30\\ \\text{V}$. They run together into one drop. What is its potential in volts? Give one decimal place.",
+     "n": 57.7,
+     "u": "V",
+     "k": "(1*60+2*30)/9**(1/3)",
+     "tol": 0.1,
+     "e": "Charge: $q = \\dfrac{RV}{k}$, so $RV$ adds up: $1.0\\times60+2.0\\times30 = 120\\ \\text{V mm}$. Volume: $R^3 = 1^3+2^3 = 9$, so $R = 2.08\\ \\text{mm}$. $V = \\dfrac{120}{2.08} = 57.7\\ \\text{V}$."
+    },
+    {
+     "t": "A capacitor of $2\\ \\mu\\text{F}$ is charged to $30\\ \\text{V}$, another one of $3\\ \\mu\\text{F}$ to $10\\ \\text{V}$. They are joined, each <b>plus plate to the minus plate</b> of the other. How much heat appears, in microjoules?",
+     "n": 960,
+     "u": "μJ",
+     "k": "0.5*2*900+0.5*3*100-(2*30-3*10)**2/(2*5)",
+     "e": "The charges partly cancel: $60-30 = 30\\ \\mu\\text{C}$ on $5\\ \\mu\\text{F}$ together, so $6\\ \\text{V}$. Before: $\\tfrac12\\times2\\times900+\\tfrac12\\times3\\times100 = 1050\\ \\mu\\text{J}$. After: $\\tfrac12\\times5\\times36 = 90\\ \\mu\\text{J}$. Heat: $960\\ \\mu\\text{J}$. (Plus to plus it would be only $240\\ \\mu\\text{J}$.)"
+    },
+    {
+     "t": "A closed box with two terminals contains three <b>equal</b> capacitors, joined in some way. Between the terminals one measures $4.0\\ \\mu\\text{F}$. One capacitor is then replaced by a plain piece of wire, and the reading becomes $12\\ \\mu\\text{F}$. What is the capacitance of each, in microfarads?",
+     "n": 6,
+     "u": "μF",
+     "k": "12/2",
+     "e": "There are four ways to join three equal capacitors $C$. Three in series: $\\dfrac C3 = 4$, so $C = 12$, and with one shorted $\\dfrac{12}{2} = 6$. No. Two in series, parallel to the third: $\\tfrac32C = 4$, $C = \\tfrac83$, one of the two shorted: $2C = 5.3$. No. All parallel: a wire would short the terminals. One in series with a parallel pair: $\\tfrac23C = 4$, so $C = 6.0\\ \\mu\\text{F}$, and with the single one shorted $2C = 12$. <b>Yes.</b>"
+    },
+    {
+     "t": "A ball with $+3.0\\ \\mu\\text{C}$ is fixed on a smooth level table. A second ball, $5.0\\ \\text{g}$ with $+2.0\\ \\mu\\text{C}$, is let go from rest $30\\ \\text{cm}$ away. How fast is it when the distance is $90\\ \\text{cm}$, in metres per second? Give two decimal places. ($k = 9\\times10^9\\ \\text{N m}^2\\,\\text{C}^{-2}$)",
+     "n": 6.93,
+     "u": "m/s",
+     "k": "math.sqrt(2*9e9*3e-6*2e-6*(1/0.3-1/0.9)/0.005)",
+     "tol": 0.02,
+     "e": "The force changes on the way, so use energy: $\\tfrac12mv^2 = kq_1q_2\\left(\\dfrac1{0.30}-\\dfrac1{0.90}\\right) = 0.054\\times2.22 = 0.12\\ \\text{J}$. $v = \\sqrt{\\dfrac{0.24}{0.0050}} = 6.93\\ \\text{m s}^{-1}$."
+    },
+    {
+     "t": "A solid ball of plastic with the radius $20\\ \\text{cm}$ carries positive charge, spread evenly through its volume. When $+3.0\\ \\text{nC}$ is taken slowly along a narrow channel from its centre to its surface, the field does $6.0\\ \\mu\\text{J}$ of work. How strong is the field at the surface, in kilovolts per metre?",
+     "n": 20,
+     "u": "kV/m",
+     "k": "2*6e-6/3e-9/0.2/1000",
+     "e": "Voltage from centre to surface: $\\dfrac{6.0\\times10^{-6}}{3.0\\times10^{-9}} = 2000\\ \\text{V}$. Inside, the field grows evenly from $0$ to its surface value $E$. The voltage is the area under this line: $\\tfrac12ER = 2000\\ \\text{V}$. So $E = \\dfrac{4000}{0.20} = 20\\,000\\ \\text{V m}^{-1} = 20\\ \\text{kV m}^{-1}$."
+    },
+    {
+     "t": "Air breaks down at about $3.0\\times10^6\\ \\text{V m}^{-1}$. What is the smallest volume of the gap of an air capacitor that is to store $0.20\\ \\text{J}$, in litres? Give one decimal place. ($\\varepsilon_0 = 8.85\\times10^{-12}\\ \\text{C}^2\\,\\text{N}^{-1}\\,\\text{m}^{-2}$)",
+     "n": 5,
+     "u": "litres",
+     "k": "0.2/(0.5*8.85e-12*9e12)*1000",
+     "tol": 0.1,
+     "e": "Largest energy density: $u = \\tfrac12\\varepsilon_0E^2 = \\tfrac12\\times8.85\\times10^{-12}\\times9.0\\times10^{12} = 39.8\\ \\text{J m}^{-3}$. Volume: $\\dfrac{0.20}{39.8} = 5.0\\times10^{-3}\\ \\text{m}^3 = 5.0$ litres. Thin and wide or thick and narrow makes no difference. That's why real capacitors use other insulators than air."
+    },
+    {
+     "t": "An air capacitor has been charged by a battery and stores the energy $U_0$. Match each change with the final energy.<br>(P) battery still connected, a slab with $K = 2$ fills the gap<br>(Q) battery taken off first, a slab with $K = 2$ fills the gap<br>(R) battery still connected, plates pulled to four times the distance<br>(S) battery taken off first, plates pulled to four times the distance<br>(1) $\\tfrac14U_0$ (2) $\\tfrac12U_0$ (3) $2U_0$ (4) $4U_0$",
+     "o": [
+      "P–3, Q–2, R–1, S–4",
+      "P–2, Q–3, R–1, S–4",
+      "P–3, Q–2, R–4, S–1",
+      "P–2, Q–3, R–4, S–1"
+     ],
+     "e": "Battery on: $V$ stays, $U = \\tfrac12CV^2\\propto C$. P: $C$ doubles, $2U_0$. R: $C$ falls to a quarter, $\\tfrac14U_0$. Battery off: $Q$ stays, $U = \\dfrac{Q^2}{2C}\\propto\\dfrac1C$. Q: $\\tfrac12U_0$. S: $4U_0$, and the extra energy is the work of pulling the plates apart."
+    }
+   ]
+  },
+  {
+   "q": [
+    {
+     "t": "<b>(Advanced)</b> What is the voltage of the $10\\ \\mu\\text{F}$ capacitor after the third cycle, in volts?",
+     "n": 25.3,
+     "u": "V",
+     "k": "60*(1-(10/12)**3)",
+     "tol": 0.1,
+     "pn": 3,
+     "p": "A capacitor of $2\\ \\mu\\text{F}$ and a switch S carry charge from a battery of $60\\ \\text{V}$ to a capacitor of $10\\ \\mu\\text{F}$, which is empty at the start. In one <b>cycle</b>, S first goes to contact 1 until the $2\\ \\mu\\text{F}$ capacitor is full, and then to contact 2 until both capacitors have the same voltage. Then the next cycle begins.",
+     "pimg": "assets/img/class12/physics/2/test_pump.svg",
+     "palt": "A 60 volt battery at contact 1, a 10 microfarad capacitor at contact 2, and between them a 2 microfarad capacitor that switch S joins to 1 or 2",
+     "e": "In each cycle the small capacitor is filled at contact 1 with $2\\times60 = 120\\ \\mu\\text{C}$. At contact 2 its charge joins the charge $10\\times V$ (in µC) that is already there, on $2+10 = 12\\ \\mu\\text{F}$ together: $V' = \\dfrac{120+10\\times V}{12}$. First cycle: $\\dfrac{120}{12} = 10\\ \\text{V}$. Second: $\\dfrac{120+100}{12} = 18.33\\ \\text{V}$. Third: $\\dfrac{120+183.3}{12} = 25.3\\ \\text{V}$. The steps get smaller, since the big capacitor is less and less empty."
+    },
+    {
+     "t": "<b>(Advanced)</b> After how many cycles is the voltage of the $10\\ \\mu\\text{F}$ capacitor above $45\\ \\text{V}$ for the first time?",
+     "n": 8,
+     "u": "cycles",
+     "k": "math.ceil(math.log(0.25)/math.log(10/12))",
+     "e": "One cycle: $V' = \\dfrac{120+10V}{12}$. Look at what is <b>missing</b> to $60\\ \\text{V}$: $60-V' = \\dfrac{10}{12}(60-V)$. So each cycle multiplies it by $\\tfrac56$, and after $n$ cycles $V_n = 60\\left[1-\\left(\\tfrac56\\right)^n\\right]$. We need $\\left(\\tfrac56\\right)^n<\\tfrac14$. $\\left(\\tfrac56\\right)^7 = 0.279$, $\\left(\\tfrac56\\right)^8 = 0.233$. So $n = 8$."
+    },
+    {
+     "t": "<b>(Advanced)</b> How much heat has been produced in total after a very large number of cycles, in millijoules?",
+     "n": 21.6,
+     "u": "mJ",
+     "k": "(2+10)*60*60/1000-0.5*(2+10)*60**2/1000",
+     "tol": 0.1,
+     "e": "In the end both capacitors have $60\\ \\text{V}$. All their charge came through the battery: $(2+10)\\times60 = 720\\ \\mu\\text{C}$, always lifted by the full $60\\ \\text{V}$. Work of the battery: $43.2\\ \\text{mJ}$. Stored: $\\tfrac12\\times12\\times60^2 = 21.6\\ \\text{mJ}$. The rest is heat: $21.6\\ \\text{mJ}$. Once both capacitors are full it is half, whatever their sizes. After only a few cycles more than half is lost: after the first one $6.6$ of $7.2\\ \\text{mJ}$. Don't forget the charge that stays on the $2\\ \\mu\\text{F}$ capacitor."
+    },
+    {
+     "t": "<b>(Advanced)</b> A metal ball with the radius $3\\ \\text{cm}$ carries $+12\\ \\text{nC}$. It is in the centre of an uncharged metal shell with the inner radius $6\\ \\text{cm}$ and the outer radius $12\\ \\text{cm}$. <b>Step 1:</b> the shell is earthed, and the earth wire is taken away again. <b>Step 2:</b> after that the ball is earthed by a thin insulated wire through a small hole in the shell. Which are true? Tick all. ($k = 9\\times10^9\\ \\text{N m}^2\\,\\text{C}^{-2}$)",
+     "o": [
+      "After step 1 the shell carries $-12\\ \\text{nC}$, all of it on its inner wall",
+      "After step 2 the ball carries $+4\\ \\text{nC}$",
+      "After step 2 the shell is at $-600\\ \\text{V}$",
+      "After step 2 there is no field outside the shell"
+     ],
+     "m": 3,
+     "e": "<b>Step 1:</b> the shell is at $0$, so there is no field outside and no charge on the outer wall. The inner wall holds $-12\\ \\text{nC}$ against the ball. <b>Step 2:</b> the shell keeps $-12\\ \\text{nC}$. Let the ball have $q$ (in $\\text{nC}$). Then the inner wall has $-q$ and the outer wall $q-12$. The ball is at zero: $\\dfrac q3-\\dfrac q6+\\dfrac{q-12}{12} = 0$, so $\\dfrac q4 = 1$ and $q = 4$. Earthed means potential zero, not charge zero. Shell: $V = \\dfrac{9\\times10^9\\times(-8\\times10^{-9})}{0.12} = -600\\ \\text{V}$. With $-8\\ \\text{nC}$ on the outer wall there is a field outside."
+    },
+    {
+     "t": "<b>(Advanced)</b> A smooth ring of wire with the radius $0.50\\ \\text{m}$ stands upright. A small charge $Q = +0.20\\ \\mu\\text{C}$ is fixed at its lowest point. A bead of $0.50\\ \\text{g}$ with $q = +0.20\\ \\mu\\text{C}$ can slide on the ring. It gets a tiny push at the top. What is the largest speed it reaches, in metres per second? Give two decimal places. ($k = 9\\times10^9\\ \\text{N m}^2\\,\\text{C}^{-2}$, $g = 9.8\\ \\text{m s}^{-2}$)",
+     "img": "assets/img/class12/physics/2/test_hoop.svg",
+     "alt": "An upright ring with a fixed positive charge Q at its lowest point and a positive bead q on the wire",
+     "n": 3.81,
+     "u": "m/s",
+     "k": "(lambda s,c,w:math.sqrt(2*(w*(1-s*s)+c*(1-1/s))/5e-4))((9e9*4e-14*0.5/(5e-4*9.8))**(1/3),9e9*4e-14,5e-4*9.8)",
+     "tol": 0.02,
+     "e": "Let $s$ be the distance of the bead from $Q$. On the ring its height above the lowest point is $\\dfrac{s^2}{2R}$ (similar right triangles). So $U(s) = \\dfrac{mg\\,s^2}{2R}+\\dfrac{kQq}{s}$, with $s = 1.0\\ \\text{m}$ at the top. The speed is largest where $U$ is smallest: $\\dfrac{mg\\,s}{R} = \\dfrac{kQq}{s^2}$, so $s^3 = \\dfrac{kQqR}{mg} = \\dfrac{3.6\\times10^{-4}\\times0.50}{4.9\\times10^{-3}}$ and $s = 0.332\\ \\text{m}$. Energy: top $4.90+0.36 = 5.26\\ \\text{mJ}$, lowest $U$: $0.541+1.083 = 1.624\\ \\text{mJ}$. $\\tfrac12mv^2 = 3.64\\ \\text{mJ}$, so $v = 3.81\\ \\text{m s}^{-1}$. This isn't at the bottom: there the repulsion has already slowed the bead."
+    },
+    {
+     "t": "<b>(Advanced)</b> A capacitor has $10\\ \\mu\\text{F}$ without a dielectric. With its gap filled by a slab with $K = 3$ it is charged by a $40\\ \\text{V}$ battery. The battery is taken off, the slab is pulled out, and then the capacitor is joined to the same battery again, plus to plus. How much heat appears in this last step, in millijoules?",
+     "n": 32,
+     "u": "mJ",
+     "k": "(0.5*10*120**2-0.5*10*40**2-40*(1200-400))/1000",
+     "e": "Charge with the slab: $30\\times40 = 1200\\ \\mu\\text{C}$. Without the slab: $\\dfrac{1200}{10} = 120\\ \\text{V}$, energy $\\tfrac12\\times10\\times120^2 = 72\\ \\text{mJ}$. At the battery the voltage falls back to $40\\ \\text{V}$, with $400\\ \\mu\\text{C}$ and $8\\ \\text{mJ}$. So $800\\ \\mu\\text{C}$ are pushed <b>into</b> the battery, which takes up $800\\times40 = 32\\ \\text{mJ}$. Heat: $72-8-32 = 32\\ \\text{mJ}$. Whoever leaves out the battery gets $64\\ \\text{mJ}$."
+    },
+    {
+     "t": "<b>(Advanced)</b> A point charge $Q = +2.0\\ \\mu\\text{C}$ is fixed. A very small dipole with $p = 5.0\\times10^{-9}\\ \\text{C m}$ is $30\\ \\text{cm}$ away. Its moment points straight away from $Q$. Which are true? Tick all. ($k = 9\\times10^9\\ \\text{N m}^2\\,\\text{C}^{-2}$)",
+     "o": [
+      "The dipole is pulled towards $Q$ with about $6.7\\times10^{-3}\\ \\text{N}$",
+      "To turn the dipole slowly end for end takes $2.0\\times10^{-3}\\ \\text{J}$",
+      "The potential of the dipole at the place of $Q$ is $-500\\ \\text{V}$",
+      "To pull the dipole slowly to $60\\ \\text{cm}$, with its direction kept, takes $0.50\\times10^{-3}\\ \\text{J}$"
+     ],
+     "m": 3,
+     "e": "At $30\\ \\text{cm}$: $E = \\dfrac{kQ}{r^2} = 2.0\\times10^5\\ \\text{V m}^{-1}$, along $\\vec p$. So $U = -pE = -1.0\\times10^{-3}\\ \\text{J}$. <b>Force:</b> $U = -\\dfrac{kQp}{r^2}$, so its size is $\\dfrac{2pE}{r} = 6.7\\times10^{-3}\\ \\text{N}$. It is towards $Q$, since the negative end is nearer. <b>Turning</b> from $-pE$ to $+pE$ takes $2.0\\times10^{-3}\\ \\text{J}$. <b>Potential:</b> $Q$ is on the side of the negative end: $-\\dfrac{kp}{r^2} = -500\\ \\text{V}$. Check: $Q\\times(-500\\ \\text{V}) = -1.0\\times10^{-3}\\ \\text{J}$, the same energy. <b>Pulling away:</b> at $60\\ \\text{cm}$ $U = -0.25\\times10^{-3}\\ \\text{J}$, so it takes $0.75\\times10^{-3}\\ \\text{J}$."
+    },
+    {
+     "t": "<b>(Advanced)</b> A fixed plastic ball with the radius $0.50\\ \\text{m}$ carries $+2.0\\ \\mu\\text{C}$, spread evenly through its volume. A narrow smooth channel goes straight through its centre. A small body of $20\\ \\text{g}$ with $-5.0\\ \\mu\\text{C}$ is let go from rest in line with the channel, $1.0\\ \\text{m}$ from the centre. How long does it take to pass through the ball, in seconds? Give three decimal places. (No gravity, $k = 9\\times10^9\\ \\text{N m}^2\\,\\text{C}^{-2}$)",
+     "n": 0.262,
+     "u": "s",
+     "k": "math.pi/2/math.sqrt(9e9*2e-6*5e-6/(0.02*0.5**3))",
+     "tol": 0.002,
+     "e": "<b>Inside</b> the force is $\\dfrac{kQ|q|}{R^3}x$, towards the centre: SHM with $\\omega^2 = \\dfrac{0.090}{0.020\\times0.125} = 36\\ \\text{s}^{-2}$, $\\omega = 6.0\\ \\text{s}^{-1}$. <b>Speed at the surface</b> from energy: $\\tfrac12mv^2 = kQ|q|\\left(\\dfrac1R-\\dfrac1{2R}\\right)$, so $v^2 = \\dfrac{kQ|q|}{mR} = \\omega^2R^2$. <b>Amplitude</b> this SHM would have: $A^2 = R^2+\\dfrac{v^2}{\\omega^2} = 2R^2$. From the centre to the surface: $\\sin\\omega t = \\dfrac{R}{A} = \\dfrac1{\\sqrt2}$, so $\\omega t = \\dfrac{\\pi}{4}$. Whole passage: $\\dfrac{\\pi}{2\\omega} = 0.262\\ \\text{s}$. It isn't half a period, since the body enters with speed."
+    },
+    {
+     "t": "<b>(Advanced)</b> All charges are fixed, and $V = 0$ at infinity. Match each arrangement with the potential $V$ and the field $E$ at the point O.<br>(P) half a ring with $+q$ spread evenly, O is its centre<br>(Q) a square with $+q,\\ -q,\\ +q,\\ -q$ in this order on its corners, O is its centre<br>(R) an uncharged metal ball with a charge $+q$ outside, O is the centre of the ball<br>(S) $+2q$ and $-q$, O on the line between them, twice as far from $+2q$ as from $-q$<br>(1) $V = 0$, $E = 0$ (2) $V = 0$, $E\\ne0$ (3) $V\\ne0$, $E = 0$ (4) $V\\ne0$, $E\\ne0$",
+     "o": [
+      "P–4, Q–1, R–3, S–2",
+      "P–3, Q–1, R–4, S–2",
+      "P–4, Q–2, R–1, S–3",
+      "P–4, Q–1, R–1, S–2"
+     ],
+     "e": "<b>P:</b> all charge is at the same distance, $V = \\dfrac{kq}{R}$. The parts of the field along the axis of symmetry add up: $E\\ne0$. <b>Q:</b> the sum of the charges is zero at equal distances, $V = 0$. Equal charges are opposite each other, $E = 0$. <b>R:</b> in the metal $E = 0$. The induced charges add up to zero and are all equally far from the centre, so they give nothing there. What is left is the potential $\\dfrac{kq}{d}$ of the outer charge: $V\\ne0$. <b>S:</b> $\\dfrac{2q}{2a}-\\dfrac qa = 0$, so $V = 0$. Both fields point to $-q$: $E\\ne0$."
+    },
+    {
+     "t": "<b>(Advanced)</b> Three capacitors meet at O, with their other ends held at the potentials in the picture. O and the three plates joined to it form an island that carries $+40\\ \\mu\\text{C}$ in total. Now the end at $-6\\ \\text{V}$ is taken off its source and joined to the earth. How much charge flows from the earth to this end, in microcoulombs?",
+     "img": "assets/img/class12/physics/2/test_star.svg",
+     "alt": "Three capacitors joined at O: 2 microfarad to 30 volts, 3 microfarad to 10 volts, 5 microfarad to minus 6 volts",
+     "n": 15,
+     "u": "μC",
+     "k": "-5*(130/10)-5*(-6-100/10)",
+     "e": "The island keeps its $40\\ \\mu\\text{C}$ all the time. <b>Before:</b> $2(V-30)+3(V-10)+5(V+6) = 40$, so $10V = 100$ and $V_O = 10\\ \\text{V}$. The outer plate of the $5\\ \\mu\\text{F}$ has $5\\times(-6-10) = -80\\ \\mu\\text{C}$. <b>After:</b> $2(V-30)+3(V-10)+5V = 40$, so $V_O = 13\\ \\text{V}$, and the plate has $5\\times(0-13) = -65\\ \\mu\\text{C}$. So $+15\\ \\mu\\text{C}$ came from the earth. O itself moves too. Whoever keeps it at $10\\ \\text{V}$ gets $30\\ \\mu\\text{C}$."
+    }
+   ]
+  }
+ ]
+}

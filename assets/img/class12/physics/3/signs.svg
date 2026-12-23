@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 554 119" width="554" height="119" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<line x1="12.0" y1="53.0" x2="43.0" y2="53.0" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="91.0" y1="53.0" x2="122.0" y2="53.0" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<polyline points="43.0,53.0 47.0,61.0 55.0,45.0 63.0,61.0 71.0,45.0 79.0,61.0 87.0,45.0 91.0,53.0" fill="none" stroke="#263238" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="52.0" y1="35.0" x2="74.8" y2="35.0" stroke="#c62828" stroke-width="2.2" stroke-linecap="round"/>
+<polygon points="82.0,35.0 73.0,31.2 73.0,38.8" fill="#c62828"/>
+<text x="67.0" y="26.2" font-size="15" fill="#c62828" text-anchor="middle" xml:space="preserve"><tspan font-style="italic">I</tspan></text>
+<line x1="37.0" y1="79.0" x2="89.8" y2="79.0" stroke="#2e7d32" stroke-width="2.2" stroke-linecap="round"/>
+<polygon points="97.0,79.0 88.0,75.2 88.0,82.8" fill="#2e7d32"/>
+<text x="67.0" y="102.6" font-size="16" fill="#263238" text-anchor="middle" xml:space="preserve" font-weight="bold"><tspan>–</tspan><tspan font-style="italic">IR</tspan></text>
+<line x1="152.0" y1="53.0" x2="183.0" y2="53.0" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="231.0" y1="53.0" x2="262.0" y2="53.0" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<polyline points="183.0,53.0 187.0,61.0 195.0,45.0 203.0,61.0 211.0,45.0 219.0,61.0 227.0,45.0 231.0,53.0" fill="none" stroke="#263238" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="222.0" y1="35.0" x2="199.2" y2="35.0" stroke="#c62828" stroke-width="2.2" stroke-linecap="round"/>
+<polygon points="192.0,35.0 201.0,38.8 201.0,31.2" fill="#c62828"/>
+<text x="207.0" y="26.2" font-size="15" fill="#c62828" text-anchor="middle" xml:space="preserve"><tspan font-style="italic">I</tspan></text>
+<line x1="177.0" y1="79.0" x2="229.8" y2="79.0" stroke="#2e7d32" stroke-width="2.2" stroke-linecap="round"/>
+<polygon points="237.0,79.0 228.0,75.2 228.0,82.8" fill="#2e7d32"/>
+<text x="207.0" y="102.6" font-size="16" fill="#263238" text-anchor="middle" xml:space="preserve" font-weight="bold"><tspan>+</tspan><tspan font-style="italic">IR</tspan></text>
+<line x1="292.0" y1="53.0" x2="343.0" y2="53.0" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="351.0" y1="53.0" x2="402.0" y2="53.0" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="343.0" y1="45.0" x2="343.0" y2="61.0" stroke="#263238" stroke-width="5" stroke-linecap="round"/>
+<line x1="351.0" y1="37.0" x2="351.0" y2="69.0" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="317.0" y1="79.0" x2="369.8" y2="79.0" stroke="#2e7d32" stroke-width="2.2" stroke-linecap="round"/>
+<polygon points="377.0,79.0 368.0,75.2 368.0,82.8" fill="#2e7d32"/>
+<text x="347.0" y="102.6" font-size="16" fill="#263238" text-anchor="middle" xml:space="preserve" font-weight="bold"><tspan>+</tspan><tspan font-style="italic">ε</tspan></text>
+<line x1="542.0" y1="53.0" x2="491.0" y2="53.0" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="483.0" y1="53.0" x2="432.0" y2="53.0" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="491.0" y1="61.0" x2="491.0" y2="45.0" stroke="#263238" stroke-width="5" stroke-linecap="round"/>
+<line x1="483.0" y1="69.0" x2="483.0" y2="37.0" stroke="#263238" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="457.0" y1="79.0" x2="509.8" y2="79.0" stroke="#2e7d32" stroke-width="2.2" stroke-linecap="round"/>
+<polygon points="517.0,79.0 508.0,75.2 508.0,82.8" fill="#2e7d32"/>
+<text x="487.0" y="102.6" font-size="16" fill="#263238" text-anchor="middle" xml:space="preserve" font-weight="bold"><tspan>–</tspan><tspan font-style="italic">ε</tspan></text>
+</svg>
