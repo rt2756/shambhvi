@@ -1,0 +1,376 @@
+{
+ "title": "9. Hydrocarbons",
+ "tests": [
+  {
+   "q": [
+    {
+     "t": "In 5-methylhex-2-yne, how many carbon atoms must lie on one straight line?",
+     "n": 4,
+     "k": "2+2",
+     "e": "The molecule is $\\ce{CH3-C#C-CH2-CH(CH3)2}$. C2 and C3 are $sp$ carbons: their two $\\sigma$ bonds point in opposite directions. So the line runs through C1, C2, C3 and C4, four carbon atoms. At C4, an $sp^3$ carbon, the chain bends."
+    },
+    {
+     "t": "How many tertiary (3°) hydrogen atoms has 3-ethyl-2,4-dimethylpentane?",
+     "n": 3,
+     "k": "1+1+1",
+     "e": "Write it out: $\\ce{(CH3)2CH-CH(C2H5)-CH(CH3)2}$. C2, C3 and C4 are each joined to three carbons and hold one H each. All the other H atoms are on $\\ce{CH3}$ groups (1°) or on the $\\ce{CH2}$ of the ethyl group (2°). So there are 3."
+    },
+    {
+     "t": "Which sodium salt gives 2-methylpropane when it is heated with soda lime?",
+     "o": [
+      "sodium 3-methylbutanoate",
+      "sodium 2-methylpropanoate",
+      "sodium pentanoate",
+      "sodium 2-methylbutanoate"
+     ],
+     "e": "Soda lime takes away the –COO carbon and puts H in its place. Sodium 3-methylbutanoate, $\\ce{(CH3)2CHCH2COONa}$, leaves $\\ce{(CH3)2CHCH3}$, which is 2-methylpropane. The 2-methylpropanoate leaves propane; the pentanoate and the 2-methylbutanoate, $\\ce{CH3CH2CH(CH3)COONa}$, both leave butane."
+    },
+    {
+     "t": "One carbon of a <em>staggered</em> ethane molecule is held still, and the other is turned by exactly 180°. What can be said about the result?",
+     "o": [
+      "It is eclipsed, and its energy is $12.5\\ \\text{kJ mol}^{-1}$ higher than at the start.",
+      "It is staggered again, and its energy is the same as at the start.",
+      "It is eclipsed, and its energy is $37.5\\ \\text{kJ mol}^{-1}$ higher, because it has crossed three energy hills.",
+      "It is a new isomer that can be kept in a separate bottle."
+     ],
+     "e": "Every 60° changes staggered into eclipsed or back. $180° = 3 \\times 60°$, an odd number of changes, so the molecule ends eclipsed. The energy depends only on where it ends, not on the hills crossed on the way: $12.5\\ \\text{kJ mol}^{-1}$ above staggered."
+    },
+    {
+     "t": "A solution of sodium propanoate in water is electrolysed. Which gases come off at the <em>anode</em>?",
+     "o": [
+      "butane and carbon dioxide",
+      "ethane and carbon dioxide",
+      "butane and hydrogen",
+      "propane and oxygen"
+     ],
+     "e": "At the anode $\\ce{C2H5COO^-}$ loses an electron and the radical breaks into $\\ce{CO2}$ and $\\ce{C2H5^.}$. Two ethyl radicals join to give butane. Hydrogen comes off at the <em>other</em> electrode, the cathode, where water is reduced."
+    },
+    {
+     "t": "Which compound has a <em>cis</em> and a <em>trans</em> form (geometrical isomers)?",
+     "o": [
+      "$\\ce{CHBr=C(CH3)C2H5}$",
+      "$\\ce{CH2=C(CH3)C2H5}$",
+      "$\\ce{(CH3)2C=CHBr}$",
+      "$\\ce{CBr2=CHC2H5}$"
+     ],
+     "e": "Each carbon of the C=C must hold two <em>different</em> groups. In $\\ce{CHBr=C(CH3)C2H5}$ one carbon has H and Br, the other $\\ce{CH3}$ and $\\ce{C2H5}$. In each of the others one carbon holds two alike: two H, two $\\ce{CH3}$ or two Br."
+    },
+    {
+     "t": "HCl is added to methylidenecyclopentane (a five-membered ring with $\\ce{=CH2}$ on one carbon) in the presence of a peroxide. What is the main product?",
+     "o": [
+      "1-chloro-1-methylcyclopentane",
+      "(chloromethyl)cyclopentane",
+      "1-chloro-2-methylcyclopentane",
+      "chlorocyclohexane"
+     ],
+     "e": "Peroxide reverses the addition of HBr only. A carbon radical cannot take H from HCl, because the H–Cl bond is too strong. So the ionic way is followed: $\\ce{H+}$ joins the $\\ce{CH2}$ end, the plus is left on the ring carbon (a 3° cation), and $\\ce{Cl^-}$ joins there."
+    },
+    {
+     "t": "Which of these give off hydrogen when warmed with sodium metal? Tick all that apply.",
+     "o": [
+      "3,3-dimethylbut-1-yne",
+      "ethynylcyclohexane",
+      "hex-3-yne",
+      "ethenylbenzene (styrene)"
+     ],
+     "m": 2,
+     "e": "Sodium reacts with an H that sits on an $sp$ carbon, that is, with a <em>terminal</em> alkyne. In 3,3-dimethylbut-1-yne, $\\ce{(CH3)3CC#CH}$, and in ethynylcyclohexane, $\\ce{C6H11C#CH}$, there is one such H. In hex-3-yne both $sp$ carbons are joined to ethyl groups. In styrene every H is on an $sp^2$ carbon, which is not acidic enough."
+    },
+    {
+     "t": "One mole of each compound is treated with one mole of chlorine and a little $\\ce{FeCl3}$ in the dark. Which one gives mainly the <em>meta</em> product?",
+     "o": [
+      "$\\ce{C6H5-CO-C2H5}$",
+      "$\\ce{C6H5-NH-CO-CH3}$",
+      "$\\ce{C6H5-O-CH3}$",
+      "$\\ce{C6H5-Br}$"
+     ],
+     "e": "Look at the atom joined to the ring. In $\\ce{C6H5COC2H5}$ it is the carbon of C=O: no lone pair, and it pulls electrons, so <em>meta</em>. In the others the joined atom (N, O or Br) has a lone pair that can help the plus at the <em>ortho</em> and <em>para</em> positions."
+    },
+    {
+     "t": "The vapour of an open-chain alkyne (one triple bond, no other multiple bond) needs exactly 7 times its own volume of oxygen to burn completely, at the same temperature and pressure. How many carbon atoms has one molecule of it?",
+     "n": 5,
+     "k": "(2*7+1)/3",
+     "e": "For $\\ce{C_nH_{2n-2}}$ the oxygen needed is $n + (2n-2)/4 = (3n-1)/2$ volumes. $(3n-1)/2 = 7$ gives $n = 5$. Check with $\\ce{C5H8}$: $\\ce{C5H8 + 7O2 -> 5CO2 + 4H2O}$."
+    }
+   ]
+  },
+  {
+   "q": [
+    {
+     "t": "What volume of hydrogen, in litres at STP ($22.4\\ \\text{L mol}^{-1}$), changes 0.100 mol of 2-methylbut-1-en-3-yne completely into an alkane?",
+     "n": 6.72,
+     "k": "0.1*3*22.4",
+     "tol": 0.01,
+     "e": "$\\ce{CH2=C(CH3)-C#CH}$ has one $\\pi$ bond in C=C and two in C≡C, three in all. Each takes one $\\ce{H2}$, giving 2-methylbutane. $0.100 \\times 3 = 0.300\\ \\text{mol}$, and $0.300 \\times 22.4 = 6.72\\ \\text{L}$."
+    },
+    {
+     "t": "1,1-Dimethylcyclopentane is chlorinated so that only one H is replaced. How many different monochloro products are possible, if stereoisomers are counted separately?",
+     "n": 5,
+     "k": "1+2+2",
+     "e": "There are three kinds of H. <b>On a methyl:</b> 1 product; its ring carbon C1 has two equal halves of the ring, so it is not a stereocentre. <b>On C2</b> (same as C5): the carbon with Cl has four different groups, so 2 mirror-image forms. <b>On C3</b> (same as C4): going round the ring one way you meet $\\ce{C(CH3)2}$ sooner than the other way, so again four different groups and 2 forms. Total $1 + 2 + 2 = 5$."
+    },
+    {
+     "t": "The compound drawn is treated with ozone, then with zinc and water. What is formed?",
+     "o": [
+      "5-oxoheptanal",
+      "6-oxoheptanal",
+      "2-ethylpentanedial",
+      "cyclopentanone and ethanal"
+     ],
+     "img": "assets/img/class11/chemistry/9/t_ring_alkene.svg",
+     "alt": "A five-membered ring with one double bond; one carbon of the double bond carries an ethyl group",
+     "e": "The C=C is <em>inside</em> the ring, so cutting it opens the ring and no carbon is lost. The ring carbon with the ethyl group becomes a ketone, the other one, which had an H, becomes an aldehyde: $\\ce{OHC-CH2CH2CH2-CO-CH2CH3}$. Count from CHO: seven carbons, C=O on C5."
+    },
+    {
+     "t": "An alkene $\\ce{C7H14}$ is boiled with acidic $\\ce{KMnO4}$. The only organic products are ethanoic acid and pentan-2-one. Which alkene is it?",
+     "o": [
+      "3-methylhex-2-ene",
+      "3-methylhex-3-ene",
+      "2-methylhex-2-ene",
+      "3-ethylpent-2-ene"
+     ],
+     "e": "Hot $\\ce{KMnO4}$ cuts C=C. The acid with 2 C comes from $\\ce{CH3CH=}$ and the ketone from $\\ce{=C(CH3)CH2CH2CH3}$. Joined: $\\ce{CH3CH=C(CH3)CH2CH2CH3}$, 3-methylhex-2-ene. 3-Methylhex-3-ene would give propanoic acid and butan-2-one; 3-ethylpent-2-ene would give pentan-3-one."
+    },
+    {
+     "t": "How many of these six species are aromatic? Take every ring as flat where it can be. Cyclopentadienyl <em>cation</em>, cyclopropenyl <em>cation</em>, cycloheptatrienyl <em>anion</em>, cyclononatetraenyl <em>anion</em> ($\\ce{C9H9^-}$), naphthalene, cyclohexa-1,4-diene.",
+     "n": 3,
+     "k": "0+1+0+1+1+0",
+     "e": "Count $\\pi$ electrons round the ring; a C=C gives 2, a minus 2, a plus 0. Cyclopentadienyl cation 4: no. Cyclopropenyl cation 2: yes. Cycloheptatrienyl anion 8: no. $\\ce{C9H9^-}$: four C=C and a minus make 10: yes. Naphthalene 10: yes. Cyclohexa-1,4-diene has two $sp^3$ carbons in the ring: no. So 3."
+    },
+    {
+     "t": "A student plans four Friedel–Crafts reactions, each with anhydrous $\\ce{AlCl3}$. Which plans will <em>fail</em>? Tick all that apply.",
+     "o": [
+      "$\\ce{C6H5NO2 + C2H5Cl}$, to put an ethyl group on the ring of nitrobenzene",
+      "$\\ce{C6H6 + C6H5Cl}$, to join two rings into biphenyl",
+      "$\\ce{C6H5OCH3 + CH3COCl}$, to make a methoxy ketone",
+      "$\\ce{C6H5CH3 + (CH3)3CCl}$, to make a <em>tert</em>-butyltoluene"
+     ],
+     "m": 2,
+     "e": "Two things are needed: a halide that can give a cation, and a ring rich enough to attack it. Nitrobenzene is too poor in electrons. Chlorobenzene cannot supply $\\ce{C6H5+}$: its C–Cl bond is strengthened by the lone pair of Cl, and the phenyl cation is very unstable. Anisole and toluene are richer than benzene, $\\ce{CH3CO+}$ and $\\ce{(CH3)3C+}$ form easily, so those two plans work."
+    },
+    {
+     "t": "Which compound has the largest dipole moment?",
+     "o": [
+      "<em>trans</em>-$\\ce{CH3CH=CHCN}$",
+      "<em>cis</em>-$\\ce{CH3CH=CHCN}$",
+      "<em>trans</em>-$\\ce{CH3CH=CHCH3}$",
+      "<em>cis</em>-$\\ce{CH3CH=CHCH3}$"
+     ],
+     "e": "$\\ce{CN}$ pulls electrons strongly and $\\ce{CH3}$ pushes them. On <em>opposite</em> sides, the push at one end and the pull at the other move electrons in the same direction, so the two dipoles add up. In the <em>cis</em> nitrile they point partly against each other. The two but-2-enes have no strongly pulling group: the <em>trans</em> form has zero, the <em>cis</em> form only a small moment."
+    },
+    {
+     "t": "1,4-Dimethylcyclohexane is monochlorinated in light. The relative reactivity of one H is 1° : 2° : 3° = 1 : 3.8 : 5.0. What percentage of the monochloro products has Cl on a $\\ce{CH2}$ of the ring?",
+     "n": 65.5,
+     "k": "8*3.8/(6*1+8*3.8+2*5)*100",
+     "tol": 0.2,
+     "e": "Count: two $\\ce{CH3}$ give 6 H (1°), four ring $\\ce{CH2}$ give 8 H (2°), two CH give 2 H (3°). Shares: $6 \\times 1 = 6$, $8 \\times 3.8 = 30.4$, $2 \\times 5.0 = 10$. Total $46.4$. For the $\\ce{CH2}$ positions: $30.4/46.4 = 65.5\\,\\%$."
+    },
+    {
+     "t": "HBr is added to propene with $1.0 \\times 10^{-3}\\ \\text{mol}$ of benzoyl peroxide. Every peroxide molecule breaks into two radicals, and every one of these radicals starts one chain. In the end 0.50 mol of 1-bromopropane has formed. How many product molecules does one chain make on average?",
+     "n": 250,
+     "k": "0.5/(2*0.001)",
+     "e": "The number of chains is $2 \\times 1.0 \\times 10^{-3} = 2.0 \\times 10^{-3}\\ \\text{mol}$. One chain makes $0.50/(2.0 \\times 10^{-3}) = 250$ molecules. This is why a <em>trace</em> of peroxide is enough: each turn of the chain gives a new $\\ce{Br^.}$."
+    },
+    {
+     "t": "p$K_a$ values: water 15.7, ethyne 25, ammonia 38. Which of these reactions go nearly to completion from left to right? Tick all that apply.",
+     "o": [
+      "$\\ce{HC#CH + NaNH2 -> HC#CNa + NH3}$",
+      "$\\ce{HC#CNa + H2O -> HC#CH + NaOH}$",
+      "$\\ce{HC#CH + NaOH -> HC#CNa + H2O}$",
+      "$\\ce{NH3 + HC#CNa -> NaNH2 + HC#CH}$"
+     ],
+     "m": 2,
+     "e": "A proton goes from the stronger acid (lower p$K_a$) to the base of the weaker acid. Ethyne (25) is a stronger acid than ammonia (38), so it gives $\\ce{H+}$ to $\\ce{NH2^-}$. Water (15.7) is a stronger acid than ethyne, so it gives $\\ce{H+}$ to $\\ce{HC#C^-}$. The other two are these same reactions written backwards."
+    }
+   ]
+  },
+  {
+   "q": [
+    {
+     "t": "The Newman projection shows a hydrocarbon. What is its IUPAC name?",
+     "o": [
+      "2,3-dimethylpentane",
+      "2-ethyl-3-methylbutane",
+      "3,4-dimethylpentane",
+      "2,2-dimethylpentane"
+     ],
+     "img": "assets/img/class11/chemistry/9/t_newman.svg",
+     "alt": "Newman projection. Front carbon: CH3 at the top, CH3 at the lower right, H at the lower left. Back carbon: H at the upper right, C2H5 at the bottom, CH3 at the upper left",
+     "e": "Front carbon: two $\\ce{CH3}$ and one H. Back carbon: one $\\ce{CH3}$, one $\\ce{C2H5}$ and one H. Joined: $\\ce{(CH3)2CH-CH(CH3)-CH2CH3}$. The longest chain runs through the ethyl group and has five carbons, with methyls on C2 and C3: 2,3-dimethylpentane."
+    },
+    {
+     "t": "20.0 mL of a mixture of methane, ethene and ethyne is passed through ammoniacal silver nitrate; 15.0 mL is left. This is passed through bromine in $\\ce{CCl4}$; 7.0 mL is left. What volume of oxygen, in mL, is needed to burn a fresh 20.0 mL of the mixture completely? (All volumes at the same temperature and pressure.)",
+     "n": 50.5,
+     "k": "7*2+8*3+5*2.5",
+     "tol": 0.1,
+     "e": "Silver nitrate takes out ethyne: 5.0 mL. Bromine takes out ethene: 8.0 mL. Methane is left: 7.0 mL. One volume needs $x + y/4$ volumes of $\\ce{O2}$: methane 2, ethene 3, ethyne 2.5. Total $7.0 \\times 2 + 8.0 \\times 3 + 5.0 \\times 2.5 = 14 + 24 + 12.5 = 50.5\\ \\text{mL}$."
+    },
+    {
+     "t": "Over palladium, cyclohexene can turn into other hydrocarbons by itself: $\\ce{3C6H10 -> C6H6 + 2C6H12}$. Hydrogenation to cyclohexane gives out $120\\ \\text{kJ mol}^{-1}$ for cyclohexene and $208\\ \\text{kJ mol}^{-1}$ for benzene. What is $\\Delta H$ of the reaction as written, in kJ?",
+     "n": -152,
+     "k": "208-3*120",
+     "e": "Measure every energy from cyclohexane. Three cyclohexene molecules lie $3 \\times 120 = 360\\ \\text{kJ}$ above it. The products are one benzene at 208 and two cyclohexane at 0. $\\Delta H = 208 - 360 = -152\\ \\text{kJ}$. This is just the resonance energy of benzene: three separate C=C are brought together into one aromatic ring."
+    },
+    {
+     "t": "HBr is added to four alkenes in the dark, without peroxide. Which one gives mainly a bromide whose Br is on a carbon that was <em>not</em> part of the C=C?",
+     "o": [
+      "3-phenylbut-1-ene",
+      "4-methylpent-1-ene",
+      "2-methylbut-1-ene",
+      "1-phenylbut-1-ene"
+     ],
+     "e": "$\\ce{H+}$ joins the end carbon of 3-phenylbut-1-ene and leaves a 2° cation on C2. The next carbon, C3, holds an H, a $\\ce{CH3}$ and a phenyl group. A hydride shift moves the plus there: 3° and benzylic. $\\ce{Br^-}$ joins C3, which was outside the C=C. In 4-methylpent-1-ene a shift from C3 would only give another 2° cation; the other two form a 3° or a benzylic cation at once."
+    },
+    {
+     "t": "Three alkenes are treated separately: (i) <em>cis</em>-hex-3-ene with cold dilute alkaline $\\ce{KMnO4}$; (ii) <em>trans</em>-hex-3-ene with bromine in $\\ce{CCl4}$; (iii) <em>trans</em>-pent-2-ene with bromine in $\\ce{CCl4}$. Add up the number of stereoisomers formed in the three reactions.",
+     "n": 4,
+     "k": "1+1+2",
+     "e": "(i) $\\ce{KMnO4}$ adds two OH <em>syn</em>. <em>cis</em> + <em>syn</em> on a symmetrical alkene gives the meso diol: 1. (ii) Bromine adds <em>anti</em>. <em>trans</em> + <em>anti</em> on a symmetrical alkene gives the meso dibromide: 1. (iii) The two carbons of pent-2-ene carry different alkyl groups, so there can be no meso form; $\\ce{Br^-}$ opens the ring at either carbon, and a pair of enantiomers forms: 2. Sum $1 + 1 + 2 = 4$."
+    },
+    {
+     "t": "The ketone drawn is nitrated with one mole of nitric acid in sulphuric acid. At which marked position does the nitro group mainly go?",
+     "o": [
+      "Q",
+      "P",
+      "R",
+      "S"
+     ],
+     "img": "assets/img/class11/chemistry/9/t_rings.svg",
+     "alt": "Two benzene rings joined by a C=O group. The left ring has CH3 opposite the C=O; P marks a carbon next to the one that holds C=O and Q a carbon next to the one that holds CH3. The right ring has no other group; R marks a carbon two places from the one that holds C=O and S the carbon opposite to it",
+     "e": "Two rings share one C=O group, which pulls electrons from both. The ring with $\\ce{CH3}$ is richer, so it is attacked. On that ring $\\ce{CH3}$ directs to its own <em>ortho</em> places (its <em>para</em> place is taken by C=O), and C=O directs to <em>its meta</em> places. These are the same carbon, Q. P is <em>ortho</em> to C=O and <em>meta</em> to $\\ce{CH3}$. R and S are on the poorer ring."
+    },
+    {
+     "t": "1.62 g of a mixture of cyclohexene and cyclohexa-1,3-diene takes up exactly 4.80 g of bromine in the dark, until no C=C is left. How much heat, in kJ, is given out when another 1.62 g of the mixture is hydrogenated to cyclohexane? (Heats of hydrogenation 120 and 232 $\\text{kJ mol}^{-1}$; H = 1, C = 12, Br = 80)",
+     "n": 3.52,
+     "k": "0.01*120+0.01*232",
+     "tol": 0.02,
+     "e": "Let there be $x$ mol of cyclohexene ($M = 82$) and $y$ mol of the diene ($M = 80$). Mass: $82x + 80y = 1.62$. Bromine: $4.80/160 = 0.0300\\ \\text{mol}$, so $x + 2y = 0.0300$. Put $x = 0.0300 - 2y$: $2.46 - 84y = 1.62$, so $y = 0.0100$ and $x = 0.0100$. Heat: $0.0100 \\times 120 + 0.0100 \\times 232 = 3.52\\ \\text{kJ}$."
+    },
+    {
+     "t": "Which sequence turns 3-methylbut-1-yne into <em>trans</em>-4-methylpent-2-ene?",
+     "o": [
+      "$\\ce{NaNH2}$, then $\\ce{CH3Br}$, then sodium in liquid ammonia",
+      "$\\ce{NaNH2}$, then $\\ce{CH3Br}$, then $\\ce{H2}$ with Lindlar's catalyst",
+      "sodium in liquid ammonia, then $\\ce{CH3Br}$",
+      "$\\ce{H2}$ with Lindlar's catalyst, then $\\ce{NaNH2}$, then $\\ce{CH3Br}$"
+     ],
+     "e": "The alkyne $\\ce{(CH3)2CHC#CH}$ has 5 C, the product 6 C, so one carbon must be joined on first, while the acidic H of the terminal alkyne is still there. $\\ce{NaNH2}$ takes that H, and $\\ce{(CH3)2CHC#C^-}$ joins $\\ce{CH3Br}$: 4-methylpent-2-yne. Then sodium in ammonia gives the <em>trans</em> alkene; Lindlar's catalyst would give the <em>cis</em> one. Once the triple bond has become a double bond, $\\ce{NaNH2}$ finds no acidic H to take."
+    },
+    {
+     "t": "For which alkenes does HBr give the <em>same</em> bromoalkane with a peroxide as without it? Ignore stereoisomers. Tick all that apply.",
+     "o": [
+      "hex-3-ene",
+      "cyclopentene",
+      "2-methylpropene",
+      "phenylethene (styrene)"
+     ],
+     "m": 2,
+     "e": "Peroxide changes <em>which</em> of the two C=C carbons gets Br. If the two carbons are alike, it makes no difference: hex-3-ene gives 3-bromohexane and cyclopentene gives bromocyclopentane either way. 2-Methylpropene gives 2-bromo-2-methylpropane without and 1-bromo-2-methylpropane with peroxide; styrene gives 1-bromo-1-phenylethane without and 1-bromo-2-phenylethane with it."
+    },
+    {
+     "t": "All the open-chain alkynes of formula $\\ce{C5H8}$ are treated, one by one, with water, $\\ce{HgSO4}$ and dilute $\\ce{H2SO4}$. How many <em>different</em> carbonyl compounds are obtained altogether?",
+     "n": 3,
+     "k": "1+1+1",
+     "e": "There are three alkynes. Pent-1-yne: OH goes to C2, giving pentan-2-one. Pent-2-yne: the two inner carbons are both substituted, so OH goes to either, giving pentan-2-one and pentan-3-one. 3-Methylbut-1-yne gives 3-methylbutan-2-one. Different compounds: pentan-2-one, pentan-3-one and 3-methylbutan-2-one, 3 in all. No aldehyde forms, since only ethyne gives one."
+    }
+   ]
+  },
+  {
+   "q": [
+    {
+     "t": "Three alkenes P, Q and R with different structural formulas all give 3-methylpentane with hydrogen and nickel. P can be separated into two mirror-image forms. Q has a <em>cis</em> and a <em>trans</em> form. R has neither kind of stereoisomer. Which statements are correct? Tick all that apply.",
+     "o": [
+      "Q and R give the same main product with HBr in the dark.",
+      "After ozonolysis with zinc and water, Q and R give ketones with different numbers of carbon atoms.",
+      "The 3-methylpentane made from P can still be separated into mirror-image forms.",
+      "P gives out the least heat of the three on hydrogenation."
+     ],
+     "m": 2,
+     "e": "The C=C can go in three places. P is 3-methylpent-1-ene, $\\ce{CH2=CH-CH(CH3)-C2H5}$: its C3 holds four different groups. Q is $\\ce{CH3CH=C(CH3)C2H5}$, and R is $\\ce{CH2=C(C2H5)2}$. $\\ce{H+}$ turns both Q and R into the 3° cation $\\ce{(C2H5)2C^+CH3}$, so both give 3-bromo-3-methylpentane. Ozonolysis of Q gives butan-2-one (4 C) and ethanal; R gives pentan-3-one (5 C) and methanal. Hydrogen turns the $\\ce{CH2=CH}$ group of P into a second ethyl group, so C3 no longer holds four different groups and the mirror forms are gone. P has only one alkyl group on its C=C, Q has three and R two: P is the least stable and gives out the <em>most</em> heat."
+    },
+    {
+     "t": "What mass of the white solid, in g, is obtained from 2.32 g of A? (Ag = 108, C = 12, H = 1)",
+     "n": 4.46,
+     "k": "2.32/116*(9*12+7+108)",
+     "tol": 0.02,
+     "p": "Hydrocarbon A, $\\ce{C9H8}$, gives a white solid with ammoniacal silver nitrate. Boiling A with alkaline $\\ce{KMnO4}$ and then adding acid gives benzene-1,4-dicarboxylic acid. With one mole of $\\ce{H2}$ over Lindlar's catalyst A gives B, $\\ce{C9H10}$. With water, $\\ce{HgSO4}$ and dilute $\\ce{H2SO4}$ A gives C, $\\ce{C9H10O}$.",
+     "pn": 2,
+     "e": "The acid shows two side chains in the 1,4-positions. The white solid shows a $\\ce{-C#CH}$ end. A benzene ring (6 C) and $\\ce{-C#CH}$ (2 C) leave one carbon, a $\\ce{CH3}$: A is 1-ethynyl-4-methylbenzene, $M = 116$. It has <em>one</em> acidic H, which Ag replaces: $\\ce{C9H7Ag}$, $M = 108 + 7 + 108 = 223$. $2.32/116 = 0.0200\\ \\text{mol}$, and $0.0200 \\times 223 = 4.46\\ \\text{g}$."
+    },
+    {
+     "t": "Which statements about B and C are correct? Tick all that apply.",
+     "o": [
+      "With HBr and benzoyl peroxide, B gives a bromide with Br on the <em>end</em> carbon of the side chain.",
+      "With $\\ce{Br2}$ and $\\ce{FeBr3}$, the ring of C is attacked mainly next to its $\\ce{CH3}$ group.",
+      "B exists as a <em>cis</em> and a <em>trans</em> form.",
+      "C is an aldehyde, and so gives a silver mirror."
+     ],
+     "m": 2,
+     "e": "B is 1-ethenyl-4-methylbenzene. $\\ce{Br^.}$ adds to the end carbon, because that leaves a benzylic radical; H then joins the inner carbon. B has no <em>cis</em> and <em>trans</em> forms, because its end carbon holds two H. Water adds to A with OH on the inner carbon, so C is a ketone, 4-methylacetophenone, not an aldehyde. On the ring of C, $\\ce{CH3}$ directs to its <em>ortho</em> places and C=O to its <em>meta</em> places: these are the same carbons, next to $\\ce{CH3}$."
+    },
+    {
+     "t": "Alkane X, $\\ce{C7H16}$, has just one 3° hydrogen atom. The chloride made by replacing it loses HCl with alcoholic KOH and gives a single alkene, which ozonolysis (then zinc and water) cuts into ethanal and a ketone. X itself is now chlorinated in light until only monochloro products are present. The reactivities of 1°, 2° and 3° H are 1 : 3.8 : 5.0. What percentage of the product molecules is <em>chiral</em> (has a mirror image that does not fit on it)?",
+     "n": 62.0,
+     "k": "6*3.8/(9+6*3.8+5)*100",
+     "tol": 0.2,
+     "e": "<b>Find X.</b> Ethanal means that the alkene has a $\\ce{CH3CH=}$ end. It has 7 C, so the ketone has 5 C. One group on the 3° carbon was therefore ethyl. The other two share 4 C. Methyl and propyl would give other alkenes as well, so both are ethyl. X is 3-ethylpentane, $\\ce{(C2H5)3CH}$, and the ketone is pentan-3-one. <b>Shares:</b> 1° $9 \\times 1 = 9$; 2° $6 \\times 3.8 = 22.8$; 3° $1 \\times 5.0 = 5.0$. Total $36.8$. <b>Chiral?</b> In 1-chloro-3-ethylpentane and in 3-chloro-3-ethylpentane, C3 still holds two or three ethyl groups: not chiral. In 2-chloro-3-ethylpentane, C2 holds H, Cl, $\\ce{CH3}$ and $\\ce{CH(C2H5)2}$: a stereocentre, so every such molecule is chiral. $22.8/36.8 = 62.0\\,\\%$."
+    },
+    {
+     "t": "A solution in water of sodium butanoate and sodium 2-methylbutanoate is electrolysed. How many alkanes can form at the anode by the joining of <em>two</em> alkyl radicals, if stereoisomers are counted separately?",
+     "n": 6,
+     "k": "1+2+3",
+     "e": "Each ion loses an electron and $\\ce{CO2}$. The radicals are propyl, $\\ce{C3H7^.}$, and butan-2-yl, $\\ce{CH3CH2CH^.CH3}$, and they can meet in three ways. <b>Propyl + propyl:</b> hexane, 1. <b>Propyl + butan-2-yl:</b> 3-methylhexane. Its C3 holds H, $\\ce{CH3}$, $\\ce{C2H5}$ and $\\ce{C3H7}$, a stereocentre: 2 enantiomers. <b>Butan-2-yl + butan-2-yl:</b> 3,4-dimethylhexane, with two stereocentres that hold the same set of groups: a pair of enantiomers and a meso form, 3. Total $1 + 2 + 3 = 6$."
+    },
+    {
+     "t": "1-Chloropropane in which every <em>middle</em> carbon is $\\ce{^{13}C}$ is warmed with benzene and anhydrous $\\ce{AlCl3}$. The main product is separated and boiled with alkaline $\\ce{KMnO4}$, then acidified. Where is the $\\ce{^{13}C}$?",
+     "o": [
+      "in the $\\ce{-COOH}$ carbon of every molecule of the acid",
+      "in none of the acid molecules; it is all lost as $\\ce{CO2}$",
+      "in the $\\ce{-COOH}$ carbon of about half of the acid molecules",
+      "in the ring carbon that carries the side chain"
+     ],
+     "e": "The 1° cation would become the 2° cation by a hydride shift, $\\ce{CH3-CH+-CH3}$, whose plus sits on the <em>middle</em> carbon. So the labelled carbon joins the ring: 2-phenylpropane. Hot $\\ce{KMnO4}$ keeps the benzylic carbon as $\\ce{-COOH}$ and burns off the rest. The benzylic carbon is the labelled one in every molecule. Without the shift (propylbenzene), the label would have been lost completely."
+    },
+    {
+     "t": "Alkene E, $\\ce{C6H12}$, gives only one compound on ozonolysis, an aldehyde. With bromine in $\\ce{CCl4}$, E gives a single dibromide that <em>cannot</em> be separated into mirror-image forms. Which reagents turn E into a product that <em>can</em> be separated into mirror-image forms? Tick all that apply.",
+     "o": [
+      "cold dilute alkaline $\\ce{KMnO4}$",
+      "$\\ce{D2}$ over platinum (D is $\\ce{^2H}$)",
+      "$\\ce{H2}$ over platinum",
+      "$\\ce{O3}$, then zinc and water"
+     ],
+     "m": 2,
+     "e": "One aldehyde from both halves: E is hex-3-ene. Bromine adds <em>anti</em>, and the product is meso; that happens with the <em>trans</em> form. Now take <em>syn</em> additions to <em>trans</em>-hex-3-ene: they give a pair of enantiomers. $\\ce{KMnO4}$ gives hexane-3,4-diol in this way. $\\ce{D2}$ on a metal also adds <em>syn</em>, and each of the two carbons then holds H, D and two different carbon groups, so it is a stereocentre. $\\ce{H2}$ gives hexane and ozone gives propanal, neither with a stereocentre."
+    },
+    {
+     "t": "Which statements about nitration are correct? Tick all that apply.",
+     "o": [
+      "$\\ce{C6H5CF3}$ gives mainly the <em>meta</em> product, although $\\ce{-CF3}$ has neither a multiple bond nor a plus.",
+      "$\\ce{C6H5-C6H5}$ (biphenyl) reacts faster than benzene, mainly at <em>ortho</em> and <em>para</em>, because the second ring can share the plus.",
+      "$\\ce{C6H5N+(CH3)3}$ gives mainly <em>ortho</em> and <em>para</em> products, because nitrogen lends its lone pair.",
+      "$\\ce{C6H5CH=CH-NO2}$ gives mainly the <em>meta</em> product, because $\\ce{-NO2}$ always directs to <em>meta</em>."
+     ],
+     "m": 2,
+     "e": "Judge the arenium ion. Three F atoms make the carbon of $\\ce{-CF3}$ very poor in electrons; a plus on the ring carbon beside it is the worst case, so <em>meta</em> wins. In biphenyl a plus on the joined carbon is benzylic to the other ring and is shared by it. In $\\ce{C6H5N+(CH3)3}$ nitrogen has <em>no</em> lone pair left, only a plus: <em>meta</em>. In $\\ce{C6H5CH=CHNO2}$ the group on the ring is a C=C, not $\\ce{NO2}$; its $\\pi$ electrons can help a plus at the joined carbon, so attack is at <em>ortho</em> and <em>para</em>, only slowly."
+    },
+    {
+     "t": "10 mL of a gaseous hydrocarbon is exploded with an excess of oxygen. After cooling to room temperature the volume has fallen by 25 mL; potassium hydroxide then takes up another 40 mL. One mole of the hydrocarbon adds only one mole of $\\ce{H2}$. Ozonolysis gives a single compound with four carbons in an <em>unbranched</em> chain and a CHO group at each end. What is the hydrocarbon?",
+     "o": [
+      "cyclobutene",
+      "buta-1,3-diene",
+      "3-methylcyclopropene",
+      "but-2-yne"
+     ],
+     "e": "KOH takes up $\\ce{CO2}$: 40 mL from 10 mL, so 4 C. The first fall is $1 + y/4$ volumes for one volume: $1 + y/4 = 2.5$, so $y = 6$. $\\ce{C4H6}$ has two degrees of unsaturation, but only one is a $\\pi$ bond (one $\\ce{H2}$), so there is a ring. Ozone cuts the C=C and no carbon is lost, so the C=C is <em>in</em> the ring. $\\ce{OHC-CH2-CH2-CHO}$ closes back to cyclobutene. 3-Methylcyclopropene would give a branched dialdehyde."
+    },
+    {
+     "t": "The strain of an eclipsed form is taken as a sum over the three pairs of bonds that hide each other. In eclipsed ethane (three H/H pairs) it is $12.5\\ \\text{kJ mol}^{-1}$. In the eclipsed form of butane with one H/H pair and two $\\ce{CH3}$/H pairs it is $16.0\\ \\text{kJ mol}^{-1}$. Estimate, in $\\text{kJ mol}^{-1}$, how much higher the eclipsed form of 2,2-dimethylpropane is than its staggered form, for a turn about one C–C bond.",
+     "n": 17.75,
+     "k": "3*(16-12.5/3)/2",
+     "tol": 0.15,
+     "e": "One H/H pair: $12.5/3 = 4.17$. Then two $\\ce{CH3}$/H pairs cost $16.0 - 4.17 = 11.83$, so one costs $5.917$. In $\\ce{CH3-C(CH3)3}$, seen along a C–C bond, one carbon holds three H and the other three $\\ce{CH3}$. Eclipsed, it has three $\\ce{CH3}$/H pairs: $3 \\times 5.917 = 17.75\\ \\text{kJ mol}^{-1}$. The staggered form of 2,2-dimethylpropane has no 60° contact between two $\\ce{CH3}$ groups on the two carbons, since one of them holds only H, so nothing has to be taken off."
+    }
+   ]
+  }
+ ]
+}

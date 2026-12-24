@@ -1,0 +1,383 @@
+{
+ "title": "7. Alternating Current",
+ "tests": [
+  {
+   "q": [
+    {
+     "t": "The controller of a model railway gives an alternating voltage. On the screen of an oscilloscope the sine reaches from its lowest to its highest point over $50\\ \\text V$. What does an ordinary a.c. voltmeter show, in volts?",
+     "n": 17.7,
+     "u": "V",
+     "k": "25/2**0.5",
+     "e": "From the lowest to the highest point is <b>twice</b> the peak value: $v_m = 25\\ \\text V$. The voltmeter shows the rms value: $\\dfrac{25}{\\sqrt2} = 17.7\\ \\text V$.",
+     "tol": 0.1
+    },
+    {
+     "t": "The iron sheets of a transformer pull on each other while there's a flux in the core. That's why a transformer hums. Which tone do you mainly hear from a transformer in a country where the mains have $60\\ \\text{Hz}$?",
+     "o": [
+      "$120\\ \\text{Hz}$",
+      "$60\\ \\text{Hz}$",
+      "$30\\ \\text{Hz}$",
+      "No fixed tone, because the mean flux is zero"
+     ],
+     "e": "The pull doesn't depend on the direction of the flux. It is large when the flux is large either way, and that happens <b>twice</b> in each oscillation: $2\\times60 = 120\\ \\text{Hz}$. The heat in a resistor behaves in the same way."
+    },
+    {
+     "t": "A kettle for lorry drivers takes $240\\ \\text W$ from a battery of $24\\ \\text V$. Its resistance stays the same. How much power does it take, on average, from an alternating voltage with the <b>peak</b> value $24\\ \\text V$? Answer in watts.",
+     "n": 120,
+     "u": "W",
+     "k": "240/2",
+     "e": "The voltage reaches $24\\ \\text V$ only for a moment. The mean of $\\sin^2$ is $\\tfrac12$, so the mean power is half of $\\dfrac{(24\\ \\text V)^2}R = 240\\ \\text W$: that's $120\\ \\text W$. For the same heat as from the battery the <b>rms</b> value must be $24\\ \\text V$.",
+     "tol": 1
+    },
+    {
+     "t": "On board an aircraft the alternating voltage has $400\\ \\text{Hz}$. It is joined to a coil without resistance. How many microseconds after the peak of the voltage does the current have its peak?",
+     "n": 625,
+     "u": "µs",
+     "k": "1/400/4*1e6",
+     "e": "In a coil the current is a <b>quarter</b> of an oscillation behind the voltage. One oscillation takes $\\dfrac1{400}\\ \\text s = 2500\\ \\text{µs}$, and a quarter of it is $625\\ \\text{µs}$.",
+     "tol": 1
+    },
+    {
+     "t": "A capacitor takes $0.50\\ \\text A$ from the mains in India ($230\\ \\text V$, $50\\ \\text{Hz}$). Which current does the same capacitor take from a source of $115\\ \\text V$, $60\\ \\text{Hz}$? Answer in ampere.",
+     "n": 0.3,
+     "u": "A",
+     "k": "0.50*(115/230)*(60/50)",
+     "e": "$I = \\dfrac V{X_C} = V\\cdot2\\pi fC$. The voltage is halved, and the frequency is $1.2$ times as high: $0.50\\times\\tfrac12\\times1.2 = 0.30\\ \\text A$. The higher frequency makes the reactance smaller.",
+     "tol": 0.003
+    },
+    {
+     "t": "A capacitor is joined straight to the mains socket ($230\\ \\text V$). You pull the plug at some moment. The charge can't leak away. Which direct voltage may you find at the capacitor afterwards?",
+     "o": [
+      "Anything from $0$ to about $325\\ \\text V$, depending on the moment",
+      "Always $230\\ \\text V$, because that's the voltage of the mains",
+      "Always $0$, because the mean voltage of the mains is zero",
+      "Always about $325\\ \\text V$, because the capacitor keeps the peak value"
+     ],
+     "e": "While it is plugged in, the capacitor has the voltage of the mains <b>at each moment</b>, anything between $-325\\ \\text V$ and $+325\\ \\text V$. When you pull the plug, the charge of just this moment stays. That's why a large capacitor in a device is dangerous even after the plug is out: the peak is $\\sqrt2\\times230 = 325\\ \\text V$."
+    },
+    {
+     "t": "A resistor, a coil without resistance and a capacitor are in series on $26\\ \\text V$ (rms). A voltmeter at the resistor shows $24\\ \\text V$. What does one voltmeter show that lies across the coil <b>and</b> the capacitor together? Answer in volts.",
+     "n": 10,
+     "u": "V",
+     "k": "(26**2-24**2)**0.5",
+     "e": "Together, coil and capacitor act like one reactance. Its voltage is at a right angle to that of the resistor: $V_R^2+V_X^2 = 26^2$, so $V_X = \\sqrt{676-576} = 10\\ \\text V$. The plain difference, $2\\ \\text V$, would be wrong.",
+     "tol": 0.1
+    },
+    {
+     "t": "The primary coil of a transformer has $920$ turns and is joined to $230\\ \\text V$. You put one extra turn of insulated wire round the core. Which voltage is there between its ends, in volts? (No losses, no leakage.)",
+     "n": 0.25,
+     "u": "V",
+     "k": "230/920",
+     "e": "The same flux goes through every turn, so every turn has the same voltage, in whichever coil: $\\dfrac{230\\ \\text V}{920} = 0.25\\ \\text V$. That's a handy way to find out the number of turns of an unknown transformer.",
+     "tol": 0.003
+    },
+    {
+     "t": "A ceiling fan on $230\\ \\text V$ takes $0.40\\ \\text A$. The energy meter shows that its power is $69\\ \\text W$. Find its power factor.",
+     "n": 0.75,
+     "k": "69/(230*0.40)",
+     "e": "$VI = 230\\times0.40 = 92$, but the fan takes only $69\\ \\text W$. $\\cos\\varphi = \\dfrac P{VI} = \\dfrac{69}{92} = 0.75$. The coils in the motor shift the current behind the voltage.",
+     "tol": 0.005
+    },
+    {
+     "t": "A charge that swings between a capacitor and a coil is like a block that swings on a spring. Somebody hangs a <b>heavier block</b> on the same spring and pulls it to the same distance. What do you change in the electric circuit to copy this?",
+     "o": [
+      "Take a coil with a larger inductance and the same charge",
+      "Take a capacitor with a larger capacitance and the same charge",
+      "Take the same parts and a larger charge",
+      "Take a coil with a smaller inductance and the same charge"
+     ],
+     "e": "The mass makes the block sluggish: it resists a change of velocity. In the circuit the <b>inductance</b> resists a change of the current. The distance $x$ is like the charge $q$, so the charge stays the same. The spring is like the capacitor, with $k$ as $\\dfrac1C$: a larger capacitance would be a <b>softer</b> spring. Both changes make the swinging slower, but only the larger $L$ copies the heavier block."
+    }
+   ]
+  },
+  {
+   "q": [
+    {
+     "t": "On the low setting a hair dryer for $230\\ \\text V$ (rms) sends the current of its heating wire through a diode, which cuts away every second half wave. Which rms voltage does the heating wire get, in volts? (Its resistance stays the same, and the diode itself takes no voltage.)",
+     "n": 163,
+     "u": "V",
+     "k": "230/2**0.5",
+     "e": "The heating wire is hot during half of the time only, so it gets half the power. Power goes with $V^2$. So $V = \\dfrac{230}{\\sqrt2} = 163\\ \\text V$, <b>not</b> $115\\ \\text V$.",
+     "tol": 1
+    },
+    {
+     "t": "In a loudspeaker box a capacitor of $4.0\\ \\text{µF}$ is in series with the small loudspeaker for the high tones. This loudspeaker acts like a resistor of $8.0\\ \\Omega$. At which frequency do the capacitor and the loudspeaker have equal rms voltages? Answer in kilohertz.",
+     "n": 4.97,
+     "u": "kHz",
+     "k": "1/(2*math.pi*8.0*4.0e-6)/1000",
+     "e": "The current is the same in both, so equal voltages mean equal ohms: $\\dfrac1{2\\pi fC} = R$. $f = \\dfrac1{2\\pi\\times8.0\\times4.0\\times10^{-6}} = 4970\\ \\text{Hz}$. Low tones find a large reactance and are kept away. High tones pass.",
+     "tol": 0.03
+    },
+    {
+     "t": "A resistor, a coil and a capacitor are in series on an a.c. source. Its frequency is a little <b>below</b> the resonance frequency. Which <b>single</b> small changes bring the circuit nearer to resonance? Choose <b>all</b> correct ones.",
+     "o": [
+      "Raise the frequency of the source",
+      "Push an iron rod a little way into the coil",
+      "Join a small capacitor in parallel to the one in the circuit",
+      "Join a large capacitor in series with the one in the circuit"
+     ],
+     "e": "Below resonance $X_C$ is larger than $X_L$. A higher frequency makes $X_L$ larger and $X_C$ smaller. The iron rod makes $L$ and so $X_L$ larger. A capacitor in parallel makes $C$ larger and $X_C$ smaller. All three help. A capacitor in <b>series</b> makes the total capacitance smaller, and $X_C$ grows even more.",
+     "m": 3
+    },
+    {
+     "t": "A resistor $R$, a coil without resistance and a capacitor are in series, in resonance with the source. The voltage of the capacitor is $8$ times that of the source. Now $R$ is doubled, and the source is set to $5.0\\ \\text V$ at the same frequency. Find the voltage of the capacitor now, in volts.",
+     "n": 20,
+     "u": "V",
+     "k": "8/2*5.0",
+     "e": "At resonance $I = \\dfrac VR$, so $V_C = \\dfrac{X_C}R\\,V$. At first $\\dfrac{X_C}R = 8$. With twice the resistance it is $4$: $V_C = 4\\times5.0 = 20\\ \\text V$. The circuit stays in resonance, because $R$ doesn't change the resonance frequency.",
+     "tol": 0.2
+    },
+    {
+     "t": "A capacitor with the charge $q_0$ is joined to a coil and swings without loss. The test is done again with the same capacitor and the same charge, but with a coil of <b>four times</b> the inductance. What changes?",
+     "o": [
+      "The largest current is half as large, and one oscillation takes twice as long",
+      "The largest current is the same, and one oscillation takes twice as long",
+      "The largest current is twice as large, and one oscillation takes half as long",
+      "The largest current is a quarter as large, and one oscillation takes four times as long"
+     ],
+     "e": "$T = 2\\pi\\sqrt{LC}$: four times $L$ gives twice $T$. The energy $\\dfrac{q_0^2}{2C}$ is the same, and it is equal to $\\tfrac12Li_m^2$. Four times $L$ means a quarter of $i_m^2$, so <b>half</b> the current. That fits: the same charge must move in twice the time."
+    },
+    {
+     "t": "A workshop raises its power factor from $0.60$ to $0.96$ with capacitors. The voltage and the power it takes stay the same. By how many percent does the heat loss in the supply cable fall?",
+     "n": 60.9,
+     "u": "%",
+     "k": "(1-(0.60/0.96)**2)*100",
+     "e": "$I = \\dfrac P{V\\cos\\varphi}$, so the current falls to $\\dfrac{0.60}{0.96} = 0.625$ of its value. The loss goes with $I^2$: $0.625^2 = 0.391$. It falls by $60.9\\ \\%$.",
+     "tol": 0.3
+    },
+    {
+     "t": "The primary coil of a good transformer is joined to the mains. Nothing is connected to the secondary coil. Choose <b>all</b> correct statements.",
+     "o": [
+      "The current in the primary is small and lags nearly $90^\\circ$ behind the voltage",
+      "The transformer still takes a little power, which becomes heat in the core and in the primary wire",
+      "There's no voltage at the secondary, because no current flows there",
+      "The current in the primary is limited mainly by the resistance of its wire"
+     ],
+     "e": "Without a load the primary is just a coil with a large inductance. Its back emf almost balances the mains, so the current is small and nearly wattless. The changing flux still makes some heat in the iron. The secondary does have its full voltage: an emf needs a changing flux, not a current. The resistance of the wire alone would let far too much current flow.",
+     "m": 2
+    },
+    {
+     "t": "A long line loses $8.0\\ \\%$ of the power that is fed into it. The same power is to be fed into the same line with a loss of only $0.50\\ \\%$. How many times as high must the voltage be?",
+     "n": 4,
+     "u": "times",
+     "k": "(8.0/0.50)**0.5",
+     "e": "The loss is $I^2R$ with $I = \\dfrac PV$: it goes with $\\dfrac1{V^2}$. The loss must be $\\dfrac{8.0}{0.50} = 16$ times smaller, so the voltage must be $\\sqrt{16} = 4$ times as high.",
+     "tol": 0.04
+    },
+    {
+     "t": "A coil has a resistance that is equal to its reactance at $50\\ \\text{Hz}$. It is joined to a source of $100\\ \\text{Hz}$. By how many milliseconds does the current now lag behind the voltage?",
+     "n": 1.76,
+     "u": "ms",
+     "k": "math.atan(2)/(2*math.pi)*10",
+     "e": "At twice the frequency $X_L = 2R$. The angle has $\\tan\\alpha = 2$, so $\\alpha = 63.4^\\circ$. One oscillation takes $10\\ \\text{ms}$: $\\dfrac{63.4}{360}\\times10 = 1.76\\ \\text{ms}$. At $50\\ \\text{Hz}$ the angle was only $45^\\circ$, but the lag was $2.5\\ \\text{ms}$, because the oscillation takes longer.",
+     "tol": 0.02
+    },
+    {
+     "t": "A heater takes $4.0\\ \\text A$ from the mains, and a capacitor in parallel to it takes $3.0\\ \\text A$. Now a coil without resistance that takes $6.0\\ \\text A$ is joined in parallel as well. What happens to the total current?",
+     "o": [
+      "It is the same size as before, but now it lags behind the voltage",
+      "It grows from $7.0\\ \\text A$ to $13\\ \\text A$",
+      "It falls from $5.0\\ \\text A$ to $4.0\\ \\text A$, because coil and capacitor cancel",
+      "It grows from $5.0\\ \\text A$ to $11\\ \\text A$"
+     ],
+     "e": "Before: $\\sqrt{4.0^2+3.0^2} = 5.0\\ \\text A$, ahead of the voltage. The coil's current points the opposite way to the capacitor's: $6.0-3.0 = 3.0\\ \\text A$ are left over, <b>behind</b> the voltage. Again $\\sqrt{4.0^2+3.0^2} = 5.0\\ \\text A$. They would cancel only if both were equal."
+    }
+   ]
+  },
+  {
+   "q": [
+    {
+     "t": "A motor on the mains has the power factor $0.80$, and its current lags. A certain capacitor in parallel to it would bring the power factor to $1$. By mistake a capacitor with <b>twice</b> this capacitance is joined. What is the power factor of motor and capacitor together?",
+     "n": 0.8,
+     "k": "math.cos(math.atan(-math.tan(math.acos(0.80))+2*math.tan(math.acos(0.80))))",
+     "e": "Let the motor's current be $1$. Its useful part is $0.80$, its wattless part $0.60$ (lagging). The right capacitor takes $0.60$ (leading), the one with twice the capacitance $1.20$. That leaves $1.20-0.60 = 0.60$, now <b>ahead</b> of the voltage. The total is $\\sqrt{0.80^2+0.60^2} = 1$, and the power factor is again $0.80$. The cable gains nothing from the capacitor.",
+     "tol": 0.005
+    },
+    {
+     "t": "A resistor of $10\\ \\Omega$, a coil of $0.50\\ \\text H$ without resistance and a capacitor are in series and in resonance at $50\\ \\text{Hz}$. How many times as large as the heat made in <b>one oscillation</b> is the energy that swings to and fro between coil and capacitor?",
+     "n": 2.5,
+     "u": "times",
+     "k": "0.50*50/10",
+     "e": "When the current has its peak, the capacitor is empty and all this energy is in the coil: $\\tfrac12Li_m^2 = LI^2$. The heat in one oscillation is $I^2RT$. The current drops out: $\\dfrac L{RT} = \\dfrac{0.50}{10\\times0.020} = 2.5$. The source only has to replace the heat.",
+     "tol": 0.03
+    },
+    {
+     "t": "Two equal lamps are joined to one a.c. source as in the picture. Coil and source have no resistance; treat each lamp as a fixed resistor. The current in lamp 1 is $5.0\\ \\text A$, the current in lamp 2 is also $5.0\\ \\text A$, but the source gives only $6.0\\ \\text A$. Choose <b>all</b> correct statements.",
+     "o": [
+      "The current of the source is in phase with its voltage",
+      "Each lamp gets $60\\ \\%$ of the voltage of the source",
+      "If lamp 2 is unscrewed, the source gives $5.0\\ \\text A$",
+      "If lamp 2 is unscrewed, the source gives $3.0\\ \\text A$"
+     ],
+     "e": "Both branches have the same voltage, the same current and the same resistance. So they have the same impedance and equal reactances. One current is behind the voltage by an angle $\\alpha$, the other is ahead by the same $\\alpha$. The wattless parts cancel, and the source current is in phase: $2\\times5.0\\cos\\alpha = 6.0$, so $\\cos\\alpha = 0.60$. In each branch $\\cos\\alpha = \\dfrac RZ$, which is also the part of the voltage at the lamp. Without lamp 2 only branch 1 is left. It still has the full voltage, so its current of $5.0\\ \\text A$ doesn't change. The $3.0\\ \\text A$ is only its useful part.",
+     "m": 3,
+     "img": "assets/img/class12/physics/7/test_lamps.svg",
+     "alt": "Two branches in parallel on an a.c. source. The upper branch has lamp 1 in series with a coil, the lower one has lamp 2 in series with a capacitor"
+    },
+    {
+     "t": "The current in a welding machine for aluminium has the shape in the graph. It repeats itself all the time. Which steady direct current would make the same heat in the cable? Answer in ampere.",
+     "n": 6.93,
+     "u": "A",
+     "k": "((12**2*2+4**2*6)/8)**0.5",
+     "e": "Heat goes with $i^2$, so the sign doesn't matter. One period has $8\\ \\text{ms}$: $\\langle i^2\\rangle = \\dfrac{12^2\\times2+4^2\\times6}8 = 48\\ \\text A^2$. $I = \\sqrt{48} = 6.93\\ \\text A$. The <b>mean</b> current is zero here: $12\\times2-4\\times6 = 0$.",
+     "tol": 0.03,
+     "img": "assets/img/class12/physics/7/test_pulses.svg",
+     "alt": "Graph of the current in ampere against the time in milliseconds. Plus 12 from 0 to 2, minus 4 from 2 to 8, plus 12 from 8 to 10, minus 4 from 10 to 16"
+    },
+    {
+     "t": "A coil, a resistor and a variable capacitor are in series on a source with a fixed frequency. At $80\\ \\text{pF}$ and at $120\\ \\text{pF}$ the current is the same. At which capacitance is the current largest? Answer in picofarad.",
+     "n": 96,
+     "u": "pF",
+     "k": "2/(1/80+1/120)",
+     "e": "The same current means the same impedance: once the capacitor wins, once the coil, by the same amount. $X_{C1}-X_L = X_L-X_{C2}$, so $X_L$ is the mean of the two reactances. Resonance needs $X_C = X_L$: $\\dfrac1C = \\tfrac12\\left(\\dfrac1{80}+\\dfrac1{120}\\right)$, $C = 96\\ \\text{pF}$. The mean of the two <b>capacitances</b>, $100\\ \\text{pF}$, isn't right.",
+     "tol": 0.5
+    },
+    {
+     "t": "A series circuit takes $90\\ \\text W$ from a source at the resonance frequency. At <b>twice</b> this frequency and the same voltage it takes only $9.0\\ \\text W$. How many times as large as the voltage of the source is the voltage of the capacitor at resonance? (The coil has no resistance.)",
+     "n": 2,
+     "u": "times",
+     "k": "(90/9.0-1)**0.5/(2-1/2)",
+     "e": "$P = \\dfrac{V^2R}{Z^2}$. The power is $10$ times smaller, so $Z^2 = 10R^2$ and the reactance left over is $3R$. If each reactance is $X_0$ at resonance, then at twice the frequency $2X_0-\\tfrac12X_0 = 1.5X_0 = 3R$. So $X_0 = 2R$. At resonance $V_C = IX_0 = \\dfrac VR\\cdot2R = 2V$.",
+     "tol": 0.03
+    },
+    {
+     "t": "A coil and a capacitor swing without loss. One full oscillation of the charge takes $12\\ \\text{µs}$. At $t = 0$ the capacitor has its full charge. After how many microseconds is, for the first time, three quarters of the energy in the coil?",
+     "n": 2,
+     "u": "µs",
+     "k": "12*math.asin(0.75**0.5)/(2*math.pi)",
+     "e": "Then a quarter of the energy is left in the capacitor. The energy goes with $q^2$, so the charge is <b>half</b> of $q_0$: $\\cos\\omega_0t = \\tfrac12$, $\\omega_0t = 60^\\circ$. That's a sixth of an oscillation: $2.0\\ \\text{µs}$.",
+     "tol": 0.03
+    },
+    {
+     "t": "A transformer has one primary coil on $200\\ \\text V$ and <b>two</b> secondary coils on the same core. The first has a tenth of the primary turns and feeds $5.0\\ \\Omega$. The second has a twentieth of the primary turns and feeds $10\\ \\Omega$. Find the current in the primary in ampere. (No losses, resistors only.)",
+     "n": 0.45,
+     "u": "A",
+     "k": "((200/10)**2/5.0+(200/20)**2/10)/200",
+     "e": "Volts per turn are the same everywhere: the secondary coils have $20\\ \\text V$ and $10\\ \\text V$. They give $\\dfrac{20^2}{5.0} = 80\\ \\text W$ and $\\dfrac{10^2}{10} = 10\\ \\text W$. The primary must bring both: $\\dfrac{90\\ \\text W}{200\\ \\text V} = 0.45\\ \\text A$.",
+     "tol": 0.005
+    },
+    {
+     "t": "A real coil (it has some resistance, and no iron core) gets just as warm on an a.c. source of $125\\ \\text V$ (rms) as on a battery of $50\\ \\text V$. What is the power factor of the coil on the a.c. source?",
+     "n": 0.4,
+     "k": "50/125",
+     "e": "The same warmth means the same power. Only the resistance makes heat, so $I^2R$ and with it the <b>current</b> must be equal in both cases. On the battery $I = \\dfrac{50\\ \\text V}R$, on the a.c. source $I = \\dfrac{125\\ \\text V}Z$. So $\\cos\\varphi = \\dfrac RZ = \\dfrac{50}{125} = 0.40$. The coil's back emf takes up the rest of the higher voltage, at a right angle.",
+     "tol": 0.004
+    },
+    {
+     "t": "A battery of $8.0\\ \\text V$ and an a.c. source of $5.0\\ \\text V$ (rms) are in series. They feed a resistor of $300\\ \\Omega$ in series with a capacitor, whose reactance is $400\\ \\Omega$ at the frequency of the source. The circuit has been closed for a long time. What does an rms voltmeter at the capacitor show, in volts? (It takes no current and measures all kinds of voltage.)",
+     "n": 8.94,
+     "u": "V",
+     "k": "(8.0**2+(5.0*400/500)**2)**0.5",
+     "e": "Treat each source alone. <b>Battery:</b> no steady current, so the capacitor has the full $8.0\\ \\text V$. <b>A.c. source:</b> $Z = \\sqrt{300^2+400^2} = 500\\ \\Omega$, and the capacitor gets $5.0\\times\\dfrac{400}{500} = 4.0\\ \\text V$. The squares add up: $\\sqrt{8.0^2+4.0^2} = 8.94\\ \\text V$.",
+     "tol": 0.04
+    }
+   ]
+  },
+  {
+   "q": [
+    {
+     "t": "<b>(Advanced)</b> At low speed S stays closed for $4.0\\ \\text{ms}$ each time, at twice the speed only for $2.0\\ \\text{ms}$. By how many percent is the energy in the coil at the moment of opening smaller at the higher speed?",
+     "n": 46.6,
+     "u": "%",
+     "k": "(1-((1-math.exp(-1))/(1-math.exp(-2)))**2)*100",
+     "e": "$\\tau = \\dfrac LR = \\dfrac{6.0\\ \\text{mH}}{3.0\\ \\Omega} = 2.0\\ \\text{ms}$. The current reaches $1-e^{-2} = 0.865$ of its final value in $4.0\\ \\text{ms}$, and $1-e^{-1} = 0.632$ in $2.0\\ \\text{ms}$. The energy goes with $i^2$: $\\left(\\dfrac{0.632}{0.865}\\right)^2 = 0.534$. That's $46.6\\ \\%$ less. So the spark of such an engine gets weaker at high speed.",
+     "tol": 0.4,
+     "p": "The ignition of an old car: a battery of $12\\ \\text V$, a primary coil of $6.0\\ \\text{mH}$ and a total resistance of $3.0\\ \\Omega$ are in series with a switch S. A capacitor of $0.24\\ \\text{µF}$ lies across the switch. The engine closes S for a short time and then opens it. A secondary coil on the same core leads to the spark plug. No spark jumps in these questions, so the secondary coil carries no current unless the question says so. Each time the current starts from zero when S closes.",
+     "pimg": "assets/img/class12/physics/7/test_ignition.svg",
+     "palt": "A battery of 12 volts, a resistor of 3.0 ohms, a coil of 6.0 millihenry and a switch S in series. A capacitor of 0.24 microfarad lies across the switch. A secondary coil stands on the same core",
+     "pn": 1
+    },
+    {
+     "t": "<b>(Advanced)</b> S has been closed for $4.0\\ \\text{ms}$ and opens. Now the coil drives its current into the capacitor. Neglect the battery and the resistance during this very short time. Which highest voltage does the capacitor reach, in volts?",
+     "n": 547,
+     "u": "V",
+     "k": "4.0*(1-math.exp(-2))*(6.0e-3/0.24e-6)**0.5",
+     "e": "At opening $i = \\dfrac{12}{3.0}\\left(1-e^{-2}\\right) = 3.46\\ \\text A$. The capacitor is empty, because the closed switch lay across it. A quarter of an oscillation later all the energy is in the capacitor: $\\tfrac12Cv^2 = \\tfrac12Li^2$, so $v = i\\sqrt{\\dfrac LC} = 3.46\\times158 = 547\\ \\text V$. Without the capacitor a spark would jump at the switch.",
+     "tol": 4,
+     "p": "The ignition of an old car: a battery of $12\\ \\text V$, a primary coil of $6.0\\ \\text{mH}$ and a total resistance of $3.0\\ \\Omega$ are in series with a switch S. A capacitor of $0.24\\ \\text{µF}$ lies across the switch. The engine closes S for a short time and then opens it. A secondary coil on the same core leads to the spark plug. No spark jumps in these questions, so the secondary coil carries no current unless the question says so. Each time the current starts from zero when S closes.",
+     "pimg": "assets/img/class12/physics/7/test_ignition.svg",
+     "palt": "A battery of 12 volts, a resistor of 3.0 ohms, a coil of 6.0 millihenry and a switch S in series. A capacitor of 0.24 microfarad lies across the switch. A secondary coil stands on the same core",
+     "pn": 2
+    },
+    {
+     "t": "<b>(Advanced)</b> The secondary coil has $80$ times as many turns as the primary, and every field line goes through both. The lead to the spark plug acts like a capacitor of $50\\ \\text{pF}$ across the secondary coil. S opens after $4.0\\ \\text{ms}$ as before. Neglect the battery and all resistances after that. Which highest voltage does the secondary coil reach, in kilovolt?",
+     "n": 28.6,
+     "u": "kV",
+     "k": "80*4.0*(1-math.exp(-2))*(6.0e-3/(0.24e-6+80**2*50e-12))**0.5/1000",
+     "e": "The secondary voltage is always $80$ times the primary one, $v$. When $v$ is highest, the currents are zero and both capacitors hold all the energy: $\\tfrac12\\times0.24\\ \\text{µF}\\times v^2+\\tfrac12\\times50\\ \\text{pF}\\times(80v)^2 = \\tfrac12Li^2$. The second one counts like $80^2\\times50\\ \\text{pF} = 0.32\\ \\text{µF}$ in the primary. So $v = 3.46\\sqrt{\\dfrac{6.0\\times10^{-3}}{0.56\\times10^{-6}}} = 358\\ \\text V$, and $80v = 28.6\\ \\text{kV}$.",
+     "tol": 0.3,
+     "p": "The ignition of an old car: a battery of $12\\ \\text V$, a primary coil of $6.0\\ \\text{mH}$ and a total resistance of $3.0\\ \\Omega$ are in series with a switch S. A capacitor of $0.24\\ \\text{µF}$ lies across the switch. The engine closes S for a short time and then opens it. A secondary coil on the same core leads to the spark plug. No spark jumps in these questions, so the secondary coil carries no current unless the question says so. Each time the current starts from zero when S closes.",
+     "pimg": "assets/img/class12/physics/7/test_ignition.svg",
+     "palt": "A battery of 12 volts, a resistor of 3.0 ohms, a coil of 6.0 millihenry and a switch S in series. A capacitor of 0.24 microfarad lies across the switch. A secondary coil stands on the same core",
+     "pn": 3
+    },
+    {
+     "t": "<b>(Advanced)</b> A coil with $\\omega L = \\sqrt3\\,R$ is switched on to an alternating voltage. $T$ is the time for one oscillation of the voltage. Choose <b>all</b> correct statements.",
+     "o": [
+      "If you switch on $\\tfrac16T$ after the voltage has passed zero, the current swings evenly from the start",
+      "If you switch on just when the voltage passes zero, the extra current starts with $87\\ \\%$ of the peak of the steady current",
+      "The extra current falls to $37\\ \\%$ of its first value in about $0.28\\,T$, whenever you switch on, if there is any",
+      "If you switch on just when the voltage has its peak, there's no extra current"
+     ],
+     "e": "The steady current lags by $\\alpha$ with $\\tan\\alpha = \\sqrt3$: $\\alpha = 60^\\circ$, that is $\\tfrac16T$. The extra current must make up for the steady one at the start. Its size is $i_m|\\sin(\\theta-60^\\circ)|$ if the voltage is at the angle $\\theta$. For $\\theta = 60^\\circ$ it is zero, for $\\theta = 0$ it is $0.87\\,i_m$, and at the peak of the voltage ($\\theta = 90^\\circ$) it is still $0.50\\,i_m$. The time constant is $\\dfrac LR = \\dfrac{\\sqrt3}\\omega = \\dfrac{\\sqrt3}{2\\pi}T = 0.28\\,T$.",
+     "m": 3
+    },
+    {
+     "t": "<b>(Advanced)</b> A capacitor is charged to $80\\ \\text V$ and joined to a coil without resistance. Just when its charge has fallen to <b>half</b> for the first time, an equal empty capacitor is joined in parallel to it by short wires. Which highest voltage do the two capacitors reach after that, in volts?",
+     "n": 52.9,
+     "u": "V",
+     "k": "80*(1/16+3/8)**0.5",
+     "e": "Let $V_0 = 80\\ \\text V$. At this moment the coil has three quarters of the energy, $\\tfrac34\\cdot\\tfrac12CV_0^2$, and its current can't jump. The charge $\\tfrac12CV_0$ is shared by $2C$ in no time: the voltage drops to $\\tfrac14V_0$. Here energy is lost in the wires. What is left: $\\tfrac12\\cdot2C\\left(\\tfrac14V_0\\right)^2+\\tfrac38CV_0^2 = \\tfrac7{16}CV_0^2$. At the highest voltage all of it is in $2C$: $CV^2 = \\tfrac7{16}CV_0^2$, $V = 0.661\\times80 = 52.9\\ \\text V$.",
+     "tol": 0.4
+    },
+    {
+     "t": "<b>(Advanced)</b> A coil (with some resistance) and a capacitor are charged up once and left alone. The amplitude of the voltage falls to half in $20$ oscillations. Then the same coil and capacitor are joined in series to a source of $2.0\\ \\text{mV}$ (rms) with their resonance frequency. Which rms voltage does the capacitor have, in millivolt?",
+     "n": 181,
+     "u": "mV",
+     "k": "2.0*20*math.pi/math.log(2)",
+     "e": "The amplitude falls like $e^{-Rt/2L}$. After $20$ oscillations, $t = \\dfrac{20\\times2\\pi}{\\omega_0}$, it is half: $\\dfrac{R}{2L}\\cdot\\dfrac{40\\pi}{\\omega_0} = \\ln2$. So $\\dfrac{\\omega_0L}R = \\dfrac{20\\pi}{\\ln2} = 90.6$. The weak damping doesn't change the frequency noticeably. At resonance the capacitor has $\\dfrac{\\omega_0L}R$ times the voltage of the source: $90.6\\times2.0 = 181\\ \\text{mV}$.",
+     "tol": 2
+    },
+    {
+     "t": "<b>(Advanced)</b> In each circuit the battery (no inner resistance) is joined at $t = 0$. Before that there's no current and no charge. All resistors are equal. Match each circuit with what the current <b>of the battery</b> does from just after the start until the end, and with the time constant of this change.<br>(1) It falls to half, $\\tau = RC$. (2) It doubles, $\\tau = \\dfrac{2L}R$. (3) It falls to half, $\\tau = \\tfrac12RC$. (4) It doubles, $\\tau = \\dfrac LR$.",
+     "o": [
+      "P–2, Q–3, S–4, T–1",
+      "P–4, Q–1, S–2, T–3",
+      "P–2, Q–1, S–4, T–3",
+      "P–4, Q–3, S–2, T–1"
+     ],
+     "e": "At the start a coil is like a gap and an empty capacitor like a wire; at the end it is the other way round. <b>P:</b> $\\dfrac\\varepsilon{2R}\\to\\dfrac\\varepsilon R$. <b>Q:</b> $\\dfrac\\varepsilon R\\to\\dfrac\\varepsilon{2R}$. <b>S:</b> $\\dfrac\\varepsilon R\\to\\dfrac{2\\varepsilon}R$. <b>T:</b> $\\dfrac{2\\varepsilon}R\\to\\dfrac\\varepsilon R$. For $\\tau$ replace the battery by a wire. In P and Q the coil or the capacitor then sees both resistors in parallel, $\\tfrac12R$: $\\tau = \\dfrac{2L}R$ and $\\tau = \\tfrac12RC$. In S and T the battery short-circuits the middle resistor, and only one $R$ counts: $\\tau = L/R$ and $\\tau = RC$.",
+     "img": "assets/img/class12/physics/7/test_match.svg",
+     "alt": "Four circuits, each with a battery and two equal resistors. P: one resistor in series, then the other one in parallel to a coil. Q: the same with a capacitor in place of the coil. S: one resistor straight across the battery, in parallel to it the other one in series with a coil. T: the same with a capacitor in place of the coil"
+    },
+    {
+     "t": "<b>(Advanced)</b> A phone lies on a charging pad. The coil in the pad has $0.20\\ \\Omega$ and carries $5.0\\ \\text A$ (rms). Its field induces an emf in the coil of the phone; with the mutual inductance $M$ of the two coils $\\omega M = 2.0\\ \\Omega$. The coil of the phone has $1.0\\ \\Omega$ and feeds a load of $4.0\\ \\Omega$. A capacitor in series brings this circuit into resonance. How many percent of the power that the pad takes reaches the load? (Only the resistances named here use energy.)",
+     "n": 64,
+     "u": "%",
+     "k": "(10/5)**2*4.0/((10/5)**2*5.0+5.0**2*0.20)*100",
+     "e": "The emf in the phone is $\\omega MI_1 = 2.0\\times5.0 = 10\\ \\text V$. In resonance only the resistances count: $I_2 = \\dfrac{10}{1.0+4.0} = 2.0\\ \\text A$. The load gets $2.0^2\\times4.0 = 16\\ \\text W$, the phone's coil $4\\ \\text W$, the pad's coil $5.0^2\\times0.20 = 5\\ \\text W$. Together $25\\ \\text W$, and $\\dfrac{16}{25} = 64\\ \\%$.",
+     "tol": 0.5
+    },
+    {
+     "t": "<b>(Advanced)</b> A bicycle dynamo is a magnet that turns in front of a coil. It feeds a lamp whose resistance we take as fixed. At a certain speed the current is $0.30\\ \\text A$, at twice this speed $0.40\\ \\text A$. Which value does the current never pass, however fast you ride? Answer in ampere.",
+     "n": 0.465,
+     "u": "A",
+     "k": "(lambda x: (0.09*(1+x)/x)**0.5)((0.36-0.16)/(0.64-0.36))",
+     "e": "The emf grows with the speed, $\\varepsilon = k\\omega$, but so does the reactance $\\omega L$ of the dynamo's own coil: $I = \\dfrac{k\\omega}{\\sqrt{R^2+\\omega^2L^2}}$. Let $x = \\dfrac{\\omega^2L^2}{R^2}$ at the first speed. $\\left(\\dfrac{0.40}{0.30}\\right)^2 = \\dfrac{4(1+x)}{1+4x}$ gives $x = \\dfrac57$. For a very high speed $I\\to\\dfrac kL$. This is $\\sqrt{\\dfrac{1+x}x} = \\sqrt{2.4}$ times the first current: $0.30\\times1.55 = 0.465\\ \\text A$. So the lamp doesn't burn out on a downhill ride.",
+     "tol": 0.004
+    },
+    {
+     "t": "<b>(Advanced)</b> Two a.c. sources in series, each $100\\ \\text V$ (rms), feed a resistor of $30\\ \\Omega$, a coil without resistance and a capacitor, all in series. The first source has the angular frequency $\\omega$, the second one $3\\omega$. At $\\omega$ the coil has $20\\ \\Omega$ and the capacitor $60\\ \\Omega$. The meters show rms values. Choose <b>all</b> correct statements.",
+     "o": [
+      "The current is $2.83\\ \\text A$",
+      "The sources together give $240\\ \\text W$",
+      "One voltmeter at the coil and one at the capacitor show the same value",
+      "A voltmeter across coil and capacitor together shows zero"
+     ],
+     "e": "Treat each frequency alone. At $\\omega$: $60-20 = 40\\ \\Omega$ and $Z = 50\\ \\Omega$, so $2.0\\ \\text A$. At $3\\omega$ the coil has $60\\ \\Omega$ and the capacitor $20\\ \\Omega$: again $40\\ \\Omega$ and $2.0\\ \\text A$. The squares add up: $I = \\sqrt{2.0^2+2.0^2} = 2.83\\ \\text A$, and $P = I^2R = 8.0\\times30 = 240\\ \\text W$. The coil has $40\\ \\text V$ and $120\\ \\text V$, the capacitor $120\\ \\text V$ and $40\\ \\text V$: both meters show $\\sqrt{40^2+120^2} = 126\\ \\text V$. Together they have $80\\ \\text V$ at each frequency, that's $113\\ \\text V$. The voltages cancel only if they are equal <b>at each frequency</b>.",
+     "m": 3
+    }
+   ]
+  }
+ ]
+}

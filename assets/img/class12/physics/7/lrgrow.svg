@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 584 220" width="584" height="220" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<line x1="50.6" y1="181.2" x2="259.4" y2="181.2" stroke="#263238" stroke-width="1.8" stroke-linecap="round"/>
+<polygon points="266.6,181.2 257.6,177.4 257.6,185.0" fill="#263238"/>
+<line x1="50.6" y1="181.2" x2="50.6" y2="42.4" stroke="#263238" stroke-width="1.8" stroke-linecap="round"/>
+<polygon points="50.6,35.2 46.8,44.2 54.4,44.2" fill="#263238"/>
+<text x="272.6" y="187.1" font-size="17" fill="#263238" text-anchor="start" xml:space="preserve"><tspan font-style="italic">t</tspan></text>
+<text x="50.6" y="28.1" font-size="17" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan font-style="italic">i</tspan></text>
+<polyline points="50.6,181.2 53.0,174.7 55.5,168.6 57.9,162.8 60.4,157.4 62.8,152.2 65.3,147.3 67.7,142.7 70.2,138.4 72.6,134.3 75.0,130.4 77.5,126.8 79.9,123.3 82.4,120.1 84.8,117.0 87.3,114.1 89.7,111.4 92.2,108.8 94.6,106.4 97.1,104.1 99.5,101.9 102.0,99.8 104.4,97.9 106.9,96.1 109.3,94.3 111.8,92.7 114.2,91.2 116.6,89.7 119.1,88.3 121.5,87.0 124.0,85.8 126.4,84.7 128.9,83.6 131.3,82.5 133.8,81.6 136.2,80.6 138.7,79.8 141.1,79.0 143.6,78.2 146.0,77.5 148.5,76.8 150.9,76.1 153.3,75.5 155.8,74.9 158.2,74.4 160.7,73.9 163.1,73.4 165.6,72.9 168.0,72.5 170.5,72.1 172.9,71.7 175.4,71.3 177.8,71.0 180.3,70.6 182.7,70.3 185.2,70.0 187.6,69.8 190.0,69.5 192.5,69.3 194.9,69.0 197.4,68.8 199.8,68.6 202.3,68.4 204.7,68.2 207.2,68.1 209.6,67.9 212.1,67.7 214.5,67.6 217.0,67.5 219.4,67.3 221.9,67.2 224.3,67.1 226.8,67.0 229.2,66.9 231.6,66.8 234.1,66.7 236.5,66.6 239.0,66.5 241.4,66.4 243.9,66.4 246.3,66.3" fill="none" stroke="#e65100" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="50.6" y1="65.1" x2="250.6" y2="65.1" stroke="#78909c" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="5 4"/>
+<line x1="46.6" y1="65.1" x2="54.6" y2="65.1" stroke="#263238" stroke-width="1.6" stroke-linecap="round"/>
+<text x="41.6" y="71.0" font-size="17" fill="#263238" text-anchor="end" xml:space="preserve"><tspan font-style="italic">ε</tspan><tspan>/</tspan><tspan font-style="italic">R</tspan></text>
+<line x1="93.1" y1="185.2" x2="93.1" y2="177.2" stroke="#263238" stroke-width="1.6" stroke-linecap="round"/>
+<text x="93.1" y="204.1" font-size="17" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan font-style="italic">τ</tspan></text>
+<line x1="93.1" y1="181.2" x2="93.1" y2="107.8" stroke="#78909c" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="5 4"/>
+<line x1="50.6" y1="107.8" x2="93.1" y2="107.8" stroke="#78909c" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="5 4"/>
+<line x1="46.6" y1="107.8" x2="54.6" y2="107.8" stroke="#263238" stroke-width="1.6" stroke-linecap="round"/>
+<text x="41.6" y="112.7" font-size="14" fill="#263238" text-anchor="end" xml:space="preserve"><tspan>63 %</tspan></text>
+<line x1="178.2" y1="185.2" x2="178.2" y2="177.2" stroke="#263238" stroke-width="1.6" stroke-linecap="round"/>
+<text x="178.2" y="204.1" font-size="17" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>3</tspan><tspan font-style="italic">τ</tspan></text>
+<line x1="340.6" y1="181.2" x2="549.4" y2="181.2" stroke="#263238" stroke-width="1.8" stroke-linecap="round"/>
+<polygon points="556.6,181.2 547.6,177.4 547.6,185.0" fill="#263238"/>
+<line x1="340.6" y1="181.2" x2="340.6" y2="42.4" stroke="#263238" stroke-width="1.8" stroke-linecap="round"/>
+<polygon points="340.6,35.2 336.8,44.2 344.4,44.2" fill="#263238"/>
+<text x="562.6" y="187.1" font-size="17" fill="#263238" text-anchor="start" xml:space="preserve"><tspan font-style="italic">t</tspan></text>
+<text x="340.6" y="28.1" font-size="17" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan font-style="italic">i</tspan></text>
+<polyline points="340.6,65.1 343.0,71.6 345.5,77.7 347.9,83.5 350.4,89.0 352.8,94.1 355.3,99.0 357.7,103.6 360.2,107.9 362.6,112.0 365.0,115.9 367.5,119.5 369.9,123.0 372.4,126.2 374.8,129.3 377.3,132.2 379.7,134.9 382.2,137.5 384.6,140.0 387.1,142.3 389.5,144.4 392.0,146.5 394.4,148.4 396.9,150.3 399.3,152.0 401.8,153.6 404.2,155.2 406.6,156.6 409.1,158.0 411.5,159.3 414.0,160.5 416.4,161.7 418.9,162.8 421.3,163.8 423.8,164.8 426.2,165.7 428.7,166.6 431.1,167.4 433.6,168.1 436.0,168.9 438.5,169.6 440.9,170.2 443.3,170.8 445.8,171.4 448.2,172.0 450.7,172.5 453.1,173.0 455.6,173.4 458.0,173.9 460.5,174.3 462.9,174.7 465.4,175.0 467.8,175.4 470.3,175.7 472.7,176.0 475.2,176.3 477.6,176.6 480.0,176.8 482.5,177.1 484.9,177.3 487.4,177.5 489.8,177.7 492.3,177.9 494.7,178.1 497.2,178.3 499.6,178.4 502.1,178.6 504.5,178.7 507.0,178.9 509.4,179.0 511.9,179.1 514.3,179.2 516.8,179.4 519.2,179.5 521.6,179.6 524.1,179.6 526.5,179.7 529.0,179.8 531.4,179.9 533.9,180.0 536.3,180.0" fill="none" stroke="#e65100" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="340.6" y1="65.1" x2="540.6" y2="65.1" stroke="#78909c" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="5 4"/>
+<line x1="336.6" y1="65.1" x2="344.6" y2="65.1" stroke="#263238" stroke-width="1.6" stroke-linecap="round"/>
+<text x="331.6" y="71.0" font-size="17" fill="#263238" text-anchor="end" xml:space="preserve"><tspan font-style="italic">i</tspan><tspan dy="4.2" font-size="12.2">0</tspan></text>
+<line x1="383.1" y1="185.2" x2="383.1" y2="177.2" stroke="#263238" stroke-width="1.6" stroke-linecap="round"/>
+<text x="383.1" y="204.1" font-size="17" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan font-style="italic">τ</tspan></text>
+<line x1="383.1" y1="181.2" x2="383.1" y2="138.5" stroke="#78909c" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="5 4"/>
+<line x1="340.6" y1="138.5" x2="383.1" y2="138.5" stroke="#78909c" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="5 4"/>
+<line x1="336.6" y1="138.5" x2="344.6" y2="138.5" stroke="#263238" stroke-width="1.6" stroke-linecap="round"/>
+<text x="331.6" y="143.4" font-size="14" fill="#263238" text-anchor="end" xml:space="preserve"><tspan>37 %</tspan></text>
+<line x1="468.2" y1="185.2" x2="468.2" y2="177.2" stroke="#263238" stroke-width="1.6" stroke-linecap="round"/>
+<text x="468.2" y="204.1" font-size="17" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>3</tspan><tspan font-style="italic">τ</tspan></text>
+</svg>

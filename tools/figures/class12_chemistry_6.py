@@ -174,7 +174,7 @@ def dichlorobenzenes():
 
 
 # ------------------------------------------------------------------------------- SN2
-def hydroxide(m, at, lp=0): return m.atom("OH", at=at, q=-1, lp=[lp], side="l", color=RED, qat=90)
+def hydroxide(m, at, lp=0): return m.atom("OH", at=at, q=-1, lp=[lp, 90, 270], side="l", color=RED, qat=45)
 
 @fig
 def sn2_mechanism():
@@ -222,11 +222,11 @@ def sn1_mechanism():
     a = Mol(); c = a.atom("C"); a.go(c, 90, "CH3", side="r"); a.go(c, 180, "CH3"); a.go(c, 270, "CH3", side="r"); x = a.go(c, 0, "Br", len=1.1); a.push(("b", c, x), ("a", x), .9); a.done("C4H9Br", smiles="CC(C)(C)Br", gives="C[C+](C)C.[Br-]")
     b = Mol(); tbu_cation(b); b.atom("Br", at=(2.6, 0), q=-1); b.done("C4H9Br", smiles="C[C+](C)C.[Br-]")
     p.say("Step 1 (slow): the C–Br bond breaks by itself", 14, BLUE, space=10).row([a, To("slow", back=True, w=58), b], space=24)
-    d = Mol(); c = tbu_cation(d); w = d.atom("OH2", at=(2.7, .1), lp=[180], color=RED, side="r"); d.push(("lp", w, 180), ("a", c), -.35); d.done("C4H11O", q=1, smiles="C[C+](C)C.O", gives="CC(C)(C)[OH2+]")
+    d = Mol(); c = tbu_cation(d); w = d.atom("OH2", at=(2.7, .1), lp=[180, 270], color=RED, side="r"); d.push(("lp", w, 180), ("a", c), -.35); d.done("C4H11O", q=1, smiles="C[C+](C)C.O", gives="CC(C)(C)[OH2+]")
     e = Mol(); c = e.atom("C"); e.go(c, 90, "CH3", side="r"); e.go(c, 180, "CH3"); e.go(c, 270, "CH3", side="r"); e.go(c, 0, "OH2", q=1, qat=90, color=RED, side="r"); e.done("C4H11O", q=1, smiles="CC(C)(C)[OH2+]")
     p.say("Step 2 (fast): water gives the cation a lone pair", 14, BLUE, space=10).row([d, To("fast"), e], space=24)
     f = Mol(); c = f.atom("C"); f.go(c, 90, "CH3", side="r"); f.go(c, 180, "CH3"); f.go(c, 270, "CH3", side="r"); o = f.go(c, 0, "OH", q=1, qat=90, color=RED, side="r", len=1.1); h = f.go(o, 315, "H", len=1.15)
-    w = f.atom("OH2", at=(3.6, -.8), lp=[180], color=BLUE, side="r"); f.push(("lp", w, 180), ("a", h), .5); f.push(("b", o, h), ("a", o), .9); f.done("C4H13O2", q=1, smiles="CC(C)(C)[OH2+].O", gives="CC(C)(C)O.[OH3+]")
+    w = f.atom("OH2", at=(3.6, -.8), lp=[180, 90], color=BLUE, side="r"); f.push(("lp", w, 180), ("a", h), .5); f.push(("b", o, h), ("a", o), .9); f.done("C4H13O2", q=1, smiles="CC(C)(C)[OH2+].O", gives="CC(C)(C)O.[OH3+]")
     g = Mol(); c = g.atom("C"); g.go(c, 90, "CH3", side="r"); g.go(c, 180, "CH3"); g.go(c, 270, "CH3", side="r"); g.go(c, 0, "OH", color=RED, side="r"); g.done("C4H10O", smiles="CC(C)(C)O")
     p.say("Step 3 (fast): another water takes the extra H^{+}", 14, BLUE, space=10).row([f, To("fast"), g])
     return p
@@ -339,7 +339,7 @@ def e2_mechanism():
     p = Page("e2_mechanism", OUT)
     m = Mol(); b = m.atom("C"); a = m.go(b, 0, "C", len=1.35); h = m.go(b, 100, "H", len=1.1); m.go(b, 190, "H", style="dash"); m.go(b, 235, "H", style="wedge")
     x = m.go(a, -80, "Br", len=1.1); m.go(a, 10, "CH3", style="dash", side="r", len=1.1); m.go(a, 50, "H", style="wedge")
-    o = m.atom("O", at=(-1.9, 1.75), q=-1, lp=[0], color=RED, qat=90); m.go(o, 180, "C2H5", side="l", color=RED)
+    o = m.atom("O", at=(-1.9, 1.75), q=-1, lp=[0, 90, 270], color=RED, qat=45); m.go(o, 180, "C2H5", side="l", color=RED)
     m.push(("lp", o, 0), ("a", h), .35); m.push(("b", h, b), ("b", b, a), .55); m.push(("b", a, x), ("a", x), .85)
     m.note((.18, -.4), "β", 14, BLUE); m.note((1.12, -.42), "α", 14, BLUE)
     m.done("C5H12OBr", q=-1, smiles="[O-]CC.CC(C)Br", gives="CCO.C=CC.[Br-]")
@@ -356,10 +356,10 @@ def e_vs_s():
         m = Mol(); b = m.atom("C"); a = m.go(b, 0, "C", len=1.35); h = m.go(b, 120, "H"); m.go(b, 180, "H"); m.go(b, 240, "H"); m.go(a, 28, "H"); m.go(a, -28, "H"); x = m.go(a, 270, "Br", len=1.1)
         return m, b, a, h, x
     m, b, a, h, x = base(True)
-    o = m.atom("O", at=(-1.6, 1.9), q=-1, lp=[330], qat=90, color=RED); m.go(o, 180, "C(CH3)3", side="l", color=RED)
+    o = m.atom("O", at=(-1.6, 1.9), q=-1, lp=[330, 90, 250], qat=35, color=RED); m.go(o, 180, "C(CH3)3", side="l", color=RED)
     m.push(("lp", o, 330), ("a", h), .35); m.push(("b", h, b), ("b", b, a), .55); m.push(("b", a, x), ("a", x), .85); m.cap = "bulky base takes β-H: E2"; m.done("C6H14OBr", q=-1, smiles="CC(C)(C)[O-].CCBr", gives="CC(C)(C)O.C=C.[Br-]")
     n, b, a, h, x = base(False)
-    o = n.atom("O", at=(1.35, 2), q=-1, lp=[270], qat=90, color=RED); n.go(o, 0, "C2H5", side="r", color=RED)
+    o = n.atom("O", at=(1.35, 2), q=-1, lp=[270, 90, 180], qat=135, color=RED); n.go(o, 0, "C2H5", side="r", color=RED)
     n.push(("lp", o, 270), ("a", a), -.2); n.push(("b", a, x), ("a", x), .85); n.cap = "slim base joins the α-C: S_{N}2"; n.done("C4H10OBr", q=-1, smiles="CC[O-].CCBr", gives="CCOCC.[Br-]")
     return p.row([m, n], gap=60)
 
@@ -423,7 +423,7 @@ def meis(minus, arrow=None, cap=None, para=True, onN=False):
 @fig
 def snar():
     p = Page("snar", OUT)
-    m = Mol(); r, _ = m.benzene(); cl = m.go(r[0], 90, "Cl"); n = m.go(r[3], 270, "N", q=1, qat=0); m.go(n, 210, "O", order=2, side=0); m.go(n, 330, "O", q=-1, qat=330); o = m.atom("OH", at=(-2.2, 1.9), q=-1, lp=[0], side="l", color=RED, qat=90)
+    m = Mol(); r, _ = m.benzene(); cl = m.go(r[0], 90, "Cl"); n = m.go(r[3], 270, "N", q=1, qat=0); m.go(n, 210, "O", order=2, side=0); m.go(n, 330, "O", q=-1, qat=330); o = m.atom("OH", at=(-2.2, 1.9), q=-1, lp=[0, 90, 270], side="l", color=RED, qat=45)
     m.push(("lp", o, 0), ("a", r[0]), .35); m.push(("b", r[0], r[1]), ("a", r[1]), .9); m.done("C6H5ClNO3", q=-1, smiles="[OH-].Clc1ccc([N+](=O)[O-])cc1", gives="OC1(Cl)[CH-]C=C([N+](=O)[O-])C=C1")
     def a1(m, d): r = d["r"]; m.push(("q", r[1]), ("b", r[1], r[2]), .75); m.push(("b", r[2], r[3]), ("a", r[3]), .9); return "OC1(Cl)C=C[C-]([N+](=O)[O-])C=C1"
     def a2(m, d): m.push(("q", d["r"][3]), ("b", d["r"][3], d["n"]), -.7); m.push(("b", d["n"], d["o1"]), ("a", d["o1"]), .9); return "OC1(Cl)C=CC(=[N+]([O-])[O-])C=C1"
@@ -536,7 +536,7 @@ def ngp():
     p = Page("ngp", OUT)
     def sk(m, *_): c = m.atom(""); m.go(c, 170, "CH3", side="l"); k = m.go(c, -30); return c, k
     a = Mol(cap="2-bromopropanoate"); c, k = sk(a, 0, 0); x = a.go(c, 90, "Br", style="dash"); o = a.go(k, 210, "O", q=-1, qat=270); a.go(k, 330, "O", order=2, side=0); a.push(("q", o), ("a", c), .55); a.push(("b", c, x), ("a", x), .85); a.done("C3H4BrO2", q=-1, smiles="C[C@H](Br)C(=O)[O-]", gives="CC1OC1=O.[Br-]")
-    b = Mol(cap="three-membered ring\n(inverted once)"); c, k = sk(b, 0, 0); o = b.go(c, 270, "O", style="wedge"); b.bond(o, k); b.go(k, 330, "O", order=2, side=0); w = b.atom("OH", at=(0, 1.7), q=-1, lp=[270], color=RED, side="r", qat=180); b.push(("lp", w, 270), ("a", c), .3); b.push(("b", c, o), ("a", o), -.8); b.done("C3H5O3", q=-1, smiles="[OH-].C[C@H]1OC1=O", gives="CC(O)C(=O)[O-]")
+    b = Mol(cap="three-membered ring\n(inverted once)"); c, k = sk(b, 0, 0); o = b.go(c, 270, "O", style="wedge"); b.bond(o, k); b.go(k, 330, "O", order=2, side=0); w = b.atom("OH", at=(0, 1.7), q=-1, lp=[270, 90, 180], color=RED, side="r", qat=135); b.push(("lp", w, 270), ("a", c), .3); b.push(("b", c, o), ("a", o), -.8); b.done("C3H5O3", q=-1, smiles="[OH-].C[C@H]1OC1=O", gives="CC(O)C(=O)[O-]")
     d = Mol(cap="lactate: same arrangement\n(inverted twice)"); c, k = sk(d, 0, 0); d.go(c, 90, "OH", style="dash", color=RED, side="r"); d.go(k, 210, "O", q=-1, qat=270); d.go(k, 330, "O", order=2, side=0); d.done("C3H5O3", q=-1, smiles="C[C@H](O)C(=O)[O-]")
     return p.row([a, To("− Br^{−}"), b, To(), d], gap=12)
 

@@ -1,0 +1,399 @@
+{
+ "title": "7. Alcohols, Phenols and Ethers",
+ "tests": [
+  {
+   "q": [
+    {
+     "t": "Which of these is a <b>3°</b> alcohol?",
+     "o": [
+      "1-methylcyclopentan-1-ol",
+      "cyclopentylmethanol",
+      "2-methylcyclopentan-1-ol",
+      "3-methylcyclopentan-1-ol"
+     ],
+     "e": "In 1-methylcyclopentan-1-ol the carbon that holds –OH is joined to three carbons: two of the ring and the $\\ce{CH3}$. In cyclopentylmethanol –OH is on a $\\ce{CH2}$ (1°). In the other two it is on a ring CH (2°)."
+    },
+    {
+     "t": "What is the IUPAC name of the compound drawn?",
+     "o": [
+      "5-chloro-2-methylphenol",
+      "3-chloro-6-methylphenol",
+      "2-chloro-5-methylphenol",
+      "4-chloro-2-hydroxytoluene"
+     ],
+     "img": "assets/img/class12/chemistry/7/t_name.svg",
+     "alt": "A benzene ring with OH at the top, CH3 on the next carbon clockwise and Cl on the second carbon the other way round",
+     "e": "–OH is the main group, so its carbon is C1 and the parent is phenol. Counting towards $\\ce{CH3}$ gives {2,5}; the other way gives {3,6}, which is higher. Chloro is written before methyl because c comes before m."
+    },
+    {
+     "t": "$0.20\\ \\text{mol}$ of propane-1,2,3-triol (glycerol) reacts completely with sodium. How many moles of hydrogen gas form?",
+     "n": 0.3,
+     "u": "mol",
+     "k": "0.20*3/2",
+     "tol": 0.001,
+     "e": "Each molecule has three O–H groups, and two O–H groups give one $\\ce{H2}$. So $n(\\ce{H2}) = 0.20 \\times \\dfrac{3}{2} = 0.30\\ \\text{mol}$."
+    },
+    {
+     "t": "Three compounds of formula $\\ce{C5H12O}$: (I) pentan-1-ol, (II) 2-methylbutan-2-ol, (III) 1-methoxybutane. Which order of boiling points is right?",
+     "o": [
+      "I > II > III",
+      "II > I > III",
+      "III > I > II",
+      "I > III > II"
+     ],
+     "e": "I and II have O–H groups and hold each other by hydrogen bonds; III is an ether and has none, so it boils lowest. II is branched and compact, so its molecules touch over a smaller area and it boils lower than I."
+    },
+    {
+     "t": "Methylidenecyclopentane (a five-membered ring with $\\ce{=CH2}$ on it) is treated with diborane and then with alkaline $\\ce{H2O2}$. The product is",
+     "o": [
+      "cyclopentylmethanol",
+      "1-methylcyclopentan-1-ol",
+      "2-methylcyclopentan-1-ol",
+      "cyclopentanol"
+     ],
+     "e": "Hydroboration–oxidation puts –OH on the less substituted carbon of the C=C, here the $\\ce{=CH2}$ carbon, and H on the ring carbon. 1-Methylcyclopentan-1-ol would come from dilute acid, which adds water the Markovnikov way."
+    },
+    {
+     "t": "Which pair gives <b>hexan-3-ol</b> after the product is treated with dilute acid?",
+     "o": [
+      "butanal and $\\ce{C2H5MgBr}$",
+      "propanal and $\\ce{C2H5MgBr}$",
+      "butanone and $\\ce{C2H5MgBr}$",
+      "pentanal and $\\ce{C2H5MgBr}$"
+     ],
+     "e": "A 2° alcohol needs an aldehyde. The C=O carbon of butanal becomes C3, with three carbons on one side and the new $\\ce{C2H5}$ on the other: six in all. Propanal gives pentan-3-ol, pentanal gives heptan-3-ol, and butanone gives a 3° alcohol."
+    },
+    {
+     "t": "The vapour of hexan-3-ol is passed over copper at $573\\ \\text{K}$. The main organic product is",
+     "o": [
+      "hexan-3-one",
+      "hexanal",
+      "hex-3-ene",
+      "hexanoic acid"
+     ],
+     "e": "Hexan-3-ol is a 2° alcohol. Hot copper takes away the H on oxygen and the H on the C–OH carbon as $\\ce{H2}$, which leaves a ketone. Only 3° alcohols, which have no H on that carbon, lose water here to give an alkene."
+    },
+    {
+     "t": "Which compound dissolves in aqueous NaOH but gives <b>no</b> $\\ce{CO2}$ with aqueous $\\ce{NaHCO3}$?",
+     "o": [
+      "3-ethylphenol",
+      "3-ethylbenzoic acid",
+      "ethoxybenzene",
+      "2-phenylethanol"
+     ],
+     "e": "A phenol is a stronger acid than water, so $\\ce{OH-}$ takes its H. But it is a weaker acid than carbonic acid, so it cannot free $\\ce{CO2}$. 3-Ethylbenzoic acid can. Ethoxybenzene has no O–H, and 2-phenylethanol is an alcohol, a weaker acid than water."
+    },
+    {
+     "t": "An ether R–O–R′ can be split in two ways for a Williamson synthesis. For which ether do <b>both</b> ways give a good yield?",
+     "o": [
+      "1-methoxypropane",
+      "2-methoxy-2-methylpropane",
+      "methoxybenzene",
+      "2-methoxypropane"
+     ],
+     "e": "The halide must be methyl or 1°. In 1-methoxypropane both groups qualify: $\\ce{CH3Br}$ with sodium propoxide, or 1-bromopropane with sodium methoxide. In the other three, one of the ways would need a 3° halide, an aryl halide or a 2° halide. The 3° one gives an alkene, the aryl one does not react, and the 2° one gives much alkene."
+    },
+    {
+     "t": "How many moles of $\\ce{Br2}$ react with one mole of <b>3-chlorophenol</b> in excess bromine water?",
+     "n": 3,
+     "k": "3",
+     "e": "Bromine water fills every free place that is <em>ortho</em> or <em>para</em> to –OH: positions 2, 4 and 6. The Cl is at position 3, so all three are free, and each takes one $\\ce{Br2}$."
+    }
+   ]
+  },
+  {
+   "q": [
+    {
+     "t": "2-Methoxybutane is heated with <b>one</b> mole of HI. The main products are",
+     "o": [
+      "iodomethane and butan-2-ol",
+      "methanol and 2-iodobutane",
+      "iodomethane and 2-iodobutane",
+      "methanol and but-2-ene"
+     ],
+     "e": "HI first gives $\\ce{H+}$ to the oxygen. Neither group is 3°, benzylic or allylic, so $\\ce{I-}$ attacks by $\\mathrm{S_N2}$ at the more open carbon, that of $\\ce{CH3}$. The larger group keeps the oxygen. Two iodides need two moles of HI."
+    },
+    {
+     "t": "The p$K_a$ of 4-nitrophenol is 7.1 and that of 3-nitrophenol is 8.3. How many times larger is the $K_a$ of 4-nitrophenol?",
+     "n": 15.8,
+     "k": "10**(8.3-7.1)",
+     "tol": 0.3,
+     "e": "$\\dfrac{K_a(4\\text{-})}{K_a(3\\text{-})} = 10^{8.3-7.1} = 10^{1.2} = 15.8$. From the <em>para</em> position the nitro group can take the minus charge on to its own oxygen by resonance. From <em>meta</em> it helps only through the σ bonds."
+    },
+    {
+     "t": "The main alkene formed when 2,3-dimethylpentan-3-ol is heated with dilute $\\ce{H3PO4}$ is",
+     "o": [
+      "2,3-dimethylpent-2-ene",
+      "3,4-dimethylpent-2-ene",
+      "2-ethyl-3-methylbut-1-ene",
+      "2,3-dimethylpent-1-ene"
+     ],
+     "e": "Water leaves C3 and gives a 3° cation. H can then be lost from C2, C4 or the $\\ce{CH3}$ on C3. Loss from C2 gives a C=C with <b>four</b> alkyl groups, the most stable alkene. Loss from C4 gives three alkyl groups (3,4-dimethylpent-2-ene) and loss from $\\ce{CH3}$ gives two."
+    },
+    {
+     "t": "Which of these molecules can form a hydrogen bond <b>within itself</b>, in a ring of six atoms?",
+     "o": [
+      "2-hydroxybenzaldehyde",
+      "methyl 2-hydroxybenzoate",
+      "4-hydroxybenzaldehyde",
+      "2-ethylphenol"
+     ],
+     "m": 2,
+     "e": "The O–H needs an oxygen acceptor in the right place. In 2-hydroxybenzaldehyde and in methyl 2-hydroxybenzoate the C=O oxygen sits next to –OH and closes a six-membered ring. In 4-hydroxybenzaldehyde the C=O is too far away. 2-Ethylphenol has no second oxygen."
+    },
+    {
+     "t": "$3.80\\ \\text{g}$ of propane-1,3-diol ($M = 76\\ \\text{g mol}^{-1}$) is heated with excess ethanoic anhydride. What mass of the diester can form?",
+     "n": 8.0,
+     "u": "g",
+     "k": "3.80/76*(76+2*42)",
+     "tol": 0.05,
+     "e": "Each –OH becomes $\\ce{-OCOCH3}$, which adds $42\\ \\text{g mol}^{-1}$. So the diester has $M = 76 + 84 = 160\\ \\text{g mol}^{-1}$. Moles of diol $= 3.80/76 = 0.0500$, so the mass is $0.0500 \\times 160 = 8.00\\ \\text{g}$."
+    },
+    {
+     "t": "Sodium 4-methylphenoxide is heated with $\\ce{CO2}$ under pressure and the product is acidified. What forms?",
+     "o": [
+      "2-hydroxy-5-methylbenzoic acid",
+      "4-hydroxy-2-methylbenzoic acid",
+      "2-hydroxy-4-methylbenzoic acid",
+      "3-hydroxy-4-methylbenzoic acid"
+     ],
+     "e": "This is Kolbe's reaction. –COOH goes <em>ortho</em> to the oxygen. In the acid the –COOH carbon is C1 and –OH is on C2. $\\ce{CH3}$ is <em>para</em> to –OH, and the place opposite C2 is C5."
+    },
+    {
+     "t": "What does butane-1,3-diol give with excess acidified $\\ce{KMnO4}$ under mild heating, before any C–C bond breaks?",
+     "o": [
+      "3-oxobutanoic acid",
+      "3-oxobutanal",
+      "3-hydroxybutanoic acid",
+      "butanedioic acid"
+     ],
+     "e": "The two –OH groups are different. The 1° one goes to –COOH, because water is present and the aldehyde is oxidised further. The 2° one gives a ketone. So the product is $\\ce{CH3COCH2COOH}$. 3-Oxobutanal would need PCC."
+    },
+    {
+     "t": "In a fermenting glucose solution zymase stops when ethanol is 14 % of the mass. What mass of glucose was used up to make the ethanol in $500\\ \\text{g}$ of this final liquid?",
+     "n": 137,
+     "u": "g",
+     "k": "500*0.14/92*180",
+     "tol": 1,
+     "e": "Ethanol present $= 0.14 \\times 500 = 70\\ \\text{g}$. From $\\ce{C6H12O6 -> 2C2H5OH + 2CO2}$, $180\\ \\text{g}$ of glucose gives $92\\ \\text{g}$ of ethanol. So glucose used $= 70 \\times \\dfrac{180}{92} = 137\\ \\text{g}$."
+    },
+    {
+     "t": "Phenol is made from cumene by air oxidation and then dilute acid. If <b>3-phenylpentane</b> is used in place of cumene, the products are phenol and",
+     "o": [
+      "pentan-3-one",
+      "propanone",
+      "pentan-3-ol",
+      "propanal"
+     ],
+     "e": "Air attacks the benzylic C–H and gives a hydroperoxide. Acid then moves the ring on to oxygen, and the carbon that held the ring becomes a C=O carbon. Here that carbon holds two ethyl groups, so the ketone is $\\ce{C2H5COC2H5}$."
+    },
+    {
+     "t": "The main product when 1-methoxy-4-methylbenzene is nitrated <b>once</b> is",
+     "o": [
+      "1-methoxy-4-methyl-2-nitrobenzene",
+      "4-methoxy-1-methyl-2-nitrobenzene",
+      "1-methoxy-4-nitrobenzene",
+      "1-methyl-4-nitrobenzene"
+     ],
+     "e": "Both groups are <em>ortho–para</em> directors and each blocks the other's <em>para</em> place. $\\ce{-OCH3}$ pushes electrons by resonance and is the stronger activator, so $\\ce{NO2}$ goes <em>ortho</em> to $\\ce{-OCH3}$. In 4-methoxy-1-methyl-2-nitrobenzene it would be next to $\\ce{CH3}$."
+    }
+   ]
+  },
+  {
+   "q": [
+    {
+     "t": "$1.38\\ \\text{g}$ of an aromatic compound ($M = 138\\ \\text{g mol}^{-1}$) with formula $\\ce{C8H10O2}$ gives $224\\ \\text{mL}$ of $\\ce{H2}$ at STP ($22.4\\ \\text{L mol}^{-1}$) with excess sodium. The same mass uses up $10.0\\ \\text{mL}$ of $1.00\\ \\text{M}$ NaOH. The molecule has",
+     "o": [
+      "one phenol –OH and one alcohol –OH",
+      "two phenol –OH groups",
+      "two alcohol –OH groups",
+      "one phenol –OH and one ether group"
+     ],
+     "e": "Moles of compound $= 1.38/138 = 0.0100$. Moles of $\\ce{H2} = 0.224/22.4 = 0.0100$, which needs $0.0200$ mol of O–H: <b>two</b> per molecule. NaOH used $= 0.0100$ mol, so only <b>one</b> of them is acidic enough to be a phenol –OH. The other is an alcohol –OH."
+    },
+    {
+     "t": "K, $\\ce{C7H14O}$, is oxidised by PCC to a <b>ketone</b>. Heated with acid, K gives mainly 1,2-dimethylcyclopentene. K is",
+     "o": [
+      "2,2-dimethylcyclopentan-1-ol",
+      "1,2-dimethylcyclopentan-1-ol",
+      "3,3-dimethylcyclopentan-1-ol",
+      "2-cyclopentylethan-1-ol"
+     ],
+     "e": "PCC gives a ketone, so K is a 2° alcohol. That rules out the 3° alcohol 1,2-dimethylcyclopentan-1-ol and the 1° one, although the 3° one would give the right alkene. In 2,2-dimethylcyclopentan-1-ol water leaves a 2° cation at C1, a $\\ce{CH3}$ moves over from C2, and the 3° cation loses H to give 1,2-dimethylcyclopentene. The 3,3- isomer has no $\\ce{CH3}$ next to the cation."
+    },
+    {
+     "t": "Arrange in order of <b>decreasing</b> acid strength: (I) phenol, (II) 3-methoxyphenol, (III) 4-methoxyphenol, (IV) 3-nitrophenol.",
+     "o": [
+      "IV > II > I > III",
+      "IV > I > II > III",
+      "IV > I > III > II",
+      "II > IV > I > III"
+     ],
+     "e": "$\\ce{-NO2}$ pulls strongly, so IV is first. $\\ce{-OCH3}$ does two things: it pulls through the σ bonds and pushes by resonance. The push reaches only its own <em>ortho</em> and <em>para</em> places. At <em>meta</em> to –OH only the pull is felt, so II is a little stronger than phenol (p$K_a$ about 9.6 against 10.0). At <em>para</em> the push wins and III is weaker (about 10.2)."
+    },
+    {
+     "t": "4-Bromophenol is heated with $\\ce{CHCl3}$ and aqueous NaOH, then acidified. The product is treated with $\\ce{NaBH4}$. The final compound is",
+     "o": [
+      "4-bromo-2-(hydroxymethyl)phenol",
+      "2-(hydroxymethyl)phenol",
+      "4-(hydroxymethyl)phenol",
+      "5-bromo-2-hydroxybenzoic acid"
+     ],
+     "e": "The Reimer–Tiemann reaction puts –CHO <em>ortho</em> to –OH, since <em>para</em> holds Br. Br on a ring is not replaced by NaOH here. $\\ce{NaBH4}$ then reduces –CHO to $\\ce{-CH2OH}$ and leaves the ring and the Br alone."
+    },
+    {
+     "t": "$\\ce{CH3O-C6H4-CH2-O-CH3}$ (the two groups are <em>para</em>) is heated with <b>excess</b> concentrated HI. The products are",
+     "o": [
+      "4-(iodomethyl)phenol and $\\ce{CH3I}$",
+      "1-iodo-4-(iodomethyl)benzene and $\\ce{CH3I}$",
+      "4-(hydroxymethyl)phenol and $\\ce{CH3I}$",
+      "4-(iodomethyl)phenol and $\\ce{CH3OH}$"
+     ],
+     "e": "On the ring side, only the $\\ce{CH3-O}$ bond breaks: the ring keeps its oxygen and becomes a phenol. On the other side the benzylic carbon ends up with I. The methanol set free there reacts with more HI to give $\\ce{CH3I}$, so no methanol is left."
+    },
+    {
+     "t": "How many moles of $\\ce{KMnO4}$, in acid (Mn goes from +7 to +2), are needed to oxidise $0.30\\ \\text{mol}$ of butan-1-ol completely to butanoic acid?",
+     "n": 0.24,
+     "u": "mol",
+     "k": "0.30*4/5",
+     "tol": 0.002,
+     "e": "$\\ce{-CH2OH}$ to –COOH loses 4 electrons: two to reach –CHO and two more to reach –COOH. Each Mn gains 5. So $n(\\ce{KMnO4}) = \\dfrac{0.30 \\times 4}{5} = 0.24\\ \\text{mol}$."
+    },
+    {
+     "t": "Which of these routes give <b>butan-2-ol</b> as the main organic product?",
+     "o": [
+      "ethanal with $\\ce{C2H5MgBr}$, then dilute acid",
+      "butanone with $\\ce{NaBH4}$",
+      "but-2-ene with $\\ce{BH3}$, then alkaline $\\ce{H2O2}$",
+      "propanone with $\\ce{C2H5MgBr}$, then dilute acid"
+     ],
+     "m": 3,
+     "e": "Ethanal plus ethyl makes $\\ce{CH3CH(OH)C2H5}$. $\\ce{NaBH4}$ turns the ketone butanone into the 2° alcohol. But-2-ene is the same from both ends, so either way –OH lands on C2 or C3, which are equivalent. Propanone gives a 3° alcohol, 2-methylbutan-2-ol."
+    },
+    {
+     "t": "There are six ethers of formula $\\ce{C5H12O}$ (structural isomers). How many of them give $\\ce{CH3I}$ as one of the products when heated with <b>excess</b> concentrated HI?",
+     "n": 4,
+     "k": "6-2",
+     "e": "With excess HI both groups on oxygen end up as iodides, so $\\ce{CH3I}$ forms from every <b>methyl</b> ether. The other group is then $\\ce{C4H9}$, and there are four of those: butyl, <em>sec</em>-butyl, isobutyl and <em>tert</em>-butyl. The remaining two ethers are ethyl propyl ether and ethyl isopropyl ether, which give no $\\ce{CH3I}$. So $6 - 2 = 4$."
+    },
+    {
+     "t": "$0.540\\ \\text{g}$ of 3-methylphenol ($M = 108\\ \\text{g mol}^{-1}$) is shaken with excess bromine water. What mass of the bromo compound can form? (Br = 80)",
+     "n": 1.725,
+     "u": "g",
+     "k": "0.540/108*(108+3*79)",
+     "tol": 0.01,
+     "e": "Positions 2, 4 and 6 are all free, so three H atoms are replaced by three Br: $M = 108 + 3(80 - 1) = 345\\ \\text{g mol}^{-1}$. Moles $= 0.540/108 = 0.00500$, so the mass is $0.00500 \\times 345 = 1.73\\ \\text{g}$."
+    },
+    {
+     "t": "Which sequence is best for the change shown?",
+     "o": [
+      "NaOH with $\\ce{CH3I}$, then hot alkaline $\\ce{KMnO4}$, then acid",
+      "hot alkaline $\\ce{KMnO4}$, then acid, then NaOH with one mole of $\\ce{CH3I}$",
+      "$\\ce{CO2}$ with NaOH, then acid, then $\\ce{CH3I}$",
+      "$\\ce{CH3Cl}$ with anhydrous $\\ce{AlCl3}$, then hot alkaline $\\ce{KMnO4}$"
+     ],
+     "img": "assets/img/class12/chemistry/7/t_protect.svg",
+     "alt": "Starting compound: a benzene ring with OH and CH3 opposite each other. Target: a benzene ring with OCH3 and COOH opposite each other",
+     "e": "$\\ce{KMnO4}$ can turn a $\\ce{CH3}$ on a ring into –COOH, but it would destroy the electron-rich ring of a free phenol. So make the ether first, which protects the oxygen, and oxidise afterwards. The ether survives $\\ce{KMnO4}$. Kolbe's reaction would add a <em>new</em> –COOH next to –OH and leave $\\ce{CH3}$ in place."
+    }
+   ]
+  },
+  {
+   "q": [
+    {
+     "t": "What is A?",
+     "o": [
+      "2-(2-hydroxyphenyl)ethanol",
+      "2-(4-hydroxyphenyl)ethanol",
+      "1-(2-hydroxyphenyl)ethanol",
+      "2-(hydroxymethyl)-4-methylphenol"
+     ],
+     "p": "A, $\\ce{C8H10O2}$, dissolves in aqueous NaOH but not in $\\ce{NaHCO3}$. It gives no yellow solid with iodine and NaOH, and it does not turn Lucas reagent cloudy in the cold. A with concentrated HBr gives B, $\\ce{C8H9BrO}$, which still dissolves in NaOH. When a <b>dilute</b> solution of B is warmed with one mole of NaOH, it gives C, $\\ce{C8H8O}$, which still has its benzene ring and does not react with sodium.",
+     "pn": 3,
+     "e": "A has a phenol –OH (soluble in NaOH) and an alcohol –OH (replaced by Br). No iodoform rules out 1-(2-hydroxyphenyl)ethanol. No cloudiness in the cold rules out the benzylic alcohol 2-(hydroxymethyl)-4-methylphenol. C has lost HBr and has no O–H, so the phenoxide has attacked the carbon holding Br <em>in its own molecule</em>. With the benzene ring kept, that is possible only if the side chain is <em>ortho</em>, where a five-membered ring closes."
+    },
+    {
+     "t": "$1.20\\ \\text{g}$ of C is heated with excess concentrated HI. What mass of the organic product can form? (C = 12, H = 1, O = 16, I = 127)",
+     "n": 2.48,
+     "u": "g",
+     "k": "1.20/120*(120+128)",
+     "tol": 0.02,
+     "e": "C is a cyclic ether with one ring–O bond and one $\\ce{CH2-O}$ bond. Only the second one breaks, so I joins the $\\ce{CH2}$ and the ring keeps –OH: one product, 2-(2-iodoethyl)phenol. It is C plus HI: $M = 120 + 128 = 248$. Moles $= 1.20/120 = 0.0100$, so the mass is $2.48\\ \\text{g}$."
+    },
+    {
+     "t": "How many moles of $\\ce{Br2}$ does one mole of A use up in excess bromine water?",
+     "n": 2,
+     "k": "3-1",
+     "e": "The side chain sits at one <em>ortho</em> place. An alkyl-type group is not pushed off by bromine. The other <em>ortho</em> place and the <em>para</em> place are free, so two Br go on and two $\\ce{Br2}$ are used. The alcohol –OH does not react with bromine water in this way."
+    },
+    {
+     "t": "The diol drawn is warmed with a little $\\ce{H2SO4}$ and gives a ketone F, $\\ce{C8H14O}$. F is then treated with excess iodine in NaOH and the solution is acidified. Apart from $\\ce{CHI3}$, the organic product is",
+     "o": [
+      "cyclohexanecarboxylic acid",
+      "cyclohexylethanoic acid",
+      "heptanedioic acid",
+      "1-hydroxycyclohexane-1-carboxylic acid"
+     ],
+     "img": "assets/img/class12/chemistry/7/t_diol.svg",
+     "alt": "A six-membered ring. One ring carbon holds an OH group and also a CH group that carries OH and CH3",
+     "e": "The 3° –OH on the ring leaves, because it gives the better cation. H moves over from the neighbouring CH(OH) carbon, and oxygen's lone pair makes C=O. F is 1-cyclohexylethanone, $\\ce{C6H11COCH3}$. It has a $\\ce{CH3CO}$ group, so iodine and NaOH cut it to $\\ce{CHI3}$ and $\\ce{C6H11COO-}$. Acid gives cyclohexanecarboxylic acid."
+    },
+    {
+     "t": "A compound $\\ce{C8H10O3}$ ($M = 154$) is tested with $0.770\\ \\text{g}$ samples. Excess sodium gives $112\\ \\text{mL}$ of $\\ce{H2}$ at STP ($22.4\\ \\text{L mol}^{-1}$). Exactly $5.00\\ \\text{mL}$ of $1.00\\ \\text{M}$ NaOH is used up. Excess HI gives $\\ce{CH3I}$, which forms $1.175\\ \\text{g}$ of AgI ($M = 235$). Which structure fits?",
+     "o": [
+      "4-(hydroxymethyl)-2-methoxyphenol",
+      "2,6-dimethoxyphenol",
+      "2-(4-hydroxyphenoxy)ethanol",
+      "4-(2-hydroxyethyl)benzene-1,2-diol"
+     ],
+     "e": "Each sample is $0.770/154 = 0.00500$ mol. $\\ce{H2}$: $0.00500$ mol, so <b>two</b> O–H. NaOH: $0.00500$ mol, so <b>one</b> of them is phenolic. AgI: $1.175/235 = 0.00500$ mol, so <b>one</b> $\\ce{-OCH3}$. 2,6-Dimethoxyphenol has two $\\ce{-OCH3}$ and one –OH. 2-(4-Hydroxyphenoxy)ethanol has the right –OH groups but no methoxy group, so it gives no $\\ce{CH3I}$. 4-(2-Hydroxyethyl)benzene-1,2-diol has three –OH groups."
+    },
+    {
+     "t": "Equal moles of 4-nitrophenol (p$K_a$ 7.1) and phenol (p$K_a$ 10.0) are dissolved in plenty of a buffer of pH 8.1. Of all the phenoxide-type ions present, what percentage comes from <b>phenol</b>? Give two decimal places.",
+     "n": 1.35,
+     "u": "%",
+     "k": "100*(1/(1+10**(10.0-8.1)))/((1/(1+10**(10.0-8.1)))+(1/(1+10**(7.1-8.1))))",
+     "tol": 0.01,
+     "e": "The ionised fraction of a weak acid is $\\dfrac{1}{1 + 10^{\\,\\mathrm{p}K_a - \\mathrm{pH}}}$.<br>4-Nitrophenol: $\\dfrac{1}{1 + 10^{-1.0}} = 0.909$.<br>Phenol: $\\dfrac{1}{1 + 10^{1.9}} = 0.0124$.<br>Share of phenol $= \\dfrac{0.0124}{0.909 + 0.0124} = 0.0135 = 1.35\\%$. So a buffer can pull one phenol into water and leave the other behind."
+    },
+    {
+     "t": "2-Methylpropan-2-ol whose oxygen is $\\ce{^{18}O}$ is treated with sodium and then with $\\ce{CH3Br}$. The ether formed is heated with <b>one</b> mole of concentrated HI. In which product is the $\\ce{^{18}O}$ found?",
+     "o": [
+      "methanol",
+      "2-methylpropan-2-ol",
+      "water",
+      "none, because it was lost as NaBr was formed"
+     ],
+     "e": "In the Williamson step the alkoxide oxygen attacks $\\ce{CH3Br}$, so the ether keeps the $\\ce{^{18}O}$: $\\ce{(CH3)3C-^{18}O-CH3}$. HI protonates it. The 3° group then leaves as a stable cation ($\\mathrm{S_N1}$) and is caught by $\\ce{I-}$. The bond that breaks is the one between the 3° carbon and oxygen, so the oxygen stays with $\\ce{CH3}$, as methanol."
+    },
+    {
+     "t": "Look at the scheme. P is the main product of the first step and R the main product of the third. Which statements are correct?",
+     "o": [
+      "Ozonolysis of R, followed by zinc and water, gives back P together with ethanal",
+      "Q turns Lucas reagent cloudy at once",
+      "P gives a yellow solid with iodine and NaOH",
+      "Heating Q with excess concentrated HI leaves an iodine atom on the ring"
+     ],
+     "m": 3,
+     "img": "assets/img/class12/chemistry/7/t_map.svg",
+     "alt": "Scheme: methoxybenzene with ethanoyl chloride and anhydrous aluminium chloride gives P; P with ethylmagnesium bromide, then dilute acid, gives Q; Q with hot phosphoric acid gives R",
+     "e": "P is 4-methoxyacetophenone, $\\ce{CH3OC6H4COCH3}$; its $\\ce{CH3CO}$ group gives iodoform. Q is the 3° benzylic alcohol 2-(4-methoxyphenyl)butan-2-ol, so its cation forms at once. R is the more substituted, conjugated alkene $\\ce{CH3OC6H4C(CH3)=CHCH3}$. Cutting its C=C gives P and $\\ce{CH3CHO}$. HI breaks the $\\ce{CH3-O}$ bond of the ring's ether and leaves –OH on the ring, never I."
+    },
+    {
+     "t": "There are nine phenols of formula $\\ce{C8H10O}$. How many of them use up exactly <b>two</b> moles of bromine per mole in excess bromine water?",
+     "n": 5,
+     "k": "2+3",
+     "e": "Exactly one of the places 2, 4 and 6 must be taken by an alkyl group.<br>Ethylphenols: the 2- and 4- isomers fit (the 3- isomer uses three moles of bromine): <b>2</b>.<br>Dimethylphenols: 2,3-, 2,5- and 3,4- fit; 2,4- and 2,6- have two places taken and 3,5- has none: <b>3</b>.<br>Total 5."
+    },
+    {
+     "t": "$2.76\\ \\text{g}$ of a mixture of 3-hydroxybenzoic acid and 4-hydroxybenzoic acid (both $M = 138$) is treated with excess bromine water. $168\\ \\text{mL}$ of $\\ce{CO2}$ comes off, measured at STP ($22.4\\ \\text{L mol}^{-1}$). What percentage of the mixture is the 4-isomer?",
+     "n": 37.5,
+     "u": "%",
+     "k": "100*(168/22400)/(2.76/138)",
+     "tol": 0.3,
+     "e": "Bromine attacks the places <em>ortho</em> and <em>para</em> to –OH. In the 4-isomer –COOH sits at the <em>para</em> place and is pushed off as $\\ce{CO2}$, one per molecule. In the 3-isomer –COOH is <em>meta</em> to –OH and stays. So moles of 4-isomer $= 0.168/22.4 = 0.00750$. Total moles $= 2.76/138 = 0.0200$. Percentage $= 37.5\\%$."
+    }
+   ]
+  }
+ ]
+}

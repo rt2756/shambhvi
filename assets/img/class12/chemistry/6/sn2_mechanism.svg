@@ -11,8 +11,12 @@
 <text x="14.9" y="73.8" font-size="16" fill="#c62828" xml:space="preserve">HO</text>
 <circle cx="44.9" cy="65.2" r="1.6" fill="#c62828" stroke="#c62828" stroke-width="0.1"/>
 <circle cx="44.9" cy="71.2" r="1.6" fill="#c62828" stroke="#c62828" stroke-width="0.1"/>
-<circle cx="32.7" cy="51.2" r="5.6" fill="none" stroke="#c62828" stroke-width="1.2"/>
-<line x1="29.7" y1="51.2" x2="35.7" y2="51.2" stroke="#c62828" stroke-width="1.5" stroke-linecap="round"/>
+<circle cx="29.7" cy="55.8" r="1.6" fill="#c62828" stroke="#c62828" stroke-width="0.1"/>
+<circle cx="35.7" cy="55.8" r="1.6" fill="#c62828" stroke="#c62828" stroke-width="0.1"/>
+<circle cx="35.7" cy="80.5" r="1.6" fill="#c62828" stroke="#c62828" stroke-width="0.1"/>
+<circle cx="29.7" cy="80.5" r="1.6" fill="#c62828" stroke="#c62828" stroke-width="0.1"/>
+<circle cx="47" cy="53.8" r="5.6" fill="none" stroke="#c62828" stroke-width="1.2"/>
+<line x1="44" y1="53.8" x2="50" y2="53.8" stroke="#c62828" stroke-width="1.5" stroke-linecap="round"/>
 <text x="116.9" y="73.8" font-size="16" fill="#263238" xml:space="preserve">C</text>
 <text x="104.6" y="39.9" font-size="16" fill="#263238" xml:space="preserve">H</text>
 <text x="84.3" y="89" font-size="16" fill="#263238" xml:space="preserve">H</text>

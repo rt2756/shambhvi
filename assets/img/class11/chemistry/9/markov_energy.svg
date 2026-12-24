@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 548 277" width="548" height="277" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<line x1="16" y1="241.5" x2="436" y2="241.5" stroke="#263238" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="16" y1="241.5" x2="16" y2="27.5" stroke="#263238" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M26,189.7 C86,189.7 86,90.9 146,90.9 C186,90.9 186,132.7 226,132.7 C262,132.7 262,113.7 298,113.7 C362,113.7 362,227.7 426,227.7" fill="none" stroke="#1565c0" stroke-width="2.6" stroke-linecap="round"/>
+<path d="M26,189.7 C86,189.7 86,51 146,51 C186,51 186,79.5 226,79.5 C262,79.5 262,68.1 298,68.1 C362,68.1 362,222 426,222" fill="none" stroke="#c62828" stroke-width="2.6" stroke-linecap="round"/>
+<text x="175" y="97" font-size="13" fill="#c62828" xml:space="preserve">CH<tspan dy="2.9" font-size="9.4">3</tspan><tspan dy="-2.9">CH</tspan><tspan dy="2.9" font-size="9.4">2</tspan><tspan dy="-2.9">CH</tspan><tspan dy="2.9" font-size="9.4">2</tspan><tspan dy="-7.8" font-size="9.4">+</tspan><tspan dy="4.9"> (1°)</tspan></text>
+<text x="177.6" y="150.2" font-size="13" fill="#1565c0" xml:space="preserve">CH<tspan dy="2.9" font-size="9.4">3</tspan><tspan dy="-2.9">CH</tspan><tspan dy="-4.9" font-size="9.4">+</tspan><tspan dy="4.9">CH</tspan><tspan dy="2.9" font-size="9.4">3</tspan><tspan dy="-2.9"> (2°)</tspan></text>
+<text x="26" y="209.2" font-size="13" fill="#263238" xml:space="preserve">propene + HBr</text>
+<text x="440" y="219.5" font-size="13" fill="#c62828" xml:space="preserve">1-bromopropane</text>
+<text x="440" y="241.2" font-size="13" fill="#1565c0" xml:space="preserve">2-bromopropane</text>
+<text x="128.6" y="264" font-size="13" fill="#263238" xml:space="preserve">progress of reaction</text>
+<text x="12" y="22" font-size="13" fill="#263238" xml:space="preserve">energy</text>
+</svg>

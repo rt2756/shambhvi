@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 469 220" width="469" height="220" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<line x1="94.8" y1="181.2" x2="433.6" y2="181.2" stroke="#263238" stroke-width="1.8" stroke-linecap="round"/>
+<polygon points="440.8,181.2 431.8,177.4 431.8,185.0" fill="#263238"/>
+<line x1="94.8" y1="181.2" x2="94.8" y2="42.4" stroke="#263238" stroke-width="1.8" stroke-linecap="round"/>
+<polygon points="94.8,35.2 91.0,44.2 98.6,44.2" fill="#263238"/>
+<text x="446.8" y="187.1" font-size="17" fill="#263238" text-anchor="start" xml:space="preserve"><tspan font-style="italic">r</tspan></text>
+<text x="94.8" y="28.1" font-size="17" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan font-style="italic">E</tspan></text>
+<polyline points="94.8,181.2 122.3,151.7 149.8,122.1 177.3,92.6 204.8,63.0" fill="none" stroke="#6a1b9a" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="204.8,63.0 207.5,65.9 210.3,68.6 213.0,71.3 215.8,73.8 218.5,76.1 221.3,78.4 224.0,80.6 226.8,82.7 229.5,84.7 232.3,86.7 235.0,88.5 237.8,90.3 240.5,92.0 243.3,93.7 246.0,95.2 248.8,96.8 251.5,98.3 254.3,99.7 257.0,101.1 259.8,102.4 262.5,103.7 265.3,105.0 268.0,106.2 270.8,107.3 273.5,108.5 276.3,109.6 279.0,110.6 281.8,111.7 284.5,112.7 287.3,113.7 290.0,114.6 292.8,115.5 295.5,116.4 298.3,117.3 301.0,118.2 303.8,119.0 306.5,119.8 309.3,120.6 312.0,121.4 314.8,122.1 317.5,122.8 320.3,123.6 323.0,124.2 325.8,124.9 328.5,125.6 331.3,126.2 334.0,126.9 336.8,127.5 339.5,128.1 342.3,128.7 345.0,129.3 347.8,129.8 350.5,130.4 353.3,130.9 356.0,131.4 358.8,132.0 361.5,132.5 364.3,133.0 367.0,133.4 369.8,133.9 372.5,134.4 375.3,134.9 378.0,135.3 380.8,135.7 383.5,136.2 386.3,136.6 389.0,137.0 391.8,137.4 394.5,137.8 397.3,138.2 400.0,138.6 402.8,139.0 405.5,139.4 408.3,139.7 411.0,140.1 413.8,140.4 416.5,140.8 419.3,141.1 422.0,141.5 424.8,141.8" fill="none" stroke="#6a1b9a" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="204.8" y1="181.2" x2="204.8" y2="63.0" stroke="#78909c" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="5 4"/>
+<line x1="94.8" y1="63.0" x2="204.8" y2="63.0" stroke="#78909c" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="5 4"/>
+<line x1="204.8" y1="185.2" x2="204.8" y2="177.2" stroke="#263238" stroke-width="1.6" stroke-linecap="round"/>
+<text x="204.8" y="204.1" font-size="17" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan font-style="italic">R</tspan></text>
+<line x1="90.8" y1="63.0" x2="98.8" y2="63.0" stroke="#263238" stroke-width="1.6" stroke-linecap="round"/>
+<text x="85.8" y="69.0" font-size="17" fill="#263238" text-anchor="end" xml:space="preserve"><tspan>½</tspan><tspan font-style="italic">R</tspan><tspan> d</tspan><tspan font-style="italic">B</tspan><tspan>/d</tspan><tspan font-style="italic">t</tspan></text>
+<text x="135.8" y="113.7" font-size="16" fill="#263238" text-anchor="end" xml:space="preserve"><tspan>∝ </tspan><tspan font-style="italic">r</tspan></text>
+<text x="293.8" y="103.3" font-size="16" fill="#263238" text-anchor="start" xml:space="preserve"><tspan>∝ 1/</tspan><tspan font-style="italic">r</tspan></text>
+</svg>

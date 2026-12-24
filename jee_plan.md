@@ -4,18 +4,19 @@
 first unticked item under *Progress*. Tick it when done, with the date, and add anything a later session must know to
 *Learnings*. `PLAN.md` covers classes 2–10 only.
 
-## Resume here (written 2026-12-23, for a new main session)
+## Resume here (written 2026-12-24, for a new main session)
 
-**State.** Rounds 1 to 6 are written, reviewed and corrected. Nothing is running and nothing is scheduled.
+**State.** Rounds 1 to 7 are written, reviewed and corrected. Nothing is running and nothing is scheduled.
 
 **Next**
-1. Round 7 is **proposed** below (table and points in *D. Full run*). **Wait for the user's go-ahead**, then run it as described here.
-2. After round 7: propose round 8 in the same way.
+1. Round 8 is **proposed** below (table and points in *D. Full run*). **Wait for the user's go-ahead**, then run it as described here.
+2. After round 8: propose round 9 in the same way.
 
 **How a round runs.** You are the orchestrator.
 1. *Before:* call `get_usage`. Work in a worktree of an up-to-date `main`. Run `preview_start` with the name `static` (port 8000).
    Make the Python environment for `tools/verify/` if it is missing: `python3 -m venv .venv && .venv/bin/pip install rdkit sympy`.
-2. *Start:* three child sessions, one per subject, with `start_session`: "fresh", `use_worktree: false`, so that they share this worktree. The brief names the
+2. *Start:* round 7 used **nine writing threads, one per chapter, three at a time** (the user's choice): each starts with a clean memory, and a limit cuts off at most one chapter each.
+   Before that: three child sessions, one per subject, with `start_session`: "fresh", `use_worktree: false`, so that they share this worktree. The brief names the
    chapters, points to §9 and the approved sample, and gives the chapter points. Switch Remote Control on for each and confirm "on".
    The app refuses new sessions on a scheduled turn. Then put up cards and wait for the user's word.
    It also refuses them from a project thread (round 5). There the project's coordinator starts the three writing threads, and only it can wake them: tell it each time a
@@ -34,12 +35,12 @@ first unticked item under *Progress*. Tick it when done, with the date, and add 
 7. *Finish:* all checks of §9, whole class in `render-check.html?only=class11/`, tick this plan, stage, show the list and **ask before commit and push, each time**.
    Then switch Remote Control off and archive the children.
 
-**Usage (Pro plan).** One round, writing and reviews, took about 25-40 points of the weekly limit and two or three 5-hour windows. A limit stops all sessions at
+**Usage (Pro plan).** Round 7 took about 4 to 5 points of the weekly limit per chapter, with its review. One round, writing and reviews, took about 25-40 points of the weekly limit and two or three 5-hour windows. A limit stops all sessions at
 once, but what is on disk is safe: send each one a message that says what is on disk and what is left. Restart after a 5-hour reset with a one-shot `CronCreate` in the
 main session, **only if the user asks for it again**; keep the laptop awake and the app open.
 
 **Where things are.** Done notes and review reports are not in git. Rounds 1 to 5: main checkout, `/Users/ranjeet/Downloads/shambhvi/tmp/jee-progress/`.
-Round 6: worktree `.claude/worktrees/jee-round-6/tmp/round6/` (keep that worktree until they are copied).
+Round 6: worktree `.claude/worktrees/jee-round-6/tmp/round6/`. Round 7: worktree `.claude/worktrees/jee-round-7/tmp/round7/` (keep both worktrees until these are copied).
 The books are in `/Users/ranjeet/Downloads/shambhvi/ncert_books/`.
 
 ## Progress
@@ -49,10 +50,10 @@ The books are in `/Users/ranjeet/Downloads/shambhvi/ncert_books/`.
 | A. Plan, decisions, source books | ✅ done 2026-12-15 |
 | B. Site setup | ✅ done 2026-12-15 |
 | C. Three sample chapters, then the user's approval | ✅ done 2026-12-15 |
-| D. Full run: the other 84 chapters, in rounds | 🔄 rounds 1 to 5 done, 2026-12-23; round 6 proposed |
+| D. Full run: the other 84 chapters, in rounds | 🔄 rounds 1 to 7 done, 2026-12-24; round 8 proposed |
 | E. Mock papers (about 5 Main, 3 Advanced) | ⬜ later |
 
-Chapters finished: **57 of 87** (74 NCERT + 13 JEE-only).
+Chapters finished: **66 of 87** (74 NCERT + 13 JEE-only).
 
 ### B. Site setup
 - [x] Copy brought up to date with `main` (71 commits)
@@ -84,7 +85,20 @@ A session takes about three chapters, so one usage limit doesn't cut off too muc
 | 4 | Class 11: 3; class 12: 4, 12 | Class 11: 11, 12, 13 | Class 11: 3; class 12: ★13, ★14 | ✅ 2026-12-22. All 9 blind-reviewed (360 of 360 test answers match), fixed and rechecked |
 | 5 | Class 11: 9, 11; class 12: 2 | Class 11: 14, ★15; class 12: 1 | Class 11: 4; class 12: 4, 5 | ✅ 2026-12-23. All 9 blind-reviewed (360 of 360 test answers match), fixed and rechecked |
 | 6 | Class 11: 12; class 12: 5, 6 | Class 12: 2, 3, 4 | Class 11: ★11, ★12; class 12: ★11 | ✅ 2026-12-23. All 9 blind-reviewed (every one of the 360 test keys right), fixed and rechecked |
-| 7 | Class 12: 7, 8, 9 | Class 12: 5, 6, 7 | Class 11: 8, 9; class 12: 7 | ⬜ **proposed 2026-12-23, waits for the user's go-ahead** |
+| 7 | Class 12: 7, 8, 9 | Class 12: 5, 6, 7 | Class 11: 8, 9; class 12: 7 | ✅ 2026-12-24. All 9 blind-reviewed, fixed and rechecked. Nine writing threads, one per chapter, in three waves of three |
+| 8 | Class 12: 10, 11; class 11: 13 | Class 12: 8, 9, 10 | Class 12: 8, 9, 10 | ⬜ **proposed 2026-12-24, waits for the user's go-ahead** |
+
+**Round 8, points for each chapter** (besides §9). It finishes Vectors and 3D, Electricity and magnetism, and Optics, and goes on with the organic strand.
+- **Before the round:** look on jeeadv.ac.in again for the JEE Advanced 2027 syllabus. Check every chapter's scope in both PDFs and in the current book.
+- **Maths 10 Vector Algebra (class 12):** dot and cross product with their geometry; the triple product: check both PDFs before labelling it. Match class 11 Ch 11 and Physics 2 and 3 (class 11).
+- **Maths 11 Three Dimensional Geometry (class 12):** lines in space, shortest distance; planes only as far as the PDFs name them. Figures from exact coordinates.
+- **Maths 13 Statistics (class 11):** mean deviation, variance, and what shifting and scaling do to them. n or n − 1: say which, once.
+- **Physics 8 Electromagnetic Waves:** displacement current with Ch 4 and 7; directions of E, B and travel asserted in the figure script; the spectrum with one set of limits.
+- **Physics 9 Ray Optics:** the largest chapter of the round. One sign convention in every example; every ray drawn by calculation, not by eye. Instruments: how they work, not only how they look.
+- **Physics 10 Wave Optics:** path difference and phase kept apart; where the simple fringe formula fails; polarisation: check both PDFs.
+- **Chemistry 8 Aldehydes, Ketones and Carboxylic Acids (class 12):** match the mechanisms and the iodoform wording of Ch 7. Conditions for aldol, Cannizzaro and haloform; acid strengths against data.
+- **Chemistry 9 Amines (class 12):** order of basic strength in water and in the gas apart, against data; diazonium salts; match class 11 Ch 8.
+- **Chemistry 10 Biomolecules (class 12):** sugars drawn by script with every centre checked; open and ring forms; what Main and Advanced each name.
 
 **Round 7, points for each chapter** (besides §9). It finishes Calculus, goes on with Electricity and magnetism, and starts the organic strand.
 - **Before the round:** look on jeeadv.ac.in again for the JEE Advanced 2027 syllabus (not out on 2026-12-23).
@@ -478,18 +492,18 @@ Numbers are NCERT chapter numbers; ★ = JEE-only chapter. When a chapter is fin
 | Maths | Algebra | 1 ✅, 2 ✅, 4 ✅, 5 ✅, 6 ✅, 7 ✅, 8 ✅ | 1 ✅, 3 ✅, 4 ✅, 12 ✅ |
 | Maths | Trigonometry | 3 ✅ | 2 ✅ |
 | Maths | Coordinate geometry | 9 ✅, 10 ✅ | none |
-| Maths | Calculus | 12 ✅ | 5 ✅, 6 ✅, 7, 8, 9 |
+| Maths | Calculus | 12 ✅ | 5 ✅, 6 ✅, 7 ✅, 8 ✅, 9 ✅ |
 | Maths | Vectors and 3D | 11 ✅ | 10, 11 |
 | Maths | Statistics and probability | 13, 14 | 13 |
 | Physics | Mechanics | 1 ✅, 2 ✅, 3 ✅, 4 ✅, 5 ✅, 6 ✅, 7 ✅, 8 ✅, 9 ✅, ★15 ✅ | none |
 | Physics | Heat | 10 ✅, 11 ✅, 12 ✅ | none |
 | Physics | Oscillations and waves | 13 ✅, 14 ✅ | none |
-| Physics | Electricity and magnetism | none | 1 ✅, 2 ✅, 3 ✅, 4 ✅, 5, 6, 7, 8 |
+| Physics | Electricity and magnetism | none | 1 ✅, 2 ✅, 3 ✅, 4 ✅, 5 ✅, 6 ✅, 7 ✅, 8 |
 | Physics | Optics | none | 9, 10 |
 | Physics | Modern physics | none | 11, 12, 13, 14, ★15 |
 | Chemistry | Physical | 1 ✅, 2 ✅, 5 ✅, 6 ✅, 7 ✅, ★10 ✅ | 1 ✅, 2 ✅, 3 ✅, ★13 ✅, ★14 ✅ |
 | Chemistry | Inorganic | 3 ✅, 4 ✅, ★11 ✅, ★12 ✅, ★13 | 4 ✅, 5 ✅, ★11 ✅, ★15 |
-| Chemistry | Organic | 8, 9 | 6 ✅, 7, 8, 9, 10, ★12, ★16, ★17 |
+| Chemistry | Organic | 8 ✅, 9 ✅ | 6 ✅, 7 ✅, 8, 9, 10, ★12, ★16, ★17 |
 
 ### Later — mock papers
 - [ ] Mock papers: one full paper for each 10–15 finished chapters, mixed across
@@ -689,3 +703,18 @@ already running on port 8000 and leave it running. Never call
 - `tools/verify/_t.py`: an empty stray file of a writer. It isn't committed.
 - Round 6, answers that differ from a book key are listed with reasons in each Done note. Examples: Maths 6 (class 12) exercise 6.2 Q14 a ≥ −2 (key a > −2) and Miscellaneous Q4 without 0; Physics 2 exercise 2.9 106 pF and Exemplar 2.27
   (factor ½); Physics 4 Exemplar 4.23 100 g (key 1 g) and 4.27 (d); Ohm's book is from 1827 (book 1828); Chemistry ★11 (class 11) Exemplar 73, 340 g of H₂O₂ (key 68 g); Chemistry ★11 (class 12) exercise 53, 12 single bonds (key 9).
+- 2026-12-24, round 7. All nine chapters blind-reviewed, and every replaced test question solved again by the orchestrator. Mistakes to look for:
+  a rule from one example told as general: "the force always brakes" (only in a steady field), "–OH on C2" for the iodoform test (1-phenylethanol has it on C1), "a ring keeps its oxygen" (only a benzene ring),
+  "twice the area" for a function and its inverse (only if both ends lie on y = x); a list "the earlier line wins" that the chapter's own data break: test it against them; cold doesn't line up magnetic domains;
+  solutions lost by dividing that one place names and another doesn't; the interval of a formula taken for the interval of the solution.
+- A tolerance must reject the wrong value that the explanation names, and the likeliest slip as well (1.37 against 1.35).
+- Old JEE questions with new numbers still count as copies: round 7 found one from JEE Advanced 2018 at Level 3.
+- Chemistry typesetting: `\ce{X-}` prints a minus **charge**, so write an open bond as `\bond{-}`; a full stop in an arrow label prints a raised dot. `***a* and *b***` prints stray stars.
+- Chemistry figures: an atom that shows one lone pair must show all of them. Seven figures of class 12 Ch 6 (a sample chapter, already live) were corrected for this.
+- Figures: a current on the rim of a drawn cylinder belongs on the near half; field lines don't end at a superconductor; eddy-current loops must cross the edge of the field; a resonance curve must come from one real formula
+  (ω₁ω₂ = ω₀²); no label where a curve crosses it.
+- Free LC oscillations are named only by Advanced, parallel a.c. circuits by neither syllabus; the notes of Physics 7 (class 12) say so, and a few test questions use them.
+- Reviewers must keep every output inside their own folder; say so in the prompt.
+- Round 7, answers that differ from a book key are listed with reasons in each Done note. Examples: Maths 7 exercise 7.9 Q9 is 6, option (A) (key D, 4), and 7.10 Q20 has strictly no value; Maths 8 Exemplar 23 is 16 (key 15);
+  Maths 9 Exemplar 36 degree 4, 42 degree 3, 45 none; Physics 5 Exemplar 5.25 a = 3R/2 for a wire frame; Physics 7 Exemplar on power leaves out cos φ; Chemistry 7 the names in 7.3(i), 7.23(ii) and 7.23(v);
+  Chemistry 9 (class 11) 9.7 is 3-ethylhex-3-ene (key 4-ethylhex-3-ene).

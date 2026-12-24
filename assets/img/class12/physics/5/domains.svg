@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 574 208" width="574" height="208" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<polygon points="12.0,142.0 142.0,142.0 77.0,77.0" fill="#fff3e0" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<line x1="58.0" y1="120.3" x2="87.2" y2="120.3" stroke="#6a1b9a" stroke-width="3" stroke-linecap="round"/>
+<polygon points="96.0,120.3 85.0,115.7 85.0,125.0" fill="#6a1b9a"/>
+<polygon points="142.0,142.0 142.0,12.0 77.0,77.0" fill="#e3f2fd" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<line x1="120.3" y1="96.0" x2="120.3" y2="66.8" stroke="#6a1b9a" stroke-width="3" stroke-linecap="round"/>
+<polygon points="120.3,58.0 115.7,69.0 125.0,69.0" fill="#6a1b9a"/>
+<polygon points="142.0,12.0 12.0,12.0 77.0,77.0" fill="#f1f8e9" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<line x1="96.0" y1="33.7" x2="66.8" y2="33.7" stroke="#6a1b9a" stroke-width="3" stroke-linecap="round"/>
+<polygon points="58.0,33.7 69.0,38.3 69.0,29.0" fill="#6a1b9a"/>
+<polygon points="12.0,12.0 12.0,142.0 77.0,77.0" fill="#fce4ec" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<line x1="33.7" y1="58.0" x2="33.7" y2="87.2" stroke="#6a1b9a" stroke-width="3" stroke-linecap="round"/>
+<polygon points="33.7,96.0 38.3,85.0 29.0,85.0" fill="#6a1b9a"/>
+<polygon points="222.0,142.0 352.0,142.0 314.0,50.0 260.0,50.0" fill="#fff3e0" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<line x1="268.0" y1="96.0" x2="297.2" y2="96.0" stroke="#6a1b9a" stroke-width="3" stroke-linecap="round"/>
+<polygon points="306.0,96.0 295.0,91.4 295.0,100.6" fill="#6a1b9a"/>
+<polygon points="352.0,142.0 352.0,12.0 314.0,50.0" fill="#e3f2fd" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<line x1="339.3" y1="87.0" x2="339.3" y2="57.8" stroke="#6a1b9a" stroke-width="3" stroke-linecap="round"/>
+<polygon points="339.3,49.0 334.7,60.0 344.0,60.0" fill="#6a1b9a"/>
+<polygon points="352.0,12.0 222.0,12.0 260.0,50.0 314.0,50.0" fill="#f1f8e9" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<line x1="306.0" y1="31.0" x2="276.8" y2="31.0" stroke="#6a1b9a" stroke-width="3" stroke-linecap="round"/>
+<polygon points="268.0,31.0 279.0,35.6 279.0,26.4" fill="#6a1b9a"/>
+<polygon points="222.0,12.0 222.0,142.0 260.0,50.0" fill="#fce4ec" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<line x1="234.7" y1="49.0" x2="234.7" y2="78.2" stroke="#6a1b9a" stroke-width="3" stroke-linecap="round"/>
+<polygon points="234.7,87.0 239.3,76.0 230.0,76.0" fill="#6a1b9a"/>
+<polygon points="432.0,142.0 562.0,142.0 562.0,12.0 432.0,12.0" fill="#fff3e0" stroke="#263238" stroke-width="2" stroke-linejoin="round"/>
+<line x1="478.0" y1="77.0" x2="507.2" y2="77.0" stroke="#6a1b9a" stroke-width="3" stroke-linecap="round"/>
+<polygon points="516.0,77.0 505.0,72.4 505.0,81.6" fill="#6a1b9a"/>
+<text x="77.0" y="191.6" font-size="16" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>no field</tspan></text>
+<text x="287.0" y="191.6" font-size="16" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>weak field</tspan></text>
+<line x1="247.0" y1="156.0" x2="319.8" y2="156.0" stroke="#2e7d32" stroke-width="2" stroke-linecap="round"/>
+<polygon points="327.0,156.0 318.0,152.2 318.0,159.8" fill="#2e7d32"/>
+<text x="497.0" y="191.6" font-size="16" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan>strong field</tspan></text>
+<line x1="457.0" y1="156.0" x2="529.8" y2="156.0" stroke="#2e7d32" stroke-width="2" stroke-linecap="round"/>
+<polygon points="537.0,156.0 528.0,152.2 528.0,159.8" fill="#2e7d32"/>
+<line x1="457.0" y1="166.0" x2="529.8" y2="166.0" stroke="#2e7d32" stroke-width="2" stroke-linecap="round"/>
+<polygon points="537.0,166.0 528.0,162.2 528.0,169.8" fill="#2e7d32"/>
+</svg>

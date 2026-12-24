@@ -1,0 +1,370 @@
+{
+ "title": "8. Organic Chemistry: Some Basic Principles and Techniques",
+ "tests": [
+  {
+   "q": [
+    {
+     "t": "How many hydrogen atoms are there in one molecule of the compound drawn?",
+     "img": "assets/img/class11/chemistry/8/t_line.svg",
+     "alt": "A bond-line formula: a five-membered ring with one double bond; its double-bond carbon carries a side chain with an OH group on the first carbon and a triple bond to N at the end",
+     "n": 11,
+     "k": "1+3*2+1+1+2",
+     "e": "Count at each corner, four bonds for each carbon. The ring: one CH of the double bond (1 H) and three $\\ce{CH2}$ corners (6 H); the ring carbon with the side chain has none. The side chain: CH (1 H), its OH (1 H), $\\ce{CH2}$ (2 H); the carbon of C≡N has none. Total $1 + 6 + 1 + 1 + 2 = 11$."
+    },
+    {
+     "t": "In which molecule is the C–C <em>single</em> bond the shortest?",
+     "o": [
+      "$\\ce{HC#C-C#CH}$",
+      "$\\ce{CH2=CH-CH=CH2}$",
+      "$\\ce{HC#C-CH=CH2}$",
+      "$\\ce{CH3-CH3}$"
+     ],
+     "e": "Look at the two carbons that share the single bond. In $\\ce{HC#C-C#CH}$ both are $sp$, with 50 % s-character, so the shared pair lies closest to both nuclei. In the others at least one of the two carbons is $sp^2$ or $sp^3$."
+    },
+    {
+     "t": "What is the IUPAC name of $\\ce{(CH3)2CHCH2CH(C2H5)CHO}$?",
+     "o": [
+      "2-ethyl-4-methylpentanal",
+      "4-ethyl-2-methylpentan-5-al",
+      "4-methyl-2-ethylpentanal",
+      "2-(2-methylpropyl)butanal"
+     ],
+     "e": "The –CHO carbon is C1. The longest chain that contains it has five carbons: CHO, $\\ce{CH(C2H5)}$, $\\ce{CH2}$, $\\ce{CH(CH3)}$, $\\ce{CH3}$. So ethyl is on C2 and methyl on C4, written in the order of the alphabet: 2-ethyl-4-methylpentanal. A name built on butanal uses a shorter chain."
+    },
+    {
+     "t": "How many $\\pi$ bonds are there in $\\ce{C6H5-CH=C(CN)2}$?",
+     "n": 8,
+     "k": "3+1+2*2",
+     "e": "The benzene ring has 3, the C=C outside the ring has 1, and each C≡N group has 2. $3 + 1 + 2 \\times 2 = 8$."
+    },
+    {
+     "t": "All four species carry a plus charge. Which one <em>cannot</em> accept an electron pair at the atom that carries the plus?",
+     "o": [
+      "$\\ce{(CH3)4N+}$",
+      "$\\ce{(CH3)2CH+}$",
+      "$\\ce{CH3C+O}$",
+      "$\\ce{Br+}$"
+     ],
+     "e": "To accept a pair an atom needs room. In $\\ce{(CH3)4N+}$ the nitrogen has four bonds, a full octet, and nitrogen cannot hold more. The positive carbon of $\\ce{(CH3)2CH+}$ and of $\\ce{CH3C+O}$ and the atom in $\\ce{Br+}$ have only six electrons. A plus sign alone does not make an electrophile."
+    },
+    {
+     "t": "A compound is dissolved in water. It is spoiled by heating to 330 K, does not come over with steam below that temperature, and dissolves far better in ether than in water. Which is the best way to get it out of the water?",
+     "o": [
+      "shaking with ether in a separating funnel",
+      "simple distillation of the solution",
+      "steam distillation",
+      "boiling the water away in an open dish"
+     ],
+     "e": "The property that differs is solubility in two liquids that do not mix, so use extraction. It works at room temperature. Each of the other ways needs heating beyond the point at which the compound is spoiled. The ether itself boils at only about 308 K, so it can be removed gently afterwards."
+    },
+    {
+     "t": "The sodium extract of a compound was divided into parts. With lead acetate and acetic acid it gave a black precipitate. After boiling with nitric acid, silver nitrate gave a white precipitate that dissolved in ammonia solution. With iron(II) sulphate and sulphuric acid there was no blue colour. Which elements, besides carbon and hydrogen, were shown to be present?",
+     "o": [
+      "sulphur and chlorine",
+      "sulphur and bromine",
+      "nitrogen and chlorine",
+      "nitrogen, sulphur and chlorine"
+     ],
+     "e": "Black lead sulphide shows sulphur. A white silver halide that dissolves in ammonia is AgCl, so chlorine is present. (AgBr is yellowish and dissolves only with difficulty.) No Prussian blue: no nitrogen was found."
+    },
+    {
+     "t": "On a TLC plate a ruler with its zero at the bottom edge gives these readings: starting line 1.5 cm, centre of the spot 5.1 cm, solvent front 9.5 cm. What is the $R_f$ value?",
+     "n": 0.45,
+     "k": "(5.1-1.5)/(9.5-1.5)",
+     "tol": 0.01,
+     "e": "Both distances are measured from the starting line, not from the edge of the plate. $R_f = \\dfrac{5.1 - 1.5}{9.5 - 1.5} = \\dfrac{3.6}{8.0} = 0.45$."
+    },
+    {
+     "t": "How many α C–H bonds can take part in hyperconjugation in the radical $\\ce{(CH3)2C^.-CH(CH3)2}$?",
+     "n": 7,
+     "k": "3+3+1",
+     "e": "Three carbons are attached to the carbon with the odd electron: two $\\ce{CH3}$ groups (3 H each) and one CH (1 H). $3 + 3 + 1 = 7$. The two $\\ce{CH3}$ groups at the far end are one carbon too far away."
+    },
+    {
+     "t": "Which pair are metamers?",
+     "o": [
+      "$\\ce{CH3-NH-CH2CH2CH3}$ and $\\ce{C2H5-NH-C2H5}$",
+      "$\\ce{CH3CH2CH2NH2}$ and $\\ce{(CH3)3N}$",
+      "$\\ce{CH3CH2CH2CH2NH2}$ and $\\ce{CH3CH2CH(NH2)CH3}$",
+      "$\\ce{C2H5-NH-C2H5}$ and $\\ce{C2H5-O-C2H5}$"
+     ],
+     "e": "Metamers have the same functional group with different alkyl groups on its two sides. Both secondary amines are $\\ce{C4H11N}$, with methyl + propyl in one and ethyl + ethyl in the other. A 1° and a 3° amine are functional isomers. Moving $\\ce{NH2}$ along the chain gives position isomers. An amine and an ether do not even have the same formula."
+    }
+   ]
+  },
+  {
+   "q": [
+    {
+     "t": "In 3-methylhexane, $\\ce{CH3CH2CH(CH3)CH2CH2CH3}$, one $\\ce{CH2}$ group is replaced by an O atom. How many different ethers can be made in this way? (Do not count stereoisomers separately.)",
+     "n": 3,
+     "k": "len([2,4,5])",
+     "e": "The chain has three $\\ce{CH2}$ groups, on C2, C4 and C5. They give $\\ce{CH3-O-CH(CH3)CH2CH2CH3}$, $\\ce{CH3CH2CH(CH3)-O-CH2CH3}$ and $\\ce{CH3CH2CH(CH3)CH2-O-CH3}$. The groups on the two sides of O differ each time, so no two are the same: 3 ethers."
+    },
+    {
+     "t": "0.270 g of acetanilide ($\\ce{C8H9NO}$, $M = 135\\ \\text{g mol}^{-1}$) is burned in Dumas' method. The nitrogen is collected over KOH solution at 300 K and a total pressure of 755 mm of mercury. The aqueous tension is 27 mm. What volume, in mL, is read? ($R = 0.0821\\ \\text{L atm K}^{-1}\\ \\text{mol}^{-1}$, 1 atm = 760 mm)",
+     "n": 25.7,
+     "k": "0.270/135/2*0.0821*300/((755-27)/760)*1000",
+     "tol": 0.3,
+     "e": "$0.270/135 = 2.00\\ \\text{mmol}$ of the compound holds 2.00 mmol of N, which gives 1.00 mmol of $\\ce{N2}$. The nitrogen itself has the pressure $755 - 27 = 728\\ \\text{mm}$. So $V = \\dfrac{0.00100 \\times 0.0821 \\times 300}{728/760} = 0.0257\\ \\text{L}$, or 25.7 mL. With 755 mm you would get 24.8 mL, too little: the moist gas also has to hold the water vapour."
+    },
+    {
+     "t": "What is the IUPAC name of $\\ce{HOCH2CH2COCH2COOH}$?",
+     "o": [
+      "5-hydroxy-3-oxopentanoic acid",
+      "1-hydroxy-3-oxopentanoic acid",
+      "5-hydroxypentan-3-onoic acid",
+      "3-carboxymethyl-3-oxopropan-1-ol"
+     ],
+     "e": "–COOH outranks C=O and –OH, so the ending is -oic acid and its carbon is C1. Along the chain: C2 is $\\ce{CH2}$, C3 is C=O (oxo), C4 is $\\ce{CH2}$, C5 carries OH (hydroxy). Only one group can be the suffix."
+    },
+    {
+     "t": "A base removes one $\\ce{H+}$ from 4-nitrobutan-2-one, $\\ce{CH3-CO-CH2-CH2-NO2}$. From which carbon is it lost most easily?",
+     "o": [
+      "the $\\ce{CH2}$ next to $\\ce{NO2}$",
+      "the $\\ce{CH3}$ next to C=O",
+      "the $\\ce{CH2}$ next to C=O",
+      "both $\\ce{CH2}$ groups equally"
+     ],
+     "e": "Compare the carbanions left behind. Next to $\\ce{NO2}$ the minus is shared by two O atoms, and the N, which already carries a plus, pulls strongly by −I. Next to C=O it can go to one O only. Measured acid strengths agree: p$K_a$ is about 10 for nitromethane and 19 to 20 for propanone. No carbon of this chain lies next to both groups."
+    },
+    {
+     "t": "In $\\ce{CH2=CH-N(CH3)2}$ the lone pair of N is shared with the C=C bond. Which atom would an electrophile such as $\\ce{CH3+}$ find to be the electron-rich <em>carbon</em>?",
+     "o": [
+      "the carbon of the $\\ce{CH2=}$ group",
+      "the CH carbon joined to N",
+      "a carbon of a $\\ce{CH3}$ group",
+      "both carbons of the C=C, equally"
+     ],
+     "e": "Push the lone pair into the C–N bond; the $\\pi$ pair must then move on to the far carbon: $\\ce{^{-}CH2-CH=N+(CH3)2}$, with the minus on the $\\ce{CH2}$ carbon. The carbon next to N gains nothing by resonance and loses a little by the −I effect of N."
+    },
+    {
+     "t": "Cyclohexanol is turned into its ester cyclohexyl ethanoate. The progress is followed on silica gel plates with the same solvent. The alcohol has $R_f = 0.20$. What should appear on the plate as the reaction goes on?",
+     "o": [
+      "a new spot with an $R_f$ above 0.20, while the old one fades",
+      "a new spot with an $R_f$ below 0.20, while the old one fades",
+      "one spot that slides slowly from 0.20 to a new place",
+      "no change, since the same ring is present in both"
+     ],
+     "e": "Silica gel is polar and holds the O–H group of the alcohol by hydrogen bonds. The ester has no O–H, so it is held less and runs further. Each compound keeps its own $R_f$: during the reaction both spots are seen, one growing and one fading, and no spot slides."
+    },
+    {
+     "t": "2.00 g of milk powder is digested by Kjeldahl's method. The ammonia is passed into 25.0 mL of 0.100 M $\\ce{H2SO4}$; the acid left needs 10.0 mL of 0.100 M NaOH. Milk protein contains 16 % nitrogen by mass. What is the percentage of protein in the powder?",
+     "n": 17.5,
+     "k": "(25*0.1-10*0.1/2)*2*14/1000/0.16/2*100",
+     "tol": 0.3,
+     "e": "Acid taken: 2.50 mmol. Acid left: $1.00/2 = 0.50\\ \\text{mmol}$. Acid used by ammonia: 2.00 mmol, so $\\ce{NH3} = 4.00\\ \\text{mmol}$ and N = 56 mg. Protein: $56/0.16 = 350\\ \\text{mg}$. $0.350/2.00 \\times 100 = 17.5\\,\\%$."
+    },
+    {
+     "t": "Each molecule of a compound contains one phosphorus atom. 0.131 g of it, after oxidation with fuming nitric acid and treatment with magnesia mixture, gives 0.0555 g of $\\ce{Mg2P2O7}$ ($M = 222\\ \\text{g mol}^{-1}$). What is the molar mass of the compound, in g mol$^{-1}$?",
+     "n": 262,
+     "k": "0.131/(2*0.0555/222)",
+     "tol": 2,
+     "e": "$0.0555/222 = 0.250\\ \\text{mmol}$ of $\\ce{Mg2P2O7}$. Each holds <em>two</em> P atoms, so there was 0.500 mmol of P, and 0.500 mmol of the compound. $M = 0.131/0.000500 = 262\\ \\text{g mol}^{-1}$. (This fits triphenylphosphine, $\\ce{(C6H5)3P}$.)"
+    },
+    {
+     "t": "The p$K_a$ of butanoic acid is 4.82. For 2-chlorobutanoic acid it is 2.86 and for 3-chlorobutanoic acid 4.05. Which value would you expect for 4-chlorobutanoic acid?",
+     "o": [
+      "4.5",
+      "5.6",
+      "3.4",
+      "1.7"
+     ],
+     "e": "The −I effect of Cl lowers the p$K_a$, and it fades with distance: the lowering is $4.82 - 2.86 = 1.96$ from C2 and $4.82 - 4.05 = 0.77$ from C3. From C4 it must be smaller than 0.77 but still a lowering, so the value lies between 4.05 and 4.82. Measured: 4.52."
+    },
+    {
+     "t": "How many of these compounds can exist as <em>cis</em> and <em>trans</em> forms? hex-3-ene, 2-methylpent-2-ene, 1-bromoprop-1-ene, 3-ethylpent-2-ene, 1,2-dimethylcyclopropane, but-2-yne",
+     "n": 3,
+     "k": "1+0+1+0+1+0",
+     "e": "Each of the two carbons must hold two different groups, and turning must be blocked. Hex-3-ene (H and $\\ce{C2H5}$ on both) and 1-bromoprop-1-ene (H, Br and H, $\\ce{CH3}$) pass. In 1,2-dimethylcyclopropane the ring blocks turning, and the two methyl groups can be on the same or opposite faces. 2-Methylpent-2-ene has two $\\ce{CH3}$ on C2, 3-ethylpent-2-ene has two $\\ce{C2H5}$ on C3, and but-2-yne is a straight line. So 3."
+    }
+   ]
+  },
+  {
+   "q": [
+    {
+     "t": "A solid contains 10.0 g of A and 2.00 g of B. In 100 mL of a cold solvent, 1.00 g of A or 3.00 g of B can dissolve, and each dissolves as if the other were absent. Everything is dissolved in the hot solvent and the solution is then cooled. Using the <em>smallest</em> volume that keeps the crystals free of B, how many grams of A crystallise?",
+     "n": 9.33,
+     "k": "10-(2/3)*1.0",
+     "tol": 0.05,
+     "e": "All of B must stay in solution even when cold. That needs $2.00/3.00 \\times 100 = 66.7\\ \\text{mL}$. This volume keeps back $1.00 \\times 0.667 = 0.67\\ \\text{g}$ of A when cold. So $10.0 - 0.67 = 9.33\\ \\text{g}$ of A crystallises. With less solvent some B would crystallise too; with more, some A would be lost for nothing."
+    },
+    {
+     "t": "Which order of basic strength in water is correct?",
+     "o": [
+      "benzylamine > 4-methoxyaniline > aniline > 4-nitroaniline",
+      "4-methoxyaniline > benzylamine > aniline > 4-nitroaniline",
+      "benzylamine > aniline > 4-methoxyaniline > 4-nitroaniline",
+      "4-methoxyaniline > aniline > 4-nitroaniline > benzylamine"
+     ],
+     "e": "In benzylamine an $sp^3$ carbon stands between N and the ring, so the lone pair is not shared with the ring: strongest by far. In the three anilines it is shared. A +R group in the para position (methoxy) pushes electrons towards the ring and leaves more density on N; the −R nitro group in the para position draws the pair right on to its oxygen atoms. The p$K_a$ values of the four cations are 9.3, 5.3, 4.6 and 1.0."
+    },
+    {
+     "t": "Which of the species P, Q, R and S are aromatic? Tick all that apply.",
+     "o": [
+      "P",
+      "R",
+      "Q",
+      "S"
+     ],
+     "m": 2,
+     "img": "assets/img/class11/chemistry/8/t_arom.svg",
+     "alt": "Four ring systems. P: a five-membered ring fused to a seven-membered ring, with five double bonds in all. Q: a five-membered ring with two double bonds and a plus charge on the fifth carbon. R: a five-membered ring with two nitrogen atoms, one of them N-H, and two double bonds. S: an eight-membered ring with four double bonds",
+     "e": "Count $\\pi$ electrons in a flat ring in which every atom has a p orbital. P (azulene) has five double bonds: 10, which is $4n + 2$ with $n = 2$. Q has $2 \\times 2 + 0 = 4$: not aromatic. R (imidazole): two double bonds give 4, and the N that carries H gives its lone pair, 6 in all; the lone pair of the other N lies in the plane and is not counted. S has 8 and is not even flat, so it is an ordinary alkene."
+    },
+    {
+     "t": "0.510 g of a compound of C, H and O gives 1.10 g of $\\ce{CO2}$ and 0.450 g of water on complete burning. Its vapour is 51 times as dense as hydrogen under the same conditions. How many structural isomers with this molecular formula are <em>carboxylic acids</em>?",
+     "n": 4,
+     "k": "1+2+1",
+     "e": "$M = 2 \\times 51 = 102$, so 0.510 g is 5.00 mmol. $\\ce{CO2}$: $1.10/44 = 25.0\\ \\text{mmol}$, so 5 C. Water: $0.450/18 = 25.0\\ \\text{mmol}$, 50 mmol of H, so 10 H. The rest, $102 - 70 = 32$, is 2 O: $\\ce{C5H10O2}$. An acid is $\\ce{C4H9-COOH}$, and there are four butyl groups (butyl, isobutyl, <em>sec</em>-butyl, <em>tert</em>-butyl): 4 acids."
+    },
+    {
+     "t": "The water is kept at pH = p$K_a$ and shaken once with 100 mL of ether. What percentage of all the acid goes into the ether?",
+     "n": 75,
+     "k": "3/(3+1)*100",
+     "tol": 0.5,
+     "p": "A weak acid HA is dissolved in 100 mL of water. When the water is shaken with ether, the <em>neutral</em> molecules HA share themselves between the layers so that their concentration in the ether is 6 times their concentration in the water. The ion $\\ce{A-}$ stays in the water completely. The pH of the water is kept fixed during the shaking. (When pH = p$K_a$, half of the acid in the water is present as HA and half as $\\ce{A-}$.)",
+     "pn": 2,
+     "e": "In the water only half of the acid is HA. Call the total concentration there $c$; then HA is $c/2$, and the ether holds $6 \\times c/2 = 3c$. The volumes are equal, so the shares are 3 : 1, and $3/4 = 75\\,\\%$ goes over. Taking the ratio as 6 : 1 forgets that the ion does not dissolve in ether."
+    },
+    {
+     "t": "Now fresh solution is first made strongly acidic, so that practically no $\\ce{A-}$ is left. It is shaken with 50 mL of ether, the layers are separated, and the water is shaken with a new 50 mL of ether. What percentage of the acid is still in the water at the end?",
+     "n": 6.25,
+     "k": "(1/(1+6*50/100))**2*100",
+     "tol": 0.05,
+     "e": "All of the acid is HA now, so its concentration in ether is 6 times that in water. With half the volume of ether the amounts are $6 \\times 0.5 = 3$ in the ether to 1 in the water, so $1/4$ stays in the water each time. After two portions: $(1/4)^2 = 1/16 = 6.25\\,\\%$. A single portion of 100 mL would leave $1/7$, about 14 %."
+    },
+    {
+     "t": "Which is the correct order of stability of the cations P, Q, R and S?",
+     "o": [
+      "P > Q > R > S",
+      "P > R > Q > S",
+      "S > R > Q > P",
+      "R > P > Q > S"
+     ],
+     "img": "assets/img/class11/chemistry/8/t_cations.svg",
+     "alt": "Four benzene rings, each with a CH2 plus group. P also has OCH3 opposite it, Q has no other group, R has OCH3 two carbons away from it, S has NO2 opposite it",
+     "e": "The ring shares the plus at its ortho and para carbons. In P the para $\\ce{OCH3}$ group can give its lone pair right there (+R): best. In R the $\\ce{OCH3}$ group is in the meta position, where the plus never appears, so only its −I pull is left, and it is worse than Q with no group at all. In S the nitro group pulls by both −I and −R: worst."
+    },
+    {
+     "t": "Which statements are correct? Tick all that apply.",
+     "o": [
+      "Hydrazine, $\\ce{N2H4}$, gives no Prussian blue in Lassaigne's test, although it contains nitrogen.",
+      "In Dumas' method the hot copper turns oxides of nitrogen into $\\ce{N2}$.",
+      "If the compound contains sulphur and chlorine, silver nitrate added directly to the sodium extract gives a pure white precipitate.",
+      "In the Carius method for sulphur, the precipitate that is weighed contains 32 % sulphur by mass."
+     ],
+     "m": 2,
+     "e": "Hydrazine has no carbon, so no $\\ce{CN-}$ can form, and without $\\ce{CN-}$ there is no Prussian blue. The copper is there to remove oxygen from oxides of nitrogen, since these would dissolve in the KOH or spoil the volume. With sulphur present, $\\ce{S^2-}$ gives black $\\ce{Ag2S}$, so the extract must first be boiled with nitric acid. $\\ce{BaSO4}$ holds $32/233$, only 13.7 % sulphur."
+    },
+    {
+     "t": "0.383 g of 1-bromo-4-chlorobenzene ($\\ce{C6H4BrCl}$) is heated with fuming nitric acid and an excess of silver nitrate (Carius). What is the total mass, in g, of the precipitate? (Atomic masses: C 12, H 1, Cl 35.5, Br 80, Ag 108)",
+     "n": 0.663,
+     "k": "0.383/(72+4+80+35.5)*(143.5+188)",
+     "tol": 0.004,
+     "e": "$M = 72 + 4 + 80 + 35.5 = 191.5$, so 0.383 g is 2.00 mmol. Each mole gives one mole of AgCl (143.5 g) <em>and</em> one mole of AgBr (188 g). Mass: $0.00200 \\times (143.5 + 188) = 0.663\\ \\text{g}$."
+    },
+    {
+     "t": "How many stereoisomers has 4-methylcyclohex-2-en-1-ol, a six-membered ring with a C=C between C2 and C3, OH on C1 and $\\ce{CH3}$ on C4?",
+     "n": 4,
+     "k": "2*2",
+     "e": "C1 carries H, OH and two different ways round the ring; so does C4 with H and $\\ce{CH3}$. Both are stereocentres with different sets of groups, so there is no meso form: $2 \\times 2 = 4$. The C=C adds nothing. In a six-membered ring the two ring bonds on it must be on the same side; a <em>trans</em> C=C would not fit."
+    }
+   ]
+  },
+  {
+   "q": [
+    {
+     "t": "A mixture contains only 4-chloroaniline ($M = 127.5$) and 4-bromoaniline ($M = 172$). In Kjeldahl's method, 0.854 g of it gives ammonia that is passed into 50.0 mL of 0.100 M $\\ce{H2SO4}$; the acid left needs 40.0 mL of 0.100 M NaOH. Another 0.427 g of the same mixture is heated with fuming nitric acid and an excess of silver nitrate. What mass of silver halides, in g, is obtained? (AgCl 143.5, AgBr 188)",
+     "n": 0.475,
+     "k": "(4*143.5+2*188)/2/1000",
+     "tol": 0.004,
+     "e": "Each molecule has one N, so ammonia counts the molecules. Acid used: $5.00 - 2.00 = 3.00\\ \\text{mmol}$, so 6.00 mmol of $\\ce{NH3}$, and 6.00 mmol of the two amines together. If $x$ mmol is the chloro compound: $127.5x + 172(6.00 - x) = 854$, which gives $x = 4.00$. So 0.854 g holds 4.00 mmol of the chloro and 2.00 mmol of the bromo compound, and 0.427 g holds half of each. Silver halides: $2.00 \\times 143.5 + 1.00 \\times 188 = 475\\ \\text{mg} = 0.475\\ \\text{g}$."
+    },
+    {
+     "t": "7-Bromocyclohepta-1,3,5-triene, $\\ce{C7H7Br}$, behaves like a salt: in water it splits into $\\ce{Br-}$ and $\\ce{C7H7+}$. In one sample the carbon that carries Br, and no other, is $\\ce{^{13}C}$. Ordinary cyanide ions are added to the solution; $\\ce{CN-}$ joins one carbon of the ring and gives $\\ce{C7H7CN}$. In what percentage of the product molecules is the $\\ce{^{13}C}$ atom a <em>direct neighbour</em> of the ring carbon that holds CN? (The isotope does not change the speed of the reaction.)",
+     "n": 28.6,
+     "k": "2/7*100",
+     "tol": 0.1,
+     "e": "Once $\\ce{Br-}$ has left with the bonding pair, the ring has seven p orbitals and 6 $\\pi$ electrons: it is flat and aromatic. The plus is spread evenly and all seven carbons are alike, so the labelled carbon is no longer special. $\\ce{CN-}$ joins each carbon equally often. The chance that it joins the labelled carbon itself is 1/7. The carbon that holds CN has two ring neighbours, so the chance that the label is on one of them is $2/7 = 28.6\\,\\%$. If the plus had stayed on one carbon, the label would always be on the carbon that holds CN."
+    },
+    {
+     "t": "From the molecular formula of Z, find its degree of unsaturation (number of rings plus number of $\\pi$ bonds).",
+     "n": 5,
+     "k": "(2*8+2+1-9)/2",
+     "p": "Compound Z contains C, H, N and O and has $M = 151\\ \\text{g mol}^{-1}$. (i) 0.302 g of Z burns to 0.704 g of $\\ce{CO2}$ and 0.162 g of water. (ii) 0.151 g of Z gives 11.2 mL of dry $\\ce{N2}$ at STP (22.4 L mol$^{-1}$) in Dumas' method, but no ammonia at all in Kjeldahl's method. (iii) Z has a benzene ring with just two groups, opposite each other. Its nitrogen atom is joined directly to the ring and to both oxygen atoms.",
+     "pn": 2,
+     "e": "(i) 0.302 g is 2.00 mmol. $\\ce{CO2}$: 16.0 mmol, so 8 C. Water: 9.00 mmol, 18.0 mmol of H, so 9 H. (ii) 0.151 g is 1.00 mmol and gives 0.500 mmol of $\\ce{N2}$, so 1 N. Oxygen: $151 - 96 - 9 - 14 = 32$, so 2 O. Formula $\\ce{C8H9NO2}$, and DU $= (16 + 2 + 1 - 9)/2 = 5$: four for the benzene ring and one more."
+    },
+    {
+     "t": "Z loses $\\ce{H+}$ to a strong base. Which statements are correct? Tick all that apply.",
+     "o": [
+      "The $\\ce{H+}$ comes from a $\\ce{CH2}$ group.",
+      "In the negative ion the minus charge can be shared by the O atoms of the group that contains nitrogen.",
+      "The isomer with the two groups in the 1,3-positions loses $\\ce{H+}$ more easily than Z.",
+      "The $\\ce{H+}$ comes from the $\\ce{CH3}$ group, because it has the most H atoms."
+     ],
+     "m": 2,
+     "e": "N holds the ring and both O atoms: a nitro group, $\\ce{-NO2}$. It takes up the fifth DU, and it explains why Kjeldahl's method gave no ammonia. That leaves $\\ce{C2H5}$, so Z is 1-ethyl-4-nitrobenzene. Losing $\\ce{H+}$ from the $\\ce{CH2}$ next to the ring gives a benzylic carbanion. Its minus spreads to the ortho and para carbons, and at the para carbon the nitro group takes it on to oxygen. From the $\\ce{CH3}$ group there would be no such sharing. In the 1,3-isomer the minus never reaches the carbon that holds $\\ce{NO2}$, so only the −I effect helps, and that isomer is the <em>weaker</em> acid."
+    },
+    {
+     "t": "Cyclooctatetraene, $\\ce{C8H8}$, reacts with potassium: $\\ce{C8H8 + 2K -> 2K+ + C8H8^2-}$. Which statements about the ion $\\ce{C8H8^2-}$ are correct? Tick all that apply.",
+     "o": [
+      "Its ring is flat, although the ring of $\\ce{C8H8}$ is bent.",
+      "All its C–C bonds have the same length.",
+      "It has 8 $\\pi$ electrons.",
+      "It has four short and four long C–C bonds, like $\\ce{C8H8}$."
+     ],
+     "m": 2,
+     "e": "$\\ce{C8H8}$ has 8 $\\pi$ electrons; a flat ring with 8 would be antiaromatic, so it bends into a tub with separate double and single bonds. Two more electrons make 10, which is $4n + 2$ with $n = 2$. Now being flat pays: the ion is aromatic, the $\\pi$ electrons are spread evenly, and all eight bonds are alike."
+    },
+    {
+     "t": "How many isomers with the formula $\\ce{C4H9N}$ have a ring made of <em>carbon atoms only</em>? Count stereoisomers separately.",
+     "n": 8,
+     "k": "1+1+4+1+1",
+     "e": "DU $= (8 + 2 + 1 - 9)/2 = 1$, and the ring uses it, so there is no double bond. <b>Four-membered ring:</b> cyclobutanamine, 1. <b>Three-membered ring:</b> one carbon and the N are left over. $\\ce{NH2}$ and $\\ce{CH3}$ on the same ring carbon, 1; on neighbouring ring carbons, two different stereocentres, 4; $\\ce{CH2NH2}$ on the ring, 1; $\\ce{NHCH3}$ on the ring, 1. Total $1 + 1 + 4 + 1 + 1 = 8$."
+    },
+    {
+     "t": "A ketone $\\ce{C6H12O}$ is kept in $\\ce{D2O}$ with a little NaOD until nothing more changes. The base takes $\\ce{H+}$ from carbon wherever the negative ion is steadied by resonance, and $\\ce{D2O}$ gives $\\ce{D+}$ back. The molar mass goes up from 100 to 104 $\\text{g mol}^{-1}$. How many ketones fit this result, if stereoisomers are counted separately? (H = 1, D = 2)",
+     "n": 3,
+     "k": "1+2",
+     "e": "Only an H on a carbon next to C=O can go, because only there can the minus move on to oxygen. Each exchange adds 1, so the ketone has 4 such H atoms. DU $= (12 + 2 - 12)/2 = 1$, which is the C=O, so there is no ring and no C=C. The six ketones: hexan-2-one ($3 + 2 = 5$), 4-methylpentan-2-one ($3 + 2 = 5$), 3-methylpentan-2-one ($3 + 1 = 4$), 3,3-dimethylbutan-2-one ($3 + 0 = 3$), hexan-3-one ($2 + 2 = 4$) and 2-methylpentan-3-one ($2 + 1 = 3$). Two of them fit. C3 of 3-methylpentan-2-one carries H, $\\ce{CH3}$, $\\ce{C2H5}$ and $\\ce{COCH3}$: a stereocentre, so it counts as two mirror-image forms. $1 + 2 = 3$."
+    },
+    {
+     "t": "The molecule drawn has four nitrogen atoms, P, Q, R and S. Which statements are correct? Tick all that apply.",
+     "o": [
+      "R takes up $\\ce{H+}$ most easily.",
+      "The lone pair of S is in an $sp$ orbital.",
+      "P is a stronger base than R, because the C=O group next to it supplies electrons.",
+      "The lone pairs of all four nitrogen atoms are shared with a $\\pi$ system."
+     ],
+     "m": 2,
+     "img": "assets/img/class11/chemistry/8/t_nitrogens.svg",
+     "alt": "A benzene ring with an NH2 group labelled Q, a C-triple-bond-N group next to it whose nitrogen is labelled S, and an amide chain: the amide N-H is labelled P, and an NH2 group at the end of the CH2 chain is labelled R",
+     "e": "R is an ordinary alkyl amine: its lone pair is free, in an $sp^3$ orbital. P shares its pair with the C=O group, which <em>draws</em> electrons, so P is hardly basic. Q shares its pair with the ring and, through the ring, with the CN group. The nitrogen of C≡N has one $\\sigma$ bond, two $\\pi$ bonds and its lone pair in an $sp$ orbital, held close to the nucleus. That orbital points straight away from the bond, in line with it, so it cannot overlap with any $\\pi$ system. So the lone pairs of R and S are not shared."
+    },
+    {
+     "t": "Shape can switch an electron effect on or off. Which statements are correct? Tick all that apply.",
+     "o": [
+      "A 3° cation whose plus sits on a corner shared by the rings of a small rigid cage is far less stable than $\\ce{(CH3)3C+}$, because this carbon cannot become flat.",
+      "N,N-dimethylaniline becomes a stronger base when two more $\\ce{CH3}$ groups are put on the ring next to the $\\ce{N(CH3)2}$ group, mainly because this group is turned out of the plane of the ring.",
+      "In $\\ce{CH2=C=CH2}$ the two $\\pi$ bonds are conjugated, since they share the middle carbon.",
+      "The phenyl cation, $\\ce{C6H5+}$, is as stable as the benzyl cation, because the ring shares the plus in both."
+     ],
+     "m": 2,
+     "e": "A positive carbon wants to be flat ($sp^2$) and to have C–H bonds in line with its empty orbital; a rigid cage allows neither. In the crowded amine the lone pair of N no longer stands parallel to the p orbitals of the ring, so it is not shared and is free to take $\\ce{H+}$. In propadiene the middle carbon is $sp$ and uses two <em>different</em> p orbitals, at right angles to each other, so the $\\pi$ bonds do not mix. In $\\ce{C6H5+}$ the empty orbital lies in the plane of the ring, at right angles to the $\\pi$ system, so the ring cannot help."
+    },
+    {
+     "t": "0.276 g of a compound with molar mass $138\\ \\text{g mol}^{-1}$ gives 44.8 mL of dry $\\ce{N2}$ at STP (22.4 L mol$^{-1}$) in Dumas' method. In Kjeldahl's method the ammonia from another 0.276 g is exactly neutralised by 20.0 mL of 0.0500 M $\\ce{H2SO4}$. Which of these compounds, all with $M = 138$, fit both results? Tick all that apply.",
+     "o": [
+      "3-nitroaniline",
+      "4-aminopyridine-3-carboxylic acid",
+      "methyl pyrazine-2-carboxylate (both N atoms in the ring)",
+      "$\\ce{H2NCO-C#C-CH=CH-CONH2}$"
+     ],
+     "m": 2,
+     "e": "0.276 g is 2.00 mmol. Dumas finds all the nitrogen: 2.00 mmol of $\\ce{N2}$, so 2 N in each molecule. Kjeldahl: 1.00 mmol of acid takes 2.00 mmol of $\\ce{NH3}$, only 1 N in each molecule. So one N must be of the kind that Kjeldahl's method misses (nitro, azo or in a ring) and the other of the kind it finds. 3-Nitroaniline has one nitro N and one amine N; the aminopyridine acid has one ring N and one amine N. In the pyrazine ester both would be missed; in the diamide both would be found."
+    }
+   ]
+  }
+ ]
+}

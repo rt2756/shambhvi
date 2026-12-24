@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 309 186" width="309" height="186" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<polygon points="12,174 72,174 72,44 12,44" fill="#ffe0b2" stroke="#78909c" stroke-width="1.4" stroke-linejoin="round"/>
+<polygon points="28,160 56,160 56,34 45,12 39,12 28,34" fill="#ffffff" stroke="#546e7a" stroke-width="1.8" stroke-linejoin="round"/>
+<polygon points="29,159 55,159 55,128 29,128" fill="#b3e5fc"/>
+<polygon points="34,154 44,154 50,78 41,76" fill="#ffffff" stroke="#546e7a" stroke-width="1.5" stroke-linejoin="round"/>
+<polygon points="35,153 44,153 45,140 36,139" fill="#8d6e63"/>
+<line x1="102" y1="20" x2="46" y2="16" stroke="#78909c" stroke-width="1" stroke-linecap="round"/>
+<text x="106" y="24.6" font-size="13" fill="#263238" xml:space="preserve">sealed hard-glass tube</text>
+<line x1="102" y1="90" x2="47" y2="96" stroke="#78909c" stroke-width="1" stroke-linecap="round"/>
+<text x="106" y="94.5" font-size="13" fill="#263238" xml:space="preserve">small tube holding the compound</text>
+<line x1="102" y1="140" x2="53" y2="140" stroke="#78909c" stroke-width="1" stroke-linecap="round"/>
+<text x="106" y="144.6" font-size="13" fill="#263238" xml:space="preserve">fuming HNO<tspan dy="2.9" font-size="9.4">3</tspan><tspan dy="-2.9"> + AgNO</tspan><tspan dy="2.9" font-size="9.4">3</tspan></text>
+<line x1="102" y1="166" x2="72" y2="166" stroke="#78909c" stroke-width="1" stroke-linecap="round"/>
+<text x="106" y="170.6" font-size="13" fill="#263238" xml:space="preserve">furnace</text>
+</svg>

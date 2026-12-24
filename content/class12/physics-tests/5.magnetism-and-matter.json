@@ -1,0 +1,380 @@
+{
+ "title": "5. Magnetism and Matter",
+ "tests": [
+  {
+   "q": [
+    {
+     "t": "A steel ring is magnetised so that its field lines run round and round inside the steel. Iron filings don't stick to it anywhere. Now the ring is sawn into two half rings, which are pulled apart. What happens with the filings?",
+     "o": [
+      "They stick to the cut ends of both halves: each half now has a north and a south pole",
+      "They still stick nowhere, because sawing can't change the steel",
+      "They stick to one half only: one half is a north pole, the other a south pole",
+      "They stick most strongly to the middle of each half ring"
+     ],
+     "e": "In the whole ring the lines stay inside, so there are no poles. After the cut the lines must come out at one end of each half and go back in at the other. A place where lines come out is a north pole, a place where they go in is a south pole. So <b>each</b> half has both. A half with a single pole can't exist."
+    },
+    {
+     "t": "A bar magnet lies on a table. Its north pole points <b>east</b>. One small compass stands east of the magnet, in line with it. A second compass stands beside the middle of the magnet. Both are so close that you can forget the field of the earth. Where do the north ends of the two needles point?",
+     "o": [
+      "The first one east, the second one west",
+      "Both east",
+      "The first one west, the second one east",
+      "The first one east, the second one north"
+     ],
+     "e": "The moment $\\vec m$ points from S to N, so to the east. In line with the magnet the field points <b>along</b> $\\vec m$: east. Beside its middle the lines run back from N to S, <b>against</b> $\\vec m$: west. The needle always points along the field at its own place."
+    },
+    {
+     "t": "A block magnet is $2.0\\ \\text{cm}$ long, $1.0\\ \\text{cm}$ wide and $0.50\\ \\text{cm}$ thick. Its magnetic moment is $0.90\\ \\text{A m}^2$. How large is its magnetisation, in units of $10^5\\ \\text{A m}^{-1}$?",
+     "n": 9.0,
+     "u": "× 10⁵ A/m",
+     "k": "0.90/(0.020*0.010*0.0050)/1e5",
+     "e": "Magnetisation is moment per volume. $V = 0.020\\times0.010\\times0.0050 = 1.0\\times10^{-6}\\ \\text{m}^3$. So $M = \\dfrac{0.90}{1.0\\times10^{-6}} = 9.0\\times10^5\\ \\text{A m}^{-1}$. Change centimetres to metres <b>before</b> you multiply.",
+     "tol": 0.05
+    },
+    {
+     "t": "An iron ring is $0.40\\ \\text{m}$ long, measured round its middle line. A wire with $200$ turns is wound evenly round it and carries $1.5\\ \\text{A}$. The iron has $\\mu_r = 2000$. How large is the magnetic intensity $H$ in the iron, in $\\text{A m}^{-1}$?",
+     "n": 750,
+     "u": "A/m",
+     "k": "200*1.5/0.40",
+     "e": "$H$ depends only on the current in the wire: $H = nI = \\dfrac{200}{0.40}\\times1.5 = 750\\ \\text{A m}^{-1}$. The number $\\mu_r$ isn't needed here. It only comes in when you ask for the field: $B = \\mu_0\\mu_rH = 1.9\\ \\text{T}$."
+    },
+    {
+     "t": "A plastic bag is pulled over the north half of a bar magnet and tied tightly round the middle of the magnet. In all, a flux of $3.0\\ \\text{mWb}$ comes <b>out</b> through the plastic. What is the flux through the cross-section of the magnet, where the bag is tied?",
+     "o": [
+      "$3.0\\ \\text{mWb}$, towards the north pole",
+      "$3.0\\ \\text{mWb}$, towards the south pole",
+      "Zero, because there are no field lines inside a magnet",
+      "$1.5\\ \\text{mWb}$, because only half of the magnet is in the bag"
+     ],
+     "e": "Bag and cross-section together form a <b>closed</b> surface. The net flux through it is zero (Gauss's law for magnetism). What comes out through the plastic must enter through the cross-section: $3.0\\ \\text{mWb}$, inwards. Into the bag means towards the north pole. This fits: inside a magnet the lines run from S to N."
+    },
+    {
+     "t": "A thin glass tube filled with a liquid hangs from a thread. You bring a strong magnet near, and the tube moves slowly <b>away</b>. You turn the magnet round, and the tube moves away again. What can you say about the susceptibility $\\chi$ of the liquid? (The glass itself hardly reacts.)",
+     "o": [
+      "It is negative and very small",
+      "It is positive and very small",
+      "It is large and negative, because the tube is pushed by both poles",
+      "It changes its sign when the magnet is turned round"
+     ],
+     "e": "Only a <b>diamagnetic</b> body is pushed away by both poles. Its magnetisation is always against the field, $M = \\chi H$ with $\\chi<0$. The motion is slow, so the effect is weak: $|\\chi|$ is about $10^{-5}$ for liquids such as water. When the field is reversed, $M$ is reversed too, but $\\chi$ stays."
+    },
+    {
+     "t": "Water has the susceptibility $-9.0\\times10^{-6}$. It is put into a long coil in which $H = 2.0\\times10^6\\ \\text{A m}^{-1}$. How large is the magnetisation of the water? Give its size in $\\text{A m}^{-1}$, without the sign.",
+     "n": 18,
+     "u": "A/m",
+     "k": "9.0e-6*2.0e6",
+     "e": "$M = \\chi H = -9.0\\times10^{-6}\\times2.0\\times10^6 = -18\\ \\text{A m}^{-1}$. The minus sign says that $\\vec M$ points against $\\vec H$. Although this coil makes about $2.5\\ \\text{T}$, the water is hardly magnetised."
+    },
+    {
+     "t": "On the axis of a small magnet, $12\\ \\text{cm}$ from it, the field of the magnet is $54\\ \\text{µT}$. How strong is it on the axis at $18\\ \\text{cm}$, in microtesla?",
+     "n": 16,
+     "u": "µT",
+     "k": "54*(12/18)**3",
+     "e": "Far from a small magnet the field falls as $\\dfrac{1}{r^3}$. The distance is $1.5$ times as large, so the field is $1.5^3 = 3.375$ times smaller: $\\dfrac{54}{3.375} = 16\\ \\text{µT}$. With $\\dfrac1{r^2}$ you would get $24\\ \\text{µT}$: that law belongs to a single charge, not to a dipole."
+    },
+    {
+     "t": "In a school corridor an electromagnet holds a fire door open. When there is a fire alarm, the current is switched off and the door must close at once. Which core is right for the electromagnet, and why?",
+     "o": [
+      "Soft iron, because it loses its magnetisation as soon as the current is off",
+      "Hard steel, because it keeps its magnetisation for a long time",
+      "Copper, because it conducts the current best",
+      "Aluminium, because it is light and is weakly pulled by a magnet"
+     ],
+     "e": "The core must be strongly magnetised with current and <b>not</b> magnetised without it. That is what a <b>soft</b> ferromagnet does. A hard one would hold the door even without current. Copper and aluminium have $\\mu_r\\approx1$ and would hardly make the coil stronger."
+    },
+    {
+     "t": "An iron nail hangs on a thin wire. A magnet beside it pulls it to the side. Now a flame heats the nail until it glows brightly. Suddenly it swings back and hangs straight down. A minute after the flame is taken away, the magnet pulls it to the side again. What has happened?",
+     "o": [
+      "Above a certain temperature iron is only paramagnetic; when it cools down, it is ferromagnetic again",
+      "The heat has destroyed the magnet, and it recovers when it cools down",
+      "Hot iron becomes diamagnetic and is pushed away by the magnet",
+      "The atoms of hot iron lose their magnetic moments, and new ones form when it cools down"
+     ],
+     "e": "At the <b>Curie temperature</b>, about $1043\\ \\text{K}$ for iron, the heat motion breaks up the domains. What is left is a very weak paramagnetic pull, too weak to hold the nail to the side. The atoms still have their moments; they only aren't lined up any more. When it's cooler, neighbours line up again and the pull is back. The nail wasn't pushed <b>beyond</b> the straight line, so it isn't diamagnetic."
+    }
+   ]
+  },
+  {
+   "q": [
+    {
+     "t": "In the middle of a room a compass needle makes $12$ small swings per minute. Near a steel safe the same needle makes $15$ swings per minute. By how many per cent is the level magnetic field near the safe stronger than in the middle of the room? Round to a whole number.",
+     "n": 56,
+     "u": "%",
+     "k": "((15/12)**2-1)*100",
+     "e": "$T = 2\\pi\\sqrt{\\dfrac{J}{mB}}$, so $B\\propto\\dfrac1{T^2}$, that is $B\\propto(\\text{swings per minute})^2$. $\\dfrac{B_2}{B_1} = \\left(\\dfrac{15}{12}\\right)^2 = 1.5625$: about $56\\,\\%$ more. Not $25\\,\\%$: the field goes with the <b>square</b>.",
+     "tol": 0.5
+    },
+    {
+     "t": "A cube-shaped magnet with sides of $1.0\\ \\text{cm}$ has the magnetisation $9.0\\times10^5\\ \\text{A m}^{-1}$, at right angles to two of its faces. At which distance from it, on its axis, is its field only as strong as that of the earth in a certain town, $45\\ \\text{µT}$? Answer in centimetres, one decimal place.",
+     "n": 15.9,
+     "u": "cm",
+     "k": "(1e-7*2*9.0e5*1e-6/45e-6)**(1/3)*100",
+     "e": "<b>Moment:</b> $m = MV = 9.0\\times10^5\\times10^{-6} = 0.90\\ \\text{A m}^2$. <b>Distance:</b> $r^3 = 10^{-7}\\times\\dfrac{2m}{B} = \\dfrac{1.8\\times10^{-7}}{45\\times10^{-6}} = 4.0\\times10^{-3}\\ \\text{m}^3$, so $r = 0.159\\ \\text{m} = 15.9\\ \\text{cm}$. This is much larger than the magnet, so the formula for a short magnet is allowed.",
+     "tol": 0.1
+    },
+    {
+     "t": "Two magnetised rods lie in one line. The picture shows the field lines, but without arrows. The left end of the left rod is a north pole. What is true?",
+     "o": [
+      "The end X is a north pole, and the rods push each other apart",
+      "The end X is a south pole, and the rods pull each other",
+      "The end X is a north pole, and the rods pull each other",
+      "The end X is a south pole, and the rods push each other apart"
+     ],
+     "e": "No line runs from one inner end to the other. The lines from both sides bend away in the gap. So the two inner ends are <b>like</b> poles, and the rods repel each other. The left rod has N at its left end, so its inner end is S. Then the inner end of the right rod is also S, and its outer end X is <b>N</b>.",
+     "img": "assets/img/class12/physics/5/test_rods.svg",
+     "alt": "Two rods in one line with their field lines. In the gap the lines from both rods bend away up and down. The outer left end is marked N, the outer right end X"
+    },
+    {
+     "t": "Gadolinium is ferromagnetic below about $20\\ ^\\circ\\text{C}$. In a cellar at $5\\ ^\\circ\\text{C}$ a small piece of it hangs from a magnet. Someone carries the magnet with the piece slowly upstairs, into a room at $35\\ ^\\circ\\text{C}$. What will most likely happen, and what is the reason?",
+     "o": [
+      "The piece falls: it has become paramagnetic, and the pull is now much weaker",
+      "The piece falls: it has become diamagnetic and is pushed away",
+      "Nothing: a metal stays ferromagnetic until it melts",
+      "Nothing: magnetism depends only on the magnet, not on the temperature of the piece"
+     ],
+     "e": "$20\\ ^\\circ\\text{C}$ is the <b>Curie temperature</b> of gadolinium. At $35\\ ^\\circ\\text{C}$ the piece is above it. Its domains are gone and it is only paramagnetic. It is still pulled, but far more weakly, so its weight wins. Heating never makes a ferromagnet diamagnetic."
+    },
+    {
+     "t": "A magnet lies along a uniform field. The work of $3.0\\ \\text{mJ}$ is needed to turn it slowly by $60^\\circ$. Then the field is made twice as strong. How much work does it take now to turn the magnet from $90^\\circ$ to $120^\\circ$? Answer in millijoules.",
+     "n": 6.0,
+     "u": "mJ",
+     "k": "2*3.0/(1-0.5)*(0-(-0.5))",
+     "e": "$W = mB(\\cos\\theta_1-\\cos\\theta_2)$. <b>First:</b> $mB(1-0.5) = 3.0\\ \\text{mJ}$, so $mB = 6.0\\ \\text{mJ}$. <b>Then</b> $mB' = 12\\ \\text{mJ}$, and $W = 12\\,(\\cos90^\\circ-\\cos120^\\circ) = 12\\times0.5 = 6.0\\ \\text{mJ}$. It's the difference of the <b>cosines</b> that counts, not the difference of the angles.",
+     "tol": 0.05
+    },
+    {
+     "t": "Compare the field lines of a small bar magnet with those of an electric dipole (two opposite charges, a small distance apart). Choose <b>all</b> correct statements.",
+     "o": [
+      "Far away, both patterns have the same shape",
+      "Through a closed surface round one end only, the net flux is zero for the magnet but not for the electric dipole",
+      "Between the two ends, the field points along the dipole moment in both cases",
+      "In both cases every line begins at one end and stops at the other"
+     ],
+     "e": "<b>Far away</b> the formulas agree, with $\\dfrac{\\mu_0}{4\\pi}\\vec m$ in the place of $\\dfrac{1}{4\\pi\\varepsilon_0}\\vec p$, so the shape is the same. <b>Closed surface round one end:</b> there's a charge inside at the electric dipole, but no single pole at the magnet, so its net flux is zero. <b>Between the ends</b> the two differ: between the charges $\\vec E$ points from $+$ to $-$, against $\\vec p$, while inside the magnet $\\vec B$ points along $\\vec m$. <b>Beginning and end:</b> only electric lines have them. Magnetic lines are closed loops.",
+     "m": 2
+    },
+    {
+     "t": "A round bar magnet has the moment $1.8\\ \\text{A m}^2$ and the cross-section $2.0\\ \\text{cm}^2$. A coil of $300$ turns is wound tightly round it. Which current must flow in the coil so that far away <b>nothing</b> is left of the magnetic field? (The current doesn't change the magnetisation.)",
+     "n": 30,
+     "u": "A",
+     "k": "1.8/(300*2.0e-4)",
+     "e": "Far away only the total moment counts. The coil needs the same moment in the opposite direction: $NIA = m$. $I = \\dfrac{1.8}{300\\times2.0\\times10^{-4}} = 30\\ \\text{A}$. So the magnet does the work of $300\\times30 = 9000$ ampere-turns, without a battery."
+    },
+    {
+     "t": "Two short magnets A and B lie on a table with their moments parallel to each other, $\\vec m_{\\text A}$ with $1.0\\ \\text{A m}^2$ and $\\vec m_{\\text B}$ with $4.0\\ \\text{A m}^2$. A sensor lies on the axis of A, $10\\ \\text{cm}$ from it, and straight beside the middle of B, at the distance $x$. The two magnets give no field at the sensor. How large is $x$, in centimetres? One decimal place.",
+     "n": 12.6,
+     "u": "cm",
+     "k": "10*(4.0/(2*1.0))**(1/3)",
+     "e": "<b>A:</b> the sensor is on the axis, so the field is $\\dfrac{\\mu_0}{4\\pi}\\dfrac{2m_{\\text A}}{r^3}$, along the moment. <b>B:</b> the sensor is on the equator, so the field is $\\dfrac{\\mu_0}{4\\pi}\\dfrac{m_{\\text B}}{x^3}$, <b>against</b> the moment. They cancel if $\\dfrac{2\\times1.0}{10^3} = \\dfrac{4.0}{x^3}$, so $x^3 = 2000\\ \\text{cm}^3$ and $x = 12.6\\ \\text{cm}$.",
+     "tol": 0.1,
+     "img": "assets/img/class12/physics/5/test_stack.svg",
+     "alt": "Magnet A lies to the left of the sensor and points at it, 10 cm away. Magnet B lies above the sensor, at the distance x, parallel to A"
+    },
+    {
+     "t": "A small magnet floats a little above a cold superconducting plate. Its north pole is at the top. Someone takes it away, turns it upside down and brings it back slowly to the same place. The plate was free of any field before. What happens?",
+     "o": [
+      "It floats again, at about the same height",
+      "It is pulled down onto the plate, because now the other pole faces it",
+      "It floats, but at twice the height",
+      "It floats only if the plate is turned over too"
+     ],
+     "e": "The superconductor is a perfect diamagnet, $\\chi = -1$. Its currents always arrange themselves so that no field gets in, that is <b>against</b> the field of the magnet, whichever pole is near. So it pushes the magnet away in both cases, with the same strength. Two permanent magnets are different: there turning one of them changes repulsion into attraction."
+    },
+    {
+     "t": "A paramagnetic salt contains $3.0\\times10^{27}$ magnetic ions in a cubic metre. Each ion has the moment $4.6\\times10^{-23}\\ \\text{A m}^2$. In a certain field at low temperature a sample of $2.0\\ \\text{cm}^3$ has the moment $6.9\\times10^{-3}\\ \\text{A m}^2$. How many per cent of the largest possible moment is this? One decimal place.",
+     "n": 2.5,
+     "u": "%",
+     "k": "6.9e-3/(3.0e27*2.0e-6*4.6e-23)*100",
+     "e": "The largest moment is reached when <b>all</b> ions point along the field: number of ions $3.0\\times10^{27}\\times2.0\\times10^{-6} = 6.0\\times10^{21}$, times $4.6\\times10^{-23}$ gives $0.276\\ \\text{A m}^2$. $\\dfrac{6.9\\times10^{-3}}{0.276} = 0.025 = 2.5\\,\\%$. The heat motion keeps the rest in disorder. So Curie's law still holds well here.",
+     "tol": 0.05
+    }
+   ]
+  },
+  {
+   "q": [
+    {
+     "t": "A compass needle stands inside a long coil whose axis lies exactly along the level field of the earth. Without a current the needle makes $10$ small swings per minute. With $50\\ \\text{mA}$ it still points north and makes $20$. Now the same current flows the other way round. How many swings per minute does the needle make about its new rest position? One decimal place.",
+     "n": 14.1,
+     "u": "per minute",
+     "k": "10*abs(1-((20/10)**2-1))**0.5",
+     "e": "$B\\propto(\\text{swings per minute})^2$. <b>With current:</b> the needle still points north, and $B_H+B_{\\text c} = 4B_H$, so $B_{\\text c} = 3B_H$. <b>Reversed:</b> $B_H-3B_H = -2B_H$. The needle turns round and points south, in a field of the size $2B_H$. Swings: $10\\sqrt2 = 14.1$ per minute.",
+     "tol": 0.05
+    },
+    {
+     "t": "A steel needle, magnetised along its length, swings in a uniform field with the period $1.5\\ \\text{s}$. A second needle is made of the same steel with the same magnetisation, but it is <b>twice as large in every direction</b>. What is its period in the same field, in seconds?",
+     "n": 3.0,
+     "u": "s",
+     "k": "1.5*((2**3*2**2)/2**3)**0.5",
+     "e": "<b>Moment</b> $= M\\times$ volume: $2^3 = 8$ times. <b>Moment of inertia</b> $=$ mass $\\times$ length$^2$: $8\\times4 = 32$ times. $T\\propto\\sqrt{\\dfrac{J}{m}}$: $\\sqrt{\\dfrac{32}{8}} = 2$ times, so $3.0\\ \\text{s}$. In general the period grows with the length of the needle.",
+     "tol": 0.05
+    },
+    {
+     "t": "Two short magnets on one line attract each other with $0.24\\ \\text{N}$ when their centres are $4.0\\ \\text{cm}$ apart. They are pulled apart slowly along the line until the distance is $8.0\\ \\text{cm}$. How much work is done? Answer in millijoules, one decimal place. (Treat both as point dipoles.)",
+     "n": 2.8,
+     "u": "mJ",
+     "k": "0.24*0.04**4*(1/0.04**3-1/0.08**3)/3*1000",
+     "e": "For two dipoles on one line $F = \\dfrac{c}{r^4}$. The work is $\\displaystyle\\int_{r_1}^{r_2}\\dfrac{c}{r^4}\\,\\mathrm dr = \\dfrac c3\\left(\\dfrac1{r_1^3}-\\dfrac1{r_2^3}\\right) = \\dfrac{F_1r_1}{3}\\left(1-\\dfrac18\\right)$. With numbers: $\\dfrac{0.24\\times0.040}{3}\\times\\dfrac78 = 2.8\\times10^{-3}\\ \\text{J}$. Of the work for pulling them apart <b>completely</b>, seven eighths are already done.",
+     "tol": 0.05
+    },
+    {
+     "t": "A thin steel strip, $28\\ \\text{cm}$ long, is magnetised along its length and has the moment $1.4\\ \\text{A m}^2$. It is bent at right angles in two places, as the picture shows. What is its magnetic moment now, in $\\text{A m}^2$? Two decimal places.",
+     "n": 0.63,
+     "u": "A m²",
+     "k": "1.4/0.28*((0.12)**2+(0.10-0.06)**2)**0.5",
+     "e": "Bending doesn't change the pole strength: $q_m = \\dfrac{1.4}{0.28} = 5.0\\ \\text{A m}$. Only the straight distance from S to N counts: $12\\ \\text{cm}$ across and $10-6 = 4\\ \\text{cm}$ up, so $\\sqrt{12^2+4^2} = 12.6\\ \\text{cm}$. $m' = 5.0\\times0.1265 = 0.63\\ \\text{A m}^2$. You can also add three vectors: $0.50$ up, $0.60$ across and $0.30$ down.",
+     "tol": 0.01,
+     "img": "assets/img/class12/physics/5/test_strip.svg",
+     "alt": "A strip that starts at S, runs 10 cm up, then 12 cm to the right, then 6 cm down to N"
+    },
+    {
+     "t": "The curve shows the magnetisation $M$ of a paramagnetic salt as a part of its largest value $M_{\\text s}$. It depends only on $\\dfrac BT$, field over temperature. A sample is cooled to $2.0\\ \\text{K}$. Which field is needed to reach $80\\,\\%$ of the largest magnetisation, in tesla?",
+     "n": 3.0,
+     "u": "T",
+     "k": "1.5*2.0",
+     "e": "Read the curve at $\\dfrac{M}{M_{\\text s}} = 0.80$: $\\dfrac BT = 1.5\\ \\text{T K}^{-1}$. So $B = 1.5\\times2.0 = 3.0\\ \\text{T}$. Curie's law, $M\\propto\\dfrac BT$, holds only for the straight part near the origin. Going on with this straight line would give a field that is too small.",
+     "tol": 0.1,
+     "img": "assets/img/class12/physics/5/test_curve.svg",
+     "alt": "A curve that rises from the origin, first straight and then more and more slowly, towards the value 1. The horizontal axis is B over T from 0 to 4 tesla per kelvin"
+    },
+    {
+     "t": "An iron ring, $0.50\\ \\text{m}$ long round its middle line, has $\\mu_r = 1500$ at the working point. It carries two windings. One has $400$ turns with $0.30\\ \\text{A}$. The other has $200$ turns with $0.10\\ \\text{A}$, and its current runs round the iron the <b>opposite</b> way. How strong is the field in the iron, in tesla? Three decimal places.",
+     "n": 0.377,
+     "u": "T",
+     "k": "4*math.pi*1e-7*1500*(400*0.30-200*0.10)/0.50",
+     "e": "Ampere's law for $H$ along the ring counts the currents in the wires, with signs: $H\\times0.50 = 400\\times0.30-200\\times0.10 = 100\\ \\text{A}$, so $H = 200\\ \\text{A m}^{-1}$. Then $B = \\mu_0\\mu_rH = 4\\pi\\times10^{-7}\\times1500\\times200 = 0.377\\ \\text{T}$.",
+     "tol": 0.002
+    },
+    {
+     "t": "Three small balls hang on long threads beside the north pole of an electromagnet: one of soft iron, one of aluminium, one of copper. Then the current is reversed, so that the pole becomes a south pole. Copper is diamagnetic, aluminium paramagnetic. Choose <b>all</b> correct statements about the time when the current is steady.",
+     "o": [
+      "The iron ball is pulled before and after",
+      "The copper ball is pushed away before and after",
+      "The aluminium ball is pulled first and pushed away afterwards",
+      "With twice the field everywhere, the push on the copper ball is twice as large"
+     ],
+     "e": "The moment of each ball is made by the field itself, so it turns round <b>with</b> the field. <b>Iron</b> and <b>aluminium</b>: the moment is always along the field, they're always pulled. <b>Copper</b>: always against it, always pushed away. The force on a weakly magnetic body is $\\dfrac{\\chi V}{\\mu_0}B\\dfrac{\\mathrm dB}{\\mathrm dx}$: with twice the field everywhere, both factors double and the force is <b>four</b> times as large.",
+     "m": 2
+    },
+    {
+     "t": "A paramagnetic sample hangs on a balance, partly inside an electromagnet without an iron core. At $300\\ \\text{K}$ the pull of the magnet makes the balance show $24\\ \\text{mg}$ more. Now the current is raised by half, and the sample is cooled to $200\\ \\text{K}$. How many milligrams more than without the magnet does the balance show now? (The sample follows Curie's law.)",
+     "n": 81,
+     "u": "mg",
+     "k": "24*1.5**2*300/200",
+     "e": "The pull is $F = \\dfrac{\\chi V}{\\mu_0}B\\dfrac{\\mathrm dB}{\\mathrm dx}$. <b>Current:</b> $B$ and $\\dfrac{\\mathrm dB}{\\mathrm dx}$ both grow $1.5$ times, together $2.25$ times. <b>Temperature:</b> $\\chi\\propto\\dfrac1T$ grows $\\dfrac{300}{200} = 1.5$ times. $24\\times2.25\\times1.5 = 81\\ \\text{mg}$. The current counts twice: it magnetises the sample, and it pulls on it."
+    },
+    {
+     "t": "Two equal short magnets lie one behind the other on one line, with their centres $5.0\\ \\text{cm}$ apart, and attract each other. An equal pair lies <b>side by side</b>, the moments antiparallel, at right angles to the line that joins the centres. At which distance of the centres does this pair have the same potential energy as the first one? Answer in centimetres, two decimal places.",
+     "n": 3.97,
+     "u": "cm",
+     "k": "5.0/2**(1/3)",
+     "e": "<b>In line:</b> each lies on the axis of the other, $U = -\\dfrac{\\mu_0}{4\\pi}\\dfrac{2m^2}{r^3}$. <b>Side by side:</b> each lies on the equator of the other, where the field is $\\dfrac{\\mu_0}{4\\pi}\\dfrac{m}{d^3}$ and points against the first moment, so along the second: $U = -\\dfrac{\\mu_0}{4\\pi}\\dfrac{m^2}{d^3}$. Equal: $d^3 = \\dfrac{r^3}{2}$, so $d = \\dfrac{5.0}{\\sqrt[3]2} = 3.97\\ \\text{cm}$.",
+     "tol": 0.02
+    },
+    {
+     "t": "A magnetic needle with $m = 2.5\\times10^{-2}\\ \\text{A m}^2$ and the moment of inertia $2.0\\times10^{-5}\\ \\text{kg m}^2$ is held at right angles to a uniform field of $40\\ \\text{mT}$ and let go. At the moment when it points along the field, the field is switched off. How long does the needle then take for one full turn, in seconds? There's no friction. Two decimal places.",
+     "n": 0.63,
+     "u": "s",
+     "k": "2*math.pi/(2*2.5e-2*0.040/2.0e-5)**0.5",
+     "e": "<b>Energy:</b> from $90^\\circ$ to $0^\\circ$ the potential energy falls by $mB = 1.0\\times10^{-3}\\ \\text{J}$. So $\\tfrac12J\\omega^2 = 1.0\\times10^{-3}$ and $\\omega = \\sqrt{\\dfrac{2.0\\times10^{-3}}{2.0\\times10^{-5}}} = 10\\ \\text{rad s}^{-1}$. <b>Without the field</b> no torque acts and $\\omega$ stays. One turn takes $\\dfrac{2\\pi}{10} = 0.63\\ \\text{s}$. The formula for small swings isn't the right tool: $90^\\circ$ isn't small.",
+     "tol": 0.01
+    }
+   ]
+  },
+  {
+   "q": [
+    {
+     "t": "<b>(Advanced)</b> First $r = 20\\ \\text{cm}$, and the magnet is exactly north-east of the compass, $\\varphi = 45^\\circ$. By which angle does the needle point away from north, in degrees? One decimal place.",
+     "n": 7.0,
+     "u": "°",
+     "k": "math.degrees(math.atan(12.5*0.5/(32+12.5*1.5)))",
+     "e": "Write $b = \\dfrac{\\mu_0}{4\\pi}\\dfrac{m}{r^3} = \\dfrac{10^{-7}}{0.0080} = 12.5\\ \\text{µT}$. The field is $b\\,[3(\\hat m\\cdot\\hat r)\\hat r-\\hat m]$. It's the same whether $\\hat r$ points to the magnet or away from it. <b>East:</b> $b(3\\cos^2\\varphi-1) = 0.5b = 6.25\\ \\text{µT}$. <b>North:</b> $3b\\cos\\varphi\\sin\\varphi = 1.5b = 18.75\\ \\text{µT}$. With the earth: $\\tan\\theta = \\dfrac{6.25}{32+18.75}$, so $\\theta = 7.0^\\circ$, towards the east.",
+     "tol": 0.1,
+     "p": "A compass stands on a table, far from any iron. The level field of the earth there is $32\\ \\text{µT}$, towards the north. A short magnet with the moment $1.0\\ \\text{A m}^2$ is carried round the compass on the table, always at the distance $r$. While it is carried, it is never turned: its moment always points <b>east</b>. The angle $\\varphi$ says where the magnet is, seen from the compass: $\\varphi = 0^\\circ$ is east, $90^\\circ$ is north.",
+     "pn": 3,
+     "pimg": "assets/img/class12/physics/5/test_turn.svg",
+     "palt": "Seen from above: the compass in the middle, north up, east to the right. The magnet lies on a circle of radius r at the angle phi from east. Its moment points to the right"
+    },
+    {
+     "t": "<b>(Advanced)</b> The magnet is carried on from the east towards the north. At one place between $\\varphi = 0^\\circ$ and $\\varphi = 90^\\circ$ the needle points <b>exactly</b> north. How large is $\\varphi$ there, in degrees? One decimal place.",
+     "n": 54.7,
+     "u": "°",
+     "k": "math.degrees(math.acos(3**-0.5))",
+     "e": "The needle points north if the magnet gives no field towards the east or west: $3\\cos^2\\varphi-1 = 0$. So $\\cos\\varphi = \\dfrac{1}{\\sqrt3}$ and $\\varphi = 54.7^\\circ$. Neither the distance nor the strength of the magnet matters. For smaller angles the needle is turned to the east, for larger ones to the west (at $90^\\circ$ the compass is on the equator).",
+     "tol": 0.1
+    },
+    {
+     "t": "<b>(Advanced)</b> Now $r$ is changed. At one certain distance there are two places on the circle where the total level field at the compass is <b>zero</b>, so that the needle doesn't know where to point. How large is this distance, in centimetres? One decimal place.",
+     "n": 16.4,
+     "u": "cm",
+     "k": "(1e-7*2**0.5/32e-6)**(1/3)*100",
+     "e": "The magnet must give exactly $32\\ \\text{µT}$ towards the <b>south</b>. <b>No part east or west:</b> $\\cos^2\\varphi = \\tfrac13$. <b>The part towards the south:</b> $3b\\cos\\varphi\\sin\\varphi$ must be negative, so $\\varphi = 125.3^\\circ$ or $-54.7^\\circ$. Its size there is $3b\\cdot\\dfrac{1}{\\sqrt3}\\cdot\\sqrt{\\dfrac23} = \\sqrt2\\,b$. So $b = \\dfrac{32}{\\sqrt2} = 22.6\\ \\text{µT}$, $r^3 = \\dfrac{10^{-7}}{22.6\\times10^{-6}} = 4.42\\times10^{-3}\\ \\text{m}^3$ and $r = 16.4\\ \\text{cm}$.",
+     "tol": 0.1
+    },
+    {
+     "t": "<b>(Advanced)</b> A long coil of copper wire is connected to a battery with a <b>fixed voltage</b>. A rod of a paramagnetic salt, which follows Curie's law, fills the coil. At first coil and salt are at $300\\ \\text{K}$. Then both are cooled to $200\\ \\text{K}$. How many times as large is the magnetisation of the salt now? The resistance of copper falls by $0.39\\,\\%$ of its value at $300\\ \\text{K}$ for each kelvin. Two decimal places.",
+     "n": 2.46,
+     "u": "times",
+     "k": "(300/200)/(1-0.0039*100)",
+     "e": "$M = \\chi H$, and both factors change. <b>Salt:</b> $\\chi\\propto\\dfrac1T$ becomes $\\dfrac{300}{200} = 1.5$ times as large. <b>Coil:</b> $H = nI = \\dfrac{nV}{R}$. The resistance falls to $1-0.0039\\times100 = 0.61$ of its value, so $H$ grows $\\dfrac{1}{0.61} = 1.64$ times. Together: $1.5\\times1.64 = 2.46$.",
+     "tol": 0.02
+    },
+    {
+     "t": "<b>(Advanced)</b> A small ball of soft iron, $0.90\\ \\text{g}$, lies on a very smooth table, on the axis of a short strong magnet that is held fixed. The iron is far from saturation, so its moment is proportional to the field at its place. At $4.0\\ \\text{cm}$ from the magnet the ball is pulled with $0.20\\ \\text{mN}$. It is let go at rest at $8.0\\ \\text{cm}$. How fast is it when it passes the $4.0\\ \\text{cm}$ mark? Answer in centimetres per second, one decimal place. (Treat the magnet as a point dipole. The ball slides without friction.)",
+     "n": 5.4,
+     "u": "cm/s",
+     "k": "100*(2*2.0e-4*0.040/(6*0.90e-3)*(1-0.5**6))**0.5",
+     "e": "<b>Force:</b> $F = m\\dfrac{\\mathrm dB}{\\mathrm dr}$. On the axis $B\\propto r^{-3}$. The moment $m$ grows with $B$ too, and $\\dfrac{\\mathrm dB}{\\mathrm dr}\\propto r^{-4}$, so $F\\propto r^{-7}$. <b>Work</b> from $2r_1$ to $r_1 = 4.0\\ \\text{cm}$: $W = \\displaystyle\\int_{r_1}^{2r_1}F_1\\left(\\dfrac{r_1}{r}\\right)^7\\mathrm dr = \\dfrac{F_1r_1}{6}\\left(1-\\dfrac1{2^6}\\right) = 1.31\\times10^{-6}\\ \\text{J}$. <b>Speed:</b> $\\tfrac12m_{\\text s}v^2 = W$ gives $v = \\sqrt{\\dfrac{2\\times1.31\\times10^{-6}}{0.90\\times10^{-3}}} = 0.054\\ \\text{m s}^{-1} = 5.4\\ \\text{cm s}^{-1}$. (With $r^{-4}$, the law for two <b>permanent</b> magnets, you would get $7.2$.)",
+     "tol": 0.05
+    },
+    {
+     "t": "<b>(Advanced)</b> There's no current in any wire. A short steel cylinder is magnetised evenly along its axis. A closed steel ring is magnetised evenly round and round, with the same magnetisation $M$. Choose <b>all</b> correct statements.",
+     "o": [
+      "In the middle of the cylinder $\\vec H$ and $\\vec M$ point in opposite directions",
+      "In the steel of the ring $H = 0$ and $B = \\mu_0M$",
+      "In the space outside, only the cylinder makes a field",
+      "In both bodies $\\vec B$ and $\\vec H$ point in the same direction, since $\\vec B = \\mu_0\\mu_r\\vec H$"
+     ],
+     "e": "Without wires $\\oint\\vec H\\cdot\\mathrm d\\vec l = 0$ along every closed path. <b>Ring:</b> along the ring $H$ has the same value everywhere, so $H = 0$ and $B = \\mu_0(0+M)$. No line leaves it. <b>Cylinder:</b> outside, $\\vec H = \\dfrac{\\vec B}{\\mu_0}$ runs from N to S, along the path. So inside it must run against the path, from N to S, while $\\vec M$ and $\\vec B$ point from S to N. The rule $\\vec B = \\mu_0\\mu_r\\vec H$ with a fixed $\\mu_r$ doesn't hold for a permanent magnet.",
+     "m": 3
+    },
+    {
+     "t": "<b>(Advanced)</b> How do these quantities depend on the distance $r$? Each is proportional to $r^k$. <br><b>P</b> the force between two short magnets that lie on one line<br><b>Q</b> the torque of a short magnet on a second one that lies on its axis, turned at right angles to it<br><b>R</b> the force on a short magnet near a long straight wire with a steady current, when the magnet points along the field of the wire<br><b>S</b> the period of small swings of a needle at the distance $r$ from this wire (no other field)<br>Values of $k$: <b>1</b> $+\\tfrac12$, <b>2</b> $-3$, <b>3</b> $-1$, <b>4</b> $-4$, <b>5</b> $-2$",
+     "o": [
+      "P–4, Q–2, R–5, S–1",
+      "P–4, Q–2, R–3, S–1",
+      "P–2, Q–4, R–5, S–1",
+      "P–4, Q–5, R–2, S–3"
+     ],
+     "e": "<b>P:</b> $F = m\\dfrac{\\mathrm dB}{\\mathrm dr}$ with $B\\propto r^{-3}$: $r^{-4}$. <b>Q:</b> $\\tau = mB\\sin90^\\circ\\propto r^{-3}$. <b>R:</b> the wire has $B\\propto r^{-1}$, and the force is its slope: $r^{-2}$. <b>S:</b> $T\\propto B^{-1/2}$ with $B\\propto r^{-1}$: $r^{+1/2}$. A torque goes with the field, a force with its <b>slope</b>."
+    },
+    {
+     "t": "<b>(Advanced)</b> A compass needle with a very good bearing is at rest in the level field $B_H$ of the earth. Suddenly a second level field is switched on, <b>twice</b> as strong as $B_H$ and pointing east. How far from north does the needle swing before it turns back for the first time? Answer in degrees, one decimal place. (No friction.)",
+     "n": 126.9,
+     "u": "°",
+     "k": "2*math.degrees(math.atan(2))",
+     "e": "<b>New rest position:</b> the total field makes the angle $\\beta$ with north, $\\tan\\beta = \\dfrac{2B_H}{B_H} = 2$, so $\\beta = 63.4^\\circ$. <b>Swing:</b> the needle starts at rest, $63.4^\\circ$ before this position. Its energy $U = -mB_{\\text{total}}\\cos(\\theta-\\beta)$ is the same at the turning point, where it is at rest again. So it goes $63.4^\\circ$ <b>beyond</b>: $2\\times63.4^\\circ = 126.9^\\circ$ from north. This holds for large swings too, because we used only the energy.",
+     "tol": 0.1
+    },
+    {
+     "t": "<b>(Advanced)</b> A ring magnet of $20\\ \\text{g}$ floats on a smooth upright rod above a second one, $3.0\\ \\text{cm}$ higher (distance of the centres). Treat both as point dipoles. Now a load of $30\\ \\text{g}$ is glued to the floating ring, and you wait until it rests at its new height. Then you push it down very slightly and let go. With which period does it swing up and down, in milliseconds? $g = 9.8\\ \\text{m s}^{-2}$. Round to a whole number.",
+     "n": 155,
+     "u": "ms",
+     "k": "1000*math.pi*(0.030*(20/50)**0.25/9.8)**0.5",
+     "e": "<b>New height:</b> the repulsion $F = \\dfrac c{r^4}$ must carry $2.5$ times the weight, so $h = 3.0\\times2.5^{-1/4} = 2.39\\ \\text{cm}$. <b>A little lower or higher:</b> $\\mathrm dF = -\\dfrac{4c}{h^5}\\,\\mathrm dr = -\\dfrac{4m_{\\text s}g}{h}\\,\\mathrm dr$, because $\\dfrac c{h^4} = m_{\\text s}g$ with the <b>whole</b> mass $m_{\\text s}$. This is like a spring with $k = \\dfrac{4m_{\\text s}g}{h}$. <b>Period:</b> $T = 2\\pi\\sqrt{\\dfrac{m_{\\text s}}k} = \\pi\\sqrt{\\dfrac hg} = 0.155\\ \\text{s}$. The mass cancels, only the height counts. So the loaded ring swings <b>faster</b> than before ($0.174\\ \\text{s}$), unlike a load on an ordinary spring.",
+     "tol": 1
+    },
+    {
+     "t": "<b>(Advanced)</b> Two equal short magnets P and Q lie on a table. P points straight at Q. Q lies at right angles to the line that joins them. Forget the field of the earth. Choose <b>all</b> correct statements.",
+     "o": [
+      "The torque on Q is twice as large as the torque on P",
+      "The torques try to turn both magnets in the same sense, both clockwise or both anticlockwise",
+      "Each magnet feels a force at right angles to the line that joins them",
+      "If both are glued to a board that floats on water, the board begins to turn"
+     ],
+     "e": "Let P lie at the origin with $\\vec m$ along $x$, and Q on the $x$-axis with $\\vec m$ along $y$. <b>Q</b> is on the axis of P: field $2b$ along $x$, torque $2mb$, clockwise. <b>P</b> is on the equator of Q: field $b$ along $-y$, torque $mb$, also clockwise. <b>Forces:</b> the energy $U = \\dfrac{\\mu_0}{4\\pi}\\dfrac{\\vec m_1\\cdot\\vec m_2-3(\\vec m_1\\cdot\\hat r)(\\vec m_2\\cdot\\hat r)}{r^3}$ changes when Q moves along $y$, so there's a force of the size $\\dfrac{3mb}{r}$ on Q along $+y$, and the opposite one on P. This pair turns the system anticlockwise with $3mb$, exactly as much as both torques together turn it clockwise. So the board stays <b>at rest</b>, as it must: inner forces can't set a body turning.",
+     "m": 3
+    }
+   ]
+  }
+ ]
+}

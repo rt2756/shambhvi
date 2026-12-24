@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 639 184" width="639" height="184" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<polygon points="257,42 367,42 367,12 257,12" fill="#eceff1" stroke="#78909c" stroke-width="1" stroke-linejoin="round"/>
+<text x="282" y="31.6" font-size="13" fill="#263238" xml:space="preserve">Isomerism</text>
+<line x1="312" y1="42" x2="312" y2="59.5" stroke="#78909c" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="202" y1="59.5" x2="502" y2="59.5" stroke="#78909c" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="202" y1="59.5" x2="202" y2="77" stroke="#78909c" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="502" y1="59.5" x2="502" y2="77" stroke="#78909c" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="102,107 302,107 302,77 102,77" fill="#bbdefb" stroke="#78909c" stroke-width="1" stroke-linejoin="round"/>
+<text x="126.5" y="96.5" font-size="13" fill="#263238" xml:space="preserve">Structural: different joining</text>
+<polygon points="377,107 627,107 627,77 377,77" fill="#f8bbd0" stroke="#78909c" stroke-width="1" stroke-linejoin="round"/>
+<text x="396.5" y="96.5" font-size="13" fill="#263238" xml:space="preserve">Stereo: same joining, different space</text>
+<line x1="202" y1="107" x2="202" y2="124.5" stroke="#78909c" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="52" y1="124.5" x2="367" y2="124.5" stroke="#78909c" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="52" y1="124.5" x2="52" y2="142" stroke="#78909c" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="152" y1="124.5" x2="152" y2="142" stroke="#78909c" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="257" y1="124.5" x2="257" y2="142" stroke="#78909c" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="367" y1="124.5" x2="367" y2="142" stroke="#78909c" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="502" y1="107" x2="502" y2="124.5" stroke="#78909c" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="467" y1="124.5" x2="577" y2="124.5" stroke="#78909c" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="467" y1="124.5" x2="467" y2="142" stroke="#78909c" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="577" y1="124.5" x2="577" y2="142" stroke="#78909c" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="12,172 92,172 92,142 12,142" fill="#bbdefb" stroke="#78909c" stroke-width="1" stroke-linejoin="round"/>
+<text x="36.5" y="161.6" font-size="13" fill="#263238" xml:space="preserve">chain</text>
+<polygon points="107,172 197,172 197,142 107,142" fill="#bbdefb" stroke="#78909c" stroke-width="1" stroke-linejoin="round"/>
+<text x="129.6" y="161.6" font-size="13" fill="#263238" xml:space="preserve">position</text>
+<polygon points="212,172 302,172 302,142 212,142" fill="#bbdefb" stroke="#78909c" stroke-width="1" stroke-linejoin="round"/>
+<text x="229.2" y="161.6" font-size="13" fill="#263238" xml:space="preserve">functional</text>
+<polygon points="319,172 415,172 415,142 319,142" fill="#bbdefb" stroke="#78909c" stroke-width="1" stroke-linejoin="round"/>
+<text x="331.2" y="161.6" font-size="13" fill="#263238" xml:space="preserve">metamerism</text>
+<polygon points="421,172 513,172 513,142 421,142" fill="#f8bbd0" stroke="#78909c" stroke-width="1" stroke-linejoin="round"/>
+<text x="433.4" y="161.6" font-size="13" fill="#263238" xml:space="preserve">geometrical</text>
+<polygon points="537,172 617,172 617,142 537,142" fill="#f8bbd0" stroke="#78909c" stroke-width="1" stroke-linejoin="round"/>
+<text x="558.2" y="161.6" font-size="13" fill="#263238" xml:space="preserve">optical</text>
+</svg>

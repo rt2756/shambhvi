@@ -305,5 +305,14 @@
   "class12/physics/3.current-electricity.md": {"check": 42, "exercises": 9, "book": "practice 1-42 (1-30 board level, 31-42 JEE), exercises 3.1-3.9 of the book"},
   "class12/math/6.application-of-derivatives.md": {"check": 27, "exercises": 82, "book": "current NCERT ch 6 (2026-27 reprint): Exercises 6.1 (18), 6.2 (19), 6.3 (29), Miscellaneous (16)"},
   "class12/physics/4.moving-charges-and-magnetism.md": {"check": 42, "exercises": 13, "book": "practice 1-42 (1-30 board level, 31-42 JEE), exercises 4.1-4.13 of the book"},
-  "class12/chemistry/11.p-block-elements.md": {"check": 53, "exercises": 122, "book": "122 end-of-chapter exercises (two Exemplar units on the p-block elements: 50 for groups 13 and 14, 72 for groups 15 to 18)"}
+  "class12/chemistry/11.p-block-elements.md": {"check": 53, "exercises": 122, "book": "122 end-of-chapter exercises (two Exemplar units on the p-block elements: 50 for groups 13 and 14, 72 for groups 15 to 18)"},
+  "class12/physics/5.magnetism-and-matter.md": {"check": 42, "exercises": 7, "book": "practice 1-42 (1-28 board level, 29-42 JEE), exercises 5.1-5.7 of the book"},
+  "class11/chemistry/8.organic-chemistry-basic-principles-and-techniques.md": {"check": 44, "exercises": 81, "book": "40 end-of-chapter exercises 8.1-8.40, all, counted by part (81 answers); 44 practice questions, 32 board and 12 JEE"},
+  "class12/math/7.integrals.md": {"check": 47, "exercises": 261, "book": "all exercises 7.1 to 7.10 (22+39+24+25+23+24+11+22+10+21) and the 40 miscellaneous questions"},
+  "class12/math/8.application-of-integrals.md": {"check": 46, "exercises": 9, "book": "exercise 8.1 (4) and the 5 miscellaneous questions"},
+  "class12/physics/6.electromagnetic-induction.md": {"check": 52, "exercises": 8, "book": "check yourself 1-52; exercises 6.1-6.8 (6.1 a-f and 6.2 a-b as one question each)"},
+  "class11/chemistry/9.hydrocarbons.md": {"check": 26, "exercises": 25, "book": "25 end-of-chapter exercises (9.1 to 9.25), all parts; 26 own practice questions in the Check yourself sections"},
+  "class12/physics/7.alternating-current.md": {"check": 49, "exercises": 8, "book": "check yourself 1-49; exercises 7.1-7.8"},
+  "class12/chemistry/7.alcohols-phenols-and-ethers.md": {"check": 44, "exercises": 85, "book": "chemistry_part2.pdf PDF pp 49-82: check = 44 questions across the mid-chapter and JEE sets (all in-text questions 7.1-7.12 are among them or in the examples); exercises = 33 end-of-chapter questions (7.1-7.33) counted by part"},
+  "class12/math/9.differential-equations.md": {"check": 54, "exercises": 98, "book": "exercises 9.1 (12), 9.2 (12), 9.3 (23), 9.4 (17), 9.5 (19) and the 15 miscellaneous questions"}
 }

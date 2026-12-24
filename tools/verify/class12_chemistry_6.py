@@ -35,6 +35,14 @@ for r in REGISTRY:
         g = Chem.MolFromMolBlock(r["mol"].molblock(after=True), removeHs=False)
         x, y = canon(g, False), Chem.MolToSmiles(Chem.MolFromSmiles(r["gives"]), isomericSmiles=False)
         if x != y: bad(f"{r['page']}: the arrows give {x}, claimed {y}")
+# Lone pairs: an atom that shows any dots must show all of its pairs
+VE = {"C": 4, "N": 5, "O": 6, "S": 6, "F": 7, "Cl": 7, "Br": 7, "I": 7}; pairs = 0
+for r in REGISTRY:
+    for i, a in enumerate(r["mol"].a):
+        if not a["lp"] or a["grp"]: continue
+        pairs += 1; want = (VE[a["el"]] - a["q"] - r["mol"].bonds_at(i) - (a["h"] or 0) - (1 if a.get("rad") else 0)) / 2
+        if len(a["lp"]) != want: bad(f"{r['page']}: {a['el']} (charge {a['q']}) shows {len(a['lp'])} lone pairs, should be {want}")
+print(f"{pairs} atoms with lone pairs counted")
 print(f"{drawn} drawn molecules compared, {sum(1 for r in REGISTRY if r['gives'])} arrow steps followed")
 
 

@@ -1,0 +1,385 @@
+{
+ "title": "6. Electromagnetic Induction",
+ "tests": [
+  {
+   "q": [
+    {
+     "t": "A round magnet has a flat pole face of $4.0\\ \\text{cm}^2$. Right in front of it the field is $0.30\\ \\text T$, square to the face. A loop of wire with the area $30\\ \\text{cm}^2$ lies in the same plane, right round the pole face. Assume that there's no field beside the face. How large is the flux through the loop, in microweber?",
+     "n": 120,
+     "u": "µWb",
+     "k": "0.30*4.0e-4*1e6",
+     "e": "The flux counts the field lines that go through the loop. Lines are only in front of the pole face, so $\\Phi = BA$ with the area <b>where there is field</b>: $0.30\\times4.0\\times10^{-4} = 1.2\\times10^{-4}\\ \\text{Wb} = 120\\ \\text{µWb}$. The rest of the $30\\ \\text{cm}^2$ gives nothing.",
+     "tol": 1
+    },
+    {
+     "t": "You turn a hand generator with a steady speed. It lights one lamp. A friend joins a second, equal lamp <b>in parallel</b>. You keep the same speed. Neglect friction and the resistance of the generator. What happens to the torque that your hand needs?",
+     "o": [
+      "It becomes twice as large",
+      "It stays the same, because the speed is the same",
+      "It becomes half as large, because the lamps share the work",
+      "It becomes four times as large"
+     ],
+     "e": "The same speed gives the same emf. So each lamp takes the same current and the same power as before: together <b>twice</b> the power. This power comes from your hand. Power is torque times angular speed, so at the same speed the torque doubles. You feel it: twice the current means twice the magnetic force on the coil."
+    },
+    {
+     "t": "A closed aluminium ring lies flat on a kitchen scale. Close above it someone holds a magnet with its <b>south</b> pole at the bottom. Now the magnet is quickly lifted straight up. What happens during this time? (Aluminium itself is hardly magnetic.)",
+     "o": [
+      "The scale shows less. Seen from above, the current in the ring runs anticlockwise",
+      "The scale shows less. Seen from above, the current in the ring runs clockwise",
+      "The scale shows more. Seen from above, the current in the ring runs anticlockwise",
+      "The scale shows more. Seen from above, the current in the ring runs clockwise"
+     ],
+     "e": "Field lines run into a south pole, so in the ring the field points <b>up</b>. This flux gets smaller. The ring tries to keep it: its own field points up too, and that needs an <b>anticlockwise</b> current, seen from above. The top of the ring is then a north pole and pulls at the south pole that is leaving. The magnet pulls the ring up a little, and the scale shows <b>less</b>."
+    },
+    {
+     "t": "The windscreen of a parked bus is upright. The part of the earth's field that is square to it is $4.0\\times10^{-5}\\ \\text T$. A metal wiper, $60\\ \\text{cm}$ long, turns about its lower end through $100^\\circ$ in $0.50\\ \\text s$. How large is the mean emf between its two ends, in microvolt? One decimal place.",
+     "n": 25.1,
+     "u": "µV",
+     "k": "4.0e-5*0.5*0.60**2*math.radians(100)/0.50*1e6",
+     "e": "In $0.50\\ \\text s$ the wiper sweeps over a sector with the area $\\tfrac12l^2\\varphi = \\tfrac12\\times0.36\\times1.745 = 0.314\\ \\text m^2$ (the angle in radians). The emf is the flux swept over in each second: $\\dfrac{4.0\\times10^{-5}\\times0.314}{0.50} = 2.51\\times10^{-5}\\ \\text V = 25.1\\ \\text{µV}$.",
+     "tol": 0.1
+    },
+    {
+     "t": "A coil without iron has the flux linkage $0.24\\ \\text{Wb}$ when it carries $3.0\\ \\text A$. The current changes evenly from $+3.0\\ \\text A$ to $-1.0\\ \\text A$ in $0.050\\ \\text s$. How large is the emf in the coil, in volt? One decimal place.",
+     "n": 6.4,
+     "u": "V",
+     "k": "0.24/3.0*(3.0+1.0)/0.050",
+     "e": "<b>Inductance:</b> $L = \\dfrac{N\\Phi}{I} = \\dfrac{0.24}{3.0} = 0.080\\ \\text H$. <b>Change of the current:</b> from $+3.0$ to $-1.0$, that's $4.0\\ \\text A$, not $2.0\\ \\text A$. $|\\varepsilon| = L\\dfrac{|\\Delta I|}{\\Delta t} = 0.080\\times\\dfrac{4.0}{0.050} = 6.4\\ \\text V$.",
+     "tol": 0.05
+    },
+    {
+     "t": "An electromagnet has the inductance $2.0\\ \\text H$ and carries $6.0\\ \\text A$. Imagine that all the energy in its field could be used to lift a stone of $4.0\\ \\text{kg}$. How high would it get, in metres? $g = 10\\ \\text{m s}^{-2}$. Two decimal places.",
+     "n": 0.9,
+     "u": "m",
+     "k": "0.5*2.0*6.0**2/(4.0*10)",
+     "e": "Energy in the field: $\\tfrac12LI^2 = \\tfrac12\\times2.0\\times36 = 36\\ \\text J$. Lifting needs $mgh = 40\\,h$ (in joule, with $h$ in metres). So $h = \\dfrac{36}{40} = 0.90\\ \\text m$.",
+     "tol": 0.01
+    },
+    {
+     "t": "A cook puts a sheet of paper between an induction cooker and an iron pan, to catch the drops of fat. Does the pan still get hot, and why?",
+     "o": [
+      "Yes. The changing field goes through the paper and makes currents in the bottom of the pan",
+      "No. The paper keeps the heat of the cooker away from the pan",
+      "No. The paper doesn't conduct, so no current can get from the cooker into the pan",
+      "Yes. The changing field heats the paper, and the paper heats the pan"
+     ],
+     "e": "The cooker sends no current and hardly any heat upwards, only a <b>changing magnetic field</b>. It goes through paper as if it weren't there. In the metal bottom it makes eddy currents, and these heat the pan from inside. In the paper there can be no currents, because it doesn't conduct. It only gets warm where it touches the hot pan."
+    },
+    {
+     "t": "A small wind turbine turns a coil in the steady field of a magnet, $10$ times per second. The coil feeds a lamp. At the moments of the largest emf the lamp takes $5.0\\ \\text W$. The wind gets stronger, and the coil makes $12$ turns per second. How large is the largest power of the lamp now, in watt? Assume that its resistance stays the same, and neglect the resistance of the coil. One decimal place.",
+     "n": 7.2,
+     "u": "W",
+     "k": "5.0*(12/10)**2",
+     "e": "The largest emf is $NBA\\omega$. It grows with the speed: $1.2$ times. With a fixed resistance the power goes with the <b>square</b> of the voltage: $5.0\\times1.2^2 = 7.2\\ \\text W$.",
+     "tol": 0.05
+    },
+    {
+     "t": "A small magnet on the wheel of a bicycle passes a coil on the frame once in each turn. A computer looks at the short voltage pulse in the coil. The bicycle speeds up from $18$ to $27\\ \\text{km/h}$. How does the pulse change?",
+     "o": [
+      "It gets 1.5 times as high and lasts only two thirds as long",
+      "It gets 1.5 times as high and lasts just as long",
+      "It keeps its height and lasts only two thirds as long",
+      "It gets 1.5 times as high and lasts 1.5 times as long"
+     ],
+     "e": "The magnet goes past in the same places, only $1.5$ times as fast. So the same changes of flux happen in <b>two thirds</b> of the time, and every rate of change is $1.5$ times as large. Height times length stays the same. It must be so: this product stands for the change of the flux, and that depends only on the magnet and the coil."
+    },
+    {
+     "t": "A girl on a skateboard rolls east at $5.0\\ \\text{m s}^{-1}$. She holds a straight metal pole of $1.2\\ \\text m$ upright. Take the earth's field there as exactly level: $3.0\\times10^{-5}\\ \\text T$, towards the north. What is true for the ends of the pole?",
+     "o": [
+      "The upper end is positive, and the voltage is $0.18\\ \\text{mV}$",
+      "The lower end is positive, and the voltage is $0.18\\ \\text{mV}$",
+      "There's no voltage, because the pole is at right angles to the field",
+      "There's no voltage, because the pole is at right angles to the motion"
+     ],
+     "e": "$\\vec v\\times\\vec B$ is east $\\times$ north, and that is <b>up</b>. Positive charges are pushed up, so the upper end is positive. Pole, motion and field are all at right angles to each other: this gives the <b>full</b> emf, $Blv = 3.0\\times10^{-5}\\times1.2\\times5.0 = 1.8\\times10^{-4}\\ \\text V$."
+    }
+   ]
+  },
+  {
+   "q": [
+    {
+     "t": "You pull a rod with $0.30\\ \\text N$ along smooth rails that are joined by a resistor. The field is uniform and square to the rails, and the rod keeps the steady speed $2.0\\ \\text{m s}^{-1}$. Which power do you need for a steady speed of $5.0\\ \\text{m s}^{-1}$, in watt? Two decimal places.",
+     "n": 3.75,
+     "u": "W",
+     "k": "0.30*(5/2)*5",
+     "e": "The braking force $\\dfrac{B^2l^2v}{R}$ grows with the speed: $0.30\\times\\dfrac{5.0}{2.0} = 0.75\\ \\text N$. Power is force times speed: $0.75\\times5.0 = 3.75\\ \\text W$. Before it was only $0.60\\ \\text W$: the power grows with $v^2$.",
+     "tol": 0.02
+    },
+    {
+     "t": "A wire PQS is bent at a right angle. It lies in the page, in a uniform field that points into the page. The wire is moved in the page <b>without turning it</b>. In which direction must it move so that there's no voltage between its ends P and S?",
+     "o": [
+      "Along the straight line that joins P and S",
+      "At right angles to the straight line that joins P and S",
+      "Along the line that halves the right angle at Q",
+      "There's no such direction, because at least one arm always cuts field lines"
+     ],
+     "e": "For the voltage between the ends only the straight line from P to S counts, whatever way the wire takes: $\\varepsilon = (\\vec v\\times\\vec B)\\cdot\\vec L$. In the page $\\vec v\\times\\vec B$ is square to $\\vec v$. So $\\varepsilon = 0$ if $\\vec v$ runs <b>along</b> PS. Then both arms do cut field lines, but their two emfs are equal and work against each other.",
+     "img": "assets/img/class12/physics/6/test_ell.svg",
+     "alt": "A wire bent at a right angle at Q. The arm PQ is 30 cm long and upright, the arm QS is 40 cm long and level. The field points into the page"
+    },
+    {
+     "t": "A closed loop of wire is at rest, square to a uniform field. The graph shows the field. How many times as large is the heat made in the loop during the first second as the heat made in the last $4$ seconds? Neglect the self-inductance.",
+     "n": 4,
+     "u": "times",
+     "k": "(0.40/1)**2*1/((0.40/4)**2*4)",
+     "e": "The emf goes with the slope of the graph: $0.40\\ \\text T$ per second in the first second, $0.10\\ \\text T$ per second at the end. Heat is $\\dfrac{\\varepsilon^2}{R}\\,t$. Slope squared times time: $0.40^2\\times1 = 0.16$ against $0.10^2\\times4 = 0.04$. That's a factor of $4$. The same change of flux makes <b>more</b> heat when it goes faster.",
+     "tol": 0.05,
+     "img": "assets/img/class12/physics/6/test_pulse.svg",
+     "alt": "Graph of the field in tesla against the time in seconds. A straight line from zero up to 0.40 at 1 second, level until 3 seconds, then a straight line down to zero at 7 seconds"
+    },
+    {
+     "t": "A steady current of $2.0\\ \\text A$ flows in a coil. A second coil beside it is part of a closed circuit with $20\\ \\Omega$. When the current in the first coil is <b>reversed</b> (to $2.0\\ \\text A$ the other way), $60\\ \\text{µC}$ flow through the second circuit. How large is the mutual inductance, in millihenry? Two decimal places.",
+     "n": 0.3,
+     "u": "mH",
+     "k": "60e-6*20/(2*2.0)*1e3",
+     "e": "Charge: $q = \\dfrac{|\\Delta(N\\Phi)|}{R}$. The flux linkage changes from $+MI$ to $-MI$, that is by $2MI$. $M = \\dfrac{qR}{2I} = \\dfrac{60\\times10^{-6}\\times20}{4.0} = 3.0\\times10^{-4}\\ \\text H = 0.30\\ \\text{mH}$.",
+     "tol": 0.01
+    },
+    {
+     "t": "A long, springy coil of wire is pulled apart evenly until it's $20\\,\\%$ longer. Its turns keep their width. It's still a long coil. By how many per cent does its inductance fall? One decimal place.",
+     "n": 16.7,
+     "u": "%",
+     "k": "(1-1/1.2)*100",
+     "e": "$L = \\mu_0n^2Al = \\dfrac{\\mu_0N^2A}{l}$. The number of turns $N$ and the area $A$ stay, only $l$ grows. New: $\\dfrac{1}{1.2} = 0.833$ of the old value. It falls by $16.7\\,\\%$. If you put the new $l$ into $\\mu_0n^2Al$, you must also change $n$.",
+     "tol": 0.1
+    },
+    {
+     "t": "In the iron core of a transformer for $50\\ \\text{Hz}$ the eddy currents make $2.0\\ \\text W$ of heat in each kilogram. The sheets are $0.50\\ \\text{mm}$ thick. A transformer in an aeroplane works at $400\\ \\text{Hz}$, with sheets of the same iron, $0.10\\ \\text{mm}$ thick, and the same largest field. How much heat do the eddy currents make there in each kilogram, in watt? Two decimal places.",
+     "n": 5.12,
+     "u": "W",
+     "k": "2.0*(400/50)**2*(0.10/0.50)**2",
+     "e": "The emf round an eddy goes with the rate of change of the field: $8$ times the frequency gives $8$ times the emf. Heat goes with the square of it: $64$ times. The loss also goes with the square of the thickness: $\\left(\\tfrac15\\right)^2 = \\tfrac1{25}$. Together $2.0\\times\\dfrac{64}{25} = 5.12\\ \\text W$.",
+     "tol": 0.03
+    },
+    {
+     "t": "A magnet sinks through a long upright copper pipe with a small steady speed. Now a piece of brass with the same weight as the magnet is glued on top of it. (Brass isn't magnetic, and the piece is thin, so that eddy currents in it don't matter.) How do the new steady speed and the heat made in the pipe in each second compare with the old ones?",
+     "o": [
+      "Speed twice as large, heat four times as large",
+      "Speed twice as large, heat twice as large",
+      "The same speed, heat twice as large",
+      "Speed $\\sqrt2$ times as large, heat twice as large"
+     ],
+     "e": "The eddy currents, and with them the braking force, are proportional to the speed. The brake must now carry <b>twice</b> the weight, so the speed is twice as large. Heat in each second = weight $\\times$ speed: $2\\times2 = 4$ times. The current is twice as large, and heat goes with its square: that fits."
+    },
+    {
+     "t": "Your hand pulls a rod with a steady speed along smooth rails that are joined by a resistor. The field is square to the rails. Choose <b>all</b> correct statements.",
+     "o": [
+      "The power of your hand is equal to the heat made in the circuit in each second",
+      "The magnetic force on a moving electron does no work in all: the work along the rod and the work against the motion add up to zero",
+      "The energy for the heat comes from the magnetic field, which gets weaker",
+      "If the wire to the resistor is cut, your hand must pull just as hard as before"
+     ],
+     "m": 2,
+     "e": "The speed is steady, so nothing goes into kinetic energy: the work of the hand becomes heat. The magnetic force on each electron is square to its <b>whole</b> velocity and does no work. One part of it drives the current, the other part brakes the rod. The field only passes the energy on and doesn't get weaker. With a cut wire there's no current, so no braking force: the hand needn't pull at all."
+    },
+    {
+     "t": "A piece of wire is wound into a flat round coil with $4$ turns. Turned in a certain field, it gives an emf of at most $6.0\\ \\text V$. The <b>same</b> wire is now wound into a flat round coil with $12$ turns and turned equally fast in the same field. What is the largest emf now, in volt? One decimal place.",
+     "n": 2.0,
+     "u": "V",
+     "k": "6.0*12/4*(4/12)**2",
+     "e": "$\\varepsilon_0 = NBA\\omega$. With three times as many turns each turn has a third of the length, so a third of the radius and a <b>ninth</b> of the area. $N A$: $3\\times\\tfrac19 = \\tfrac13$. $\\varepsilon_0 = 2.0\\ \\text V$. With a given piece of wire, fewer and larger turns give more.",
+     "tol": 0.05
+    },
+    {
+     "t": "A light aluminium ring hangs on two long threads, so that it can swing along its axis. A bar magnet is quickly pushed along the axis from the left, through the ring, and out on the right. In which direction does it push the ring?",
+     "o": [
+      "To the right, both when it comes near and when it goes away",
+      "To the right when it comes near, to the left when it goes away",
+      "To the left when it comes near, to the right when it goes away",
+      "To the left, both when it comes near and when it goes away"
+     ],
+     "e": "The force always works against the <b>relative</b> motion. The magnet comes near from the left: the ring is pushed away from it, to the right. The magnet goes away on the right: the ring is pulled after it, again to the right. The current does change its direction, and so does the side on which the magnet is. The two changes cancel. The ring is dragged along."
+    }
+   ]
+  },
+  {
+   "q": [
+    {
+     "t": "A rod slides on smooth level rails joined by a resistor, in a uniform field square to the rails. Nobody pushes it. At one mark its speed is $6.0\\ \\text{m s}^{-1}$, at a second mark, $1.5\\ \\text m$ further on, $4.5\\ \\text{m s}^{-1}$. How long does the rod take from one mark to the other, in seconds? Three decimal places.",
+     "n": 0.288,
+     "u": "s",
+     "k": "math.log(6.0/4.5)/((6.0-4.5)/1.5)",
+     "e": "<b>With the distance</b> the speed falls evenly: $v = v_0-\\dfrac x\\tau$. $1.5\\ \\text{m s}^{-1}$ on $1.5\\ \\text m$ means $\\tau = 1.0\\ \\text s$. <b>With the time</b> it falls exponentially: $4.5 = 6.0\\,e^{-t/\\tau}$, so $t = \\tau\\ln\\dfrac{6.0}{4.5} = 0.288\\ \\text s$. (With the mean of the two speeds you would get $0.286\\ \\text s$. That's close, but not exact, since the speed doesn't fall evenly with time.)",
+     "tol": 0.001
+    },
+    {
+     "t": "In a metal detector two equal flat coils T and R overlap. They are placed so that a current in T sends <b>no</b> net flux through R. T carries a steady current, anticlockwise. Now R is pulled to the right. What happens in R at the moment when it begins to move?",
+     "o": [
+      "A current starts to flow, anticlockwise like the one in T",
+      "A current starts to flow, clockwise, against the one in T",
+      "No current, because the flux through R is zero at this moment",
+      "No current, because the current in T is steady"
+     ],
+     "e": "The field of T points out of the page inside T and <b>into</b> the page outside it. In the part where the coils overlap flux comes out through R, in the rest it goes in. In the balanced place the two cancel. When R moves to the right, the overlap gets smaller, and the flux <b>into</b> the page wins. R acts against this change: its own field points out of the page, so its current is anticlockwise. What counts is that the flux <b>changes</b>, not that it is zero.",
+     "img": "assets/img/class12/physics/6/test_detector.svg",
+     "alt": "Two equal round coils that partly overlap. The left one, T, carries an anticlockwise current I. The right one, R, is pulled to the right"
+    },
+    {
+     "t": "A uniform field fills a long round region with the radius $4.0\\ \\text{cm}$ and grows evenly. At a point $1.0\\ \\text{cm}$ from its axis the induced electric field has a certain strength. At which other distance from the axis is it equally strong, in centimetres?",
+     "n": 16,
+     "u": "cm",
+     "k": "4.0**2/1.0",
+     "e": "<b>Inside</b> $E = \\dfrac r2\\dfrac{\\mathrm dB}{\\mathrm dt}$, growing up to the edge. <b>Outside</b> $E = \\dfrac{R^2}{2r}\\dfrac{\\mathrm dB}{\\mathrm dt}$, falling. Equal: $r_1 = \\dfrac{R^2}{r_2}$, so $r_2 = \\dfrac{16}{1.0} = 16\\ \\text{cm}$. That's far outside the field. The product of the two distances is always $R^2$.",
+     "tol": 0.1
+    },
+    {
+     "t": "A wheel with $12$ metal spokes turns in a uniform field along its axle. Each spoke has the resistance $0.60\\ \\Omega$; axle and rim have none. With nothing connected the voltage between axle and rim is $0.30\\ \\text V$. Now a resistor of $0.10\\ \\Omega$ is joined to axle and rim by sliding contacts. Which current flows through it at the same speed, in ampere? One decimal place.",
+     "n": 2.0,
+     "u": "A",
+     "k": "0.30/(0.10+0.60/12)",
+     "e": "The spokes are $12$ equal batteries <b>in parallel</b>. Together they have the emf of one, $0.30\\ \\text V$, but only a twelfth of the inner resistance: $\\dfrac{0.60}{12} = 0.050\\ \\Omega$. $I = \\dfrac{0.30}{0.10+0.050} = 2.0\\ \\text A$.",
+     "tol": 0.05
+    },
+    {
+     "t": "Two coils with $L_1 = 20\\ \\text{mH}$ and $L_2 = 5.0\\ \\text{mH}$ have the mutual inductance $6.0\\ \\text{mH}$. The ends of coil $2$ are joined to each other. Neglect every resistance. Which inductance does somebody measure who looks only at coil $1$, in millihenry? One decimal place.",
+     "n": 12.8,
+     "u": "mH",
+     "k": "20-6.0**2/5.0",
+     "e": "In coil $2$ there's no resistance, so its total emf is zero: $L_2\\dfrac{\\mathrm dI_2}{\\mathrm dt}+M\\dfrac{\\mathrm dI_1}{\\mathrm dt} = 0$ and $\\dfrac{\\mathrm dI_2}{\\mathrm dt} = -\\dfrac M{L_2}\\dfrac{\\mathrm dI_1}{\\mathrm dt}$. Coil $1$: $|\\varepsilon_1| = \\left(L_1-\\dfrac{M^2}{L_2}\\right)\\left|\\dfrac{\\mathrm dI_1}{\\mathrm dt}\\right|$. So one measures $20-\\dfrac{36}{5.0} = 12.8\\ \\text{mH}$. The current in coil $2$ takes away part of the flux.",
+     "tol": 0.05
+    },
+    {
+     "t": "A flat coil turns with the angular speed $\\omega$ about an axis square to the field. The field isn't steady: it is $B_0\\cos\\omega t$ everywhere, with the <b>same</b> $\\omega$. At $t = 0$ the coil faces the field. Compare the emf with the one in a steady field $B_0$.",
+     "o": [
+      "It has twice the frequency and the same largest value",
+      "It has twice the frequency and twice the largest value",
+      "It has the same frequency and twice the largest value",
+      "It is always zero, because coil and field change in step"
+     ],
+     "e": "The flux linkage is $NA\\cos\\omega t\\cdot B_0\\cos\\omega t = \\tfrac12NAB_0\\,(1+\\cos2\\omega t)$. Its rate gives $\\varepsilon = NAB_0\\,\\omega\\sin2\\omega t$. In the steady field it would be $NAB_0\\,\\omega\\sin\\omega t$. So the frequency doubles. The factor $2$ from $2\\omega$ and the $\\tfrac12$ in front cancel, and the largest value stays."
+    },
+    {
+     "t": "A superconducting ring lies far from any field and carries no current. A magnet is brought near it along its axis and then held still. Choose <b>all</b> correct statements.",
+     "o": [
+      "As long as the magnet is held near the ring, a steady current flows in the ring",
+      "The total flux through the ring, that of the magnet and that of its own current together, stays zero",
+      "When the magnet is taken far away again, the current is zero again",
+      "If the magnet is brought near twice as fast, the current in the end is twice as large"
+     ],
+     "m": 3,
+     "e": "There's no resistance, so the total emf must always be zero and the total flux $\\Phi_{\\text{ext}}+LI$ is <b>frozen</b>, here at zero. $I = -\\dfrac{\\Phi_{\\text{ext}}}{L}$: the current depends only on where the magnet <b>is</b>, not on how fast it came. While the magnet rests, the current goes on without a battery. With the magnet gone, $\\Phi_{\\text{ext}} = 0$ and $I = 0$."
+    },
+    {
+     "t": "An electromagnet can just hold an iron plate of $40\\ \\text{kg}$ that touches its flat poles. Then the poles are filed to a taper, so that they touch the plate with only <b>half</b> the area. Assume that the same flux as before goes through the smaller faces. Which mass can the magnet hold now, in kilograms?",
+     "n": 80,
+     "u": "kg",
+     "k": "40*(1/0.5)**2*0.5",
+     "e": "Pull the plate off by a tiny distance $\\mathrm dx$. The gap then contains field energy, $\\dfrac{B^2}{2\\mu_0}A\\,\\mathrm dx$. This is the work $F\\,\\mathrm dx$ of your pull, so $F = \\dfrac{B^2A}{2\\mu_0}$. The same flux through half the area means <b>twice</b> the field. $B^2A$: $4\\times\\tfrac12 = 2$. The magnet holds $80\\ \\text{kg}$. (In real iron this works only until it is saturated.)",
+     "tol": 1
+    },
+    {
+     "t": "A flat coil with $100$ turns of $20\\ \\text{cm}^2$ is part of a circuit with $4.0\\ \\Omega$. It faces a uniform field of $0.050\\ \\text T$. It makes <b>one full turn</b> about a diameter. A clever meter adds up all the charge that passes, without regard to its direction. What does it show, in millicoulomb?",
+     "n": 10,
+     "u": "mC",
+     "k": "4*100*0.050*20e-4/4.0*1e3",
+     "e": "In each half turn the flux linkage goes from one extreme to the other, by $2NBA$, and the current keeps its direction. Charge: $\\dfrac{2NBA}{R} = \\dfrac{2\\times100\\times0.050\\times20\\times10^{-4}}{4.0} = 5.0\\ \\text{mC}$. In the second half turn the same amount flows back. An ordinary count gives zero, but this meter shows $5.0+5.0 = 10\\ \\text{mC}$.",
+     "tol": 0.1
+    },
+    {
+     "t": "Two smooth level rails, $20\\ \\text{cm}$ apart, are joined by a battery with $1.5\\ \\text V$. A field of $0.50\\ \\text T$ is square to them. A rod of $20\\ \\text g$ slides on them at $5.0\\ \\text{m s}^{-1}$, in the direction <b>against</b> the force of the battery's current. It is slowed down, turns round, and in the end moves the other way with a steady speed. How much heat is made in the circuit, in joule? One decimal place.",
+     "n": 4.0,
+     "u": "J",
+     "k": "1.5*0.020*(15+5)/0.10-0.5*0.020*(15**2-5**2)",
+     "e": "<b>In the end</b> there's no force, so no current: $Blv = 1.5\\ \\text V$ with $Bl = 0.10\\ \\text{T m}$, $v = 15\\ \\text{m s}^{-1}$. <b>Charge:</b> the impulse is $qBl = m\\,\\Delta v = 0.020\\times(15+5.0) = 0.40\\ \\text{N s}$, so $q = 4.0\\ \\text C$. <b>Energy:</b> the battery gives $1.5\\times4.0 = 6.0\\ \\text J$. The kinetic energy grows from $0.25$ to $2.25\\ \\text J$. Heat: $6.0-2.0 = 4.0\\ \\text J$. The resistance doesn't matter.",
+     "tol": 0.05
+    }
+   ]
+  },
+  {
+   "q": [
+    {
+     "t": "<b>(Advanced)</b> X is a <b>capacitor</b> of $0.10\\ \\text F$. It is empty. The rod is pulled to the side, held until the capacitor is empty again, and let go. With which period does it swing, in seconds? Three decimal places.",
+     "n": 0.385,
+     "u": "s",
+     "k": "2*math.pi*((0.050+0.50**2*0.10)/20)**0.5",
+     "e": "The voltage of the capacitor is always $Blv$, so the current is $C\\,Bl\\,a$ with the acceleration $a$. The force on it, $B^2l^2C\\,a$, acts against $a$. Newton: $-kx-B^2l^2C\\,a = ma$. The rod swings as if it had the mass $m+B^2l^2C = 0.050+0.25\\times0.10 = 0.075\\ \\text{kg}$. $T = 2\\pi\\sqrt{\\dfrac{0.075}{20}} = 0.385\\ \\text s$. Without the circuit it would be $0.314\\ \\text s$.",
+     "tol": 0.003,
+     "p": "A rod with the mass $50\\ \\text g$ slides without friction on two long level rails. A uniform field is square to them, with $Bl = 0.50\\ \\text{T m}$ ($l$ is the distance of the rails). Two springs together pull the rod back to the place $x = 0$ with the force $20\\ \\text{N m}^{-1}\\times x$. The rails are joined by a part X. Neglect every resistance and the inductance of the rails.",
+     "pn": 3,
+     "pimg": "assets/img/class12/physics/6/test_springs.svg",
+     "palt": "Two level rails with the field into the page. A rod lies across them and is held by two springs on the right. At the left end the rails are joined by a part marked X. The x-axis points to the right"
+    },
+    {
+     "t": "<b>(Advanced)</b> X is now a <b>coil</b> of $50\\ \\text{mH}$. The rod is held at $x = +4.0\\ \\text{cm}$, where there's no current in the coil, and let go. How far does the rod get to the other side of $x = 0$, in centimetres? One decimal place.",
+     "n": 2.4,
+     "u": "cm",
+     "k": "2*(0.50**2/0.050*4.0/(20+0.50**2/0.050))*-1+4.0",
+     "e": "The emfs cancel: $L\\,\\mathrm dI = Bl\\,|\\mathrm dx|$, so $I = \\dfrac{Bl}{L}(4.0\\ \\text{cm}-x)$. The force on it is $\\dfrac{B^2l^2}{L}(4.0\\ \\text{cm}-x)$, back towards the <b>starting</b> point. That's a second spring with $\\dfrac{0.25}{0.050} = 5.0\\ \\text{N m}^{-1}$, which is relaxed at $+4.0\\ \\text{cm}$. Balance: $20x = 5.0\\,(4.0\\ \\text{cm}-x)$ gives $x = 0.80\\ \\text{cm}$. This is the centre. The amplitude is $4.0-0.80 = 3.2\\ \\text{cm}$, so the other end lies at $0.80-3.2 = -2.4\\ \\text{cm}$.",
+     "tol": 0.05
+    },
+    {
+     "t": "<b>(Advanced)</b> X is still the coil of $50\\ \\text{mH}$, and the rod is let go in the same way as before. How large is the largest current in the coil, in ampere? Two decimal places.",
+     "n": 0.64,
+     "u": "A",
+     "k": "0.50*2*(4.0-0.80)*1e-2/0.050",
+     "e": "$I = \\dfrac{Bl}{L}\\times$ (distance from the starting point). It is largest at the far end of the swing, $2\\times3.2 = 6.4\\ \\text{cm}$ away: $\\dfrac{0.50\\times0.064}{0.050} = 0.64\\ \\text A$. <i>Check:</i> there the rod rests. The springs have lost $\\tfrac12\\times20\\,(0.040^2-0.024^2) = 0.0102\\ \\text J$, and the coil has $\\tfrac12\\times0.050\\times0.64^2 = 0.0102\\ \\text J$.",
+     "tol": 0.01
+    },
+    {
+     "t": "<b>(Advanced)</b> A ring of wire surrounds a long solenoid whose field changes evenly. Outside the solenoid there's no field. The emf round the ring is $16\\ \\text{mV}$. The left half of the ring has $2.0\\ \\Omega$, the right half $6.0\\ \\Omega$. A good voltmeter stands to the left of everything. Its leads go to the two points where the halves meet. Choose <b>all</b> correct statements about the size of its reading.",
+     "o": [
+      "The meter shows $4.0\\ \\text{mV}$",
+      "If the meter with its leads is moved to the right side of the ring, it shows $12\\ \\text{mV}$",
+      "If it stays on the left, but one lead is first wound once completely round the solenoid, it shows $20\\ \\text{mV}$ or $12\\ \\text{mV}$, depending on the sense of the winding",
+      "The reading is always $8.0\\ \\text{mV}$, because the two points are half a ring apart"
+     ],
+     "m": 3,
+     "e": "Current in the ring: $\\dfrac{16}{2.0+6.0} = 2.0\\ \\text{mA}$. <b>On the left</b> the loop of meter and left half encloses no flux: $2.0\\ \\text{mA}\\times2.0\\ \\Omega = 4.0\\ \\text{mV}$. <b>On the right</b> the same holds for the right half: $12\\ \\text{mV}$. <b>With one more turn</b> of the lead the loop of the meter encloses the flux once, and $16\\ \\text{mV}$ are added or taken away: $4.0+16 = 20\\ \\text{mV}$ or $|4.0-16| = 12\\ \\text{mV}$. In the second case the lead runs round the solenoid just as if the meter had been carried to the other side."
+    },
+    {
+     "t": "<b>(Advanced)</b> A train model has no motor on board. A metal rod lies across two rails that are joined at one end; the circuit always has $0.020\\ \\Omega$. The rails are $20\\ \\text{cm}$ apart. Magnets under the track are switched in such a way that a uniform upright field of $0.50\\ \\text T$ travels along the rails at $10\\ \\text{m s}^{-1}$ and always covers the rod, but not the joined end. The rod follows. A steady friction of $1.5\\ \\text N$ acts on it. How much heat does the current make in each second when the rod moves steadily, in watt? One decimal place.",
+     "n": 4.5,
+     "u": "W",
+     "k": "1.5*(1.5*0.020/(0.50*0.20)**2)",
+     "e": "What counts is the speed $u$ of the rod <b>relative to the field</b>: seen from the field, the rod moves backwards and cuts its lines. $\\varepsilon = Blu$, force $\\dfrac{B^2l^2u}{R}$. Steady: $\\dfrac{0.010\\,u}{0.020} = 1.5$, so $u = 3.0\\ \\text{m s}^{-1}$. The rod lags behind and does $7.0\\ \\text{m s}^{-1}$. Current: $\\dfrac{0.10\\times3.0}{0.020} = 15\\ \\text A$. Heat: $15^2\\times0.020 = 4.5\\ \\text W$. That's $1.5\\ \\text N\\times3.0\\ \\text{m s}^{-1}$. A rod without any lag would feel no force.",
+     "tol": 0.05
+    },
+    {
+     "t": "<b>(Advanced)</b> A thin ring with the area $20\\ \\text{cm}^2$ and the inductance $0.10\\ \\text{µH}$ lies flat in a uniform upright field of $10\\ \\text{mT}$. There it is cooled until it is superconducting; no current flows. Then you slowly turn the ring upside down, by $180^\\circ$ about a diameter, in the same field. How much work must you do, in millijoule? One decimal place.",
+     "n": 8.0,
+     "u": "mJ",
+     "k": "2*(10e-3*20e-4)**2/0.10e-6*1e3",
+     "e": "<b>Frozen flux:</b> when the ring is turned by $\\theta$, $BA\\cos\\theta+LI = BA$, so $I = \\dfrac{BA}{L}(1-\\cos\\theta)$. <b>Torque:</b> the ring is a magnet with the moment $IA$, and the field pulls it back with $IAB\\sin\\theta$. <b>Work:</b> $\\displaystyle\\int_0^\\pi\\dfrac{(BA)^2}{L}(1-\\cos\\theta)\\sin\\theta\\,\\mathrm d\\theta = \\dfrac{2(BA)^2}{L}$. With $BA = 2.0\\times10^{-5}\\ \\text{Wb}$: $\\dfrac{2\\times4.0\\times10^{-10}}{1.0\\times10^{-7}} = 8.0\\times10^{-3}\\ \\text J$. <i>Check:</i> in the end $I = \\dfrac{2BA}{L} = 400\\ \\text A$, and $\\tfrac12LI^2$ gives the same $8.0\\ \\text{mJ}$.",
+     "tol": 0.05
+    },
+    {
+     "t": "<b>(Advanced)</b> A magnetic field fills a long round region and points along its axis. At all points it grows evenly with time, but its strength may depend on the distance $r$ from the axis. $E(r)$ is the strength of the induced electric field. Match.<br><b>(P)</b> inside, field equally strong everywhere<br><b>(Q)</b> inside, field proportional to $r$<br><b>(R)</b> inside, field proportional to $\\dfrac1r$<br><b>(S)</b> outside the region<br><br><b>(1)</b> $E$ is the same at every $r$<br><b>(2)</b> $E\\propto r^2$<br><b>(3)</b> $E\\propto\\dfrac1r$<br><b>(4)</b> $E\\propto r$",
+     "o": [
+      "P–4, Q–2, R–1, S–3",
+      "P–1, Q–4, R–3, S–2",
+      "P–4, Q–2, R–3, S–1",
+      "P–1, Q–2, R–4, S–3"
+     ],
+     "e": "By symmetry $E\\cdot2\\pi r$ is the rate of the flux inside the circle with the radius $r$. Add up rings: $\\Phi\\propto\\displaystyle\\int_0^rB(r')\\,r'\\,\\mathrm dr'$. <b>P:</b> $\\Phi\\propto r^2$, $E\\propto r$. <b>Q:</b> $\\Phi\\propto\\int r'^2\\,\\mathrm dr'\\propto r^3$, $E\\propto r^2$. <b>R:</b> $\\Phi\\propto\\int\\mathrm dr'\\propto r$, so $E$ is the same everywhere. <b>S:</b> outside no more flux is added, $\\Phi$ is fixed and $E\\propto\\dfrac1r$."
+    },
+    {
+     "t": "<b>(Advanced)</b> Two separate pairs of smooth rails, each in its own magnetic field, are joined by cables to one circuit with $0.20\\ \\Omega$ in all. On the first pair, which is level, your hand pulls a rod with a steady speed. There $Bl = 0.20\\ \\text{T m}$ ($l$ is the distance of the rails). The second pair stands upright and has $Bl = 0.40\\ \\text{T m}$. On it the current pushes up a second rod of $20\\ \\text g$, which touches both rails all the time. Both fields are square to their rails. With which speed must your hand pull so that, when both rods move steadily, $80\\,\\%$ of its work goes into lifting the second rod? $g = 10\\ \\text{m s}^{-2}$. Answer in metres per second, one decimal place.",
+     "n": 2.5,
+     "u": "m/s",
+     "k": "(0.020*10/0.40)*0.20/((1-0.80)*0.20)",
+     "e": "<b>Forces:</b> the second rod climbs steadily, so $I\\times0.40 = 0.020\\times10$ and $I = 0.50\\ \\text A$. Its weight alone fixes the current, at every speed. <b>Energy:</b> the other $20\\,\\%$ of the work is heat. Your power is $\\varepsilon_1I$ with $\\varepsilon_1 = 0.20\\,v_1$, the heat is $I^2R$. So $\\dfrac{IR}{\\varepsilon_1} = 0.20$, and $\\varepsilon_1 = \\dfrac{0.50\\times0.20}{0.20} = 0.50\\ \\text V$. $v_1 = \\dfrac{0.50}{0.20} = 2.5\\ \\text{m s}^{-1}$. <i>Check with the emfs:</i> the second rod moves too and has the emf $0.50-0.10 = 0.40\\ \\text V$ against the current, so it climbs with $1.0\\ \\text{m s}^{-1}$. It gets $0.20\\ \\text W$ of your $0.25\\ \\text W$. Pull faster, and a larger share is lifted.",
+     "tol": 0.05
+    },
+    {
+     "t": "<b>(Advanced)</b> Two equal superconducting rings are far apart on one axis. The first one carries the current $I_0$, the second one none. They are slowly brought near each other along the axis, until the coefficient of coupling is $k = 0.60$. Choose <b>all</b> correct statements about the end.",
+     "o": [
+      "The current in the first ring is about $1.56\\,I_0$",
+      "The current in the second ring is about $0.94\\,I_0$ and flows the other way round",
+      "You had to push: the energy of the field is now about $1.56$ times as large",
+      "The rings attract each other, so the energy of the field has become smaller"
+     ],
+     "m": 3,
+     "e": "Both fluxes are frozen: $LI_1+MI_2 = LI_0$ and $LI_2+MI_1 = 0$, with $M = 0.60L$. So $I_2 = -0.60\\,I_1$ and $I_1 = \\dfrac{I_0}{1-0.36} = 1.56\\,I_0$, $I_2 = -0.94\\,I_0$. <b>Energy:</b> $\\tfrac12LI_1^2+\\tfrac12LI_2^2+MI_1I_2 = \\tfrac12LI_0^2\\times1.56$. It has grown, and only your work can have done this. Opposite currents repel each other, so you had to <b>push</b>."
+    },
+    {
+     "t": "<b>(Advanced)</b> Two coils on one axis are joined in series, with the same sense of winding, so that they attract each other. A power supply keeps the current at exactly $2.0\\ \\text A$ all the time. At first the mutual inductance is $30\\ \\text{mH}$. Then you slowly pull the coils far apart. How much work does your hand do, in joule? Two decimal places.",
+     "n": 0.12,
+     "u": "J",
+     "k": "30e-3*2.0**2",
+     "e": "<b>Field:</b> its energy $\\tfrac12(L_1+L_2+2M)I^2$ <b>falls</b> by $MI^2 = 0.12\\ \\text J$, though you pulled against a force! <b>Supply:</b> the flux linkage of the whole circuit falls by $2MI$. The induced emf helps the current, and the supply saves (or gets back) $I\\cdot2MI = 2MI^2 = 0.24\\ \\text J$. <b>Balance:</b> your work $W$ and the $0.12\\ \\text J$ from the field together give these $0.24\\ \\text J$. So $W = MI^2 = 0.12\\ \\text J$. Whoever forgets the supply gets the wrong sign.",
+     "tol": 0.005
+    }
+   ]
+  }
+ ]
+}

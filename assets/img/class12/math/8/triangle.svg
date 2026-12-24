@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 392 416" width="392" height="416" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<g transform="translate(15.2,21.4)">
+<polygon points="55.8,223.2 179.8,37.2 303.8,285.2" fill="#bbdefb" fill-opacity="0.6"/>
+<line x1="0.0" y1="347.2" x2="359.6" y2="347.2" stroke="#263238" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="359.6,347.2 352.3,343.9 352.3,350.5" fill="#263238"/>
+<line x1="117.8" y1="384.4" x2="117.8" y2="0.0" stroke="#263238" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="117.8,0.0 114.5,7.3 121.1,7.3" fill="#263238"/>
+<line x1="55.8" y1="343.2" x2="55.8" y2="351.2" stroke="#263238" stroke-width="1.3"/>
+<line x1="179.8" y1="343.2" x2="179.8" y2="351.2" stroke="#263238" stroke-width="1.3"/>
+<line x1="303.8" y1="343.2" x2="303.8" y2="351.2" stroke="#263238" stroke-width="1.3"/>
+<line x1="55.8" y1="223.2" x2="179.8" y2="37.2" stroke="#1565c0" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="179.8" y1="37.2" x2="303.8" y2="285.2" stroke="#1565c0" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="55.8" y1="223.2" x2="303.8" y2="285.2" stroke="#1565c0" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="179.8" y1="37.2" x2="179.8" y2="254.2" stroke="#c62828" stroke-width="1.8" stroke-linecap="round" stroke-dasharray="6 5"/>
+<line x1="55.8" y1="347.2" x2="55.8" y2="223.2" stroke="#78909c" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="3 3"/>
+<line x1="303.8" y1="347.2" x2="303.8" y2="285.2" stroke="#78909c" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="3 3"/>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="359.6" y="368.8" font-size="15" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan font-family="Times New Roman, Times, serif" font-size="16.8" font-style="italic">x</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="110.8" y="5.2" font-size="15" fill="#263238" text-anchor="end" xml:space="preserve"><tspan font-family="Times New Roman, Times, serif" font-size="16.8" font-style="italic">y</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="55.8" y="366.9" font-size="13" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan font-family="Times New Roman, Times, serif" font-size="14.6">−1</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="179.8" y="366.9" font-size="13" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan font-family="Times New Roman, Times, serif" font-size="14.6">1</tspan></text>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="303.8" y="366.9" font-size="13" fill="#263238" text-anchor="middle" xml:space="preserve"><tspan font-family="Times New Roman, Times, serif" font-size="14.6">3</tspan></text>
+<circle cx="55.8" cy="223.2" r="3.6" fill="#263238"/>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="50.5" y="215.3" font-size="15" fill="#263238" text-anchor="end" xml:space="preserve"><tspan font-family="Times New Roman, Times, serif" font-size="16.8" font-style="italic">P</tspan><tspan font-family="Times New Roman, Times, serif" font-size="16.8">(−1, 2)</tspan></text>
+<circle cx="179.8" cy="37.2" r="3.6" fill="#263238"/>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="185.1" y="29.3" font-size="15" fill="#263238" text-anchor="start" xml:space="preserve"><tspan font-family="Times New Roman, Times, serif" font-size="16.8" font-style="italic">Q</tspan><tspan font-family="Times New Roman, Times, serif" font-size="16.8">(1, 5)</tspan></text>
+<circle cx="303.8" cy="285.2" r="3.6" fill="#263238"/>
+<text stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" x="310.8" y="290.4" font-size="15" fill="#263238" text-anchor="start" xml:space="preserve"><tspan font-family="Times New Roman, Times, serif" font-size="16.8" font-style="italic">R</tspan><tspan font-family="Times New Roman, Times, serif" font-size="16.8">(3, 1)</tspan></text>
+</g>
+</svg>
